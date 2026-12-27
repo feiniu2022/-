@@ -1,0 +1,11 @@
+{
+  "chapter_id": "FQ_7646327973087300670_CH_0001",
+  "status": "verified",
+  "checks": [
+    "source range contains chapter text",
+    "goal/choice/obstacle/gain/cost supported by source chunk",
+    "no future outcome asserted"
+  ],
+  "source_ref": "github:main/...txt#lines=1-300",
+  "confidence": 0.82
+}
