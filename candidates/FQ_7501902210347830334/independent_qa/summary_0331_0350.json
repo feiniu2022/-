@@ -1,0 +1,320 @@
+{
+  "qa_type": "independent_qa_summary",
+  "qa_version": "independent_qa_v1",
+  "book_id": "FQ_7501902210347830334",
+  "range": {
+    "chapter_start": 331,
+    "chapter_end": 350,
+    "count": 20
+  },
+  "candidate_card_baseline_commit": "82266daaec39b7c485336137d59fae60a742d790",
+  "source": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a"
+  },
+  "primary_audit": {
+    "status": "verified_present",
+    "path_pattern": "candidates/FQ_7501902210347830334/semantic_review/chapter_audits/FQ_7501902210347830334_CH_####.json",
+    "candidate_audit_commits": [
+      "82266daaec39b7c485336137d59fae60a742d790"
+    ]
+  },
+  "counts": {
+    "verified": 0,
+    "needs_revision": 20,
+    "source_conflict": 0,
+    "failed": 0,
+    "training_eligible": 0,
+    "original_cards_modified": 0
+  },
+  "decisions": [
+    "20章逐章读取授权源main完整正文并对照首轮chapter_cards与primary audits；CH331–350 source_refs全部与授权源blob一致，章节首尾行闭合，未发现源行跨章、倒置或正文拼接。",
+    "首轮20张chapter_card均为章名驱动的通用占位，未承载主动选择、行动反应、具体阻力、收益/代价、关系/信息变化、章末变化、下一压力和知情范围；全部标记needs_revision。",
+    "独立复核保留未决边界：CH331住房与接班计划未落地，CH334年龄问题待回应，CH335–337改龄/车辆只有线索，CH342–343外放仍需考察，CH347–349调查和乡镇冲突未完成，CH350推荐不等于任命。",
+    "本批仅新增独立QA，不改原卡、不进入训练库；后续应按field_evidence回填结构卡，再进行二审。"
+  ],
+  "chapters": [
+    {
+      "chapter_no": 331,
+      "chapter_id": "FQ_7501902210347830334_CH_0331",
+      "chapter_title": "第331章 琢磨人",
+      "status": "needs_revision",
+      "source_line_range": [
+        30459,
+        30551
+      ],
+      "source_conflict": false,
+      "future_information_leakage": "none_detected",
+      "reversal_or_out_of_order": "none_detected",
+      "primary_audit_boundary_note": "李修远先取得家属院住房选项并拟定阻击朱威、推动张俊材的三线计划；章末仅到会议室等候，视察和人事谈话未发生。"
+    },
+    {
+      "chapter_no": 332,
+      "chapter_id": "FQ_7501902210347830334_CH_0332",
+      "chapter_title": "第332章 我批准的",
+      "status": "needs_revision",
+      "source_line_range": [
+        30552,
+        30636
+      ],
+      "source_conflict": false,
+      "future_information_leakage": "none_detected",
+      "reversal_or_out_of_order": "none_detected",
+      "primary_audit_boundary_note": "李修远获俞宏宇特批旁听、安排云彦昌出发并通知工商局迎检；章末全局进入准备，检查结果未定。"
+    },
+    {
+      "chapter_no": 333,
+      "chapter_id": "FQ_7501902210347830334_CH_0333",
+      "chapter_title": "第333章 严防死守",
+      "status": "needs_revision",
+      "source_line_range": [
+        30637,
+        30725
+      ],
+      "source_conflict": false,
+      "future_information_leakage": "none_detected",
+      "reversal_or_out_of_order": "none_detected",
+      "primary_audit_boundary_note": "李修远挡住朱威抢开车门并紧跟云彦昌，朱威失去先手；章末才开始随机检查，未有任职结论。"
+    },
+    {
+      "chapter_no": 334,
+      "chapter_id": "FQ_7501902210347830334_CH_0334",
+      "chapter_title": "第334章 年龄",
+      "status": "needs_revision",
+      "source_line_range": [
+        30726,
+        30814
+      ],
+      "source_conflict": false,
+      "future_information_leakage": "none_detected",
+      "reversal_or_out_of_order": "none_detected",
+      "primary_audit_boundary_note": "李修远让张俊材坐到云彦昌身边并隔开朱威，云彦昌回程提出张俊材年龄顾虑；回答尚待下一章。"
+    },
+    {
+      "chapter_no": 335,
+      "chapter_id": "FQ_7501902210347830334_CH_0335",
+      "chapter_title": "第335章 关键的话",
+      "status": "needs_revision",
+      "source_line_range": [
+        30815,
+        30899
+      ],
+      "source_conflict": false,
+      "future_information_leakage": "none_detected",
+      "reversal_or_out_of_order": "none_detected",
+      "primary_audit_boundary_note": "李修远用朱建辉年龄引导云彦昌怀疑朱威改龄，随后张俊材在门口等候；怀疑不等于证据。"
+    },
+    {
+      "chapter_no": 336,
+      "chapter_id": "FQ_7501902210347830334_CH_0336",
+      "chapter_title": "第336章 嫌少？",
+      "status": "needs_revision",
+      "source_line_range": [
+        30900,
+        30984
+      ],
+      "source_conflict": false,
+      "future_information_leakage": "none_detected",
+      "reversal_or_out_of_order": "none_detected",
+      "primary_audit_boundary_note": "李修远拒收两封红包、留下保温杯，并布置查年龄、车辆、成绩和推荐；调查结果尚未出现。"
+    },
+    {
+      "chapter_no": 337,
+      "chapter_id": "FQ_7501902210347830334_CH_0337",
+      "chapter_title": "第337章 态度",
+      "status": "needs_revision",
+      "source_line_range": [
+        30985,
+        31071
+      ],
+      "source_conflict": false,
+      "future_information_leakage": "none_detected",
+      "reversal_or_out_of_order": "none_detected",
+      "primary_audit_boundary_note": "李修远细化调查与推荐任务，准备把杯子送给云彦昌并要求张俊材礼品错开；竞争和查证仍未落地。"
+    },
+    {
+      "chapter_no": 338,
+      "chapter_id": "FQ_7501902210347830334_CH_0338",
+      "chapter_title": "第338章 黄金十年",
+      "status": "needs_revision",
+      "source_line_range": [
+        31072,
+        31164
+      ],
+      "source_conflict": false,
+      "future_information_leakage": "none_detected",
+      "reversal_or_out_of_order": "none_detected",
+      "primary_audit_boundary_note": "庞志峰以黄金十年和秘书被留用提醒李修远，李修远理解外放暗示但未表态求调；次日看房成为后续。"
+    },
+    {
+      "chapter_no": 339,
+      "chapter_id": "FQ_7501902210347830334_CH_0339",
+      "chapter_title": "第339章 限时赛",
+      "status": "needs_revision",
+      "source_line_range": [
+        31165,
+        31255
+      ],
+      "source_conflict": false,
+      "future_information_leakage": "none_detected",
+      "reversal_or_out_of_order": "none_detected",
+      "primary_audit_boundary_note": "李修远接受年龄窗口判断却不主动求调，和杨少妇错开进入小区以避嫌；房屋实况尚待查看。"
+    },
+    {
+      "chapter_no": 340,
+      "chapter_id": "FQ_7501902210347830334_CH_0340",
+      "chapter_title": "第340章 慎独",
+      "status": "needs_revision",
+      "source_line_range": [
+        31256,
+        31346
+      ],
+      "source_conflict": false,
+      "future_information_leakage": "none_detected",
+      "reversal_or_out_of_order": "none_detected",
+      "primary_audit_boundary_note": "李修远决定暂住九十五平方米住房并获张俊材已搞定老局长的消息；章末新人将到综合科，细节未展开。"
+    },
+    {
+      "chapter_no": 341,
+      "chapter_id": "FQ_7501902210347830334_CH_0341",
+      "chapter_title": "第341章 新人",
+      "status": "needs_revision",
+      "source_line_range": [
+        31347,
+        31437
+      ],
+      "source_conflict": false,
+      "future_information_leakage": "none_detected",
+      "reversal_or_out_of_order": "none_detected",
+      "primary_audit_boundary_note": "李修远见新人并委婉立规矩，得知朱威转投谷凡蕾；准备向吴依依打听，尚无直接反制。"
+    },
+    {
+      "chapter_no": 342,
+      "chapter_id": "FQ_7501902210347830334_CH_0342",
+      "chapter_title": "第342章 那么激动干吗？",
+      "status": "needs_revision",
+      "source_line_range": [
+        31438,
+        31530
+      ],
+      "source_conflict": false,
+      "future_information_leakage": "none_detected",
+      "reversal_or_out_of_order": "none_detected",
+      "primary_audit_boundary_note": "李修远汇报煤林村问题并以换镇长试探，云彦昌提出让他任常务副镇长；他表演拒绝，岗位尚需考察。"
+    },
+    {
+      "chapter_no": 343,
+      "chapter_id": "FQ_7501902210347830334_CH_0343",
+      "chapter_title": "第343章 嘟囔",
+      "status": "needs_revision",
+      "source_line_range": [
+        31531,
+        31629
+      ],
+      "source_conflict": false,
+      "future_information_leakage": "none_detected",
+      "reversal_or_out_of_order": "none_detected",
+      "primary_audit_boundary_note": "李修远继续以舍不得为由推辞并约吴依依，云彦昌说还要考察；饭局未谈谷凡蕾态度，外放未定。"
+    },
+    {
+      "chapter_no": 344,
+      "chapter_id": "FQ_7501902210347830334_CH_0344",
+      "chapter_title": "第344章 你想不想知道？",
+      "status": "needs_revision",
+      "source_line_range": [
+        31630,
+        31712
+      ],
+      "source_conflict": false,
+      "future_information_leakage": "none_detected",
+      "reversal_or_out_of_order": "none_detected",
+      "primary_audit_boundary_note": "吴依依确认谷凡蕾对朱威印象不错，李修远拒绝贸然提醒并提供奥迪线索；谷凡蕾未正式站队或提名。"
+    },
+    {
+      "chapter_no": 345,
+      "chapter_id": "FQ_7501902210347830334_CH_0345",
+      "chapter_title": "第345章 不礼貌",
+      "status": "needs_revision",
+      "source_line_range": [
+        31713,
+        31807
+      ],
+      "source_conflict": false,
+      "future_information_leakage": "none_detected",
+      "reversal_or_out_of_order": "none_detected",
+      "primary_audit_boundary_note": "李修远把线索交给张俊材而不替其完成调查，向家人说明临时住房并回到秘书日常；名单和证据未出。"
+    },
+    {
+      "chapter_no": 346,
+      "chapter_id": "FQ_7501902210347830334_CH_0346",
+      "chapter_title": "第346章 下周一",
+      "status": "needs_revision",
+      "source_line_range": [
+        31808,
+        31896
+      ],
+      "source_conflict": false,
+      "future_information_leakage": "none_detected",
+      "reversal_or_out_of_order": "none_detected",
+      "primary_audit_boundary_note": "云彦昌安排年向文下周一汇报并接受组织部谈话，李修远识别为考察信号；章末只进入与张俊材的私下会谈。"
+    },
+    {
+      "chapter_no": 347,
+      "chapter_id": "FQ_7501902210347830334_CH_0347",
+      "chapter_title": "第347章 情况",
+      "status": "needs_revision",
+      "source_line_range": [
+        31897,
+        31993
+      ],
+      "source_conflict": false,
+      "future_information_leakage": "none_detected",
+      "reversal_or_out_of_order": "none_detected",
+      "primary_audit_boundary_note": "张俊材报告改龄及奥迪车初步线索，李修远暂不碰工程公司大线，改查煤林村公司注册关联；证据和行动未完成。"
+    },
+    {
+      "chapter_no": 348,
+      "chapter_id": "FQ_7501902210347830334_CH_0348",
+      "chapter_title": "第348章 冒险",
+      "status": "needs_revision",
+      "source_line_range": [
+        31994,
+        32096
+      ],
+      "source_conflict": false,
+      "future_information_leakage": "none_detected",
+      "reversal_or_out_of_order": "none_detected",
+      "primary_audit_boundary_note": "李修远决定让张俊材冒险查注册关联，收到住房钥匙并提前离开聚餐；王志涛醉酒问题刚被发现，未解决。"
+    },
+    {
+      "chapter_no": 349,
+      "chapter_id": "FQ_7501902210347830334_CH_0349",
+      "chapter_title": "第349章 该防备的要防备",
+      "status": "needs_revision",
+      "source_line_range": [
+        32097,
+        32203
+      ],
+      "source_conflict": false,
+      "future_information_leakage": "none_detected",
+      "reversal_or_out_of_order": "none_detected",
+      "primary_audit_boundary_note": "李修远让李博阳关注王志涛、暂不以传言影响谷凡蕾，并检查住房安全；考察与乡镇冲突仍未结案。"
+    },
+    {
+      "chapter_no": 350,
+      "chapter_id": "FQ_7501902210347830334_CH_0350",
+      "chapter_title": "第350章 推荐",
+      "status": "needs_revision",
+      "source_line_range": [
+        32204,
+        32312
+      ],
+      "source_conflict": false,
+      "future_information_leakage": "none_detected",
+      "reversal_or_out_of_order": "none_detected",
+      "primary_audit_boundary_note": "年向文正式推荐张俊材，云彦昌安排组织部谈话，李修远向张俊材报信；只是进入考察入口，名单和任命未公布。"
+    }
+  ]
+}
