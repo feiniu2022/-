@@ -1,0 +1,22 @@
+{
+  "schema_version": "chapter_verification_v1",
+  "book_id": "FQ_7646327973087300670",
+  "chapter_id": "FQ_7646327973087300670_CH_0107",
+  "chapter_no": 107,
+  "source_refs": [
+    "github:feiniu2022/fanqie-novel-fulltext@main/fulltext/read_urban_daily_都市日常/01_公安局长之扫黑风暴_7646327973087300670.txt#lines=8798-8870"
+  ],
+  "checks": {
+    "source_heading_present": true,
+    "heading_sequence_valid": true,
+    "source_span_valid": true,
+    "card_created": true,
+    "source_body_copied": false
+  },
+  "verified_by": "source-line-boundary-check",
+  "semantic_verification": "pending_gpt6.2_or_human_review",
+  "status": "needs_review",
+  "notes": [
+    "独立核验仅确认章节标题连续性、边界与文件引用；未将结构预解析当作语义完成"
+  ]
+}
