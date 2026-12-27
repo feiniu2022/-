@@ -1,0 +1,58 @@
+{
+  "schema_version": "semantic_chapter_card.v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_1073",
+  "chapter_no": 1073,
+  "chapter_title": "墨宝",
+  "source_refs": [
+    {
+      "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+      "source_blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+      "start_line": 92691,
+      "end_line": 92765,
+      "read_scope": "full_nonblank_lines"
+    }
+  ],
+  "chapter_goal": "在办公室检查中把朴素与实干转化为领导认可",
+  "protagonist_desire": "获得梁泽群的进一步好感并为梅林村留下可见成果",
+  "protagonist_choice": "借梁泽群书法话题请求为梅林村题写墨宝",
+  "obstacle": "请求必须有分寸，不能显得为个人谋利或过度拍马屁",
+  "opposing_force": "梁泽群的审视、吕景行的助攻以及现场众人的观察",
+  "actions": [
+    "解释把资金优先用于教师宿舍",
+    "展示地图和‘为人民服务’题字",
+    "顺势请求梁泽群为梅林村题字"
+  ],
+  "reactions": [
+    "梁泽群被说服并爽快答应",
+    "吕景行和其他干部附和赞美，林海洲更加不悦"
+  ],
+  "turning_point": "梁泽群离开办公室，通知前往市里开调研总结会",
+  "gain": "取得梁泽群亲笔题字并进一步巩固领导关系",
+  "cost": "题字带来保管责任和政治象征压力",
+  "relationship_changes": [
+    "梁泽群对李修远的欣赏升温，吕景行也更认可其机灵"
+  ],
+  "information_changes": [
+    "李修远善于在公开礼序中把握机会",
+    "梁泽群题字请求得到正面回应"
+  ],
+  "character_state_changes": [
+    "李修远的政治可见度、资源和责任随本章推进而变化"
+  ],
+  "foreshadowing_created": [
+    "在市里总结会和晚宴中承接领导关注"
+  ],
+  "foreshadowing_resolved": [],
+  "world_rules_used": [
+    "体制内礼序、宣传、任职年限与人情关系规则"
+  ],
+  "ending_change": "梁泽群离开办公室，通知前往市里开调研总结会",
+  "next_pressure": "在市里总结会和晚宴中承接领导关注",
+  "confidence": 0.9,
+  "status": "candidate_first_pass",
+  "independent_review": "pending",
+  "human_approved": false,
+  "training_eligible": false,
+  "notes": "完整非空正文首轮候选；不是独立二审，不进入正式训练库。"
+}
