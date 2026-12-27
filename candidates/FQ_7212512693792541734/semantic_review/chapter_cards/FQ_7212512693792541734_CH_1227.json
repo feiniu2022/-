@@ -1,0 +1,36 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_1227",
+  "chapter_no": 1227,
+  "chapter_key": "chapter_1227",
+  "title": "玉石俱焚",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 95307,
+    "end_line": 95383
+  },
+  "version": "book06.semantic.v2",
+  "visibility": "author_visible",
+  "confidence": "moderate_pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "秦峰将抓捕、审查和新增证据联动，准备连夜收网。",
+  "protagonist_goal": "在对手反应前行动",
+  "protagonist_choice": "联动抓捕审查和证据",
+  "obstacle": "对手可能毁证串供",
+  "causal_chain": [
+    "对手可能毁证串供",
+    "联动抓捕审查和证据",
+    "调查进入执行阶段"
+  ],
+  "ending_change": "调查进入执行阶段",
+  "cost_or_constraint": "夜间行动需证据和保密",
+  "next_pressure": "会否遭遇反制",
+  "generalizable_rule_candidate": "收网同时推进证据保密",
+  "not_for_training": true
+}

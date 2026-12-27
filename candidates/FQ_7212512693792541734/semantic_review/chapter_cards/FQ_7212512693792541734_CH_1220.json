@@ -1,0 +1,36 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_1220",
+  "chapter_no": 1220,
+  "chapter_key": "chapter_1220",
+  "title": "一定要与我为敌？",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 94926,
+    "end_line": 94972
+  },
+  "version": "book06.semantic.v2",
+  "visibility": "author_visible",
+  "confidence": "moderate_pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "秦峰解释珍惜山南却不能放任罗学民投机纵容，把感情认同和责任追究拆开。",
+  "protagonist_goal": "说明调查针对决策后果",
+  "protagonist_choice": "指出政治投机与纵容",
+  "obstacle": "罗学民把调查说成不希望山南好",
+  "causal_chain": [
+    "罗学民把调查说成不希望山南好",
+    "指出政治投机与纵容",
+    "直接指向旧项目责任"
+  ],
+  "ending_change": "直接指向旧项目责任",
+  "cost_or_constraint": "公开指责断绝旧信任",
+  "next_pressure": "对方解释或报复",
+  "generalizable_rule_candidate": "把情感争论转成责任对照",
+  "not_for_training": true
+}

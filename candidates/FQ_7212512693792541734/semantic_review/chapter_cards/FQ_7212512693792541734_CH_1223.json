@@ -1,0 +1,36 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_1223",
+  "chapter_no": 1223,
+  "chapter_key": "chapter_1223",
+  "title": "立即展开行动",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 95087,
+    "end_line": 95131
+  },
+  "version": "book06.semantic.v2",
+  "visibility": "author_visible",
+  "confidence": "moderate_pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "召集高翔宇与彭伟建立纪委、公安联合专案组。",
+  "protagonist_goal": "快速组建执行团队",
+  "protagonist_choice": "点名可信负责人",
+  "obstacle": "泄密会让对手逃脱",
+  "causal_chain": [
+    "泄密会让对手逃脱",
+    "点名可信负责人",
+    "行动从讨论进入执行"
+  ],
+  "ending_change": "行动从讨论进入执行",
+  "cost_or_constraint": "人员选择带来保密责任",
+  "next_pressure": "首轮行动证据够不够",
+  "generalizable_rule_candidate": "高风险行动先组可信团队",
+  "not_for_training": true
+}

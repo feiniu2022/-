@@ -1,0 +1,36 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_1201",
+  "chapter_no": 1201,
+  "chapter_key": "chapter_1201",
+  "title": "城建局局长",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 93799,
+    "end_line": 93865
+  },
+  "version": "book06.semantic.v2",
+  "visibility": "author_visible",
+  "confidence": "moderate_pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "处理洪海峰提出的职务请求，秦峰把婚事安排与违规请托分开，亲缘压力却已形成。",
+  "protagonist_goal": "评估亲属请托",
+  "protagonist_choice": "不替洪海峰推动局长任用",
+  "obstacle": "婚事和职务交换被绑在一起",
+  "causal_chain": [
+    "婚事和职务交换被绑在一起",
+    "不替洪海峰推动局长任用",
+    "表面维持婚事，内心承受亲属压力"
+  ],
+  "ending_change": "表面维持婚事，内心承受亲属压力",
+  "cost_or_constraint": "亲情变成政治债务",
+  "next_pressure": "洪海峰会否继续施压",
+  "generalizable_rule_candidate": "拆开感情与权力成本",
+  "not_for_training": true
+}

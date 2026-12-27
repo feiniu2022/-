@@ -1,0 +1,36 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_1217",
+  "chapter_no": 1217,
+  "chapter_key": "chapter_1217",
+  "title": "专案组组长",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 94757,
+    "end_line": 94803
+  },
+  "version": "book06.semantic.v2",
+  "visibility": "author_visible",
+  "confidence": "moderate_pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "向周启明提出市里抽调、独立办案的专案组要求。",
+  "protagonist_goal": "获得独立资源",
+  "protagonist_choice": "要求独立人员和指挥",
+  "obstacle": "地方既是对象又掌握协作",
+  "causal_chain": [
+    "地方既是对象又掌握协作",
+    "要求独立人员和指挥",
+    "案件进入专案组阶段"
+  ],
+  "ending_change": "案件进入专案组阶段",
+  "cost_or_constraint": "所有判断由秦峰承担",
+  "next_pressure": "如何建立可信执行链",
+  "generalizable_rule_candidate": "先隔离调查权限",
+  "not_for_training": true
+}

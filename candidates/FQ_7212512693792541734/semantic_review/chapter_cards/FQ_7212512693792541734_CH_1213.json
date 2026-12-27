@@ -1,0 +1,36 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_1213",
+  "chapter_no": 1213,
+  "chapter_key": "chapter_1213",
+  "title": "我帮不了",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 94499,
+    "end_line": 94571
+  },
+  "version": "book06.semantic.v2",
+  "visibility": "author_visible",
+  "confidence": "moderate_pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "洪海峰到房间试探，秦峰识别其目的，不当场戳穿，按日程回市委。",
+  "protagonist_goal": "判断亲属是否求保护",
+  "protagonist_choice": "留住谈话主动权",
+  "obstacle": "求助与调查升级缠绕",
+  "causal_chain": [
+    "求助与调查升级缠绕",
+    "留住谈话主动权",
+    "私人会面留作后手"
+  ],
+  "ending_change": "私人会面留作后手",
+  "cost_or_constraint": "亲属关系让拒绝更难",
+  "next_pressure": "洪海峰要隐藏什么",
+  "generalizable_rule_candidate": "留出行动空间",
+  "not_for_training": true
+}

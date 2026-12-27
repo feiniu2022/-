@@ -1,0 +1,36 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_1203",
+  "chapter_no": 1203,
+  "chapter_key": "chapter_1203",
+  "title": "两段视频",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 93927,
+    "end_line": 93979
+  },
+  "version": "book06.semantic.v2",
+  "visibility": "author_visible",
+  "confidence": "moderate_pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "从肖汉文处接收两段现场视频，先核对来源和用途，获得被隐匿事件的独立证据入口。",
+  "protagonist_goal": "取得现场证据",
+  "protagonist_choice": "核对视频并纳入调查判断",
+  "obstacle": "官方记录被清理",
+  "causal_chain": [
+    "官方记录被清理",
+    "核对视频并纳入调查判断",
+    "肖汉文提供挖机、殴打和偏袒线索"
+  ],
+  "ending_change": "肖汉文提供挖机、殴打和偏袒线索",
+  "cost_or_constraint": "保护来源限制公开",
+  "next_pressure": "如何转成可核验材料",
+  "generalizable_rule_candidate": "高压调查先找独立证据",
+  "not_for_training": true
+}

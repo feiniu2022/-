@@ -1,0 +1,36 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_1219",
+  "chapter_no": 1219,
+  "chapter_key": "chapter_1219",
+  "title": "你为什么要这么做？",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 94863,
+    "end_line": 94925
+  },
+  "version": "book06.semantic.v2",
+  "visibility": "author_visible",
+  "confidence": "moderate_pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "罗学民来电质问是否报复，秦峰回调查组开会，以公共职责而非旧怨回应。",
+  "protagonist_goal": "拒绝复仇叙事",
+  "protagonist_choice": "用公共职责回应旧领导",
+  "obstacle": "旧关系削弱调查正当性",
+  "causal_chain": [
+    "旧关系削弱调查正当性",
+    "用公共职责回应旧领导",
+    "保持克制继续推进组织"
+  ],
+  "ending_change": "保持克制继续推进组织",
+  "cost_or_constraint": "私人纠葛影响外界判断",
+  "next_pressure": "会否被拉回旧怨",
+  "generalizable_rule_candidate": "用公共理由抵御挑衅",
+  "not_for_training": true
+}

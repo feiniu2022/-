@@ -1,0 +1,36 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_1212",
+  "chapter_no": 1212,
+  "chapter_key": "chapter_1212",
+  "title": "你有些可怕",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 94440,
+    "end_line": 94498
+  },
+  "version": "book06.semantic.v2",
+  "visibility": "author_visible",
+  "confidence": "moderate_pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "秦峰看出王涛把交证变成升迁筹码，认为其算计危险；仍准备利用线索但不被交易牵着走。",
+  "protagonist_goal": "评估反水者的真实动机",
+  "protagonist_choice": "把证据与升迁要求分开",
+  "obstacle": "王涛将举报包装成政治功劳",
+  "causal_chain": [
+    "王涛将举报包装成政治功劳",
+    "把证据与升迁要求分开",
+    "秦峰识别其算计并保留审查距离"
+  ],
+  "ending_change": "秦峰识别其算计并保留审查距离",
+  "cost_or_constraint": "证据被个人野心绑架",
+  "next_pressure": "如何用证据而不奖励交易",
+  "generalizable_rule_candidate": "证据价值与动机要分开",
+  "not_for_training": true
+}

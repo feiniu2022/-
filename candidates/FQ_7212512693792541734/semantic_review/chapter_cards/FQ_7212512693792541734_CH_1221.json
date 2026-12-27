@@ -1,0 +1,36 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_1221",
+  "chapter_no": 1221,
+  "chapter_key": "chapter_1221",
+  "title": "双赢",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 94973,
+    "end_line": 95025
+  },
+  "version": "book06.semantic.v2",
+  "visibility": "author_visible",
+  "confidence": "moderate_pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "罗学民承认项目是投名状并递举报材料，秦峰先看材料不表态。",
+  "protagonist_goal": "判断材料真实目的",
+  "protagonist_choice": "接收并核看举报",
+  "obstacle": "材料可能是交易或陷阱",
+  "causal_chain": [
+    "材料可能是交易或陷阱",
+    "接收并核看举报",
+    "旧关系转成证据交换"
+  ],
+  "ending_change": "旧关系转成证据交换",
+  "cost_or_constraint": "掌握线索也承担新风险",
+  "next_pressure": "隐藏对象是否改变处境",
+  "generalizable_rule_candidate": "对手证据兼是线索陷阱",
+  "not_for_training": true
+}

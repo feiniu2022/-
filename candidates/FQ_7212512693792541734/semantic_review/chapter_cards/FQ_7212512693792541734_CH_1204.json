@@ -1,0 +1,36 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_1204",
+  "chapter_no": 1204,
+  "chapter_key": "chapter_1204",
+  "title": "请你救救我",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 93980,
+    "end_line": 94042
+  },
+  "version": "book06.semantic.v2",
+  "visibility": "author_visible",
+  "confidence": "moderate_pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "肖汉文解释提前留存材料，刘小兵来求助；秦峰不承诺保护，先追问是谁安排试探。",
+  "protagonist_goal": "确认证人与求情链",
+  "protagonist_choice": "要求刘小兵说出指使者",
+  "obstacle": "求助包装政治试探",
+  "causal_chain": [
+    "求助包装政治试探",
+    "要求刘小兵说出指使者",
+    "谈话从情绪转向指令来源"
+  ],
+  "ending_change": "谈话从情绪转向指令来源",
+  "cost_or_constraint": "拒绝承诺使对方暴露风险",
+  "next_pressure": "刘小兵会否供出幕后",
+  "generalizable_rule_candidate": "求助场景追问来路",
+  "not_for_training": true
+}

@@ -1,0 +1,36 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_1230",
+  "chapter_no": 1230,
+  "chapter_key": "chapter_1230",
+  "title": "愚蠢至极",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 95510,
+    "end_line": 95564
+  },
+  "version": "book06.semantic.v2",
+  "visibility": "author_visible",
+  "confidence": "moderate_pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "刘博宇受伤后秦峰把救治置首位，判断事故可能针对专案组并调用更强医疗力量。",
+  "protagonist_goal": "救活关键证人",
+  "protagonist_choice": "汇报并调用医疗支援",
+  "obstacle": "黄越借事故逼秦峰担责",
+  "causal_chain": [
+    "黄越借事故逼秦峰担责",
+    "汇报并调用医疗支援",
+    "保住调查继续可能"
+  ],
+  "ending_change": "保住调查继续可能",
+  "cost_or_constraint": "生死改变政治后果",
+  "next_pressure": "证人能否留下证言",
+  "generalizable_rule_candidate": "先生命连续性再归责",
+  "not_for_training": true
+}

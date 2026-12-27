@@ -1,0 +1,36 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_1216",
+  "chapter_no": 1216,
+  "chapter_key": "chapter_1216",
+  "title": "查个水落石出",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 94696,
+    "end_line": 94756
+  },
+  "version": "book06.semantic.v2",
+  "visibility": "author_visible",
+  "confidence": "moderate_pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "面对适可而止主张，秦峰坚持不动则已、动就彻底解决。",
+  "protagonist_goal": "推动系统调查",
+  "protagonist_choice": "提出一次性查清根治",
+  "obstacle": "半查半放留下复发空间",
+  "causal_chain": [
+    "半查半放留下复发空间",
+    "提出一次性查清根治",
+    "个人调查升级为制度要求"
+  ],
+  "ending_change": "个人调查升级为制度要求",
+  "cost_or_constraint": "彻查扩大政治风险",
+  "next_pressure": "市委是否授权",
+  "generalizable_rule_candidate": "说清不可退原则",
+  "not_for_training": true
+}

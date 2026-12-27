@@ -1,0 +1,36 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_1225",
+  "chapter_no": 1225,
+  "chapter_key": "chapter_1225",
+  "title": "你肯定能救我",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 95199,
+    "end_line": 95261
+  },
+  "version": "book06.semantic.v2",
+  "visibility": "author_visible",
+  "confidence": "moderate_pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "洪海峰饮酒要求秦峰放过自己，秦峰明确没有替他免罪的权力。",
+  "protagonist_goal": "让亲属接受不能豁免",
+  "protagonist_choice": "说明权限与调查关系",
+  "obstacle": "误以为组长能交换豁免",
+  "causal_chain": [
+    "误以为组长能交换豁免",
+    "说明权限与调查关系",
+    "拒绝成为保护伞"
+  ],
+  "ending_change": "拒绝成为保护伞",
+  "cost_or_constraint": "关系破裂但守住程序",
+  "next_pressure": "洪海峰会否交代",
+  "generalizable_rule_candidate": "亲属求救不能替代程序",
+  "not_for_training": true
+}
