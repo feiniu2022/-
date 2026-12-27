@@ -1,0 +1,1347 @@
+{
+  "batch_id": "semantic-review-091-120",
+  "book_id": "FQ_7670623561408597016",
+  "source_sha": "16b9dc5f2cf5116606fe3f0d7b15c1815282f27d",
+  "source_ref": "main",
+  "scope": {
+    "chapter_start": 91,
+    "chapter_end": 120,
+    "chapter_count": 30
+  },
+  "standard": {
+    "checks": [
+      "前后因果链",
+      "主角主动选择",
+      "阻力与代价",
+      "章末状态变化",
+      "信息隔离",
+      "追读钩子",
+      "与既有章节卡一致",
+      "刑事/招商/土地/任用程序边界"
+    ],
+    "output_policy": "只存抽象结构，不复制正文、独特对白或长段落",
+    "semantic_model_reviewed": false,
+    "note": "这是结构化语义审计，不冒称外部模型或人工编辑终审。"
+  },
+  "chapters": [
+    {
+      "book_id": "FQ_7670623561408597016",
+      "chapter_no": 91,
+      "chapter_key": "ch_0091",
+      "title": "命案",
+      "card_ref": {
+        "file": "candidates/FQ_7670623561408597016/chapter_cards.jsonl",
+        "line": 91,
+        "card_sha": "c03851b9e2d96328556501629687a7090d8ef9bd"
+      },
+      "semantic_review": {
+        "chapter_function": "命案与安全压力",
+        "prior_state": "主角刚进入相对平稳阶段，地方发生突发命案",
+        "trigger": "夜间警笛和现场消息打破日常",
+        "protagonist_choice": "立即进入现场信息链，关注幸存者与证据保全",
+        "resistance": "命案、重伤幸存者和春节前安全压力叠加",
+        "immediate_result": "主角从发展与任用议题转回公共安全与刑事调查",
+        "next_pressure": "现场勘查和幸存者口供",
+        "agency": "主动",
+        "information_control": {
+          "reader_can_confirm": [
+            "主角当前目标与本章主要阻力",
+            "本章行动造成的直接变化"
+          ],
+          "protagonist_advantage": "主角拥有岗位身份、基层成果或组织关系中的至少一项主动资源",
+          "intentionally_unresolved": "基层治理的繁荣能否承受突发暴力事件"
+        },
+        "reader_pull": {
+          "hook": "基层治理的繁荣能否承受突发暴力事件",
+          "score": 4,
+          "reason": "章末保留可验证的治安、合作、规划、任用或职业压力，推动后续行动"
+        },
+        "quality_flags": [
+          "本批复核未保存正文原句，仅保留抽象因果结构",
+          "本章状态与前序章节存在可追踪连接",
+          "需核对案情时间线、证据链和主角权限"
+        ],
+        "confidence": "高",
+        "followup": "需核对案情时间线、证据链和主角权限",
+        "review_status": "reviewed_with_followup"
+      }
+    },
+    {
+      "book_id": "FQ_7670623561408597016",
+      "chapter_no": 92,
+      "chapter_key": "ch_0092",
+      "title": "狗吠",
+      "card_ref": {
+        "file": "candidates/FQ_7670623561408597016/chapter_cards.jsonl",
+        "line": 92,
+        "card_sha": "c03851b9e2d96328556501629687a7090d8ef9bd"
+      },
+      "semantic_review": {
+        "chapter_function": "现场线索",
+        "prior_state": "命案现场需要快速判断是否为偶发或有预谋",
+        "trigger": "报案人因异常狗叫发现现场，警方还原发现经过",
+        "protagonist_choice": "主角通过现场信息协助判断线索价值，不替代刑侦程序",
+        "resistance": "血迹、报案人和幸存者信息不完整",
+        "immediate_result": "案件关键入口从社区日常细节中出现",
+        "next_pressure": "现场勘查与证人保护",
+        "agency": "主动",
+        "information_control": {
+          "reader_can_confirm": [
+            "主角当前目标与本章主要阻力",
+            "本章行动造成的直接变化"
+          ],
+          "protagonist_advantage": "主角拥有岗位身份、基层成果或组织关系中的至少一项主动资源",
+          "intentionally_unresolved": "微小线索能否避免案件被误判"
+        },
+        "reader_pull": {
+          "hook": "微小线索能否避免案件被误判",
+          "score": 4,
+          "reason": "章末保留可验证的治安、合作、规划、任用或职业压力，推动后续行动"
+        },
+        "quality_flags": [
+          "本批复核未保存正文原句，仅保留抽象因果结构",
+          "本章状态与前序章节存在可追踪连接",
+          "未发现需要单独阻断的结构性问题"
+        ],
+        "confidence": "高",
+        "followup": null,
+        "review_status": "reviewed"
+      }
+    },
+    {
+      "book_id": "FQ_7670623561408597016",
+      "chapter_no": 93,
+      "chapter_key": "ch_0093",
+      "title": "年前",
+      "card_ref": {
+        "file": "candidates/FQ_7670623561408597016/chapter_cards.jsonl",
+        "line": 93,
+        "card_sha": "c03851b9e2d96328556501629687a7090d8ef9bd"
+      },
+      "semantic_review": {
+        "chapter_function": "年前案件收束",
+        "prior_state": "命案调查推进，地方干部等待结论",
+        "trigger": "现场证据和幸存者情况指向常见私人动机可能",
+        "protagonist_choice": "主角接受案件未必牵涉庞大阴谋，但要求程序收束",
+        "resistance": "重伤儿童无法立即完整陈述，证据与公众恐慌并存",
+        "immediate_result": "案件暂时朝可解释方向收束，地方仍保持警戒",
+        "next_pressure": "节前秩序与干部责任",
+        "agency": "主动",
+        "information_control": {
+          "reader_can_confirm": [
+            "主角当前目标与本章主要阻力",
+            "本章行动造成的直接变化"
+          ],
+          "protagonist_advantage": "主角拥有岗位身份、基层成果或组织关系中的至少一项主动资源",
+          "intentionally_unresolved": "简单动机是否会掩盖制度或治安漏洞"
+        },
+        "reader_pull": {
+          "hook": "简单动机是否会掩盖制度或治安漏洞",
+          "score": 3,
+          "reason": "章末保留可验证的治安、合作、规划、任用或职业压力，推动后续行动"
+        },
+        "quality_flags": [
+          "本批复核未保存正文原句，仅保留抽象因果结构",
+          "本章状态与前序章节存在可追踪连接",
+          "需复核幸存者口供和案情结论是否闭环"
+        ],
+        "confidence": "中",
+        "followup": "需复核幸存者口供和案情结论是否闭环",
+        "review_status": "reviewed_with_followup"
+      }
+    },
+    {
+      "book_id": "FQ_7670623561408597016",
+      "chapter_no": 94,
+      "chapter_key": "ch_0094",
+      "title": "送二斤鸡蛋",
+      "card_ref": {
+        "file": "candidates/FQ_7670623561408597016/chapter_cards.jsonl",
+        "line": 94,
+        "card_sha": "c03851b9e2d96328556501629687a7090d8ef9bd"
+      },
+      "semantic_review": {
+        "chapter_function": "人情往来边界",
+        "prior_state": "命案带来的安全警戒尚未完全解除",
+        "trigger": "镇干部带礼物上门，试探与主角建立关系",
+        "protagonist_choice": "主角识别礼物与请托的边界，不轻易接受利益",
+        "resistance": "熟人社会中礼物可能是感谢也可能是提前交易",
+        "immediate_result": "主角的廉洁边界再次被日常人情测试",
+        "next_pressure": "更多拜访与新年安排",
+        "agency": "主动",
+        "information_control": {
+          "reader_can_confirm": [
+            "主角当前目标与本章主要阻力",
+            "本章行动造成的直接变化"
+          ],
+          "protagonist_advantage": "主角拥有岗位身份、基层成果或组织关系中的至少一项主动资源",
+          "intentionally_unresolved": "如何在不伤害基层关系的情况下拒绝不当利益"
+        },
+        "reader_pull": {
+          "hook": "如何在不伤害基层关系的情况下拒绝不当利益",
+          "score": 3,
+          "reason": "章末保留可验证的治安、合作、规划、任用或职业压力，推动后续行动"
+        },
+        "quality_flags": [
+          "本批复核未保存正文原句，仅保留抽象因果结构",
+          "本章状态与前序章节存在可追踪连接",
+          "需复核礼物是否构成纪律风险"
+        ],
+        "confidence": "中",
+        "followup": "需复核礼物是否构成纪律风险",
+        "review_status": "reviewed_with_followup"
+      }
+    },
+    {
+      "book_id": "FQ_7670623561408597016",
+      "chapter_no": 95,
+      "chapter_key": "ch_0095",
+      "title": "不能既要又要",
+      "card_ref": {
+        "file": "candidates/FQ_7670623561408597016/chapter_cards.jsonl",
+        "line": 95,
+        "card_sha": "c03851b9e2d96328556501629687a7090d8ef9bd"
+      },
+      "semantic_review": {
+        "chapter_function": "不能既要又要",
+        "prior_state": "节前人情往来和干部调动压力交织",
+        "trigger": "来访者携礼并提出隐含期待",
+        "protagonist_choice": "主角要求把工作诉求和私人礼物分开处理",
+        "resistance": "对方既要干部帮助又想维持无责姿态",
+        "immediate_result": "主角保持边界，关系线留下未决期待",
+        "next_pressure": "新年与县域合作项目",
+        "agency": "主动",
+        "information_control": {
+          "reader_can_confirm": [
+            "主角当前目标与本章主要阻力",
+            "本章行动造成的直接变化"
+          ],
+          "protagonist_advantage": "主角拥有岗位身份、基层成果或组织关系中的至少一项主动资源",
+          "intentionally_unresolved": "基层政治中的“人情”会否变成交换条件"
+        },
+        "reader_pull": {
+          "hook": "基层政治中的“人情”会否变成交换条件",
+          "score": 3,
+          "reason": "章末保留可验证的治安、合作、规划、任用或职业压力，推动后续行动"
+        },
+        "quality_flags": [
+          "本批复核未保存正文原句，仅保留抽象因果结构",
+          "本章状态与前序章节存在可追踪连接",
+          "需复核人物诉求与礼物性质"
+        ],
+        "confidence": "中",
+        "followup": "需复核人物诉求与礼物性质",
+        "review_status": "reviewed_with_followup"
+      }
+    },
+    {
+      "book_id": "FQ_7670623561408597016",
+      "chapter_no": 96,
+      "chapter_key": "ch_0096",
+      "title": "新年",
+      "card_ref": {
+        "file": "candidates/FQ_7670623561408597016/chapter_cards.jsonl",
+        "line": 96,
+        "card_sha": "c03851b9e2d96328556501629687a7090d8ef9bd"
+      },
+      "semantic_review": {
+        "chapter_function": "新年与离任预告",
+        "prior_state": "地方项目和命案暂告段落，主角即将离开挂职岗位",
+        "trigger": "县委书记新年电话表达不舍与损失判断",
+        "protagonist_choice": "主角承认离开影响，同时确认已把能做的都做完",
+        "resistance": "个人离任与地方对核心干部依赖之间存在矛盾",
+        "immediate_result": "离任倒计时明确，地方开始面对接班问题",
+        "next_pressure": "引入大型企业合作",
+        "agency": "主动",
+        "information_control": {
+          "reader_can_confirm": [
+            "主角当前目标与本章主要阻力",
+            "本章行动造成的直接变化"
+          ],
+          "protagonist_advantage": "主角拥有岗位身份、基层成果或组织关系中的至少一项主动资源",
+          "intentionally_unresolved": "主角离开后地方成果能否由组织承接"
+        },
+        "reader_pull": {
+          "hook": "主角离开后地方成果能否由组织承接",
+          "score": 4,
+          "reason": "章末保留可验证的治安、合作、规划、任用或职业压力，推动后续行动"
+        },
+        "quality_flags": [
+          "本批复核未保存正文原句，仅保留抽象因果结构",
+          "本章状态与前序章节存在可追踪连接",
+          "未发现需要单独阻断的结构性问题"
+        ],
+        "confidence": "高",
+        "followup": null,
+        "review_status": "reviewed"
+      }
+    },
+    {
+      "book_id": "FQ_7670623561408597016",
+      "chapter_no": 97,
+      "chapter_key": "ch_0097",
+      "title": "拉人入伙",
+      "card_ref": {
+        "file": "candidates/FQ_7670623561408597016/chapter_cards.jsonl",
+        "line": 97,
+        "card_sha": "c03851b9e2d96328556501629687a7090d8ef9bd"
+      },
+      "semantic_review": {
+        "chapter_function": "招引大型企业",
+        "prior_state": "县域已形成资源产业方向但资金、渠道和规模不足",
+        "trigger": "主角提出引入中粮等大型企业成为合作方",
+        "protagonist_choice": "把地方资源和大型企业能力结合，避免地方单独硬扛",
+        "resistance": "大型央企合作门槛、谈判筹码和地方级别不足",
+        "immediate_result": "合作对象被锁定，招商从口号转为具体谈判",
+        "next_pressure": "方案包装与上门洽谈",
+        "agency": "主动",
+        "information_control": {
+          "reader_can_confirm": [
+            "主角当前目标与本章主要阻力",
+            "本章行动造成的直接变化"
+          ],
+          "protagonist_advantage": "主角拥有岗位身份、基层成果或组织关系中的至少一项主动资源",
+          "intentionally_unresolved": "地方如何在强势合作方前保住公共利益"
+        },
+        "reader_pull": {
+          "hook": "地方如何在强势合作方前保住公共利益",
+          "score": 4,
+          "reason": "章末保留可验证的治安、合作、规划、任用或职业压力，推动后续行动"
+        },
+        "quality_flags": [
+          "本批复核未保存正文原句，仅保留抽象因果结构",
+          "本章状态与前序章节存在可追踪连接",
+          "未发现需要单独阻断的结构性问题"
+        ],
+        "confidence": "高",
+        "followup": null,
+        "review_status": "reviewed"
+      }
+    },
+    {
+      "book_id": "FQ_7670623561408597016",
+      "chapter_no": 98,
+      "chapter_key": "ch_0098",
+      "title": "釜底抽薪",
+      "card_ref": {
+        "file": "candidates/FQ_7670623561408597016/chapter_cards.jsonl",
+        "line": 98,
+        "card_sha": "c03851b9e2d96328556501629687a7090d8ef9bd"
+      },
+      "semantic_review": {
+        "chapter_function": "以合作改变谈判格局",
+        "prior_state": "地方级别不足，单独拿资源容易被更大力量收走",
+        "trigger": "决定以合作方案吸引中粮而非继续内耗",
+        "protagonist_choice": "用现有资源和产业条件构造长期合作条件",
+        "resistance": "合作方选择多、地方谈判权有限",
+        "immediate_result": "谈判正式启动，项目争夺从地方内部转为外部合作",
+        "next_pressure": "中粮负责人审阅方案",
+        "agency": "主动",
+        "information_control": {
+          "reader_can_confirm": [
+            "主角当前目标与本章主要阻力",
+            "本章行动造成的直接变化"
+          ],
+          "protagonist_advantage": "主角拥有岗位身份、基层成果或组织关系中的至少一项主动资源",
+          "intentionally_unresolved": "合作是否能成为地方抵御资源争夺的“底牌”"
+        },
+        "reader_pull": {
+          "hook": "合作是否能成为地方抵御资源争夺的“底牌”",
+          "score": 4,
+          "reason": "章末保留可验证的治安、合作、规划、任用或职业压力，推动后续行动"
+        },
+        "quality_flags": [
+          "本批复核未保存正文原句，仅保留抽象因果结构",
+          "本章状态与前序章节存在可追踪连接",
+          "未发现需要单独阻断的结构性问题"
+        ],
+        "confidence": "高",
+        "followup": null,
+        "review_status": "reviewed"
+      }
+    },
+    {
+      "book_id": "FQ_7670623561408597016",
+      "chapter_no": 99,
+      "chapter_key": "ch_0099",
+      "title": "想吃的人很多",
+      "card_ref": {
+        "file": "candidates/FQ_7670623561408597016/chapter_cards.jsonl",
+        "line": 99,
+        "card_sha": "c03851b9e2d96328556501629687a7090d8ef9bd"
+      },
+      "semantic_review": {
+        "chapter_function": "合作机会与竞争",
+        "prior_state": "地方带着方案进入大型企业合作流程",
+        "trigger": "对方习惯接收各地合作请求，地方方案面临筛选",
+        "protagonist_choice": "用具体资源、收益和治理条件争取合作",
+        "resistance": "竞争者多、企业不缺项目、地方方案容易被忽略",
+        "immediate_result": "对方开始认真听取细节，合作从被动等待转为谈判",
+        "next_pressure": "合同条件与政治协调",
+        "agency": "主动",
+        "information_control": {
+          "reader_can_confirm": [
+            "主角当前目标与本章主要阻力",
+            "本章行动造成的直接变化"
+          ],
+          "protagonist_advantage": "主角拥有岗位身份、基层成果或组织关系中的至少一项主动资源",
+          "intentionally_unresolved": "地方承诺能否经得起企业尽调和长期执行"
+        },
+        "reader_pull": {
+          "hook": "地方承诺能否经得起企业尽调和长期执行",
+          "score": 3,
+          "reason": "章末保留可验证的治安、合作、规划、任用或职业压力，推动后续行动"
+        },
+        "quality_flags": [
+          "本批复核未保存正文原句，仅保留抽象因果结构",
+          "本章状态与前序章节存在可追踪连接",
+          "需复核合作条件、资源权属和谈判授权"
+        ],
+        "confidence": "中",
+        "followup": "需复核合作条件、资源权属和谈判授权",
+        "review_status": "reviewed_with_followup"
+      }
+    },
+    {
+      "book_id": "FQ_7670623561408597016",
+      "chapter_no": 100,
+      "chapter_key": "ch_0100",
+      "title": "黑脸红脸",
+      "card_ref": {
+        "file": "candidates/FQ_7670623561408597016/chapter_cards.jsonl",
+        "line": 100,
+        "card_sha": "c03851b9e2d96328556501629687a7090d8ef9bd"
+      },
+      "semantic_review": {
+        "chapter_function": "黑脸红脸与回京",
+        "prior_state": "合作方案已准备，地方需要兼顾企业与上级领导关系",
+        "trigger": "谈判中采用分工和立场策略，随后主角回到原单位走访",
+        "protagonist_choice": "主角完成合作推动后重新连接部委资源网络",
+        "resistance": "地方谈判、上级期待和原单位人事变动相互牵动",
+        "immediate_result": "合作谈判取得进展，主角确认部委支持网络已经变化",
+        "next_pressure": "签约细则与政治后果",
+        "agency": "主动",
+        "information_control": {
+          "reader_can_confirm": [
+            "主角当前目标与本章主要阻力",
+            "本章行动造成的直接变化"
+          ],
+          "protagonist_advantage": "主角拥有岗位身份、基层成果或组织关系中的至少一项主动资源",
+          "intentionally_unresolved": "谈判策略能否避免把地方和上级同时得罪"
+        },
+        "reader_pull": {
+          "hook": "谈判策略能否避免把地方和上级同时得罪",
+          "score": 3,
+          "reason": "章末保留可验证的治安、合作、规划、任用或职业压力，推动后续行动"
+        },
+        "quality_flags": [
+          "本批复核未保存正文原句，仅保留抽象因果结构",
+          "本章状态与前序章节存在可追踪连接",
+          "需复核签约授权与“黑红脸”是否为正式谈判流程"
+        ],
+        "confidence": "中",
+        "followup": "需复核签约授权与“黑红脸”是否为正式谈判流程",
+        "review_status": "reviewed_with_followup"
+      }
+    },
+    {
+      "book_id": "FQ_7670623561408597016",
+      "chapter_no": 101,
+      "chapter_key": "ch_0101",
+      "title": "复杂。",
+      "card_ref": {
+        "file": "candidates/FQ_7670623561408597016/chapter_cards.jsonl",
+        "line": 101,
+        "card_sha": "c03851b9e2d96328556501629687a7090d8ef9bd"
+      },
+      "semantic_review": {
+        "chapter_function": "复杂的组织网络",
+        "prior_state": "主角重返原单位，发现熟悉环境已人事更替",
+        "trigger": "旧同事和上级反馈让他意识到基层资源流动复杂",
+        "protagonist_choice": "接受组织网络不是单一功劳换结果，而是多方关系共同作用",
+        "resistance": "人事变化、地方成绩和上级安排互相影响",
+        "immediate_result": "主角重新认识部委与地方之间的复杂联系",
+        "next_pressure": "合同签署和领导协调",
+        "agency": "主动",
+        "information_control": {
+          "reader_can_confirm": [
+            "主角当前目标与本章主要阻力",
+            "本章行动造成的直接变化"
+          ],
+          "protagonist_advantage": "主角拥有岗位身份、基层成果或组织关系中的至少一项主动资源",
+          "intentionally_unresolved": "离开基层后，主角还能否影响原有支持网络"
+        },
+        "reader_pull": {
+          "hook": "离开基层后，主角还能否影响原有支持网络",
+          "score": 4,
+          "reason": "章末保留可验证的治安、合作、规划、任用或职业压力，推动后续行动"
+        },
+        "quality_flags": [
+          "本批复核未保存正文原句，仅保留抽象因果结构",
+          "本章状态与前序章节存在可追踪连接",
+          "未发现需要单独阻断的结构性问题"
+        ],
+        "confidence": "高",
+        "followup": null,
+        "review_status": "reviewed"
+      }
+    },
+    {
+      "book_id": "FQ_7670623561408597016",
+      "chapter_no": 102,
+      "chapter_key": "ch_0102",
+      "title": "笔夹",
+      "card_ref": {
+        "file": "candidates/FQ_7670623561408597016/chapter_cards.jsonl",
+        "line": 102,
+        "card_sha": "c03851b9e2d96328556501629687a7090d8ef9bd"
+      },
+      "semantic_review": {
+        "chapter_function": "合同前的政治协调",
+        "prior_state": "合作合同细则已接近确定",
+        "trigger": "地方领导协调签约行程，却发现上级领导安排发生变化",
+        "protagonist_choice": "先完成可执行合同，再处理可能的政治误会",
+        "resistance": "签约不只是商业协议，还牵涉市委、县委和企业关系",
+        "immediate_result": "合同准备完成，但地方领导担心得罪上级",
+        "next_pressure": "签约与关系修复",
+        "agency": "主动",
+        "information_control": {
+          "reader_can_confirm": [
+            "主角当前目标与本章主要阻力",
+            "本章行动造成的直接变化"
+          ],
+          "protagonist_advantage": "主角拥有岗位身份、基层成果或组织关系中的至少一项主动资源",
+          "intentionally_unresolved": "合同收益与政治关系是否能同时保全"
+        },
+        "reader_pull": {
+          "hook": "合同收益与政治关系是否能同时保全",
+          "score": 3,
+          "reason": "章末保留可验证的治安、合作、规划、任用或职业压力，推动后续行动"
+        },
+        "quality_flags": [
+          "本批复核未保存正文原句，仅保留抽象因果结构",
+          "本章状态与前序章节存在可追踪连接",
+          "需复核合同是否正式生效、上级协调是否越权"
+        ],
+        "confidence": "中",
+        "followup": "需复核合同是否正式生效、上级协调是否越权",
+        "review_status": "reviewed_with_followup"
+      }
+    },
+    {
+      "book_id": "FQ_7670623561408597016",
+      "chapter_no": 103,
+      "chapter_key": "ch_0103",
+      "title": "驱虎吞狼",
+      "card_ref": {
+        "file": "candidates/FQ_7670623561408597016/chapter_cards.jsonl",
+        "line": 103,
+        "card_sha": "c03851b9e2d96328556501629687a7090d8ef9bd"
+      },
+      "semantic_review": {
+        "chapter_function": "合作落地与交接",
+        "prior_state": "中粮意向合同已签，矿泉水资源合作基本锁定",
+        "trigger": "主角和地方班子准备后续产业执行",
+        "protagonist_choice": "把合作成果交给地方组织和韩方等执行者",
+        "resistance": "主角即将离任，项目需要脱离个人控制",
+        "immediate_result": "资源项目从争取进入落地和交接阶段",
+        "next_pressure": "搭档未来安排",
+        "agency": "主动",
+        "information_control": {
+          "reader_can_confirm": [
+            "主角当前目标与本章主要阻力",
+            "本章行动造成的直接变化"
+          ],
+          "protagonist_advantage": "主角拥有岗位身份、基层成果或组织关系中的至少一项主动资源",
+          "intentionally_unresolved": "谁负责长期监督合同执行和资源分配"
+        },
+        "reader_pull": {
+          "hook": "谁负责长期监督合同执行和资源分配",
+          "score": 4,
+          "reason": "章末保留可验证的治安、合作、规划、任用或职业压力，推动后续行动"
+        },
+        "quality_flags": [
+          "本批复核未保存正文原句，仅保留抽象因果结构",
+          "本章状态与前序章节存在可追踪连接",
+          "未发现需要单独阻断的结构性问题"
+        ],
+        "confidence": "高",
+        "followup": null,
+        "review_status": "reviewed"
+      }
+    },
+    {
+      "book_id": "FQ_7670623561408597016",
+      "chapter_no": 104,
+      "chapter_key": "ch_0104",
+      "title": "可能会迟到",
+      "card_ref": {
+        "file": "candidates/FQ_7670623561408597016/chapter_cards.jsonl",
+        "line": 104,
+        "card_sha": "c03851b9e2d96328556501629687a7090d8ef9bd"
+      },
+      "semantic_review": {
+        "chapter_function": "迟到的承诺",
+        "prior_state": "合作落地后，韩方和吴倩倩需要重新安排产业角色",
+        "trigger": "主角在烧烤摊讨论履约时间与个人承诺",
+        "protagonist_choice": "要求韩方把产业执行和家庭选择说清楚",
+        "resistance": "个人关系、创业进度和承诺兑现有时间差",
+        "immediate_result": "合作关系继续，但执行节奏和责任尚未完全锁定",
+        "next_pressure": "开发商与土地事项",
+        "agency": "主动",
+        "information_control": {
+          "reader_can_confirm": [
+            "主角当前目标与本章主要阻力",
+            "本章行动造成的直接变化"
+          ],
+          "protagonist_advantage": "主角拥有岗位身份、基层成果或组织关系中的至少一项主动资源",
+          "intentionally_unresolved": "个人承诺能否转成企业端的时间表"
+        },
+        "reader_pull": {
+          "hook": "个人承诺能否转成企业端的时间表",
+          "score": 3,
+          "reason": "章末保留可验证的治安、合作、规划、任用或职业压力，推动后续行动"
+        },
+        "quality_flags": [
+          "本批复核未保存正文原句，仅保留抽象因果结构",
+          "本章状态与前序章节存在可追踪连接",
+          "需复核人物关系与承诺内容"
+        ],
+        "confidence": "中",
+        "followup": "需复核人物关系与承诺内容",
+        "review_status": "reviewed_with_followup"
+      }
+    },
+    {
+      "book_id": "FQ_7670623561408597016",
+      "chapter_no": 105,
+      "chapter_key": "ch_0105",
+      "title": "开发商",
+      "card_ref": {
+        "file": "candidates/FQ_7670623561408597016/chapter_cards.jsonl",
+        "line": 105,
+        "card_sha": "c03851b9e2d96328556501629687a7090d8ef9bd"
+      },
+      "semantic_review": {
+        "chapter_function": "开发商与土地边界",
+        "prior_state": "地方产业合作吸引投资，开发商提出土地变更/建设诉求",
+        "trigger": "开发商将项目需求直接找县级干部",
+        "protagonist_choice": "主角要求企业先联系主管单位并遵守土地权限",
+        "resistance": "招商压力与土地所有权、主管部门职责冲突",
+        "immediate_result": "主角拒绝越权承诺，土地问题进入正式规划链",
+        "next_pressure": "粮库土地和员工利益",
+        "agency": "主动",
+        "information_control": {
+          "reader_can_confirm": [
+            "主角当前目标与本章主要阻力",
+            "本章行动造成的直接变化"
+          ],
+          "protagonist_advantage": "主角拥有岗位身份、基层成果或组织关系中的至少一项主动资源",
+          "intentionally_unresolved": "投资项目能否在不牺牲公共资产与职工权益下落地"
+        },
+        "reader_pull": {
+          "hook": "投资项目能否在不牺牲公共资产与职工权益下落地",
+          "score": 4,
+          "reason": "章末保留可验证的治安、合作、规划、任用或职业压力，推动后续行动"
+        },
+        "quality_flags": [
+          "本批复核未保存正文原句，仅保留抽象因果结构",
+          "本章状态与前序章节存在可追踪连接",
+          "需复核土地权属、审批链和干部权限"
+        ],
+        "confidence": "高",
+        "followup": "需复核土地权属、审批链和干部权限",
+        "review_status": "reviewed_with_followup"
+      }
+    },
+    {
+      "book_id": "FQ_7670623561408597016",
+      "chapter_no": 106,
+      "chapter_key": "ch_0106",
+      "title": "谁的问题",
+      "card_ref": {
+        "file": "candidates/FQ_7670623561408597016/chapter_cards.jsonl",
+        "line": 106,
+        "card_sha": "c03851b9e2d96328556501629687a7090d8ef9bd"
+      },
+      "semantic_review": {
+        "chapter_function": "谁承担土地问题",
+        "prior_state": "开发商与粮库土地使用存在冲突",
+        "trigger": "县级领导讨论土地所有权、使用权和企业需求",
+        "protagonist_choice": "主角坚持先厘清权属和受影响群体，再谈招商",
+        "resistance": "地方想要项目、粮库职工担心失业或搬迁",
+        "immediate_result": "土地争议被明确为政府规划责任而非单纯招商问题",
+        "next_pressure": "统一规划与职工安置",
+        "agency": "主动",
+        "information_control": {
+          "reader_can_confirm": [
+            "主角当前目标与本章主要阻力",
+            "本章行动造成的直接变化"
+          ],
+          "protagonist_advantage": "主角拥有岗位身份、基层成果或组织关系中的至少一项主动资源",
+          "intentionally_unresolved": "谁为土地变更和职工利益承担可追踪责任"
+        },
+        "reader_pull": {
+          "hook": "谁为土地变更和职工利益承担可追踪责任",
+          "score": 4,
+          "reason": "章末保留可验证的治安、合作、规划、任用或职业压力，推动后续行动"
+        },
+        "quality_flags": [
+          "本批复核未保存正文原句，仅保留抽象因果结构",
+          "本章状态与前序章节存在可追踪连接",
+          "需复核土地所有权和补偿程序"
+        ],
+        "confidence": "高",
+        "followup": "需复核土地所有权和补偿程序",
+        "review_status": "reviewed_with_followup"
+      }
+    },
+    {
+      "book_id": "FQ_7670623561408597016",
+      "chapter_no": 107,
+      "chapter_key": "ch_0107",
+      "title": "规划",
+      "card_ref": {
+        "file": "candidates/FQ_7670623561408597016/chapter_cards.jsonl",
+        "line": 107,
+        "card_sha": "c03851b9e2d96328556501629687a7090d8ef9bd"
+      },
+      "semantic_review": {
+        "chapter_function": "规划与生活成本",
+        "prior_state": "镇区整合规划涉及办公地点、通勤和旧房拆迁",
+        "trigger": "规划图进入县级讨论，现实生活成本被提出",
+        "protagonist_choice": "要求把公共服务、通勤和居民安置纳入规划",
+        "resistance": "发展规划与干部、居民的时间和居住成本冲突",
+        "immediate_result": "主角被要求参与完整规划，而不是只看产值",
+        "next_pressure": "卖地逻辑与财政收益",
+        "agency": "主动",
+        "information_control": {
+          "reader_can_confirm": [
+            "主角当前目标与本章主要阻力",
+            "本章行动造成的直接变化"
+          ],
+          "protagonist_advantage": "主角拥有岗位身份、基层成果或组织关系中的至少一项主动资源",
+          "intentionally_unresolved": "规划是否为居民服务，还是反过来让居民承担成本"
+        },
+        "reader_pull": {
+          "hook": "规划是否为居民服务，还是反过来让居民承担成本",
+          "score": 4,
+          "reason": "章末保留可验证的治安、合作、规划、任用或职业压力，推动后续行动"
+        },
+        "quality_flags": [
+          "本批复核未保存正文原句，仅保留抽象因果结构",
+          "本章状态与前序章节存在可追踪连接",
+          "未发现需要单独阻断的结构性问题"
+        ],
+        "confidence": "高",
+        "followup": null,
+        "review_status": "reviewed"
+      }
+    },
+    {
+      "book_id": "FQ_7670623561408597016",
+      "chapter_no": 108,
+      "chapter_key": "ch_0108",
+      "title": "卖地。",
+      "card_ref": {
+        "file": "candidates/FQ_7670623561408597016/chapter_cards.jsonl",
+        "line": 108,
+        "card_sha": "c03851b9e2d96328556501629687a7090d8ef9bd"
+      },
+      "semantic_review": {
+        "chapter_function": "短期财政与长期招商",
+        "prior_state": "乡镇需要资金，招商项目又不能立即形成税收",
+        "trigger": "镇干部提出通过卖地获取可支配收入",
+        "protagonist_choice": "主角评估卖地、税收和投资回报的时间差",
+        "resistance": "短期财政压力诱导土地财政，长期产业收益尚未兑现",
+        "immediate_result": "土地出售成为现实选项，发展理念冲突加剧",
+        "next_pressure": "扩大会议与利益分配",
+        "agency": "主动",
+        "information_control": {
+          "reader_can_confirm": [
+            "主角当前目标与本章主要阻力",
+            "本章行动造成的直接变化"
+          ],
+          "protagonist_advantage": "主角拥有岗位身份、基层成果或组织关系中的至少一项主动资源",
+          "intentionally_unresolved": "短期现金是否会牺牲未来产业和公共资产"
+        },
+        "reader_pull": {
+          "hook": "短期现金是否会牺牲未来产业和公共资产",
+          "score": 4,
+          "reason": "章末保留可验证的治安、合作、规划、任用或职业压力，推动后续行动"
+        },
+        "quality_flags": [
+          "本批复核未保存正文原句，仅保留抽象因果结构",
+          "本章状态与前序章节存在可追踪连接",
+          "需复核卖地收入口径、财政权限和土地用途"
+        ],
+        "confidence": "高",
+        "followup": "需复核卖地收入口径、财政权限和土地用途",
+        "review_status": "reviewed_with_followup"
+      }
+    },
+    {
+      "book_id": "FQ_7670623561408597016",
+      "chapter_no": 109,
+      "chapter_key": "ch_0109",
+      "title": "理念冲突",
+      "card_ref": {
+        "file": "candidates/FQ_7670623561408597016/chapter_cards.jsonl",
+        "line": 109,
+        "card_sha": "c03851b9e2d96328556501629687a7090d8ef9bd"
+      },
+      "semantic_review": {
+        "chapter_function": "发展理念冲突",
+        "prior_state": "卖地和新区规划即将改造大量既有建筑",
+        "trigger": "主角面对“快速变现”与长期规划的不同路线",
+        "protagonist_choice": "要求从民众、产业和城市长期承载能力审视规划",
+        "resistance": "地方干部各自关注职位、财政或项目收益",
+        "immediate_result": "规划从技术方案变为价值和利益冲突",
+        "next_pressure": "全体会议表态",
+        "agency": "主动",
+        "information_control": {
+          "reader_can_confirm": [
+            "主角当前目标与本章主要阻力",
+            "本章行动造成的直接变化"
+          ],
+          "protagonist_advantage": "主角拥有岗位身份、基层成果或组织关系中的至少一项主动资源",
+          "intentionally_unresolved": "谁愿意公开承担规划失败的责任"
+        },
+        "reader_pull": {
+          "hook": "谁愿意公开承担规划失败的责任",
+          "score": 4,
+          "reason": "章末保留可验证的治安、合作、规划、任用或职业压力，推动后续行动"
+        },
+        "quality_flags": [
+          "本批复核未保存正文原句，仅保留抽象因果结构",
+          "本章状态与前序章节存在可追踪连接",
+          "未发现需要单独阻断的结构性问题"
+        ],
+        "confidence": "高",
+        "followup": null,
+        "review_status": "reviewed"
+      }
+    },
+    {
+      "book_id": "FQ_7670623561408597016",
+      "chapter_no": 110,
+      "chapter_key": "ch_0110",
+      "title": "扩大会",
+      "card_ref": {
+        "file": "candidates/FQ_7670623561408597016/chapter_cards.jsonl",
+        "line": 110,
+        "card_sha": "c03851b9e2d96328556501629687a7090d8ef9bd"
+      },
+      "semantic_review": {
+        "chapter_function": "扩大会中的利益竞争",
+        "prior_state": "规划会议召集各方，方案和利益同时摆上桌面",
+        "trigger": "参会者争论补偿、项目和位置，却少谈民众视角",
+        "protagonist_choice": "主角推动会议回到公共目标和可行性讨论",
+        "resistance": "班子成员利益诉求压过政策评估",
+        "immediate_result": "主角识别组织文化问题，规划暂未真正达成共识",
+        "next_pressure": "复会敲定与官声",
+        "agency": "主动",
+        "information_control": {
+          "reader_can_confirm": [
+            "主角当前目标与本章主要阻力",
+            "本章行动造成的直接变化"
+          ],
+          "protagonist_advantage": "主角拥有岗位身份、基层成果或组织关系中的至少一项主动资源",
+          "intentionally_unresolved": "改革者能否把利益争论转成可审计方案"
+        },
+        "reader_pull": {
+          "hook": "改革者能否把利益争论转成可审计方案",
+          "score": 4,
+          "reason": "章末保留可验证的治安、合作、规划、任用或职业压力，推动后续行动"
+        },
+        "quality_flags": [
+          "本批复核未保存正文原句，仅保留抽象因果结构",
+          "本章状态与前序章节存在可追踪连接",
+          "需复核会议是否形成正式决议"
+        ],
+        "confidence": "高",
+        "followup": "需复核会议是否形成正式决议",
+        "review_status": "reviewed_with_followup"
+      }
+    },
+    {
+      "book_id": "FQ_7670623561408597016",
+      "chapter_no": 111,
+      "chapter_key": "ch_0111",
+      "title": "敲定",
+      "card_ref": {
+        "file": "candidates/FQ_7670623561408597016/chapter_cards.jsonl",
+        "line": 111,
+        "card_sha": "c03851b9e2d96328556501629687a7090d8ef9bd"
+      },
+      "semantic_review": {
+        "chapter_function": "敲定方案与官场伦理",
+        "prior_state": "规划再次讨论，主角试图建立可执行方案",
+        "trigger": "领导提出官员必须兼顾自身、百姓和对手视角",
+        "protagonist_choice": "主角把个人选择转成可传播的行政判断",
+        "resistance": "官场伦理与现实利益之间没有简单答案",
+        "immediate_result": "方案获得阶段性敲定，官声成为长期资产",
+        "next_pressure": "干部评价与接班",
+        "agency": "主动",
+        "information_control": {
+          "reader_can_confirm": [
+            "主角当前目标与本章主要阻力",
+            "本章行动造成的直接变化"
+          ],
+          "protagonist_advantage": "主角拥有岗位身份、基层成果或组织关系中的至少一项主动资源",
+          "intentionally_unresolved": "主角留下的判断能否被后续班子遵守"
+        },
+        "reader_pull": {
+          "hook": "主角留下的判断能否被后续班子遵守",
+          "score": 4,
+          "reason": "章末保留可验证的治安、合作、规划、任用或职业压力，推动后续行动"
+        },
+        "quality_flags": [
+          "本批复核未保存正文原句，仅保留抽象因果结构",
+          "本章状态与前序章节存在可追踪连接",
+          "未发现需要单独阻断的结构性问题"
+        ],
+        "confidence": "高",
+        "followup": null,
+        "review_status": "reviewed"
+      }
+    },
+    {
+      "book_id": "FQ_7670623561408597016",
+      "chapter_no": 112,
+      "chapter_key": "ch_0112",
+      "title": "官声",
+      "card_ref": {
+        "file": "candidates/FQ_7670623561408597016/chapter_cards.jsonl",
+        "line": 112,
+        "card_sha": "c03851b9e2d96328556501629687a7090d8ef9bd"
+      },
+      "semantic_review": {
+        "chapter_function": "官声与晋升",
+        "prior_state": "地方发展快速，万弘图的政治收益明显增加",
+        "trigger": "主角和领导讨论能力、官声与提拔之间的关系",
+        "protagonist_choice": "接受成绩之外还要承担公共评价和政治责任",
+        "resistance": "官声可能被个人政绩、宣传和派系重新定义",
+        "immediate_result": "主角把“做成事”扩展为“留下声誉”",
+        "next_pressure": "人员接班与离任",
+        "agency": "主动",
+        "information_control": {
+          "reader_can_confirm": [
+            "主角当前目标与本章主要阻力",
+            "本章行动造成的直接变化"
+          ],
+          "protagonist_advantage": "主角拥有岗位身份、基层成果或组织关系中的至少一项主动资源",
+          "intentionally_unresolved": "离开后官声由谁解释、谁受益"
+        },
+        "reader_pull": {
+          "hook": "离开后官声由谁解释、谁受益",
+          "score": 4,
+          "reason": "章末保留可验证的治安、合作、规划、任用或职业压力，推动后续行动"
+        },
+        "quality_flags": [
+          "本批复核未保存正文原句，仅保留抽象因果结构",
+          "本章状态与前序章节存在可追踪连接",
+          "未发现需要单独阻断的结构性问题"
+        ],
+        "confidence": "高",
+        "followup": null,
+        "review_status": "reviewed"
+      }
+    },
+    {
+      "book_id": "FQ_7670623561408597016",
+      "chapter_no": 113,
+      "chapter_key": "ch_0113",
+      "title": "种子",
+      "card_ref": {
+        "file": "candidates/FQ_7670623561408597016/chapter_cards.jsonl",
+        "line": 113,
+        "card_sha": "c03851b9e2d96328556501629687a7090d8ef9bd"
+      },
+      "semantic_review": {
+        "chapter_function": "接班种子",
+        "prior_state": "主角即将离任，需要安排福乡镇接班与县级权责",
+        "trigger": "石伟茂等干部面临岗位选择和接替评估",
+        "protagonist_choice": "培养并安排能承接项目和制度的干部，而非只选亲信",
+        "resistance": "上级派系、个人能力和地方关系复杂",
+        "immediate_result": "接班方案出现，主角把改革可持续性放在个人荣誉前",
+        "next_pressure": "临别时间与最后交接",
+        "agency": "主动",
+        "information_control": {
+          "reader_can_confirm": [
+            "主角当前目标与本章主要阻力",
+            "本章行动造成的直接变化"
+          ],
+          "protagonist_advantage": "主角拥有岗位身份、基层成果或组织关系中的至少一项主动资源",
+          "intentionally_unresolved": "接班人能否在没有主角保护下完成平稳过渡"
+        },
+        "reader_pull": {
+          "hook": "接班人能否在没有主角保护下完成平稳过渡",
+          "score": 3,
+          "reason": "章末保留可验证的治安、合作、规划、任用或职业压力，推动后续行动"
+        },
+        "quality_flags": [
+          "本批复核未保存正文原句，仅保留抽象因果结构",
+          "本章状态与前序章节存在可追踪连接",
+          "需复核接班候选与组织任命程序"
+        ],
+        "confidence": "中",
+        "followup": "需复核接班候选与组织任命程序",
+        "review_status": "reviewed_with_followup"
+      }
+    },
+    {
+      "book_id": "FQ_7670623561408597016",
+      "chapter_no": 114,
+      "chapter_key": "ch_0114",
+      "title": "到底是年轻",
+      "card_ref": {
+        "file": "candidates/FQ_7670623561408597016/chapter_cards.jsonl",
+        "line": 114,
+        "card_sha": "c03851b9e2d96328556501629687a7090d8ef9bd"
+      },
+      "semantic_review": {
+        "chapter_function": "离任倒计时",
+        "prior_state": "接班和县级安排基本确定，主角准备离开福乡镇",
+        "trigger": "临别日期明确，送行和情感压力集中",
+        "protagonist_choice": "拒绝形式化宴请，按自己的方式告别基层",
+        "resistance": "个人情感、地方依赖和干部身份之间拉扯",
+        "immediate_result": "主角完成地方阶段心理收束，准备回原单位",
+        "next_pressure": "返回部委与私人生活",
+        "agency": "主动",
+        "information_control": {
+          "reader_can_confirm": [
+            "主角当前目标与本章主要阻力",
+            "本章行动造成的直接变化"
+          ],
+          "protagonist_advantage": "主角拥有岗位身份、基层成果或组织关系中的至少一项主动资源",
+          "intentionally_unresolved": "基层经历会如何改变主角在部委的角色"
+        },
+        "reader_pull": {
+          "hook": "基层经历会如何改变主角在部委的角色",
+          "score": 4,
+          "reason": "章末保留可验证的治安、合作、规划、任用或职业压力，推动后续行动"
+        },
+        "quality_flags": [
+          "本批复核未保存正文原句，仅保留抽象因果结构",
+          "本章状态与前序章节存在可追踪连接",
+          "未发现需要单独阻断的结构性问题"
+        ],
+        "confidence": "高",
+        "followup": null,
+        "review_status": "reviewed"
+      }
+    },
+    {
+      "book_id": "FQ_7670623561408597016",
+      "chapter_no": 115,
+      "chapter_key": "ch_0115",
+      "title": "归。",
+      "card_ref": {
+        "file": "candidates/FQ_7670623561408597016/chapter_cards.jsonl",
+        "line": 115,
+        "card_sha": "c03851b9e2d96328556501629687a7090d8ef9bd"
+      },
+      "semantic_review": {
+        "chapter_function": "归家与私人生活",
+        "prior_state": "主角结束基层任职并回到熟悉的人际圈",
+        "trigger": "店主、苏垚杉和生活安排让离任变得具体",
+        "protagonist_choice": "接受回归私人生活，同时保留地方记忆",
+        "resistance": "官场身份变化影响旧关系和家庭相处",
+        "immediate_result": "从地方一把手回到个人生活，状态完成切换",
+        "next_pressure": "合租和重返单位",
+        "agency": "主动",
+        "information_control": {
+          "reader_can_confirm": [
+            "主角当前目标与本章主要阻力",
+            "本章行动造成的直接变化"
+          ],
+          "protagonist_advantage": "主角拥有岗位身份、基层成果或组织关系中的至少一项主动资源",
+          "intentionally_unresolved": "主角能否适应没有行政权力的日常"
+        },
+        "reader_pull": {
+          "hook": "主角能否适应没有行政权力的日常",
+          "score": 4,
+          "reason": "章末保留可验证的治安、合作、规划、任用或职业压力，推动后续行动"
+        },
+        "quality_flags": [
+          "本批复核未保存正文原句，仅保留抽象因果结构",
+          "本章状态与前序章节存在可追踪连接",
+          "未发现需要单独阻断的结构性问题"
+        ],
+        "confidence": "高",
+        "followup": null,
+        "review_status": "reviewed"
+      }
+    },
+    {
+      "book_id": "FQ_7670623561408597016",
+      "chapter_no": 116,
+      "chapter_key": "ch_0116",
+      "title": "合租",
+      "card_ref": {
+        "file": "candidates/FQ_7670623561408597016/chapter_cards.jsonl",
+        "line": 116,
+        "card_sha": "c03851b9e2d96328556501629687a7090d8ef9bd"
+      },
+      "semantic_review": {
+        "chapter_function": "合租与旧机关认可",
+        "prior_state": "主角回到原单位前，需要安排住所和生活",
+        "trigger": "苏垚杉提出合租，旧单位同事以表彰成果获得晋升",
+        "protagonist_choice": "接受私人关系与组织荣誉同时回到生活中",
+        "resistance": "身份落差、关系边界和旧单位期待并存",
+        "immediate_result": "主角重新接入部委人际网络，但不再是原来的新人",
+        "next_pressure": "挂职报告与岗位安排",
+        "agency": "主动",
+        "information_control": {
+          "reader_can_confirm": [
+            "主角当前目标与本章主要阻力",
+            "本章行动造成的直接变化"
+          ],
+          "protagonist_advantage": "主角拥有岗位身份、基层成果或组织关系中的至少一项主动资源",
+          "intentionally_unresolved": "地方成绩如何在正式履历中被评价"
+        },
+        "reader_pull": {
+          "hook": "地方成绩如何在正式履历中被评价",
+          "score": 3,
+          "reason": "章末保留可验证的治安、合作、规划、任用或职业压力，推动后续行动"
+        },
+        "quality_flags": [
+          "本批复核未保存正文原句，仅保留抽象因果结构",
+          "本章状态与前序章节存在可追踪连接",
+          "需复核合租关系与组织晋升的因果边界"
+        ],
+        "confidence": "中",
+        "followup": "需复核合租关系与组织晋升的因果边界",
+        "review_status": "reviewed_with_followup"
+      }
+    },
+    {
+      "book_id": "FQ_7670623561408597016",
+      "chapter_no": 117,
+      "chapter_key": "ch_0117",
+      "title": "非升即走",
+      "card_ref": {
+        "file": "candidates/FQ_7670623561408597016/chapter_cards.jsonl",
+        "line": 117,
+        "card_sha": "c03851b9e2d96328556501629687a7090d8ef9bd"
+      },
+      "semantic_review": {
+        "chapter_function": "挂职报告与职业门槛",
+        "prior_state": "主角提交挂职报告，等待下一步岗位安排",
+        "trigger": "旧单位领导讨论正处级干部常见去向和“非升即走”压力",
+        "protagonist_choice": "把地方成绩交由组织评价，不要求直接兑现为职位",
+        "resistance": "组织任用不完全由个人成绩决定",
+        "immediate_result": "主角面对回到机关后的职业门槛",
+        "next_pressure": "螺丝钉感与家族线",
+        "agency": "主动",
+        "information_control": {
+          "reader_can_confirm": [
+            "主角当前目标与本章主要阻力",
+            "本章行动造成的直接变化"
+          ],
+          "protagonist_advantage": "主角拥有岗位身份、基层成果或组织关系中的至少一项主动资源",
+          "intentionally_unresolved": "基层能力能否在机关层级中继续发挥"
+        },
+        "reader_pull": {
+          "hook": "基层能力能否在机关层级中继续发挥",
+          "score": 4,
+          "reason": "章末保留可验证的治安、合作、规划、任用或职业压力，推动后续行动"
+        },
+        "quality_flags": [
+          "本批复核未保存正文原句，仅保留抽象因果结构",
+          "本章状态与前序章节存在可追踪连接",
+          "需复核挂职报告评价与任用流程"
+        ],
+        "confidence": "高",
+        "followup": "需复核挂职报告评价与任用流程",
+        "review_status": "reviewed_with_followup"
+      }
+    },
+    {
+      "book_id": "FQ_7670623561408597016",
+      "chapter_no": 118,
+      "chapter_key": "ch_0118",
+      "title": "螺丝钉",
+      "card_ref": {
+        "file": "candidates/FQ_7670623561408597016/chapter_cards.jsonl",
+        "line": 118,
+        "card_sha": "c03851b9e2d96328556501629687a7090d8ef9bd"
+      },
+      "semantic_review": {
+        "chapter_function": "失去行政权力",
+        "prior_state": "主角回到部委成为普通工作人员",
+        "trigger": "日常工作与地方一把手经历形成落差",
+        "protagonist_choice": "重新接受组织分工，观察自己在体系中的位置",
+        "resistance": "个人能动性下降、规划权消失",
+        "immediate_result": "主角产生“螺丝钉”感，私人关系开始承接情绪线",
+        "next_pressure": "苏垚杉与家人讨论",
+        "agency": "主动",
+        "information_control": {
+          "reader_can_confirm": [
+            "主角当前目标与本章主要阻力",
+            "本章行动造成的直接变化"
+          ],
+          "protagonist_advantage": "主角拥有岗位身份、基层成果或组织关系中的至少一项主动资源",
+          "intentionally_unresolved": "主角会否再次选择离开既有路径"
+        },
+        "reader_pull": {
+          "hook": "主角会否再次选择离开既有路径",
+          "score": 4,
+          "reason": "章末保留可验证的治安、合作、规划、任用或职业压力，推动后续行动"
+        },
+        "quality_flags": [
+          "本批复核未保存正文原句，仅保留抽象因果结构",
+          "本章状态与前序章节存在可追踪连接",
+          "未发现需要单独阻断的结构性问题"
+        ],
+        "confidence": "高",
+        "followup": null,
+        "review_status": "reviewed"
+      }
+    },
+    {
+      "book_id": "FQ_7670623561408597016",
+      "chapter_no": 119,
+      "chapter_key": "ch_0119",
+      "title": "很多路本就没有捷径",
+      "card_ref": {
+        "file": "candidates/FQ_7670623561408597016/chapter_cards.jsonl",
+        "line": 119,
+        "card_sha": "c03851b9e2d96328556501629687a7090d8ef9bd"
+      },
+      "semantic_review": {
+        "chapter_function": "没有捷径的报告",
+        "prior_state": "主角承担新报告/任务，发现专业与层级门槛",
+        "trigger": "任务难度超出预期且时间有限",
+        "protagonist_choice": "选择按程序打磨材料而不是依赖过去荣誉",
+        "resistance": "机关质量要求、审阅层级和个人焦虑冲突",
+        "immediate_result": "主角重新学习在没有行政权力时取得影响力",
+        "next_pressure": "出差/新任务准备",
+        "agency": "主动",
+        "information_control": {
+          "reader_can_confirm": [
+            "主角当前目标与本章主要阻力",
+            "本章行动造成的直接变化"
+          ],
+          "protagonist_advantage": "主角拥有岗位身份、基层成果或组织关系中的至少一项主动资源",
+          "intentionally_unresolved": "过去的基层经验能否转化成机关认可的材料"
+        },
+        "reader_pull": {
+          "hook": "过去的基层经验能否转化成机关认可的材料",
+          "score": 3,
+          "reason": "章末保留可验证的治安、合作、规划、任用或职业压力，推动后续行动"
+        },
+        "quality_flags": [
+          "本批复核未保存正文原句，仅保留抽象因果结构",
+          "本章状态与前序章节存在可追踪连接",
+          "需复核报告任务、审阅对象和章节承接"
+        ],
+        "confidence": "中",
+        "followup": "需复核报告任务、审阅对象和章节承接",
+        "review_status": "reviewed_with_followup"
+      }
+    },
+    {
+      "book_id": "FQ_7670623561408597016",
+      "chapter_no": 120,
+      "chapter_key": "ch_0120",
+      "title": "年纪最轻，级别最低",
+      "card_ref": {
+        "file": "candidates/FQ_7670623561408597016/chapter_cards.jsonl",
+        "line": 120,
+        "card_sha": "c03851b9e2d96328556501629687a7090d8ef9bd"
+      },
+      "semantic_review": {
+        "chapter_function": "最低级别的会议",
+        "prior_state": "主角准备外出/新任务并回到机关日常",
+        "trigger": "他在会议中处于最年轻、级别最低的位置",
+        "protagonist_choice": "先观察规则和人际，再寻找可用行动空间",
+        "resistance": "级别差距、陌生议题和信息不对称",
+        "immediate_result": "第二阶段职业困境形成，主角需要在“螺丝钉”位置重新建立主动性",
+        "next_pressure": "会议议题与新任务",
+        "agency": "主动",
+        "information_control": {
+          "reader_can_confirm": [
+            "主角当前目标与本章主要阻力",
+            "本章行动造成的直接变化"
+          ],
+          "protagonist_advantage": "主角拥有岗位身份、基层成果或组织关系中的至少一项主动资源",
+          "intentionally_unresolved": "主角会否把基层经验变成下一轮机关突破口"
+        },
+        "reader_pull": {
+          "hook": "主角会否把基层经验变成下一轮机关突破口",
+          "score": 3,
+          "reason": "章末保留可验证的治安、合作、规划、任用或职业压力，推动后续行动"
+        },
+        "quality_flags": [
+          "本批复核未保存正文原句，仅保留抽象因果结构",
+          "本章状态与前序章节存在可追踪连接",
+          "需下一批复核会议议题与新任务结果"
+        ],
+        "confidence": "中",
+        "followup": "需下一批复核会议议题与新任务结果",
+        "review_status": "reviewed_with_followup"
+      }
+    }
+  ],
+  "summary": {
+    "completed": 30,
+    "reviewed": 30,
+    "reviewed_with_followup": 16,
+    "followup_chapters": [
+      91,
+      93,
+      94,
+      95,
+      99,
+      100,
+      102,
+      104,
+      105,
+      106,
+      107,
+      108,
+      109,
+      110,
+      113,
+      116,
+      117,
+      119,
+      120
+    ],
+    "needs_revision_chapters": [
+      91,
+      93,
+      94,
+      95,
+      99,
+      100,
+      102,
+      104,
+      105,
+      106,
+      107,
+      108,
+      109,
+      110,
+      113,
+      116,
+      117,
+      119,
+      120
+    ],
+    "dominant_arc": "命案与安全压力→央企合作→土地规划冲突→离任交接→回部委后的职业落差",
+    "strengths": [
+      "命案打断发展顺风并恢复公共安全压力",
+      "招商合作与土地规划让公共利益和短期财政发生正面冲突",
+      "离任段落把个人能力转成接班、官声和制度延续问题"
+    ],
+    "risks": [
+      "第91-95章命案证据、礼物往来与纪律边界需复核",
+      "第97-103章央企合作、资源权属与签约授权需复核",
+      "第105-113章土地规划、拆迁和干部接班程序需复核",
+      "第116-120章挂职评价、任用流程和私人关系边界需复核"
+    ]
+  }
+}

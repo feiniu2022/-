@@ -33,7 +33,8 @@
     "candidates/FQ_7670623561408597016/verification_report.json",
     "candidates/FQ_7670623561408597016/semantic_review_batch_001_030.json",
     "candidates/FQ_7670623561408597016/semantic_review_batch_031_060.json",
-    "candidates/FQ_7670623561408597016/semantic_review_batch_061_090.json"
+    "candidates/FQ_7670623561408597016/semantic_review_batch_061_090.json",
+    "candidates/FQ_7670623561408597016/semantic_review_batch_091_120.json"
   ],
   "note": "content_commit_sha points to commit containing all distillation artifacts; checkpoint is updated in a follow-up commit.",
   "independent_verification": {
@@ -42,7 +43,7 @@
     "rows_verified": 280,
     "failure_count": 0
   },
-  "semantic_reviewed_chapters": 90,
+  "semantic_reviewed_chapters": 120,
   "semantic_review_type": "agent_structured_review",
   "semantic_batches": [
     {
@@ -122,6 +123,58 @@
         90
       ],
       "source_commit_blob": "cf152055e3b4d143e57c1062e0725797f9b11d9c",
+      "branch": "semantic-review-book04-20261228"
+    },
+    {
+      "batch_id": "semantic-review-091-120",
+      "range": [
+        91,
+        120
+      ],
+      "completed": 30,
+      "needs_revision_chapters": [
+        91,
+        93,
+        94,
+        95,
+        99,
+        100,
+        102,
+        104,
+        105,
+        106,
+        107,
+        108,
+        109,
+        110,
+        113,
+        116,
+        117,
+        119,
+        120
+      ],
+      "followup_chapters": [
+        91,
+        93,
+        94,
+        95,
+        99,
+        100,
+        102,
+        104,
+        105,
+        106,
+        107,
+        108,
+        109,
+        110,
+        113,
+        116,
+        117,
+        119,
+        120
+      ],
+      "source_commit_blob": "55fb267320970db77ccaf605eda519c10c6572c3",
       "branch": "semantic-review-book04-20261228"
     }
   ]
