@@ -1,0 +1,41 @@
+{
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0457",
+  "physical_sequence": 457,
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "chapter_first_line": 42287,
+    "chapter_last_line": 42367,
+    "evidence_lines": [
+      42299,
+      42309,
+      42319,
+      42329,
+      42339,
+      42349,
+      42359,
+      42363
+    ]
+  },
+  "comparison": {
+    "candidate_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0457.json",
+    "candidate_commit": "c98e384715b647c5a8235ca395b9794909dcdf8b",
+    "baseline_status": "candidate_needs_model_review"
+  },
+  "observed": {
+    "perspective_or_decision_owner": "云彦昌／李修远／张兴东",
+    "choice_and_obstacle": "主角推动三级项目框架，给张兴东发言机会；侯鹏被边缘化，云县长肯定架构。",
+    "consequence_or_change": "主角班底和制度框架同时成立。"
+  },
+  "interpretation": {
+    "certainty_boundary_or_cost": "张兴东只是初步靠拢。",
+    "possible_writing_rule": "用公开发言分配表现机会。"
+  },
+  "verification_scope": "本批按完整章节范围定位证据点；语义判断是有来源的初审，不是逐句独立二审。",
+  "review_status": "primary_source_evidence_audit",
+  "independent_review": "pending",
+  "training_eligible": false,
+  "human_approved": false
+}

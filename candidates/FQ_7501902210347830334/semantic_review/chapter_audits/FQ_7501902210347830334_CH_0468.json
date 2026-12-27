@@ -1,0 +1,41 @@
+{
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0468",
+  "physical_sequence": 468,
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "chapter_first_line": 43234,
+    "chapter_last_line": 43330,
+    "evidence_lines": [
+      43246,
+      43256,
+      43266,
+      43276,
+      43286,
+      43296,
+      43306,
+      43316
+    ]
+  },
+  "comparison": {
+    "candidate_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0468.json",
+    "candidate_commit": "c98e384715b647c5a8235ca395b9794909dcdf8b",
+    "baseline_status": "candidate_needs_model_review"
+  },
+  "observed": {
+    "perspective_or_decision_owner": "李修远／苏子莹／侯鹏",
+    "choice_and_obstacle": "主角保持低调并约侯鹏谈财政支持；苏子莹对他产生好感但未明确。",
+    "consequence_or_change": "工作谈判和新感情线并行。"
+  },
+  "interpretation": {
+    "certainty_boundary_or_cost": "好感不是关系。",
+    "possible_writing_rule": "用低调表现与感情观察对照。"
+  },
+  "verification_scope": "本批按完整章节范围定位证据点；语义判断是有来源的初审，不是逐句独立二审。",
+  "review_status": "primary_source_evidence_audit",
+  "independent_review": "pending",
+  "training_eligible": false,
+  "human_approved": false
+}

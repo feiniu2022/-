@@ -1,0 +1,41 @@
+{
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0461",
+  "physical_sequence": 461,
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "chapter_first_line": 42649,
+    "chapter_last_line": 42723,
+    "evidence_lines": [
+      42661,
+      42671,
+      42681,
+      42691,
+      42701,
+      42711,
+      42717,
+      42717
+    ]
+  },
+  "comparison": {
+    "candidate_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0461.json",
+    "candidate_commit": "c98e384715b647c5a8235ca395b9794909dcdf8b",
+    "baseline_status": "candidate_needs_model_review"
+  },
+  "observed": {
+    "perspective_or_decision_owner": "李修远／村干部",
+    "choice_and_obstacle": "主角询问村民看法，制止村干部只说好话，承认污染和财政压力并设驻村点。",
+    "consequence_or_change": "项目从宣传转向问题清单与常驻机制。"
+  },
+  "interpretation": {
+    "certainty_boundary_or_cost": "村民参与和工程期限尚未落实。",
+    "possible_writing_rule": "让项目先承认难题。"
+  },
+  "verification_scope": "本批按完整章节范围定位证据点；语义判断是有来源的初审，不是逐句独立二审。",
+  "review_status": "primary_source_evidence_audit",
+  "independent_review": "pending",
+  "training_eligible": false,
+  "human_approved": false
+}

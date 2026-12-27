@@ -1,0 +1,41 @@
+{
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0454",
+  "physical_sequence": 454,
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "chapter_first_line": 42026,
+    "chapter_last_line": 42108,
+    "evidence_lines": [
+      42038,
+      42048,
+      42058,
+      42068,
+      42078,
+      42088,
+      42098,
+      42102
+    ]
+  },
+  "comparison": {
+    "candidate_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0454.json",
+    "candidate_commit": "c98e384715b647c5a8235ca395b9794909dcdf8b",
+    "baseline_status": "candidate_needs_model_review"
+  },
+  "observed": {
+    "perspective_or_decision_owner": "李修远／张兴国／侯鹏",
+    "choice_and_obstacle": "县领导认可主角方案，张兴国迟到并被点名；侯鹏感到主角权力扩张。",
+    "consequence_or_change": "主角把项目从镇内争议转成县级平台。"
+  },
+  "interpretation": {
+    "certainty_boundary_or_cost": "张兴国的迟到不等于失势。",
+    "possible_writing_rule": "用会议迟到作为权力落差。"
+  },
+  "verification_scope": "本批按完整章节范围定位证据点；语义判断是有来源的初审，不是逐句独立二审。",
+  "review_status": "primary_source_evidence_audit",
+  "independent_review": "pending",
+  "training_eligible": false,
+  "human_approved": false
+}

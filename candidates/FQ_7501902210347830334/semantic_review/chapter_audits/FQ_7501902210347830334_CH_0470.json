@@ -1,0 +1,41 @@
+{
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0470",
+  "physical_sequence": 470,
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "chapter_first_line": 43428,
+    "chapter_last_line": 43516,
+    "evidence_lines": [
+      43440,
+      43450,
+      43460,
+      43470,
+      43480,
+      43490,
+      43500,
+      43510
+    ]
+  },
+  "comparison": {
+    "candidate_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0470.json",
+    "candidate_commit": "c98e384715b647c5a8235ca395b9794909dcdf8b",
+    "baseline_status": "candidate_needs_model_review"
+  },
+  "observed": {
+    "perspective_or_decision_owner": "李修远／张兴国／康勇",
+    "choice_and_obstacle": "主角列出重新测量、资金和村主任三件事，推进项目；书记与康勇解读其影响力。",
+    "consequence_or_change": "项目进入具体三步走，镇内对主角的政治评价上升。"
+  },
+  "interpretation": {
+    "certainty_boundary_or_cost": "三件事尚未执行。",
+    "possible_writing_rule": "用清单收束阶段任务。"
+  },
+  "verification_scope": "本批按完整章节范围定位证据点；语义判断是有来源的初审，不是逐句独立二审。",
+  "review_status": "primary_source_evidence_audit",
+  "independent_review": "pending",
+  "training_eligible": false,
+  "human_approved": false
+}
