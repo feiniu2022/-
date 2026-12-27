@@ -1,0 +1,694 @@
+{
+  "schema_version": "timeline.v1",
+  "book_id": "FQ_7645556324868049945",
+  "events": [
+    {
+      "arc_id": "FQ_7645556324868049945_ARC_001",
+      "physical_range": [
+        1,
+        20
+      ],
+      "dominant_goals": [
+        {
+          "key": "avoid_fated_downfall",
+          "count": 14
+        },
+        {
+          "key": "stabilize_relationship",
+          "count": 4
+        },
+        {
+          "key": "build_shared_life",
+          "count": 1
+        }
+      ],
+      "dominant_conflicts": [
+        {
+          "key": "daily_romance",
+          "count": 16
+        },
+        {
+          "key": "identity_or_plot",
+          "count": 13
+        },
+        {
+          "key": "external_rivalry",
+          "count": 10
+        }
+      ],
+      "turning_points": [
+        "穿书畜生",
+        "绿茶滚蛋",
+        "特殊待遇",
+        "新邻居",
+        "喜欢的是你"
+      ],
+      "status": "structural_preparse_needs_review"
+    },
+    {
+      "arc_id": "FQ_7645556324868049945_ARC_002",
+      "physical_range": [
+        21,
+        40
+      ],
+      "dominant_goals": [
+        {
+          "key": "stabilize_relationship",
+          "count": 12
+        },
+        {
+          "key": "avoid_fated_downfall",
+          "count": 7
+        },
+        {
+          "key": "protect_or_handle_crisis",
+          "count": 1
+        }
+      ],
+      "dominant_conflicts": [
+        {
+          "key": "daily_romance",
+          "count": 19
+        },
+        {
+          "key": "growth_or_status",
+          "count": 9
+        },
+        {
+          "key": "identity_or_plot",
+          "count": 9
+        }
+      ],
+      "turning_points": [
+        "锦旗?",
+        "打脸",
+        "合作",
+        "喜欢的季节",
+        "阴阳怪气"
+      ],
+      "status": "structural_preparse_needs_review"
+    },
+    {
+      "arc_id": "FQ_7645556324868049945_ARC_003",
+      "physical_range": [
+        41,
+        60
+      ],
+      "dominant_goals": [
+        {
+          "key": "stabilize_relationship",
+          "count": 10
+        },
+        {
+          "key": "avoid_fated_downfall",
+          "count": 6
+        },
+        {
+          "key": "daily_connection",
+          "count": 4
+        }
+      ],
+      "dominant_conflicts": [
+        {
+          "key": "daily_romance",
+          "count": 19
+        },
+        {
+          "key": "identity_or_plot",
+          "count": 10
+        },
+        {
+          "key": "family_or_social",
+          "count": 8
+        }
+      ],
+      "turning_points": [
+        "助攻",
+        "下雨了",
+        "讨厌骗子！",
+        "不要你管！",
+        "相认"
+      ],
+      "status": "structural_preparse_needs_review"
+    },
+    {
+      "arc_id": "FQ_7645556324868049945_ARC_004",
+      "physical_range": [
+        61,
+        80
+      ],
+      "dominant_goals": [
+        {
+          "key": "stabilize_relationship",
+          "count": 12
+        },
+        {
+          "key": "avoid_fated_downfall",
+          "count": 3
+        },
+        {
+          "key": "build_shared_life",
+          "count": 2
+        }
+      ],
+      "dominant_conflicts": [
+        {
+          "key": "daily_romance",
+          "count": 18
+        },
+        {
+          "key": "family_or_social",
+          "count": 10
+        },
+        {
+          "key": "growth_or_status",
+          "count": 9
+        }
+      ],
+      "turning_points": [
+        "没兴趣",
+        "我帮你挑",
+        "不要说一个男人不行",
+        "三人两足",
+        "Q弹兔兔"
+      ],
+      "status": "structural_preparse_needs_review"
+    },
+    {
+      "arc_id": "FQ_7645556324868049945_ARC_005",
+      "physical_range": [
+        81,
+        100
+      ],
+      "dominant_goals": [
+        {
+          "key": "stabilize_relationship",
+          "count": 13
+        },
+        {
+          "key": "avoid_fated_downfall",
+          "count": 3
+        },
+        {
+          "key": "daily_connection",
+          "count": 3
+        }
+      ],
+      "dominant_conflicts": [
+        {
+          "key": "daily_romance",
+          "count": 15
+        },
+        {
+          "key": "growth_or_status",
+          "count": 11
+        },
+        {
+          "key": "family_or_social",
+          "count": 10
+        }
+      ],
+      "turning_points": [
+        "贷款",
+        "制服",
+        "暧昧",
+        "突发情况",
+        "出手相助"
+      ],
+      "status": "structural_preparse_needs_review"
+    },
+    {
+      "arc_id": "FQ_7645556324868049945_ARC_006",
+      "physical_range": [
+        101,
+        120
+      ],
+      "dominant_goals": [
+        {
+          "key": "stabilize_relationship",
+          "count": 8
+        },
+        {
+          "key": "avoid_fated_downfall",
+          "count": 6
+        },
+        {
+          "key": "protect_or_handle_crisis",
+          "count": 3
+        }
+      ],
+      "dominant_conflicts": [
+        {
+          "key": "daily_romance",
+          "count": 14
+        },
+        {
+          "key": "growth_or_status",
+          "count": 12
+        },
+        {
+          "key": "identity_or_plot",
+          "count": 8
+        }
+      ],
+      "turning_points": [
+        "种下的草莓",
+        "门票",
+        "谭雪",
+        "离家出走",
+        "海盗船"
+      ],
+      "status": "structural_preparse_needs_review"
+    },
+    {
+      "arc_id": "FQ_7645556324868049945_ARC_007",
+      "physical_range": [
+        121,
+        140
+      ],
+      "dominant_goals": [
+        {
+          "key": "stabilize_relationship",
+          "count": 13
+        },
+        {
+          "key": "avoid_fated_downfall",
+          "count": 4
+        },
+        {
+          "key": "daily_connection",
+          "count": 2
+        }
+      ],
+      "dominant_conflicts": [
+        {
+          "key": "daily_romance",
+          "count": 16
+        },
+        {
+          "key": "identity_or_plot",
+          "count": 8
+        },
+        {
+          "key": "care_and_healing",
+          "count": 7
+        }
+      ],
+      "turning_points": [
+        "你怎么怪怪的",
+        "画猪头",
+        "习武",
+        "习武2",
+        "紫罗兰"
+      ],
+      "status": "structural_preparse_needs_review"
+    },
+    {
+      "arc_id": "FQ_7645556324868049945_ARC_008",
+      "physical_range": [
+        141,
+        160
+      ],
+      "dominant_goals": [
+        {
+          "key": "stabilize_relationship",
+          "count": 11
+        },
+        {
+          "key": "daily_connection",
+          "count": 4
+        },
+        {
+          "key": "advance_growth",
+          "count": 3
+        }
+      ],
+      "dominant_conflicts": [
+        {
+          "key": "daily_romance",
+          "count": 13
+        },
+        {
+          "key": "family_or_social",
+          "count": 8
+        },
+        {
+          "key": "care_and_healing",
+          "count": 7
+        }
+      ],
+      "turning_points": [
+        "盛夏3",
+        "盛夏4",
+        "暑期实践",
+        "下午加更",
+        "要冷静"
+      ],
+      "status": "structural_preparse_needs_review"
+    },
+    {
+      "arc_id": "FQ_7645556324868049945_ARC_009",
+      "physical_range": [
+        161,
+        180
+      ],
+      "dominant_goals": [
+        {
+          "key": "stabilize_relationship",
+          "count": 13
+        },
+        {
+          "key": "avoid_fated_downfall",
+          "count": 4
+        },
+        {
+          "key": "daily_connection",
+          "count": 2
+        }
+      ],
+      "dominant_conflicts": [
+        {
+          "key": "daily_romance",
+          "count": 13
+        },
+        {
+          "key": "care_and_healing",
+          "count": 10
+        },
+        {
+          "key": "identity_or_plot",
+          "count": 9
+        }
+      ],
+      "turning_points": [
+        "上火了",
+        "脱臼",
+        "他是我的",
+        "天塌了",
+        "1111"
+      ],
+      "status": "structural_preparse_needs_review"
+    },
+    {
+      "arc_id": "FQ_7645556324868049945_ARC_010",
+      "physical_range": [
+        181,
+        200
+      ],
+      "dominant_goals": [
+        {
+          "key": "stabilize_relationship",
+          "count": 14
+        },
+        {
+          "key": "daily_connection",
+          "count": 3
+        },
+        {
+          "key": "advance_growth",
+          "count": 2
+        }
+      ],
+      "dominant_conflicts": [
+        {
+          "key": "daily_romance",
+          "count": 16
+        },
+        {
+          "key": "family_or_social",
+          "count": 8
+        },
+        {
+          "key": "growth_or_status",
+          "count": 7
+        }
+      ],
+      "turning_points": [
+        "好奇",
+        "主权",
+        "竟然是他?",
+        "辞职",
+        "知己"
+      ],
+      "status": "structural_preparse_needs_review"
+    },
+    {
+      "arc_id": "FQ_7645556324868049945_ARC_011",
+      "physical_range": [
+        201,
+        220
+      ],
+      "dominant_goals": [
+        {
+          "key": "stabilize_relationship",
+          "count": 8
+        },
+        {
+          "key": "daily_connection",
+          "count": 4
+        },
+        {
+          "key": "avoid_fated_downfall",
+          "count": 4
+        }
+      ],
+      "dominant_conflicts": [
+        {
+          "key": "daily_romance",
+          "count": 14
+        },
+        {
+          "key": "care_and_healing",
+          "count": 11
+        },
+        {
+          "key": "identity_or_plot",
+          "count": 9
+        }
+      ],
+      "turning_points": [
+        "饭局",
+        "你的温柔",
+        "qwq",
+        "送饭",
+        "按时吃饭"
+      ],
+      "status": "structural_preparse_needs_review"
+    },
+    {
+      "arc_id": "FQ_7645556324868049945_ARC_012",
+      "physical_range": [
+        221,
+        240
+      ],
+      "dominant_goals": [
+        {
+          "key": "stabilize_relationship",
+          "count": 6
+        },
+        {
+          "key": "protect_or_handle_crisis",
+          "count": 5
+        },
+        {
+          "key": "advance_growth",
+          "count": 3
+        }
+      ],
+      "dominant_conflicts": [
+        {
+          "key": "daily_romance",
+          "count": 15
+        },
+        {
+          "key": "identity_or_plot",
+          "count": 8
+        },
+        {
+          "key": "external_rivalry",
+          "count": 6
+        }
+      ],
+      "turning_points": [
+        "合作达成",
+        "不喜欢的味道",
+        "坏心情",
+        "闹事",
+        "送粥"
+      ],
+      "status": "structural_preparse_needs_review"
+    },
+    {
+      "arc_id": "FQ_7645556324868049945_ARC_013",
+      "physical_range": [
+        241,
+        260
+      ],
+      "dominant_goals": [
+        {
+          "key": "stabilize_relationship",
+          "count": 13
+        },
+        {
+          "key": "daily_connection",
+          "count": 5
+        },
+        {
+          "key": "protect_or_handle_crisis",
+          "count": 2
+        }
+      ],
+      "dominant_conflicts": [
+        {
+          "key": "daily_romance",
+          "count": 16
+        },
+        {
+          "key": "survival_risk",
+          "count": 6
+        },
+        {
+          "key": "family_or_social",
+          "count": 5
+        }
+      ],
+      "turning_points": [
+        "你是谁？",
+        "探望",
+        "日记",
+        "涂药",
+        "天才"
+      ],
+      "status": "structural_preparse_needs_review"
+    },
+    {
+      "arc_id": "FQ_7645556324868049945_ARC_014",
+      "physical_range": [
+        261,
+        280
+      ],
+      "dominant_goals": [
+        {
+          "key": "stabilize_relationship",
+          "count": 9
+        },
+        {
+          "key": "resolve_rival_or_plot",
+          "count": 5
+        },
+        {
+          "key": "daily_connection",
+          "count": 2
+        }
+      ],
+      "dominant_conflicts": [
+        {
+          "key": "daily_romance",
+          "count": 14
+        },
+        {
+          "key": "family_or_social",
+          "count": 9
+        },
+        {
+          "key": "identity_or_plot",
+          "count": 8
+        }
+      ],
+      "turning_points": [
+        "居家办公",
+        "清算",
+        "意外消息",
+        "照片",
+        "娘家"
+      ],
+      "status": "structural_preparse_needs_review"
+    },
+    {
+      "arc_id": "FQ_7645556324868049945_ARC_015",
+      "physical_range": [
+        281,
+        300
+      ],
+      "dominant_goals": [
+        {
+          "key": "stabilize_relationship",
+          "count": 8
+        },
+        {
+          "key": "avoid_fated_downfall",
+          "count": 4
+        },
+        {
+          "key": "protect_or_handle_crisis",
+          "count": 3
+        }
+      ],
+      "dominant_conflicts": [
+        {
+          "key": "external_rivalry",
+          "count": 18
+        },
+        {
+          "key": "growth_or_status",
+          "count": 11
+        },
+        {
+          "key": "daily_romance",
+          "count": 10
+        }
+      ],
+      "turning_points": [
+        "如果我能更强",
+        "对峙",
+        "条件",
+        "连城",
+        "连城 2"
+      ],
+      "status": "structural_preparse_needs_review"
+    },
+    {
+      "arc_id": "FQ_7645556324868049945_ARC_016",
+      "physical_range": [
+        301,
+        317
+      ],
+      "dominant_goals": [
+        {
+          "key": "build_shared_life",
+          "count": 10
+        },
+        {
+          "key": "stabilize_relationship",
+          "count": 6
+        },
+        {
+          "key": "daily_connection",
+          "count": 1
+        }
+      ],
+      "dominant_conflicts": [
+        {
+          "key": "daily_romance",
+          "count": 16
+        },
+        {
+          "key": "external_rivalry",
+          "count": 8
+        },
+        {
+          "key": "identity_or_plot",
+          "count": 7
+        }
+      ],
+      "turning_points": [
+        "复合",
+        "蜜月篇 1",
+        "蜜月篇 2",
+        "蜜月篇 3",
+        "蜜月篇 4"
+      ],
+      "status": "structural_preparse_needs_review"
+    }
+  ]
+}
