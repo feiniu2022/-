@@ -1,0 +1,36 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_1426",
+  "chapter_no": 1426,
+  "chapter_key": "chapter_1426",
+  "title": "是不是你搞得鬼？",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 108728,
+    "end_line": 108798
+  },
+  "version": "book06.semantic.v2",
+  "visibility": "author_visible",
+  "confidence": "moderate_pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "秦峰带谢建凯见夏俊华和纪委，孙天佑指责秦峰阴险，调查权力迅速转移。",
+  "protagonist_goal": "处理“是不是你搞得鬼？”对应的扫黑、组织或舆情压力",
+  "protagonist_choice": "在程序与政治风险之间保留行动空间",
+  "obstacle": "秦峰带谢建凯见夏俊华和纪委",
+  "causal_chain": [
+    "秦峰带谢建凯见夏俊华和纪委",
+    "在程序与政治风险之间保留行动空间",
+    "调查权力迅速转移"
+  ],
+  "ending_change": "调查权力迅速转移",
+  "cost_or_constraint": "本章选择带来治安、组织或舆情代价，需以后续证据核验",
+  "next_pressure": "下一章继续处理保护链、程序权限或公共信任压力",
+  "generalizable_rule_candidate": "把个案证据与组织责任相连，避免把扫黑或发展写成无代价口号",
+  "not_for_training": true
+}
