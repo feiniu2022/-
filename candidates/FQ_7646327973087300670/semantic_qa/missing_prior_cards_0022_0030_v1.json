@@ -1,0 +1,136 @@
+{
+  "format": "missing_prior_cards_audit_v1",
+  "book_id": "FQ_7646327973087300670",
+  "repository": "feiniu2022/-",
+  "branch_checked": "distill-book01-20261228",
+  "branch_head": "31e3726dbb04b31b99f80c1a7620a1892beaf33f",
+  "source_repository": "feiniu2022/fanqie-novel-fulltext",
+  "source_path": "fulltext/read_urban_daily_都市日常/01_公安局长之扫黑风暴_7646327973087300670.txt",
+  "source_blob_sha": "c45a71e46dbcfff232a982d3c4ac9e68f0df0418",
+  "scope": {
+    "chapters": [
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30
+    ],
+    "missing_count": 9,
+    "prior_cards_found": 0,
+    "source_files_found": 9,
+    "other_book01_branches_found": 0,
+    "chapter_specific_commit_history_found": 0,
+    "source_only_cards_created": 0,
+    "corrected_cards_created": 0,
+    "training_eligible": false
+  },
+  "checks": {
+    "searched_branches": [
+      "distill-book01-20261228",
+      "main",
+      "recovery-distill-20261227",
+      "distill-book02-20261228",
+      "semantic-review-book04-20261228",
+      "semantic-review-book05-20261228",
+      "semantic-review-book06-20261228",
+      "semantic-review-book07-20261228"
+    ],
+    "book01_branch_search_result": [
+      "distill-book01-20261228"
+    ],
+    "per_path_commit_history": "GitHub API commits?path=... returned [] for each CH_0022–CH_0030",
+    "canonical_tree": "No chapter_cards paths CH_0022 through CH_0030 on branch head"
+  },
+  "entries": [
+    {
+      "chapter_no": 22,
+      "chapter_id": "FQ_7646327973087300670_CH_0022",
+      "canonical_path": "candidates/FQ_7646327973087300670/chapter_cards/FQ_7646327973087300670_CH_0022.json",
+      "prior_card_exists": false,
+      "history_commits_found": 0,
+      "source_exists": true,
+      "action": "blocked_missing_artifact"
+    },
+    {
+      "chapter_no": 23,
+      "chapter_id": "FQ_7646327973087300670_CH_0023",
+      "canonical_path": "candidates/FQ_7646327973087300670/chapter_cards/FQ_7646327973087300670_CH_0023.json",
+      "prior_card_exists": false,
+      "history_commits_found": 0,
+      "source_exists": true,
+      "action": "blocked_missing_artifact"
+    },
+    {
+      "chapter_no": 24,
+      "chapter_id": "FQ_7646327973087300670_CH_0024",
+      "canonical_path": "candidates/FQ_7646327973087300670/chapter_cards/FQ_7646327973087300670_CH_0024.json",
+      "prior_card_exists": false,
+      "history_commits_found": 0,
+      "source_exists": true,
+      "action": "blocked_missing_artifact"
+    },
+    {
+      "chapter_no": 25,
+      "chapter_id": "FQ_7646327973087300670_CH_0025",
+      "canonical_path": "candidates/FQ_7646327973087300670/chapter_cards/FQ_7646327973087300670_CH_0025.json",
+      "prior_card_exists": false,
+      "history_commits_found": 0,
+      "source_exists": true,
+      "action": "blocked_missing_artifact"
+    },
+    {
+      "chapter_no": 26,
+      "chapter_id": "FQ_7646327973087300670_CH_0026",
+      "canonical_path": "candidates/FQ_7646327973087300670/chapter_cards/FQ_7646327973087300670_CH_0026.json",
+      "prior_card_exists": false,
+      "history_commits_found": 0,
+      "source_exists": true,
+      "action": "blocked_missing_artifact"
+    },
+    {
+      "chapter_no": 27,
+      "chapter_id": "FQ_7646327973087300670_CH_0027",
+      "canonical_path": "candidates/FQ_7646327973087300670/chapter_cards/FQ_7646327973087300670_CH_0027.json",
+      "prior_card_exists": false,
+      "history_commits_found": 0,
+      "source_exists": true,
+      "action": "blocked_missing_artifact"
+    },
+    {
+      "chapter_no": 28,
+      "chapter_id": "FQ_7646327973087300670_CH_0028",
+      "canonical_path": "candidates/FQ_7646327973087300670/chapter_cards/FQ_7646327973087300670_CH_0028.json",
+      "prior_card_exists": false,
+      "history_commits_found": 0,
+      "source_exists": true,
+      "action": "blocked_missing_artifact"
+    },
+    {
+      "chapter_no": 29,
+      "chapter_id": "FQ_7646327973087300670_CH_0029",
+      "canonical_path": "candidates/FQ_7646327973087300670/chapter_cards/FQ_7646327973087300670_CH_0029.json",
+      "prior_card_exists": false,
+      "history_commits_found": 0,
+      "source_exists": true,
+      "action": "blocked_missing_artifact"
+    },
+    {
+      "chapter_no": 30,
+      "chapter_id": "FQ_7646327973087300670_CH_0030",
+      "canonical_path": "candidates/FQ_7646327973087300670/chapter_cards/FQ_7646327973087300670_CH_0030.json",
+      "prior_card_exists": false,
+      "history_commits_found": 0,
+      "source_exists": true,
+      "action": "blocked_missing_artifact"
+    }
+  ],
+  "limitations": [
+    "正文存在不等于旧章节卡存在。",
+    "没有旧卡就不能做独立比较，也不能把新做的source-only卡冒充修正版。",
+    "本报告不生成章节卡，不覆盖任何旧结果。"
+  ]
+}
