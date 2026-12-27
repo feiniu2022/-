@@ -1,0 +1,98 @@
+{
+  "qa_type": "independent_qa",
+  "qa_version": "independent_qa_v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0311",
+  "chapter_no": 311,
+  "chapter_title": "第311章 讲规矩、谈感情",
+  "status": "needs_revision",
+  "training_eligible": false,
+  "original_card_untouched": true,
+  "source": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "line_range": [
+      28541,
+      28635
+    ],
+    "source_refs_boundary": {
+      "status": "verified",
+      "evidence": "章节首行=28541、末行=28635；与授权源main blob一致，范围未跨章。"
+    }
+  },
+  "compared_records": {
+    "candidate_card_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0311.json",
+    "candidate_card_baseline_commit": "82266daaec39b7c485336137d59fae60a742d790",
+    "primary_audit_path": "candidates/FQ_7501902210347830334/semantic_review/chapter_audits/FQ_7501902210347830334_CH_0311.json",
+    "primary_audit_status": "primary_source_evidence_audit",
+    "primary_audit_semantic_match": "supported_by_source_context",
+    "primary_audit_commit": "82266daaec39b7c485336137d59fae60a742d790"
+  },
+  "field_evidence": {
+    "perspective_or_decision_owner": {
+      "status": "supported",
+      "evidence": "李修远／张兴国／王志涛／黄伟"
+    },
+    "protagonist_and_action": {
+      "status": "supported",
+      "evidence": "李修远拒绝被副主任条件糊弄，起身离席施压，迫使张兴国改提经发办主任；王志涛被动在场，黄伟读懂并配合。"
+    },
+    "obstacle_or_resistance": {
+      "status": "supported",
+      "evidence": "张兴国以张副县长关系和现任主任为阻力，随后拦人、道歉并提出更高岗位。"
+    },
+    "action_reaction": {
+      "status": "supported",
+      "evidence": "李修远拒绝被副主任条件糊弄，起身离席施压，迫使张兴国改提经发办主任；王志涛被动在场，黄伟读懂并配合。"
+    },
+    "gain_cost": {
+      "status": "supported",
+      "evidence": "获得一个与煤林村项目对口的经发办主任提议；代价是公开介入乡镇人事并加深与张兴国的利益绑定，尚未正式批准。"
+    },
+    "relationship_change": {
+      "status": "supported",
+      "evidence": "张兴国从试图敷衍转为承认李修远难以糊弄；王志涛仍未从章内获得正式任命。"
+    },
+    "information_change": {
+      "status": "supported",
+      "evidence": "包间内确认副主任方案不可接受并出现经发办主任报价；接受、手续和县长会面均未发生。"
+    },
+    "ending_change": {
+      "status": "supported",
+      "evidence": "章末停在经发办主任作为新报价提出；下一压力是李修远是否接受、如何完成任命谈判。"
+    },
+    "next_pressure": {
+      "status": "supported",
+      "evidence": "章末停在经发办主任作为新报价提出；下一压力是李修远是否接受、如何完成任命谈判。"
+    },
+    "character_knowledge_scope": {
+      "status": "supported",
+      "evidence": "李修远、张兴国和在场者知道谈判；王志涛不掌握后续批准状态。"
+    },
+    "future_information_leakage": {
+      "status": "none_detected",
+      "evidence": "复核完整正文及相邻章边界；候选卡虽为泛化占位，但未把具体未发生结果写入本章。"
+    },
+    "reversal_or_out_of_order": {
+      "status": "none_detected",
+      "evidence": "章节首行=28541、末行=28635；与授权源main blob一致，范围未跨章。"
+    },
+    "source_refs_boundary": {
+      "status": "verified",
+      "evidence": "章节首行=28541、末行=28635；与授权源main blob一致，范围未跨章。"
+    }
+  },
+  "candidate_card_gaps": [
+    "首轮chapter_card主要由章名和通用模板占位，未准确记录本章主动选择/行动反应、具体阻力、收益与代价、关系和信息变化、章末状态、下一压力、角色知情边界。"
+  ],
+  "primary_audit_notes": [
+    "primary audit的‘争取到职位’应收窄为‘对方提出经发办主任’，不能写成已获任命。"
+  ],
+  "decision": {
+    "reason": "授权源行范围与candidate source_refs一致且章节边界闭合；但首轮结构卡仍是章名驱动的泛化占位，未覆盖本次要求的完整字段，因此标记needs_revision，不修改原卡，不进入训练库。",
+    "source_conflict": false,
+    "failure": false
+  }
+}
