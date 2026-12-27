@@ -1,0 +1,36 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_1632",
+  "chapter_no": 1632,
+  "chapter_key": "chapter_1632",
+  "title": "立即转院",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 123844,
+    "end_line": 123904
+  },
+  "version": "book06.semantic.v2",
+  "visibility": "author_visible",
+  "confidence": "limited_pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "周茜安排转院到上海，秦峰接受专业风险评估后推动转运程序。",
+  "protagonist_goal": "处理“立即转院”对应的廉政、家庭或灾情治理压力",
+  "protagonist_choice": "在家庭危机与公共救灾之间承担可见责任",
+  "obstacle": "周茜安排转院到上海",
+  "causal_chain": [
+    "周茜安排转院到上海",
+    "在家庭危机与公共救灾之间承担可见责任",
+    "秦峰接受专业风险评估后推动转运程序"
+  ],
+  "ending_change": "秦峰接受专业风险评估后推动转运程序",
+  "cost_or_constraint": "本章选择带来家庭、廉政或灾情治理代价，需以后续证据核验",
+  "next_pressure": "下一章继续处理灾情、组织责任或亲密关系后果",
+  "generalizable_rule_candidate": "让私人危机和公共治理互相产生后果，避免灾情只作为背景或情感装饰",
+  "not_for_training": true
+}
