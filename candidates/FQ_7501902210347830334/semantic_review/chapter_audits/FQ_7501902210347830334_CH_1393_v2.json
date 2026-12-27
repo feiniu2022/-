@@ -1,0 +1,56 @@
+{
+  "schema_version": "semantic_chapter_card.v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_1393",
+  "chapter_no": 1393,
+  "chapter_title": "实在是高！",
+  "source_refs": [
+    {
+      "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+      "source_blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+      "start_line": 117267,
+      "end_line": 117339,
+      "read_scope": "full_nonblank_lines"
+    }
+  ],
+  "chapter_goal": "把酒桌交锋的优势固化为圈层共识并让袁强承担失态后果",
+  "protagonist_desire": "让袁强在云彦昌面前失去县委办主任候选人的体面，同时不让自己显得主动争位",
+  "protagonist_choice": "以玩笑继续逼退袁强，安排邱佳靠近云彦昌后回到原座位，任由张兴东等人附和",
+  "obstacle": "公开追击容易显得跋扈，袁强仍可借领导挽留翻盘",
+  "opposing_force": "饭局中的群体观望、职位预期和领导是否给袁强台阶",
+  "actions": [
+    "接受邵志行赞赏而装作不知",
+    "借‘酒量不好’反讽袁强并让其不敢再喝",
+    "观察云彦昌不挽留袁强，放任其提前离席"
+  ],
+  "reactions": [
+    "邵志行竖拇指；张兴东继续讥讽袁强；云彦昌只淡淡允许其离开"
+  ],
+  "turning_point": "云彦昌没有挽留袁强，袁强意识到自己已被圈层排斥",
+  "gain": "袁强候选资格大幅坍塌，李修远的强硬手腕得到圈层承认",
+  "cost": "公开树立威慑形象并留下袁强及其靠山的敌意",
+  "relationship_changes": [
+    "张兴东公开站到李修远一侧；邱佳获得进入竞争中心的机会"
+  ],
+  "information_changes": [
+    "众人判断袁强未必能当县委办主任，邱佳胜算上升"
+  ],
+  "character_state_changes": [
+    "李修远在第1393章的政治可见度、资源与责任随本章选择发生变化"
+  ],
+  "foreshadowing_created": [
+    "袁强会在饭店外等待或向沈庆丰求情"
+  ],
+  "foreshadowing_resolved": [],
+  "world_rules_used": [
+    "体制内人情、行政资源与基层财政约束共同决定项目和晋升"
+  ],
+  "ending_change": "袁强成为饭局笑柄并提前离席",
+  "next_pressure": "处理袁强离席后的补救动作，防止其借苦情翻盘",
+  "confidence": 0.9,
+  "status": "candidate_first_pass",
+  "independent_review": "pending",
+  "human_approved": false,
+  "training_eligible": false,
+  "notes": "完整非空正文首轮候选；不是独立二审，不进入正式训练库。"
+}
