@@ -1,0 +1,37 @@
+{
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0583",
+  "physical_sequence": 583,
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "chapter_first_line": 52815,
+    "chapter_last_line": 52917,
+    "evidence_lines": [
+      52825,
+      52845,
+      52865,
+      52913
+    ]
+  },
+  "comparison": {
+    "candidate_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0583.json",
+    "candidate_commit": "09248c2d04ca62967d23967b92de1a0ca5a36271",
+    "baseline_status": "candidate_needs_model_review"
+  },
+  "observed": {
+    "perspective_or_decision_owner": "李修远／卢婷／王志涛／拆迁小组",
+    "choice_and_obstacle": "卢婷在朋友聚餐中观察男友圈子的分工与权力中心；周一李修远主持总结会，坚持六月初前完成动员，并要求成员列出实际困难。",
+    "consequence_or_change": "卢婷了解王志涛的组织关系，项目会议从报忧转入问题清单。"
+  },
+  "interpretation": {
+    "certainty_boundary_or_cost": "清淤五月中旬结束是预计；房租困难需后续审核，不代表所有户均符合补助。",
+    "possible_writing_rule": "用陌生人的观察揭露团队真实结构，再以问题盘点推动工作。"
+  },
+  "verification_scope": "本批按完整章节范围定位来源证据；语义判断是有来源的初审，不是逐句独立二审。",
+  "review_status": "primary_source_evidence_audit",
+  "independent_review": "pending",
+  "training_eligible": false,
+  "human_approved": false
+}
