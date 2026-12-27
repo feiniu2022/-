@@ -17,21 +17,22 @@
       "121-150",
       "151-180",
       "181-210",
-      "211-240"
+      "211-240",
+      "241-270"
     ],
-    "total_reviewed": 240
+    "total_reviewed": 270
   },
   "review": {
-    "semantic_cards_written": 240,
+    "semantic_cards_written": 270,
     "semantic_review_status": "completed",
     "reviewer": "subagent semantic review pass",
     "model_identity": "not_asserted",
     "independent_second_model_review": "pending",
     "raw_text_copied": false,
-    "model_review_status": "completed_first240"
+    "model_review_status": "completed_first270"
   },
   "audit": {
-    "structural_cards_with_semantic_audit": 240,
+    "structural_cards_with_semantic_audit": 270,
     "structural_fidelity": "low_to_medium",
     "common_defects": [
       "generic template beats",
@@ -80,18 +81,23 @@
       "221-226领导家庭未成年人安全、非正式信任与周茜关系重定义",
       "227-230碧山振兴三线计划、工业区资金、招商合规和合作社启动",
       "231-236祖坟/宗族调解、退休干部影响力与行政资源边界",
-      "237-240私人借款、公务项目垫资、水库溺水救援与危机后恋爱承诺"
+      "237-240私人借款、公务项目垫资、水库溺水救援与危机后恋爱承诺",
+      "241-243赵士荣关系资源、补贴程序与个人数据隐私",
+      "244-251未成年人夜间安全、自伤表达、饮酒和心理危机",
+      "252-259环保联合执法、无证生产、秘密复工与政治干预",
+      "260-266病重交接、实名举报、处分和派系背叛",
+      "267-270婚姻条件、冠山煤矿权力网络与带授权调任"
     ]
   },
   "coverage": {
-    "reviewed": 240,
+    "reviewed": 270,
     "failed": 0,
-    "remaining_chapters": 3392
+    "remaining_chapters": 3362
   },
-  "status": "partial_semantic_review_first240_completed",
+  "status": "partial_semantic_review_first270_completed",
   "next_step": "Continue semantic review in bounded batches and run independent second-model or human quality check before marking book semantic_complete.",
-  "updated_at": "2026-12-27T17:40:00.000Z",
-  "model_review_status": "completed_first240",
+  "updated_at": "2026-12-27T18:10:00.000Z",
+  "model_review_status": "completed_first270",
   "batches": [
     {
       "batch": "31-60",
@@ -218,6 +224,24 @@
         "227-230碧山振兴三线计划、工业区资金、招商合规和合作社启动",
         "231-236祖坟/宗族调解、退休干部影响力与行政资源边界",
         "237-240私人借款、公务项目垫资、水库溺水救援与危机后恋爱承诺"
+      ],
+      "status": "completed_needs_independent_second_pass"
+    },
+    {
+      "batch": "241-270",
+      "reviewed": 30,
+      "failed": 0,
+      "model_review_status": "completed",
+      "model_identity": "not_asserted",
+      "independent_review": "pending",
+      "structural_cards_reused": true,
+      "semantic_cards_regenerated": false,
+      "high_priority_flags": [
+        "241-243赵士荣关系资源、补贴程序与个人数据隐私",
+        "244-251未成年人夜间安全、自伤表达、饮酒和心理危机",
+        "252-259环保联合执法、无证生产、秘密复工与政治干预",
+        "260-266病重交接、实名举报、处分和派系背叛",
+        "267-270婚姻条件、冠山煤矿权力网络与带授权调任"
       ],
       "status": "completed_needs_independent_second_pass"
     }
