@@ -1,0 +1,37 @@
+{
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0596",
+  "physical_sequence": 596,
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "chapter_first_line": 53926,
+    "chapter_last_line": 54000,
+    "evidence_lines": [
+      53936,
+      53956,
+      53976,
+      53996
+    ]
+  },
+  "comparison": {
+    "candidate_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0596.json",
+    "candidate_commit": "09248c2d04ca62967d23967b92de1a0ca5a36271",
+    "baseline_status": "candidate_needs_model_review"
+  },
+  "observed": {
+    "perspective_or_decision_owner": "李修远／何明／吴依依／苏子莹",
+    "choice_and_obstacle": "何明出来寒暄让李修远有台阶结束尴尬，李修远随后扶醉酒的肖瑞并安排回宾馆；苏子莹提出返回中心镇。",
+    "consequence_or_change": "李修远避免伤害吴依依的公开体面，获得和苏子莹单独返回的机会。"
+  },
+  "interpretation": {
+    "certainty_boundary_or_cost": "何明并非主动设计解围；苏子莹的回镇决定并不证明情感承诺。",
+    "possible_writing_rule": "以旁人的普通礼节收束高压关系场景，再制造独处。"
+  },
+  "verification_scope": "本批按完整章节范围定位来源证据；语义判断是有来源的初审，不是逐句独立二审。",
+  "review_status": "primary_source_evidence_audit",
+  "independent_review": "pending",
+  "training_eligible": false,
+  "human_approved": false
+}
