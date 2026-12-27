@@ -1,0 +1,47 @@
+{
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0147",
+  "physical_sequence": 147,
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "chapter_first_line": 13131,
+    "chapter_last_line": 13237,
+    "evidence_lines": [
+      13133,
+      13137,
+      13141,
+      13145,
+      13155,
+      13159,
+      13165,
+      13173,
+      13181,
+      13187,
+      13197,
+      13221,
+      13231,
+      13233
+    ]
+  },
+  "comparison": {
+    "candidate_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0147.json",
+    "candidate_commit": "bc3b692bb4a1b221a3020962d04e61da2d58e2bc",
+    "baseline_status": "candidate_needs_model_review"
+  },
+  "observed": {
+    "perspective_or_decision_owner": "李修远／吴依依",
+    "choice_and_obstacle": "她向他转达自己的表述与可能的风险。他选择不主动向县领导解释，但预先想好被问时的应对；其间接受旧识提出的会面邀请。",
+    "consequence_or_change": "私人关系各自作出选择，旧人际线出现可能的协作入口，县领导果然在加班后询问传闻。"
+  },
+  "interpretation": {
+    "certainty_boundary_or_cost": "主角不知道报告者身份；会面邀请也不等于形成联盟。",
+    "possible_writing_rule": "一条信息既可让人物做好准备，也可拖延兑现，让后来的明确问题成为自然章末压力。"
+  },
+  "verification_scope": "全章节行范围已获取，语义判断针对所列证据行及其上下文，不是逐句独立二审。",
+  "review_status": "primary_source_evidence_audit",
+  "independent_review": "pending",
+  "training_eligible": false,
+  "human_approved": false
+}

@@ -1,0 +1,48 @@
+{
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0138",
+  "physical_sequence": 138,
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "chapter_first_line": 12262,
+    "chapter_last_line": 12344,
+    "evidence_lines": [
+      12266,
+      12268,
+      12270,
+      12272,
+      12282,
+      12284,
+      12288,
+      12296,
+      12300,
+      12304,
+      12312,
+      12320,
+      12324,
+      12332,
+      12340
+    ]
+  },
+  "comparison": {
+    "candidate_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0138.json",
+    "candidate_commit": "bc3b692bb4a1b221a3020962d04e61da2d58e2bc",
+    "baseline_status": "candidate_needs_model_review"
+  },
+  "observed": {
+    "perspective_or_decision_owner": "李修远与县领导／曲辉",
+    "choice_and_obstacle": "主角把收到的礼物视作旧冲突仍未结束的提醒，对手则遭原主任责备。新秘书初次工作时处理来访，并继续讨论本地农业税改。",
+    "consequence_or_change": "既有矛盾并未被升迁消除，新的工作场景也再次检验已展示的专业能力。"
+  },
+  "interpretation": {
+    "certainty_boundary_or_cost": "想处理原上司仅是打算；来访与讨论不代表已经改变当地政策。",
+    "possible_writing_rule": "阶段兑现后安排一项新岗位的日常义务，防止上一章奖励停留在身份数字。"
+  },
+  "verification_scope": "全章节行范围已获取，语义判断针对所列证据行及其上下文，不是逐句独立二审。",
+  "review_status": "primary_source_evidence_audit",
+  "independent_review": "pending",
+  "training_eligible": false,
+  "human_approved": false
+}

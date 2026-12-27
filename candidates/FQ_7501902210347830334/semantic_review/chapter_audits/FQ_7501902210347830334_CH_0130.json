@@ -1,0 +1,45 @@
+{
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0130",
+  "physical_sequence": 130,
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "chapter_first_line": 11538,
+    "chapter_last_line": 11632,
+    "evidence_lines": [
+      11552,
+      11556,
+      11564,
+      11572,
+      11580,
+      11588,
+      11596,
+      11598,
+      11604,
+      11612,
+      11620,
+      11626
+    ]
+  },
+  "comparison": {
+    "candidate_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0130.json",
+    "candidate_commit": "bc3b692bb4a1b221a3020962d04e61da2d58e2bc",
+    "baseline_status": "candidate_needs_model_review"
+  },
+  "observed": {
+    "perspective_or_decision_owner": "李修远／云彦昌",
+    "choice_and_obstacle": "见面时既有此前晨练的印象，又有发表文章带来的专业问题。他从写作缘由回答到农业议题，主动提出超出基本问答范围的判断。",
+    "consequence_or_change": "两项已铺垫的优势让他进入与热门者同等的比较，进一步论证的机会也随之出现。"
+  },
+  "interpretation": {
+    "certainty_boundary_or_cost": "本章终点是对方要求继续讲，不能把大胆表态直接等同于胜任。",
+    "possible_writing_rule": "回收两个互不相同的准备线，再将真正的能力验收变成一个新关口。"
+  },
+  "verification_scope": "全章节行范围已获取，语义判断针对所列证据行及其上下文，不是逐句独立二审。",
+  "review_status": "primary_source_evidence_audit",
+  "independent_review": "pending",
+  "training_eligible": false,
+  "human_approved": false
+}

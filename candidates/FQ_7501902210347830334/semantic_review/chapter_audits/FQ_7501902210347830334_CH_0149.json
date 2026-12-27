@@ -1,0 +1,47 @@
+{
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0149",
+  "physical_sequence": 149,
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "chapter_first_line": 13331,
+    "chapter_last_line": 13433,
+    "evidence_lines": [
+      13335,
+      13343,
+      13347,
+      13349,
+      13353,
+      13357,
+      13369,
+      13371,
+      13373,
+      13389,
+      13421,
+      13425,
+      13427,
+      13429
+    ]
+  },
+  "comparison": {
+    "candidate_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0149.json",
+    "candidate_commit": "bc3b692bb4a1b221a3020962d04e61da2d58e2bc",
+    "baseline_status": "candidate_needs_model_review"
+  },
+  "observed": {
+    "perspective_or_decision_owner": "李修远／罗毅",
+    "choice_and_obstacle": "县领导的疑虑暂时缓解，他却发现自己无法确认消息来源，于是把原有对立者视作优先处理目标。此后与处境不佳的旧领导赴宴，保持对话边界。",
+    "consequence_or_change": "本章解决了即时信任危机，却把旧冲突转为新的潜在合作线。"
+  },
+  "interpretation": {
+    "certainty_boundary_or_cost": "针对某人的决定不是查实其为传播者的证据；未宣布处理结果。",
+    "possible_writing_rule": "一个事件可以结束公共压力、保留私人不确定性，形成下一段动力。"
+  },
+  "verification_scope": "全章节行范围已获取，语义判断针对所列证据行及其上下文，不是逐句独立二审。",
+  "review_status": "primary_source_evidence_audit",
+  "independent_review": "pending",
+  "training_eligible": false,
+  "human_approved": false
+}

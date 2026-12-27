@@ -1,0 +1,44 @@
+{
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0128",
+  "physical_sequence": 128,
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "chapter_first_line": 11354,
+    "chapter_last_line": 11444,
+    "evidence_lines": [
+      11372,
+      11374,
+      11378,
+      11388,
+      11390,
+      11396,
+      11408,
+      11412,
+      11424,
+      11428,
+      11438
+    ]
+  },
+  "comparison": {
+    "candidate_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0128.json",
+    "candidate_commit": "bc3b692bb4a1b221a3020962d04e61da2d58e2bc",
+    "baseline_status": "candidate_needs_model_review"
+  },
+  "observed": {
+    "perspective_or_decision_owner": "云彦昌／应选者",
+    "choice_and_obstacle": "县领导分别面谈两位热门竞争者，比较履历、实际经历等能力后，仍要求扩大候选范围。消息不断传回综合科。",
+    "consequence_or_change": "竞争范围从传言中的两人扩展到其他年轻人，工作经验与学历成为不同优势。"
+  },
+  "interpretation": {
+    "certainty_boundary_or_cost": "各次谈话只是筛选的一部分；不能把候选人进出办公室直接写成淘汰。",
+    "possible_writing_rule": "让机会从单一路径扩展时使用具体筛选事件，而不是突然宣布旧热门失势。"
+  },
+  "verification_scope": "全章节行范围已获取，语义判断针对所列证据行及其上下文，不是逐句独立二审。",
+  "review_status": "primary_source_evidence_audit",
+  "independent_review": "pending",
+  "training_eligible": false,
+  "human_approved": false
+}

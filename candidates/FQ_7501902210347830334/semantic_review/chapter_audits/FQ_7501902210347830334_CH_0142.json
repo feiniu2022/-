@@ -1,0 +1,44 @@
+{
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0142",
+  "physical_sequence": 142,
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "chapter_first_line": 12630,
+    "chapter_last_line": 12724,
+    "evidence_lines": [
+      12644,
+      12648,
+      12652,
+      12656,
+      12672,
+      12676,
+      12680,
+      12688,
+      12696,
+      12712,
+      12720
+    ]
+  },
+  "comparison": {
+    "candidate_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0142.json",
+    "candidate_commit": "bc3b692bb4a1b221a3020962d04e61da2d58e2bc",
+    "baseline_status": "candidate_needs_model_review"
+  },
+  "observed": {
+    "perspective_or_decision_owner": "曲辉／庞志峰",
+    "choice_and_obstacle": "二人讨论所谓的恋爱关系，现有证据只是接触和传言。主任不为后续行动承担明确承诺，曲辉在自身位置可能受威胁的考虑下决定报告此事。",
+    "consequence_or_change": "办公室权力争议转向私人关系这个可能影响信任的议题，尚停留在计划层面。"
+  },
+  "interpretation": {
+    "certainty_boundary_or_cost": "动机和猜测不能当作实际恋爱证据；不把人物行为转换为现实举报策划。",
+    "possible_writing_rule": "让一个反对者必须衡量自身风险，且其结论显露认知缺口，压力才可信。"
+  },
+  "verification_scope": "全章节行范围已获取，语义判断针对所列证据行及其上下文，不是逐句独立二审。",
+  "review_status": "primary_source_evidence_audit",
+  "independent_review": "pending",
+  "training_eligible": false,
+  "human_approved": false
+}

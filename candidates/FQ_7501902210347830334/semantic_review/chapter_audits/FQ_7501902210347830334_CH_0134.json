@@ -1,0 +1,44 @@
+{
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0134",
+  "physical_sequence": 134,
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "chapter_first_line": 11914,
+    "chapter_last_line": 12000,
+    "evidence_lines": [
+      11916,
+      11922,
+      11924,
+      11928,
+      11934,
+      11940,
+      11944,
+      11972,
+      11980,
+      11984,
+      11996
+    ]
+  },
+  "comparison": {
+    "candidate_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0134.json",
+    "candidate_commit": "bc3b692bb4a1b221a3020962d04e61da2d58e2bc",
+    "baseline_status": "candidate_needs_model_review"
+  },
+  "observed": {
+    "perspective_or_decision_owner": "庞志峰／李修远与同事",
+    "choice_and_obstacle": "主任面对新的秘书角色，不能确定传达的要求是否来自县领导，最终选择不进门核实。主角回原科收拾物件，同事由此得知任职。",
+    "consequence_or_change": "权力关系已通过主任的退让和同僚反应显现，原办公位置即将改变。"
+  },
+  "interpretation": {
+    "certainty_boundary_or_cost": "主任的多种猜测仍是猜测；不能断言秘书以后拥有主任所担心的全部权力。",
+    "possible_writing_rule": "切换场景时让不同角色通过不同证据认知同一变化，既减重复又保留认知差。"
+  },
+  "verification_scope": "全章节行范围已获取，语义判断针对所列证据行及其上下文，不是逐句独立二审。",
+  "review_status": "primary_source_evidence_audit",
+  "independent_review": "pending",
+  "training_eligible": false,
+  "human_approved": false
+}

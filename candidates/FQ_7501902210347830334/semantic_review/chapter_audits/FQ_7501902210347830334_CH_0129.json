@@ -1,0 +1,44 @@
+{
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0129",
+  "physical_sequence": 129,
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "chapter_first_line": 11445,
+    "chapter_last_line": 11537,
+    "evidence_lines": [
+      11463,
+      11479,
+      11481,
+      11487,
+      11489,
+      11491,
+      11493,
+      11495,
+      11511,
+      11519,
+      11533
+    ]
+  },
+  "comparison": {
+    "candidate_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0129.json",
+    "candidate_commit": "bc3b692bb4a1b221a3020962d04e61da2d58e2bc",
+    "baseline_status": "candidate_needs_model_review"
+  },
+  "observed": {
+    "perspective_or_decision_owner": "庞志峰／云彦昌／李修远",
+    "choice_and_obstacle": "主任试图以已见完全部人员结束筛选，因为主角升迁会威胁自身控制力。县领导发现少了一人，主动追问，主任不得不补上机会。",
+    "consequence_or_change": "有意排除被更高权力发现；主角终于进入办公室，而此前的发表和晨练不是唯一障碍。"
+  },
+  "interpretation": {
+    "certainty_boundary_or_cost": "他得到的是面谈机会，不是入选结果；其对主任的怨怒不能算已实施报复。",
+    "possible_writing_rule": "让选人者掌握一项独立证据，可以反转中间人对信息入口的控制。"
+  },
+  "verification_scope": "全章节行范围已获取，语义判断针对所列证据行及其上下文，不是逐句独立二审。",
+  "review_status": "primary_source_evidence_audit",
+  "independent_review": "pending",
+  "training_eligible": false,
+  "human_approved": false
+}

@@ -1,0 +1,44 @@
+{
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0125",
+  "physical_sequence": 125,
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "chapter_first_line": 11083,
+    "chapter_last_line": 11171,
+    "evidence_lines": [
+      11093,
+      11101,
+      11117,
+      11125,
+      11127,
+      11129,
+      11133,
+      11141,
+      11149,
+      11161,
+      11165
+    ]
+  },
+  "comparison": {
+    "candidate_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0125.json",
+    "candidate_commit": "bc3b692bb4a1b221a3020962d04e61da2d58e2bc",
+    "baseline_status": "candidate_needs_model_review"
+  },
+  "observed": {
+    "perspective_or_decision_owner": "云彦昌／沈庆丰",
+    "choice_and_obstacle": "旧同学私下谈县情，新任者认为煤炭利益难调整，转而找农业农村工作的切口。对方的专长有限，话题转到身边人员。",
+    "consequence_or_change": "读者获得新任者的施政需求，也得知推荐关系并不能单独决定用人。"
+  },
+  "interpretation": {
+    "certainty_boundary_or_cost": "政策判断属于人物分析，不是作者对现实经济的事实结论；推荐没有转化为任命。",
+    "possible_writing_rule": "先给判定他人才能的角色建立真正需要解决的问题，后续选人才能有因果依据。"
+  },
+  "verification_scope": "全章节行范围已获取，语义判断针对所列证据行及其上下文，不是逐句独立二审。",
+  "review_status": "primary_source_evidence_audit",
+  "independent_review": "pending",
+  "training_eligible": false,
+  "human_approved": false
+}

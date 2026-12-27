@@ -1,0 +1,48 @@
+{
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0146",
+  "physical_sequence": 146,
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "chapter_first_line": 13040,
+    "chapter_last_line": 13130,
+    "evidence_lines": [
+      13048,
+      13058,
+      13064,
+      13066,
+      13074,
+      13090,
+      13096,
+      13098,
+      13110,
+      13112,
+      13116,
+      13118,
+      13120,
+      13124,
+      13126
+    ]
+  },
+  "comparison": {
+    "candidate_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0146.json",
+    "candidate_commit": "bc3b692bb4a1b221a3020962d04e61da2d58e2bc",
+    "baseline_status": "candidate_needs_model_review"
+  },
+  "observed": {
+    "perspective_or_decision_owner": "曲辉／云彦昌／谷凡蕾／吴依依",
+    "choice_and_obstacle": "曲辉借工作汇报提出恋爱传闻，云彦昌认为值得查证但未完全相信。同一问题也被另一位领导问及，她明确表示两人只是同事。",
+    "consequence_or_change": "私人关系第一次受到双方上级的实际询问，疑虑与确认信息同时存在。"
+  },
+  "interpretation": {
+    "certainty_boundary_or_cost": "两位领导的政治考虑并非恋爱成立的佐证；她的答复也不代表没有个人感情。",
+    "possible_writing_rule": "平行场景适合展示同一个传闻如何被不同利益方解读，不能由旁白把不确定性抹掉。"
+  },
+  "verification_scope": "全章节行范围已获取，语义判断针对所列证据行及其上下文，不是逐句独立二审。",
+  "review_status": "primary_source_evidence_audit",
+  "independent_review": "pending",
+  "training_eligible": false,
+  "human_approved": false
+}

@@ -1,0 +1,47 @@
+{
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0144",
+  "physical_sequence": 144,
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "chapter_first_line": 12842,
+    "chapter_last_line": 12944,
+    "evidence_lines": [
+      12844,
+      12850,
+      12860,
+      12868,
+      12892,
+      12898,
+      12900,
+      12908,
+      12918,
+      12920,
+      12922,
+      12924,
+      12928,
+      12932
+    ]
+  },
+  "comparison": {
+    "candidate_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0144.json",
+    "candidate_commit": "bc3b692bb4a1b221a3020962d04e61da2d58e2bc",
+    "baseline_status": "candidate_needs_model_review"
+  },
+  "observed": {
+    "perspective_or_decision_owner": "吴依依／李修远／陈桂根",
+    "choice_and_obstacle": "她看到冷淡短信后情绪异常。主角转入约定的晨练，但临时候选司机提出顺路接他时，他严肃拒绝，明确领导专车并非自己的福利。",
+    "consequence_or_change": "旧感情的失落延续，新的工作关系首次面对职务边界试探。"
+  },
+  "interpretation": {
+    "certainty_boundary_or_cost": "不能把越界的主动示好等同于证实司机有恶意；拒绝不等于解除任用。",
+    "possible_writing_rule": "将关系的抽象边界落实为读者熟悉的一件小事，并让看似便利的提议触发纠正。"
+  },
+  "verification_scope": "全章节行范围已获取，语义判断针对所列证据行及其上下文，不是逐句独立二审。",
+  "review_status": "primary_source_evidence_audit",
+  "independent_review": "pending",
+  "training_eligible": false,
+  "human_approved": false
+}

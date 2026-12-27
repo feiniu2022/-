@@ -1,0 +1,44 @@
+{
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0132",
+  "physical_sequence": 132,
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "chapter_first_line": 11720,
+    "chapter_last_line": 11808,
+    "evidence_lines": [
+      11730,
+      11732,
+      11738,
+      11752,
+      11754,
+      11756,
+      11762,
+      11770,
+      11790,
+      11794,
+      11802
+    ]
+  },
+  "comparison": {
+    "candidate_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0132.json",
+    "candidate_commit": "bc3b692bb4a1b221a3020962d04e61da2d58e2bc",
+    "baseline_status": "candidate_needs_model_review"
+  },
+  "observed": {
+    "perspective_or_decision_owner": "李修远／云彦昌",
+    "choice_and_obstacle": "他觉察过于自信可能逾越上下级礼节，但仍把农业问题的原因与解决方向讲完整；领导开始记录，并在结束处给出具体赞赏。",
+    "consequence_or_change": "最初考核者的行为从发问变为记笔记和鼓掌，主角的能力表达产生了可见反馈。"
+  },
+  "interpretation": {
+    "certainty_boundary_or_cost": "这是强认可，不是人事决定；政策设想尚未落地。",
+    "possible_writing_rule": "用听众行为改变来证明表达有效，避免让正文反复宣称主角很专业。"
+  },
+  "verification_scope": "全章节行范围已获取，语义判断针对所列证据行及其上下文，不是逐句独立二审。",
+  "review_status": "primary_source_evidence_audit",
+  "independent_review": "pending",
+  "training_eligible": false,
+  "human_approved": false
+}

@@ -1,0 +1,47 @@
+{
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0140",
+  "physical_sequence": 140,
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "chapter_first_line": 12440,
+    "chapter_last_line": 12524,
+    "evidence_lines": [
+      12442,
+      12446,
+      12448,
+      12458,
+      12474,
+      12476,
+      12482,
+      12488,
+      12490,
+      12496,
+      12498,
+      12510,
+      12514,
+      12520
+    ]
+  },
+  "comparison": {
+    "candidate_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0140.json",
+    "candidate_commit": "bc3b692bb4a1b221a3020962d04e61da2d58e2bc",
+    "baseline_status": "candidate_needs_model_review"
+  },
+  "observed": {
+    "perspective_or_decision_owner": "李修远／陈桂根／后勤人员",
+    "choice_and_obstacle": "他面谈临时候选司机，直接问履历里的疑点，听完本人解释后决定让他准备出车。随后接到县领导工作手机上的晚宴联系。",
+    "consequence_or_change": "人物从档案中被选择转为具体行动者，新秘书的工作联系已开始进入外部部门。"
+  },
+  "interpretation": {
+    "certainty_boundary_or_cost": "一次临时出车不是永久任用，更不是可靠性最终确认。",
+    "possible_writing_rule": "在第一眼判断之后增加当事人解释，让选择既有证据又保留未来验证。"
+  },
+  "verification_scope": "全章节行范围已获取，语义判断针对所列证据行及其上下文，不是逐句独立二审。",
+  "review_status": "primary_source_evidence_audit",
+  "independent_review": "pending",
+  "training_eligible": false,
+  "human_approved": false
+}

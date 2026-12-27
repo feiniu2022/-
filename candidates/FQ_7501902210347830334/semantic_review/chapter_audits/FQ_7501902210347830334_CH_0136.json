@@ -1,0 +1,47 @@
+{
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0136",
+  "physical_sequence": 136,
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "chapter_first_line": 12086,
+    "chapter_last_line": 12170,
+    "evidence_lines": [
+      12088,
+      12092,
+      12098,
+      12100,
+      12102,
+      12104,
+      12106,
+      12120,
+      12136,
+      12148,
+      12152,
+      12156,
+      12158,
+      12164
+    ]
+  },
+  "comparison": {
+    "candidate_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0136.json",
+    "candidate_commit": "bc3b692bb4a1b221a3020962d04e61da2d58e2bc",
+    "baseline_status": "candidate_needs_model_review"
+  },
+  "observed": {
+    "perspective_or_decision_owner": "李修远／王志涛／曲辉",
+    "choice_and_obstacle": "朋友答应搬物件，其他同事也看见协助新秘书工作的意义。未得知任命的人仍把清理办公室误认为普通科室工作，曲辉据此决定参与。",
+    "consequence_or_change": "同一个搬家行动既是新团队的可见信号，也是外部人物下一步误判的诱因。"
+  },
+  "interpretation": {
+    "certainty_boundary_or_cost": "不能将所有帮助者都认定为忠诚；热门人选的猜测与已经落定的任命不同步。",
+    "possible_writing_rule": "让同一日常行为因认知权限不同同时产生结盟和误会。"
+  },
+  "verification_scope": "全章节行范围已获取，语义判断针对所列证据行及其上下文，不是逐句独立二审。",
+  "review_status": "primary_source_evidence_audit",
+  "independent_review": "pending",
+  "training_eligible": false,
+  "human_approved": false
+}

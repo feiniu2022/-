@@ -1,0 +1,43 @@
+{
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0127",
+  "physical_sequence": 127,
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "chapter_first_line": 11271,
+    "chapter_last_line": 11353,
+    "evidence_lines": [
+      11297,
+      11305,
+      11307,
+      11309,
+      11313,
+      11321,
+      11329,
+      11337,
+      11341,
+      11345
+    ]
+  },
+  "comparison": {
+    "candidate_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0127.json",
+    "candidate_commit": "bc3b692bb4a1b221a3020962d04e61da2d58e2bc",
+    "baseline_status": "candidate_needs_model_review"
+  },
+  "observed": {
+    "perspective_or_decision_owner": "李修远／云彦昌／王志涛",
+    "choice_and_obstacle": "训练终于让主角被新县长主动留意；回单位他交付煤矿资料，会议结束后听到热门候选人已获召见，要求同事继续打听。",
+    "consequence_or_change": "此前刻意维持的日常行为获得真实的观察者；秘书名额由远期目标变成眼前的竞争。"
+  },
+  "interpretation": {
+    "certainty_boundary_or_cost": "领导欣赏锻炼行为不等于认可他的专业能力；进入办公室不等于选中。",
+    "possible_writing_rule": "前置行为先兑现成他人的注意，再让新的局势夺走人物从容感。"
+  },
+  "verification_scope": "全章节行范围已获取，语义判断针对所列证据行及其上下文，不是逐句独立二审。",
+  "review_status": "primary_source_evidence_audit",
+  "independent_review": "pending",
+  "training_eligible": false,
+  "human_approved": false
+}

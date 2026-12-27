@@ -1,0 +1,47 @@
+{
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0137",
+  "physical_sequence": 137,
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "chapter_first_line": 12171,
+    "chapter_last_line": 12261,
+    "evidence_lines": [
+      12177,
+      12183,
+      12185,
+      12189,
+      12191,
+      12205,
+      12213,
+      12225,
+      12229,
+      12237,
+      12245,
+      12253,
+      12255,
+      12257
+    ]
+  },
+  "comparison": {
+    "candidate_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0137.json",
+    "candidate_commit": "bc3b692bb4a1b221a3020962d04e61da2d58e2bc",
+    "baseline_status": "candidate_needs_model_review"
+  },
+  "observed": {
+    "perspective_or_decision_owner": "曲辉",
+    "choice_and_obstacle": "误以为抢着打扫能讨好未定的秘书，他主动送物与帮忙，却后来获知受益者正是竞争对手。上级又召见，他想取回物件而未获机会。",
+    "consequence_or_change": "原来用于示好的礼物成为错误判断的物证，人物必须面对出乎预期的受礼人。"
+  },
+  "interpretation": {
+    "certainty_boundary_or_cost": "笑料来自信息滞后及具体付出，不是人物突然失去全部判断能力。",
+    "possible_writing_rule": "打造误会喜剧时给错误者铺设合理但过期的信息，并用物件延长后果。"
+  },
+  "verification_scope": "全章节行范围已获取，语义判断针对所列证据行及其上下文，不是逐句独立二审。",
+  "review_status": "primary_source_evidence_audit",
+  "independent_review": "pending",
+  "training_eligible": false,
+  "human_approved": false
+}

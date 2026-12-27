@@ -1,0 +1,43 @@
+{
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0123",
+  "physical_sequence": 123,
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "chapter_first_line": 10917,
+    "chapter_last_line": 10993,
+    "evidence_lines": [
+      10927,
+      10929,
+      10931,
+      10933,
+      10943,
+      10951,
+      10971,
+      10973,
+      10975,
+      10977
+    ]
+  },
+  "comparison": {
+    "candidate_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0123.json",
+    "candidate_commit": "bc3b692bb4a1b221a3020962d04e61da2d58e2bc",
+    "baseline_status": "candidate_needs_model_review"
+  },
+  "observed": {
+    "perspective_or_decision_owner": "李修远／政府办主任",
+    "choice_and_obstacle": "传闻引来负责人在会议上要求约束言论，主角记录要求后继续参与新县长办公室准备。次晨跑步没遇到对方，但上班得到即将到任的通知。",
+    "consequence_or_change": "闲谈已影响正式会议气氛，新的工作任务和到任时间让竞争进入下一阶段。"
+  },
+  "interpretation": {
+    "certainty_boundary_or_cost": "笔记上的自律表态不代表此前没有参与传播；没遇见对方也不能断言具体原因。",
+    "possible_writing_rule": "同一个公开口径在不同角色行为里可以产生反差；用常规工作切换正式阶段。"
+  },
+  "verification_scope": "全章节行范围已获取，语义判断针对所列证据行及其上下文，不是逐句独立二审。",
+  "review_status": "primary_source_evidence_audit",
+  "independent_review": "pending",
+  "training_eligible": false,
+  "human_approved": false
+}

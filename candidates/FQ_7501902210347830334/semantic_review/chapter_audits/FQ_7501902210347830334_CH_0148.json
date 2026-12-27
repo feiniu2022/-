@@ -1,0 +1,45 @@
+{
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0148",
+  "physical_sequence": 148,
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "chapter_first_line": 13238,
+    "chapter_last_line": 13330,
+    "evidence_lines": [
+      13242,
+      13248,
+      13256,
+      13264,
+      13280,
+      13288,
+      13296,
+      13302,
+      13308,
+      13312,
+      13320,
+      13326
+    ]
+  },
+  "comparison": {
+    "candidate_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0148.json",
+    "candidate_commit": "bc3b692bb4a1b221a3020962d04e61da2d58e2bc",
+    "baseline_status": "candidate_needs_model_review"
+  },
+  "observed": {
+    "perspective_or_decision_owner": "李修远／云彦昌",
+    "choice_and_obstacle": "面对询问，他用求学恋爱、共同备考以及分手的经历解释自己当下的情感状态，最后否认与另一秘书存在恋爱关系，并申明工作重心。",
+    "consequence_or_change": "过去一段关系的经历被用来重新解释当前行为，听者对他的看法不再只由传闻支配。"
+  },
+  "interpretation": {
+    "certainty_boundary_or_cost": "这是当事人的叙述，听者的同情不验证所有旧事细节，更不能当作事实裁决。",
+    "possible_writing_rule": "适时让旧经历承担当前选择的因果说明，但区分人物自述、事实及听众反应。"
+  },
+  "verification_scope": "全章节行范围已获取，语义判断针对所列证据行及其上下文，不是逐句独立二审。",
+  "review_status": "primary_source_evidence_audit",
+  "independent_review": "pending",
+  "training_eligible": false,
+  "human_approved": false
+}

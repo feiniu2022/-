@@ -1,0 +1,44 @@
+{
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0135",
+  "physical_sequence": 135,
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "chapter_first_line": 12001,
+    "chapter_last_line": 12085,
+    "evidence_lines": [
+      12011,
+      12019,
+      12027,
+      12035,
+      12043,
+      12051,
+      12059,
+      12063,
+      12065,
+      12079,
+      12081
+    ]
+  },
+  "comparison": {
+    "candidate_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0135.json",
+    "candidate_commit": "bc3b692bb4a1b221a3020962d04e61da2d58e2bc",
+    "baseline_status": "candidate_needs_model_review"
+  },
+  "observed": {
+    "perspective_or_decision_owner": "李修远／原科同事",
+    "choice_and_obstacle": "新岗位公开后，他把祝贺转回工作合作，推迟庆祝并主动把曾受冷落的同事加入邀请。随后请一个落选朋友协助搬办公用品。",
+    "consequence_or_change": "原有对立出现缓和机会，同时失落的朋友被迫面对竞争结果。"
+  },
+  "interpretation": {
+    "certainty_boundary_or_cost": "邀请并非所有人已原谅旧事；搬东西的真实意义尚未被朋友完全理解。",
+    "possible_writing_rule": "身份升级后，庆祝安排本身也可以检验旧人际关系是否有变化。"
+  },
+  "verification_scope": "全章节行范围已获取，语义判断针对所列证据行及其上下文，不是逐句独立二审。",
+  "review_status": "primary_source_evidence_audit",
+  "independent_review": "pending",
+  "training_eligible": false,
+  "human_approved": false
+}

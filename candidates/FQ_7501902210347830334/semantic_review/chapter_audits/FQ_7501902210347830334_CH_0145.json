@@ -1,0 +1,47 @@
+{
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0145",
+  "physical_sequence": 145,
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "chapter_first_line": 12945,
+    "chapter_last_line": 13039,
+    "evidence_lines": [
+      12947,
+      12951,
+      12955,
+      12971,
+      12977,
+      12979,
+      12981,
+      12985,
+      12987,
+      13003,
+      13007,
+      13009,
+      13011,
+      13035
+    ]
+  },
+  "comparison": {
+    "candidate_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0145.json",
+    "candidate_commit": "bc3b692bb4a1b221a3020962d04e61da2d58e2bc",
+    "baseline_status": "candidate_needs_model_review"
+  },
+  "observed": {
+    "perspective_or_decision_owner": "李修远／家人",
+    "choice_and_obstacle": "拒绝用车提议后，他重新衡量司机判断力，并把职务带来的收受礼物风险告知父母。随后接到市里开会及乡镇调研安排。",
+    "consequence_or_change": "升职的家庭风险被明确告知，新职责也从办公室转向实际走访准备。"
+  },
+  "interpretation": {
+    "certainty_boundary_or_cost": "父母听过提醒并不能保证未来所有人情交往都稳妥；调研尚未发生。",
+    "possible_writing_rule": "家庭场景不必只承担庆祝，也可以使新身份的约束获得真实代价。"
+  },
+  "verification_scope": "全章节行范围已获取，语义判断针对所列证据行及其上下文，不是逐句独立二审。",
+  "review_status": "primary_source_evidence_audit",
+  "independent_review": "pending",
+  "training_eligible": false,
+  "human_approved": false
+}
