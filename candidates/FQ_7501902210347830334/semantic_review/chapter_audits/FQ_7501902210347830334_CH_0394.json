@@ -1,0 +1,41 @@
+{
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0394",
+  "physical_sequence": 394,
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "chapter_first_line": 36494,
+    "chapter_last_line": 36582,
+    "evidence_lines": [
+      36506,
+      36516,
+      36526,
+      36536,
+      36546,
+      36556,
+      36566,
+      36576
+    ]
+  },
+  "comparison": {
+    "candidate_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0394.json",
+    "candidate_commit": "6d0d202408e4353484776043eacc2094e05abedf",
+    "baseline_status": "candidate_needs_model_review"
+  },
+  "observed": {
+    "perspective_or_decision_owner": "李修远／庞志峰／赵慧兰",
+    "choice_and_obstacle": "主任用“最适合去”敷衍赵慧兰，主角以县政府做表率和最艰苦乡镇的原则为县长提供口径。",
+    "consequence_or_change": "选择被包装成公平原则，实际目标逐渐锁定。"
+  },
+  "interpretation": {
+    "certainty_boundary_or_cost": "没有明确说赵慧兰已被内定，需保留权力过程。",
+    "possible_writing_rule": "用原则语言遮住人事算计。"
+  },
+  "verification_scope": "本批按完整章节范围定位证据点；语义判断是有来源的初审，不是逐句独立二审。",
+  "review_status": "primary_source_evidence_audit",
+  "independent_review": "pending",
+  "training_eligible": false,
+  "human_approved": false
+}

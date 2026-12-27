@@ -1,0 +1,41 @@
+{
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0393",
+  "physical_sequence": 393,
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "chapter_first_line": 36395,
+    "chapter_last_line": 36493,
+    "evidence_lines": [
+      36407,
+      36417,
+      36427,
+      36437,
+      36447,
+      36457,
+      36467,
+      36477
+    ]
+  },
+  "comparison": {
+    "candidate_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0393.json",
+    "candidate_commit": "6d0d202408e4353484776043eacc2094e05abedf",
+    "baseline_status": "candidate_needs_model_review"
+  },
+  "observed": {
+    "perspective_or_decision_owner": "李修远／庞志峰／赵慧兰",
+    "choice_and_obstacle": "文件发布后各方猜测，主角保护支持者并让赵慧兰以为只是挂名；主任也察觉她可能被选。",
+    "consequence_or_change": "政策从口号变成个人风险，旧权力关系再次紧张。"
+  },
+  "interpretation": {
+    "certainty_boundary_or_cost": "候选名单尚未正式公布。",
+    "possible_writing_rule": "让政策的统一口径在不同人眼里有不同意义。"
+  },
+  "verification_scope": "本批按完整章节范围定位证据点；语义判断是有来源的初审，不是逐句独立二审。",
+  "review_status": "primary_source_evidence_audit",
+  "independent_review": "pending",
+  "training_eligible": false,
+  "human_approved": false
+}

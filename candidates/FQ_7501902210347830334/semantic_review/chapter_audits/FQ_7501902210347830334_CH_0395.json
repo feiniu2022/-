@@ -1,0 +1,41 @@
+{
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0395",
+  "physical_sequence": 395,
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "chapter_first_line": 36583,
+    "chapter_last_line": 36671,
+    "evidence_lines": [
+      36595,
+      36605,
+      36615,
+      36625,
+      36635,
+      36645,
+      36655,
+      36665
+    ]
+  },
+  "comparison": {
+    "candidate_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0395.json",
+    "candidate_commit": "6d0d202408e4353484776043eacc2094e05abedf",
+    "baseline_status": "candidate_needs_model_review"
+  },
+  "observed": {
+    "perspective_or_decision_owner": "李修远／庞志峰",
+    "choice_and_obstacle": "主角向主任透露县长要求避免选择性下基层，并暗示综合科人员接班；主任意识到自己已无法反对。",
+    "consequence_or_change": "李修远把外放和内部接班一次性安排。"
+  },
+  "interpretation": {
+    "certainty_boundary_or_cost": "主任仍需配合，不等于完全服从。",
+    "possible_writing_rule": "让一次谈话同时改变两条人事线。"
+  },
+  "verification_scope": "本批按完整章节范围定位证据点；语义判断是有来源的初审，不是逐句独立二审。",
+  "review_status": "primary_source_evidence_audit",
+  "independent_review": "pending",
+  "training_eligible": false,
+  "human_approved": false
+}

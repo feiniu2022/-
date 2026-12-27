@@ -1,0 +1,41 @@
+{
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0402",
+  "physical_sequence": 402,
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "chapter_first_line": 37212,
+    "chapter_last_line": 37308,
+    "evidence_lines": [
+      37224,
+      37234,
+      37244,
+      37254,
+      37264,
+      37274,
+      37284,
+      37294
+    ]
+  },
+  "comparison": {
+    "candidate_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0402.json",
+    "candidate_commit": "6d0d202408e4353484776043eacc2094e05abedf",
+    "baseline_status": "candidate_needs_model_review"
+  },
+  "observed": {
+    "perspective_or_decision_owner": "李修远／云彦昌／同事",
+    "choice_and_obstacle": "各方为主角送行，主角继续为县长服务并向同事告别。",
+    "consequence_or_change": "离任情绪和工作交接并行。"
+  },
+  "interpretation": {
+    "certainty_boundary_or_cost": "送行不是已经离岗。",
+    "possible_writing_rule": "用不同人的送行表现关系层次。"
+  },
+  "verification_scope": "本批按完整章节范围定位证据点；语义判断是有来源的初审，不是逐句独立二审。",
+  "review_status": "primary_source_evidence_audit",
+  "independent_review": "pending",
+  "training_eligible": false,
+  "human_approved": false
+}

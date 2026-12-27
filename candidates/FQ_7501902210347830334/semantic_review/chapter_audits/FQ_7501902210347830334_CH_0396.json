@@ -1,0 +1,41 @@
+{
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0396",
+  "physical_sequence": 396,
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "chapter_first_line": 36672,
+    "chapter_last_line": 36752,
+    "evidence_lines": [
+      36684,
+      36694,
+      36704,
+      36714,
+      36724,
+      36734,
+      36744,
+      36748
+    ]
+  },
+  "comparison": {
+    "candidate_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0396.json",
+    "candidate_commit": "6d0d202408e4353484776043eacc2094e05abedf",
+    "baseline_status": "candidate_needs_model_review"
+  },
+  "observed": {
+    "perspective_or_decision_owner": "李修远／庞志峰",
+    "choice_and_obstacle": "主角明确自己将去最艰苦乡镇，主任松口并获得接班安排；双方从敌对转成利益无冲突。",
+    "consequence_or_change": "旧敌在主角离开前实现暂时和解。"
+  },
+  "interpretation": {
+    "certainty_boundary_or_cost": "和解基于利益，不是感情。",
+    "possible_writing_rule": "让关系变化有明确利益根源。"
+  },
+  "verification_scope": "本批按完整章节范围定位证据点；语义判断是有来源的初审，不是逐句独立二审。",
+  "review_status": "primary_source_evidence_audit",
+  "independent_review": "pending",
+  "training_eligible": false,
+  "human_approved": false
+}

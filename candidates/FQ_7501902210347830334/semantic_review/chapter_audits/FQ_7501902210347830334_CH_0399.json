@@ -1,0 +1,40 @@
+{
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0399",
+  "physical_sequence": 399,
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "chapter_first_line": 36937,
+    "chapter_last_line": 37033,
+    "evidence_lines": [
+      36949,
+      36959,
+      36969,
+      36979,
+      36989,
+      37009,
+      37019
+    ]
+  },
+  "comparison": {
+    "candidate_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0399.json",
+    "candidate_commit": "6d0d202408e4353484776043eacc2094e05abedf",
+    "baseline_status": "candidate_needs_model_review"
+  },
+  "observed": {
+    "perspective_or_decision_owner": "林静雅／李修远／赵慧兰",
+    "choice_and_obstacle": "林静雅出发，县政府继续统计名单；同事讽刺“政府办是大善人”，赵慧兰等待谈话。",
+    "consequence_or_change": "下基层从计划变成离开行动，剩余人员等待揭晓。"
+  },
+  "interpretation": {
+    "certainty_boundary_or_cost": "名单上交不等于所有人已出发。",
+    "possible_writing_rule": "用不同人物的离开和等待制造章末压力。"
+  },
+  "verification_scope": "本批按完整章节范围定位证据点；语义判断是有来源的初审，不是逐句独立二审。",
+  "review_status": "primary_source_evidence_audit",
+  "independent_review": "pending",
+  "training_eligible": false,
+  "human_approved": false
+}

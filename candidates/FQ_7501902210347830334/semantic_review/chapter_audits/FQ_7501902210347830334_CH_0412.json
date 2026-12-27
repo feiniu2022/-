@@ -1,0 +1,41 @@
+{
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0412",
+  "physical_sequence": 412,
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "chapter_first_line": 38162,
+    "chapter_last_line": 38260,
+    "evidence_lines": [
+      38174,
+      38184,
+      38194,
+      38204,
+      38214,
+      38224,
+      38234,
+      38244
+    ]
+  },
+  "comparison": {
+    "candidate_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0412.json",
+    "candidate_commit": "6d0d202408e4353484776043eacc2094e05abedf",
+    "baseline_status": "candidate_needs_model_review"
+  },
+  "observed": {
+    "perspective_or_decision_owner": "侯鹏／李修远／张兴国",
+    "choice_and_obstacle": "镇长对主角保持客气但有成见，党政办安排办公室与玻璃门；主角使用“多帮忙”而非“支持”来试探。",
+    "consequence_or_change": "新岗位的权力边界通过称呼和办公空间显现。"
+  },
+  "interpretation": {
+    "certainty_boundary_or_cost": "侯鹏态度尚未公开对抗。",
+    "possible_writing_rule": "用称呼和门禁表现组织隔阂。"
+  },
+  "verification_scope": "本批按完整章节范围定位证据点；语义判断是有来源的初审，不是逐句独立二审。",
+  "review_status": "primary_source_evidence_audit",
+  "independent_review": "pending",
+  "training_eligible": false,
+  "human_approved": false
+}
