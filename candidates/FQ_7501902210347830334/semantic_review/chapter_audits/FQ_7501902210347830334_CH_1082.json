@@ -1,0 +1,60 @@
+{
+  "schema_version": "semantic_chapter_card.v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_1082",
+  "chapter_no": 1082,
+  "chapter_title": "好人呐！",
+  "source_refs": [
+    {
+      "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+      "source_blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+      "start_line": 93352,
+      "end_line": 93432,
+      "read_scope": "full_nonblank_lines"
+    }
+  ],
+  "chapter_goal": "回梅林村与苏子莹会合并确认延长支教的好消息",
+  "protagonist_desire": "巩固感情并把高层认可转成未来空间",
+  "protagonist_choice": "连夜叫车回村并进入苏子莹房间听取消息",
+  "obstacle": "深夜疲劳、男女关系的公开影响与往返安排",
+  "opposing_force": "时间、乡村环境的礼序和调研结束后的政治余波",
+  "actions": [
+    "叫黄伟送自己回梅林村",
+    "与苏子莹确认梁泽群要求她多留一年",
+    "安排保管梁泽群墨宝",
+    "次日清晨赶往市里送行"
+  ],
+  "reactions": [
+    "黄伟立即响应",
+    "两人共同兴奋，李修远称梁泽群是好人",
+    "张兴东郑重保管题字"
+  ],
+  "turning_point": "第二天清晨李修远与云彦昌赶到酒店送行",
+  "gain": "恋爱关系获得至少一年的合法缓冲，政治资源继续保留",
+  "cost": "夜间往返和早起造成疲劳，私人关系仍需谨慎",
+  "relationship_changes": [
+    "李修远与苏子莹的共同计划更明确"
+  ],
+  "information_changes": [
+    "省级调研余波将转向宣传和人事",
+    "梁泽群墨宝将装裱并留在梅林村"
+  ],
+  "character_state_changes": [
+    "李修远的政治可见度、资源和责任随本章推进而变化"
+  ],
+  "foreshadowing_created": [
+    "完成省级团队送行并接受采访"
+  ],
+  "foreshadowing_resolved": [],
+  "world_rules_used": [
+    "体制内礼序、宣传、任职年限与人情关系规则"
+  ],
+  "ending_change": "第二天清晨李修远与云彦昌赶到酒店送行",
+  "next_pressure": "完成省级团队送行并接受采访",
+  "confidence": 0.9,
+  "status": "candidate_first_pass",
+  "independent_review": "pending",
+  "human_approved": false,
+  "training_eligible": false,
+  "notes": "完整非空正文首轮候选；不是独立二审，不进入正式训练库。"
+}
