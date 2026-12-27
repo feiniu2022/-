@@ -1,0 +1,37 @@
+{
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0837",
+  "physical_sequence": 837,
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "chapter_first_line": 74235,
+    "chapter_last_line": 74311,
+    "evidence_lines": [
+      74237,
+      74271,
+      74303,
+      74307
+    ]
+  },
+  "comparison": {
+    "candidate_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0837.json",
+    "candidate_commit": "09248c2d04ca62967d23967b92de1a0ca5a36271",
+    "baseline_status": "candidate_needs_model_review"
+  },
+  "observed": {
+    "perspective_or_decision_owner": "苏子莹、李修远、吴依依、李博阳",
+    "choice_and_obstacle": "苏子莹因李修远迟迟不表白而向闺蜜咨询，李修远分析她家庭背景；阻力是身份差距和感情不确定。",
+    "consequence_or_change": "双方都意识到关系背后有家庭和阶层信息。"
+  },
+  "interpretation": {
+    "certainty_boundary_or_cost": "家庭背景是主角推断，未完全证实。",
+    "possible_writing_rule": "让感情复杂度来自现实背景，而非误会。"
+  },
+  "verification_scope": "本批按完整章节范围和实际标题行定位来源证据；语义判断是有来源的初审，不是逐句独立二审，也不是外部模型结论。",
+  "review_status": "primary_source_evidence_audit",
+  "independent_review": "pending",
+  "training_eligible": false,
+  "human_approved": false
+}

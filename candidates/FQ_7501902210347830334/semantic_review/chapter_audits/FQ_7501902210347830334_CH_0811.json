@@ -1,0 +1,38 @@
+{
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0811",
+  "physical_sequence": 811,
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "chapter_first_line": 72195,
+    "chapter_last_line": 72273,
+    "evidence_lines": [
+      72197,
+      72231,
+      72233,
+      72265,
+      72269
+    ]
+  },
+  "comparison": {
+    "candidate_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0811.json",
+    "candidate_commit": "09248c2d04ca62967d23967b92de1a0ca5a36271",
+    "baseline_status": "candidate_needs_model_review"
+  },
+  "observed": {
+    "perspective_or_decision_owner": "李修远、张兴国、侯鹏",
+    "choice_and_obstacle": "张兴国主持人事调整并接受张兴东任命，侯鹏意识到下项议题将削弱自己；阻力是权力空间即将被瓜分。",
+    "consequence_or_change": "党政办主任和多个部门调整被提上议程，侯鹏确认会议针对自己。"
+  },
+  "interpretation": {
+    "certainty_boundary_or_cost": "具体任命尚未全部宣布；侯鹏的预感不是事实结论。",
+    "possible_writing_rule": "让人事会议先通过对手表情和预感制造悬念。"
+  },
+  "verification_scope": "本批按完整章节范围和实际标题行定位来源证据；语义判断是有来源的初审，不是逐句独立二审，也不是外部模型结论。",
+  "review_status": "primary_source_evidence_audit",
+  "independent_review": "pending",
+  "training_eligible": false,
+  "human_approved": false
+}

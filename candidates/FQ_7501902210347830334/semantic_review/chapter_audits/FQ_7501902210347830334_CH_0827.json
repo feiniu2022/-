@@ -1,0 +1,37 @@
+{
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0827",
+  "physical_sequence": 827,
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "chapter_first_line": 73453,
+    "chapter_last_line": 73527,
+    "evidence_lines": [
+      73453,
+      73490,
+      73523,
+      73525
+    ]
+  },
+  "comparison": {
+    "candidate_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0827.json",
+    "candidate_commit": "09248c2d04ca62967d23967b92de1a0ca5a36271",
+    "baseline_status": "candidate_needs_model_review"
+  },
+  "observed": {
+    "perspective_or_decision_owner": "李修远、苏子莹、同事",
+    "choice_and_obstacle": "某个话题触及敏感边界，李修远让对方停止，维护关系或场合秩序；阻力是玩笑越界。",
+    "consequence_or_change": "避免尴尬升级，人物边界变清晰。"
+  },
+  "interpretation": {
+    "certainty_boundary_or_cost": "没有造成长期冲突的证据。",
+    "possible_writing_rule": "让人物用简短制止展示边界，而不是靠解释。"
+  },
+  "verification_scope": "本批按完整章节范围和实际标题行定位来源证据；语义判断是有来源的初审，不是逐句独立二审，也不是外部模型结论。",
+  "review_status": "primary_source_evidence_audit",
+  "independent_review": "pending",
+  "training_eligible": false,
+  "human_approved": false
+}

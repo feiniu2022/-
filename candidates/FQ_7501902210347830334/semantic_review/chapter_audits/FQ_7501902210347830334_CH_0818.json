@@ -1,0 +1,37 @@
+{
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0818",
+  "physical_sequence": 818,
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "chapter_first_line": 72760,
+    "chapter_last_line": 72846,
+    "evidence_lines": [
+      72762,
+      72800,
+      72840,
+      72842
+    ]
+  },
+  "comparison": {
+    "candidate_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0818.json",
+    "candidate_commit": "09248c2d04ca62967d23967b92de1a0ca5a36271",
+    "baseline_status": "candidate_needs_model_review"
+  },
+  "observed": {
+    "perspective_or_decision_owner": "李修远、苏子莹",
+    "choice_and_obstacle": "李修远提前到车站送水并利用门卫调侃，接到苏子莹后牵手；阻力是公众场合和关系未明。",
+    "consequence_or_change": "两人重逢后的亲密动作自然发生，情感温度提升。"
+  },
+  "interpretation": {
+    "certainty_boundary_or_cost": "门卫助攻不等于外界确认，牵手仍非正式恋爱。",
+    "possible_writing_rule": "用等待、汗水和小动作替代夸张告白。"
+  },
+  "verification_scope": "本批按完整章节范围和实际标题行定位来源证据；语义判断是有来源的初审，不是逐句独立二审，也不是外部模型结论。",
+  "review_status": "primary_source_evidence_audit",
+  "independent_review": "pending",
+  "training_eligible": false,
+  "human_approved": false
+}
