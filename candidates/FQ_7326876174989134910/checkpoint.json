@@ -14,11 +14,11 @@
   "extra_chapter_like_sections": 67,
   "source_coverage": 1,
   "status": "completed_with_metadata_note",
-  "semantic_status": "candidate_1_810_with_failure",
-  "next_action": "semantic review sequence 811-977; repair sequence223 source gap",
+  "semantic_status": "candidate_1_840_with_failure_and_qa_exception",
+  "next_action": "继续841–977的候选分析；独立复核811–840；781–810退回复查；223空正文单列",
   "source_blob_sha": "59a79317c8915975cebf2ab32b670b4b6b1e5018",
   "note": "Physical sequence 1..977 preserved. No chapter content invented for missing numbers.",
-  "updated_at": "2026-12-27T17:26:11.076Z",
+  "updated_at": "2026-12-27T19:04:26.949Z",
   "semantic_review": {
     "status": "candidate_with_failure",
     "reviewed_ranges": [
@@ -48,13 +48,14 @@
       "691-720",
       "721-750",
       "751-780",
-      "781-810"
+      "781-810",
+      "811-840"
     ],
-    "processed_count": 810,
-    "verified_count": 809,
+    "processed_count": 840,
+    "verified_count": null,
     "failed_count": 1,
-    "last_reviewed_sequence": 810,
-    "next_unreviewed_sequence": 811,
+    "last_reviewed_sequence": 840,
+    "next_unreviewed_sequence": 841,
     "batch_files": [
       "semantic_review/semantic_review_001_030.jsonl",
       "semantic_review/semantic_review_031_060.jsonl",
@@ -82,7 +83,8 @@
       "semantic_review/semantic_review_691_720.jsonl",
       "semantic_review/semantic_review_721_750.jsonl",
       "semantic_review/semantic_review_751_780.jsonl",
-      "semantic_review/semantic_review_781_810.jsonl"
+      "semantic_review/semantic_review_781_810.jsonl",
+      "semantic_review/semantic_review_811_840.jsonl"
     ],
     "risk_flag_counts": {
       "embedded_end_note": 1,
@@ -660,6 +662,11 @@
       "travel_safety": 1,
       "emotional_contagion": 2,
       "depression_support": 1
-    }
+    },
+    "legacy_verified_count_before_811": 809,
+    "verified_count_semantics": "旧值809不构成独立语义验收，未核实全体独立通过数；本次独立通过新增0。",
+    "quality_exceptions": [
+      "semantic_review/qa/781_810_template_exception.json"
+    ]
   }
 }

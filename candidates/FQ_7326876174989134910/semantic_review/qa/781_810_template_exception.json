@@ -1,0 +1,22 @@
+{
+  "book_id": "FQ_7326876174989134910",
+  "kind": "prior_batch_quality_exception",
+  "compared_at": "4b34187926eac1fe1f371ecd1920ac169514b388",
+  "batch": "781-810",
+  "total_rows": 30,
+  "method": "对每个语义字段分别进行JSON精确相等去重。",
+  "unique_values": {
+    "narrative_summary": 30,
+    "protagonist_goal": 1,
+    "main_conflict": 1,
+    "causal_chain": 1,
+    "outcome": 1,
+    "character_state_delta": 1,
+    "information_reveal": 1,
+    "continuity_in": 1,
+    "continuity_out": 1,
+    "reader_hook": 1
+  },
+  "decision": "30条退回二次复核，不删除，不重写历史。不得将旧verified_count当作独立语义验收数。其余旧批次未在本次逐批核验，不能外推。",
+  "training_eligible": false
+}

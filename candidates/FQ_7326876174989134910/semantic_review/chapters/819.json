@@ -1,0 +1,35 @@
+{
+  "review_version": "book05.semantic-evidence-candidate.v2",
+  "book_id": "FQ_7326876174989134910",
+  "sequence": 819,
+  "chapter_key": "chapter_824",
+  "title": "【篇外：】提升灵魂的实力",
+  "source_blob_sha": "59a79317c8915975cebf2ab32b670b4b6b1e5018",
+  "source_span": {
+    "start_char": 1255288,
+    "end_char": 1258359,
+    "char_count": 3071,
+    "body_char_count": 2942
+  },
+  "source_refs": [
+    {
+      "start_char": 1255310,
+      "end_char": 1255344
+    },
+    {
+      "start_char": 1258028,
+      "end_char": 1258070
+    }
+  ],
+  "offset_unit": "UTF-16, CRLF retained; half-open",
+  "form": "隐喻串联",
+  "pressure_or_question": "如何理解难以观察的内在变化，是长篇说明的起点。",
+  "choice_or_discourse_move": "讲述者连续用领地、住所和日常身体感受打比方，随后切换到号码轶事。",
+  "outcome_and_limits": "隐喻降低理解门槛，但没有证明文中声称的身心效果；后半段存在离题风险。",
+  "visibility": "author_visible",
+  "review_status": "candidate",
+  "independent_review": "pending",
+  "training_eligible": false,
+  "confidence": "provisional",
+  "method": "抽象候选；从固定源文件定位完整边界，审阅跨章内的分布式证据片段。不是对全文每句的独立核验。"
+}

@@ -1,0 +1,35 @@
+{
+  "review_version": "book05.semantic-evidence-candidate.v2",
+  "book_id": "FQ_7326876174989134910",
+  "sequence": 836,
+  "chapter_key": "chapter_841",
+  "title": "【篇外：口碑和人设】",
+  "source_blob_sha": "59a79317c8915975cebf2ab32b670b4b6b1e5018",
+  "source_span": {
+    "start_char": 1295573,
+    "end_char": 1296910,
+    "char_count": 1337,
+    "body_char_count": 1272
+  },
+  "source_refs": [
+    {
+      "start_char": 1296374,
+      "end_char": 1296427
+    },
+    {
+      "start_char": 1296786,
+      "end_char": 1296807
+    }
+  ],
+  "offset_unit": "UTF-16, CRLF retained; half-open",
+  "form": "可信度辨别",
+  "pressure_or_question": "相似名号和道德说辞让读者难以判断谁值得信任。",
+  "choice_or_discourse_move": "以冒名或仿冒风险为反例，将外部形成的评价与自己给自己贴的招牌分开。",
+  "outcome_and_limits": "读者得到的是判断信息来源的原则，非某个主体身份已被核验的结论。",
+  "visibility": "author_visible",
+  "review_status": "candidate",
+  "independent_review": "pending",
+  "training_eligible": false,
+  "confidence": "provisional",
+  "method": "抽象候选；从固定源文件定位完整边界，审阅跨章内的分布式证据片段。不是对全文每句的独立核验。"
+}

@@ -1,0 +1,35 @@
+{
+  "review_version": "book05.semantic-evidence-candidate.v2",
+  "book_id": "FQ_7326876174989134910",
+  "sequence": 826,
+  "chapter_key": "chapter_831",
+  "title": "【篇外：】让自己变得更好",
+  "source_blob_sha": "59a79317c8915975cebf2ab32b670b4b6b1e5018",
+  "source_span": {
+    "start_char": 1271615,
+    "end_char": 1273564,
+    "char_count": 1949,
+    "body_char_count": 1863
+  },
+  "source_refs": [
+    {
+      "start_char": 1271742,
+      "end_char": 1271771
+    },
+    {
+      "start_char": 1273534,
+      "end_char": 1273561
+    }
+  ],
+  "offset_unit": "UTF-16, CRLF retained; half-open",
+  "form": "作者转场",
+  "pressure_or_question": "反复被问同一身份问题后，答疑者不再把证明身份当成互动重点。",
+  "choice_or_discourse_move": "她引导读者衡量内容是否有用，并用自己计算、复核日期的往事举例。",
+  "outcome_and_limits": "最后直接改变更新预期：由打卡连更转为有空再写。",
+  "visibility": "author_visible",
+  "review_status": "candidate",
+  "independent_review": "pending",
+  "training_eligible": false,
+  "confidence": "provisional",
+  "method": "抽象候选；从固定源文件定位完整边界，审阅跨章内的分布式证据片段。不是对全文每句的独立核验。"
+}

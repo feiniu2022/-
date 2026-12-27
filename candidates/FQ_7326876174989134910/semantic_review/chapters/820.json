@@ -1,0 +1,35 @@
+{
+  "review_version": "book05.semantic-evidence-candidate.v2",
+  "book_id": "FQ_7326876174989134910",
+  "sequence": 820,
+  "chapter_key": "chapter_825",
+  "title": "长在表面是好事儿",
+  "source_blob_sha": "59a79317c8915975cebf2ab32b670b4b6b1e5018",
+  "source_span": {
+    "start_char": 1258359,
+    "end_char": 1260121,
+    "char_count": 1762,
+    "body_char_count": 1673
+  },
+  "source_refs": [
+    {
+      "start_char": 1258973,
+      "end_char": 1258993
+    },
+    {
+      "start_char": 1259599,
+      "end_char": 1259652
+    }
+  ],
+  "offset_unit": "UTF-16, CRLF retained; half-open",
+  "form": "协商回场",
+  "pressure_or_question": "先前未能当众回答的美容问题回到店主和讲述者之间，触及店铺收入。",
+  "choice_or_discourse_move": "讲述者解释自己的犹豫并要求对方考察既有经验，店主仍不愿放弃盈利项目。",
+  "outcome_and_limits": "观点交锋没有抹去利益分歧；不要把相貌与婚财的联系视作现实规律。",
+  "visibility": "author_visible",
+  "review_status": "candidate",
+  "independent_review": "pending",
+  "training_eligible": false,
+  "confidence": "provisional",
+  "method": "抽象候选；从固定源文件定位完整边界，审阅跨章内的分布式证据片段。不是对全文每句的独立核验。"
+}

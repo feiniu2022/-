@@ -1,0 +1,53 @@
+{
+  "book_id": "FQ_7326876174989134910",
+  "batch_id": "811_840",
+  "sequence_start": 811,
+  "sequence_end": 840,
+  "attempted": 30,
+  "source_span_crosschecks": 30,
+  "evidence_refs_checked": 60,
+  "candidate_count": 30,
+  "independently_verified_this_batch": 0,
+  "full_semantic_pass": null,
+  "failed_this_batch": 0,
+  "existing_empty_body_failure": [
+    223
+  ],
+  "source_blob_sha": "59a79317c8915975cebf2ab32b670b4b6b1e5018",
+  "files": [
+    "candidates/FQ_7326876174989134910/semantic_review/chapters/811.json",
+    "candidates/FQ_7326876174989134910/semantic_review/chapters/812.json",
+    "candidates/FQ_7326876174989134910/semantic_review/chapters/813.json",
+    "candidates/FQ_7326876174989134910/semantic_review/chapters/814.json",
+    "candidates/FQ_7326876174989134910/semantic_review/chapters/815.json",
+    "candidates/FQ_7326876174989134910/semantic_review/chapters/816.json",
+    "candidates/FQ_7326876174989134910/semantic_review/chapters/817.json",
+    "candidates/FQ_7326876174989134910/semantic_review/chapters/818.json",
+    "candidates/FQ_7326876174989134910/semantic_review/chapters/819.json",
+    "candidates/FQ_7326876174989134910/semantic_review/chapters/820.json",
+    "candidates/FQ_7326876174989134910/semantic_review/chapters/821.json",
+    "candidates/FQ_7326876174989134910/semantic_review/chapters/822.json",
+    "candidates/FQ_7326876174989134910/semantic_review/chapters/823.json",
+    "candidates/FQ_7326876174989134910/semantic_review/chapters/824.json",
+    "candidates/FQ_7326876174989134910/semantic_review/chapters/825.json",
+    "candidates/FQ_7326876174989134910/semantic_review/chapters/826.json",
+    "candidates/FQ_7326876174989134910/semantic_review/chapters/827.json",
+    "candidates/FQ_7326876174989134910/semantic_review/chapters/828.json",
+    "candidates/FQ_7326876174989134910/semantic_review/chapters/829.json",
+    "candidates/FQ_7326876174989134910/semantic_review/chapters/830.json",
+    "candidates/FQ_7326876174989134910/semantic_review/chapters/831.json",
+    "candidates/FQ_7326876174989134910/semantic_review/chapters/832.json",
+    "candidates/FQ_7326876174989134910/semantic_review/chapters/833.json",
+    "candidates/FQ_7326876174989134910/semantic_review/chapters/834.json",
+    "candidates/FQ_7326876174989134910/semantic_review/chapters/835.json",
+    "candidates/FQ_7326876174989134910/semantic_review/chapters/836.json",
+    "candidates/FQ_7326876174989134910/semantic_review/chapters/837.json",
+    "candidates/FQ_7326876174989134910/semantic_review/chapters/838.json",
+    "candidates/FQ_7326876174989134910/semantic_review/chapters/839.json",
+    "candidates/FQ_7326876174989134910/semantic_review/chapters/840.json"
+  ],
+  "notes": [
+    "抽象写作分析，不是事实背书；两个证据位置不代替独立语义核验。",
+    "原结构卡的起止与锁定源文件中的章界全部一致。"
+  ]
+}

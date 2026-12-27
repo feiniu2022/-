@@ -1,0 +1,35 @@
+{
+  "review_version": "book05.semantic-evidence-candidate.v2",
+  "book_id": "FQ_7326876174989134910",
+  "sequence": 818,
+  "chapter_key": "chapter_823",
+  "title": "【篇外：】护法神丢没丢",
+  "source_blob_sha": "59a79317c8915975cebf2ab32b670b4b6b1e5018",
+  "source_span": {
+    "start_char": 1253287,
+    "end_char": 1255288,
+    "char_count": 2001,
+    "body_char_count": 1912
+  },
+  "source_refs": [
+    {
+      "start_char": 1253308,
+      "end_char": 1253327
+    },
+    {
+      "start_char": 1254268,
+      "end_char": 1254305
+    }
+  ],
+  "offset_unit": "UTF-16, CRLF retained; half-open",
+  "form": "信念与不确定性",
+  "pressure_or_question": "读者忧虑一种守护关系是否消失，又有人把孩子的状况纳入同一解释框架。",
+  "choice_or_discourse_move": "讲述者先转述他人意见，再讲不同家庭案例，并主动把这一节界定为神话式讲述。",
+  "outcome_and_limits": "叙事中的解释与可观察到的结果必须分开，不能当作真实病因。",
+  "visibility": "author_visible",
+  "review_status": "candidate",
+  "independent_review": "pending",
+  "training_eligible": false,
+  "confidence": "provisional",
+  "method": "抽象候选；从固定源文件定位完整边界，审阅跨章内的分布式证据片段。不是对全文每句的独立核验。"
+}

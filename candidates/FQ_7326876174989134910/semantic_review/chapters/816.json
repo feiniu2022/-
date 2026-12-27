@@ -1,0 +1,35 @@
+{
+  "review_version": "book05.semantic-evidence-candidate.v2",
+  "book_id": "FQ_7326876174989134910",
+  "sequence": 816,
+  "chapter_key": "chapter_821",
+  "title": "【篇外：】卡通头像",
+  "source_blob_sha": "59a79317c8915975cebf2ab32b670b4b6b1e5018",
+  "source_span": {
+    "start_char": 1249084,
+    "end_char": 1250335,
+    "char_count": 1251,
+    "body_char_count": 1184
+  },
+  "source_refs": [
+    {
+      "start_char": 1249084,
+      "end_char": 1249100
+    },
+    {
+      "start_char": 1249729,
+      "end_char": 1249750
+    }
+  ],
+  "offset_unit": "UTF-16, CRLF retained; half-open",
+  "form": "教学拆解",
+  "pressure_or_question": "立体人物形象被压缩为头像，夸张设计让讲述者有了逐部位讨论的抓手。",
+  "choice_or_discourse_move": "叙述者把注意力从整体印象移到局部比例，再回到多个要素的配合。",
+  "outcome_and_limits": "纯说明段，无实际人物遭遇或行动回报；不从外貌推出真实人格。",
+  "visibility": "author_visible",
+  "review_status": "candidate",
+  "independent_review": "pending",
+  "training_eligible": false,
+  "confidence": "provisional",
+  "method": "抽象候选；从固定源文件定位完整边界，审阅跨章内的分布式证据片段。不是对全文每句的独立核验。"
+}

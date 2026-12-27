@@ -1,0 +1,35 @@
+{
+  "review_version": "book05.semantic-evidence-candidate.v2",
+  "book_id": "FQ_7326876174989134910",
+  "sequence": 829,
+  "chapter_key": "chapter_834",
+  "title": "【篇外：】好的不灵坏的灵",
+  "source_blob_sha": "59a79317c8915975cebf2ab32b670b4b6b1e5018",
+  "source_span": {
+    "start_char": 1279849,
+    "end_char": 1281687,
+    "char_count": 1838,
+    "body_char_count": 1753
+  },
+  "source_refs": [
+    {
+      "start_char": 1280024,
+      "end_char": 1280042
+    },
+    {
+      "start_char": 1281233,
+      "end_char": 1281304
+    }
+  ],
+  "offset_unit": "UTF-16, CRLF retained; half-open",
+  "form": "回应反例",
+  "pressure_or_question": "读者反例挑战了把外形与说话习惯直接对应的论断。",
+  "choice_or_discourse_move": "叙述者引入天分与后天选择的区别，再换到证书、身份与实际能力的例子。",
+  "outcome_and_limits": "可取之处是面对反例而非消音；补充解释本身也未验证原来的断言。",
+  "visibility": "author_visible",
+  "review_status": "candidate",
+  "independent_review": "pending",
+  "training_eligible": false,
+  "confidence": "provisional",
+  "method": "抽象候选；从固定源文件定位完整边界，审阅跨章内的分布式证据片段。不是对全文每句的独立核验。"
+}

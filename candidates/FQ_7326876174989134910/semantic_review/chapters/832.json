@@ -1,0 +1,35 @@
+{
+  "review_version": "book05.semantic-evidence-candidate.v2",
+  "book_id": "FQ_7326876174989134910",
+  "sequence": 832,
+  "chapter_key": "chapter_837",
+  "title": "【篇外：】本书正确的打开方式",
+  "source_blob_sha": "59a79317c8915975cebf2ab32b670b4b6b1e5018",
+  "source_span": {
+    "start_char": 1285188,
+    "end_char": 1288055,
+    "char_count": 2867,
+    "body_char_count": 2737
+  },
+  "source_refs": [
+    {
+      "start_char": 1286289,
+      "end_char": 1286318
+    },
+    {
+      "start_char": 1286828,
+      "end_char": 1286857
+    }
+  ],
+  "offset_unit": "UTF-16, CRLF retained; half-open",
+  "form": "读者使用说明",
+  "pressure_or_question": "多个来信显示，有人把作者的观察和普通物件当成应当照单全收的结论。",
+  "choice_or_discourse_move": "作者将自我观察、读者反馈和购买期待分开，并明确提醒不要对物件抱过高期望。",
+  "outcome_and_limits": "叙述者对自身权威作限制，但身体体验和疾病解释仍无独立验证。",
+  "visibility": "author_visible",
+  "review_status": "candidate",
+  "independent_review": "pending",
+  "training_eligible": false,
+  "confidence": "provisional",
+  "method": "抽象候选；从固定源文件定位完整边界，审阅跨章内的分布式证据片段。不是对全文每句的独立核验。"
+}

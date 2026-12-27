@@ -1,0 +1,35 @@
+{
+  "review_version": "book05.semantic-evidence-candidate.v2",
+  "book_id": "FQ_7326876174989134910",
+  "sequence": 823,
+  "chapter_key": "chapter_828",
+  "title": "美人在骨不在皮",
+  "source_blob_sha": "59a79317c8915975cebf2ab32b670b4b6b1e5018",
+  "source_span": {
+    "start_char": 1265099,
+    "end_char": 1267447,
+    "char_count": 2348,
+    "body_char_count": 2250
+  },
+  "source_refs": [
+    {
+      "start_char": 1265217,
+      "end_char": 1265231
+    },
+    {
+      "start_char": 1266866,
+      "end_char": 1266885
+    }
+  ],
+  "offset_unit": "UTF-16, CRLF retained; half-open",
+  "form": "质疑促演示",
+  "pressure_or_question": "店主既要维持生意，又对讲述者提出的替代选项心存疑问。",
+  "choice_or_discourse_move": "双方从外观与从业判断谈到能不能证明，讲述者回应了原理和验证要求。",
+  "outcome_and_limits": "对话关系从礼貌寒暄转为具体追问；其身体干预主张没有独立证实。",
+  "visibility": "author_visible",
+  "review_status": "candidate",
+  "independent_review": "pending",
+  "training_eligible": false,
+  "confidence": "provisional",
+  "method": "抽象候选；从固定源文件定位完整边界，审阅跨章内的分布式证据片段。不是对全文每句的独立核验。"
+}

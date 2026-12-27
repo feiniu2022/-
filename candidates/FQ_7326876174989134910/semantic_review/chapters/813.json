@@ -1,0 +1,35 @@
+{
+  "review_version": "book05.semantic-evidence-candidate.v2",
+  "book_id": "FQ_7326876174989134910",
+  "sequence": 813,
+  "chapter_key": "chapter_818",
+  "title": "锁屏密码",
+  "source_blob_sha": "59a79317c8915975cebf2ab32b670b4b6b1e5018",
+  "source_span": {
+    "start_char": 1245430,
+    "end_char": 1246635,
+    "char_count": 1205,
+    "body_char_count": 1145
+  },
+  "source_refs": [
+    {
+      "start_char": 1245430,
+      "end_char": 1245441
+    },
+    {
+      "start_char": 1246595,
+      "end_char": 1246632
+    }
+  ],
+  "offset_unit": "UTF-16, CRLF retained; half-open",
+  "form": "异常案例",
+  "pressure_or_question": "一个使用者的损坏开销明显高于同类使用者，促使讲述者追问差异。",
+  "choice_or_discourse_move": "当事人改了手机设置并在事后反馈，章末用玩笑留下操作习惯这一解释。",
+  "outcome_and_limits": "可以学的是异常—追问—回访结构，不能把先后关系当成原因。",
+  "visibility": "author_visible",
+  "review_status": "candidate",
+  "independent_review": "pending",
+  "training_eligible": false,
+  "confidence": "provisional",
+  "method": "抽象候选；从固定源文件定位完整边界，审阅跨章内的分布式证据片段。不是对全文每句的独立核验。"
+}

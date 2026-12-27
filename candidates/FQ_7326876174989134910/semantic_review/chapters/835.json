@@ -1,0 +1,35 @@
+{
+  "review_version": "book05.semantic-evidence-candidate.v2",
+  "book_id": "FQ_7326876174989134910",
+  "sequence": 835,
+  "chapter_key": "chapter_840",
+  "title": "【篇外：】何为正道",
+  "source_blob_sha": "59a79317c8915975cebf2ab32b670b4b6b1e5018",
+  "source_span": {
+    "start_char": 1292594,
+    "end_char": 1295573,
+    "char_count": 2979,
+    "body_char_count": 2845
+  },
+  "source_refs": [
+    {
+      "start_char": 1292951,
+      "end_char": 1292983
+    },
+    {
+      "start_char": 1294849,
+      "end_char": 1294871
+    }
+  ],
+  "offset_unit": "UTF-16, CRLF retained; half-open",
+  "form": "价值准则操作化",
+  "pressure_or_question": "同时背负疾病与债务的来信，让抽象劝告面对现实压力。",
+  "choice_or_discourse_move": "作者将追逐物件、改善生活与利他的交易区分，讨论怎样衡量一项买卖。",
+  "outcome_and_limits": "收益从“我能得到什么”移为谁实际受益；病情和债务并未在本章得到解决。",
+  "visibility": "author_visible",
+  "review_status": "candidate",
+  "independent_review": "pending",
+  "training_eligible": false,
+  "confidence": "provisional",
+  "method": "抽象候选；从固定源文件定位完整边界，审阅跨章内的分布式证据片段。不是对全文每句的独立核验。"
+}

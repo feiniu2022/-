@@ -1,0 +1,35 @@
+{
+  "review_version": "book05.semantic-evidence-candidate.v2",
+  "book_id": "FQ_7326876174989134910",
+  "sequence": 824,
+  "chapter_key": "chapter_829",
+  "title": "唯有套路得人心",
+  "source_blob_sha": "59a79317c8915975cebf2ab32b670b4b6b1e5018",
+  "source_span": {
+    "start_char": 1267447,
+    "end_char": 1269780,
+    "char_count": 2333,
+    "body_char_count": 2238
+  },
+  "source_refs": [
+    {
+      "start_char": 1268535,
+      "end_char": 1268545
+    },
+    {
+      "start_char": 1268962,
+      "end_char": 1269018
+    }
+  ],
+  "offset_unit": "UTF-16, CRLF retained; half-open",
+  "form": "立场压力测试",
+  "pressure_or_question": "上节替代方案引出更难的问题：服务客户愿望与用手段赚快钱有何区别？",
+  "choice_or_discourse_move": "店主用反例逼讲述者细化立场，讲述者又用一次招揽入伙的往事对比。",
+  "outcome_and_limits": "从抽象价值之争切到真实交易压力；回忆中的推销没有被接受。",
+  "visibility": "author_visible",
+  "review_status": "candidate",
+  "independent_review": "pending",
+  "training_eligible": false,
+  "confidence": "provisional",
+  "method": "抽象候选；从固定源文件定位完整边界，审阅跨章内的分布式证据片段。不是对全文每句的独立核验。"
+}

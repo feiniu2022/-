@@ -1,0 +1,35 @@
+{
+  "review_version": "book05.semantic-evidence-candidate.v2",
+  "book_id": "FQ_7326876174989134910",
+  "sequence": 817,
+  "chapter_key": "chapter_822",
+  "title": "【篇外：】扁桃体问题",
+  "source_blob_sha": "59a79317c8915975cebf2ab32b670b4b6b1e5018",
+  "source_span": {
+    "start_char": 1250335,
+    "end_char": 1253287,
+    "char_count": 2952,
+    "body_char_count": 2808
+  },
+  "source_refs": [
+    {
+      "start_char": 1250335,
+      "end_char": 1250352
+    },
+    {
+      "start_char": 1251198,
+      "end_char": 1251214
+    }
+  ],
+  "offset_unit": "UTF-16, CRLF retained; half-open",
+  "form": "多问并答",
+  "pressure_or_question": "相似的身体困扰引出个人经历，另一些咨询者则期待跳过了解情况的过程。",
+  "choice_or_discourse_move": "答疑者将读者来信与自身回忆穿插，并质疑花钱或请人代办可以替代行动的想法。",
+  "outcome_and_limits": "可借用的是一问引多问的编排；医疗与宗教归因不能当事实迁移。",
+  "visibility": "author_visible",
+  "review_status": "candidate",
+  "independent_review": "pending",
+  "training_eligible": false,
+  "confidence": "provisional",
+  "method": "抽象候选；从固定源文件定位完整边界，审阅跨章内的分布式证据片段。不是对全文每句的独立核验。"
+}

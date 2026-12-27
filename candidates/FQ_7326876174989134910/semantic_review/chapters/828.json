@@ -1,0 +1,35 @@
+{
+  "review_version": "book05.semantic-evidence-candidate.v2",
+  "book_id": "FQ_7326876174989134910",
+  "sequence": 828,
+  "chapter_key": "chapter_833",
+  "title": "【篇外：】几个偏方",
+  "source_blob_sha": "59a79317c8915975cebf2ab32b670b4b6b1e5018",
+  "source_span": {
+    "start_char": 1276383,
+    "end_char": 1279849,
+    "char_count": 3466,
+    "body_char_count": 3327
+  },
+  "source_refs": [
+    {
+      "start_char": 1276383,
+      "end_char": 1276399
+    },
+    {
+      "start_char": 1278242,
+      "end_char": 1278281
+    }
+  ],
+  "offset_unit": "UTF-16, CRLF retained; half-open",
+  "form": "答疑串场",
+  "pressure_or_question": "读者来信把身体问题、金钱压力以及家庭劳动混到一处。",
+  "choice_or_discourse_move": "作者从具体问答转向辨认提问者真正追求什么，案件与类比交错。",
+  "outcome_and_limits": "篇幅从案例跳到处方式素材，审核只保留转场策略，不收录偏方、治疗步骤或疗效。",
+  "visibility": "author_visible",
+  "review_status": "candidate",
+  "independent_review": "pending",
+  "training_eligible": false,
+  "confidence": "provisional",
+  "method": "抽象候选；从固定源文件定位完整边界，审阅跨章内的分布式证据片段。不是对全文每句的独立核验。"
+}

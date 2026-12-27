@@ -1,0 +1,35 @@
+{
+  "review_version": "book05.semantic-evidence-candidate.v2",
+  "book_id": "FQ_7326876174989134910",
+  "sequence": 834,
+  "chapter_key": "chapter_839",
+  "title": "【篇外：】阴阳",
+  "source_blob_sha": "59a79317c8915975cebf2ab32b670b4b6b1e5018",
+  "source_span": {
+    "start_char": 1289296,
+    "end_char": 1292594,
+    "char_count": 3298,
+    "body_char_count": 3158
+  },
+  "source_refs": [
+    {
+      "start_char": 1289313,
+      "end_char": 1289328
+    },
+    {
+      "start_char": 1292100,
+      "end_char": 1292117
+    }
+  ],
+  "offset_unit": "UTF-16, CRLF retained; half-open",
+  "form": "统一概念的代价",
+  "pressure_or_question": "群内一句话触发讨论：不同工具之间如何选择，私信提问又给谁制造额外劳动。",
+  "choice_or_discourse_move": "作者把抽象两分法移到沟通、日常感受及买卖中的行为，再回到读者答题。",
+  "outcome_and_limits": "多个例子提供不同尺度的对照，但并非一条推理能证明它们都有相同原因。",
+  "visibility": "author_visible",
+  "review_status": "candidate",
+  "independent_review": "pending",
+  "training_eligible": false,
+  "confidence": "provisional",
+  "method": "抽象候选；从固定源文件定位完整边界，审阅跨章内的分布式证据片段。不是对全文每句的独立核验。"
+}

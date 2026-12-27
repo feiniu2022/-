@@ -1,0 +1,35 @@
+{
+  "review_version": "book05.semantic-evidence-candidate.v2",
+  "book_id": "FQ_7326876174989134910",
+  "sequence": 831,
+  "chapter_key": "chapter_836",
+  "title": "【篇外：】加一句小诗有多难",
+  "source_blob_sha": "59a79317c8915975cebf2ab32b670b4b6b1e5018",
+  "source_span": {
+    "start_char": 1283879,
+    "end_char": 1285188,
+    "char_count": 1309,
+    "body_char_count": 1242
+  },
+  "source_refs": [
+    {
+      "start_char": 1284201,
+      "end_char": 1284251
+    },
+    {
+      "start_char": 1284758,
+      "end_char": 1284801
+    }
+  ],
+  "offset_unit": "UTF-16, CRLF retained; half-open",
+  "form": "迭代笑点",
+  "pressure_or_question": "很小的图片文字改动在读者多次尝试中仍被裁掉。",
+  "choice_or_discourse_move": "作者展示多轮反馈，由纠错转为提供可自行替换文字的版本。",
+  "outcome_and_limits": "读者从提问者变成改图参与者；幽默来自错误不断变形，而非给人物贴标签。",
+  "visibility": "author_visible",
+  "review_status": "candidate",
+  "independent_review": "pending",
+  "training_eligible": false,
+  "confidence": "provisional",
+  "method": "抽象候选；从固定源文件定位完整边界，审阅跨章内的分布式证据片段。不是对全文每句的独立核验。"
+}

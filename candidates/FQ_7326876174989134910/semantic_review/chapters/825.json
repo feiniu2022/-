@@ -1,0 +1,35 @@
+{
+  "review_version": "book05.semantic-evidence-candidate.v2",
+  "book_id": "FQ_7326876174989134910",
+  "sequence": 825,
+  "chapter_key": "chapter_830",
+  "title": "躺平和接纳",
+  "source_blob_sha": "59a79317c8915975cebf2ab32b670b4b6b1e5018",
+  "source_span": {
+    "start_char": 1269780,
+    "end_char": 1271615,
+    "char_count": 1835,
+    "body_char_count": 1755
+  },
+  "source_refs": [
+    {
+      "start_char": 1270448,
+      "end_char": 1270470
+    },
+    {
+      "start_char": 1271581,
+      "end_char": 1271612
+    }
+  ],
+  "offset_unit": "UTF-16, CRLF retained; half-open",
+  "form": "主题收束",
+  "pressure_or_question": "推销碰壁后的交谈解释了当事人的处境，店主随后追问放弃与接受的区别。",
+  "choice_or_discourse_move": "讲述者通过同一问题在不同立场里的不同感受，区分外在不动与内在态度。",
+  "outcome_and_limits": "正文在一场回问中收束；作者提示后面转为闲聊，不代表整份源文件结束。",
+  "visibility": "author_visible",
+  "review_status": "candidate",
+  "independent_review": "pending",
+  "training_eligible": false,
+  "confidence": "provisional",
+  "method": "抽象候选；从固定源文件定位完整边界，审阅跨章内的分布式证据片段。不是对全文每句的独立核验。"
+}
