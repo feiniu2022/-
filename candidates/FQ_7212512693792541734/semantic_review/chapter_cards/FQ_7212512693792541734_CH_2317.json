@@ -1,0 +1,54 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_2317",
+  "chapter_no": 2317,
+  "chapter_key": "chapter_2317",
+  "title": "天赐良机",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 182303,
+    "end_line": 182397
+  },
+  "version": "book06.semantic.v2.full_coverage",
+  "visibility": "author_visible",
+  "confidence": "pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "主角强调自己并非怕危险，只是在评估沙洲复杂局势与家庭承诺；回到中江后以轻松话术面对周茜，暂时不透露北京会谈全部内容。",
+  "protagonist_goal": "在不立即改变家庭生活的前提下消化一线任命机会",
+  "protagonist_choice": "先回家观察和思考，不把组织机会直接变成家庭决定",
+  "obstacle": "岗位机会、个人冒险倾向和对周茜的承诺冲突",
+  "causal_chain": [
+    "岗位机会、个人冒险倾向和对周茜的承诺冲突",
+    "先回家观察和思考，不把组织机会直接变成家庭决定",
+    "主角将职业选择带回婚姻内部，外部任命转为夫妻共同议题"
+  ],
+  "ending_change": "主角将职业选择带回婚姻内部，外部任命转为夫妻共同议题",
+  "cost_or_constraint": "本批已完整读取章节源文首轮；抽象卡不复制原文，仍待独立二审与人工复核。",
+  "next_pressure": "周茜会通过其他渠道察觉沙洲机会并担心失去稳定",
+  "generalizable_rule_candidate": "隐藏重大职业消息会制造夫妻之间的后续对话压力",
+  "coverage_method": "full_source_chapter_read_first_pass",
+  "source_read_coverage": 1,
+  "source_lines_read": 95,
+  "source_chars_read": 2249,
+  "source_blocks": [
+    {
+      "start_line": 182303,
+      "end_line": 182397,
+      "status": "read_and_analyzed_first_pass"
+    }
+  ],
+  "evidence_refs": [
+    {
+      "start_line": 182303,
+      "end_line": 182397,
+      "abstract_evidence": "完整章节正文已读取；本卡依据章节全段的起始状态、行动选择、对抗反应与结束状态抽象。"
+    }
+  ],
+  "not_for_training": true
+}
