@@ -1,0 +1,55 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_2563",
+  "chapter_no": 2563,
+  "title": "杨雨欣野外露营",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 204419,
+    "end_line": 204503
+  },
+  "version": "book06.semantic.v2.full_coverage",
+  "visibility": "author_visible",
+  "confidence": "pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "完整读取后的结构候选，抽象本章行动、阻力和后果。",
+  "protagonist_goal": "确认杨雨欣在荒野独处的安全并处理情感边界",
+  "protagonist_choice": "看到她独自露营后主动视频劝返，直接表达危险而不迎合表白",
+  "obstacle": "荒野缺乏救援，杨雨欣把梦想和感情试探绑定，秦峰担心又不愿越界",
+  "opposing_force": "个人安全风险与暧昧关系压力",
+  "causal_chain": [
+    "杨雨欣发送露营照片并确认只有自己",
+    "秦峰从礼貌聊天转为立即追问人数和安全",
+    "她以浪漫表白解释独处动机",
+    "秦峰坚持先处理安全而非回应感情"
+  ],
+  "ending_change": "私人关系中出现真实关心，但秦峰继续保持边界并要求她收拾离开",
+  "cost_or_constraint": "杨雨欣可能拒绝返回，秦峰承担情感和安全责任",
+  "next_pressure": "视频将继续争论梦想与现实，秦峰需要判断她是否真的撤离",
+  "generalizable_rule_candidate": "面对情感试探时，先处理不可逆的人身风险，再处理关系表达",
+  "coverage_method": "full_source_chapter_read_first_pass",
+  "source_read_coverage": 1,
+  "source_lines_read": 85,
+  "source_chars_read": 2390,
+  "source_blocks": [
+    {
+      "start_line": 204419,
+      "end_line": 204503,
+      "status": "read_and_analyzed_first_pass"
+    }
+  ],
+  "evidence_refs": [
+    {
+      "start_line": 204419,
+      "end_line": 204503,
+      "abstract_evidence": "完整正文已读取并抽象。"
+    }
+  ],
+  "not_for_training": true
+}

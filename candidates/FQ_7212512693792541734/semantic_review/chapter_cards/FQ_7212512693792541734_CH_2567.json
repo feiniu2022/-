@@ -1,0 +1,55 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_2567",
+  "chapter_no": 2567,
+  "title": "急与不急",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 204785,
+    "end_line": 204863
+  },
+  "version": "book06.semantic.v2.full_coverage",
+  "visibility": "author_visible",
+  "confidence": "pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "完整读取后的结构候选，抽象本章行动、阻力和后果。",
+  "protagonist_goal": "给姜云鹏明确公安整顿与长期调查的优先级",
+  "protagonist_choice": "要求公安整顿和清洗立即推进，同时对杨家、立新集团和神秘线索采取稳、准、隐秘的长期调查",
+  "obstacle": "清洗需要速度，深层调查需要保密，过急会导致证据和人员暴露",
+  "opposing_force": "公安改革与黑恶势力调查的节奏冲突",
+  "causal_chain": [
+    "秦峰建议从杨家和旧刑事案寻找突破",
+    "要求一项工作急、一项调查不急",
+    "强调证据真实性、隐秘性与长期性",
+    "安排姜云鹏继续追查神秘人"
+  ],
+  "ending_change": "公安整顿和深层调查形成双轨策略，姜云鹏获得清晰优先级",
+  "cost_or_constraint": "若急于求成可能破坏内部线索，若过慢又会错过窗口",
+  "next_pressure": "姜云鹏将汇报黑卡、邮箱和神秘人调查结果",
+  "generalizable_rule_candidate": "复杂治理要把立即重建战斗力与长期取证严格分层",
+  "coverage_method": "full_source_chapter_read_first_pass",
+  "source_read_coverage": 1,
+  "source_lines_read": 79,
+  "source_chars_read": 2394,
+  "source_blocks": [
+    {
+      "start_line": 204785,
+      "end_line": 204863,
+      "status": "read_and_analyzed_first_pass"
+    }
+  ],
+  "evidence_refs": [
+    {
+      "start_line": 204785,
+      "end_line": 204863,
+      "abstract_evidence": "完整正文已读取并抽象。"
+    }
+  ],
+  "not_for_training": true
+}

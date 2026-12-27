@@ -1,0 +1,55 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_2570",
+  "chapter_no": 2570,
+  "title": "换办公室",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 205024,
+    "end_line": 205106
+  },
+  "version": "book06.semantic.v2.full_coverage",
+  "visibility": "author_visible",
+  "confidence": "pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "完整读取后的结构候选，抽象本章行动、阻力和后果。",
+  "protagonist_goal": "识别邵宏利异常办公调整背后的政治信号",
+  "protagonist_choice": "让张新明继续核实邵宏利更换办公用品、私下走账和超标整改的异常",
+  "obstacle": "邵宏利可能在切割利益、规避调查或准备新的权力动作，信息来自间接闲聊",
+  "opposing_force": "机关内部的自保、切割与派系信号",
+  "causal_chain": [
+    "张新明转述行政科发现邵宏利全面更换办公用品",
+    "邵宏利要求严格按规定且私下走账",
+    "秦峰判断谭大江是在两边通报以自保",
+    "异常办公调整被视为反常政治动作"
+  ],
+  "ending_change": "秦峰获得邵宏利正在自我切割或预备反击的信号",
+  "cost_or_constraint": "间接消息未核验，误判会影响下一步政治判断",
+  "next_pressure": "需要继续查明办公调整与利益链、调查压力的关系",
+  "generalizable_rule_candidate": "机关小动作常是大局势变化的先兆，需核验来源后再行动",
+  "coverage_method": "full_source_chapter_read_first_pass",
+  "source_read_coverage": 1,
+  "source_lines_read": 83,
+  "source_chars_read": 2280,
+  "source_blocks": [
+    {
+      "start_line": 205024,
+      "end_line": 205106,
+      "status": "read_and_analyzed_first_pass"
+    }
+  ],
+  "evidence_refs": [
+    {
+      "start_line": 205024,
+      "end_line": 205106,
+      "abstract_evidence": "完整正文已读取并抽象。"
+    }
+  ],
+  "not_for_training": true
+}

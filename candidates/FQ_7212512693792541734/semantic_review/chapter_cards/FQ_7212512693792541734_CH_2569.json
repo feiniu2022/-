@@ -1,0 +1,55 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_2569",
+  "chapter_no": 2569,
+  "title": "帮刘小楠讨回公道",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 204945,
+    "end_line": 205023
+  },
+  "version": "book06.semantic.v2.full_coverage",
+  "visibility": "author_visible",
+  "confidence": "pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "完整读取后的结构候选，抽象本章行动、阻力和后果。",
+  "protagonist_goal": "验证刘小楠案件的后续结果并建立基层干部识别机制",
+  "protagonist_choice": "听取崔自强依法处理的汇报，安排其未来到市长办公室汇报工作",
+  "obstacle": "秦峰无法亲自监督每个基层案件，执行质量依赖地方干部的能力和廉政",
+  "opposing_force": "基层公道、执行力与特殊关注边界",
+  "causal_chain": [
+    "永益县完成抓捕、纪委调查和救助安排",
+    "刘小楠父母医疗与住房问题得到保障",
+    "秦峰要求崔自强继续依法跟进",
+    "决定进一步考察崔自强"
+  ],
+  "ending_change": "个案从被欺凌转为公开、公正、可持续的处理结果",
+  "cost_or_constraint": "特殊个案可能遮蔽其他同类受害者，系统改革仍需推进",
+  "next_pressure": "秦峰会把崔自强纳入潜在基层人才观察名单",
+  "generalizable_rule_candidate": "个案处理的终点不只是结案，还包括识别能复制公正结果的人",
+  "coverage_method": "full_source_chapter_read_first_pass",
+  "source_read_coverage": 1,
+  "source_lines_read": 79,
+  "source_chars_read": 2289,
+  "source_blocks": [
+    {
+      "start_line": 204945,
+      "end_line": 205023,
+      "status": "read_and_analyzed_first_pass"
+    }
+  ],
+  "evidence_refs": [
+    {
+      "start_line": 204945,
+      "end_line": 205023,
+      "abstract_evidence": "完整正文已读取并抽象。"
+    }
+  ],
+  "not_for_training": true
+}

@@ -1,0 +1,55 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_2562",
+  "chapter_no": 2562,
+  "title": "沙洲这条臭水沟",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 204336,
+    "end_line": 204418
+  },
+  "version": "book06.semantic.v2.full_coverage",
+  "visibility": "author_visible",
+  "confidence": "pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "完整读取后的结构候选，抽象本章行动、阻力和后果。",
+  "protagonist_goal": "理解个案背后系统性腐败并确定清洗方向",
+  "protagonist_choice": "承诺为刘小楠家讨公道，同时把案件提升为永益县乃至沙洲治理问题",
+  "obstacle": "地方干部群体理想信念缺失、监管失位，单个案件无法改变环境",
+  "opposing_force": "从基层到上层的系统性腐败与不作为",
+  "causal_chain": [
+    "秦峰确认永益县存在普遍问题",
+    "把沙洲比作从根到枝叶都腐烂的系统",
+    "反思祁亚秋与自身的任务处境",
+    "决定先处理刘小楠案件并继续推进整体清洗"
+  ],
+  "ending_change": "秦峰形成更明确的治理判断，个人情绪转为长期使命",
+  "cost_or_constraint": "系统性问题远超一个市长的短期能力，可能重演前任悲剧",
+  "next_pressure": "杨雨欣发来草原露营照片，私人关系线重新进入",
+  "generalizable_rule_candidate": "当个案暴露系统性腐败时，主角需要同时保住个案正义和长期治理视野",
+  "coverage_method": "full_source_chapter_read_first_pass",
+  "source_read_coverage": 1,
+  "source_lines_read": 83,
+  "source_chars_read": 2352,
+  "source_blocks": [
+    {
+      "start_line": 204336,
+      "end_line": 204418,
+      "status": "read_and_analyzed_first_pass"
+    }
+  ],
+  "evidence_refs": [
+    {
+      "start_line": 204336,
+      "end_line": 204418,
+      "abstract_evidence": "完整正文已读取并抽象。"
+    }
+  ],
+  "not_for_training": true
+}

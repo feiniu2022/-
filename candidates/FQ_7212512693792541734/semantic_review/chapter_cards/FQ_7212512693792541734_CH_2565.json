@@ -1,0 +1,55 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_2565",
+  "chapter_no": 2565,
+  "title": "给她讨回公道",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 204599,
+    "end_line": 204685
+  },
+  "version": "book06.semantic.v2.full_coverage",
+  "visibility": "author_visible",
+  "confidence": "pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "完整读取后的结构候选，抽象本章行动、阻力和后果。",
+  "protagonist_goal": "兑现对刘小楠家遭遇的介入承诺并形成可追责行动",
+  "protagonist_choice": "联系永益县实权干部崔自强核查，要求依法查处强拆、殴打和包庇链",
+  "obstacle": "个案跨县，地方关系网可能遮掩事实，秦峰不能直接越权办案",
+  "opposing_force": "基层强势家族、乡镇干部与派出所包庇",
+  "causal_chain": [
+    "张新明转达秦峰个人督办事项",
+    "崔自强亲自调查医院、乡镇和派出所",
+    "确认涉案村干部、派出所与副镇长亲属",
+    "启动公安与纪委并行调查"
+  ],
+  "ending_change": "刘小楠家获得立案、医疗和住房救助，保护链被撕开",
+  "cost_or_constraint": "过度照顾个案可能引发‘特殊通道’质疑，必须保持程序合法",
+  "next_pressure": "秦峰将审核处理结果并观察崔自强能力",
+  "generalizable_rule_candidate": "将领导关注转为跨部门调查时，必须同时保留证据链和救助路径",
+  "coverage_method": "full_source_chapter_read_first_pass",
+  "source_read_coverage": 1,
+  "source_lines_read": 87,
+  "source_chars_read": 2289,
+  "source_blocks": [
+    {
+      "start_line": 204599,
+      "end_line": 204685,
+      "status": "read_and_analyzed_first_pass"
+    }
+  ],
+  "evidence_refs": [
+    {
+      "start_line": 204599,
+      "end_line": 204685,
+      "abstract_evidence": "完整正文已读取并抽象。"
+    }
+  ],
+  "not_for_training": true
+}

@@ -1,0 +1,55 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_2561",
+  "chapter_no": 2561,
+  "title": "太欺负人了！",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 204249,
+    "end_line": 204335
+  },
+  "version": "book06.semantic.v2.full_coverage",
+  "visibility": "author_visible",
+  "confidence": "pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "完整读取后的结构候选，抽象本章行动、阻力和后果。",
+  "protagonist_goal": "回应基层工作人员遭受的强拆、暴力和执法包庇",
+  "protagonist_choice": "听取刘小楠求助，安排秘书和永益县核查而不让她继续下跪求情",
+  "obstacle": "对方家族有乡镇权力保护，派出所不立案且可能存在报复",
+  "opposing_force": "基层宗族势力与地方监管失位",
+  "causal_chain": [
+    "刘小楠哭诉父亲遭殴打和房屋强拆",
+    "秦峰先安抚情绪并要求她完整叙述",
+    "确认村干部、派出所和副镇长亲属存在保护链",
+    "答应由秘书跟进核查"
+  ],
+  "ending_change": "基层个案被提升为市长督办事项，秦峰从同情转入制度介入",
+  "cost_or_constraint": "若不追查，底层家庭会继续承担医疗、住房和报复成本",
+  "next_pressure": "张新明将联络永益县并反馈调查结果",
+  "generalizable_rule_candidate": "让求助者先被看见和稳定，再把私人苦难转成可核查的公共责任",
+  "coverage_method": "full_source_chapter_read_first_pass",
+  "source_read_coverage": 1,
+  "source_lines_read": 87,
+  "source_chars_read": 2330,
+  "source_blocks": [
+    {
+      "start_line": 204249,
+      "end_line": 204335,
+      "status": "read_and_analyzed_first_pass"
+    }
+  ],
+  "evidence_refs": [
+    {
+      "start_line": 204249,
+      "end_line": 204335,
+      "abstract_evidence": "完整正文已读取并抽象。"
+    }
+  ],
+  "not_for_training": true
+}
