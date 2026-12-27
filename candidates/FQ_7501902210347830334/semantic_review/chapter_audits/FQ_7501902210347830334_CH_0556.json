@@ -1,0 +1,37 @@
+{
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0556",
+  "physical_sequence": 556,
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "chapter_first_line": 50566,
+    "chapter_last_line": 50648,
+    "evidence_lines": [
+      50576,
+      50596,
+      50616,
+      50644
+    ]
+  },
+  "comparison": {
+    "candidate_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0556.json",
+    "candidate_commit": "09248c2d04ca62967d23967b92de1a0ca5a36271",
+    "baseline_status": "candidate_needs_model_review"
+  },
+  "observed": {
+    "perspective_or_decision_owner": "李修远／云彦昌",
+    "choice_and_obstacle": "李修远提出一年内完成全部项目、争取成为全市乃至全省首个样板，迫使云彦昌在八百万缺口上做出支持承诺。",
+    "consequence_or_change": "县长答应分批解决资金并要求专款专用，项目从愿景进入高压工期；李修远获得关键资源。"
+  },
+  "interpretation": {
+    "certainty_boundary_or_cost": "资金只是领导承诺，具体拨付未发生；一年工期可行性仍需施工验证。",
+    "possible_writing_rule": "把时间排名变成资源谈判筹码，提升项目的政治必要性。"
+  },
+  "verification_scope": "本批按完整章节范围定位来源证据；语义判断是有来源的初审，不是逐句独立二审。",
+  "review_status": "primary_source_evidence_audit",
+  "independent_review": "pending",
+  "training_eligible": false,
+  "human_approved": false
+}
