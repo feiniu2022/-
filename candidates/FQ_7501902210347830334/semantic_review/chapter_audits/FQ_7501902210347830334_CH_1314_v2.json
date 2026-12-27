@@ -1,0 +1,55 @@
+{
+  "schema_version": "semantic_chapter_card.v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_1314",
+  "chapter_no": 1314,
+  "chapter_title": "给花系上安全带",
+  "source_refs": [
+    {
+      "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+      "source_blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+      "start_line": 111258,
+      "end_line": 111330,
+      "read_scope": "full_nonblank_lines"
+    }
+  ],
+  "chapter_goal": "结束仪式后把云晓晴纳入长期联系并转入施工管理",
+  "protagonist_desire": "在不越界的情况下维护云家女儿关系，同时把政治活动落到工程执行",
+  "protagonist_choice": "交换云晓晴电话，承诺带其游览；召集建筑公司和村干部开会",
+  "obstacle": "云晓晴对基层干部先入为主，两个项目并行也考验执行能力",
+  "opposing_force": "云家关系与项目施工同步推进",
+  "actions": [
+    "礼貌接待",
+    "留下联系方式",
+    "召集三方会议"
+  ],
+  "reactions": [
+    "张虹认为群众记得实际工作；云晓晴开始被李修远的基层表现触动"
+  ],
+  "turning_point": "云晓晴接受保持联系，李修远进入道路和重建项目协调",
+  "gain": "获得云家女儿的善意与两个工地的后续管理入口",
+  "cost": "节日后持续接待和工程管理增加精力负担",
+  "relationship_changes": [
+    "李修远—云晓晴建立低强度联系",
+    "李修远—建筑公司转入任务协同"
+  ],
+  "information_changes": [
+    "张虹认为李修远的成绩不能简单归为作秀"
+  ],
+  "foreshadowing_created": [
+    "道路、张家寨两个项目仍需一把手持续盯办"
+  ],
+  "foreshadowing_resolved": [],
+  "world_rules_used": [
+    "基层项目通过公开仪式、关系协调与责任链推进",
+    "干部晋升与资源分配依赖正式程序和非正式人情并行。"
+  ],
+  "ending_change": "三方施工会议即将开始",
+  "next_pressure": "基层项目的真实进度将检验仪式造势",
+  "confidence": 0.88,
+  "status": "candidate_first_pass",
+  "independent_review": "pending",
+  "human_approved": false,
+  "training_eligible": false,
+  "notes": "完整非空正文首轮候选；不是独立二审，不进入正式训练库。"
+}

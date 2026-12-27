@@ -1,0 +1,54 @@
+{
+  "schema_version": "semantic_chapter_card.v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_1323",
+  "chapter_no": 1323,
+  "chapter_title": "让给你了",
+  "source_refs": [
+    {
+      "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+      "source_blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+      "start_line": 111921,
+      "end_line": 111987,
+      "read_scope": "full_nonblank_lines"
+    }
+  ],
+  "chapter_goal": "把蛋奶工程的宣传政绩让给周玉堂以换取长期人情",
+  "protagonist_desire": "以退为进，避免单个民生项目不足以支撑自己晋升，同时扶周玉堂一把",
+  "protagonist_choice": "承认周玉堂想去市教育局副局长，答应宣传侧重教育局",
+  "obstacle": "项目本是李修远提出，宣传权让渡会减少乡里即时曝光",
+  "opposing_force": "周玉堂的升迁焦虑和双方利益交换",
+  "actions": [
+    "追问对方动机",
+    "提出让功",
+    "安排省台拍摄并回乡值班"
+  ],
+  "reactions": [
+    "周玉堂由失落转为感动，承诺未来支持李修远"
+  ],
+  "turning_point": "形成以民生政绩换人情的合作关系",
+  "gain": "周玉堂获得晋升材料，李修远保留后续包装多个工程的空间",
+  "cost": "政绩归属可被重新包装，合作建立在互惠和宣传叙事上",
+  "relationship_changes": [
+    "李修远—周玉堂由资源竞争转为政治互保"
+  ],
+  "information_changes": [
+    "周玉堂盯上市教育局副局长；蛋奶工程次日拍摄"
+  ],
+  "foreshadowing_created": [
+    "亮灯、饮水等后续项目可继续包装"
+  ],
+  "foreshadowing_resolved": [],
+  "world_rules_used": [
+    "基层项目通过公开仪式、关系协调与责任链推进",
+    "干部晋升与资源分配依赖正式程序和非正式人情并行。"
+  ],
+  "ending_change": "宣传拍摄结束，李修远回乡值班",
+  "next_pressure": "李修远需继续积累多个民生项目以支撑晋升",
+  "confidence": 0.88,
+  "status": "candidate_first_pass",
+  "independent_review": "pending",
+  "human_approved": false,
+  "training_eligible": false,
+  "notes": "完整非空正文首轮候选；不是独立二审，不进入正式训练库。"
+}

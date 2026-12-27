@@ -1,0 +1,55 @@
+{
+  "schema_version": "semantic_chapter_card.v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_1324",
+  "chapter_no": 1324,
+  "chapter_title": "等你的好消息",
+  "source_refs": [
+    {
+      "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+      "source_blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+      "start_line": 111988,
+      "end_line": 112070,
+      "read_scope": "full_nonblank_lines"
+    }
+  ],
+  "chapter_goal": "在国庆前完成武装部提名、融资催办和个人圈层维系",
+  "protagonist_desire": "把程峰推过县级程序，同时逼赵慧兰在假期完成借款条件",
+  "protagonist_choice": "确定四日同学饭局；党委会任命程峰代部长；催赵慧兰给出国庆后流程承诺；送苏子莹回城",
+  "obstacle": "人事程序、贷款流程和个人关系同时占用时间",
+  "opposing_force": "副科提名与道路融资的倒计时",
+  "actions": [
+    "安排程峰代部长",
+    "找王启东和组织部副部长",
+    "要求赵慧兰承诺时间"
+  ],
+  "reactions": [
+    "程峰在武装部等待；王启东答应特事特办；赵慧兰承诺国庆后走流程"
+  ],
+  "turning_point": "程峰获得县级考察通道，赵慧兰融资进入可执行时间表",
+  "gain": "人事和资金两条主线都被推进到下一节点",
+  "cost": "李修远需要承担饭局与人情风险，赵慧兰仍可能无法落地",
+  "relationship_changes": [
+    "李修远—程峰形成正式提名关系",
+    "李修远—赵慧兰由压力转为最后期限"
+  ],
+  "information_changes": [
+    "国庆后流程至少需一个月，赵慧兰回城时间逼近"
+  ],
+  "foreshadowing_created": [
+    "方琴雅要求李修远本人露面"
+  ],
+  "foreshadowing_resolved": [],
+  "world_rules_used": [
+    "基层项目通过公开仪式、关系协调与责任链推进",
+    "干部晋升与资源分配依赖正式程序和非正式人情并行。"
+  ],
+  "ending_change": "赵慧兰答应等好消息，李修远送苏子莹回省城",
+  "next_pressure": "融资饭局将把李修远拉入责任链",
+  "confidence": 0.88,
+  "status": "candidate_first_pass",
+  "independent_review": "pending",
+  "human_approved": false,
+  "training_eligible": false,
+  "notes": "完整非空正文首轮候选；不是独立二审，不进入正式训练库。"
+}

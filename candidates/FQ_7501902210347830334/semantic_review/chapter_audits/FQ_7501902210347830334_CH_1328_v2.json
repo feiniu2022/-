@@ -1,0 +1,53 @@
+{
+  "schema_version": "semantic_chapter_card.v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_1328",
+  "chapter_no": 1328,
+  "chapter_title": "两百八十四",
+  "source_refs": [
+    {
+      "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+      "source_blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+      "start_line": 112314,
+      "end_line": 112384,
+      "read_scope": "full_nonblank_lines"
+    }
+  ],
+  "chapter_goal": "用股市收益确认个人财务实力并规划退出",
+  "protagonist_desire": "在假期评估中船舶和大盘位置，准备把纸面收益转为房产和未来投资",
+  "protagonist_choice": "查看账户从183万增至448万，判断股价接近300并计划节后卖出",
+  "obstacle": "无法精确判断崩盘日期，继续持有可能错失收益",
+  "opposing_force": "2007年牛市的时间窗口和个人风险偏好",
+  "actions": [
+    "对照历史记忆与当前价格",
+    "上证指数，决定落袋为安"
+  ],
+  "reactions": [
+    "李修远情绪激动但接受不追求最高点，计划买省城住房和茅台"
+  ],
+  "turning_point": "个人可动用财富接近450万，购房和投资目标清晰",
+  "gain": "获得不依赖送礼的安全感和与苏子莹建立家庭的物质准备",
+  "cost": "投资仍有择时风险，公开账户可能带来隐私问题",
+  "relationship_changes": [
+    "李修远—苏子莹的未来由情感延伸到购房计划"
+  ],
+  "information_changes": [
+    "中船舶284元、目标约300元；上证指数5500多点"
+  ],
+  "foreshadowing_created": [
+    "国庆后交易日将决定是否卖出"
+  ],
+  "foreshadowing_resolved": [],
+  "world_rules_used": [
+    "基层项目通过公开仪式、关系协调与责任链推进",
+    "干部晋升与资源分配依赖正式程序和非正式人情并行。"
+  ],
+  "ending_change": "关闭网吧电脑并离开",
+  "next_pressure": "财富退出将为婚事和政治选择提供后盾",
+  "confidence": 0.88,
+  "status": "candidate_first_pass",
+  "independent_review": "pending",
+  "human_approved": false,
+  "training_eligible": false,
+  "notes": "完整非空正文首轮候选；不是独立二审，不进入正式训练库。"
+}

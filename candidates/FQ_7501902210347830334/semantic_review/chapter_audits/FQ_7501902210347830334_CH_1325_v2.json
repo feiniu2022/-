@@ -1,0 +1,54 @@
+{
+  "schema_version": "semantic_chapter_card.v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_1325",
+  "chapter_no": 1325,
+  "chapter_title": "他工作忙",
+  "source_refs": [
+    {
+      "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+      "source_blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+      "start_line": 112071,
+      "end_line": 112143,
+      "read_scope": "full_nonblank_lines"
+    }
+  ],
+  "chapter_goal": "在不承担借款主责的前提下让方琴雅答应融资",
+  "protagonist_desire": "让赵慧兰借县建筑公司完成贷款，并把自己的露面控制在可解释范围内",
+  "protagonist_choice": "接受方琴雅要求，答应2日晚饭但排除金宝，继续把龙挂沟乡置于幕后",
+  "obstacle": "赵慧兰不能独自说服方琴雅，李修远若与金宝同席会留下责任痕迹",
+  "opposing_force": "银行合规与地方项目的灰色责任边界",
+  "actions": [
+    "电话确认饭局对象",
+    "安排赵慧兰请客；同时带程峰见县级组织领导"
+  ],
+  "reactions": [
+    "方琴雅答应帮忙但要求李修远出面；程峰在县委副书记面前紧张"
+  ],
+  "turning_point": "融资出现明确入口，李修远获得“只吃饭不谈正事”的防线",
+  "gain": "人事提名获得组织部支持，贷款也有银行承诺",
+  "cost": "借款饭局和组织饭局均可能被解释为利益输送",
+  "relationship_changes": [
+    "李修远—方琴雅从间接关系转为待见面",
+    "李修远—赵慧兰绑定更紧"
+  ],
+  "information_changes": [
+    "王启东透露沈庆丰将任组织部长并提示市后备干部名单"
+  ],
+  "foreshadowing_created": [
+    "2日晚饭，方琴雅坚持见李修远"
+  ],
+  "foreshadowing_resolved": [],
+  "world_rules_used": [
+    "基层项目通过公开仪式、关系协调与责任链推进",
+    "干部晋升与资源分配依赖正式程序和非正式人情并行。"
+  ],
+  "ending_change": "赵慧兰从银行门口被迫打电话请示",
+  "next_pressure": "李修远必须平衡融资与廉政风险",
+  "confidence": 0.88,
+  "status": "candidate_first_pass",
+  "independent_review": "pending",
+  "human_approved": false,
+  "training_eligible": false,
+  "notes": "完整非空正文首轮候选；不是独立二审，不进入正式训练库。"
+}

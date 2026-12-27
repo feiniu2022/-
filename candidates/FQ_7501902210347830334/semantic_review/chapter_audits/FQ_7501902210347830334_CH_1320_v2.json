@@ -1,0 +1,54 @@
+{
+  "schema_version": "semantic_chapter_card.v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_1320",
+  "chapter_no": 1320,
+  "chapter_title": "不是记仇的人",
+  "source_refs": [
+    {
+      "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+      "source_blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+      "start_line": 111702,
+      "end_line": 111774,
+      "read_scope": "full_nonblank_lines"
+    }
+  ],
+  "chapter_goal": "稳住被排除的曲辉，延后兑现副科承诺",
+  "protagonist_desire": "避免曲辉因落选反弹，同时把党政办工作和未来班子位置作为控制筹码",
+  "protagonist_choice": "明确表示曲辉不适合武装部，承诺党政办主任路线和以后进入党委班子",
+  "obstacle": "曲辉急于回城又想升副科，若当场拒绝会损伤服从",
+  "opposing_force": "旧四人组关系和岗位专业匹配",
+  "actions": [
+    "私下谈话",
+    "解释岗位差异",
+    "要求继续鞍前马后"
+  ],
+  "reactions": [
+    "曲辉先失望后接受安排并再次表忠心"
+  ],
+  "turning_point": "曲辉被留在党政办并接受延后提拔",
+  "gain": "避免立即冲突，保留一个可控制的班子补位人选",
+  "cost": "承诺没有具体时间，容易形成新的期待和依赖",
+  "relationship_changes": [
+    "李修远—曲辉由旧怨控制转为延期合作"
+  ],
+  "information_changes": [
+    "龙挂沟乡仍缺党委成员，曲辉是党政办主任"
+  ],
+  "foreshadowing_created": [
+    "曲辉需以成绩换取未来推荐"
+  ],
+  "foreshadowing_resolved": [],
+  "world_rules_used": [
+    "基层项目通过公开仪式、关系协调与责任链推进",
+    "干部晋升与资源分配依赖正式程序和非正式人情并行。"
+  ],
+  "ending_change": "曲辉离开并表示服从",
+  "next_pressure": "班子补位和对四人组的清算仍未结束",
+  "confidence": 0.88,
+  "status": "candidate_first_pass",
+  "independent_review": "pending",
+  "human_approved": false,
+  "training_eligible": false,
+  "notes": "完整非空正文首轮候选；不是独立二审，不进入正式训练库。"
+}

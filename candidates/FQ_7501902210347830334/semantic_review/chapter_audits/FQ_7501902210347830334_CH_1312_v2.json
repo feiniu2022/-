@@ -1,0 +1,55 @@
+{
+  "schema_version": "semantic_chapter_card.v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_1312",
+  "chapter_no": 1312,
+  "chapter_title": "意义深远",
+  "source_refs": [
+    {
+      "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+      "source_blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+      "start_line": 111102,
+      "end_line": 111176,
+      "read_scope": "full_nonblank_lines"
+    }
+  ],
+  "chapter_goal": "把道路动工解释为民心工程并完成正式开工",
+  "protagonist_desire": "用朴素的交通痛点凝聚群众认同，让项目从审批进入可见施工阶段",
+  "protagonist_choice": "发表道路意义讲话，配合各级发言和云彦昌宣布动工",
+  "obstacle": "长期交通困境、领导讲话的空泛与群众期待之间存在落差",
+  "opposing_force": "十余年出行困难和县域基础设施短板",
+  "actions": [
+    "用群众痛点组织演讲",
+    "协调流程",
+    "完成培土奠基"
+  ],
+  "reactions": [
+    "群众因真实经历热烈响应，领导感受到项目价值"
+  ],
+  "turning_point": "云彦昌宣布正式动工并礼炮齐鸣",
+  "gain": "道路项目获得群众认同与政治合法性",
+  "cost": "大型仪式的作秀属性与宣传压力同步上升",
+  "relationship_changes": [
+    "李修远—群众由管理关系转为民心工程代表",
+    "李修远—云彦昌形成政绩共同体"
+  ],
+  "information_changes": [
+    "道路将改善出行并联通国省道"
+  ],
+  "foreshadowing_created": [
+    "张虹和学生感谢环节即将展开"
+  ],
+  "foreshadowing_resolved": [],
+  "world_rules_used": [
+    "基层项目通过公开仪式、关系协调与责任链推进",
+    "干部晋升与资源分配依赖正式程序和非正式人情并行。"
+  ],
+  "ending_change": "道路正式开工，活动进入感谢与展示阶段",
+  "next_pressure": "李修远需把仪式影响转成施工与融资成果",
+  "confidence": 0.88,
+  "status": "candidate_first_pass",
+  "independent_review": "pending",
+  "human_approved": false,
+  "training_eligible": false,
+  "notes": "完整非空正文首轮候选；不是独立二审，不进入正式训练库。"
+}

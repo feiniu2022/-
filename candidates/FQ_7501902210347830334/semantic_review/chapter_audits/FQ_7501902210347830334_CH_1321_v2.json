@@ -1,0 +1,56 @@
+{
+  "schema_version": "semantic_chapter_card.v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_1321",
+  "chapter_no": 1321,
+  "chapter_title": "都不好过啊",
+  "source_refs": [
+    {
+      "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+      "source_blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+      "start_line": 111775,
+      "end_line": 111841,
+      "read_scope": "full_nonblank_lines"
+    }
+  ],
+  "chapter_goal": "在国庆前把安全责任和民生宣传同时压下去",
+  "protagonist_desire": "落实秋季防火责任并保持蛋奶工程的宣传推进，观察候选干部",
+  "protagonist_choice": "主持责任状会议，安排王志行抽查；接周玉堂电话答应接待省台；圈出程峰等三人",
+  "obstacle": "责任状不能真正转移一把手风险，宣传邀请夹带教育局政绩诉求",
+  "opposing_force": "山区火灾风险和干部晋升竞争",
+  "actions": [
+    "让村干部签责任状",
+    "指定王志行",
+    "把候选名单交梁丽",
+    "带苏子莹回城"
+  ],
+  "reactions": [
+    "村干部紧张签字；周玉堂邀请省台；程峰进入候选三人"
+  ],
+  "turning_point": "防火责任形式落地，程峰正式进入考察范围",
+  "gain": "安全工作有了责任链，宣传合作和人事两条线同时推进",
+  "cost": "王志行等旧四人组感到压力，李修远继续承担最终风险",
+  "relationship_changes": [
+    "李修远—王志行由授权转为责任转移",
+    "李修远—程峰进入考察"
+  ],
+  "information_changes": [
+    "周玉堂的突然宣传动作可能另有晋升目的"
+  ],
+  "foreshadowing_created": [
+    "省台记者下午到县，程峰等候考察"
+  ],
+  "foreshadowing_resolved": [],
+  "world_rules_used": [
+    "基层项目通过公开仪式、关系协调与责任链推进",
+    "干部晋升与资源分配依赖正式程序和非正式人情并行。"
+  ],
+  "ending_change": "责任状收齐，李修远带苏子莹回城",
+  "next_pressure": "省台饭局将检验李修远与教育局的利益分配",
+  "confidence": 0.88,
+  "status": "candidate_first_pass",
+  "independent_review": "pending",
+  "human_approved": false,
+  "training_eligible": false,
+  "notes": "完整非空正文首轮候选；不是独立二审，不进入正式训练库。"
+}

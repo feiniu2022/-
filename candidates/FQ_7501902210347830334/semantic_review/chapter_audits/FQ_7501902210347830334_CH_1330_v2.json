@@ -1,0 +1,55 @@
+{
+  "schema_version": "semantic_chapter_card.v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_1330",
+  "chapter_no": 1330,
+  "chapter_title": "您是长辈",
+  "source_refs": [
+    {
+      "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+      "source_blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+      "start_line": 112460,
+      "end_line": 112552,
+      "read_scope": "full_nonblank_lines"
+    }
+  ],
+  "chapter_goal": "以长辈姿态接近方琴雅，借吴依依旧关系降低融资阻力",
+  "protagonist_desire": "让银行家庭把借款视为帮助吴依依未来人脉，而非单纯给赵慧兰帮忙",
+  "protagonist_choice": "主动称方琴雅为长辈并夸吴依依曾照顾自己，安排座次、降低姿态",
+  "obstacle": "方琴雅原本对李修远咄咄逼人印象不佳，吴依依与李修远旧情又需避开",
+  "opposing_force": "家庭人情与干部前途的交叉",
+  "actions": [
+    "迎接方琴雅和吴依依",
+    "敬酒寒暄",
+    "将旧日照顾转为感谢"
+  ],
+  "reactions": [
+    "方琴雅因“您是长辈”和夸女儿而放松，吴依依被重新拉入共同场景"
+  ],
+  "turning_point": "吴家对李修远形成好感，融资和长期政治互助的情感基础加固",
+  "gain": "李修远在不谈具体借款条件时完成关系铺垫",
+  "cost": "过度奉承和旧情重启可能带来新的情感与权力纠葛",
+  "relationship_changes": [
+    "李修远—方琴雅由审慎评估转为亲近",
+    "李修远—吴依依旧情转为互助可能"
+  ],
+  "information_changes": [
+    "方琴雅认可李修远的能力与感恩，吴依依想走仕途"
+  ],
+  "foreshadowing_created": [
+    "借款事项仍需后续具体流程，饭局刻意保持非工作定位"
+  ],
+  "foreshadowing_resolved": [],
+  "world_rules_used": [
+    "基层项目通过公开仪式、关系协调与责任链推进",
+    "干部晋升与资源分配依赖正式程序和非正式人情并行。"
+  ],
+  "ending_change": "李修远在饭局以晚辈身份落座",
+  "next_pressure": "融资关系从赵慧兰个人请求扩展到吴家对女儿的长期投资",
+  "confidence": 0.88,
+  "status": "candidate_first_pass",
+  "independent_review": "pending",
+  "human_approved": false,
+  "training_eligible": false,
+  "notes": "完整非空正文首轮候选；不是独立二审，不进入正式训练库。"
+}

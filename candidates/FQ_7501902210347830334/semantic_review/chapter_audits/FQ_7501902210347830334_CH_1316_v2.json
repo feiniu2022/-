@@ -1,0 +1,55 @@
+{
+  "schema_version": "semantic_chapter_card.v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_1316",
+  "chapter_no": 1316,
+  "chapter_title": "消息",
+  "source_refs": [
+    {
+      "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+      "source_blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+      "start_line": 111406,
+      "end_line": 111472,
+      "read_scope": "full_nonblank_lines"
+    }
+  ],
+  "chapter_goal": "在征兵期限内确定武装部负责人并获取黄土沟线索",
+  "protagonist_desire": "避免征兵工作因杜云飞离职停摆，同时利用军方渠道寻找旧领导资源",
+  "protagonist_choice": "承诺三天答复，听取张怀建议并收下黄土沟老干部地址",
+  "obstacle": "岗位特殊且空缺，合适人选未定；旧领导线索影响有限",
+  "opposing_force": "县武装部的时限要求和人脉信息壁垒",
+  "actions": [
+    "讨论代部长方案",
+    "确认县组织部空缺",
+    "接受黄姓老干部地址"
+  ],
+  "reactions": [
+    "张怀坚持三天时限并提供省内老干部住址"
+  ],
+  "turning_point": "李修远获得可执行的人事期限和一条拜访线索",
+  "gain": "征兵工作有了推进窗口，黄土沟历史线索落地为地址",
+  "cost": "需承担推荐人选的政治责任，老干部能否提供资源未知",
+  "relationship_changes": [
+    "李修远—张怀建立直接沟通",
+    "李修远—戚卫华的旧关系得到验证"
+  ],
+  "information_changes": [
+    "省内仅剩一名黄土沟旧伤干部，其余在京或已故"
+  ],
+  "foreshadowing_created": [
+    "梁丽将参与划定人选范围"
+  ],
+  "foreshadowing_resolved": [],
+  "world_rules_used": [
+    "基层项目通过公开仪式、关系协调与责任链推进",
+    "干部晋升与资源分配依赖正式程序和非正式人情并行。"
+  ],
+  "ending_change": "张怀离开，三天倒计时开始",
+  "next_pressure": "人选选择将考验李修远对班子和忠诚度的控制",
+  "confidence": 0.88,
+  "status": "candidate_first_pass",
+  "independent_review": "pending",
+  "human_approved": false,
+  "training_eligible": false,
+  "notes": "完整非空正文首轮候选；不是独立二审，不进入正式训练库。"
+}

@@ -1,0 +1,53 @@
+{
+  "schema_version": "semantic_chapter_card.v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_1329",
+  "chapter_no": 1329,
+  "chapter_title": "时间过的太快了",
+  "source_refs": [
+    {
+      "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+      "source_blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+      "start_line": 112385,
+      "end_line": 112459,
+      "read_scope": "full_nonblank_lines"
+    }
+  ],
+  "chapter_goal": "用退礼维持与旧同事的人情，同时继续经营赵慧兰的融资",
+  "protagonist_desire": "确认中心镇旧部的工作和忠诚，并在赵慧兰饭局前保持权力优势",
+  "protagonist_choice": "与黄伟、张兴东吃饭退回现金和银行卡；晚间到金鑫宾馆观察赵慧兰安排",
+  "obstacle": "下属把退礼理解为“领导不收但不能不送”，人情网络仍在运作",
+  "opposing_force": "礼物交换和干部圈层的隐性规则",
+  "actions": [
+    "收下心意但要求退钱，接受赵慧兰安排的银行饭局"
+  ],
+  "reactions": [
+    "两位旧部表面收回礼物却更确认要继续靠拢；赵慧兰准备请方琴雅"
+  ],
+  "turning_point": "李修远既维护廉洁表象又保留旧部关系，融资饭局进入倒计时",
+  "gain": "获得旧部汇报和方琴雅见面安排",
+  "cost": "退礼不能消除送礼文化，赵慧兰的饭局仍可能涉及借款责任",
+  "relationship_changes": [
+    "李修远—黄伟/张兴东由送礼关系转为受控忠诚",
+    "李修远—赵慧兰进入融资对决"
+  ],
+  "information_changes": [
+    "张兴国靠近林海洲争副县长；赵慧兰是银行饭局组织者"
+  ],
+  "foreshadowing_created": [
+    "方琴雅、吴依依将赴宴"
+  ],
+  "foreshadowing_resolved": [],
+  "world_rules_used": [
+    "基层项目通过公开仪式、关系协调与责任链推进",
+    "干部晋升与资源分配依赖正式程序和非正式人情并行。"
+  ],
+  "ending_change": "李修远感叹两年间权力位置反转",
+  "next_pressure": "2日晚饭将把旧情、人情和融资合并",
+  "confidence": 0.88,
+  "status": "candidate_first_pass",
+  "independent_review": "pending",
+  "human_approved": false,
+  "training_eligible": false,
+  "notes": "完整非空正文首轮候选；不是独立二审，不进入正式训练库。"
+}

@@ -1,0 +1,55 @@
+{
+  "schema_version": "semantic_chapter_card.v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_1322",
+  "chapter_no": 1322,
+  "chapter_title": "替我问好",
+  "source_refs": [
+    {
+      "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+      "source_blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+      "start_line": 111842,
+      "end_line": 111920,
+      "read_scope": "full_nonblank_lines"
+    }
+  ],
+  "chapter_goal": "利用与省台台长的真假关系把宣传重心拉回乡里",
+  "protagonist_desire": "在接待采访组时提升龙挂沟乡在报道中的份量",
+  "protagonist_choice": "迎接吴丹和张老师，暗示曾与省台毕台长做过专访并请其问好",
+  "obstacle": "采访组规模小且原本受周玉堂控制，乡里可能被当成配角",
+  "opposing_force": "宣传资源分配和记者对地方干部的判断",
+  "actions": [
+    "提及省台台长",
+    "维持客气",
+    "让采访组承诺好好宣传乡里"
+  ],
+  "reactions": [
+    "记者从傲慢转为谨慎客气，周玉堂发现主导权被夺"
+  ],
+  "turning_point": "采访组立场偏向龙挂沟乡，蛋奶工程宣传入口被重新分配",
+  "gain": "乡里取得媒体主动权，周玉堂不得不接受合作",
+  "cost": "借势言辞可能被核验，地方宣传与教育局之间出现利益冲突",
+  "relationship_changes": [
+    "李修远—吴丹/张老师由陌生变为互相利用",
+    "李修远—周玉堂形成暗中博弈"
+  ],
+  "information_changes": [
+    "李修远曾接受省台采访但是否与台长熟悉未证实"
+  ],
+  "foreshadowing_created": [
+    "次日拍摄宣传重点如何分配"
+  ],
+  "foreshadowing_resolved": [],
+  "world_rules_used": [
+    "基层项目通过公开仪式、关系协调与责任链推进",
+    "干部晋升与资源分配依赖正式程序和非正式人情并行。"
+  ],
+  "ending_change": "记者答应带话并承诺宣传",
+  "next_pressure": "宣传将成为周玉堂晋升竞争的筹码",
+  "confidence": 0.88,
+  "status": "candidate_first_pass",
+  "independent_review": "pending",
+  "human_approved": false,
+  "training_eligible": false,
+  "notes": "完整非空正文首轮候选；不是独立二审，不进入正式训练库。"
+}

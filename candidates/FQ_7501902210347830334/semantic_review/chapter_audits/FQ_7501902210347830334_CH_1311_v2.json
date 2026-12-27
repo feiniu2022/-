@@ -1,0 +1,56 @@
+{
+  "schema_version": "semantic_chapter_card.v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_1311",
+  "chapter_no": 1311,
+  "chapter_title": "天差地别",
+  "source_refs": [
+    {
+      "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+      "source_blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+      "start_line": 111019,
+      "end_line": 111101,
+      "read_scope": "full_nonblank_lines"
+    }
+  ],
+  "chapter_goal": "完成道路动工仪式的领导接待与政治展示",
+  "protagonist_desire": "让道路开工在县乡领导和群众面前形成可信场面并巩固云家支持",
+  "protagonist_choice": "主动迎接林海洲与云家来宾，安排张虹上台并公开强调其交通局协助",
+  "obstacle": "县级领导之间的礼序和对张虹身份的误判可能破坏场面",
+  "opposing_force": "领导出席、群众规模与政治礼序",
+  "actions": [
+    "迎接",
+    "安排座次",
+    "介绍张虹贡献",
+    "组织群众观礼"
+  ],
+  "reactions": [
+    "林海洲对未收礼及张虹获重视不满；云晓晴重新评估李修远"
+  ],
+  "turning_point": "张虹被安排到台上，云晓晴与李修远首次正式见面",
+  "gain": "道路仪式获得上千群众和主要领导到场，云家关系进入公开场景",
+  "cost": "过度显眼的张虹安排增加林海洲的不快，但为后续关系铺路",
+  "relationship_changes": [
+    "李修远—张虹由工作感谢转为亲近",
+    "李修远—云晓晴由传闻转为初见"
+  ],
+  "information_changes": [
+    "张虹是云彦昌爱人；林海洲、云彦昌均到场"
+  ],
+  "foreshadowing_created": [
+    "云晓晴将观察李修远，林海洲可能继续不满"
+  ],
+  "foreshadowing_resolved": [],
+  "world_rules_used": [
+    "基层项目通过公开仪式、关系协调与责任链推进",
+    "干部晋升与资源分配依赖正式程序和非正式人情并行。"
+  ],
+  "ending_change": "仪式正式开始，领导和群众基本到位",
+  "next_pressure": "道路项目的公开声势将放大李修远的成绩与人际变量",
+  "confidence": 0.88,
+  "status": "candidate_first_pass",
+  "independent_review": "pending",
+  "human_approved": false,
+  "training_eligible": false,
+  "notes": "完整非空正文首轮候选；不是独立二审，不进入正式训练库。"
+}

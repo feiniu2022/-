@@ -1,0 +1,54 @@
+{
+  "schema_version": "semantic_chapter_card.v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_1313",
+  "chapter_no": 1313,
+  "chapter_title": "献花",
+  "source_refs": [
+    {
+      "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+      "source_blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+      "start_line": 111177,
+      "end_line": 111257,
+      "read_scope": "full_nonblank_lines"
+    }
+  ],
+  "chapter_goal": "借学生献花把市交通局援助转成民心感谢",
+  "protagonist_desire": "让张虹在公开场合感受到道路对群众的价值，同时展示李修远的组织能力",
+  "protagonist_choice": "安排东平村小学生用自采鲜花感谢张虹",
+  "obstacle": "献花若显得虚假会被领导或媒体看穿；林海洲已在场观察",
+  "opposing_force": "贫困乡民对道路和上学便利的真实期待",
+  "actions": [
+    "带学生献花",
+    "解释花的来源和道路意义"
+  ],
+  "reactions": [
+    "张虹感动落泪并认可这是最贵重的花；林海洲公开质疑"
+  ],
+  "turning_point": "云彦昌说明张虹是其爱人并为她辩护，林海洲被迫改口",
+  "gain": "张虹与云家获得公开情感和政治体面，李修远避免被追责",
+  "cost": "林海洲吃瘪并提前离场，李修远与县长关系更僵",
+  "relationship_changes": [
+    "李修远—张虹升为准亲属式亲近",
+    "李修远—林海洲对立加深"
+  ],
+  "information_changes": [
+    "张虹的市交通局身份和道路审批帮助被现场确认"
+  ],
+  "foreshadowing_created": [
+    "林海洲退出仪式，云家对李修远更护持"
+  ],
+  "foreshadowing_resolved": [],
+  "world_rules_used": [
+    "基层项目通过公开仪式、关系协调与责任链推进",
+    "干部晋升与资源分配依赖正式程序和非正式人情并行。"
+  ],
+  "ending_change": "林海洲借口离开，群众参观继续",
+  "next_pressure": "李修远需处理项目施工和云家新关系",
+  "confidence": 0.88,
+  "status": "candidate_first_pass",
+  "independent_review": "pending",
+  "human_approved": false,
+  "training_eligible": false,
+  "notes": "完整非空正文首轮候选；不是独立二审，不进入正式训练库。"
+}

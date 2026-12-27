@@ -1,0 +1,54 @@
+{
+  "schema_version": "semantic_chapter_card.v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_1315",
+  "chapter_no": 1315,
+  "chapter_title": "雷厉风行",
+  "source_refs": [
+    {
+      "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+      "source_blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+      "start_line": 111331,
+      "end_line": 111405,
+      "read_scope": "full_nonblank_lines"
+    }
+  ],
+  "chapter_goal": "安排秋收、防火并接待县武装部部长",
+  "protagonist_desire": "保证农业乡秋收和森林防火责任落实，并处理武装部部长空缺",
+  "protagonist_choice": "主持秋收会议、安排值班和禁烧防火，亲自迎接张怀",
+  "obstacle": "山区机械化低、秋季火灾责任重，武装部部长空缺影响征兵",
+  "opposing_force": "农业大乡的季节性安全和征兵工作",
+  "actions": [
+    "部署秋收",
+    "防火",
+    "值班，迎接并引导张怀进乡"
+  ],
+  "reactions": [
+    "张怀以军政视角肯定道路进度并提出征兵问题"
+  ],
+  "turning_point": "武装部部长空缺被正式摆上议程，征兵成为硬期限",
+  "gain": "建立与县武装部沟通入口，获得张怀对道路进展的初步认可",
+  "cost": "一把手需在短期内作出人事推荐，不能继续拖延",
+  "relationship_changes": [
+    "李修远—张怀由陌生接触转为工作协作"
+  ],
+  "information_changes": [
+    "张怀是县武装部部长，杜云飞已被调查"
+  ],
+  "foreshadowing_created": [
+    "三天内推荐乡武装部部长"
+  ],
+  "foreshadowing_resolved": [],
+  "world_rules_used": [
+    "基层项目通过公开仪式、关系协调与责任链推进",
+    "干部晋升与资源分配依赖正式程序和非正式人情并行。"
+  ],
+  "ending_change": "张怀进入办公室提出明确征兵要求",
+  "next_pressure": "人事决策与征兵执行成为下一阶段压力",
+  "confidence": 0.88,
+  "status": "candidate_first_pass",
+  "independent_review": "pending",
+  "human_approved": false,
+  "training_eligible": false,
+  "notes": "完整非空正文首轮候选；不是独立二审，不进入正式训练库。"
+}
