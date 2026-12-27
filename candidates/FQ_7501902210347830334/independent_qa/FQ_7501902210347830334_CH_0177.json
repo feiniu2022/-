@@ -1,0 +1,78 @@
+{
+  "qa_type": "independent_qa",
+  "qa_version": "independent_qa_v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0177",
+  "chapter_no": 177,
+  "chapter_title": "第177章 拿命来换！",
+  "status": "needs_revision",
+  "training_eligible": false,
+  "original_card_untouched": true,
+  "source": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "line_range": [
+      16005,
+      16093
+    ],
+    "source_refs_boundary": {
+      "status": "verified",
+      "evidence": "章节首行=16005、末行=16093；与授权源blob一致，范围未跨章。"
+    }
+  },
+  "compared_records": {
+    "candidate_card_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0177.json",
+    "candidate_card_baseline_commit": "c51828cbda6b5513272b48309f87f7b7203b8911",
+    "primary_audit_path": "candidates/FQ_7501902210347830334/semantic_review/chapter_audits/FQ_7501902210347830334_CH_0177.json",
+    "primary_audit_status": "primary_source_evidence_audit",
+    "primary_audit_semantic_match": "supported_by_source_context"
+  },
+  "field_evidence": {
+    "protagonist_and_action": {
+      "status": "supported",
+      "evidence": "李修远顺势安排三人跑步，并在羽毛球馆中让毛勇获得接近县长的机会，同时以关心和喂球让庞志峰继续坚持。"
+    },
+    "obstacle_or_resistance": {
+      "status": "supported",
+      "evidence": "庞志峰为保持面子强撑体能，羽毛球馆的资源分配和领导陪练都需处理。"
+    },
+    "gain_cost": {
+      "status": "supported",
+      "evidence": "毛勇获得接待领导的机会，李修远扩展体育局工作网络；庞志峰付出体力和面子代价。 代价：运动耗损真实存在，且体育馆安排不等于毛勇升迁或项目承诺。"
+    },
+    "relationship_change": {
+      "status": "supported",
+      "evidence": "李修远与庞志峰的冲突转为可见的体力/面子竞争，毛勇对李修远更为热情。"
+    },
+    "information_change": {
+      "status": "supported",
+      "evidence": "云彦昌知道大家一起锻炼，未必知道李修远的戏弄意图；李修远知道庞志峰已疲惫。"
+    },
+    "ending_change": {
+      "status": "supported",
+      "evidence": "跑步后约定下午三点羽毛球，庞志峰仍要兑现自己声称的运动能力。"
+    },
+    "next_pressure": {
+      "status": "supported",
+      "evidence": "羽毛球馆的连续运动和第二天锻炼约定会继续施压。"
+    },
+    "character_knowledge_scope": {
+      "status": "supported",
+      "evidence": "以人物自愿逞强解释喜剧代价，不写成主角实施实际伤害或猝死。"
+    },
+    "future_information_leakage": {
+      "status": "none_detected",
+      "evidence": "没有把下一章及更后续任命、调查结论、项目成败或人物最终态度提前写入本章事实。"
+    }
+  },
+  "candidate_card_gaps": [
+    "首轮chapter_card主要由章名和通用模板占位，未准确记录本章主动选择、具体阻力、收益/代价、关系与信息变化、章末状态、下一压力及角色知情边界。"
+  ],
+  "decision": {
+    "reason": "授权源行范围、首轮primary audit与本次独立语义复核一致；但原结构卡仍是章名驱动的泛化占位，未覆盖本次要求的完整字段，因此标记needs_revision，不修改原卡，不进入训练库。",
+    "source_conflict": false,
+    "failure": false
+  }
+}
