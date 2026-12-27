@@ -1,0 +1,44 @@
+{
+  "schema_version": "verification_report.v2",
+  "book_id": "FQ_7212512693792541734",
+  "source": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "5b1f8a5773e67ddb0aa11c18eef9ae29d080eef7",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec"
+  },
+  "structural_parse": {
+    "expected_header_chapters": 3082,
+    "expected_catalog_chapters": 3629,
+    "parsed_chapters": 3632,
+    "unique_chapters": 3632,
+    "duplicate_numbers": 0,
+    "number_range": "1-3632",
+    "gaps": 0
+  },
+  "artifacts": {
+    "chapter_cards": 3632,
+    "chapter_card_parts": 8,
+    "arc_cards": 91,
+    "manifest_repair_parts": 4,
+    "manifest_recovered_chapters": 2040,
+    "chapter_verification_parts": 4,
+    "chapter_verification_records": 2040,
+    "raw_text_copied": false
+  },
+  "checks": {
+    "all_headings_detected": true,
+    "all_numbers_unique": true,
+    "all_source_line_ranges_valid": true,
+    "all_source_blob_refs_match": true,
+    "all_cards_abstract_only": true,
+    "semantic_model_review": "not_run"
+  },
+  "metadata_conflicts": [
+    "title_conflict",
+    "catalog_chapter_count_outdated",
+    "serial_snapshot"
+  ],
+  "status": "structural_verified_semantic_pending",
+  "note": "结构完整性已核验；不等同于模型语义质量或文学质量验证。",
+  "updated_at": "2026-12-27T14:19:47.953Z"
+}
