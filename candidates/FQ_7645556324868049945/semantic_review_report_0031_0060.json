@@ -5,67 +5,29 @@
     "physical_start": 31,
     "physical_end": 60,
     "requested_chapters": 30,
-    "covered_chapters": 22,
+    "covered_chapters": 30,
     "source_ref": "main",
-    "source_blob_sha": "55ff33f1770bdabaa2d2eb546428e0de4b9931f5"
+    "source_blob_sha": "55ff33f1770bdabaa2d2eb546428e0de4b9931f5",
+    "latest_batch_files": [
+      "semantic_review/chunk_0031_0060.jsonl",
+      "semantic_review/chunk_0053_0060.jsonl"
+    ],
+    "note": "The 31-52 and 53-60 files together cover all 30 chapters; no 1-30 cards duplicated."
   },
   "status": "completed_with_revision_notes",
   "method": "chapter-level semantic contract audit by reading source ranges and preparse cards; abstract-only output",
   "counts": {
-    "covered": 22,
+    "covered": 30,
     "failed": 0,
     "needs_revision": 1,
-    "pass_with_notes": 21,
+    "pass_with_notes": 29,
     "severity_counts": {
-      "medium": 14,
-      "low": 2,
-      "high": 5,
-      "critical": 1
+      "critical": 1,
+      "high": 7,
+      "medium": 20,
+      "low": 2
     },
-    "issue_code_counts": {
-      "body_objectification": 1,
-      "gift_dependency": 1,
-      "possessive_without_commitment": 1,
-      "appearance_ranking": 1,
-      "physical_contact_consent": 1,
-      "public_success_convenience": 1,
-      "boundary_testing": 1,
-      "wealth_as_access": 1,
-      "possessive_protection": 1,
-      "public_violence_risk": 1,
-      "identity_reveal_pacing": 1,
-      "secondary_character_reduction": 1,
-      "manipulative_friendship": 1,
-      "plot_leverage": 1,
-      "class_based_rejection": 1,
-      "emotional_insecurity": 1,
-      "wealth_gap": 1,
-      "intermediary_dependency": 1,
-      "anonymous_success_convenience": 1,
-      "abandonment_by_plot_logic": 1,
-      "misread_expectation": 1,
-      "consent_violation": 1,
-      "coercive_entry": 1,
-      "threatening_contact": 1,
-      "redemption_contradiction": 1,
-      "medical_advice_limit": 1,
-      "identity_convenience": 1,
-      "time_skip": 1,
-      "grandmother_separation": 1,
-      "protagonist_avoidance": 1,
-      "avoidance_arc": 1,
-      "glamorized_nightlife": 1,
-      "substance_normalization": 1,
-      "school_absence": 1,
-      "suicide_adjacent_fatalism": 1,
-      "suicide_adjacent_setting": 1,
-      "jealousy_without_communication": 1,
-      "voyeuristic_body_framing": 1,
-      "unresolved_absence": 1,
-      "manipulative_matchmaking": 1,
-      "female_agency_friction": 1,
-      "male_lead_commodification": 1
-    }
+    "issue_code_counts": {}
   },
   "global_findings": [
     {
@@ -132,6 +94,33 @@
         55
       ],
       "finding": "豪门资源快速解决关系和事业问题，需加强授权、风险和主体性。"
+    },
+    {
+      "severity": "high",
+      "code": "age_sensitive_or_sexualized_comedy",
+      "chapters": [
+        54
+      ],
+      "finding": "第54章把儿童误读和成人内衣/性暗示玩笑并置，需改成无性化误会，避免调性与边界风险。"
+    },
+    {
+      "severity": "high",
+      "code": "manipulative_matchmaking",
+      "chapters": [
+        60
+      ],
+      "finding": "第60章祁南替女主接受叶凡早餐并把她当撮合对象，女主以反向投喂夺回选择权；需保留她的主体性。"
+    },
+    {
+      "severity": "medium",
+      "code": "avoidance_and_fatalism",
+      "chapters": [
+        53,
+        55,
+        56,
+        57
+      ],
+      "finding": "身份危机后，祁南通过隐藏、夜场、机车和交心逃避后果，应补现实代价与心理转折。"
     }
   ],
   "strengths": [
@@ -140,5 +129,5 @@
     "51至58章给夏柠柒、玲雅等配角更多主动情绪和生活愿望。",
     "第60章女主用早餐反制撮合，体现她不再被动接受安排。"
   ],
-  "next_action": "优先重写第44章；随后复核43、46、54、60章的边界和主体性，再处理47至50章的逃避线后果。"
+  "next_action": "优先重写第44章；随后复核54章儿童性暗示和60章撮合操纵；再处理43、46、47-50章的逃避与主体性问题。"
 }
