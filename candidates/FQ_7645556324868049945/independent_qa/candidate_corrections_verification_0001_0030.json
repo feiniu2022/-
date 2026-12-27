@@ -1,0 +1,407 @@
+{
+  "schema_version": "independent_qa.candidate_corrections_verification.v1",
+  "book_id": "FQ_7645556324868049945",
+  "branch": "semantic-review-book07-20261228",
+  "source": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "path": "fulltext/read_urban_daily_都市日常/07_穿书反派，把阴湿女主养成病娇了_7645556324868049945.txt",
+    "ref": "main",
+    "blob_sha": "55ff33f1770bdabaa2d2eb546428e0de4b9931f5",
+    "line_convention": "1-based inclusive"
+  },
+  "candidate_corrections": {
+    "repository": "feiniu2022/-",
+    "branch": "semantic-review-book07-20261228",
+    "path": "candidates/FQ_7645556324868049945/independent_qa/candidate_corrections_0001_0030.json",
+    "commit": "85794350824ddbccc5a9be3f09dab81b77f23d76",
+    "blob_sha": "432a0a964904730b3d61d238aad0c317cd8c4f75"
+  },
+  "scope": {
+    "corrections_reviewed": 6,
+    "fully_supported": 6,
+    "partially_supported": 0,
+    "unsupported": 0,
+    "unsupported_claims": [],
+    "chapters": [
+      2,
+      6,
+      11,
+      12,
+      13,
+      24
+    ],
+    "original_files_overwritten": 0,
+    "training_promotion": false,
+    "full_book_verified": false
+  },
+  "method": "独立按候选文件的source_range和逐项evidence回到授权源TXT核对；只验证纠偏主张与时间/地点边界，不验证全章全部字段，不代表文学终审。仅保留抽象结论和行号，不复制原文。",
+  "results": [
+    {
+      "book_id": "FQ_7645556324868049945",
+      "physical_seq": 2,
+      "chapter_id": "FQ_7645556324868049945_CH_0002",
+      "source_range": [
+        204,
+        420
+      ],
+      "kind": "correction",
+      "issue": "wrong_event_completion_time",
+      "classification": "supported",
+      "supported_claims": [
+        "仅交付查询和有条件入住委托",
+        "通讯切断与早餐投递发生",
+        "本章未证明租房成交或搬迁完成"
+      ],
+      "unsupported_claims": [],
+      "caveats": [
+        "第4物理章才出现邻居状态；这里用邻章证据确认时间边界，不将后文事件倒填前章。"
+      ],
+      "evidence": [
+        {
+          "physical_seq": 2,
+          "lines": [
+            216,
+            224
+          ],
+          "claim": "只交付待查询、附条件入住的委托",
+          "source_checked": true
+        },
+        {
+          "physical_seq": 2,
+          "lines": [
+            252,
+            258
+          ],
+          "claim": "中断旧通讯联系",
+          "source_checked": true
+        },
+        {
+          "physical_seq": 2,
+          "lines": [
+            342,
+            382
+          ],
+          "claim": "在门口带早餐并遭拒",
+          "source_checked": true
+        },
+        {
+          "physical_seq": 4,
+          "lines": [
+            736,
+            744
+          ],
+          "claim": "搬入与成为邻居的明示在第4物理章出现，不能倒填第2章",
+          "source_checked": true
+        }
+      ]
+    },
+    {
+      "book_id": "FQ_7645556324868049945",
+      "physical_seq": 6,
+      "chapter_id": "FQ_7645556324868049945_CH_0006",
+      "source_range": [
+        1030,
+        1232
+      ],
+      "kind": "clarification",
+      "issue": "ambiguous_patient_identity",
+      "classification": "supported",
+      "supported_claims": [
+        "叶凡项目构想与资金需求",
+        "林小小表达筹资承诺而非到账事实",
+        "长辈手术顺利且夏柠柒承诺后续还款",
+        "祁南有明确逃跑/撤离备选方案"
+      ],
+      "unsupported_claims": [],
+      "caveats": [
+        "承诺未到账是基于原文未显示到账的边界判断，不是对未来事件的推断。"
+      ],
+      "evidence": [
+        {
+          "physical_seq": 6,
+          "lines": [
+            1074,
+            1106
+          ],
+          "claim": "提出项目方向、所缺资金和筹资意向，尚未显示到账",
+          "source_checked": true
+        },
+        {
+          "physical_seq": 6,
+          "lines": [
+            1130,
+            1146
+          ],
+          "claim": "明确为长辈术后恢复，夏柠柒陪同并欲还款",
+          "source_checked": true
+        },
+        {
+          "physical_seq": 6,
+          "lines": [
+            1182,
+            1200
+          ],
+          "claim": "时间表焦虑和迁离备选方案属于主角自己的计划",
+          "source_checked": true
+        }
+      ]
+    },
+    {
+      "book_id": "FQ_7645556324868049945",
+      "physical_seq": 11,
+      "chapter_id": "FQ_7645556324868049945_CH_0011",
+      "source_range": [
+        2165,
+        2343
+      ],
+      "kind": "correction",
+      "issue": "omitted_parallel_plot_advance",
+      "classification": "supported",
+      "supported_claims": [
+        "探病、否认恋爱动机与道歉",
+        "随后赴公司提出投资二手平台",
+        "本章为提案/质询，下一章才出现答应和拿钱"
+      ],
+      "unsupported_claims": [],
+      "caveats": [
+        "项目优势说明来自主角自述，不能当作已验证商业结果。"
+      ],
+      "evidence": [
+        {
+          "physical_seq": 11,
+          "lines": [
+            2177,
+            2223
+          ],
+          "claim": "探病、感谢与否认动机同章发生",
+          "source_checked": true
+        },
+        {
+          "physical_seq": 11,
+          "lines": [
+            2243,
+            2257
+          ],
+          "claim": "道歉与仍存敌意/距离要求同场",
+          "source_checked": true
+        },
+        {
+          "physical_seq": 11,
+          "lines": [
+            2270,
+            2305
+          ],
+          "claim": "离开后前往公司并向父亲提出投资需求",
+          "source_checked": true
+        },
+        {
+          "physical_seq": 11,
+          "lines": [
+            2317,
+            2337
+          ],
+          "claim": "明确二手交易平台方向与项目质询",
+          "source_checked": true
+        },
+        {
+          "physical_seq": 12,
+          "lines": [
+            2346,
+            2358
+          ],
+          "claim": "下一章才落实父亲的答应及资金",
+          "source_checked": true
+        }
+      ]
+    },
+    {
+      "book_id": "FQ_7645556324868049945",
+      "physical_seq": 12,
+      "chapter_id": "FQ_7645556324868049945_CH_0012",
+      "source_range": [
+        2344,
+        2540
+      ],
+      "kind": "clarification",
+      "issue": "project_completion_overstatement_and_missing_visible_event",
+      "classification": "supported",
+      "supported_claims": [
+        "资金到位但项目尚未完成",
+        "狗撞伤、赔偿谈判、代收并承诺转付",
+        "伤者对替她决定和强行抱走均有反对反应"
+      ],
+      "unsupported_claims": [],
+      "caveats": [
+        "伤者未明确说‘拒绝所有代替决定’，因此采用‘部分代替决定’是限定性表述。"
+      ],
+      "evidence": [
+        {
+          "physical_seq": 12,
+          "lines": [
+            2346,
+            2358
+          ],
+          "claim": "资金到位、后续工作待办和竞争意图；没有产品上线依据",
+          "source_checked": true
+        },
+        {
+          "physical_seq": 12,
+          "lines": [
+            2428,
+            2444
+          ],
+          "claim": "狗主人解释及赔偿问题发生",
+          "source_checked": true
+        },
+        {
+          "physical_seq": 12,
+          "lines": [
+            2460,
+            2474
+          ],
+          "claim": "赔款谈判、代收以及随后转付的承诺",
+          "source_checked": true
+        },
+        {
+          "physical_seq": 12,
+          "lines": [
+            2480,
+            2520
+          ],
+          "claim": "伤者表达困惑并对代替行动提出反对",
+          "source_checked": true
+        }
+      ]
+    },
+    {
+      "book_id": "FQ_7645556324868049945",
+      "physical_seq": 13,
+      "chapter_id": "FQ_7645556324868049945_CH_0013",
+      "source_range": [
+        2541,
+        2753
+      ],
+      "kind": "correction",
+      "issue": "wrong_location_and_unsupported_affective_state",
+      "classification": "supported",
+      "supported_claims": [
+        "女方家门口拒绝入内与拒绝去男方房间",
+        "以联系阿嫲改变决定",
+        "护理实际发生在男方住处",
+        "疼痛缓解且同时出现对施害者被关心的复杂心理"
+      ],
+      "unsupported_claims": [],
+      "caveats": [
+        "自由同意、长期信任属于不可由本章证明的状态，原纠偏以‘无法确认’表达，未把它写成事实。"
+      ],
+      "evidence": [
+        {
+          "physical_seq": 13,
+          "lines": [
+            2559,
+            2591
+          ],
+          "claim": "在女方门口，双方对入内与改往男方住处的两个提议有明确交涉",
+          "source_checked": true
+        },
+        {
+          "physical_seq": 13,
+          "lines": [
+            2605,
+            2621
+          ],
+          "claim": "联系长辈的压力是改变拒绝的条件",
+          "source_checked": true
+        },
+        {
+          "physical_seq": 13,
+          "lines": [
+            2633,
+            2657
+          ],
+          "claim": "到达男方住处，药箱和室内细节定位一致",
+          "source_checked": true
+        },
+        {
+          "physical_seq": 13,
+          "lines": [
+            2697,
+            2723
+          ],
+          "claim": "部分程序配合和身体症状缓解，但不是此前拒绝的追认",
+          "source_checked": true
+        },
+        {
+          "physical_seq": 13,
+          "lines": [
+            2725,
+            2733
+          ],
+          "claim": "内心对曾受伤害与当下被关心的感受并存",
+          "source_checked": true
+        }
+      ]
+    },
+    {
+      "book_id": "FQ_7645556324868049945",
+      "physical_seq": 24,
+      "chapter_id": "FQ_7645556324868049945_CH_0024",
+      "source_range": [
+        4720,
+        4924
+      ],
+      "kind": "correction",
+      "issue": "future_event_imported",
+      "classification": "supported",
+      "supported_claims": [
+        "试唱和排练时间协商",
+        "回家只说找母亲商量事情",
+        "本章未出现化妆品具体请求；该请求在第25物理章才出现"
+      ],
+      "unsupported_claims": [],
+      "caveats": [
+        "‘下一段情节’仅指章末悬置，不推断母亲必定提供物品。"
+      ],
+      "evidence": [
+        {
+          "physical_seq": 24,
+          "lines": [
+            4786,
+            4834
+          ],
+          "claim": "试唱安排、工作和医院限制、练习时间协商",
+          "source_checked": true
+        },
+        {
+          "physical_seq": 24,
+          "lines": [
+            4850,
+            4874
+          ],
+          "claim": "回家只提出商量事情，未揭示物品",
+          "source_checked": true
+        },
+        {
+          "physical_seq": 24,
+          "lines": [
+            4888,
+            4918
+          ],
+          "claim": "因旁人在场而迟迟未进入具体话题，母亲带他离开",
+          "source_checked": true
+        },
+        {
+          "physical_seq": 25,
+          "lines": [
+            4971,
+            4987
+          ],
+          "claim": "具体化妆品请求首次明确在第25物理章",
+          "source_checked": true
+        }
+      ]
+    }
+  ],
+  "status": "verified_as_candidate_corrections",
+  "next_action": "由合并验收阶段决定是否人工接受补丁；在接受前不得覆盖原语义卡或进入正式训练库。"
+}
