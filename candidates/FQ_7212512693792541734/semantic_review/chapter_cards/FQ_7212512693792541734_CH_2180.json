@@ -1,0 +1,54 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_2180",
+  "chapter_no": 2180,
+  "chapter_key": "chapter_2180",
+  "title": "李静要生了",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 170482,
+    "end_line": 170580
+  },
+  "version": "book06.semantic.v2.full_coverage",
+  "visibility": "author_visible",
+  "confidence": "pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "洪月明确让主角回到周茜身边，主角离开后接到周茜关于李静临产的电话；他在会议安排与朋友照护之间权衡，准备前往医院。",
+  "protagonist_goal": "处理旧情边界后响应朋友的临产和陪护需求",
+  "protagonist_choice": "接受洪月的拒绝并决定在中江留下协助李静，而非立即回家",
+  "obstacle": "周茜的婚姻关系、洪月的情感边界与李静缺少家属照护的现实需要",
+  "causal_chain": [
+    "周茜的婚姻关系、洪月的情感边界与李静缺少家属照护的现实需要",
+    "接受洪月的拒绝并决定在中江留下协助李静，而非立即回家",
+    "主角从一段关系的退场转入另一条照护责任线，行动目标发生切换"
+  ],
+  "ending_change": "主角从一段关系的退场转入另一条照护责任线，行动目标发生切换",
+  "cost_or_constraint": "本批已完整读取章节源文首轮；抽象卡不复制原文，仍待独立二审与人工复核。",
+  "next_pressure": "李静生产及其与主角的关系将成为下一章压力",
+  "generalizable_rule_candidate": "用具体照护责任推动关系线转换，避免只靠内心独白转场",
+  "coverage_method": "full_source_chapter_read_first_pass",
+  "source_read_coverage": 1,
+  "source_lines_read": 99,
+  "source_chars_read": 2282,
+  "source_blocks": [
+    {
+      "start_line": 170482,
+      "end_line": 170580,
+      "status": "read_and_analyzed_first_pass"
+    }
+  ],
+  "evidence_refs": [
+    {
+      "start_line": 170482,
+      "end_line": 170580,
+      "abstract_evidence": "完整章节正文已读取；本卡依据章节全段的起始状态、行动选择、对抗反应与结束状态抽象。"
+    }
+  ],
+  "not_for_training": true
+}

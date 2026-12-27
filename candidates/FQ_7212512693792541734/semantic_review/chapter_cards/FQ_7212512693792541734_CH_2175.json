@@ -1,0 +1,54 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_2175",
+  "chapter_no": 2175,
+  "chapter_key": "chapter_2175",
+  "title": "替他们说话",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 170077,
+    "end_line": 170145
+  },
+  "version": "book06.semantic.v2.full_coverage",
+  "visibility": "author_visible",
+  "confidence": "pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "主角回市委向书记汇报事故，书记强调安全生产红线和问责压力；主角试图替宜安县解释救援表现，但承认事故严重使市级领导无法完全回避责任。",
+  "protagonist_goal": "争取在不否认事故严重性的情况下保住基层治理团队的行动空间",
+  "protagonist_choice": "向市委书记说明现场救援和地方干部的补救，并准备协调其他常委",
+  "obstacle": "事故造成的责任追究要求与地方关系维护之间的矛盾",
+  "causal_chain": [
+    "事故造成的责任追究要求与地方关系维护之间的矛盾",
+    "向市委书记说明现场救援和地方干部的补救，并准备协调其他常委",
+    "书记决定由主角主导调查与后续处置，主角从现场指挥转为调查责任人"
+  ],
+  "ending_change": "书记决定由主角主导调查与后续处置，主角从现场指挥转为调查责任人",
+  "cost_or_constraint": "本批已完整读取章节源文首轮；抽象卡不复制原文，仍待独立二审与人工复核。",
+  "next_pressure": "专题会议将决定调查组和全市安全排查方案",
+  "generalizable_rule_candidate": "为基层求情必须建立在可核验的救援事实和责任边界上",
+  "coverage_method": "full_source_chapter_read_first_pass",
+  "source_read_coverage": 1,
+  "source_lines_read": 69,
+  "source_chars_read": 2224,
+  "source_blocks": [
+    {
+      "start_line": 170077,
+      "end_line": 170145,
+      "status": "read_and_analyzed_first_pass"
+    }
+  ],
+  "evidence_refs": [
+    {
+      "start_line": 170077,
+      "end_line": 170145,
+      "abstract_evidence": "完整章节正文已读取；本卡依据章节全段的起始状态、行动选择、对抗反应与结束状态抽象。"
+    }
+  ],
+  "not_for_training": true
+}

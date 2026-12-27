@@ -1,0 +1,54 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_2171",
+  "chapter_no": 2171,
+  "chapter_key": "chapter_2171",
+  "title": "唯唯诺诺",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 169755,
+    "end_line": 169837
+  },
+  "version": "book06.semantic.v2.full_coverage",
+  "visibility": "author_visible",
+  "confidence": "pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "主角面对现场领导因责任风险而迟疑，直接追问并要求建立专业救援与现场秩序，随后向市委书记汇报并获得支持。",
+  "protagonist_goal": "在危楼风险与被困群众之间迅速形成可执行的救援指挥",
+  "protagonist_choice": "公开点名迟疑者、分派疏散和消防判断任务，并为冒险部署承担政治责任",
+  "obstacle": "地方干部害怕担责、专业检测尚未到位且救援窗口在缩短",
+  "causal_chain": [
+    "地方干部害怕担责、专业检测尚未到位且救援窗口在缩短",
+    "公开点名迟疑者、分派疏散和消防判断任务，并为冒险部署承担政治责任",
+    "现场从等待决定转为由主角统一调度，市委书记也表态支持"
+  ],
+  "ending_change": "现场从等待决定转为由主角统一调度，市委书记也表态支持",
+  "cost_or_constraint": "本批已完整读取章节源文首轮；抽象卡不复制原文，仍待独立二审与人工复核。",
+  "next_pressure": "搜救队伍将进入危楼并面对实际伤亡与坍塌风险",
+  "generalizable_rule_candidate": "危机场景先明确决策责任，再把专业判断交给专业队伍",
+  "coverage_method": "full_source_chapter_read_first_pass",
+  "source_read_coverage": 1,
+  "source_lines_read": 83,
+  "source_chars_read": 2243,
+  "source_blocks": [
+    {
+      "start_line": 169755,
+      "end_line": 169837,
+      "status": "read_and_analyzed_first_pass"
+    }
+  ],
+  "evidence_refs": [
+    {
+      "start_line": 169755,
+      "end_line": 169837,
+      "abstract_evidence": "完整章节正文已读取；本卡依据章节全段的起始状态、行动选择、对抗反应与结束状态抽象。"
+    }
+  ],
+  "not_for_training": true
+}

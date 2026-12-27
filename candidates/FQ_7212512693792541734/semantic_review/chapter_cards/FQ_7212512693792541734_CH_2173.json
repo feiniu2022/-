@@ -1,0 +1,54 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_2173",
+  "chapter_no": 2173,
+  "chapter_key": "chapter_2173",
+  "title": "吃顿便餐",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 169907,
+    "end_line": 170003
+  },
+  "version": "book06.semantic.v2.full_coverage",
+  "visibility": "author_visible",
+  "confidence": "pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "事故救援结束，伤亡和安置结果被确认；主角继续慰问伤员、群众和死者家属，并在县政府食堂接受简便工作餐，等待下属检讨。",
+  "protagonist_goal": "在确认救援完成后把关注点转向善后、公信力和责任处置",
+  "protagonist_choice": "坚持先完成救援与慰问，再让县级领导检讨并讨论后续工作",
+  "obstacle": "重大事故后的伤亡、安置和问责压力",
+  "causal_chain": [
+    "重大事故后的伤亡、安置和问责压力",
+    "坚持先完成救援与慰问，再让县级领导检讨并讨论后续工作",
+    "救援闭环完成但政治与善后任务仍在，主角把晚餐场景变成管理沟通场"
+  ],
+  "ending_change": "救援闭环完成但政治与善后任务仍在，主角把晚餐场景变成管理沟通场",
+  "cost_or_constraint": "本批已完整读取章节源文首轮；抽象卡不复制原文，仍待独立二审与人工复核。",
+  "next_pressure": "调查和责任处理将继续，县级领导试图解释失误",
+  "generalizable_rule_candidate": "重大危机后的吃饭和检讨场景可承接善后与权责谈判",
+  "coverage_method": "full_source_chapter_read_first_pass",
+  "source_read_coverage": 1,
+  "source_lines_read": 97,
+  "source_chars_read": 2336,
+  "source_blocks": [
+    {
+      "start_line": 169907,
+      "end_line": 170003,
+      "status": "read_and_analyzed_first_pass"
+    }
+  ],
+  "evidence_refs": [
+    {
+      "start_line": 169907,
+      "end_line": 170003,
+      "abstract_evidence": "完整章节正文已读取；本卡依据章节全段的起始状态、行动选择、对抗反应与结束状态抽象。"
+    }
+  ],
+  "not_for_training": true
+}

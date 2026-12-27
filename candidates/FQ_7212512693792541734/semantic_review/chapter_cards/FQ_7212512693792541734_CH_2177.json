@@ -1,0 +1,54 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_2177",
+  "chapter_no": 2177,
+  "chapter_key": "chapter_2177",
+  "title": "3.12事故",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 170221,
+    "end_line": 170297
+  },
+  "version": "book06.semantic.v2.full_coverage",
+  "visibility": "author_visible",
+  "confidence": "pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "市委以“3.12事故”命名并成立调查和安全排查机制，主角被正式任命负责事故处理；工作线随后切到洪月康复训练，主角因她急于恢复而产生强烈担忧。",
+  "protagonist_goal": "把事故处置制度化，同时处理亲密关系中的照护边界",
+  "protagonist_choice": "接受事故负责人的正式授权并投入制度化排查；面对洪月则要求循序渐进",
+  "obstacle": "事故问责的制度压力与洪月康复过度的健康风险",
+  "causal_chain": [
+    "事故问责的制度压力与洪月康复过度的健康风险",
+    "接受事故负责人的正式授权并投入制度化排查；面对洪月则要求循序渐进",
+    "主角同时背上公共事故处置和私人照护责任，两条压力线并行"
+  ],
+  "ending_change": "主角同时背上公共事故处置和私人照护责任，两条压力线并行",
+  "cost_or_constraint": "本批已完整读取章节源文首轮；抽象卡不复制原文，仍待独立二审与人工复核。",
+  "next_pressure": "调查工作将展开，洪月的恢复与回归工作也需作选择",
+  "generalizable_rule_candidate": "公共危机线可与人物照护线并行，但需区分专业责任和私人情绪",
+  "coverage_method": "full_source_chapter_read_first_pass",
+  "source_read_coverage": 1,
+  "source_lines_read": 77,
+  "source_chars_read": 2340,
+  "source_blocks": [
+    {
+      "start_line": 170221,
+      "end_line": 170297,
+      "status": "read_and_analyzed_first_pass"
+    }
+  ],
+  "evidence_refs": [
+    {
+      "start_line": 170221,
+      "end_line": 170297,
+      "abstract_evidence": "完整章节正文已读取；本卡依据章节全段的起始状态、行动选择、对抗反应与结束状态抽象。"
+    }
+  ],
+  "not_for_training": true
+}
