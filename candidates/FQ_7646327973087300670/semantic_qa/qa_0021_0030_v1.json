@@ -1,0 +1,240 @@
+{
+  "format": "book_scoped_source_qa_v1",
+  "book_id": "FQ_7646327973087300670",
+  "source_repository": "feiniu2022/fanqie-novel-fulltext",
+  "source_path": "fulltext/read_urban_daily_都市日常/01_公安局长之扫黑风暴_7646327973087300670.txt",
+  "source_blob_sha": "c45a71e46dbcfff232a982d3c4ac9e68f0df0418",
+  "branch_checked": "distill-book01-20261228",
+  "branch_head": "31e3726dbb04b31b99f80c1a7620a1892beaf33f",
+  "scope": {
+    "chapters_requested": [
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30
+    ],
+    "chapters_compared": 1,
+    "chapters_missing_prior_card": 9,
+    "corrected_proposals_created": 1,
+    "source_only_proposals_created": 0,
+    "training_eligible": false
+  },
+  "method": "independent comparison where canonical prior card exists; preserve missing-card blockers; no fabricated comparison",
+  "limitations": [
+    "第22–30章原文存在且章节边界已核到，但canonical分支没有对应旧章节卡，不能声称完成独立比较。",
+    "只为第21章生成了纠正候选，未为缺卡章节生成新卡。",
+    "未覆盖旧卡，未进入训练库。"
+  ],
+  "records": [
+    {
+      "book_id": "FQ_7646327973087300670",
+      "chapter_id": "FQ_7646327973087300670_CH_0021",
+      "chapter_no": 21,
+      "chapter_title": "坐不住了",
+      "source_ref": {
+        "repository": "feiniu2022/fanqie-novel-fulltext",
+        "path": "fulltext/read_urban_daily_都市日常/01_公安局长之扫黑风暴_7646327973087300670.txt",
+        "blob_sha": "c45a71e46dbcfff232a982d3c4ac9e68f0df0418",
+        "lines_inclusive": [
+          1766,
+          1848
+        ]
+      },
+      "prior_card_path": "candidates/FQ_7646327973087300670/chapter_cards/FQ_7646327973087300670_CH_0021.json",
+      "prior_card_status": "exists",
+      "verified_field": "chapter_boundary",
+      "source_supported_claim": "原卡把第22章的孙平转移、监听设备和反侦察提前混入第21章；第21章实际只到王大龙一方讨论清理高兰案相关人证、获知林英背景并暂不直接动她。",
+      "original_verdict": "needs_revision",
+      "corrected_proposal_path": "candidates/FQ_7646327973087300670/corrected_cards/correction_proposals_0021_v1.json",
+      "corrected_proposal_commit": "31e3726dbb04b31b99f80c1a7620a1892beaf33f",
+      "corrected_candidate_verdict": "source_supported_pending_independent_replacement_review",
+      "training_eligible": false
+    },
+    {
+      "book_id": "FQ_7646327973087300670",
+      "chapter_id": "FQ_7646327973087300670_CH_0022",
+      "chapter_no": 22,
+      "chapter_title": "毫无顾忌",
+      "source_ref": {
+        "repository": "feiniu2022/fanqie-novel-fulltext",
+        "path": "fulltext/read_urban_daily_都市日常/01_公安局长之扫黑风暴_7646327973087300670.txt",
+        "blob_sha": "c45a71e46dbcfff232a982d3c4ac9e68f0df0418",
+        "lines_inclusive": [
+          1849,
+          1917
+        ]
+      },
+      "prior_card_path": "candidates/FQ_7646327973087300670/chapter_cards/FQ_7646327973087300670_CH_0022.json",
+      "prior_card_status": "missing_on_canonical_branch",
+      "comparison_verdict": "not_comparable",
+      "action_required": "不要伪造对比或创建‘修正版’；先恢复对应旧卡，或由主代理明确授权做source-only新卡",
+      "training_eligible": false
+    },
+    {
+      "book_id": "FQ_7646327973087300670",
+      "chapter_id": "FQ_7646327973087300670_CH_0023",
+      "chapter_no": 23,
+      "chapter_title": "县长谜案",
+      "source_ref": {
+        "repository": "feiniu2022/fanqie-novel-fulltext",
+        "path": "fulltext/read_urban_daily_都市日常/01_公安局长之扫黑风暴_7646327973087300670.txt",
+        "blob_sha": "c45a71e46dbcfff232a982d3c4ac9e68f0df0418",
+        "lines_inclusive": [
+          1918,
+          1984
+        ]
+      },
+      "prior_card_path": "candidates/FQ_7646327973087300670/chapter_cards/FQ_7646327973087300670_CH_0023.json",
+      "prior_card_status": "missing_on_canonical_branch",
+      "comparison_verdict": "not_comparable",
+      "action_required": "不要伪造对比或创建‘修正版’；先恢复对应旧卡，或由主代理明确授权做source-only新卡",
+      "training_eligible": false
+    },
+    {
+      "book_id": "FQ_7646327973087300670",
+      "chapter_id": "FQ_7646327973087300670_CH_0024",
+      "chapter_no": 24,
+      "chapter_title": "骤然紧张",
+      "source_ref": {
+        "repository": "feiniu2022/fanqie-novel-fulltext",
+        "path": "fulltext/read_urban_daily_都市日常/01_公安局长之扫黑风暴_7646327973087300670.txt",
+        "blob_sha": "c45a71e46dbcfff232a982d3c4ac9e68f0df0418",
+        "lines_inclusive": [
+          1985,
+          2069
+        ]
+      },
+      "prior_card_path": "candidates/FQ_7646327973087300670/chapter_cards/FQ_7646327973087300670_CH_0024.json",
+      "prior_card_status": "missing_on_canonical_branch",
+      "comparison_verdict": "not_comparable",
+      "action_required": "不要伪造对比或创建‘修正版’；先恢复对应旧卡，或由主代理明确授权做source-only新卡",
+      "training_eligible": false
+    },
+    {
+      "book_id": "FQ_7646327973087300670",
+      "chapter_id": "FQ_7646327973087300670_CH_0025",
+      "chapter_no": 25,
+      "chapter_title": "暗流汹涌",
+      "source_ref": {
+        "repository": "feiniu2022/fanqie-novel-fulltext",
+        "path": "fulltext/read_urban_daily_都市日常/01_公安局长之扫黑风暴_7646327973087300670.txt",
+        "blob_sha": "c45a71e46dbcfff232a982d3c4ac9e68f0df0418",
+        "lines_inclusive": [
+          2070,
+          2146
+        ]
+      },
+      "prior_card_path": "candidates/FQ_7646327973087300670/chapter_cards/FQ_7646327973087300670_CH_0025.json",
+      "prior_card_status": "missing_on_canonical_branch",
+      "comparison_verdict": "not_comparable",
+      "action_required": "不要伪造对比或创建‘修正版’；先恢复对应旧卡，或由主代理明确授权做source-only新卡",
+      "training_eligible": false
+    },
+    {
+      "book_id": "FQ_7646327973087300670",
+      "chapter_id": "FQ_7646327973087300670_CH_0026",
+      "chapter_no": 26,
+      "chapter_title": "大佬的命令",
+      "source_ref": {
+        "repository": "feiniu2022/fanqie-novel-fulltext",
+        "path": "fulltext/read_urban_daily_都市日常/01_公安局长之扫黑风暴_7646327973087300670.txt",
+        "blob_sha": "c45a71e46dbcfff232a982d3c4ac9e68f0df0418",
+        "lines_inclusive": [
+          2147,
+          2219
+        ]
+      },
+      "prior_card_path": "candidates/FQ_7646327973087300670/chapter_cards/FQ_7646327973087300670_CH_0026.json",
+      "prior_card_status": "missing_on_canonical_branch",
+      "comparison_verdict": "not_comparable",
+      "action_required": "不要伪造对比或创建‘修正版’；先恢复对应旧卡，或由主代理明确授权做source-only新卡",
+      "training_eligible": false
+    },
+    {
+      "book_id": "FQ_7646327973087300670",
+      "chapter_id": "FQ_7646327973087300670_CH_0027",
+      "chapter_no": 27,
+      "chapter_title": "县府炸锅",
+      "source_ref": {
+        "repository": "feiniu2022/fanqie-novel-fulltext",
+        "path": "fulltext/read_urban_daily_都市日常/01_公安局长之扫黑风暴_7646327973087300670.txt",
+        "blob_sha": "c45a71e46dbcfff232a982d3c4ac9e68f0df0418",
+        "lines_inclusive": [
+          2220,
+          2296
+        ]
+      },
+      "prior_card_path": "candidates/FQ_7646327973087300670/chapter_cards/FQ_7646327973087300670_CH_0027.json",
+      "prior_card_status": "missing_on_canonical_branch",
+      "comparison_verdict": "not_comparable",
+      "action_required": "不要伪造对比或创建‘修正版’；先恢复对应旧卡，或由主代理明确授权做source-only新卡",
+      "training_eligible": false
+    },
+    {
+      "book_id": "FQ_7646327973087300670",
+      "chapter_id": "FQ_7646327973087300670_CH_0028",
+      "chapter_no": 28,
+      "chapter_title": "县府交锋",
+      "source_ref": {
+        "repository": "feiniu2022/fanqie-novel-fulltext",
+        "path": "fulltext/read_urban_daily_都市日常/01_公安局长之扫黑风暴_7646327973087300670.txt",
+        "blob_sha": "c45a71e46dbcfff232a982d3c4ac9e68f0df0418",
+        "lines_inclusive": [
+          2297,
+          2365
+        ]
+      },
+      "prior_card_path": "candidates/FQ_7646327973087300670/chapter_cards/FQ_7646327973087300670_CH_0028.json",
+      "prior_card_status": "missing_on_canonical_branch",
+      "comparison_verdict": "not_comparable",
+      "action_required": "不要伪造对比或创建‘修正版’；先恢复对应旧卡，或由主代理明确授权做source-only新卡",
+      "training_eligible": false
+    },
+    {
+      "book_id": "FQ_7646327973087300670",
+      "chapter_id": "FQ_7646327973087300670_CH_0029",
+      "chapter_no": 29,
+      "chapter_title": "漏掉的目击者",
+      "source_ref": {
+        "repository": "feiniu2022/fanqie-novel-fulltext",
+        "path": "fulltext/read_urban_daily_都市日常/01_公安局长之扫黑风暴_7646327973087300670.txt",
+        "blob_sha": "c45a71e46dbcfff232a982d3c4ac9e68f0df0418",
+        "lines_inclusive": [
+          2366,
+          2444
+        ]
+      },
+      "prior_card_path": "candidates/FQ_7646327973087300670/chapter_cards/FQ_7646327973087300670_CH_0029.json",
+      "prior_card_status": "missing_on_canonical_branch",
+      "comparison_verdict": "not_comparable",
+      "action_required": "不要伪造对比或创建‘修正版’；先恢复对应旧卡，或由主代理明确授权做source-only新卡",
+      "training_eligible": false
+    },
+    {
+      "book_id": "FQ_7646327973087300670",
+      "chapter_id": "FQ_7646327973087300670_CH_0030",
+      "chapter_no": 30,
+      "chapter_title": "撒谎",
+      "source_ref": {
+        "repository": "feiniu2022/fanqie-novel-fulltext",
+        "path": "fulltext/read_urban_daily_都市日常/01_公安局长之扫黑风暴_7646327973087300670.txt",
+        "blob_sha": "c45a71e46dbcfff232a982d3c4ac9e68f0df0418",
+        "lines_inclusive": [
+          2445,
+          2533
+        ]
+      },
+      "prior_card_path": "candidates/FQ_7646327973087300670/chapter_cards/FQ_7646327973087300670_CH_0030.json",
+      "prior_card_status": "missing_on_canonical_branch",
+      "comparison_verdict": "not_comparable",
+      "action_required": "不要伪造对比或创建‘修正版’；先恢复对应旧卡，或由主代理明确授权做source-only新卡",
+      "training_eligible": false
+    }
+  ]
+}
