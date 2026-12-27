@@ -1,0 +1,530 @@
+{
+  "book_id": "FQ_7670623561408597016",
+  "branch": "semantic-review-book04-20261228",
+  "qa_type": "independent_source_anchored_spot_check",
+  "status": "completed_candidate_level_only",
+  "source": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "path": "fulltext/read_urban_daily_都市日常/04_放弃顶级选调，你说想要去乡镇？_7670623561408597016.txt",
+    "ref": "main",
+    "blob": "16b9dc5f2cf5116606fe3f0d7b15c1815282f27d",
+    "line_convention": "1-based inclusive physical lines; chapter boundaries checked against headings"
+  },
+  "inputs": {
+    "semantic_batch": {
+      "path": "candidates/FQ_7670623561408597016/semantic_review_batch_091_120.json",
+      "blob": "55fb267320970db77ccaf605eda519c10c6572c3"
+    },
+    "chapter_cards": {
+      "path": "candidates/FQ_7670623561408597016/chapter_cards.jsonl",
+      "blob": "c03851b9e2d96328556501629687a7090d8ef9bd"
+    }
+  },
+  "method": [
+    "Checked one key semantic claim for every chapter 91–120 against cited source lines.",
+    "Kept source facts abstract; no original prose/dialogue copied.",
+    "This is independent claim-level QA, not full-field or external-model final review.",
+    "No result is promoted to training or applied to formal cards."
+  ],
+  "coverage": {
+    "chapter_start": 91,
+    "chapter_end": 120,
+    "chapter_records_checked": 30,
+    "unique_chapters": 30,
+    "cited_range_count": 44
+  },
+  "counts": {
+    "supported": 29,
+    "revise": 1,
+    "insufficient": 0,
+    "chapter_records_checked": 30,
+    "whole_chapters_accepted": 0,
+    "training_promotions": 0
+  },
+  "findings": [
+    {
+      "chapter": 91,
+      "chapter_key": "ch_0091",
+      "verdict": "supported",
+      "claim_checked": "主角进入命案信息链，询问现场情况并关注唯一幸存者",
+      "evidence_line_ranges": [
+        [
+          16552,
+          16586
+        ],
+        [
+          16666,
+          16673
+        ]
+      ],
+      "evidence_relation": "same_chapter_source_lines",
+      "basis": "警笛触发主角询问现场与幸存者情况，公共安全线重新启动。"
+    },
+    {
+      "chapter": 92,
+      "chapter_key": "ch_0092",
+      "verdict": "supported",
+      "claim_checked": "主角从报案与狗叫等现场细节判断线索价值但不替代刑侦",
+      "evidence_line_ranges": [
+        [
+          16675,
+          16729
+        ],
+        [
+          16753,
+          16767
+        ]
+      ],
+      "evidence_relation": "same_chapter_source_lines",
+      "basis": "主角到现场后询问报案人和目击情况，线索仍交由警方勘查。"
+    },
+    {
+      "chapter": 93,
+      "chapter_key": "ch_0093",
+      "verdict": "revise",
+      "claim_checked": "主角接受简单动机并要求案件程序收束",
+      "evidence_line_ranges": [
+        [
+          16780,
+          16830
+        ],
+        [
+          16846,
+          16878
+        ],
+        [
+          17022,
+          17044
+        ]
+      ],
+      "evidence_relation": "same_chapter_source_lines",
+      "basis": "主角实际选择是布置假存活消息、安排刑警守候并参与现场判断；案件随后因仇杀动机迅速告破。应避免把行动泛化成‘要求程序收束’。"
+    },
+    {
+      "chapter": 94,
+      "chapter_key": "ch_0094",
+      "verdict": "supported",
+      "claim_checked": "主角拒绝或识别人情礼物的请托边界",
+      "evidence_line_ranges": [
+        [
+          17049,
+          17156
+        ]
+      ],
+      "evidence_relation": "same_chapter_source_lines",
+      "basis": "案件结束后礼物/拜访成为新场景，主角保持纪律边界，礼物性质被纳入县纪委处理语境。"
+    },
+    {
+      "chapter": 95,
+      "chapter_key": "ch_0095",
+      "verdict": "supported",
+      "claim_checked": "主角要求工作诉求与私人礼物分开，强调正常工作",
+      "evidence_line_ranges": [
+        [
+          17158,
+          17297
+        ]
+      ],
+      "evidence_relation": "same_chapter_source_lines",
+      "basis": "对来访和礼物，主角把处理导回工作，并明确礼品按纪律处理。"
+    },
+    {
+      "chapter": 96,
+      "chapter_key": "ch_0096",
+      "verdict": "supported",
+      "claim_checked": "主角承认离开对地方的影响并进入离任倒计时",
+      "evidence_line_ranges": [
+        [
+          17299,
+          17394
+        ]
+      ],
+      "evidence_relation": "same_chapter_source_lines",
+      "basis": "县委书记新年电话明确表达主角离开损失，离任与接班压力出现。"
+    },
+    {
+      "chapter": 97,
+      "chapter_key": "ch_0097",
+      "verdict": "supported",
+      "claim_checked": "主角提出引入中粮等大型企业以锁定资源合作",
+      "evidence_line_ranges": [
+        [
+          17396,
+          17546
+        ],
+        [
+          17570,
+          17573
+        ]
+      ],
+      "evidence_relation": "same_chapter_source_lines",
+      "basis": "主角评估资源争夺风险，提出中粮方案并决定节后继续洽谈。"
+    },
+    {
+      "chapter": 98,
+      "chapter_key": "ch_0098",
+      "verdict": "supported",
+      "claim_checked": "主角用合作方案替代地方内耗，正式启动中粮谈判",
+      "evidence_line_ranges": [
+        [
+          17575,
+          17625
+        ],
+        [
+          17695,
+          17698
+        ]
+      ],
+      "evidence_relation": "same_chapter_source_lines",
+      "basis": "地方确定共同合作经营并带方案赴京，谈判从内部争夺转为外部合作。"
+    },
+    {
+      "chapter": 99,
+      "chapter_key": "ch_0099",
+      "verdict": "supported",
+      "claim_checked": "主角用资源、收益和治理条件争取中粮认真谈判",
+      "evidence_line_ranges": [
+        [
+          17700,
+          17758
+        ],
+        [
+          17708,
+          17710
+        ]
+      ],
+      "evidence_relation": "same_chapter_source_lines",
+      "basis": "企业初始保持筛选姿态，地方方案进入正式商谈流程。"
+    },
+    {
+      "chapter": 100,
+      "chapter_key": "ch_0100",
+      "verdict": "supported",
+      "claim_checked": "主角完成合作推动后重新连接部委支持网络",
+      "evidence_line_ranges": [
+        [
+          17811,
+          17813
+        ],
+        [
+          17991,
+          17994
+        ]
+      ],
+      "evidence_relation": "same_chapter_source_lines",
+      "basis": "谈判采用分工推进，合作取得进展，主角回原单位拜访旧领导。"
+    },
+    {
+      "chapter": 101,
+      "chapter_key": "ch_0101",
+      "verdict": "supported",
+      "claim_checked": "主角接受部委与地方关系网络的复杂性",
+      "evidence_line_ranges": [
+        [
+          17996,
+          18156
+        ],
+        [
+          18212,
+          18215
+        ]
+      ],
+      "evidence_relation": "same_chapter_source_lines",
+      "basis": "重返单位面对人事变化并意识到基层网络复杂，语义有直接落点。"
+    },
+    {
+      "chapter": 102,
+      "chapter_key": "ch_0102",
+      "verdict": "supported",
+      "claim_checked": "主角先落实意向合同细则，再处理签约中的政治关系",
+      "evidence_line_ranges": [
+        [
+          18221,
+          18267
+        ],
+        [
+          18271,
+          18317
+        ]
+      ],
+      "evidence_relation": "same_chapter_source_lines",
+      "basis": "三人确定细则、提高违约金并签意向合同，随后出现领导关系误会。"
+    },
+    {
+      "chapter": 103,
+      "chapter_key": "ch_0103",
+      "verdict": "supported",
+      "claim_checked": "主角将中粮合作成果交给地方组织与后续执行者",
+      "evidence_line_ranges": [
+        [
+          18322,
+          18384
+        ],
+        [
+          18416,
+          18423
+        ]
+      ],
+      "evidence_relation": "same_chapter_source_lines",
+      "basis": "意向合同已签、合作传出，主角随后安排韩方讨论未来执行。"
+    },
+    {
+      "chapter": 104,
+      "chapter_key": "ch_0104",
+      "verdict": "supported",
+      "claim_checked": "主角要求韩方说明履约时间和个人承诺",
+      "evidence_line_ranges": [
+        [
+          18425,
+          18537
+        ]
+      ],
+      "evidence_relation": "same_chapter_source_lines",
+      "basis": "烧烤摊上围绕吴倩倩、韩方和履约时间讨论，主角要求把责任说清。"
+    },
+    {
+      "chapter": 105,
+      "chapter_key": "ch_0105",
+      "verdict": "supported",
+      "claim_checked": "主角要求开发商先走主管单位和土地权限流程",
+      "evidence_line_ranges": [
+        [
+          18542,
+          18638
+        ],
+        [
+          18600,
+          18626
+        ]
+      ],
+      "evidence_relation": "same_chapter_source_lines",
+      "basis": "面对开发商需求，主角明确建议联系主管单位，指出粮库与土地、粮食安全边界。"
+    },
+    {
+      "chapter": 106,
+      "chapter_key": "ch_0106",
+      "verdict": "supported",
+      "claim_checked": "主角坚持先厘清土地权属和职工影响再谈招商",
+      "evidence_line_ranges": [
+        [
+          18643,
+          18833
+        ]
+      ],
+      "evidence_relation": "same_chapter_source_lines",
+      "basis": "讨论明确土地所有权、粮库职工和开发商诉求不能直接等同。"
+    },
+    {
+      "chapter": 107,
+      "chapter_key": "ch_0107",
+      "verdict": "supported",
+      "claim_checked": "主角把通勤、服务、拆迁和居民安置纳入规划讨论",
+      "evidence_line_ranges": [
+        [
+          18838,
+          19017
+        ]
+      ],
+      "evidence_relation": "same_chapter_source_lines",
+      "basis": "规划从产值扩展到办公、通勤、居民和拆迁，主角被要求继续负责。"
+    },
+    {
+      "chapter": 108,
+      "chapter_key": "ch_0108",
+      "verdict": "supported",
+      "claim_checked": "主角评估卖地即时收入与长期招商回报的时间差",
+      "evidence_line_ranges": [
+        [
+          19019,
+          19229
+        ]
+      ],
+      "evidence_relation": "same_chapter_source_lines",
+      "basis": "卖地被讨论为短期财政选择，招商税收需要多年形成，冲突清晰。"
+    },
+    {
+      "chapter": 109,
+      "chapter_key": "ch_0109",
+      "verdict": "supported",
+      "claim_checked": "主角从民众、产业和长期承载力审视新区规划",
+      "evidence_line_ranges": [
+        [
+          19234,
+          19435
+        ]
+      ],
+      "evidence_relation": "same_chapter_source_lines",
+      "basis": "规划涉及多数建筑推倒重建，主角提出民众实惠与长期利益，理念冲突公开化。"
+    },
+    {
+      "chapter": 110,
+      "chapter_key": "ch_0110",
+      "verdict": "supported",
+      "claim_checked": "主角推动扩大会回到公共目标和方案可行性",
+      "evidence_line_ranges": [
+        [
+          19437,
+          19539
+        ],
+        [
+          19475,
+          19559
+        ]
+      ],
+      "evidence_relation": "same_chapter_source_lines",
+      "basis": "会议围绕补偿、项目和政务服务争论，主角继续推动公共议题和方案。"
+    },
+    {
+      "chapter": 111,
+      "chapter_key": "ch_0111",
+      "verdict": "supported",
+      "claim_checked": "主角把个人选择转化为兼顾自己、百姓与对手的行政判断",
+      "evidence_line_ranges": [
+        [
+          19564,
+          19726
+        ],
+        [
+          19730,
+          19733
+        ]
+      ],
+      "evidence_relation": "same_chapter_source_lines",
+      "basis": "万弘图传授做官判断，主角参与方案敲定并把官声作为后续资产。"
+    },
+    {
+      "chapter": 112,
+      "chapter_key": "ch_0112",
+      "verdict": "supported",
+      "claim_checked": "主角接受成绩之外还要承担公共评价与政治责任",
+      "evidence_line_ranges": [
+        [
+          19735,
+          19917
+        ]
+      ],
+      "evidence_relation": "same_chapter_source_lines",
+      "basis": "官声、能力、提拔和地方收益被放在同一讨论中，主角参与评价与离任安排。"
+    },
+    {
+      "chapter": 113,
+      "chapter_key": "ch_0113",
+      "verdict": "supported",
+      "claim_checked": "主角安排接班协作而非只按个人亲信选择",
+      "evidence_line_ranges": [
+        [
+          19922,
+          20118
+        ]
+      ],
+      "evidence_relation": "same_chapter_source_lines",
+      "basis": "主角分析万弘图/罗星关系，先与石伟茂沟通，再由其与罗星协商接替。"
+    },
+    {
+      "chapter": 114,
+      "chapter_key": "ch_0114",
+      "verdict": "supported",
+      "claim_checked": "主角谢绝送行宴，以自己的方式完成基层告别",
+      "evidence_line_ranges": [
+        [
+          20123,
+          20317
+        ]
+      ],
+      "evidence_relation": "same_chapter_source_lines",
+      "basis": "离任时间明确后，主角拒绝所有送行宴，独自回到最初的小店。"
+    },
+    {
+      "chapter": 115,
+      "chapter_key": "ch_0115",
+      "verdict": "supported",
+      "claim_checked": "主角结束挂职并接受回归个人生活状态",
+      "evidence_line_ranges": [
+        [
+          20322,
+          20525
+        ]
+      ],
+      "evidence_relation": "same_chapter_source_lines",
+      "basis": "店主、行李和苏垚杉的生活安排让回归私人状态具体化。"
+    },
+    {
+      "chapter": 116,
+      "chapter_key": "ch_0116",
+      "verdict": "supported",
+      "claim_checked": "主角在合租与旧单位报告之间重新接入私人和组织生活",
+      "evidence_line_ranges": [
+        [
+          20527,
+          20734
+        ]
+      ],
+      "evidence_relation": "same_chapter_source_lines",
+      "basis": "苏垚杉提出合租，主角向旧单位提交挂职报告并被领导接见。"
+    },
+    {
+      "chapter": 117,
+      "chapter_key": "ch_0117",
+      "verdict": "supported",
+      "claim_checked": "主角提交挂职报告并让组织评价决定后续职业路径",
+      "evidence_line_ranges": [
+        [
+          20736,
+          20929
+        ]
+      ],
+      "evidence_relation": "same_chapter_source_lines",
+      "basis": "报告递交、领导讨论非升即走和平台路径，主角没有强求职位兑现。"
+    },
+    {
+      "chapter": 118,
+      "chapter_key": "ch_0118",
+      "verdict": "supported",
+      "claim_checked": "主角重新接受普通机关分工并感受到行政权力落差",
+      "evidence_line_ranges": [
+        [
+          20931,
+          21126
+        ]
+      ],
+      "evidence_relation": "same_chapter_source_lines",
+      "basis": "返回部委后从一把手变普通工作人员，报告写作和私人线承接情绪。"
+    },
+    {
+      "chapter": 119,
+      "chapter_key": "ch_0119",
+      "verdict": "supported",
+      "claim_checked": "主角按程序打磨新报告而非依赖过去荣誉",
+      "evidence_line_ranges": [
+        [
+          21128,
+          21315
+        ]
+      ],
+      "evidence_relation": "same_chapter_source_lines",
+      "basis": "任务困难、请示调研安排和材料被认可，体现重新建立影响力的过程。"
+    },
+    {
+      "chapter": 120,
+      "chapter_key": "ch_0120",
+      "verdict": "supported",
+      "claim_checked": "主角在最低级别会议中先观察规则和寻找行动空间",
+      "evidence_line_ranges": [
+        [
+          21317,
+          21506
+        ]
+      ],
+      "evidence_relation": "same_chapter_source_lines",
+      "basis": "出差准备后进入会议，年龄和级别差异被点明，下一步议题待展开。"
+    }
+  ],
+  "integrity": {
+    "range_errors": [],
+    "all_chapters_present": true,
+    "chapter_acceptances": 0,
+    "training_promotions": 0,
+    "semantic_model_reviewed": false,
+    "original_cards_modified": false
+  }
+}
