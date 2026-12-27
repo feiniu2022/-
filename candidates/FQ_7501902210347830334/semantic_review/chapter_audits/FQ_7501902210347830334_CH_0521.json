@@ -1,0 +1,37 @@
+{
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0521",
+  "physical_sequence": 521,
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "chapter_first_line": 47775,
+    "chapter_last_line": 47853,
+    "evidence_lines": [
+      47785,
+      47805,
+      47825,
+      47849
+    ]
+  },
+  "comparison": {
+    "candidate_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0521.json",
+    "candidate_commit": "09248c2d04ca62967d23967b92de1a0ca5a36271",
+    "baseline_status": "candidate_needs_model_review"
+  },
+  "observed": {
+    "perspective_or_decision_owner": "李修远／王志涛／卢振海",
+    "choice_and_obstacle": "李修远追问王志涛和卢婷进展，主动推动双方见男方父母，意图让卢振海从工作盟友变成家庭关系中的长期支持者。",
+    "consequence_or_change": "王志涛准备安排卢婷见父母，卢振海的政治态度尚未改变，但关系纽带加深。"
+  },
+  "interpretation": {
+    "certainty_boundary_or_cost": "婚恋关系仍在初期；“绑上战船”是李修远的策略意图，不是卢振海同意。",
+    "possible_writing_rule": "用具体家庭流程推动政治联盟，比直接拉票更隐蔽也更有后果。"
+  },
+  "verification_scope": "本批按完整章节范围定位来源证据；语义判断是有来源的初审，不是逐句独立二审。",
+  "review_status": "primary_source_evidence_audit",
+  "independent_review": "pending",
+  "training_eligible": false,
+  "human_approved": false
+}
