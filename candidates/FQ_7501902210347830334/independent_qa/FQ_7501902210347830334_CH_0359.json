@@ -1,0 +1,98 @@
+{
+  "qa_type": "independent_qa",
+  "qa_version": "independent_qa_v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0359",
+  "chapter_no": 359,
+  "chapter_title": "第359章 心气没了",
+  "status": "needs_revision",
+  "training_eligible": false,
+  "original_card_untouched": true,
+  "source": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "line_range": [
+      33053,
+      33147
+    ],
+    "source_refs_boundary": {
+      "status": "verified",
+      "evidence": "章节首行为33053、末行为33147；与授权源 main blob 一致，范围未跨章。"
+    }
+  },
+  "compared_records": {
+    "candidate_card_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0359.json",
+    "candidate_card_baseline_commit": "1317090add4ce0626c31f82af08570755bf33ad1",
+    "primary_audit_path": "candidates/FQ_7501902210347830334/semantic_review/chapter_audits/FQ_7501902210347830334_CH_0359.json",
+    "primary_audit_status": "primary_source_evidence_audit",
+    "primary_audit_semantic_match": "partial",
+    "primary_audit_commit": "05febf4a1d4bf30f3830e565d385c7b176d70e31"
+  },
+  "field_evidence": {
+    "perspective_or_decision_owner": {
+      "status": "supported",
+      "evidence": "朱威／李修远／张俊材"
+    },
+    "protagonist_and_action": {
+      "status": "supported",
+      "evidence": "朱威接受政治机会终结的判断并同意儿子年前结婚；李修远向张俊材确认退出并提醒不要在正式任命前松懈。"
+    },
+    "obstacle_or_resistance": {
+      "status": "supported",
+      "evidence": "朱威失去竞争资格但张俊材尚未正式任命，节后仍有程序和人情变量。"
+    },
+    "action_reaction": {
+      "status": "supported",
+      "evidence": "朱威打电话给儿子；李修远告知张俊材退出消息并要求按部就班。"
+    },
+    "gain_cost": {
+      "status": "supported",
+      "evidence": "朱威退出带来阶段胜利，张俊材得到清晰的执行边界。；代价：李修远不能提前宣布胜利，张俊材必须保持低调；朱威失去政治上升机会。"
+    },
+    "relationship_change": {
+      "status": "supported",
+      "evidence": "李修远与张俊材形成更稳固的互惠承诺；朱威与县政府阵营彻底疏远。"
+    },
+    "information_change": {
+      "status": "supported",
+      "evidence": "李修远知道退出且张俊材知道；公众只看见朱威离开，未必知道内部过程。"
+    },
+    "ending_change": {
+      "status": "supported",
+      "evidence": "李修远剩下秘书继任任务，张俊材等待正式通知。"
+    },
+    "next_pressure": {
+      "status": "supported",
+      "evidence": "李博阳或黄伟接任秘书，以及正式任命。"
+    },
+    "character_knowledge_scope": {
+      "status": "supported",
+      "evidence": "李修远知道退出且张俊材知道；公众只看见朱威离开，未必知道内部过程。"
+    },
+    "future_information_leakage": {
+      "status": "none_detected",
+      "evidence": "复核本章完整授权源及相邻章节边界；没有把后续结果写成本章已发生事实。"
+    },
+    "reversal_or_out_of_order": {
+      "status": "none_detected",
+      "evidence": "章节行号33053-33147连续且顺序正常，无倒置、跨章拼接或越章。"
+    },
+    "source_refs_boundary": {
+      "status": "verified",
+      "evidence": "候选卡 source_refs 与授权源 33053-33147 边界一致。"
+    }
+  },
+  "candidate_card_gaps": [
+    "首轮 chapter_card 主要由章名和通用模板占位，未准确记录本章主动选择、具体阻力、行动/反应、收益/代价、关系和信息变化、章末状态、下一压力、知情范围。"
+  ],
+  "primary_audit_notes": [
+    "初审提到竞争暂时停滞但没有明确朱威已退出和李修远通知张俊材，部分支持。"
+  ],
+  "decision": {
+    "reason": "授权源边界闭合，原卡仍为章名驱动的泛化占位；独立复核补全事实字段并标记needs_revision，不修改原卡，不进入训练库。",
+    "source_conflict": false,
+    "failure": false
+  }
+}

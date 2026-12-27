@@ -1,0 +1,98 @@
+{
+  "qa_type": "independent_qa",
+  "qa_version": "independent_qa_v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0352",
+  "chapter_no": 352,
+  "chapter_title": "第352章 三件事",
+  "status": "needs_revision",
+  "training_eligible": false,
+  "original_card_untouched": true,
+  "source": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "line_range": [
+      32400,
+      32496
+    ],
+    "source_refs_boundary": {
+      "status": "verified",
+      "evidence": "章节首行为32400、末行为32496；与授权源 main blob 一致，范围未跨章。"
+    }
+  },
+  "compared_records": {
+    "candidate_card_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0352.json",
+    "candidate_card_baseline_commit": "1317090add4ce0626c31f82af08570755bf33ad1",
+    "primary_audit_path": "candidates/FQ_7501902210347830334/semantic_review/chapter_audits/FQ_7501902210347830334_CH_0352.json",
+    "primary_audit_status": "primary_source_evidence_audit",
+    "primary_audit_semantic_match": "partial",
+    "primary_audit_commit": "120dc75b0984673e737be15375c3946079d9457a"
+  },
+  "field_evidence": {
+    "perspective_or_decision_owner": {
+      "status": "supported",
+      "evidence": "李修远／张俊材"
+    },
+    "protagonist_and_action": {
+      "status": "supported",
+      "evidence": "李修远列出物色秘书、阻止朱威上位、完成年前工作三项任务，并赴饭局听张俊材报告朱威公司注册问题。"
+    },
+    "obstacle_or_resistance": {
+      "status": "supported",
+      "evidence": "工商局局长竞争涉及朱威、张俊材及乡镇副镇长，春节前走动会放大不确定性。"
+    },
+    "action_reaction": {
+      "status": "supported",
+      "evidence": "李修远决定让三人都被阻击并要求张俊材认同；两人转入洗浴继续谋划。"
+    },
+    "gain_cost": {
+      "status": "supported",
+      "evidence": "明确张俊材路线和阻止朱威的阶段目标。；代价：后续需要举报、造谣等高风险操作，关系和程序风险上升。"
+    },
+    "relationship_change": {
+      "status": "supported",
+      "evidence": "李修远与张俊材形成秘密协作，但仍以竞争结果为条件。"
+    },
+    "information_change": {
+      "status": "supported",
+      "evidence": "李修远得知三人进入考察名单及朱威虚假注册资金线索；云彦昌不在场。"
+    },
+    "ending_change": {
+      "status": "supported",
+      "evidence": "两人把阻击方案延续到下一章，尚未实施。"
+    },
+    "next_pressure": {
+      "status": "supported",
+      "evidence": "三步走的具体举报、造谣和捅材料方案。"
+    },
+    "character_knowledge_scope": {
+      "status": "supported",
+      "evidence": "李修远得知三人进入考察名单及朱威虚假注册资金线索；云彦昌不在场。"
+    },
+    "future_information_leakage": {
+      "status": "none_detected",
+      "evidence": "复核本章完整授权源及相邻章节边界；没有把后续结果写成本章已发生事实。"
+    },
+    "reversal_or_out_of_order": {
+      "status": "none_detected",
+      "evidence": "章节行号32400-32496连续且顺序正常，无倒置、跨章拼接或越章。"
+    },
+    "source_refs_boundary": {
+      "status": "verified",
+      "evidence": "候选卡 source_refs 与授权源 32400-32496 边界一致。"
+    }
+  },
+  "candidate_card_gaps": [
+    "首轮 chapter_card 主要由章名和通用模板占位，未准确记录本章主动选择、具体阻力、行动/反应、收益/代价、关系和信息变化、章末状态、下一压力、知情范围。"
+  ],
+  "primary_audit_notes": [
+    "初审把三项任务说成‘不同部门承担责任’，未记录张俊材饭局及阻止朱威线。"
+  ],
+  "decision": {
+    "reason": "授权源边界闭合，原卡仍为章名驱动的泛化占位；独立复核补全事实字段并标记needs_revision，不修改原卡，不进入训练库。",
+    "source_conflict": false,
+    "failure": false
+  }
+}

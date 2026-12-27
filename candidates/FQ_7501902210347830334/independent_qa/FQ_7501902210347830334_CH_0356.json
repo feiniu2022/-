@@ -1,0 +1,98 @@
+{
+  "qa_type": "independent_qa",
+  "qa_version": "independent_qa_v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0356",
+  "chapter_no": 356,
+  "chapter_title": "第356章 不争一时之长短",
+  "status": "needs_revision",
+  "training_eligible": false,
+  "original_card_untouched": true,
+  "source": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "line_range": [
+      32758,
+      32860
+    ],
+    "source_refs_boundary": {
+      "status": "verified",
+      "evidence": "章节首行为32758、末行为32860；与授权源 main blob 一致，范围未跨章。"
+    }
+  },
+  "compared_records": {
+    "candidate_card_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0356.json",
+    "candidate_card_baseline_commit": "1317090add4ce0626c31f82af08570755bf33ad1",
+    "primary_audit_path": "candidates/FQ_7501902210347830334/semantic_review/chapter_audits/FQ_7501902210347830334_CH_0356.json",
+    "primary_audit_status": "primary_source_evidence_audit",
+    "primary_audit_semantic_match": "not_supported",
+    "primary_audit_commit": "748b7be18e9655a0f5ff9c636dbeb0fc879256f0"
+  },
+  "field_evidence": {
+    "perspective_or_decision_owner": {
+      "status": "supported",
+      "evidence": "谷凡蕾／吴依依／朱威"
+    },
+    "protagonist_and_action": {
+      "status": "supported",
+      "evidence": "谷凡蕾听到桃色传闻后让吴依依私下查源，并决定通知朱威次日来谈；她选择及时止损。"
+    },
+    "obstacle_or_resistance": {
+      "status": "supported",
+      "evidence": "传闻无法可靠追源且可能伤及常务副县长名声，朱威的工商局竞争又把她卷入。"
+    },
+    "action_reaction": {
+      "status": "supported",
+      "evidence": "吴依依说明传闻并分析源头；谷凡蕾判断更可能针对朱威，停止继续力保。"
+    },
+    "gain_cost": {
+      "status": "supported",
+      "evidence": "谷凡蕾把支持从朱威身上撤回，竞争局面向退出倾斜。；代价：朱威失去关键靠山，谷凡蕾仍需承受传闻余波。"
+    },
+    "relationship_change": {
+      "status": "supported",
+      "evidence": "谷凡蕾与朱威由条件支持转为准备切割；吴依依取得内部信任。"
+    },
+    "information_change": {
+      "status": "supported",
+      "evidence": "吴依依确认李修远不知道最近一次拜访，排除其直接安排传闻；谷凡蕾知道两次拜访。"
+    },
+    "ending_change": {
+      "status": "supported",
+      "evidence": "朱威接到召见通知，尚不知道谷凡蕾将要求其退出。"
+    },
+    "next_pressure": {
+      "status": "supported",
+      "evidence": "朱威与李修远碰面及谷凡蕾正式劝退。"
+    },
+    "character_knowledge_scope": {
+      "status": "supported",
+      "evidence": "吴依依确认李修远不知道最近一次拜访，排除其直接安排传闻；谷凡蕾知道两次拜访。"
+    },
+    "future_information_leakage": {
+      "status": "none_detected",
+      "evidence": "复核本章完整授权源及相邻章节边界；没有把后续结果写成本章已发生事实。"
+    },
+    "reversal_or_out_of_order": {
+      "status": "none_detected",
+      "evidence": "章节行号32758-32860连续且顺序正常，无倒置、跨章拼接或越章。"
+    },
+    "source_refs_boundary": {
+      "status": "verified",
+      "evidence": "候选卡 source_refs 与授权源 32758-32860 边界一致。"
+    }
+  },
+  "candidate_card_gaps": [
+    "首轮 chapter_card 主要由章名和通用模板占位，未准确记录本章主动选择、具体阻力、行动/反应、收益/代价、关系和信息变化、章末状态、下一压力、知情范围。"
+  ],
+  "primary_audit_notes": [
+    "初审称主角按县长节奏不争短期胜负，正文主角未出场；实质是谷凡蕾分析传闻并止损。"
+  ],
+  "decision": {
+    "reason": "授权源边界闭合，原卡仍为章名驱动的泛化占位；独立复核补全事实字段并标记needs_revision，不修改原卡，不进入训练库。",
+    "source_conflict": false,
+    "failure": false
+  }
+}

@@ -1,0 +1,98 @@
+{
+  "qa_type": "independent_qa",
+  "qa_version": "independent_qa_v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0362",
+  "chapter_no": 362,
+  "chapter_title": "第362章 追忆",
+  "status": "needs_revision",
+  "training_eligible": false,
+  "original_card_untouched": true,
+  "source": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "line_range": [
+      33326,
+      33408
+    ],
+    "source_refs_boundary": {
+      "status": "verified",
+      "evidence": "章节首行为33326、末行为33408；与授权源 main blob 一致，范围未跨章。"
+    }
+  },
+  "compared_records": {
+    "candidate_card_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0362.json",
+    "candidate_card_baseline_commit": "dceced1e20d8ff2a5623023aef0ec8a91147d3cb",
+    "primary_audit_path": "candidates/FQ_7501902210347830334/semantic_review/chapter_audits/FQ_7501902210347830334_CH_0362.json",
+    "primary_audit_status": "primary_source_evidence_audit",
+    "primary_audit_semantic_match": "supported",
+    "primary_audit_commit": "43d27a1a7f8c631d3879862afbc423d48a86c49b"
+  },
+  "field_evidence": {
+    "perspective_or_decision_owner": {
+      "status": "supported",
+      "evidence": "李修远／李清清／家人"
+    },
+    "protagonist_and_action": {
+      "status": "supported",
+      "evidence": "李修远收下罗毅礼品后回家陪家人，建议姐姐用已有年货拜访老师，并说明自己可能无假期。"
+    },
+    "obstacle_or_resistance": {
+      "status": "supported",
+      "evidence": "工作应酬与家庭年节、照顾外甥和中心镇前期规划相冲突。"
+    },
+    "action_reaction": {
+      "status": "supported",
+      "evidence": "家人买衣服、讨论拜年和暖房酒；李修远解释过年仍要陪领导值班。"
+    },
+    "gain_cost": {
+      "status": "supported",
+      "evidence": "家庭关系得到温暖确认，年后中心镇计划进入家庭对话背景。；代价：缺少休息时间，家人需要适应他的政治工作节奏。"
+    },
+    "relationship_change": {
+      "status": "supported",
+      "evidence": "姐姐、父母理解并调侃秘书父亲，亲情线稳定。"
+    },
+    "information_change": {
+      "status": "supported",
+      "evidence": "家人知道李修远过年忙；尚不知道秘书继任最终人选。"
+    },
+    "ending_change": {
+      "status": "supported",
+      "evidence": "节日家庭线闭合，进入单位福利和下基层文件。"
+    },
+    "next_pressure": {
+      "status": "supported",
+      "evidence": "干部下基层文件、单位聚餐与杨少妇邀请。"
+    },
+    "character_knowledge_scope": {
+      "status": "supported",
+      "evidence": "家人知道李修远过年忙；尚不知道秘书继任最终人选。"
+    },
+    "future_information_leakage": {
+      "status": "none_detected",
+      "evidence": "复核本章完整授权源及相邻章节边界；没有把后续结果写成本章已发生事实。"
+    },
+    "reversal_or_out_of_order": {
+      "status": "none_detected",
+      "evidence": "章节行号33326-33408连续且顺序正常，无倒置、跨章拼接或越章。"
+    },
+    "source_refs_boundary": {
+      "status": "verified",
+      "evidence": "候选卡 source_refs 与授权源 33326-33408 边界一致。"
+    }
+  },
+  "candidate_card_gaps": [
+    "首轮 chapter_card 主要由章名和通用模板占位，未准确记录本章主动选择、具体阻力、行动/反应、收益/代价、关系和信息变化、章末状态、下一压力、知情范围。"
+  ],
+  "primary_audit_notes": [
+    "初审与正文大体相符，但不能把罗毅礼物视为已回礼或已解决。"
+  ],
+  "decision": {
+    "reason": "授权源边界闭合，原卡仍为章名驱动的泛化占位；独立复核补全事实字段并标记needs_revision，不修改原卡，不进入训练库。",
+    "source_conflict": false,
+    "failure": false
+  }
+}

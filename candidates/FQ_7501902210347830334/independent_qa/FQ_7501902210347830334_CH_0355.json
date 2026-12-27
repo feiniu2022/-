@@ -1,0 +1,98 @@
+{
+  "qa_type": "independent_qa",
+  "qa_version": "independent_qa_v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0355",
+  "chapter_no": 355,
+  "chapter_title": "第355章 桃色",
+  "status": "needs_revision",
+  "training_eligible": false,
+  "original_card_untouched": true,
+  "source": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "line_range": [
+      32671,
+      32757
+    ],
+    "source_refs_boundary": {
+      "status": "verified",
+      "evidence": "章节首行为32671、末行为32757；与授权源 main blob 一致，范围未跨章。"
+    }
+  },
+  "compared_records": {
+    "candidate_card_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0355.json",
+    "candidate_card_baseline_commit": "1317090add4ce0626c31f82af08570755bf33ad1",
+    "primary_audit_path": "candidates/FQ_7501902210347830334/semantic_review/chapter_audits/FQ_7501902210347830334_CH_0355.json",
+    "primary_audit_status": "primary_source_evidence_audit",
+    "primary_audit_semantic_match": "not_supported",
+    "primary_audit_commit": "036d9b81af14cb5ab7d84aba260bc2a7be0dc8e2"
+  },
+  "field_evidence": {
+    "perspective_or_decision_owner": {
+      "status": "supported",
+      "evidence": "朱威／谷凡蕾／吴依依"
+    },
+    "protagonist_and_action": {
+      "status": "supported",
+      "evidence": "朱威继续请市人事局老领导和谷凡蕾支持，谷凡蕾暂时答应有条件帮忙；李修远本章未直接行动。"
+    },
+    "obstacle_or_resistance": {
+      "status": "supported",
+      "evidence": "三个候选人均被匿名举报，谷凡蕾声誉被朱威牵连，春节前朱威仍想靠走动翻盘。"
+    },
+    "action_reaction": {
+      "status": "supported",
+      "evidence": "谷凡蕾不收厚礼但表示若调查无问题可支持；李修远陪云彦昌周末应酬，传闻随后在县委县政府扩散。"
+    },
+    "gain_cost": {
+      "status": "supported",
+      "evidence": "朱威暂保一条关系路线，但桃色传闻成为新增压力。；代价：谷凡蕾承受名誉风险，朱威继续投入人情成本；李修远承担陪同应酬和信息不对称。"
+    },
+    "relationship_change": {
+      "status": "supported",
+      "evidence": "谷凡蕾对朱威保持条件性支持，不再无条件兜底。"
+    },
+    "information_change": {
+      "status": "supported",
+      "evidence": "朱威知道举报与谷凡蕾支持有条件；谷凡蕾知道朱威来访但尚未知道传闻源头。"
+    },
+    "ending_change": {
+      "status": "supported",
+      "evidence": "桃色传闻发酵到县政府家属院，吴依依准备向谷凡蕾转告。"
+    },
+    "next_pressure": {
+      "status": "supported",
+      "evidence": "谷凡蕾得知传闻后判断是否继续保朱威。"
+    },
+    "character_knowledge_scope": {
+      "status": "supported",
+      "evidence": "朱威知道举报与谷凡蕾支持有条件；谷凡蕾知道朱威来访但尚未知道传闻源头。"
+    },
+    "future_information_leakage": {
+      "status": "none_detected",
+      "evidence": "复核本章完整授权源及相邻章节边界；没有把后续结果写成本章已发生事实。"
+    },
+    "reversal_or_out_of_order": {
+      "status": "none_detected",
+      "evidence": "章节行号32671-32757连续且顺序正常，无倒置、跨章拼接或越章。"
+    },
+    "source_refs_boundary": {
+      "status": "verified",
+      "evidence": "候选卡 source_refs 与授权源 32671-32757 边界一致。"
+    }
+  },
+  "candidate_card_gaps": [
+    "首轮 chapter_card 主要由章名和通用模板占位，未准确记录本章主动选择、具体阻力、行动/反应、收益/代价、关系和信息变化、章末状态、下一压力、知情范围。"
+  ],
+  "primary_audit_notes": [
+    "初审把本章写成李修远拒绝杨少妇暗示，正文无此情节（该线在CH366）；主体是朱威求援与传闻扩散。"
+  ],
+  "decision": {
+    "reason": "授权源边界闭合，原卡仍为章名驱动的泛化占位；独立复核补全事实字段并标记needs_revision，不修改原卡，不进入训练库。",
+    "source_conflict": false,
+    "failure": false
+  }
+}

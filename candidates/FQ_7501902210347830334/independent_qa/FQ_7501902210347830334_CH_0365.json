@@ -1,0 +1,98 @@
+{
+  "qa_type": "independent_qa",
+  "qa_version": "independent_qa_v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0365",
+  "chapter_no": 365,
+  "chapter_title": "第365章 好理由",
+  "status": "needs_revision",
+  "training_eligible": false,
+  "original_card_untouched": true,
+  "source": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "line_range": [
+      33605,
+      33697
+    ],
+    "source_refs_boundary": {
+      "status": "verified",
+      "evidence": "章节首行为33605、末行为33697；与授权源 main blob 一致，范围未跨章。"
+    }
+  },
+  "compared_records": {
+    "candidate_card_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0365.json",
+    "candidate_card_baseline_commit": "dceced1e20d8ff2a5623023aef0ec8a91147d3cb",
+    "primary_audit_path": "candidates/FQ_7501902210347830334/semantic_review/chapter_audits/FQ_7501902210347830334_CH_0365.json",
+    "primary_audit_status": "primary_source_evidence_audit",
+    "primary_audit_semantic_match": "supported",
+    "primary_audit_commit": "fe303e3373f94a9cbae390fcea49af6eb1d9f5e4"
+  },
+  "field_evidence": {
+    "perspective_or_decision_owner": {
+      "status": "supported",
+      "evidence": "李修远／李博阳"
+    },
+    "protagonist_and_action": {
+      "status": "supported",
+      "evidence": "李修远在家中拒收李博阳现金，却提出年后推荐他接任云彦昌秘书并争取副科；李博阳当场表忠。"
+    },
+    "obstacle_or_resistance": {
+      "status": "supported",
+      "evidence": "现金礼物带来边界风险，秘书接班与副科名额仍需云彦昌和组织程序确认。"
+    },
+    "action_reaction": {
+      "status": "supported",
+      "evidence": "李修远用嫂子带年货的理由收下礼品，退回信封，再说明中心镇项目和推荐安排；李博阳激动接受。"
+    },
+    "gain_cost": {
+      "status": "supported",
+      "evidence": "建立秘书继任候选人和一条可见的晋升路径，李博阳成为核心盟友。；代价：秘密承诺可能被解释为内定，且李修远离开后要承担推荐成败。"
+    },
+    "relationship_change": {
+      "status": "supported",
+      "evidence": "李博阳从同事转为受恩的政治盟友，忠诚表达显著上升。"
+    },
+    "information_change": {
+      "status": "supported",
+      "evidence": "李修远知道李博阳尚未获云彦昌面谈；李博阳知道中心镇调动和接任风声，其他人不知。"
+    },
+    "ending_change": {
+      "status": "supported",
+      "evidence": "李博阳离开，杨少妇来访；秘密未向第三人扩散。"
+    },
+    "next_pressure": {
+      "status": "supported",
+      "evidence": "杨少妇暧昧试探与李修远拒绝。"
+    },
+    "character_knowledge_scope": {
+      "status": "supported",
+      "evidence": "李修远知道李博阳尚未获云彦昌面谈；李博阳知道中心镇调动和接任风声，其他人不知。"
+    },
+    "future_information_leakage": {
+      "status": "none_detected",
+      "evidence": "复核本章完整授权源及相邻章节边界；没有把后续结果写成本章已发生事实。"
+    },
+    "reversal_or_out_of_order": {
+      "status": "none_detected",
+      "evidence": "章节行号33605-33697连续且顺序正常，无倒置、跨章拼接或越章。"
+    },
+    "source_refs_boundary": {
+      "status": "verified",
+      "evidence": "候选卡 source_refs 与授权源 33605-33697 边界一致。"
+    }
+  },
+  "candidate_card_gaps": [
+    "首轮 chapter_card 主要由章名和通用模板占位，未准确记录本章主动选择、具体阻力、行动/反应、收益/代价、关系和信息变化、章末状态、下一压力、知情范围。"
+  ],
+  "primary_audit_notes": [
+    "初审基本支持，但‘主角去中心镇’仍是计划/县长意向，未正式任命。"
+  ],
+  "decision": {
+    "reason": "授权源边界闭合，原卡仍为章名驱动的泛化占位；独立复核补全事实字段并标记needs_revision，不修改原卡，不进入训练库。",
+    "source_conflict": false,
+    "failure": false
+  }
+}

@@ -1,0 +1,99 @@
+{
+  "qa_type": "independent_qa",
+  "qa_version": "independent_qa_v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0360",
+  "chapter_no": 360,
+  "chapter_title": "第360章 腊月二十",
+  "status": "source_conflict",
+  "training_eligible": false,
+  "original_card_untouched": true,
+  "source": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "line_range": [
+      33148,
+      33234
+    ],
+    "source_refs_boundary": {
+      "status": "source_conflict",
+      "evidence": "candidate_card 的 source_refs 原写为 lines=33148-33147（倒置）；授权源实际第360章从33148行到33234行，下一章从33235行开始，已按源边界记录，原卡未改。"
+    }
+  },
+  "compared_records": {
+    "candidate_card_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0360.json",
+    "candidate_card_baseline_commit": "1317090add4ce0626c31f82af08570755bf33ad1",
+    "primary_audit_path": "candidates/FQ_7501902210347830334/semantic_review/chapter_audits/FQ_7501902210347830334_CH_0360.json",
+    "primary_audit_status": "primary_source_evidence_audit",
+    "primary_audit_semantic_match": "supported_after_correction",
+    "primary_audit_commit": "b37d410f86d9b32eb97ceb2af8e41dcdd816ccae"
+  },
+  "field_evidence": {
+    "perspective_or_decision_owner": {
+      "status": "supported",
+      "evidence": "李修远／云彦昌／邵志行"
+    },
+    "protagonist_and_action": {
+      "status": "supported",
+      "evidence": "李修远把年末拜访集中到办公室并向云彦昌汇报，陪其赴财政局饭局；云彦昌拒收一万元现金。"
+    },
+    "obstacle_or_resistance": {
+      "status": "supported",
+      "evidence": "年关干部密集送礼和人情压力，秘书要分辨礼品、现金与工作汇报边界。"
+    },
+    "action_reaction": {
+      "status": "supported",
+      "evidence": "云彦昌让人来办公室汇报，饭局中拒绝信封并要求邵志行踏实工作。"
+    },
+    "gain_cost": {
+      "status": "supported",
+      "evidence": "形成云彦昌拒收现金、可收一般礼品的明确边界；李修远掌握年关礼情。；代价：李修远面对密集人情往来和两盒茶叶耗尽的工作负担，仍需处理后续拜访。"
+    },
+    "relationship_change": {
+      "status": "supported",
+      "evidence": "云彦昌对李修远继续授权接待和筛选来访；邵志行被明确约束。"
+    },
+    "information_change": {
+      "status": "supported",
+      "evidence": "李修远知道送钱额度和领导态度；送礼者未必知道领导一概拒现金。"
+    },
+    "ending_change": {
+      "status": "supported",
+      "evidence": "一周后节日氛围加重，礼物处理成为持续压力。"
+    },
+    "next_pressure": {
+      "status": "supported",
+      "evidence": "刘宏、罗毅送礼及李修远辨别正常拜年与请托。"
+    },
+    "character_knowledge_scope": {
+      "status": "supported",
+      "evidence": "李修远知道送钱额度和领导态度；送礼者未必知道领导一概拒现金。"
+    },
+    "future_information_leakage": {
+      "status": "none_detected",
+      "evidence": "复核本章完整授权源及相邻章节边界；没有把后续结果写成本章已发生事实。"
+    },
+    "reversal_or_out_of_order": {
+      "status": "source_conflict",
+      "evidence": "原卡 source_refs 行号倒置；正文物理顺序仍为第360章后接第361章。"
+    },
+    "source_refs_boundary": {
+      "status": "source_conflict",
+      "evidence": "原卡 lines=33148-33147 倒置；实际源边界为33148-33234。"
+    }
+  },
+  "candidate_card_gaps": [
+    "首轮 chapter_card 主要由章名和通用模板占位，未准确记录本章主动选择、具体阻力、行动/反应、收益/代价、关系和信息变化、章末状态、下一压力、知情范围。",
+    "source_refs 行号倒置，需修复为33148-33234；本QA仅记录冲突，不改原卡。"
+  ],
+  "primary_audit_notes": [
+    "审计已发现卡片范围33148-33147倒置并修正为33148-33234；语义上只需补齐拒收现金和年关应酬。"
+  ],
+  "decision": {
+    "reason": "授权源正文可完整读取，但原卡 source_refs 行号倒置；标记source_conflict，同时首轮字段仍需重做。",
+    "source_conflict": true,
+    "failure": false
+  }
+}

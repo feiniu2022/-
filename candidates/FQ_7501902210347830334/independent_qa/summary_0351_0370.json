@@ -1,0 +1,46 @@
+{
+  "qa_type": "independent_qa_summary",
+  "qa_version": "independent_qa_v1",
+  "book_id": "FQ_7501902210347830334",
+  "range": {
+    "chapter_start": 351,
+    "chapter_end": 370,
+    "count": 20
+  },
+  "status_counts": {
+    "verified": 0,
+    "needs_revision": 19,
+    "source_conflict": 1,
+    "failed": 0
+  },
+  "training_eligible_count": 0,
+  "original_cards_modified": false,
+  "source": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "line_ranges_verified": "CH351-370; CH360 candidate range corrected only in QA record from 33148-33147 to 33148-33234"
+  },
+  "baseline_commits": {
+    "chapter_cards_CH351_360": "1317090add4ce0626c31f82af08570755bf33ad1",
+    "chapter_cards_CH361_370": "dceced1e20d8ff2a5623023aef0ec8a91147d3cb"
+  },
+  "primary_audit": {
+    "path_pattern": "candidates/FQ_7501902210347830334/semantic_review/chapter_audits/FQ_7501902210347830334_CH_NNNN.json",
+    "status": "primary_source_evidence_audit",
+    "independent_review": "completed_for_CH351_370",
+    "semantic_match_counts": {
+      "not_supported": 5,
+      "partial": 8,
+      "supported_after_correction": 1,
+      "supported": 6
+    }
+  },
+  "findings": [
+    "20张首轮chapter_cards均为candidate_needs_model_review通用占位，不能进入训练库；每章QA补充了主动选择、阻力、行动/反应、收益/代价、关系/信息、章末/下一压力、知情范围和未来泄漏检查。",
+    "CH360的原始source_refs为33148-33147倒置，授权源实际边界为33148-33234；标记source_conflict，未修改原卡。",
+    "primary_audit存在多处章间错配或泛化：CH351、354-356把其他章节情节写入本章；CH352-353、357-359、361仅部分覆盖；CH362-370总体可用但仍需保留‘报名不等于选中’、‘推荐不等于任命’、‘挽留不等于取消外放’等边界。"
+  ],
+  "decisions": "不改原卡、不修改首轮审计、不复制长原文、不进入训练库；仅新增20份independent_qa与本summary。"
+}

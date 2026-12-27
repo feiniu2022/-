@@ -1,0 +1,98 @@
+{
+  "qa_type": "independent_qa",
+  "qa_version": "independent_qa_v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0357",
+  "chapter_no": 357,
+  "chapter_title": "第357章 哪里得罪过你？",
+  "status": "needs_revision",
+  "training_eligible": false,
+  "original_card_untouched": true,
+  "source": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "line_range": [
+      32861,
+      32959
+    ],
+    "source_refs_boundary": {
+      "status": "verified",
+      "evidence": "章节首行为32861、末行为32959；与授权源 main blob 一致，范围未跨章。"
+    }
+  },
+  "compared_records": {
+    "candidate_card_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0357.json",
+    "candidate_card_baseline_commit": "1317090add4ce0626c31f82af08570755bf33ad1",
+    "primary_audit_path": "candidates/FQ_7501902210347830334/semantic_review/chapter_audits/FQ_7501902210347830334_CH_0357.json",
+    "primary_audit_status": "primary_source_evidence_audit",
+    "primary_audit_semantic_match": "partial",
+    "primary_audit_commit": "daf1fec136338b4a3fb6866a5d3945ee62cdaf83"
+  },
+  "field_evidence": {
+    "perspective_or_decision_owner": {
+      "status": "supported",
+      "evidence": "朱威／李修远"
+    },
+    "protagonist_and_action": {
+      "status": "supported",
+      "evidence": "朱威在县政府门口直接质问李修远为何针对自己；李修远否认并不暴露动机，保留回旋。"
+    },
+    "obstacle_or_resistance": {
+      "status": "supported",
+      "evidence": "朱威遭遇桃色传闻和组织部压力，却无法证明李修远是幕后人；双方权力不对称。"
+    },
+    "action_reaction": {
+      "status": "supported",
+      "evidence": "李修远以‘听不懂’和请先走应对，朱威带怨恨进入谷凡蕾办公室。"
+    },
+    "gain_cost": {
+      "status": "supported",
+      "evidence": "旧怨被正面说出，李修远保持信息优势。；代价：朱威的怨恨和敌意固化，未来冲突更难和解。"
+    },
+    "relationship_change": {
+      "status": "supported",
+      "evidence": "两人从暗中竞争转为口头对峙，但没有公开撕破脸。"
+    },
+    "information_change": {
+      "status": "supported",
+      "evidence": "朱威仍不知道李修远为何针对他；李修远知道朱威无法追到源头。"
+    },
+    "ending_change": {
+      "status": "supported",
+      "evidence": "朱威等待谷凡蕾谈话，李修远继续处理办公室工作。"
+    },
+    "next_pressure": {
+      "status": "supported",
+      "evidence": "谷凡蕾以情况说明和退出竞争施压。"
+    },
+    "character_knowledge_scope": {
+      "status": "supported",
+      "evidence": "朱威仍不知道李修远为何针对他；李修远知道朱威无法追到源头。"
+    },
+    "future_information_leakage": {
+      "status": "none_detected",
+      "evidence": "复核本章完整授权源及相邻章节边界；没有把后续结果写成本章已发生事实。"
+    },
+    "reversal_or_out_of_order": {
+      "status": "none_detected",
+      "evidence": "章节行号32861-32959连续且顺序正常，无倒置、跨章拼接或越章。"
+    },
+    "source_refs_boundary": {
+      "status": "verified",
+      "evidence": "候选卡 source_refs 与授权源 32861-32959 边界一致。"
+    }
+  },
+  "candidate_card_gaps": [
+    "首轮 chapter_card 主要由章名和通用模板占位，未准确记录本章主动选择、具体阻力、行动/反应、收益/代价、关系和信息变化、章末状态、下一压力、知情范围。"
+  ],
+  "primary_audit_notes": [
+    "初审‘开始正面确认旧怨’基本成立，但未指出李修远否认且冲突未升级，属部分支持。"
+  ],
+  "decision": {
+    "reason": "授权源边界闭合，原卡仍为章名驱动的泛化占位；独立复核补全事实字段并标记needs_revision，不修改原卡，不进入训练库。",
+    "source_conflict": false,
+    "failure": false
+  }
+}

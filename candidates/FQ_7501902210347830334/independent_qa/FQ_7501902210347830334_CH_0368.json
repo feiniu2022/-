@@ -1,0 +1,98 @@
+{
+  "qa_type": "independent_qa",
+  "qa_version": "independent_qa_v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0368",
+  "chapter_no": 368,
+  "chapter_title": "第368章 以己之长，攻彼之短",
+  "status": "needs_revision",
+  "training_eligible": false,
+  "original_card_untouched": true,
+  "source": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "line_range": [
+      33888,
+      33984
+    ],
+    "source_refs_boundary": {
+      "status": "verified",
+      "evidence": "章节首行为33888、末行为33984；与授权源 main blob 一致，范围未跨章。"
+    }
+  },
+  "compared_records": {
+    "candidate_card_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0368.json",
+    "candidate_card_baseline_commit": "dceced1e20d8ff2a5623023aef0ec8a91147d3cb",
+    "primary_audit_path": "candidates/FQ_7501902210347830334/semantic_review/chapter_audits/FQ_7501902210347830334_CH_0368.json",
+    "primary_audit_status": "primary_source_evidence_audit",
+    "primary_audit_semantic_match": "supported",
+    "primary_audit_commit": "5169c4cf55d285801955c5839f9096d771ccb1ab"
+  },
+  "field_evidence": {
+    "perspective_or_decision_owner": {
+      "status": "supported",
+      "evidence": "庞志峰／李修远／赵慧兰／云彦昌"
+    },
+    "protagonist_and_action": {
+      "status": "supported",
+      "evidence": "庞志峰挡回赵慧兰的挑拨；李修远晨跑时对云彦昌推荐李博阳，坦承自己有私心并给出稳定、资历等理由。"
+    },
+    "obstacle_or_resistance": {
+      "status": "supported",
+      "evidence": "赵慧兰试图上眼药，云彦昌提问接班人又有越权与偏私风险。"
+    },
+    "action_reaction": {
+      "status": "supported",
+      "evidence": "庞志峰反讽赵慧兰；李修远先表示舍不得离开，再在被追问后推荐李博阳，云彦昌认可坦诚。"
+    },
+    "gain_cost": {
+      "status": "supported",
+      "evidence": "李博阳进入县长候选视野，云彦昌对李修远的诚实与判断更信任。；代价：李修远承认偏私，若李博阳表现不佳会连带影响信任；赵慧兰仍未察觉布局。"
+    },
+    "relationship_change": {
+      "status": "supported",
+      "evidence": "庞志峰与赵慧兰关系更紧张；云彦昌与李修远形成更近的顾问式交流。"
+    },
+    "information_change": {
+      "status": "supported",
+      "evidence": "云彦昌知道李修远推荐带私心但接受；李博阳尚不知道县长已被推荐。"
+    },
+    "ending_change": {
+      "status": "supported",
+      "evidence": "云彦昌答应年后见李博阳，尚未任命。"
+    },
+    "next_pressure": {
+      "status": "supported",
+      "evidence": "保温杯送礼和云彦昌情感回报。"
+    },
+    "character_knowledge_scope": {
+      "status": "supported",
+      "evidence": "云彦昌知道李修远推荐带私心但接受；李博阳尚不知道县长已被推荐。"
+    },
+    "future_information_leakage": {
+      "status": "none_detected",
+      "evidence": "复核本章完整授权源及相邻章节边界；没有把后续结果写成本章已发生事实。"
+    },
+    "reversal_or_out_of_order": {
+      "status": "none_detected",
+      "evidence": "章节行号33888-33984连续且顺序正常，无倒置、跨章拼接或越章。"
+    },
+    "source_refs_boundary": {
+      "status": "verified",
+      "evidence": "候选卡 source_refs 与授权源 33888-33984 边界一致。"
+    }
+  },
+  "candidate_card_gaps": [
+    "首轮 chapter_card 主要由章名和通用模板占位，未准确记录本章主动选择、具体阻力、行动/反应、收益/代价、关系和信息变化、章末状态、下一压力、知情范围。"
+  ],
+  "primary_audit_notes": [
+    "初审基本支持，但推荐发生在晨跑谈话，不能把赵慧兰误判写成县长已知。"
+  ],
+  "decision": {
+    "reason": "授权源边界闭合，原卡仍为章名驱动的泛化占位；独立复核补全事实字段并标记needs_revision，不修改原卡，不进入训练库。",
+    "source_conflict": false,
+    "failure": false
+  }
+}
