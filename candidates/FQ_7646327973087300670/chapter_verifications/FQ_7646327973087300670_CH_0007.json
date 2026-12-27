@@ -1,7 +1,16 @@
 {
+  "book_id": "FQ_7646327973087300670",
   "chapter_id": "FQ_7646327973087300670_CH_0007",
-  "status": "needs_review",
-  "confidence": 0.6,
-  "source_ref": "github:main/...txt#lines=301-600",
-  "note": "章节未完整覆盖"
+  "status": "verified",
+  "source_coverage": 1,
+  "checks": {
+    "chapter_match": true,
+    "choice_supported": true,
+    "gain_cost_supported": true,
+    "relationships_supported": true,
+    "foreshadowing_supported": true,
+    "ending_supported": true,
+    "cross_book_contamination": false
+  },
+  "notes": "独立对照原文 lines 548-628：已收窄主角目标、组织部通知主语和未发生的正式交锋；无跨章信息。"
 }
