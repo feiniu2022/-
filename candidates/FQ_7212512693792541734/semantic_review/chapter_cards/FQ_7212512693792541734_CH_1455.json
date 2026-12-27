@@ -1,0 +1,36 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_1455",
+  "chapter_no": 1455,
+  "chapter_key": "chapter_1455",
+  "title": "可以结案了",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 110465,
+    "end_line": 110535
+  },
+  "version": "book06.semantic.v2",
+  "visibility": "author_visible",
+  "confidence": "moderate_pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "市局指导组宣称证据足够应结案，谢建凯用检察院程序顶住草率收尾。",
+  "protagonist_goal": "处理“可以结案了”对应的扫黑、证据或组织权力压力",
+  "protagonist_choice": "在公安与组织双重压力中保持案件方向",
+  "obstacle": "市局指导组宣称证据足够应结案",
+  "causal_chain": [
+    "市局指导组宣称证据足够应结案",
+    "在公安与组织双重压力中保持案件方向",
+    "谢建凯用检察院程序顶住草率收尾"
+  ],
+  "ending_change": "谢建凯用检察院程序顶住草率收尾",
+  "cost_or_constraint": "本章选择带来证据、组织或个人关系代价，需以后续证据核验",
+  "next_pressure": "下一章继续处理案件证据、公安权限或政治责任压力",
+  "generalizable_rule_candidate": "让扫黑行动依靠证据链和责任承担，而不是靠口号或个人威势",
+  "not_for_training": true
+}
