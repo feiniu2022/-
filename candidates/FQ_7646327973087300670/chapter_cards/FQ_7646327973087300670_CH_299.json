@@ -1,0 +1,53 @@
+{
+  "schema_version": "chapter_card_v1",
+  "book_id": "FQ_7646327973087300670",
+  "chapter_id": "FQ_7646327973087300670_CH_299",
+  "chapter_no": 299,
+  "chapter_title": "第299章 王大龙的算计",
+  "source_refs": [
+    "github:feiniu2022/fanqie-novel-fulltext@main/fulltext/read_urban_daily_都市日常/01_公安局长之扫黑风暴_7646327973087300670.txt#lines=22678-22756"
+  ],
+  "source_span": {
+    "source_line_start": 22678,
+    "source_line_end": 22756,
+    "source_git_blob_sha": "c45a71e46dbcfff232a982d3c4ac9e68f0df0418"
+  },
+  "arc_id": "FQ_7646327973087300670_ARC_12",
+  "chapter_goal": "由章节标题和边界登记当前推进点，具体目标待正文语义核验",
+  "protagonist_desire": "林英推进扫黑调查、扩大行动空间并保护团队（整书设定，待本章核验）",
+  "protagonist_choice": "正文中的具体选择待模型核验",
+  "obstacle": "地方黑恶网络、官场保护关系或证据不足（待正文核验）",
+  "opposing_force": "本章对立力量待正文核验",
+  "actions": [
+    "章节标题与边界已从GitHub源文件确认",
+    "正文动作序列未抽取，待语义模型/人工核验"
+  ],
+  "reactions": [
+    "人物反应未抽取，待语义核验"
+  ],
+  "turning_point": "章节边界形成局势检查点，具体转折待正文核验",
+  "gain": "信息、行动位置或调查推进变化待核验",
+  "cost": "调查推进可能带来暴露或反制风险，待核验",
+  "relationship_changes": [],
+  "information_changes": [
+    "本章纳入源文件章节索引；具体新增信息待核验"
+  ],
+  "character_state_changes": [
+    "林英及相关人物状态变化待核验"
+  ],
+  "foreshadowing_created": [],
+  "foreshadowing_resolved": [],
+  "world_rules_used": [
+    "地方公安程序、黑恶势力与官场关系约束（待核验）"
+  ],
+  "ending_change": "章末状态待核验",
+  "next_pressure": "下一章压力待核验",
+  "confidence": 0.25,
+  "unresolved_questions": [
+    "本章完整因果链、行动主体和结果待语义复核"
+  ],
+  "extraction_method": "source_heading_structural_index_v1",
+  "semantic_status": "needs_model_review",
+  "source_body_embedded": false,
+  "status": "candidate"
+}
