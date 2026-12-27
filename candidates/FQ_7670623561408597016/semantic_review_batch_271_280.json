@@ -1,0 +1,486 @@
+{
+  "batch_id": "semantic-review-271-280",
+  "book_id": "FQ_7670623561408597016",
+  "source_sha": "16b9dc5f2cf5116606fe3f0d7b15c1815282f27d",
+  "source_ref": "main",
+  "scope": {
+    "chapter_start": 271,
+    "chapter_end": 280,
+    "chapter_count": 10
+  },
+  "standard": {
+    "checks": [
+      "前后因果链",
+      "主角主动选择",
+      "阻力与代价",
+      "章末状态变化",
+      "信息隔离",
+      "追读钩子",
+      "与既有章节卡一致",
+      "城管/执法/廉洁/新能源/处分程序边界"
+    ],
+    "output_policy": "只存抽象结构，不复制正文、独特对白或长段落",
+    "semantic_model_reviewed": false,
+    "note": "这是结构化语义审计，不冒称外部模型或人工编辑终审。"
+  },
+  "chapters": [
+    {
+      "book_id": "FQ_7670623561408597016",
+      "chapter_no": 271,
+      "chapter_key": "ch_0271",
+      "title": "你别跟我开玩笑",
+      "card_ref": {
+        "file": "candidates/FQ_7670623561408597016/chapter_cards.jsonl",
+        "line": 271,
+        "card_sha": "c03851b9e2d96328556501629687a7090d8ef9bd"
+      },
+      "semantic_review": {
+        "chapter_function": "城管规则",
+        "prior_state": "主角晋升副市长并接手城市管理，面对执法权和协管规模问题",
+        "trigger": "听取城管部门现状后提出正式编制带队、协管无执法权的铁律",
+        "protagonist_choice": "把执法边界、人员比例和责任写成可执行规则",
+        "resistance": "城市管理长期依赖协管、执法冲突与编制短缺",
+        "immediate_result": "城管改革从口号进入人员与权限制度",
+        "next_pressure": "扩编和连带责任",
+        "agency": "主动",
+        "information_control": {
+          "reader_can_confirm": [
+            "主角当前目标与本章主要阻力",
+            "本章行动造成的直接变化"
+          ],
+          "protagonist_advantage": "主角拥有市级岗位、园区治理经验、产业资源或调查能力中的至少一项主动资源",
+          "intentionally_unresolved": "新增人员会否扩大执法风险而不是提升服务"
+        },
+        "reader_pull": {
+          "hook": "新增人员会否扩大执法风险而不是提升服务",
+          "score": 4,
+          "reason": "章末保留可验证的执法、廉洁、责任或产业压力，推动后续追责与整改"
+        },
+        "quality_flags": [
+          "本批复核未保存正文原句，仅保留抽象因果结构",
+          "本章状态与前序章节存在可追踪连接",
+          "需复核编制比例、协管权限和财政承受能力"
+        ],
+        "confidence": "高",
+        "followup": "需复核编制比例、协管权限和财政承受能力",
+        "review_status": "reviewed_with_followup"
+      }
+    },
+    {
+      "book_id": "FQ_7670623561408597016",
+      "chapter_no": 272,
+      "chapter_key": "ch_0272",
+      "title": "大规模扩编？",
+      "card_ref": {
+        "file": "candidates/FQ_7670623561408597016/chapter_cards.jsonl",
+        "line": 272,
+        "card_sha": "c03851b9e2d96328556501629687a7090d8ef9bd"
+      },
+      "semantic_review": {
+        "chapter_function": "大规模扩编",
+        "prior_state": "城管改革需要更多正式执法人员，但扩编数量引发财政和管理担忧",
+        "trigger": "主角提出大规模补充并明确雇主责任",
+        "protagonist_choice": "要求谁招人谁负责，不能以简单开除消除责任",
+        "resistance": "编制、财政、用工和执法责任互相约束",
+        "immediate_result": "城市管理进入责任连带和用工治理阶段",
+        "next_pressure": "执法冲突与公安协作",
+        "agency": "主动",
+        "information_control": {
+          "reader_can_confirm": [
+            "主角当前目标与本章主要阻力",
+            "本章行动造成的直接变化"
+          ],
+          "protagonist_advantage": "主角拥有市级岗位、园区治理经验、产业资源或调查能力中的至少一项主动资源",
+          "intentionally_unresolved": "扩编是否有法定岗位、预算和培训依据"
+        },
+        "reader_pull": {
+          "hook": "扩编是否有法定岗位、预算和培训依据",
+          "score": 4,
+          "reason": "章末保留可验证的执法、廉洁、责任或产业压力，推动后续追责与整改"
+        },
+        "quality_flags": [
+          "本批复核未保存正文原句，仅保留抽象因果结构",
+          "本章状态与前序章节存在可追踪连接",
+          "需复核人员编制、合同和连带责任边界"
+        ],
+        "confidence": "高",
+        "followup": "需复核人员编制、合同和连带责任边界",
+        "review_status": "reviewed_with_followup"
+      }
+    },
+    {
+      "book_id": "FQ_7670623561408597016",
+      "chapter_no": 273,
+      "chapter_key": "ch_0273",
+      "title": "也得做做样子",
+      "card_ref": {
+        "file": "candidates/FQ_7670623561408597016/chapter_cards.jsonl",
+        "line": 273,
+        "card_sha": "c03851b9e2d96328556501629687a7090d8ef9bd"
+      },
+      "semantic_review": {
+        "chapter_function": "执法与面子",
+        "prior_state": "城管执法面对推搡、辱骂和围攻，政府形象受损",
+        "trigger": "内部有人讨论如何分散主角精力、弱化改革",
+        "protagonist_choice": "主角要求执法人员克制并保留证据、规范行动",
+        "resistance": "部门利益、执法冲突和内部政治博弈交织",
+        "immediate_result": "执法改革遭遇隐性抵抗，规则和个人关系正面冲突",
+        "next_pressure": "涉外学生事件",
+        "agency": "主动",
+        "information_control": {
+          "reader_can_confirm": [
+            "主角当前目标与本章主要阻力",
+            "本章行动造成的直接变化"
+          ],
+          "protagonist_advantage": "主角拥有市级岗位、园区治理经验、产业资源或调查能力中的至少一项主动资源",
+          "intentionally_unresolved": "谁在以“做做样子”代替真正执法规范"
+        },
+        "reader_pull": {
+          "hook": "谁在以“做做样子”代替真正执法规范",
+          "score": 4,
+          "reason": "章末保留可验证的执法、廉洁、责任或产业压力，推动后续追责与整改"
+        },
+        "quality_flags": [
+          "本批复核未保存正文原句，仅保留抽象因果结构",
+          "本章状态与前序章节存在可追踪连接",
+          "需复核内部谈话、执法记录和责任归属"
+        ],
+        "confidence": "高",
+        "followup": "需复核内部谈话、执法记录和责任归属",
+        "review_status": "reviewed_with_followup"
+      }
+    },
+    {
+      "book_id": "FQ_7670623561408597016",
+      "chapter_no": 274,
+      "chapter_key": "ch_0274",
+      "title": "接地气",
+      "card_ref": {
+        "file": "candidates/FQ_7670623561408597016/chapter_cards.jsonl",
+        "line": 274,
+        "card_sha": "c03851b9e2d96328556501629687a7090d8ef9bd"
+      },
+      "semantic_review": {
+        "chapter_function": "接地气与涉外事件",
+        "prior_state": "主角在校园/公共场所遇到涉外学生冲突和警务处置",
+        "trigger": "有人要求按身份或关系特殊处理",
+        "protagonist_choice": "主角先报警、疏散群众并按证据处理，不用行政身份压人",
+        "resistance": "涉外身份、学生安全、警务程序和舆论压力冲突",
+        "immediate_result": "事件被纳入正常治安程序，主角展示公共责任底线",
+        "next_pressure": "火速处理与产业讨论",
+        "agency": "主动",
+        "information_control": {
+          "reader_can_confirm": [
+            "主角当前目标与本章主要阻力",
+            "本章行动造成的直接变化"
+          ],
+          "protagonist_advantage": "主角拥有市级岗位、园区治理经验、产业资源或调查能力中的至少一项主动资源",
+          "intentionally_unresolved": "涉外执法是否遵守同一程序、翻译和证据要求"
+        },
+        "reader_pull": {
+          "hook": "涉外执法是否遵守同一程序、翻译和证据要求",
+          "score": 4,
+          "reason": "章末保留可验证的执法、廉洁、责任或产业压力，推动后续追责与整改"
+        },
+        "quality_flags": [
+          "本批复核未保存正文原句，仅保留抽象因果结构",
+          "本章状态与前序章节存在可追踪连接",
+          "需复核涉外人员处置和警方权限"
+        ],
+        "confidence": "高",
+        "followup": "需复核涉外人员处置和警方权限",
+        "review_status": "reviewed_with_followup"
+      }
+    },
+    {
+      "book_id": "FQ_7670623561408597016",
+      "chapter_no": 275,
+      "chapter_key": "ch_0275",
+      "title": "火速处理",
+      "card_ref": {
+        "file": "candidates/FQ_7670623561408597016/chapter_cards.jsonl",
+        "line": 275,
+        "card_sha": "c03851b9e2d96328556501629687a7090d8ef9bd"
+      },
+      "semantic_review": {
+        "chapter_function": "火速处理与产业判断",
+        "prior_state": "涉外事件收束，韩方讨论智能手机/新能源车技术与产业前景",
+        "trigger": "主角把公共安全处置和产业投资放在同一工作节奏",
+        "protagonist_choice": "要求先快速解决伤害事件，再讨论技术迭代和企业布局",
+        "resistance": "行政应急、企业技术成熟度和地方产业期待同时存在",
+        "immediate_result": "主角从危机处置切回新能源产品判断",
+        "next_pressure": "电动车与园区项目",
+        "agency": "主动",
+        "information_control": {
+          "reader_can_confirm": [
+            "主角当前目标与本章主要阻力",
+            "本章行动造成的直接变化"
+          ],
+          "protagonist_advantage": "主角拥有市级岗位、园区治理经验、产业资源或调查能力中的至少一项主动资源",
+          "intentionally_unresolved": "产业判断会否被行政资源过度加速"
+        },
+        "reader_pull": {
+          "hook": "产业判断会否被行政资源过度加速",
+          "score": 3,
+          "reason": "章末保留可验证的执法、廉洁、责任或产业压力，推动后续追责与整改"
+        },
+        "quality_flags": [
+          "本批复核未保存正文原句，仅保留抽象因果结构",
+          "本章状态与前序章节存在可追踪连接",
+          "未发现需要单独阻断的结构性问题"
+        ],
+        "confidence": "中",
+        "followup": null,
+        "review_status": "reviewed"
+      }
+    },
+    {
+      "book_id": "FQ_7670623561408597016",
+      "chapter_no": 276,
+      "chapter_key": "ch_0276",
+      "title": "欲望是收不住的",
+      "card_ref": {
+        "file": "candidates/FQ_7670623561408597016/chapter_cards.jsonl",
+        "line": 276,
+        "card_sha": "c03851b9e2d96328556501629687a7090d8ef9bd"
+      },
+      "semantic_review": {
+        "chapter_function": "欲望与技术迭代",
+        "prior_state": "星海科技讨论电动车潜力，主角强调能源、充电和技术进步",
+        "trigger": "企业认为短期缺点明显，主角用长期趋势说服其继续研发",
+        "protagonist_choice": "让企业把技术验证、能源安全和市场风险一起评估",
+        "resistance": "研发成本、市场时机和国家能源依赖之间存在不确定性",
+        "immediate_result": "新能源成为园区下一条增长线，投资需要长期主义",
+        "next_pressure": "项目公平与工程责任",
+        "agency": "主动",
+        "information_control": {
+          "reader_can_confirm": [
+            "主角当前目标与本章主要阻力",
+            "本章行动造成的直接变化"
+          ],
+          "protagonist_advantage": "主角拥有市级岗位、园区治理经验、产业资源或调查能力中的至少一项主动资源",
+          "intentionally_unresolved": "发展欲望会否让企业和政府忽视技术安全与成本"
+        },
+        "reader_pull": {
+          "hook": "发展欲望会否让企业和政府忽视技术安全与成本",
+          "score": 4,
+          "reason": "章末保留可验证的执法、廉洁、责任或产业压力，推动后续追责与整改"
+        },
+        "quality_flags": [
+          "本批复核未保存正文原句，仅保留抽象因果结构",
+          "本章状态与前序章节存在可追踪连接",
+          "需复核技术判断、能源数据和产业扶持边界"
+        ],
+        "confidence": "高",
+        "followup": "需复核技术判断、能源数据和产业扶持边界",
+        "review_status": "reviewed_with_followup"
+      }
+    },
+    {
+      "book_id": "FQ_7670623561408597016",
+      "chapter_no": 277,
+      "chapter_key": "ch_0277",
+      "title": "内部自查",
+      "card_ref": {
+        "file": "candidates/FQ_7670623561408597016/chapter_cards.jsonl",
+        "line": 277,
+        "card_sha": "c03851b9e2d96328556501629687a7090d8ef9bd"
+      },
+      "semantic_review": {
+        "chapter_function": "内部自查与处分",
+        "prior_state": "工程项目和园区管理问题不断，纪委书记接到内部异常线索",
+        "trigger": "施鸿飞启动纪工委自查并向主角报告",
+        "protagonist_choice": "主角按领导责任和具体责任分别处理，形成口头警告、检讨与降级",
+        "resistance": "处分尺度、历史惯性和上下级责任划分冲突",
+        "immediate_result": "内部自查从宣传口号变成真实处分，园区进入高压治理",
+        "next_pressure": "临时涨价",
+        "agency": "主动",
+        "information_control": {
+          "reader_can_confirm": [
+            "主角当前目标与本章主要阻力",
+            "本章行动造成的直接变化"
+          ],
+          "protagonist_advantage": "主角拥有市级岗位、园区治理经验、产业资源或调查能力中的至少一项主动资源",
+          "intentionally_unresolved": "问责是否有证据、程序和申辩机会，避免运动式整治"
+        },
+        "reader_pull": {
+          "hook": "问责是否有证据、程序和申辩机会，避免运动式整治",
+          "score": 4,
+          "reason": "章末保留可验证的执法、廉洁、责任或产业压力，推动后续追责与整改"
+        },
+        "quality_flags": [
+          "本批复核未保存正文原句，仅保留抽象因果结构",
+          "本章状态与前序章节存在可追踪连接",
+          "需复核处分程序、权限和申辩保障"
+        ],
+        "confidence": "高",
+        "followup": "需复核处分程序、权限和申辩保障",
+        "review_status": "reviewed_with_followup"
+      }
+    },
+    {
+      "book_id": "FQ_7670623561408597016",
+      "chapter_no": 278,
+      "chapter_key": "ch_0278",
+      "title": "临时涨价",
+      "card_ref": {
+        "file": "candidates/FQ_7670623561408597016/chapter_cards.jsonl",
+        "line": 278,
+        "card_sha": "c03851b9e2d96328556501629687a7090d8ef9bd"
+      },
+      "semantic_review": {
+        "chapter_function": "临时涨价与连带责任",
+        "prior_state": "内部处分传达后，园区管理者开始担心领导责任",
+        "trigger": "停车场临时涨价暴露小型公共服务乱象",
+        "protagonist_choice": "主角亲自观察收费纠纷，不把小事交给宣传口径",
+        "resistance": "商家逐利、监管缺位与领导连带责任相互连接",
+        "immediate_result": "改革从重大工程延伸到停车、价格和游客体验",
+        "next_pressure": "公安介入与同流合污",
+        "agency": "主动",
+        "information_control": {
+          "reader_can_confirm": [
+            "主角当前目标与本章主要阻力",
+            "本章行动造成的直接变化"
+          ],
+          "protagonist_advantage": "主角拥有市级岗位、园区治理经验、产业资源或调查能力中的至少一项主动资源",
+          "intentionally_unresolved": "连带责任能否促成监管而不是让干部只求不出事"
+        },
+        "reader_pull": {
+          "hook": "连带责任能否促成监管而不是让干部只求不出事",
+          "score": 4,
+          "reason": "章末保留可验证的执法、廉洁、责任或产业压力，推动后续追责与整改"
+        },
+        "quality_flags": [
+          "本批复核未保存正文原句，仅保留抽象因果结构",
+          "本章状态与前序章节存在可追踪连接",
+          "未发现需要单独阻断的结构性问题"
+        ],
+        "confidence": "高",
+        "followup": null,
+        "review_status": "reviewed"
+      }
+    },
+    {
+      "book_id": "FQ_7670623561408597016",
+      "chapter_no": 279,
+      "chapter_key": "ch_0279",
+      "title": "同流合污",
+      "card_ref": {
+        "file": "candidates/FQ_7670623561408597016/chapter_cards.jsonl",
+        "line": 279,
+        "card_sha": "c03851b9e2d96328556501629687a7090d8ef9bd"
+      },
+      "semantic_review": {
+        "chapter_function": "同流合污",
+        "prior_state": "停车场针对外地游客加价，报警民警反而压制投诉者",
+        "trigger": "主角在现场发现停车经营者和基层执法可能勾连",
+        "protagonist_choice": "保护游客、核验警号和等待分局负责人，拒绝私下解决",
+        "resistance": "地方保护、游客权益、公安执法和商家利益冲突",
+        "immediate_result": "基层执法腐败从传闻变成可追查现场",
+        "next_pressure": "弃车保帅与责任切割",
+        "agency": "主动",
+        "information_control": {
+          "reader_can_confirm": [
+            "主角当前目标与本章主要阻力",
+            "本章行动造成的直接变化"
+          ],
+          "protagonist_advantage": "主角拥有市级岗位、园区治理经验、产业资源或调查能力中的至少一项主动资源",
+          "intentionally_unresolved": "谁在保护停车场，是否还有更上层的利益链"
+        },
+        "reader_pull": {
+          "hook": "谁在保护停车场，是否还有更上层的利益链",
+          "score": 4,
+          "reason": "章末保留可验证的执法、廉洁、责任或产业压力，推动后续追责与整改"
+        },
+        "quality_flags": [
+          "本批复核未保存正文原句，仅保留抽象因果结构",
+          "本章状态与前序章节存在可追踪连接",
+          "需复核报警处置、执法记录和价格违法依据"
+        ],
+        "confidence": "高",
+        "followup": "需复核报警处置、执法记录和价格违法依据",
+        "review_status": "reviewed_with_followup"
+      }
+    },
+    {
+      "book_id": "FQ_7670623561408597016",
+      "chapter_no": 280,
+      "chapter_key": "ch_0280",
+      "title": "弃车保帅",
+      "card_ref": {
+        "file": "candidates/FQ_7670623561408597016/chapter_cards.jsonl",
+        "line": 280,
+        "card_sha": "c03851b9e2d96328556501629687a7090d8ef9bd"
+      },
+      "semantic_review": {
+        "chapter_function": "弃车保帅",
+        "prior_state": "主角身份被游客确认，分局长到场接受任务",
+        "trigger": "停车场老板和城管领导准备把责任切给亲戚与底层民警",
+        "protagonist_choice": "要求查停车场真实老板、涉事民警和道歉责任，不接受轻判切割",
+        "resistance": "地方部门、亲属经营、公安保护和检法关系交织",
+        "immediate_result": "案件进入责任切割与保护伞调查，整书阶段以“治理不能只处理替罪羊”收束",
+        "next_pressure": "后续追责与整改",
+        "agency": "主动",
+        "information_control": {
+          "reader_can_confirm": [
+            "主角当前目标与本章主要阻力",
+            "本章行动造成的直接变化"
+          ],
+          "protagonist_advantage": "主角拥有市级岗位、园区治理经验、产业资源或调查能力中的至少一项主动资源",
+          "intentionally_unresolved": "责任能否沿利益链上溯并留下制度修复"
+        },
+        "reader_pull": {
+          "hook": "责任能否沿利益链上溯并留下制度修复",
+          "score": 4,
+          "reason": "章末保留可验证的执法、廉洁、责任或产业压力，推动后续追责与整改"
+        },
+        "quality_flags": [
+          "本批复核未保存正文原句，仅保留抽象因果结构",
+          "本章状态与前序章节存在可追踪连接",
+          "需下一阶段复核整书收束、涉案责任和处置结果"
+        ],
+        "confidence": "高",
+        "followup": "需下一阶段复核整书收束、涉案责任和处置结果",
+        "review_status": "reviewed_with_followup"
+      }
+    }
+  ],
+  "summary": {
+    "completed": 10,
+    "reviewed": 10,
+    "reviewed_with_followup": 9,
+    "followup_chapters": [
+      271,
+      272,
+      273,
+      274,
+      276,
+      277,
+      278,
+      279,
+      280
+    ],
+    "needs_revision_chapters": [
+      271,
+      272,
+      273,
+      274,
+      276,
+      277,
+      278,
+      279,
+      280
+    ],
+    "dominant_arc": "城市管理制度化→执法/涉外事件→新能源长期布局→内部问责→停车场保护链",
+    "strengths": [
+      "把副市长晋升转为城市管理规则和连带责任",
+      "从大型项目转到停车涨价等微观治理，形成整书回环",
+      "最后两章明确反对只抓替罪羊，留下制度追责方向"
+    ],
+    "risks": [
+      "第271-274章城管编制、协管权限和涉外执法需程序复核",
+      "第276-277章新能源判断、内部处分与申辩程序需事实/制度复核",
+      "第278-280章价格监管、报警处置、保护链和责任上溯需整书收束核验"
+    ]
+  }
+}
