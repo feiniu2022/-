@@ -22,21 +22,22 @@
       "271-300",
       "301-330",
       "331-360",
-      "361-390"
+      "361-390",
+      "391-420"
     ],
-    "total_reviewed": 390
+    "total_reviewed": 420
   },
   "review": {
-    "semantic_cards_written": 390,
+    "semantic_cards_written": 420,
     "semantic_review_status": "completed",
     "reviewer": "subagent semantic review pass",
     "model_identity": "not_asserted",
     "independent_second_model_review": "pending",
     "raw_text_copied": false,
-    "model_review_status": "completed_first390"
+    "model_review_status": "completed_first420"
   },
   "audit": {
-    "structural_cards_with_semantic_audit": 390,
+    "structural_cards_with_semantic_audit": 420,
     "structural_fidelity": "low_to_medium",
     "common_defects": [
       "generic template beats",
@@ -106,18 +107,21 @@
       "366-370恢复信心、梅塘危房、视频证据、升迁与情感断联",
       "371-375常态化治理、五人小组、资源协调、人事推荐与黄越视察",
       "376-380拆危房引发的群众责任、项目资金、钓鱼缓和关系和人事暗线",
-      "381-390县级权力重组、政治关系经营、矿山代理风险、春节孤独与谢家情感边界"
+      "381-390县级权力重组、政治关系经营、矿山代理风险、春节孤独与谢家情感边界",
+      "391-400周茜误会真相、复合、嫉妒、洪月照护与王二宝道德承诺",
+      "401-410县级关系网络、陆文杰优越感、中庸劝诫、胡佳芸内幕与副县长竞争",
+      "411-420新班子与反腐高压、赔偿设备利益链、王二宝代理困境、秦峰拒绝调市"
     ]
   },
   "coverage": {
-    "reviewed": 390,
+    "reviewed": 420,
     "failed": 0,
-    "remaining_chapters": 3242
+    "remaining_chapters": 3212
   },
-  "status": "partial_semantic_review_first390_completed",
+  "status": "partial_semantic_review_first420_completed",
   "next_step": "Continue semantic review in bounded batches and run independent second-model or human quality check before marking book semantic_complete.",
-  "updated_at": "2026-12-28T00:30:00.000Z",
-  "model_review_status": "completed_first390",
+  "updated_at": "2026-12-28T01:00:00.000Z",
+  "model_review_status": "completed_first420",
   "batches": [
     {
       "batch": "31-60",
@@ -330,6 +334,22 @@
         "371-375常态化治理、五人小组、资源协调、人事推荐与黄越视察",
         "376-380拆危房引发的群众责任、项目资金、钓鱼缓和关系和人事暗线",
         "381-390县级权力重组、政治关系经营、矿山代理风险、春节孤独与谢家情感边界"
+      ],
+      "status": "completed_needs_independent_second_pass"
+    },
+    {
+      "batch": "391-420",
+      "reviewed": 30,
+      "failed": 0,
+      "model_review_status": "completed",
+      "model_identity": "not_asserted",
+      "independent_review": "pending",
+      "structural_cards_reused": true,
+      "semantic_cards_regenerated": false,
+      "high_priority_flags": [
+        "391-400周茜误会真相、复合、嫉妒、洪月照护与王二宝道德承诺",
+        "401-410县级关系网络、陆文杰优越感、中庸劝诫、胡佳芸内幕与副县长竞争",
+        "411-420新班子与反腐高压、赔偿设备利益链、王二宝代理困境、秦峰拒绝调市"
       ],
       "status": "completed_needs_independent_second_pass"
     }
