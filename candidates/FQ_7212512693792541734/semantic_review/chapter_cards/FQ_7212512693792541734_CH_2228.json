@@ -1,0 +1,54 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_2228",
+  "chapter_no": 2228,
+  "chapter_key": "chapter_2228",
+  "title": "化被动为主动",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 174550,
+    "end_line": 174620
+  },
+  "version": "book06.semantic.v2.full_coverage",
+  "visibility": "author_visible",
+  "confidence": "pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "主角认可谢思敏从组织发展角度接受调动，但马上与市委书记讨论市政府门口事件；书记承认成立调查组能化被动为主动，却会把主要责任压到市政府。",
+  "protagonist_goal": "争取把调查从政治防御转成对群众负责的正式行动",
+  "protagonist_choice": "指出继续等待会让市委和政府承担更大风险，推动书记考虑调查组",
+  "obstacle": "市委避责、政府问责和群众等待之间的压力",
+  "causal_chain": [
+    "市委避责、政府问责和群众等待之间的压力",
+    "指出继续等待会让市委和政府承担更大风险，推动书记考虑调查组",
+    "调查选项从秘密处理转为公开组织程序，主角承认自己也会承担责任"
+  ],
+  "ending_change": "调查选项从秘密处理转为公开组织程序，主角承认自己也会承担责任",
+  "cost_or_constraint": "本批已完整读取章节源文首轮；抽象卡不复制原文，仍待独立二审与人工复核。",
+  "next_pressure": "需要补齐足以说服常委会的事实和政治理由",
+  "generalizable_rule_candidate": "把化被动为主动建立在真实调查和责任承诺上",
+  "coverage_method": "full_source_chapter_read_first_pass",
+  "source_read_coverage": 1,
+  "source_lines_read": 71,
+  "source_chars_read": 2247,
+  "source_blocks": [
+    {
+      "start_line": 174550,
+      "end_line": 174620,
+      "status": "read_and_analyzed_first_pass"
+    }
+  ],
+  "evidence_refs": [
+    {
+      "start_line": 174550,
+      "end_line": 174620,
+      "abstract_evidence": "完整章节正文已读取；本卡依据章节全段的起始状态、行动选择、对抗反应与结束状态抽象。"
+    }
+  ],
+  "not_for_training": true
+}

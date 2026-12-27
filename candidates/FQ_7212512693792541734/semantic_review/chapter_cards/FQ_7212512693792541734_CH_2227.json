@@ -1,0 +1,54 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_2227",
+  "chapter_no": 2227,
+  "chapter_key": "chapter_2227",
+  "title": "谢思敏被调走",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 174435,
+    "end_line": 174549
+  },
+  "version": "book06.semantic.v2.full_coverage",
+  "visibility": "author_visible",
+  "confidence": "pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "主角在婚姻登记前与周茜沟通，同时处理谢思敏可能被调往省委宣传系统的职业选择；私人关系与组织安排并行。",
+  "protagonist_goal": "在个人婚姻节点上处理下属或晚辈的职业变动与情感取舍",
+  "protagonist_choice": "支持谢思敏服从组织调动，同时尊重她对基层工作和恋情的留恋",
+  "obstacle": "组织培养、恋爱关系和新媒体工作的个人归属感冲突",
+  "causal_chain": [
+    "组织培养、恋爱关系和新媒体工作的个人归属感冲突",
+    "支持谢思敏服从组织调动，同时尊重她对基层工作和恋情的留恋",
+    "谢思敏的去留成为主角家庭之外的关系责任，主角需要在劝导与尊重之间平衡"
+  ],
+  "ending_change": "谢思敏的去留成为主角家庭之外的关系责任，主角需要在劝导与尊重之间平衡",
+  "cost_or_constraint": "本批已完整读取章节源文首轮；抽象卡不复制原文，仍待独立二审与人工复核。",
+  "next_pressure": "市委关于自伤事件的调查决定将重新占据主线",
+  "generalizable_rule_candidate": "人物关系支线可用职业选择映射主角对组织和个人自由的看法",
+  "coverage_method": "full_source_chapter_read_first_pass",
+  "source_read_coverage": 1,
+  "source_lines_read": 115,
+  "source_chars_read": 2363,
+  "source_blocks": [
+    {
+      "start_line": 174435,
+      "end_line": 174549,
+      "status": "read_and_analyzed_first_pass"
+    }
+  ],
+  "evidence_refs": [
+    {
+      "start_line": 174435,
+      "end_line": 174549,
+      "abstract_evidence": "完整章节正文已读取；本卡依据章节全段的起始状态、行动选择、对抗反应与结束状态抽象。"
+    }
+  ],
+  "not_for_training": true
+}

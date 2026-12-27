@@ -1,0 +1,54 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_2224",
+  "chapter_no": 2224,
+  "chapter_key": "chapter_2224",
+  "title": "必须把事压住",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 174218,
+    "end_line": 174278
+  },
+  "version": "book06.semantic.v2.full_coverage",
+  "visibility": "author_visible",
+  "confidence": "pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "主角看出市长一直隐瞒事件，房地产利益是其必须保护的核心；事件规模迫使市长不得不让主角知情并寻求更大动作。",
+  "protagonist_goal": "判断房地产利益与公共责任冲突时是否接受压案逻辑",
+  "protagonist_choice": "保持沉默观察，不在没有调查依据时给市长提供背书",
+  "obstacle": "房地产利益链、信息封锁和突然扩大的舆论压力",
+  "causal_chain": [
+    "房地产利益链、信息封锁和突然扩大的舆论压力",
+    "保持沉默观察，不在没有调查依据时给市长提供背书",
+    "主角确认事件触及市长核心利益，行政系统的遮掩模式成为故事主冲突"
+  ],
+  "ending_change": "主角确认事件触及市长核心利益，行政系统的遮掩模式成为故事主冲突",
+  "cost_or_constraint": "本批已完整读取章节源文首轮；抽象卡不复制原文，仍待独立二审与人工复核。",
+  "next_pressure": "下一步将围绕是否成立调查组和责任归属展开",
+  "generalizable_rule_candidate": "识别隐瞒本身就是治理线索，但不要用推测替代证据",
+  "coverage_method": "full_source_chapter_read_first_pass",
+  "source_read_coverage": 1,
+  "source_lines_read": 61,
+  "source_chars_read": 2255,
+  "source_blocks": [
+    {
+      "start_line": 174218,
+      "end_line": 174278,
+      "status": "read_and_analyzed_first_pass"
+    }
+  ],
+  "evidence_refs": [
+    {
+      "start_line": 174218,
+      "end_line": 174278,
+      "abstract_evidence": "完整章节正文已读取；本卡依据章节全段的起始状态、行动选择、对抗反应与结束状态抽象。"
+    }
+  ],
+  "not_for_training": true
+}

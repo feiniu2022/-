@@ -1,0 +1,54 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_2226",
+  "chapter_no": 2226,
+  "chapter_key": "chapter_2226",
+  "title": "秦峰“走火入魔”",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 174356,
+    "end_line": 174434
+  },
+  "version": "book06.semantic.v2.full_coverage",
+  "visibility": "author_visible",
+  "confidence": "pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "主角观看事件影像后受到强烈冲击，意识到个体伤害背后存在长期被忽视的诉求；他没有立即发泄，而是把情绪转成对调查方向的判断。",
+  "protagonist_goal": "理解事件的民生根源并准备推动正式调查",
+  "protagonist_choice": "反复查看证据、暂停外部应酬，形成对公众处境的个人判断",
+  "obstacle": "公共悲剧的视觉冲击、官场封锁和主角的道德责任感",
+  "causal_chain": [
+    "公共悲剧的视觉冲击、官场封锁和主角的道德责任感",
+    "反复查看证据、暂停外部应酬，形成对公众处境的个人判断",
+    "主角从冷静的程序执行者转为愿意承担政治风险的调查推动者"
+  ],
+  "ending_change": "主角从冷静的程序执行者转为愿意承担政治风险的调查推动者",
+  "cost_or_constraint": "本批已完整读取章节源文首轮；抽象卡不复制原文，仍待独立二审与人工复核。",
+  "next_pressure": "他需要说服市委书记，让调查从市政府内部扩展到整个房地产利益链",
+  "generalizable_rule_candidate": "情绪触发可以成为行动动机，但必须转化为程序性选择",
+  "coverage_method": "full_source_chapter_read_first_pass",
+  "source_read_coverage": 1,
+  "source_lines_read": 79,
+  "source_chars_read": 2291,
+  "source_blocks": [
+    {
+      "start_line": 174356,
+      "end_line": 174434,
+      "status": "read_and_analyzed_first_pass"
+    }
+  ],
+  "evidence_refs": [
+    {
+      "start_line": 174356,
+      "end_line": 174434,
+      "abstract_evidence": "完整章节正文已读取；本卡依据章节全段的起始状态、行动选择、对抗反应与结束状态抽象。"
+    }
+  ],
+  "not_for_training": true
+}
