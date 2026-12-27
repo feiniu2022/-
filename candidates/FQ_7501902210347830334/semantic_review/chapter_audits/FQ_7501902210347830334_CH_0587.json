@@ -1,0 +1,37 @@
+{
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0587",
+  "physical_sequence": 587,
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "chapter_first_line": 53153,
+    "chapter_last_line": 53231,
+    "evidence_lines": [
+      53163,
+      53183,
+      53203,
+      53227
+    ]
+  },
+  "comparison": {
+    "candidate_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0587.json",
+    "candidate_commit": "09248c2d04ca62967d23967b92de1a0ca5a36271",
+    "baseline_status": "candidate_needs_model_review"
+  },
+  "observed": {
+    "perspective_or_decision_owner": "周永祥／田宏／史于飞／李修远",
+    "choice_and_obstacle": "周永祥公开带头签拆迁合同，田宏抢先签占地合同，史于飞立即动员已准备的少数姓氏村民。",
+    "consequence_or_change": "周、田和少数姓氏阵营的等待平衡被打破，多人起身签约，现场进入连锁反应。"
+  },
+  "interpretation": {
+    "certainty_boundary_or_cost": "个人带头签约不是所有族群统一态度，剩余住户仍可能拒绝。",
+    "possible_writing_rule": "把先行者在公开场合的竞逐写成群众行动的触发器。"
+  },
+  "verification_scope": "本批按完整章节范围定位来源证据；语义判断是有来源的初审，不是逐句独立二审。",
+  "review_status": "primary_source_evidence_audit",
+  "independent_review": "pending",
+  "training_eligible": false,
+  "human_approved": false
+}
