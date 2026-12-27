@@ -1,0 +1,94 @@
+{
+  "qa_type": "independent_qa",
+  "qa_version": "independent_qa_v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0273",
+  "chapter_no": 273,
+  "chapter_title": "第273章 心里有数",
+  "status": "needs_revision",
+  "training_eligible": false,
+  "original_card_untouched": true,
+  "source": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "line_range": [
+      24901,
+      24987
+    ],
+    "source_refs_boundary": {
+      "status": "verified",
+      "evidence": "章节首行=24901、末行=24987；与授权源main blob一致，范围未跨章。"
+    }
+  },
+  "compared_records": {
+    "candidate_card_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0273.json",
+    "candidate_card_baseline_commit": "47c1726fb04b50f578791e911a2cb190b0b411aa",
+    "primary_audit_path": "candidates/FQ_7501902210347830334/semantic_review/chapter_audits/FQ_7501902210347830334_CH_0273.json",
+    "primary_audit_status": "primary_source_evidence_audit",
+    "primary_audit_semantic_match": "supported_by_source_context"
+  },
+  "field_evidence": {
+    "perspective_or_decision_owner": {
+      "status": "supported",
+      "evidence": "田志远／李修远／云彦昌／田志军"
+    },
+    "protagonist_and_action": {
+      "status": "supported",
+      "evidence": "安抚姐姐说自己对节礼心里有数，同时整理煤林村新农示范村三部分规划并替云彦昌调整行程。"
+    },
+    "obstacle_or_resistance": {
+      "status": "supported",
+      "evidence": "节礼引起的家人担忧与新农项目的复杂治理压力并存；失势的田志远开始寻找项目利益入口。"
+    },
+    "action_reaction": {
+      "status": "supported",
+      "evidence": "家人暂时相信李修远；田志远说服田志军以本村名义承接工程并承诺分利，李修远推进调研安排。"
+    },
+    "gain_cost": {
+      "status": "supported",
+      "evidence": "项目被拆成生态修复、新农村和湿地农渔业三段并进入计划；代价是田家利益集团获得介入动机，李修远的工作曝光面扩大。"
+    },
+    "relationship_change": {
+      "status": "supported",
+      "evidence": "李修远与家人维持信任；田志远兄弟形成谋利同盟；云彦昌继续依赖李修远排程。"
+    },
+    "information_change": {
+      "status": "supported",
+      "evidence": "田志远的公司和清淤承包仍只是计划；项目规划与调研安排已明确，尚未落地。"
+    },
+    "ending_change": {
+      "status": "supported",
+      "evidence": "云彦昌决定把中心镇调研提前并扩大指导小组参与，田家反扑线已埋下。"
+    },
+    "next_pressure": {
+      "status": "supported",
+      "evidence": "调研、人事会议和项目公开表达将同时推进，田志远的利益诉求可能碰撞政策流程。"
+    },
+    "character_knowledge_scope": {
+      "status": "supported",
+      "evidence": "李修远知道项目规划和行程，不知田志远后续能否拿到工程；田志远只知道自己的谋划。"
+    },
+    "future_information_leakage": {
+      "status": "none_detected",
+      "evidence": "复核完整章节及相邻边界，未发现把未发生的后续结果写成本章事实。"
+    },
+    "reversal_or_out_of_order": {
+      "status": "none_detected",
+      "evidence": "章节首尾行与primary audit一致，未发现倒置、越章或跨章拼接。"
+    },
+    "source_refs_boundary": {
+      "status": "verified",
+      "evidence": "章节首行=24901、末行=24987；与授权源main blob一致，范围未跨章。"
+    }
+  },
+  "candidate_card_gaps": [
+    "首轮chapter_card主要由章名和通用模板占位，未准确记录本章主动选择/行动反应、具体阻力、收益与代价、关系和信息变化、章末状态、下一压力、角色知情边界。"
+  ],
+  "decision": {
+    "reason": "授权源行范围与primary audit一致，逐章读取正文支持事件方向；但原结构卡仍是章名驱动的泛化占位，未覆盖本次要求的完整字段，因此标记needs_revision，不修改原卡，不进入训练库。",
+    "source_conflict": false,
+    "failure": false
+  }
+}

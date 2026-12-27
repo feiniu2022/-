@@ -1,0 +1,94 @@
+{
+  "qa_type": "independent_qa",
+  "qa_version": "independent_qa_v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0277",
+  "chapter_no": 277,
+  "chapter_title": "第277章 值班",
+  "status": "needs_revision",
+  "training_eligible": false,
+  "original_card_untouched": true,
+  "source": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "line_range": [
+      25277,
+      25365
+    ],
+    "source_refs_boundary": {
+      "status": "verified",
+      "evidence": "章节首行=25277、末行=25365；与授权源main blob一致，范围未跨章。"
+    }
+  },
+  "compared_records": {
+    "candidate_card_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0277.json",
+    "candidate_card_baseline_commit": "47c1726fb04b50f578791e911a2cb190b0b411aa",
+    "primary_audit_path": "candidates/FQ_7501902210347830334/semantic_review/chapter_audits/FQ_7501902210347830334_CH_0277.json",
+    "primary_audit_status": "primary_source_evidence_audit",
+    "primary_audit_semantic_match": "supported_by_source_context"
+  },
+  "field_evidence": {
+    "perspective_or_decision_owner": {
+      "status": "supported",
+      "evidence": "李修远／林静雅／云彦昌／谷凡蕾"
+    },
+    "protagonist_and_action": {
+      "status": "supported",
+      "evidence": "叮嘱父母拒绝林静雅再来纠缠，继续在面馆帮忙后按排班到县政府办值班，并准备向谷凡蕾汇报。"
+    },
+    "obstacle_or_resistance": {
+      "status": "supported",
+      "evidence": "林静雅的威胁仍可能外溢，节假日值班又要求李修远遵守上下级礼节。"
+    },
+    "action_reaction": {
+      "status": "supported",
+      "evidence": "父母认可边界；李修远进入空置的政府办，看到谷凡蕾值班后准备主动汇报。"
+    },
+    "gain_cost": {
+      "status": "supported",
+      "evidence": "把私人纠缠隔离在家庭之外并完成值班交接；代价是旧情线留有举报风险且无情感和解。"
+    },
+    "relationship_change": {
+      "status": "supported",
+      "evidence": "父母更清楚儿子的组织处境；李修远与谷凡蕾形成值班工作接口。"
+    },
+    "information_change": {
+      "status": "supported",
+      "evidence": "李修远知道林静雅的举报威胁，但不知道是否会实施；谷凡蕾只知道值班安排。"
+    },
+    "ending_change": {
+      "status": "supported",
+      "evidence": "十月三日李修远到单位值班，下一步是向值班领导报到。"
+    },
+    "next_pressure": {
+      "status": "supported",
+      "evidence": "卫生局报告、值班汇总和同学万欣欣的来访会把值班变成社交场景。"
+    },
+    "character_knowledge_scope": {
+      "status": "supported",
+      "evidence": "未将林静雅后续行为写成既定结果；李修远只是按班表准备汇报。"
+    },
+    "future_information_leakage": {
+      "status": "none_detected",
+      "evidence": "复核完整章节及相邻边界，未发现把未发生的后续结果写成本章事实。"
+    },
+    "reversal_or_out_of_order": {
+      "status": "none_detected",
+      "evidence": "章节首尾行与primary audit一致，未发现倒置、越章或跨章拼接。"
+    },
+    "source_refs_boundary": {
+      "status": "verified",
+      "evidence": "章节首行=25277、末行=25365；与授权源main blob一致，范围未跨章。"
+    }
+  },
+  "candidate_card_gaps": [
+    "首轮chapter_card主要由章名和通用模板占位，未准确记录本章主动选择/行动反应、具体阻力、收益与代价、关系和信息变化、章末状态、下一压力、角色知情边界。"
+  ],
+  "decision": {
+    "reason": "授权源行范围与primary audit一致，逐章读取正文支持事件方向；但原结构卡仍是章名驱动的泛化占位，未覆盖本次要求的完整字段，因此标记needs_revision，不修改原卡，不进入训练库。",
+    "source_conflict": false,
+    "failure": false
+  }
+}

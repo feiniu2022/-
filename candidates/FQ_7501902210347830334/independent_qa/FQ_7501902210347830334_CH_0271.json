@@ -1,0 +1,94 @@
+{
+  "qa_type": "independent_qa",
+  "qa_version": "independent_qa_v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0271",
+  "chapter_no": 271,
+  "chapter_title": "第271章 一点福利",
+  "status": "needs_revision",
+  "training_eligible": false,
+  "original_card_untouched": true,
+  "source": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "line_range": [
+      24707,
+      24797
+    ],
+    "source_refs_boundary": {
+      "status": "verified",
+      "evidence": "章节首行=24707、末行=24797；与授权源main blob一致，范围未跨章。"
+    }
+  },
+  "compared_records": {
+    "candidate_card_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0271.json",
+    "candidate_card_baseline_commit": "47c1726fb04b50f578791e911a2cb190b0b411aa",
+    "primary_audit_path": "candidates/FQ_7501902210347830334/semantic_review/chapter_audits/FQ_7501902210347830334_CH_0271.json",
+    "primary_audit_status": "primary_source_evidence_audit",
+    "primary_audit_semantic_match": "supported_by_source_context"
+  },
+  "field_evidence": {
+    "perspective_or_decision_owner": {
+      "status": "supported",
+      "evidence": "李修远／家人／张志豪"
+    },
+    "protagonist_and_action": {
+      "status": "supported",
+      "evidence": "中秋回家时让家人把各单位送来的大量节礼按‘单位福利’收下，并淡化真实送礼链条。"
+    },
+    "obstacle_or_resistance": {
+      "status": "supported",
+      "evidence": "礼品数量和档次超出普通家庭预期，容易引发家人疑问并带来人情与廉政风险。"
+    },
+    "action_reaction": {
+      "status": "supported",
+      "evidence": "父母、姐姐和姐夫先吃惊，听到解释后接受；李修远继续保持真实来源不外露。"
+    },
+    "gain_cost": {
+      "status": "supported",
+      "evidence": "获得家庭物质与体面，也让家人直观看到其职位外溢；代价是隐瞒来源、承担节礼边界风险。"
+    },
+    "relationship_change": {
+      "status": "supported",
+      "evidence": "家人更依赖并敬重李修远，但对其权力网络只知‘单位福利’这一层。"
+    },
+    "information_change": {
+      "status": "supported",
+      "evidence": "李修远知道礼品来自给云彦昌送礼的各单位，家人只看到杂物间堆满烟酒礼品。"
+    },
+    "ending_change": {
+      "status": "supported",
+      "evidence": "节礼填满杂物间，家庭中秋团聚的场景被权力人情占据。"
+    },
+    "next_pressure": {
+      "status": "supported",
+      "evidence": "家人将继续接待同僚和下属来访，礼物与人情进一步进入私人空间。"
+    },
+    "character_knowledge_scope": {
+      "status": "supported",
+      "evidence": "李修远知道礼品真实来源；家人不知道多单位送礼背景；未把后续来访写成本章已发生。"
+    },
+    "future_information_leakage": {
+      "status": "none_detected",
+      "evidence": "复核完整章节及相邻边界，未发现把未发生的后续结果写成本章事实。"
+    },
+    "reversal_or_out_of_order": {
+      "status": "none_detected",
+      "evidence": "章节首尾行与primary audit一致，未发现倒置、越章或跨章拼接。"
+    },
+    "source_refs_boundary": {
+      "status": "verified",
+      "evidence": "章节首行=24707、末行=24797；与授权源main blob一致，范围未跨章。"
+    }
+  },
+  "candidate_card_gaps": [
+    "首轮chapter_card主要由章名和通用模板占位，未准确记录本章主动选择/行动反应、具体阻力、收益与代价、关系和信息变化、章末状态、下一压力、角色知情边界。"
+  ],
+  "decision": {
+    "reason": "授权源行范围与primary audit一致，逐章读取正文支持事件方向；但原结构卡仍是章名驱动的泛化占位，未覆盖本次要求的完整字段，因此标记needs_revision，不修改原卡，不进入训练库。",
+    "source_conflict": false,
+    "failure": false
+  }
+}

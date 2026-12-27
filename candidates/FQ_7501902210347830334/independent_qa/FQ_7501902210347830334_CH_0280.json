@@ -1,0 +1,94 @@
+{
+  "qa_type": "independent_qa",
+  "qa_version": "independent_qa_v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0280",
+  "chapter_no": 280,
+  "chapter_title": "第280章 思想开明",
+  "status": "needs_revision",
+  "training_eligible": false,
+  "original_card_untouched": true,
+  "source": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "line_range": [
+      25574,
+      25682
+    ],
+    "source_refs_boundary": {
+      "status": "verified",
+      "evidence": "章节首行=25574、末行=25682；与授权源main blob一致，范围未跨章。"
+    }
+  },
+  "compared_records": {
+    "candidate_card_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0280.json",
+    "candidate_card_baseline_commit": "47c1726fb04b50f578791e911a2cb190b0b411aa",
+    "primary_audit_path": "candidates/FQ_7501902210347830334/semantic_review/chapter_audits/FQ_7501902210347830334_CH_0280.json",
+    "primary_audit_status": "primary_source_evidence_audit",
+    "primary_audit_semantic_match": "supported_by_source_context"
+  },
+  "field_evidence": {
+    "perspective_or_decision_owner": {
+      "status": "supported",
+      "evidence": "李修远／云彦昌／万欣欣／邢伟涛"
+    },
+    "protagonist_and_action": {
+      "status": "supported",
+      "evidence": "陪云彦昌不打招呼走访值班单位并讨论新农项目，随后接受万欣欣驾车到龙湖镇农家乐，知道她想借邢伟涛处理手续。"
+    },
+    "obstacle_or_resistance": {
+      "status": "supported",
+      "evidence": "领导视察与私人饭局交叉，万欣欣亲属的农家乐手续问题可能把同学关系变成人情。"
+    },
+    "action_reaction": {
+      "status": "supported",
+      "evidence": "云彦昌进行实地检查；万欣欣坦白邀请邢伟涛的原因；同学们在农家乐集合。"
+    },
+    "gain_cost": {
+      "status": "supported",
+      "evidence": "获得领导陪同工作的信任和一次放松场景；代价是被卷入万欣欣亲属的办事请求与社交失礼。"
+    },
+    "relationship_change": {
+      "status": "supported",
+      "evidence": "李修远继续作为云彦昌的可靠秘书；万欣欣把他视为能稳住同学圈的核心人物。"
+    },
+    "information_change": {
+      "status": "supported",
+      "evidence": "李修远此时知道万欣欣的办事动机，但还不知道亲属会如何待客或手续能否办成。"
+    },
+    "ending_change": {
+      "status": "supported",
+      "evidence": "众人抵达湖边农家乐，万欣欣亲属明显只向邢伟涛献殷勤。"
+    },
+    "next_pressure": {
+      "status": "supported",
+      "evidence": "席间的区别对待和位置安排会检验李修远的场面处理。"
+    },
+    "character_knowledge_scope": {
+      "status": "supported",
+      "evidence": "饭局关系不等于手续批准；农家乐最终是否合规仍未知。"
+    },
+    "future_information_leakage": {
+      "status": "none_detected",
+      "evidence": "复核完整章节及相邻边界，未发现把未发生的后续结果写成本章事实。"
+    },
+    "reversal_or_out_of_order": {
+      "status": "none_detected",
+      "evidence": "章节首尾行与primary audit一致，未发现倒置、越章或跨章拼接。"
+    },
+    "source_refs_boundary": {
+      "status": "verified",
+      "evidence": "章节首行=25574、末行=25682；与授权源main blob一致，范围未跨章。"
+    }
+  },
+  "candidate_card_gaps": [
+    "首轮chapter_card主要由章名和通用模板占位，未准确记录本章主动选择/行动反应、具体阻力、收益与代价、关系和信息变化、章末状态、下一压力、角色知情边界。"
+  ],
+  "decision": {
+    "reason": "授权源行范围与primary audit一致，逐章读取正文支持事件方向；但原结构卡仍是章名驱动的泛化占位，未覆盖本次要求的完整字段，因此标记needs_revision，不修改原卡，不进入训练库。",
+    "source_conflict": false,
+    "failure": false
+  }
+}

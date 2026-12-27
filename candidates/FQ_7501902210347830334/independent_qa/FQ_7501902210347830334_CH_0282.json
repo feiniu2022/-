@@ -1,0 +1,94 @@
+{
+  "qa_type": "independent_qa",
+  "qa_version": "independent_qa_v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0282",
+  "chapter_no": 282,
+  "chapter_title": "第282章 饭钱",
+  "status": "needs_revision",
+  "training_eligible": false,
+  "original_card_untouched": true,
+  "source": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "line_range": [
+      25778,
+      25876
+    ],
+    "source_refs_boundary": {
+      "status": "verified",
+      "evidence": "章节首行=25778、末行=25876；与授权源main blob一致，范围未跨章。"
+    }
+  },
+  "compared_records": {
+    "candidate_card_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0282.json",
+    "candidate_card_baseline_commit": "47c1726fb04b50f578791e911a2cb190b0b411aa",
+    "primary_audit_path": "candidates/FQ_7501902210347830334/semantic_review/chapter_audits/FQ_7501902210347830334_CH_0282.json",
+    "primary_audit_status": "primary_source_evidence_audit",
+    "primary_audit_semantic_match": "supported_by_source_context"
+  },
+  "field_evidence": {
+    "perspective_or_decision_owner": {
+      "status": "supported",
+      "evidence": "李修远／邢伟涛／万欣欣／农家乐亲属"
+    },
+    "protagonist_and_action": {
+      "status": "supported",
+      "evidence": "拒绝喝酒并在饭后主动留下饭钱，其他同学跟随付费，邢伟涛也付钱表明不把饭局当交易。"
+    },
+    "obstacle_or_resistance": {
+      "status": "supported",
+      "evidence": "亲属试图通过区别招待换取邢伟涛帮忙，酒局和饭局人情边界模糊。"
+    },
+    "action_reaction": {
+      "status": "supported",
+      "evidence": "主桌客人也不喝酒；六人各留一百元，邢伟涛最后同样付钱，主人从高兴转为慌张。"
+    },
+    "gain_cost": {
+      "status": "supported",
+      "evidence": "把消费与审批人情分开，保护同学圈的职业边界；代价是万欣欣亲属失去借饭局施压的空间，万欣欣夹在中间。"
+    },
+    "relationship_change": {
+      "status": "supported",
+      "evidence": "李修远、邢伟涛和同学形成共同拒绝交易的默契；万欣欣与亲属关系紧张。"
+    },
+    "information_change": {
+      "status": "supported",
+      "evidence": "邢伟涛尚未答应帮忙；亲属只看到客人留下六百元，意识到自己可能得罪了关键人物。"
+    },
+    "ending_change": {
+      "status": "supported",
+      "evidence": "邢伟涛追上同学离开，万欣欣留下处理六百元饭钱和亲属反应。"
+    },
+    "next_pressure": {
+      "status": "supported",
+      "evidence": "万欣欣将质问亲属，雷阳也会借回程机会提出工商局饭局请求。"
+    },
+    "character_knowledge_scope": {
+      "status": "supported",
+      "evidence": "付钱不代表永远拒绝帮助；李修远尚未承诺任何审批或打招呼。"
+    },
+    "future_information_leakage": {
+      "status": "none_detected",
+      "evidence": "复核完整章节及相邻边界，未发现把未发生的后续结果写成本章事实。"
+    },
+    "reversal_or_out_of_order": {
+      "status": "none_detected",
+      "evidence": "章节首尾行与primary audit一致，未发现倒置、越章或跨章拼接。"
+    },
+    "source_refs_boundary": {
+      "status": "verified",
+      "evidence": "章节首行=25778、末行=25876；与授权源main blob一致，范围未跨章。"
+    }
+  },
+  "candidate_card_gaps": [
+    "首轮chapter_card主要由章名和通用模板占位，未准确记录本章主动选择/行动反应、具体阻力、收益与代价、关系和信息变化、章末状态、下一压力、角色知情边界。"
+  ],
+  "decision": {
+    "reason": "授权源行范围与primary audit一致，逐章读取正文支持事件方向；但原结构卡仍是章名驱动的泛化占位，未覆盖本次要求的完整字段，因此标记needs_revision，不修改原卡，不进入训练库。",
+    "source_conflict": false,
+    "failure": false
+  }
+}

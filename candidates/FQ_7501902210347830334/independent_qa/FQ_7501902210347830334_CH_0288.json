@@ -1,0 +1,94 @@
+{
+  "qa_type": "independent_qa",
+  "qa_version": "independent_qa_v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0288",
+  "chapter_no": 288,
+  "chapter_title": "第288章 坐大巴车去",
+  "status": "needs_revision",
+  "training_eligible": false,
+  "original_card_untouched": true,
+  "source": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "line_range": [
+      26320,
+      26428
+    ],
+    "source_refs_boundary": {
+      "status": "verified",
+      "evidence": "章节首行=26320、末行=26428；与授权源main blob一致，范围未跨章。"
+    }
+  },
+  "compared_records": {
+    "candidate_card_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0288.json",
+    "candidate_card_baseline_commit": "47c1726fb04b50f578791e911a2cb190b0b411aa",
+    "primary_audit_path": "candidates/FQ_7501902210347830334/semantic_review/chapter_audits/FQ_7501902210347830334_CH_0288.json",
+    "primary_audit_status": "primary_source_evidence_audit",
+    "primary_audit_semantic_match": "supported_by_source_context"
+  },
+  "field_evidence": {
+    "perspective_or_decision_owner": {
+      "status": "supported",
+      "evidence": "李修远／刘福生／王来庆"
+    },
+    "protagonist_and_action": {
+      "status": "supported",
+      "evidence": "面对刘福生公开质问，李修远坚持综合科、后勤科按规定办事，拿出王来庆加油和修车单据质疑报销异常，并要求其打车或坐大巴。"
+    },
+    "obstacle_or_resistance": {
+      "status": "supported",
+      "evidence": "副县长当面施压且市里会议有时限，任何手续延误都可能被反咬为不服务领导。"
+    },
+    "action_reaction": {
+      "status": "supported",
+      "evidence": "王来庆看到与自己笔迹相同的维修签字后慌张关门；刘福生意识到司机有问题，却仍用耽误会议追责威胁李修远。"
+    },
+    "gain_cost": {
+      "status": "supported",
+      "evidence": "公开暴露司机报销异常，夺回规则解释权并迫使刘福生面对具体单据；代价是把副县长逼入面子和调查风险，冲突继续升级。"
+    },
+    "relationship_change": {
+      "status": "supported",
+      "evidence": "李修远与刘福生的冲突从抽象级别变为材料对抗；王来庆失去保护伞的安全感。"
+    },
+    "information_change": {
+      "status": "supported",
+      "evidence": "李修远掌握加油、修车次数和疑似代签字据；刘福生知道司机问题但尚未决定是否放弃。"
+    },
+    "ending_change": {
+      "status": "supported",
+      "evidence": "刘福生仍质问如何去市里，李修远坚持打车或大巴，冲突尚未收束。"
+    },
+    "next_pressure": {
+      "status": "supported",
+      "evidence": "李修远将用张革调查材料和签字积压迫使刘福生让步。"
+    },
+    "character_knowledge_scope": {
+      "status": "supported",
+      "evidence": "单据显示异常但调查结论未定；大巴要求是李修远当下的谈判动作，不是已执行结果。"
+    },
+    "future_information_leakage": {
+      "status": "none_detected",
+      "evidence": "复核完整章节及相邻边界，未发现把未发生的后续结果写成本章事实。"
+    },
+    "reversal_or_out_of_order": {
+      "status": "none_detected",
+      "evidence": "章节首尾行与primary audit一致，未发现倒置、越章或跨章拼接。"
+    },
+    "source_refs_boundary": {
+      "status": "verified",
+      "evidence": "章节首行=26320、末行=26428；与授权源main blob一致，范围未跨章。"
+    }
+  },
+  "candidate_card_gaps": [
+    "首轮chapter_card主要由章名和通用模板占位，未准确记录本章主动选择/行动反应、具体阻力、收益与代价、关系和信息变化、章末状态、下一压力、角色知情边界。"
+  ],
+  "decision": {
+    "reason": "授权源行范围与primary audit一致，逐章读取正文支持事件方向；但原结构卡仍是章名驱动的泛化占位，未覆盖本次要求的完整字段，因此标记needs_revision，不修改原卡，不进入训练库。",
+    "source_conflict": false,
+    "failure": false
+  }
+}

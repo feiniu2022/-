@@ -1,0 +1,94 @@
+{
+  "qa_type": "independent_qa",
+  "qa_version": "independent_qa_v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0276",
+  "chapter_no": 276,
+  "chapter_title": "第276章 有点进步",
+  "status": "needs_revision",
+  "training_eligible": false,
+  "original_card_untouched": true,
+  "source": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "line_range": [
+      25162,
+      25276
+    ],
+    "source_refs_boundary": {
+      "status": "verified",
+      "evidence": "章节首行=25162、末行=25276；与授权源main blob一致，范围未跨章。"
+    }
+  },
+  "compared_records": {
+    "candidate_card_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0276.json",
+    "candidate_card_baseline_commit": "47c1726fb04b50f578791e911a2cb190b0b411aa",
+    "primary_audit_path": "candidates/FQ_7501902210347830334/semantic_review/chapter_audits/FQ_7501902210347830334_CH_0276.json",
+    "primary_audit_status": "primary_source_evidence_audit",
+    "primary_audit_semantic_match": "supported_by_source_context"
+  },
+  "field_evidence": {
+    "perspective_or_decision_owner": {
+      "status": "supported",
+      "evidence": "李修远／林静雅／张秋荷／云彦昌"
+    },
+    "protagonist_and_action": {
+      "status": "supported",
+      "evidence": "国庆期间查看股票收益、拒绝林静雅求复合与举报威胁，明确要求她不要再打扰家人。"
+    },
+    "obstacle_or_resistance": {
+      "status": "supported",
+      "evidence": "旧情与现实利益纠缠，林静雅试图用举报和哭诉迫使李修远松口。"
+    },
+    "action_reaction": {
+      "status": "supported",
+      "evidence": "李修远拒绝并反用举报渠道回击；林静雅转而联系朱建辉；父母接受儿子的边界。"
+    },
+    "gain_cost": {
+      "status": "supported",
+      "evidence": "切断旧情纠缠并保护家庭，股票账面收益提供未来安全感；代价是林静雅可能继续制造举报或舆情压力。"
+    },
+    "relationship_change": {
+      "status": "supported",
+      "evidence": "李修远与林静雅从旧恋人变为对立双方；李修远向父母公开自己与吴依依关系受领导位置约束。"
+    },
+    "information_change": {
+      "status": "supported",
+      "evidence": "李修远只知道股票当前账面上涨和林静雅的求助，不知道未来股价或举报结果。"
+    },
+    "ending_change": {
+      "status": "supported",
+      "evidence": "林静雅离开面馆并转向朱建辉，李修远决定加强与工商局其他副局长的关系。"
+    },
+    "next_pressure": {
+      "status": "supported",
+      "evidence": "国庆值班和工商局人事布局继续推进，私人旧情的后果尚未结清。"
+    },
+    "character_knowledge_scope": {
+      "status": "supported",
+      "evidence": "账面收益不是未来确定财富；举报是否发生未定；林静雅只知道李修远拒绝她。"
+    },
+    "future_information_leakage": {
+      "status": "none_detected",
+      "evidence": "复核完整章节及相邻边界，未发现把未发生的后续结果写成本章事实。"
+    },
+    "reversal_or_out_of_order": {
+      "status": "none_detected",
+      "evidence": "章节首尾行与primary audit一致，未发现倒置、越章或跨章拼接。"
+    },
+    "source_refs_boundary": {
+      "status": "verified",
+      "evidence": "章节首行=25162、末行=25276；与授权源main blob一致，范围未跨章。"
+    }
+  },
+  "candidate_card_gaps": [
+    "首轮chapter_card主要由章名和通用模板占位，未准确记录本章主动选择/行动反应、具体阻力、收益与代价、关系和信息变化、章末状态、下一压力、角色知情边界。"
+  ],
+  "decision": {
+    "reason": "授权源行范围与primary audit一致，逐章读取正文支持事件方向；但原结构卡仍是章名驱动的泛化占位，未覆盖本次要求的完整字段，因此标记needs_revision，不修改原卡，不进入训练库。",
+    "source_conflict": false,
+    "failure": false
+  }
+}

@@ -1,0 +1,94 @@
+{
+  "qa_type": "independent_qa",
+  "qa_version": "independent_qa_v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0290",
+  "chapter_no": 290,
+  "chapter_title": "第290章 输的体面点",
+  "status": "needs_revision",
+  "training_eligible": false,
+  "original_card_untouched": true,
+  "source": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "line_range": [
+      26540,
+      26630
+    ],
+    "source_refs_boundary": {
+      "status": "verified",
+      "evidence": "章节首行=26540、末行=26630；与授权源main blob一致，范围未跨章。"
+    }
+  },
+  "compared_records": {
+    "candidate_card_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0290.json",
+    "candidate_card_baseline_commit": "47c1726fb04b50f578791e911a2cb190b0b411aa",
+    "primary_audit_path": "candidates/FQ_7501902210347830334/semantic_review/chapter_audits/FQ_7501902210347830334_CH_0290.json",
+    "primary_audit_status": "primary_source_evidence_audit",
+    "primary_audit_semantic_match": "supported_by_source_context"
+  },
+  "field_evidence": {
+    "perspective_or_decision_owner": {
+      "status": "supported",
+      "evidence": "刘福生／李修远／云彦昌／谷凡蕾／政府办同僚"
+    },
+    "protagonist_and_action": {
+      "status": "supported",
+      "evidence": "不因旁观者期待而退让，向刘福生说明自己可承受调动或重考代价，迫使即将退休的副县长考虑‘输得体面’。"
+    },
+    "obstacle_or_resistance": {
+      "status": "supported",
+      "evidence": "级别差距、走廊围观、潜在不尊重领导名声和云彦昌是否出面，都使李修远承压。"
+    },
+    "action_reaction": {
+      "status": "supported",
+      "evidence": "云彦昌知情但暂不插手；谷凡蕾观察并提醒年轻人沉淀；刘福生从怒骂转为权衡如何保住面子。"
+    },
+    "gain_cost": {
+      "status": "supported",
+      "evidence": "李修远的底气被证明来自承担代价而非无敌，阶段性压住刘福生；代价是与副县长结怨、上升势头可能受审视。"
+    },
+    "relationship_change": {
+      "status": "supported",
+      "evidence": "李修远在同僚眼中从受压新人变为能独立扛事者；刘福生被迫把冲突转成体面退场谈判。"
+    },
+    "information_change": {
+      "status": "supported",
+      "evidence": "旁观者知道冲突但不知道张革材料全部内容；云彦昌知道李修远有办法但尚未公开背书。"
+    },
+    "ending_change": {
+      "status": "supported",
+      "evidence": "刘福生仍在办公室与李修远谈条件，走廊众人等待最终收场，章节停在未决压力上。"
+    },
+    "next_pressure": {
+      "status": "supported",
+      "evidence": "后续将处理冲突余波、政府办会议和刘福生的面子/退休风险，不能提前写成彻底和解。"
+    },
+    "character_knowledge_scope": {
+      "status": "supported",
+      "evidence": "本章没有给出最终胜负；刘福生只是开始权衡，云彦昌和谷凡蕾并非已裁判。"
+    },
+    "future_information_leakage": {
+      "status": "none_detected",
+      "evidence": "复核完整章节及相邻边界，未发现把未发生的后续结果写成本章事实。"
+    },
+    "reversal_or_out_of_order": {
+      "status": "none_detected",
+      "evidence": "章节首尾行与primary audit一致，未发现倒置、越章或跨章拼接。"
+    },
+    "source_refs_boundary": {
+      "status": "verified",
+      "evidence": "章节首行=26540、末行=26630；与授权源main blob一致，范围未跨章。"
+    }
+  },
+  "candidate_card_gaps": [
+    "首轮chapter_card主要由章名和通用模板占位，未准确记录本章主动选择/行动反应、具体阻力、收益与代价、关系和信息变化、章末状态、下一压力、角色知情边界。"
+  ],
+  "decision": {
+    "reason": "授权源行范围与primary audit一致，逐章读取正文支持事件方向；但原结构卡仍是章名驱动的泛化占位，未覆盖本次要求的完整字段，因此标记needs_revision，不修改原卡，不进入训练库。",
+    "source_conflict": false,
+    "failure": false
+  }
+}

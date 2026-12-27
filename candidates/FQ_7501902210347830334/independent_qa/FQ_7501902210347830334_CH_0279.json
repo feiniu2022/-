@@ -1,0 +1,94 @@
+{
+  "qa_type": "independent_qa",
+  "qa_version": "independent_qa_v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0279",
+  "chapter_no": 279,
+  "chapter_title": "第279章 不敢松懈",
+  "status": "needs_revision",
+  "training_eligible": false,
+  "original_card_untouched": true,
+  "source": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "line_range": [
+      25471,
+      25573
+    ],
+    "source_refs_boundary": {
+      "status": "verified",
+      "evidence": "章节首行=25471、末行=25573；与授权源main blob一致，范围未跨章。"
+    }
+  },
+  "compared_records": {
+    "candidate_card_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0279.json",
+    "candidate_card_baseline_commit": "47c1726fb04b50f578791e911a2cb190b0b411aa",
+    "primary_audit_path": "candidates/FQ_7501902210347830334/semantic_review/chapter_audits/FQ_7501902210347830334_CH_0279.json",
+    "primary_audit_status": "primary_source_evidence_audit",
+    "primary_audit_semantic_match": "supported_by_source_context"
+  },
+  "field_evidence": {
+    "perspective_or_decision_owner": {
+      "status": "supported",
+      "evidence": "李修远／吴依依／万欣欣／云彦昌"
+    },
+    "protagonist_and_action": {
+      "status": "supported",
+      "evidence": "向吴依依解释万欣欣只是培训班同学，答应让她介绍对象，并在国庆跑步时向云彦昌表明自己不敢松懈。"
+    },
+    "obstacle_or_resistance": {
+      "status": "supported",
+      "evidence": "吴依依的醋意与两人政治身份限制关系发展，李修远还要维持节假日工作纪律。"
+    },
+    "action_reaction": {
+      "status": "supported",
+      "evidence": "吴依依表面放松却意兴阑珊；李修远继续值班并得到云彦昌对自律的欣赏。"
+    },
+    "gain_cost": {
+      "status": "supported",
+      "evidence": "确认吴依依仍在意自己、巩固勤勉形象；代价是主动把恋爱可能推远，情绪关系更暧昧。"
+    },
+    "relationship_change": {
+      "status": "supported",
+      "evidence": "李修远与吴依依从旧日亲近转为有利益边界的同事；云彦昌对其可靠度提升。"
+    },
+    "information_change": {
+      "status": "supported",
+      "evidence": "李修远知道邀约已被吴依依看见，不能确定她真实情绪；云彦昌只看到其坚持跑步。"
+    },
+    "ending_change": {
+      "status": "supported",
+      "evidence": "十月四日李修远与云彦昌会合，值班关系进入领导陪同模式。"
+    },
+    "next_pressure": {
+      "status": "supported",
+      "evidence": "两人将走访单位并讨论煤林村项目，晚上万欣欣还会来确认活动。"
+    },
+    "character_knowledge_scope": {
+      "status": "supported",
+      "evidence": "不把吴依依情绪写成确定恋情；不把‘不敢松懈’推成未来升迁保证。"
+    },
+    "future_information_leakage": {
+      "status": "none_detected",
+      "evidence": "复核完整章节及相邻边界，未发现把未发生的后续结果写成本章事实。"
+    },
+    "reversal_or_out_of_order": {
+      "status": "none_detected",
+      "evidence": "章节首尾行与primary audit一致，未发现倒置、越章或跨章拼接。"
+    },
+    "source_refs_boundary": {
+      "status": "verified",
+      "evidence": "章节首行=25471、末行=25573；与授权源main blob一致，范围未跨章。"
+    }
+  },
+  "candidate_card_gaps": [
+    "首轮chapter_card主要由章名和通用模板占位，未准确记录本章主动选择/行动反应、具体阻力、收益与代价、关系和信息变化、章末状态、下一压力、角色知情边界。"
+  ],
+  "decision": {
+    "reason": "授权源行范围与primary audit一致，逐章读取正文支持事件方向；但原结构卡仍是章名驱动的泛化占位，未覆盖本次要求的完整字段，因此标记needs_revision，不修改原卡，不进入训练库。",
+    "source_conflict": false,
+    "failure": false
+  }
+}

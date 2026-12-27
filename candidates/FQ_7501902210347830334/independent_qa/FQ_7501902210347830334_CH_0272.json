@@ -1,0 +1,94 @@
+{
+  "qa_type": "independent_qa",
+  "qa_version": "independent_qa_v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0272",
+  "chapter_no": 272,
+  "chapter_title": "第272章 各有千秋",
+  "status": "needs_revision",
+  "training_eligible": false,
+  "original_card_untouched": true,
+  "source": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "line_range": [
+      24798,
+      24900
+    ],
+    "source_refs_boundary": {
+      "status": "verified",
+      "evidence": "章节首行=24798、末行=24900；与授权源main blob一致，范围未跨章。"
+    }
+  },
+  "compared_records": {
+    "candidate_card_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0272.json",
+    "candidate_card_baseline_commit": "47c1726fb04b50f578791e911a2cb190b0b411aa",
+    "primary_audit_path": "candidates/FQ_7501902210347830334/semantic_review/chapter_audits/FQ_7501902210347830334_CH_0272.json",
+    "primary_audit_status": "primary_source_evidence_audit",
+    "primary_audit_semantic_match": "supported_by_source_context"
+  },
+  "field_evidence": {
+    "perspective_or_decision_owner": {
+      "status": "supported",
+      "evidence": "李修远／李博阳／黄伟／杨少妇／家人"
+    },
+    "protagonist_and_action": {
+      "status": "supported",
+      "evidence": "接待李博阳夫妇、黄伟和杨少妇到家拜访，客套拒收后让礼物留下，并观察三名下属各自表达忠诚的方式。"
+    },
+    "obstacle_or_resistance": {
+      "status": "supported",
+      "evidence": "节日礼节、家人对权力关系的观察和礼物接受边界同时存在。"
+    },
+    "action_reaction": {
+      "status": "supported",
+      "evidence": "李博阳带妻子郑重拜访，黄伟准备红包，杨少妇主动下厨房；李家从拘谨转为接纳。"
+    },
+    "gain_cost": {
+      "status": "supported",
+      "evidence": "关系网络从办公室延伸到家中，李修远辨别下属风格；代价是接受礼物带来的隐性人情和声誉风险。"
+    },
+    "relationship_change": {
+      "status": "supported",
+      "evidence": "李修远与三名下属的关系被家人看见，杨少妇表现出更积极的亲近姿态。"
+    },
+    "information_change": {
+      "status": "supported",
+      "evidence": "家人知道这些来访者是李修远的同事和下属；李修远把三人的拜访方式读成不同的投靠信号。"
+    },
+    "ending_change": {
+      "status": "supported",
+      "evidence": "多名下属来家拜访并留下礼物，李修远得出‘各有千秋’的判断。"
+    },
+    "next_pressure": {
+      "status": "supported",
+      "evidence": "姐姐会提醒节礼是否像贪官行为；另一条利益反扑线将在家庭团聚段落后出现。"
+    },
+    "character_knowledge_scope": {
+      "status": "supported",
+      "evidence": "李修远只推断下属态度，不能把拜访等同绝对忠诚；家人未掌握全部组织关系。"
+    },
+    "future_information_leakage": {
+      "status": "none_detected",
+      "evidence": "复核完整章节及相邻边界，未发现把未发生的后续结果写成本章事实。"
+    },
+    "reversal_or_out_of_order": {
+      "status": "none_detected",
+      "evidence": "章节首尾行与primary audit一致，未发现倒置、越章或跨章拼接。"
+    },
+    "source_refs_boundary": {
+      "status": "verified",
+      "evidence": "章节首行=24798、末行=24900；与授权源main blob一致，范围未跨章。"
+    }
+  },
+  "candidate_card_gaps": [
+    "首轮chapter_card主要由章名和通用模板占位，未准确记录本章主动选择/行动反应、具体阻力、收益与代价、关系和信息变化、章末状态、下一压力、角色知情边界。"
+  ],
+  "decision": {
+    "reason": "授权源行范围与primary audit一致，逐章读取正文支持事件方向；但原结构卡仍是章名驱动的泛化占位，未覆盖本次要求的完整字段，因此标记needs_revision，不修改原卡，不进入训练库。",
+    "source_conflict": false,
+    "failure": false
+  }
+}

@@ -1,0 +1,297 @@
+{
+  "qa_type": "independent_qa_summary",
+  "qa_version": "independent_qa_v1",
+  "book_id": "FQ_7501902210347830334",
+  "range": {
+    "chapter_start": 271,
+    "chapter_end": 290,
+    "count": 20
+  },
+  "candidate_card_baseline_commit": "47c1726fb04b50f578791e911a2cb190b0b411aa",
+  "source": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a"
+  },
+  "primary_audit": {
+    "status": "verified_present",
+    "path_pattern": "candidates/FQ_7501902210347830334/semantic_review/chapter_audits/FQ_7501902210347830334_CH_####.json",
+    "candidate_audit_commit": "5c2e8073dbf42bb61f28fa1ebdca0e9c601043d6"
+  },
+  "counts": {
+    "verified": 0,
+    "needs_revision": 20,
+    "source_conflict": 0,
+    "failed": 0,
+    "training_eligible": 0,
+    "original_cards_modified": 0
+  },
+  "decisions": [
+    "20章逐章读取授权源main完整正文并对照首轮chapter_cards与primary audits；CH271–290边界全部闭合，与授权blob一致，未发现越章、倒置或未来信息泄漏。",
+    "首轮20张chapter_card均为章名驱动的通用占位，未承载主动选择、行动反应、阻力、收益/代价、关系/信息变化、章末变化、下一压力和知情范围；全部标记needs_revision。",
+    "本批仅新增独立QA，不改原卡、不进入训练库；后续应按本批field_evidence回填结构卡并再审。"
+  ],
+  "chapters": [
+    {
+      "chapter_no": 271,
+      "chapter_id": "FQ_7501902210347830334_CH_0271",
+      "chapter_title": "第271章 一点福利",
+      "status": "needs_revision",
+      "source_line_range": [
+        24707,
+        24797
+      ],
+      "source_conflict": false,
+      "future_information_leakage": "none_detected",
+      "reversal_or_out_of_order": "none_detected"
+    },
+    {
+      "chapter_no": 272,
+      "chapter_id": "FQ_7501902210347830334_CH_0272",
+      "chapter_title": "第272章 各有千秋",
+      "status": "needs_revision",
+      "source_line_range": [
+        24798,
+        24900
+      ],
+      "source_conflict": false,
+      "future_information_leakage": "none_detected",
+      "reversal_or_out_of_order": "none_detected"
+    },
+    {
+      "chapter_no": 273,
+      "chapter_id": "FQ_7501902210347830334_CH_0273",
+      "chapter_title": "第273章 心里有数",
+      "status": "needs_revision",
+      "source_line_range": [
+        24901,
+        24987
+      ],
+      "source_conflict": false,
+      "future_information_leakage": "none_detected",
+      "reversal_or_out_of_order": "none_detected"
+    },
+    {
+      "chapter_no": 274,
+      "chapter_id": "FQ_7501902210347830334_CH_0274",
+      "chapter_title": "第274章 人情",
+      "status": "needs_revision",
+      "source_line_range": [
+        24988,
+        25072
+      ],
+      "source_conflict": false,
+      "future_information_leakage": "none_detected",
+      "reversal_or_out_of_order": "none_detected"
+    },
+    {
+      "chapter_no": 275,
+      "chapter_id": "FQ_7501902210347830334_CH_0275",
+      "chapter_title": "第275章 后生可畏",
+      "status": "needs_revision",
+      "source_line_range": [
+        25073,
+        25161
+      ],
+      "source_conflict": false,
+      "future_information_leakage": "none_detected",
+      "reversal_or_out_of_order": "none_detected"
+    },
+    {
+      "chapter_no": 276,
+      "chapter_id": "FQ_7501902210347830334_CH_0276",
+      "chapter_title": "第276章 有点进步",
+      "status": "needs_revision",
+      "source_line_range": [
+        25162,
+        25276
+      ],
+      "source_conflict": false,
+      "future_information_leakage": "none_detected",
+      "reversal_or_out_of_order": "none_detected"
+    },
+    {
+      "chapter_no": 277,
+      "chapter_id": "FQ_7501902210347830334_CH_0277",
+      "chapter_title": "第277章 值班",
+      "status": "needs_revision",
+      "source_line_range": [
+        25277,
+        25365
+      ],
+      "source_conflict": false,
+      "future_information_leakage": "none_detected",
+      "reversal_or_out_of_order": "none_detected"
+    },
+    {
+      "chapter_no": 278,
+      "chapter_id": "FQ_7501902210347830334_CH_0278",
+      "chapter_title": "第278章 邀请",
+      "status": "needs_revision",
+      "source_line_range": [
+        25366,
+        25470
+      ],
+      "source_conflict": false,
+      "future_information_leakage": "none_detected",
+      "reversal_or_out_of_order": "none_detected"
+    },
+    {
+      "chapter_no": 279,
+      "chapter_id": "FQ_7501902210347830334_CH_0279",
+      "chapter_title": "第279章 不敢松懈",
+      "status": "needs_revision",
+      "source_line_range": [
+        25471,
+        25573
+      ],
+      "source_conflict": false,
+      "future_information_leakage": "none_detected",
+      "reversal_or_out_of_order": "none_detected"
+    },
+    {
+      "chapter_no": 280,
+      "chapter_id": "FQ_7501902210347830334_CH_0280",
+      "chapter_title": "第280章 思想开明",
+      "status": "needs_revision",
+      "source_line_range": [
+        25574,
+        25682
+      ],
+      "source_conflict": false,
+      "future_information_leakage": "none_detected",
+      "reversal_or_out_of_order": "none_detected"
+    },
+    {
+      "chapter_no": 281,
+      "chapter_id": "FQ_7501902210347830334_CH_0281",
+      "chapter_title": "第281章 画蛇添足",
+      "status": "needs_revision",
+      "source_line_range": [
+        25683,
+        25777
+      ],
+      "source_conflict": false,
+      "future_information_leakage": "none_detected",
+      "reversal_or_out_of_order": "none_detected"
+    },
+    {
+      "chapter_no": 282,
+      "chapter_id": "FQ_7501902210347830334_CH_0282",
+      "chapter_title": "第282章 饭钱",
+      "status": "needs_revision",
+      "source_line_range": [
+        25778,
+        25876
+      ],
+      "source_conflict": false,
+      "future_information_leakage": "none_detected",
+      "reversal_or_out_of_order": "none_detected"
+    },
+    {
+      "chapter_no": 283,
+      "chapter_id": "FQ_7501902210347830334_CH_0283",
+      "chapter_title": "第283章 给就要吗？",
+      "status": "needs_revision",
+      "source_line_range": [
+        25877,
+        25961
+      ],
+      "source_conflict": false,
+      "future_information_leakage": "none_detected",
+      "reversal_or_out_of_order": "none_detected"
+    },
+    {
+      "chapter_no": 284,
+      "chapter_id": "FQ_7501902210347830334_CH_0284",
+      "chapter_title": "第284章 谁都可以，就朱威不行",
+      "status": "needs_revision",
+      "source_line_range": [
+        25962,
+        26052
+      ],
+      "source_conflict": false,
+      "future_information_leakage": "none_detected",
+      "reversal_or_out_of_order": "none_detected"
+    },
+    {
+      "chapter_no": 285,
+      "chapter_id": "FQ_7501902210347830334_CH_0285",
+      "chapter_title": "第285章 不上台面的手段",
+      "status": "needs_revision",
+      "source_line_range": [
+        26053,
+        26145
+      ],
+      "source_conflict": false,
+      "future_information_leakage": "none_detected",
+      "reversal_or_out_of_order": "none_detected"
+    },
+    {
+      "chapter_no": 286,
+      "chapter_id": "FQ_7501902210347830334_CH_0286",
+      "chapter_title": "第286章 规定",
+      "status": "needs_revision",
+      "source_line_range": [
+        26146,
+        26228
+      ],
+      "source_conflict": false,
+      "future_information_leakage": "none_detected",
+      "reversal_or_out_of_order": "none_detected"
+    },
+    {
+      "chapter_no": 287,
+      "chapter_id": "FQ_7501902210347830334_CH_0287",
+      "chapter_title": "第287章 太过分了",
+      "status": "needs_revision",
+      "source_line_range": [
+        26229,
+        26319
+      ],
+      "source_conflict": false,
+      "future_information_leakage": "none_detected",
+      "reversal_or_out_of_order": "none_detected"
+    },
+    {
+      "chapter_no": 288,
+      "chapter_id": "FQ_7501902210347830334_CH_0288",
+      "chapter_title": "第288章 坐大巴车去",
+      "status": "needs_revision",
+      "source_line_range": [
+        26320,
+        26428
+      ],
+      "source_conflict": false,
+      "future_information_leakage": "none_detected",
+      "reversal_or_out_of_order": "none_detected"
+    },
+    {
+      "chapter_no": 289,
+      "chapter_id": "FQ_7501902210347830334_CH_0289",
+      "chapter_title": "第289章 忠告",
+      "status": "needs_revision",
+      "source_line_range": [
+        26429,
+        26539
+      ],
+      "source_conflict": false,
+      "future_information_leakage": "none_detected",
+      "reversal_or_out_of_order": "none_detected"
+    },
+    {
+      "chapter_no": 290,
+      "chapter_id": "FQ_7501902210347830334_CH_0290",
+      "chapter_title": "第290章 输的体面点",
+      "status": "needs_revision",
+      "source_line_range": [
+        26540,
+        26630
+      ],
+      "source_conflict": false,
+      "future_information_leakage": "none_detected",
+      "reversal_or_out_of_order": "none_detected"
+    }
+  ]
+}

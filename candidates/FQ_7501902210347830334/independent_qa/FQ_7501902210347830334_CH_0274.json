@@ -1,0 +1,94 @@
+{
+  "qa_type": "independent_qa",
+  "qa_version": "independent_qa_v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0274",
+  "chapter_no": 274,
+  "chapter_title": "第274章 人情",
+  "status": "needs_revision",
+  "training_eligible": false,
+  "original_card_untouched": true,
+  "source": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "line_range": [
+      24988,
+      25072
+    ],
+    "source_refs_boundary": {
+      "status": "verified",
+      "evidence": "章节首行=24988、末行=25072；与授权源main blob一致，范围未跨章。"
+    }
+  },
+  "compared_records": {
+    "candidate_card_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0274.json",
+    "candidate_card_baseline_commit": "47c1726fb04b50f578791e911a2cb190b0b411aa",
+    "primary_audit_path": "candidates/FQ_7501902210347830334/semantic_review/chapter_audits/FQ_7501902210347830334_CH_0274.json",
+    "primary_audit_status": "primary_source_evidence_audit",
+    "primary_audit_semantic_match": "supported_by_source_context"
+  },
+  "field_evidence": {
+    "perspective_or_decision_owner": {
+      "status": "supported",
+      "evidence": "李修远／云彦昌／邵志行／杨敏敏／刘福生"
+    },
+    "protagonist_and_action": {
+      "status": "supported",
+      "evidence": "把调研改期和五人小组会的信号透露给邵志行，安排煤林村调研与媒体报道，并替杨敏敏挡下刘福生带她下乡的安排。"
+    },
+    "obstacle_or_resistance": {
+      "status": "supported",
+      "evidence": "县内人事空缺、财政局长竞争和刘福生持续的签字刁难，要求李修远同时经营人事与项目。"
+    },
+    "action_reaction": {
+      "status": "supported",
+      "evidence": "邵志行听懂暗示并示好；云彦昌公开项目目标；杨敏敏因李修远的指示获得拒绝刘福生的底气。"
+    },
+    "gain_cost": {
+      "status": "supported",
+      "evidence": "邵志行进入局长候选互动，煤林村项目获得公开政策叙事；代价是对刘福生的边界干预更明显，人情债和冲突升高。"
+    },
+    "relationship_change": {
+      "status": "supported",
+      "evidence": "李修远与邵志行建立暗示型互惠；杨敏敏更依赖李修远；刘福生与李修远的暗斗继续。"
+    },
+    "information_change": {
+      "status": "supported",
+      "evidence": "五人小组会和财政局长位置的重要性被邵志行捕捉；项目调研尚非最终政策成果。"
+    },
+    "ending_change": {
+      "status": "supported",
+      "evidence": "张革调查进入最后谈话，李修远手里即将出现可牵制刘福生的材料。"
+    },
+    "next_pressure": {
+      "status": "supported",
+      "evidence": "张革口供、刘福生签字阻挠和新农项目的制度化推进会汇合。"
+    },
+    "character_knowledge_scope": {
+      "status": "supported",
+      "evidence": "李修远可判断邵志行听懂暗示，但不能提前断言其转正；刘福生只知道自己受阻。"
+    },
+    "future_information_leakage": {
+      "status": "none_detected",
+      "evidence": "复核完整章节及相邻边界，未发现把未发生的后续结果写成本章事实。"
+    },
+    "reversal_or_out_of_order": {
+      "status": "none_detected",
+      "evidence": "章节首尾行与primary audit一致，未发现倒置、越章或跨章拼接。"
+    },
+    "source_refs_boundary": {
+      "status": "verified",
+      "evidence": "章节首行=24988、末行=25072；与授权源main blob一致，范围未跨章。"
+    }
+  },
+  "candidate_card_gaps": [
+    "首轮chapter_card主要由章名和通用模板占位，未准确记录本章主动选择/行动反应、具体阻力、收益与代价、关系和信息变化、章末状态、下一压力、角色知情边界。"
+  ],
+  "decision": {
+    "reason": "授权源行范围与primary audit一致，逐章读取正文支持事件方向；但原结构卡仍是章名驱动的泛化占位，未覆盖本次要求的完整字段，因此标记needs_revision，不修改原卡，不进入训练库。",
+    "source_conflict": false,
+    "failure": false
+  }
+}
