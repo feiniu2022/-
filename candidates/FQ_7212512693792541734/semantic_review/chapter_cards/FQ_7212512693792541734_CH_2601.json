@@ -1,0 +1,54 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_2601",
+  "chapter_no": 2601,
+  "title": "来得太快",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 208023,
+    "end_line": 208117
+  },
+  "version": "book06.semantic.v2.full_coverage",
+  "visibility": "author_visible",
+  "confidence": "pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "调查升级并迅速转入正式留置，秦峰被置于隔离审查的程序性困境。",
+  "protagonist_goal": "确认配合流程、保持平静并主动跟随调查，而不是在突然升级中反抗。",
+  "protagonist_choice": "调查组抵达沙洲后集中约谈相关人员，省纪委很快将临时询问改为留置审查。",
+  "obstacle": "省级纪律调查与地方舆论/刑事指控联动形成的程序性压力。",
+  "opposing_force": [
+    "调查组进驻并约谈关键关联人",
+    "地方气氛转为高压",
+    "秦峰被告知采取留置措施",
+    "他被转移至隐蔽审查地点并进入审讯程序"
+  ],
+  "causal_chain": "秦峰从临时询问对象变为正式隔离审查对象，自由和通信被切断。",
+  "ending_change": "失去行动与通信自由，且无法直接掌握外部调查进展。",
+  "cost_or_constraint": "后续审讯将围绕调查组形成的证据与口供展开。",
+  "next_pressure": "将外部危机通过程序状态升级具体化，可以把章末压力从舆论转成不可回避的审查行动。",
+  "coverage_method": "full_source_chapter_read_first_pass",
+  "source_read_coverage": 1,
+  "source_lines_read": 95,
+  "source_chars_read": 2266,
+  "source_blocks": [
+    {
+      "start_line": 208023,
+      "end_line": 208117,
+      "status": "read_and_analyzed_first_pass"
+    }
+  ],
+  "evidence_refs": [
+    {
+      "start_line": 208023,
+      "end_line": 208117,
+      "abstract_evidence": "完整正文区间已读取，并依据行动、阻力与后果抽象。"
+    }
+  ],
+  "not_for_training": true
+}

@@ -1,0 +1,54 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_2608",
+  "chapter_no": 2608,
+  "title": "被打断的会议",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 208652,
+    "end_line": 208746
+  },
+  "version": "book06.semantic.v2.full_coverage",
+  "visibility": "author_visible",
+  "confidence": "pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "杨雨欣要求立即行动，尹达坚持先保住她的安全；同时官方处理将秦峰推向更不利位置。",
+  "protagonist_goal": "双方在证人交接问题上僵持，尹达拒绝冒险；周茜一线则在正式会议中接收到秦峰被查的消息。",
+  "protagonist_choice": "证人曝光会造成更强的地方报复，秦峰已经被停职并被官方通告塑造成有罪方。",
+  "obstacle": "家族保护逻辑与公开舆论/行政处分的双重压力。",
+  "opposing_force": [
+    "尹达明确拒绝交出证人",
+    "甘凉官方发布审查并暂停职务的公告",
+    "周茜的高层会议因秘书送入新闻而中断",
+    "周茜开始要求推掉工作并调查消息"
+  ],
+  "causal_chain": "秦峰从调查对象变成官方通告中的被处分者，周茜正式被卷入危机。",
+  "ending_change": "杨雨欣的救援窗口更窄，周茜仍缺乏事实全貌。",
+  "cost_or_constraint": "周茜需要核实信息、调动企业和个人关系，并决定是否前往甘凉。",
+  "next_pressure": "让外部公告改变角色的行动权限，可以把上一章的内部争论转化为下一章的公开危机。",
+  "coverage_method": "full_source_chapter_read_first_pass",
+  "source_read_coverage": 1,
+  "source_lines_read": 95,
+  "source_chars_read": 2271,
+  "source_blocks": [
+    {
+      "start_line": 208652,
+      "end_line": 208746,
+      "status": "read_and_analyzed_first_pass"
+    }
+  ],
+  "evidence_refs": [
+    {
+      "start_line": 208652,
+      "end_line": 208746,
+      "abstract_evidence": "完整正文区间已读取，并依据行动、阻力与后果抽象。"
+    }
+  ],
+  "not_for_training": true
+}

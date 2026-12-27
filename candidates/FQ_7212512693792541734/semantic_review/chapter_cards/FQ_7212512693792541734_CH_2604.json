@@ -1,0 +1,54 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_2604",
+  "chapter_no": 2604,
+  "title": "他只是棋子",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 208274,
+    "end_line": 208348
+  },
+  "version": "book06.semantic.v2.full_coverage",
+  "visibility": "author_visible",
+  "confidence": "pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "唐泽言想判断秦峰是否还有救并探测市长空缺；江龙军想控制信息和候选人排序。",
+  "protagonist_goal": "江龙军解释省里放任舆情扩散的政治逻辑，唐泽言顺势确认本地提拔机会。",
+  "protagonist_choice": "地方未能压下视频，省里选择成立调查组而非封锁消息；唐泽言据此推断秦峰被当成更高层博弈的棋子。",
+  "obstacle": "省级派系与中组部之间的权力冲突，以及市长继任竞争。",
+  "opposing_force": [
+    "江龙军回溯舆情最初处置并指出省级态度",
+    "秦峰被重新定义为派系冲突的承压点",
+    "唐泽言确认北京暂未出手",
+    "本地提拔市长的可能性被明确化"
+  ],
+  "causal_chain": "案件从个人刑责叙事上升为机构间斗争叙事，秦峰的命运与职位继任直接绑定。",
+  "ending_change": "政治责任被层层转嫁，秦峰的个人辩解难以改变宏观博弈。",
+  "cost_or_constraint": "唐泽言将公开提出接任意愿并与江龙军谈条件。",
+  "next_pressure": "把个人危机升级为组织间博弈时，应同时交代谁获得职位收益，避免只停留在背景解释。",
+  "coverage_method": "full_source_chapter_read_first_pass",
+  "source_read_coverage": 1,
+  "source_lines_read": 75,
+  "source_chars_read": 2263,
+  "source_blocks": [
+    {
+      "start_line": 208274,
+      "end_line": 208348,
+      "status": "read_and_analyzed_first_pass"
+    }
+  ],
+  "evidence_refs": [
+    {
+      "start_line": 208274,
+      "end_line": 208348,
+      "abstract_evidence": "完整正文区间已读取，并依据行动、阻力与后果抽象。"
+    }
+  ],
+  "not_for_training": true
+}

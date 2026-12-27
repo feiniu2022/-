@@ -1,0 +1,54 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_2602",
+  "chapter_no": 2602,
+  "title": "刘小楠死了",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 208118,
+    "end_line": 208198
+  },
+  "version": "book06.semantic.v2.full_coverage",
+  "visibility": "author_visible",
+  "confidence": "pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "弄清调查方为何把案件提升到可能追究刑责的程度，并守住自己的叙述空间。",
+  "protagonist_goal": "在得知两项关键指控后仍试图把事实、证据和舆论压力拆开分析。",
+  "protagonist_choice": "审讯方拿出金饰受赠证据，并告知举报者死亡、遗书和网络声讨已形成闭环。",
+  "obstacle": "审讯人员预设的有罪叙事、死亡事件与公共舆论共同构成的证据压力。",
+  "opposing_force": [
+    "礼物线索被包装成受贿事实",
+    "举报者死亡使指控失去当面对质机会",
+    "遗书与网络传播加重外部压力",
+    "秦峰判断事件是被设计的陷害并压住情绪"
+  ],
+  "causal_chain": "秦峰意识到对手目标不只是撤职，而是让他承担刑事和道德上的终身污名。",
+  "ending_change": "情绪受到冲击，面对几乎无法自行澄清的公共叙事。",
+  "cost_or_constraint": "审讯会要求他在不利证据框架下反复陈述并接受定性。",
+  "next_pressure": "当对手掌握舆论与先手证据时，应让主角先重建问题结构，而不是只用口头反驳。",
+  "coverage_method": "full_source_chapter_read_first_pass",
+  "source_read_coverage": 1,
+  "source_lines_read": 81,
+  "source_chars_read": 2279,
+  "source_blocks": [
+    {
+      "start_line": 208118,
+      "end_line": 208198,
+      "status": "read_and_analyzed_first_pass"
+    }
+  ],
+  "evidence_refs": [
+    {
+      "start_line": 208118,
+      "end_line": 208198,
+      "abstract_evidence": "完整正文区间已读取，并依据行动、阻力与后果抽象。"
+    }
+  ],
+  "not_for_training": true
+}

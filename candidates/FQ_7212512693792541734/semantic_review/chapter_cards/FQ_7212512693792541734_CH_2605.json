@@ -1,0 +1,54 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_2605",
+  "chapter_no": 2605,
+  "title": "我想上位",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 208349,
+    "end_line": 208443
+  },
+  "version": "book06.semantic.v2.full_coverage",
+  "visibility": "author_visible",
+  "confidence": "pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "唐泽言争取市长职位，江龙军则要借候选人平衡立新集团的影响。",
+  "protagonist_goal": "唐泽言公开请求支持并承诺服从；江龙军暂不表态，利用信息与支持承诺换取更大主动权。",
+  "protagonist_choice": "邵宏利有常务副市长资历并得到立新集团支持，唐泽言必须证明自己是更安全的选择。",
+  "obstacle": "市长职位竞争、地方首长权威与企业势力之间的结构性冲突。",
+  "opposing_force": [
+    "唐泽言把竞争者和自身优势摆到台面",
+    "江龙军判断邵宏利上位会扩大企业对市政的控制",
+    "双方形成带条件的政治交换框架",
+    "杨志杰与邵宏利转向杨家寻求支持"
+  ],
+  "causal_chain": "江龙军把唐泽言视为牵制邵宏利的工具，唐泽言则暴露了对江龙军背书的依赖。",
+  "ending_change": "职位争夺让个人联盟变成利益绑定，任何一方都无法再保持中立。",
+  "cost_or_constraint": "杨家将评估是否推动邵宏利接任，并可能直接介入省级运作。",
+  "next_pressure": "竞争者的优势应具体落在权力来源和依赖关系上，才能让职位争夺产生因果，而非名单罗列。",
+  "coverage_method": "full_source_chapter_read_first_pass",
+  "source_read_coverage": 1,
+  "source_lines_read": 95,
+  "source_chars_read": 2413,
+  "source_blocks": [
+    {
+      "start_line": 208349,
+      "end_line": 208443,
+      "status": "read_and_analyzed_first_pass"
+    }
+  ],
+  "evidence_refs": [
+    {
+      "start_line": 208349,
+      "end_line": 208443,
+      "abstract_evidence": "完整正文区间已读取，并依据行动、阻力与后果抽象。"
+    }
+  ],
+  "not_for_training": true
+}

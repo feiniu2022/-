@@ -1,0 +1,55 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_2609",
+  "chapter_no": 2609,
+  "title": "周茜的冷静",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 208747,
+    "end_line": 208851
+  },
+  "version": "book06.semantic.v2.full_coverage",
+  "visibility": "author_visible",
+  "confidence": "pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "周茜在不确定信息中确认秦峰状况并制定反应方案。",
+  "protagonist_goal": "她先恢复公众可见的冷静，要求甘凉分公司秘密收集情报，并安抚李静等相关人。",
+  "protagonist_choice": "网上指控、死亡视频和官方通告相互强化，而秦峰手机关机、外部信息断裂。",
+  "obstacle": "企业危机处理能力与家庭/情感压力的冲突。",
+  "opposing_force": [
+    "周茜压住失控情绪并暂停既定工作",
+    "委托陈宏调查案件和地方态度",
+    "确认秦峰已被隔离审查",
+    "对李静、洪月和张盈盈统一传达相信秦峰的立场",
+    "决定以企业与政府接触寻找行动空间"
+  ],
+  "causal_chain": "周茜从被动获知者转为组织资源的行动者，私人危机被纳入企业级调度。",
+  "ending_change": "她必须在不公开暴露婚姻关系和不破坏秦峰布局的条件下介入。",
+  "cost_or_constraint": "她将面临北京/甘凉之间的路线选择，并与胡佳芸交换判断。",
+  "next_pressure": "强势角色的冷静不等于没有情绪，应同时展示内部失控与外部决策，以保留人物真实感。",
+  "coverage_method": "full_source_chapter_read_first_pass",
+  "source_read_coverage": 1,
+  "source_lines_read": 105,
+  "source_chars_read": 2390,
+  "source_blocks": [
+    {
+      "start_line": 208747,
+      "end_line": 208851,
+      "status": "read_and_analyzed_first_pass"
+    }
+  ],
+  "evidence_refs": [
+    {
+      "start_line": 208747,
+      "end_line": 208851,
+      "abstract_evidence": "完整正文区间已读取，并依据行动、阻力与后果抽象。"
+    }
+  ],
+  "not_for_training": true
+}

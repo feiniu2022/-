@@ -1,0 +1,55 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_2607",
+  "chapter_no": 2607,
+  "title": "我是爱上他了",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 208559,
+    "end_line": 208651
+  },
+  "version": "book06.semantic.v2.full_coverage",
+  "visibility": "author_visible",
+  "confidence": "pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "杨雨欣承认情感并论证救援的政治必要性，争取尹达交出幸存证人。",
+  "protagonist_goal": "她坦率承认爱上秦峰，同时提出公开证人仍生存的消息来迫使北京介入。",
+  "protagonist_choice": "秦峰已婚且周茜拥有强大商业与社会资源；尹达认为证人一旦曝光会被灭口。",
+  "obstacle": "个人情感、婚姻边界、家族安全与政治救援策略互相牵制。",
+  "opposing_force": [
+    "杨雨欣承认情感但把婚姻与爱分开",
+    "尹达揭示秦峰与周茜的婚姻关系",
+    "杨雨欣把情感选择转成家族退路论证",
+    "她提出以证人消息撬动更高层力量",
+    "尹达暂不交出证人"
+  ],
+  "causal_chain": "救援方案获得明确的杠杆，但执行权限仍掌握在尹达手中；杨雨欣和周茜的潜在竞争被建立。",
+  "ending_change": "如果行动失败，证人和杨雨欣都会承担生命与政治风险。",
+  "cost_or_constraint": "尹达需要决定是否以及何时让证人进入公开视野。",
+  "next_pressure": "角色坦白动机后，应该立刻让动机转化为可执行但有代价的策略，避免情感只停留在表白。",
+  "coverage_method": "full_source_chapter_read_first_pass",
+  "source_read_coverage": 1,
+  "source_lines_read": 93,
+  "source_chars_read": 2278,
+  "source_blocks": [
+    {
+      "start_line": 208559,
+      "end_line": 208651,
+      "status": "read_and_analyzed_first_pass"
+    }
+  ],
+  "evidence_refs": [
+    {
+      "start_line": 208559,
+      "end_line": 208651,
+      "abstract_evidence": "完整正文区间已读取，并依据行动、阻力与后果抽象。"
+    }
+  ],
+  "not_for_training": true
+}

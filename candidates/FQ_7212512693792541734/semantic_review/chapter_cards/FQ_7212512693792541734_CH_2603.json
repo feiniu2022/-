@@ -1,0 +1,54 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_2603",
+  "chapter_no": 2603,
+  "title": "怎么量刑",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 208199,
+    "end_line": 208273
+  },
+  "version": "book06.semantic.v2.full_coverage",
+  "visibility": "author_visible",
+  "confidence": "pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "在审查记录中留下完整、可核验的自身叙述，同时摸清地方高层对案件的判断。",
+  "protagonist_goal": "道歉恢复冷静，要求对调查结论进行复核，并详细陈述经历。",
+  "protagonist_choice": "审讯方以主动交代和量刑减轻施压，拒绝承诺重新核验；并行的地方政治人物开始讨论案件和接任人选。",
+  "obstacle": "程序性审讯权力与地方权力集团对职位空缺的抢占。",
+  "opposing_force": [
+    "秦峰从情绪反应转回证据意识",
+    "他完成长时间的详细陈述",
+    "唐泽言绕开职责赶赴西都试探江龙军",
+    "案件被纳入市长接任的政治博弈"
+  ],
+  "causal_chain": "审查记录被固定，但秦峰的翻盘空间在自我判断中显著缩小；外部权力开始围绕空缺重新排位。",
+  "ending_change": "长时间审讯带来心理耗损，且调查方并未承诺采信其解释。",
+  "cost_or_constraint": "唐泽言需要继续确认省委态度并争取接任机会。",
+  "next_pressure": "危机章节可同时推进受审线与权力真空线，让主角处境恶化产生外部连锁后果。",
+  "coverage_method": "full_source_chapter_read_first_pass",
+  "source_read_coverage": 1,
+  "source_lines_read": 75,
+  "source_chars_read": 2228,
+  "source_blocks": [
+    {
+      "start_line": 208199,
+      "end_line": 208273,
+      "status": "read_and_analyzed_first_pass"
+    }
+  ],
+  "evidence_refs": [
+    {
+      "start_line": 208199,
+      "end_line": 208273,
+      "abstract_evidence": "完整正文区间已读取，并依据行动、阻力与后果抽象。"
+    }
+  ],
+  "not_for_training": true
+}
