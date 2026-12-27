@@ -1,0 +1,37 @@
+{
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0500",
+  "physical_sequence": 500,
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "chapter_first_line": 46066,
+    "chapter_last_line": 46162,
+    "evidence_lines": [
+      46076,
+      46096,
+      46116,
+      46158
+    ]
+  },
+  "comparison": {
+    "candidate_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0500.json",
+    "candidate_commit": "09248c2d04ca62967d23967b92de1a0ca5a36271",
+    "baseline_status": "candidate_needs_model_review"
+  },
+  "observed": {
+    "perspective_or_decision_owner": "李修远／周建中／周俊良",
+    "choice_and_obstacle": "李修远在抵达煤林村后绕开公开场合，单独告知周建中任命结果；周建中因原先期待周俊良而拒绝，李修远以党员责任、岗位信任和潜在退休待遇施压。",
+    "consequence_or_change": "周建中从拒绝转为动摇，周俊良在未被告知的情况下仍被排除在正式安排外；动员会前出现明显情绪风险。"
+  },
+  "interpretation": {
+    "certainty_boundary_or_cost": "退休待遇只是李修远声称的县里风声，未有文件支持；周建中是否完全服从要到下一章确认。",
+    "possible_writing_rule": "把选人结果先放到私下冲突里，让组织任命承担个人利益与尊严代价。"
+  },
+  "verification_scope": "本批按完整章节范围定位来源证据；语义判断是有来源的初审，不是逐句独立二审。",
+  "review_status": "primary_source_evidence_audit",
+  "independent_review": "pending",
+  "training_eligible": false,
+  "human_approved": false
+}
