@@ -1,0 +1,33 @@
+{
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_1216",
+  "chapter_no": 1216,
+  "source_refs": [
+    {
+      "source_path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+      "source_blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+      "start_line": 103828,
+      "end_line": 103900,
+      "nonblank_body_lines": 35,
+      "nonblank_including_heading": 36
+    }
+  ],
+  "source_read_scope": "all_nonblank_lines",
+  "review_status": "primary_source_evidence_audit_v2",
+  "independent_review": "pending",
+  "training_eligible": false,
+  "human_approved": false,
+  "card_path": "candidates/FQ_7501902210347830334/semantic_review/chapters1211_1230_semantic_cards_v2.jsonl",
+  "card_jsonl_line": 6,
+  "previous_candidate_card_path": null,
+  "previous_partial_audit": null,
+  "source_heading_verified": true,
+  "ending_state_reviewed": true,
+  "body_nonblank_line_count": 35,
+  "all_nonblank_body_lines_read": true,
+  "distinct_evidence_anchor": {
+    "turning_point": "李修远确认机械未到但材料和村民动员已形成基本条件，并把两县交通联通纳入视野",
+    "ending_change": "两辆采访车抵达前，现场基本准备就绪，但机械是否及时到场仍是未知数"
+  },
+  "notes": "仅语义初审纠偏候选，全文非空正文已读，未独立二审、人工审核或训练准入。"
+}
