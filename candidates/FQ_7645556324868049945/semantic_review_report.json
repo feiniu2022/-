@@ -1,0 +1,148 @@
+{
+  "schema_version": "semantic_review.report.v1",
+  "book_id": "FQ_7645556324868049945",
+  "review_scope": {
+    "physical_start": 1,
+    "physical_end": 30,
+    "requested_chapters": 30,
+    "covered_chapters": 30,
+    "source_ref": "main",
+    "source_blob_sha": "55ff33f1770bdabaa2d2eb546428e0de4b9931f5"
+  },
+  "status": "completed_with_revision_notes",
+  "method": "chapter-level semantic contract audit by reading source ranges and preparse cards; abstract-only output",
+  "counts": {
+    "covered": 30,
+    "failed": 0,
+    "needs_revision": 1,
+    "pass_with_notes": 29,
+    "issue_code_counts": {
+      "instrumental_redemption": 1,
+      "boundary_pressure": 1,
+      "instrumental_goal_visible": 1,
+      "coercive_care": 1,
+      "public_pressure": 1,
+      "class_power_as_solution": 1,
+      "transactional_care": 1,
+      "consent_boundary": 1,
+      "exposition_heavy": 1,
+      "meta_dialogue_risk": 1,
+      "public_coercion": 1,
+      "triangle_overexposure": 1,
+      "coercive_contact": 1,
+      "plot_knowledge_advantage": 1,
+      "false_denial_as_strategy": 1,
+      "family_leverage": 1,
+      "thread_switch": 1,
+      "consent_violation": 1,
+      "threatening_flirt": 1,
+      "redemption_contradiction": 1,
+      "care_without_consent_followup": 1,
+      "dual_thread_compression": 1,
+      "knowledge_without_cost": 1,
+      "heroic_cost_underexplained": 1,
+      "age_sensitive_comedy": 1,
+      "tone_whiplash": 1,
+      "low_external_stakes": 1,
+      "dual_thread_transition": 1,
+      "public_reward_convenience": 1,
+      "convenient_evidence": 1,
+      "public_shaming_loop": 1,
+      "work_ethic_contradiction": 1,
+      "thread_convergence_needs_payoff": 1,
+      "resource_shortcut": 1,
+      "class_conflict_sharpness": 1,
+      "repeated_humiliation": 1,
+      "professional_boundary_underused": 1,
+      "choice_made_under_pressure": 1,
+      "knowledge_leak_risk": 1,
+      "setting_safety": 1,
+      "consent_touch": 1,
+      "villain_team_convenience": 1,
+      "gift_as_pressure": 1,
+      "financial_dependency": 1
+    }
+  },
+  "global_findings": [
+    {
+      "severity": "critical",
+      "code": "consent_violation",
+      "chapters": [
+        13
+      ],
+      "finding": "第13章将护理目标与施压、威胁式调侃并置，直接破坏救赎可信度，应优先重写。"
+    },
+    {
+      "severity": "high",
+      "code": "coercive_contact",
+      "chapters": [
+        3,
+        8,
+        10,
+        13,
+        29
+      ],
+      "finding": "前30章多次以强行喂食、壁咚、牵手或触碰推动亲密，需改为明确同意或承担后果。"
+    },
+    {
+      "severity": "medium",
+      "code": "instrumental_redemption",
+      "chapters": [
+        1,
+        2,
+        5,
+        7,
+        11,
+        12,
+        15,
+        16,
+        23
+      ],
+      "finding": "祁南的善意仍常被解释为刷好感/规避死亡，需增加无收益的责任承担。"
+    },
+    {
+      "severity": "medium",
+      "code": "knowledge_and_evidence_convenience",
+      "chapters": [
+        6,
+        10,
+        16,
+        22,
+        28
+      ],
+      "finding": "主角的剧本知识、提前行动和行车记录是有效爽点，但成本、保存与因果需补强。"
+    },
+    {
+      "severity": "medium",
+      "code": "dual_thread_transition",
+      "chapters": [
+        15,
+        20,
+        23,
+        25
+      ],
+      "finding": "救援、名誉、事业和舞台线切换较快，需用共同主题或明确转场串联。"
+    },
+    {
+      "severity": "medium",
+      "code": "class_and_financial_power",
+      "chapters": [
+        4,
+        5,
+        12,
+        21,
+        25,
+        26,
+        30
+      ],
+      "finding": "财富能迅速解决问题，却可能削弱女主主体性；应补充授权、偿还和可拒绝选项。"
+    }
+  ],
+  "strengths": [
+    "第1章立即建立改命压力与受害者不信任，目标清晰。",
+    "第9章音乐与低成本日常把关系推进落到具体共同体验。",
+    "第15至22章救援、证据和公开声誉形成连续的外部转折。",
+    "第23至30章把共同舞台变成关系推进的可见任务。"
+  ],
+  "next_action": "优先重写第13章边界问题，再对第3、8、10、29章补同意与后果；随后复核第15至22章证据链和第23至30章双线转场。"
+}
