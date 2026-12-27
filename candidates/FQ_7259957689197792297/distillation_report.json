@@ -1,0 +1,32 @@
+{
+  "schema_version": "distillation_report_v1",
+  "book_id": "FQ_7259957689197792297",
+  "total_chapters": 3387,
+  "recognized_chapters": 3387,
+  "processed_chapters": 3387,
+  "verified_chapters": 3387,
+  "failed_chapters": 0,
+  "arc_records": 85,
+  "source_coverage": 1,
+  "status": "completed_structural_needs_model_review",
+  "semantic_review_status": "needs_review",
+  "quality_claim": false,
+  "method": "structural_heuristic_v1",
+  "model_calls": 0,
+  "source_body_embedded": false,
+  "source_heading_scan_windows": 17,
+  "manifest_rows_available": 1989,
+  "manifest_rows_missing": 1398,
+  "limitations": [
+    "chapter cards are structural candidates with generic semantic placeholders",
+    "no GPT6.2/model or human semantic review performed",
+    "offsets for manifest-omitted middle chapters are replaced by source line spans"
+  ],
+  "artifacts": [
+    "chapter_cards_jsonl/",
+    "chapter_verifications_jsonl/",
+    "arc_cards/arc_cards_all.jsonl",
+    "coverage_index.json",
+    "checkpoint.json"
+  ]
+}
