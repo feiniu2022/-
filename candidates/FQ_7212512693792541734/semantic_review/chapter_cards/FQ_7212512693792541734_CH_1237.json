@@ -1,0 +1,36 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_1237",
+  "chapter_no": 1237,
+  "chapter_key": "chapter_1237",
+  "title": "全面清查",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 95943,
+    "end_line": 95997
+  },
+  "version": "book06.semantic.v2",
+  "visibility": "author_visible",
+  "confidence": "moderate_pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "秦峰扩大清查老锁厂土地、金澜城和胡广顺，同时面对地方警方配合不足。",
+  "protagonist_goal": "处理“全面清查”对应的调查、责任或关系压力",
+  "protagonist_choice": "围绕全面清查推进核查并保持行动边界",
+  "obstacle": "秦峰扩大清查老锁厂土地、金澜城和胡广顺",
+  "causal_chain": [
+    "秦峰扩大清查老锁厂土地、金澜城和胡广顺",
+    "围绕全面清查推进核查并保持行动边界",
+    "同时面对地方警方配合不足"
+  ],
+  "ending_change": "同时面对地方警方配合不足",
+  "cost_or_constraint": "本章行动带来程序、关系或政治代价，需以后续证据核验",
+  "next_pressure": "下一章继续处理本章暴露的责任链或关系后果",
+  "generalizable_rule_candidate": "让行动选择与可见后果相连，避免把结果写成无因之果",
+  "not_for_training": true
+}
