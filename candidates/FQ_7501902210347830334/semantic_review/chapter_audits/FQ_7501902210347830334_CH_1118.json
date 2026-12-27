@@ -1,0 +1,31 @@
+{
+  "schema_version": "semantic_chapter_audit.v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_1118",
+  "chapter_no": 1118,
+  "chapter_title": "第1118章 路通了",
+  "source_refs": [
+    {
+      "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+      "source_blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+      "start_line": 96060,
+      "end_line": 96142,
+      "read_scope": "full_nonblank_lines"
+    }
+  ],
+  "source_read_scope": "all_nonblank_lines",
+  "review_status": "primary_source_evidence_audit",
+  "evidence_checks": {
+    "source_present": true,
+    "heading_matched": true,
+    "nonblank_lines_read": true,
+    "source_boundary_recorded": true,
+    "raw_excerpt_persisted": false
+  },
+  "semantic_status": "candidate_first_pass",
+  "independent_review": "pending",
+  "human_approved": false,
+  "training_eligible": false,
+  "failure_reason": null,
+  "notes": "逐章读取完整非空正文；仅保存抽象结构卡，未进入正式卡或训练库。"
+}
