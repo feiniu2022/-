@@ -1,0 +1,56 @@
+{
+  "schema_version": "semantic_chapter_card.v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_1089",
+  "chapter_no": 1089,
+  "chapter_title": "四千点",
+  "source_refs": [
+    {
+      "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+      "source_blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+      "start_line": 93871,
+      "end_line": 93941,
+      "read_scope": "full_nonblank_lines"
+    }
+  ],
+  "chapter_goal": "回应下属对股市发财的试探并避免其冲动投资",
+  "protagonist_desire": "维持本职纪律，同时保护同事不被牛市情绪带偏",
+  "protagonist_choice": "不公开自己的真实持股，给出风险提醒",
+  "obstacle": "2007牛市诱惑、信息闭塞和下属对其判断的信任",
+  "opposing_force": "股票新闻、同事求教与体制内纪律边界",
+  "actions": [
+    "确认炒股不违规但不能挪用公款",
+    "解释牛市新闻与高位风险",
+    "用报纸内容提醒理性看待"
+  ],
+  "reactions": [
+    "王志涛、周毅兴奋又谨慎，开始依赖他的判断"
+  ],
+  "turning_point": "下属等待李修远进一步明确是否值得入市",
+  "gain": "建立稳健、懂市场且守纪律的上级形象",
+  "cost": "同事可能推测他本人有股票和内幕判断",
+  "relationship_changes": [
+    "与王志涛、周毅的信任加深但产生好奇"
+  ],
+  "information_changes": [
+    "指数已过四千点，短期波动和高位风险被强调"
+  ],
+  "character_state_changes": [
+    "李修远的政治可见度、资源和责任随本章推进而变化"
+  ],
+  "foreshadowing_created": [
+    "用更直白的原则解释晚入市风险"
+  ],
+  "foreshadowing_resolved": [],
+  "world_rules_used": [
+    "体制内礼序、宣传、任职年限与人情关系规则"
+  ],
+  "ending_change": "下属等待李修远进一步明确是否值得入市",
+  "next_pressure": "用更直白的原则解释晚入市风险",
+  "confidence": 0.9,
+  "status": "candidate_first_pass",
+  "independent_review": "pending",
+  "human_approved": false,
+  "training_eligible": false,
+  "notes": "完整非空正文首轮候选；不是独立二审，不进入正式训练库。"
+}
