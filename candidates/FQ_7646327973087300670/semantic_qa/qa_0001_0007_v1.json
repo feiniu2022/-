@@ -1,0 +1,304 @@
+{
+  "format": "book_scoped_source_comparison_v1",
+  "book_id": "FQ_7646327973087300670",
+  "source_repository": "feiniu2022/fanqie-novel-fulltext",
+  "source_path": "fulltext/read_urban_daily_都市日常/01_公安局长之扫黑风暴_7646327973087300670.txt",
+  "source_blob_sha": "c45a71e46dbcfff232a982d3c4ac9e68f0df0418",
+  "source_completion": "serial_snapshot",
+  "comparison_base": "69e1018fa2e6a3d49cb7ac23f9a952570a0b109f",
+  "mode": "independent second reading vs existing candidate; candidate corrections are not a reverified replacement",
+  "scope": {
+    "chapter_cards_preexisting": 412,
+    "verification_files_preexisting": 412,
+    "checkpoint_claim_verified": 412,
+    "raw_first_seven_verification_statuses": [
+      "verified",
+      "verified",
+      "verified",
+      "needs_review",
+      "verified",
+      "verified",
+      "verified"
+    ],
+    "semantic_candidates_new": 0,
+    "semantic_reviews_this_batch": 7,
+    "needs_revision": 6,
+    "pass_with_note": 1,
+    "human_approved": 0,
+    "eligible_for_training": false
+  },
+  "limitations": [
+    "存在核验文件不等于文件内状态为通过。",
+    "本批没有写入原文、覆盖旧卡或核验整本，也未调用外部模型。",
+    "可泛化观察是编辑性推断，不是用户偏好或质量提升证据。"
+  ],
+  "records": [
+    {
+      "book_id": "FQ_7646327973087300670",
+      "seq": 1,
+      "chapter_id": "FQ_7646327973087300670_CH_0001",
+      "source_ref": {
+        "blob": "c45a71e46dbcfff232a982d3c4ac9e68f0df0418",
+        "lines_inclusive": [
+          18,
+          96
+        ],
+        "evidence_lines_inclusive": [
+          [
+            74,
+            82
+          ],
+          [
+            86,
+            92
+          ]
+        ]
+      },
+      "old_verification_status": "verified",
+      "decision": "needs_revision",
+      "checked_fields": [
+        "ending_change",
+        "known_vs_inferred"
+      ],
+      "source_supported_account": "专业人员在被问话前已经留下书面记录。尸体被带走后，读者比来人多知道一件事；风险是这份记录会不会被发现，不是她将来会不会写。",
+      "unsupported_or_out_of_scope": "把调查人员的推测、被指者的否认和已检出的异常分开；后续介入尚未在本章发生。",
+      "transferable_writing_observation": "用已完成但未被察觉的一次选择制造戏剧性反差，而非用未来时代替选择。",
+      "visibility": "author_visible",
+      "confidence": "high_for_cited_events; interpretive_rule_not_validated"
+    },
+    {
+      "book_id": "FQ_7646327973087300670",
+      "seq": 2,
+      "chapter_id": "FQ_7646327973087300670_CH_0002",
+      "source_ref": {
+        "blob": "c45a71e46dbcfff232a982d3c4ac9e68f0df0418",
+        "lines_inclusive": [
+          97,
+          187
+        ],
+        "evidence_lines_inclusive": [
+          [
+            147,
+            159
+          ],
+          [
+            173,
+            183
+          ]
+        ]
+      },
+      "old_verification_status": "verified",
+      "decision": "needs_revision",
+      "checked_fields": [
+        "ending_change",
+        "confidence"
+      ],
+      "source_supported_account": "主角把临时行政权限作为查案条件，得到的是上级承诺去协调，不是本章任命已经通过。人员名单得到签字后，常规支援的可信度成为新的问题。",
+      "unsupported_or_out_of_scope": "提出疑虑的依据是此前保护未奏效，不能因此记录地方队伍确已涉案。",
+      "transferable_writing_observation": "把已获批、还要协调、角色怀疑三个状态分开，让组织流程本身产生阻力。",
+      "visibility": "author_visible",
+      "confidence": "high_for_cited_events; interpretive_rule_not_validated"
+    },
+    {
+      "book_id": "FQ_7646327973087300670",
+      "seq": 3,
+      "chapter_id": "FQ_7646327973087300670_CH_0003",
+      "source_ref": {
+        "blob": "c45a71e46dbcfff232a982d3c4ac9e68f0df0418",
+        "lines_inclusive": [
+          188,
+          262
+        ],
+        "evidence_lines_inclusive": [
+          [
+            190,
+            196
+          ],
+          [
+            198,
+            204
+          ],
+          [
+            220,
+            230
+          ],
+          [
+            236,
+            258
+          ]
+        ]
+      },
+      "old_verification_status": "verified",
+      "decision": "needs_revision",
+      "checked_fields": [
+        "actions",
+        "relationship_changes",
+        "chapter_boundary"
+      ],
+      "source_supported_account": "调换支援来源的建议换来一个联络渠道，不等于支援已经落实。另一条线里，职位承诺延后导致下属动摇，再次得到口头承诺才同意对付新任者。",
+      "unsupported_or_out_of_scope": "旧卡把车站会合与私仇动机记在本章；实际分别在下一章。此章末为歧视性设想，不是已经执行。",
+      "transferable_writing_observation": "写合作时先交代彼此要价，再区分威胁、承诺和实际兑现。",
+      "visibility": "author_visible",
+      "confidence": "high_for_cited_events; interpretive_rule_not_validated"
+    },
+    {
+      "book_id": "FQ_7646327973087300670",
+      "seq": 4,
+      "chapter_id": "FQ_7646327973087300670_CH_0004",
+      "source_ref": {
+        "blob": "c45a71e46dbcfff232a982d3c4ac9e68f0df0418",
+        "lines_inclusive": [
+          263,
+          357
+        ],
+        "evidence_lines_inclusive": [
+          [
+            281,
+            299
+          ],
+          [
+            301,
+            325
+          ],
+          [
+            339,
+            353
+          ]
+        ]
+      },
+      "old_verification_status": "needs_review",
+      "decision": "needs_revision",
+      "checked_fields": [
+        "ending_change",
+        "setting",
+        "protagonist_choice"
+      ],
+      "source_supported_account": "队员带着私人动机来，负责人把服从公务约束作为同行的条件。团队已进入当地，察觉附近有人；同伴给出另一种解释，负责人暂不下结论，外界突发声响打断决定。",
+      "unsupported_or_out_of_scope": "旧卡写团队准备进入、原文未完；按完整范围回查，两处都不成立。没有证据证明主角在本章进入案发现场。",
+      "transferable_writing_observation": "让同一迹象产生两种能改变行动的解释；保留选择的约束而非只留下招募名单。",
+      "visibility": "author_visible",
+      "confidence": "high_for_cited_events; interpretive_rule_not_validated"
+    },
+    {
+      "book_id": "FQ_7646327973087300670",
+      "seq": 5,
+      "chapter_id": "FQ_7646327973087300670_CH_0005",
+      "source_ref": {
+        "blob": "c45a71e46dbcfff232a982d3c4ac9e68f0df0418",
+        "lines_inclusive": [
+          358,
+          454
+        ],
+        "evidence_lines_inclusive": [
+          [
+            368,
+            376
+          ],
+          [
+            404,
+            426
+          ],
+          [
+            430,
+            450
+          ]
+        ]
+      },
+      "old_verification_status": "verified",
+      "decision": "needs_revision",
+      "checked_fields": [
+        "actions",
+        "ending_change",
+        "information_scope"
+      ],
+      "source_supported_account": "负责人先不干预追捕。一名陌生人留下物件后，她从外面的呼喊才把来人同被追者对应上。另一线的地方负责人得知任命来自省里，原有两项人事安排落空。",
+      "unsupported_or_out_of_scope": "本章并未开始读取物件内容；集体得知任命和各方反馈也在下一章。交付是巧合还是事先认人，主角尚不知。",
+      "transferable_writing_observation": "分清角色拿到线索、认出来源、得知内容的三个节点；换承接人物时重置知情范围。",
+      "visibility": "author_visible",
+      "confidence": "high_for_cited_events; interpretive_rule_not_validated"
+    },
+    {
+      "book_id": "FQ_7646327973087300670",
+      "seq": 6,
+      "chapter_id": "FQ_7646327973087300670_CH_0006",
+      "source_ref": {
+        "blob": "c45a71e46dbcfff232a982d3c4ac9e68f0df0418",
+        "lines_inclusive": [
+          455,
+          547
+        ],
+        "evidence_lines_inclusive": [
+          [
+            461,
+            481
+          ],
+          [
+            489,
+            505
+          ],
+          [
+            513,
+            531
+          ],
+          [
+            533,
+            543
+          ]
+        ]
+      },
+      "old_verification_status": "verified",
+      "decision": "needs_revision",
+      "checked_fields": [
+        "actions",
+        "relationship_changes",
+        "inferred_as_fact"
+      ],
+      "source_supported_account": "同一任命消息让两名失意者采取不同动作：一人向原有支持者求证，另一人另约上级见面。团队第一次查看物件，面对的是打不开的资料而非已经确认价值的证据。",
+      "unsupported_or_out_of_scope": "与高层确认任命来源的上一通电话不属于此章；不可把两位失意者都写成另寻靠山。技术人员的身份判断是角色判断，不是叙事定论。",
+      "transferable_writing_observation": "群像不是让每个人重复吃惊，而是同一消息促使他们把信任投向不同的人。",
+      "visibility": "author_visible",
+      "confidence": "high_for_cited_events; interpretive_rule_not_validated"
+    },
+    {
+      "book_id": "FQ_7646327973087300670",
+      "seq": 7,
+      "chapter_id": "FQ_7646327973087300670_CH_0007",
+      "source_ref": {
+        "blob": "c45a71e46dbcfff232a982d3c4ac9e68f0df0418",
+        "lines_inclusive": [
+          548,
+          628
+        ],
+        "evidence_lines_inclusive": [
+          [
+            550,
+            562
+          ],
+          [
+            564,
+            572
+          ],
+          [
+            586,
+            610
+          ],
+          [
+            618,
+            624
+          ]
+        ]
+      },
+      "old_verification_status": "verified",
+      "decision": "pass_with_note",
+      "checked_fields": [
+        "evidence_granularity",
+        "uncertainty"
+      ],
+      "source_supported_account": "地方负责人因不确定新任者的来意而暂缓原计划，仍准备公开接待；迎接手续齐备时才得知对方已到任并开始工作。准备得越周全，失去主动权就越明显。",
+      "unsupported_or_out_of_scope": "旧卡主要转折有据。技术人员预计的耗时并非任务实际完成；章末对新任者行事目的的判断属于地方负责人自己的猜测。",
+      "transferable_writing_observation": "用两条不同步的信息线推进：一边按旧预期准备仪式，一边早已改变事实。",
+      "visibility": "author_visible",
+      "confidence": "high_for_cited_events; interpretive_rule_not_validated"
+    }
+  ]
+}
