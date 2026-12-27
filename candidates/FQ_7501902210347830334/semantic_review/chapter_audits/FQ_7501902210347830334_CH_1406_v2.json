@@ -1,0 +1,56 @@
+{
+  "schema_version": "semantic_chapter_card.v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_1406",
+  "chapter_no": 1406,
+  "chapter_title": "电话不断",
+  "source_refs": [
+    {
+      "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+      "source_blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+      "start_line": 118238,
+      "end_line": 118314,
+      "read_scope": "full_nonblank_lines"
+    }
+  ],
+  "chapter_goal": "利用常委会任命结果稳固与县级领导的关系并收取各方反馈",
+  "protagonist_desire": "确认自己推荐的干部全部落地，同时维持对邱佳、邢泽林等新任干部的影响",
+  "protagonist_choice": "连续接听王启东、沈庆丰、邱佳、邢泽林电话，分别感谢、祝贺和约饭，不追问邢泽林的神秘省级关系",
+  "obstacle": "电话信息密集且每个新任干部都需要不同程度的礼数与交换",
+  "opposing_force": "任命后的政治感谢、人情债和新权力网络",
+  "actions": [
+    "从王启东处追问邢泽林重新起用的传闻",
+    "对沈庆丰反复感谢并约饭，认可其在曲辉、陆平野任命中的作用",
+    "回邱佳电话承认其任县委办主任并接受花池镇修路承诺，再致电邢泽林祝贺"
+  ],
+  "reactions": [
+    "邱佳因李修远与沈庆丰仍亲近而更加忌惮；各方确认李修远消息灵通且关系深"
+  ],
+  "turning_point": "多方领导在常委会后主动联系或接受李修远联系，形成新网络的公开确认",
+  "gain": "维系与云系、组织部、副书记和新任干部的多线关系",
+  "cost": "人情往来和项目承诺增多，花池镇修路与两名干部感谢都需兑现",
+  "relationship_changes": [
+    "李修远成为各方新任干部主动报答和试探的中心"
+  ],
+  "information_changes": [
+    "邢泽林疑似有省级关系；邱佳承诺在离开花池镇前把李家庄修路安排妥"
+  ],
+  "character_state_changes": [
+    "李修远在第1406章的政治可见度、资源与责任随本章选择发生变化"
+  ],
+  "foreshadowing_created": [
+    "饭局将验证晋升干部对谁真正感恩；张兴国可能来乡调研"
+  ],
+  "foreshadowing_resolved": [],
+  "world_rules_used": [
+    "体制内人情、行政资源与基层财政约束共同决定项目和晋升"
+  ],
+  "ending_change": "李修远收到多方电话，确认任命后的人情网络迅速启动",
+  "next_pressure": "在庆功饭局宣布陆平野、曲辉任命并准备张兴国调研",
+  "confidence": 0.9,
+  "status": "candidate_first_pass",
+  "independent_review": "pending",
+  "human_approved": false,
+  "training_eligible": false,
+  "notes": "完整非空正文首轮候选；不是独立二审，不进入正式训练库。"
+}
