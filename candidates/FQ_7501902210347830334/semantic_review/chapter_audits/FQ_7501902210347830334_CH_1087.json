@@ -1,0 +1,59 @@
+{
+  "schema_version": "semantic_chapter_card.v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_1087",
+  "chapter_no": 1087,
+  "chapter_title": "态度转变",
+  "source_refs": [
+    {
+      "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+      "source_blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+      "start_line": 93729,
+      "end_line": 93795,
+      "read_scope": "full_nonblank_lines"
+    }
+  ],
+  "chapter_goal": "把官方认可转为县内人脉和旧部支持",
+  "protagonist_desire": "巩固与副县长、安监局和旧同事的关系",
+  "protagonist_choice": "接受张景辉饭局并邀请苗安加入",
+  "obstacle": "不同级别和部门利益，过去的关系需要重新定位",
+  "opposing_force": "权力变化带来的态度转变与金鑫煤矿旧交",
+  "actions": [
+    "到张景辉办公室回访",
+    "接受周末饭局邀请",
+    "同意把苗安纳入饭局",
+    "与政府办同事沿途寒暄"
+  ],
+  "reactions": [
+    "张景辉主动征求意见并热情相待",
+    "苗安对其地位上升产生认可",
+    "县政府办同事纷纷主动打招呼"
+  ],
+  "turning_point": "在楼梯口遇到老朱，发现政府办气压低",
+  "gain": "形成跨部门饭局和盟友网络",
+  "cost": "更多饭局与关系维护，旧人情被重新计算",
+  "relationship_changes": [
+    "李修远与张景辉、苗安的合作意愿加强"
+  ],
+  "information_changes": [
+    "过去救援经历成为新的关系资产"
+  ],
+  "character_state_changes": [
+    "李修远的政治可见度、资源和责任随本章推进而变化"
+  ],
+  "foreshadowing_created": [
+    "处理旧单位关系并接受组织部长私下邀约"
+  ],
+  "foreshadowing_resolved": [],
+  "world_rules_used": [
+    "体制内礼序、宣传、任职年限与人情关系规则"
+  ],
+  "ending_change": "在楼梯口遇到老朱，发现政府办气压低",
+  "next_pressure": "处理旧单位关系并接受组织部长私下邀约",
+  "confidence": 0.9,
+  "status": "candidate_first_pass",
+  "independent_review": "pending",
+  "human_approved": false,
+  "training_eligible": false,
+  "notes": "完整非空正文首轮候选；不是独立二审，不进入正式训练库。"
+}
