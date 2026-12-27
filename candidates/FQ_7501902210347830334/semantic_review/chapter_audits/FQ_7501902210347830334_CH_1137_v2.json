@@ -1,0 +1,33 @@
+{
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_1137",
+  "chapter_no": 1137,
+  "source_refs": [
+    {
+      "source_path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+      "source_blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+      "start_line": 97505,
+      "end_line": 97583,
+      "nonblank_body_lines": 38,
+      "nonblank_including_heading": 39
+    }
+  ],
+  "source_read_scope": "all_nonblank_lines",
+  "review_status": "primary_source_evidence_audit_v2",
+  "independent_review": "pending",
+  "training_eligible": false,
+  "human_approved": false,
+  "card_path": "candidates/FQ_7501902210347830334/semantic_review/chapters1131_1150_semantic_cards_v2.jsonl",
+  "card_jsonl_line": 7,
+  "previous_candidate_card_path": "candidates/FQ_7501902210347830334/semantic_review/chapters1131_1150_semantic_cards.jsonl",
+  "previous_partial_audit": null,
+  "source_heading_verified": true,
+  "ending_state_reviewed": true,
+  "body_nonblank_line_count": 38,
+  "all_nonblank_body_lines_read": true,
+  "distinct_evidence_anchor": {
+    "turning_point": "原拟乡长岗位升为书记兼乡长，使调离者的制衡计划受挫",
+    "ending_change": "会议草案确定，当前尚无正式常委会决议"
+  },
+  "notes": "仅语义初审纠偏候选，全文非空正文已读，未独立二审、人工审核或训练准入。"
+}
