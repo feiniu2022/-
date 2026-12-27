@@ -1,0 +1,37 @@
+{
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0515",
+  "physical_sequence": 515,
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "chapter_first_line": 47287,
+    "chapter_last_line": 47371,
+    "evidence_lines": [
+      47297,
+      47317,
+      47337,
+      47367
+    ]
+  },
+  "comparison": {
+    "candidate_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0515.json",
+    "candidate_commit": "09248c2d04ca62967d23967b92de1a0ca5a36271",
+    "baseline_status": "candidate_needs_model_review"
+  },
+  "observed": {
+    "perspective_or_decision_owner": "王鑫／李修远／苏子莹",
+    "choice_and_obstacle": "新任工商所长王鑫通过早餐店寻找李修远并表态支持，李修远明确介绍苏子莹为支教老师、避免关系误会，并让王鑫同时向侯鹏汇报。",
+    "consequence_or_change": "县局支持在基层形成实际触角，王鑫承诺周一汇报；李修远维护了个人和苏子莹的公开边界。"
+  },
+  "interpretation": {
+    "certainty_boundary_or_cost": "王鑫的权力调整已发生但成效未验证；李修远的介绍是自我保护策略。",
+    "possible_writing_rule": "用早餐桌上的座次、付款和介绍表现官场关系的可见层级。"
+  },
+  "verification_scope": "本批按完整章节范围定位来源证据；语义判断是有来源的初审，不是逐句独立二审。",
+  "review_status": "primary_source_evidence_audit",
+  "independent_review": "pending",
+  "training_eligible": false,
+  "human_approved": false
+}
