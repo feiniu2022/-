@@ -12,7 +12,7 @@
       "semantic_review/chunk_0061_0090.jsonl",
       "semantic_review/chunk_0087_0090.jsonl"
     ],
-    "note": "61-86 and 87-90 files together cover all 30 chapters; no earlier reviews duplicated."
+    "note": "Chunk 61-86 was corrected to align physical sequences; chunk 87-90 completes the batch. All 30 chapters are non-overlapping."
   },
   "status": "completed_with_revision_notes",
   "method": "chapter-level semantic contract audit by reading source ranges and preparse cards; abstract-only output",
@@ -23,9 +23,9 @@
     "pass_with_notes": 29,
     "severity_counts": {
       "critical": 1,
-      "high": 7,
+      "high": 10,
       "medium": 10,
-      "low": 12
+      "low": 9
     },
     "issue_code_counts": {
       "manipulative_reconciliation": 1,
@@ -147,5 +147,5 @@
     "71至80章让商业线、贷款线和学业线重新汇合，外部压力开始具有现实后果。",
     "87至90章出现道歉、无回报照顾和家庭分工，修复性互动比前段更稳。"
   ],
-  "next_action": "优先重写第85章；随后处理73、74、75、83章的控制/同意问题、80、81、84章财务责任和86章儿童安全安排。"
+  "next_action": "优先重写第85章；随后处理81/84财务责任、73/74/75/83控制/同意问题和86儿童安全安排。"
 }
