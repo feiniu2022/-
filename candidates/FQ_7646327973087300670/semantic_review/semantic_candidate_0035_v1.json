@@ -1,0 +1,103 @@
+{
+  "format": "book_scoped_semantic_chapter_candidate_v1",
+  "book_id": "FQ_7646327973087300670",
+  "chapter_id": "FQ_7646327973087300670_CH_0035",
+  "chapter_no": 35,
+  "chapter_title": "突袭",
+  "source_refs": [
+    {
+      "repository": "feiniu2022/fanqie-novel-fulltext",
+      "path": "fulltext/read_urban_daily_都市日常/01_公安局长之扫黑风暴_7646327973087300670.txt",
+      "blob_sha": "c45a71e46dbcfff232a982d3c4ac9e68f0df0418",
+      "lines_inclusive": [
+        2860,
+        2958
+      ]
+    }
+  ],
+  "prior_card_path": "candidates/FQ_7646327973087300670/chapter_cards/FQ_7646327973087300670_CH_0035.json",
+  "prior_card_status": "structural_placeholder_needs_model_review",
+  "semantic_status": "candidate_pending_independent_review",
+  "visibility": "author_visible",
+  "chapter_goal": "一边保护可能见过高兰案关键情节的保安老梁，一边利用扫黄队的临检行动打破地方保护网络的通风报信。",
+  "protagonist_desire": "林英希望在不提前泄露行动的情况下，控制扫黄队成员并突袭可疑娱乐场所，取得现场和人员证据。",
+  "protagonist_choice": "林英把突袭伪装成聚餐，收走队员手机并让徐庞补送执法设备，随后带队直接进入不了情KTV临检。",
+  "obstacle": "扫黄队内部可能有人与目标场所有联系，队伍没有提前携带执法设备；老梁已逃离原路线，地方势力正在组织寻找他。",
+  "opposing_force": "与不了情KTV及高兰案相关的地方利益网络，以及扫黄队内部可能存在的通风报信者。",
+  "actions": [
+    "老梁拒绝吴向前继续谈论当晚情况，因害怕而中途下车，改走偏僻路线。",
+    "黎书文发现老梁失联，向上级报告并组织人员在白云市寻找他。",
+    "林英准时到扫黄大队，以聚餐为名带走十六名队员。",
+    "她要求所有人交出手机，避免行动信息外泄，并让徐庞送来执法设备。",
+    "林英带队到不了情KTV，说明任务是突然临检，并率先进入。"
+  ],
+  "reactions": [
+    "老梁因被提醒不要谈论当晚而更加恐惧，放弃继续取钱或按原路线行动。",
+    "黎书文担心老梁被警方找到，迅速扩大搜索。",
+    "周越和部分队员因发现真实目的而紧张，周越担心KTV内部情况暴露。",
+    "队员拿到设备后被迫从聚餐状态转入执法行动，表面服从。",
+    "KTV保安看到警察后脸色变化，试图阻止喊叫但被控制。"
+  ],
+  "turning_point": "聚餐伪装在收缴手机和补发执法设备后转为真正的突袭，林英夺回了行动节奏并切断内部提前通报的机会。",
+  "gain": "林英获得一次未提前泄露的现场临检机会，目标场所和内部人员在尚未完全准备时被当场控制；老梁线也显示出旧势力确实在追踪证人。",
+  "cost": "林英需要承担欺骗队员和强行夺取手机带来的内部不信任；老梁仍在逃，旧势力已开始大范围搜寻。",
+  "relationship_changes": [
+    "林英与周越从表面带队关系转为隐含的审查与防备关系。",
+    "林英与扫黄队成员形成一次以突袭行动为基础的临时服从关系。",
+    "黎书文与上级及搜索人员之间的压力加剧。"
+  ],
+  "information_changes": [
+    "林英知道老梁可能见过高兰案当晚情况，且旧势力在追踪他。",
+    "周越等人知道真实任务后暴露出不同程度的紧张，但谁已通风报信尚未确认。",
+    "不了情KTV被明确作为需要临检的目标，且至少存在卖淫嫖娼和外来人员带入的违禁货物线索。"
+  ],
+  "character_state_changes": [
+    "林英从公开接管转为主动使用信息差和反侦察手段。",
+    "老梁从收钱犹豫转为逃亡和躲避。",
+    "黎书文从事后善后转为直接组织追捕。"
+  ],
+  "foreshadowing_created": [
+    "老梁能否被林英找到并提供当晚目击信息。",
+    "周越及扫黄队内部是否有人与KTV勾连。",
+    "不了情KTV临检将牵出哪些人员和物证。"
+  ],
+  "foreshadowing_resolved": [],
+  "world_rules_used": [
+    "在地方保护网络中，行动保密和切断通信是突袭能否成功的前提。",
+    "现场临检需要执法设备和人员服从，但突然行动可以先于完整流程启动。"
+  ],
+  "ending_change": "林英带队进入不了情KTV，临检已经开始；目标内部尚未完成通报，现场结果留待下一章。",
+  "next_pressure": "林英必须控制KTV现场、处理内部可能的抵抗，并追查老梁的下落和周越等人的真实立场。",
+  "unresolved_questions": [
+    "老梁是否能避开搜索并被警方找到",
+    "周越是否已与KTV或地方势力串通",
+    "KTV内的非法活动与高兰案之间是否存在直接关系"
+  ],
+  "confidence": 0.9,
+  "evidence_map": {
+    "witness_escape": [
+      2860,
+      2901
+    ],
+    "search_and_setup": [
+      2902,
+      2926
+    ],
+    "covert_operation": [
+      2927,
+      2946
+    ],
+    "raid_start": [
+      2947,
+      2958
+    ]
+  },
+  "claim_limits": [
+    "源文支持临检目标和现场线索，但本章尚未给出KTV最终查获结果。",
+    "周越的通风报信动机是角色行为与推测，不应写成已经定罪。",
+    "老梁看到的具体内容仍未在本章完整披露。"
+  ],
+  "extraction_method": "source_grounded_semantic_candidate_v1",
+  "training_eligible": false,
+  "status": "candidate"
+}
