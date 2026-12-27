@@ -1,0 +1,55 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_2521",
+  "chapter_no": 2521,
+  "title": "尽人事听天命",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 200803,
+    "end_line": 200907
+  },
+  "version": "book06.semantic.v2.full_coverage",
+  "visibility": "author_visible",
+  "confidence": "pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "完整读取后的结构候选，抽象本章行动、阻力和后果。",
+  "protagonist_goal": "在舆论和现场双重升级下维持政府处置能力",
+  "protagonist_choice": "拒绝向立新集团认输，安排陈国华保障孙元伟并亲赴富昌区",
+  "obstacle": "网络出现统一模板的指责，孙元伟受袭，抓捕无进展，政治责任几乎无法回避",
+  "opposing_force": "立新集团的舆论操纵与线下冲突组合",
+  "causal_chain": [
+    "秦峰确认网络内容在歪曲责任",
+    "把舆情爆发与现场冲突判断为同一套行动",
+    "拒绝搬迁学校换取平息",
+    "命令保护孙元伟并赶往富昌区"
+  ],
+  "ending_change": "秦峰承认局面已接近死局但仍选择继续行动，直接前往现场",
+  "cost_or_constraint": "他在内心承认误判对手，却把政治生命押在最后处置上",
+  "next_pressure": "富昌区现场需要面对村民，线上线下危机会继续叠加",
+  "generalizable_rule_candidate": "当对手同时操纵舆情和现场时，主角必须先区分同步性再决定反制",
+  "coverage_method": "full_source_chapter_read_first_pass",
+  "source_read_coverage": 1,
+  "source_lines_read": 105,
+  "source_chars_read": 2360,
+  "source_blocks": [
+    {
+      "start_line": 200803,
+      "end_line": 200907,
+      "status": "read_and_analyzed_first_pass"
+    }
+  ],
+  "evidence_refs": [
+    {
+      "start_line": 200803,
+      "end_line": 200907,
+      "abstract_evidence": "完整正文已读取并抽象。"
+    }
+  ],
+  "not_for_training": true
+}

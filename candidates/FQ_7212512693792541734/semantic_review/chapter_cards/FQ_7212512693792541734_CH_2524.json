@@ -1,0 +1,55 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_2524",
+  "chapter_no": 2524,
+  "title": "接地气的市长",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 201098,
+    "end_line": 201180
+  },
+  "version": "book06.semantic.v2.full_coverage",
+  "visibility": "author_visible",
+  "confidence": "pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "完整读取后的结构候选，抽象本章行动、阻力和后果。",
+  "protagonist_goal": "让村民相信政府不会逃避并恢复最低限度信任",
+  "protagonist_choice": "在警示声后公开身份，要求村民录像取证，并承诺抓全凶手否则辞职",
+  "obstacle": "村民已将政府视为加害者，警方使用警示手段带来额外合法性风险",
+  "opposing_force": "村民的不信任与政府的责任承诺",
+  "causal_chain": [
+    "秦峰用公开录像把承诺变成可追溯证据",
+    "用朴素语言解释政府与纵火袭击无关",
+    "把抓捕结果和个人辞职绑定",
+    "村民从躁动转为愿意聆听"
+  ],
+  "ending_change": "村民开始接受秦峰的解释，现场从单纯对峙转向可谈判状态",
+  "cost_or_constraint": "承诺极难兑现，抓捕失败将直接触发辞职和更大政治后果",
+  "next_pressure": "秦峰必须把信任转成可执行的安抚和返乡安排",
+  "generalizable_rule_candidate": "在信任崩塌时，明确身份、可验证承诺和承担代价比抽象表态有效",
+  "coverage_method": "full_source_chapter_read_first_pass",
+  "source_read_coverage": 1,
+  "source_lines_read": 83,
+  "source_chars_read": 2383,
+  "source_blocks": [
+    {
+      "start_line": 201098,
+      "end_line": 201180,
+      "status": "read_and_analyzed_first_pass"
+    }
+  ],
+  "evidence_refs": [
+    {
+      "start_line": 201098,
+      "end_line": 201180,
+      "abstract_evidence": "完整正文已读取并抽象。"
+    }
+  ],
+  "not_for_training": true
+}

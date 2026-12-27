@@ -1,0 +1,55 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_2522",
+  "chapter_no": 2522,
+  "title": "冲突升级",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 200908,
+    "end_line": 201002
+  },
+  "version": "book06.semantic.v2.full_coverage",
+  "visibility": "author_visible",
+  "confidence": "pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "完整读取后的结构候选，抽象本章行动、阻力和后果。",
+  "protagonist_goal": "控制孙元伟受袭后的现场并避免群体冲突继续扩大",
+  "protagonist_choice": "不顾劝阻赶到富昌区，要求先确认孙元伟救治并亲自面对村民",
+  "obstacle": "警民二次冲突已发生，村民被围困，区政府无法恢复秩序",
+  "opposing_force": "受操纵的袭击、失序警务与愤怒村民的叠加局面",
+  "causal_chain": [
+    "秦峰确认孙元伟无大碍但仍担心",
+    "得知市委只询问情况而不下明确指示",
+    "抵达区政府并要求周飞平说明现场",
+    "拒绝躲在安全区，准备直接进入对峙"
+  ],
+  "ending_change": "秦峰进入由村民和武装警力形成的对峙场面，主动承担现场风险",
+  "cost_or_constraint": "亲自进入可能被攻击的现场，权威和人身安全同时受考验",
+  "next_pressure": "他必须找到能让村民听见并愿意相信的沟通方式",
+  "generalizable_rule_candidate": "危机现场先确认伤情，再让决策者承担可见风险以建立沟通资格",
+  "coverage_method": "full_source_chapter_read_first_pass",
+  "source_read_coverage": 1,
+  "source_lines_read": 95,
+  "source_chars_read": 2329,
+  "source_blocks": [
+    {
+      "start_line": 200908,
+      "end_line": 201002,
+      "status": "read_and_analyzed_first_pass"
+    }
+  ],
+  "evidence_refs": [
+    {
+      "start_line": 200908,
+      "end_line": 201002,
+      "abstract_evidence": "完整正文已读取并抽象。"
+    }
+  ],
+  "not_for_training": true
+}
