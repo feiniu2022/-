@@ -1,0 +1,54 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_2244",
+  "chapter_no": 2244,
+  "chapter_key": "chapter_2244",
+  "title": "没得谈了？",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 175762,
+    "end_line": 175824
+  },
+  "version": "book06.semantic.v2.full_coverage",
+  "visibility": "author_visible",
+  "confidence": "pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "主角要求调查中间人背后的资金和指使关系，并向市长表明要清除长期房地产利益集团、为受害者和城市发展负责；他同时劝市长主动配合。",
+  "protagonist_goal": "把调查目标明确为清除利益链并修复公共信任",
+  "protagonist_choice": "提出主动交代和配合调查的出口，同时拒绝停止调查",
+  "obstacle": "利益集团的反扑、市长的权力自保与受害者追责需求",
+  "causal_chain": [
+    "利益集团的反扑、市长的权力自保与受害者追责需求",
+    "提出主动交代和配合调查的出口，同时拒绝停止调查",
+    "冲突从是否调查升级为是否接受组织清理，市长失去中间妥协空间"
+  ],
+  "ending_change": "冲突从是否调查升级为是否接受组织清理，市长失去中间妥协空间",
+  "cost_or_constraint": "本批已完整读取章节源文首轮；抽象卡不复制原文，仍待独立二审与人工复核。",
+  "next_pressure": "调查行动即将扩张到多个关联部门和利益节点",
+  "generalizable_rule_candidate": "在总攻前提供一次有条件的合作出口，能区分自救与顽抗",
+  "coverage_method": "full_source_chapter_read_first_pass",
+  "source_read_coverage": 1,
+  "source_lines_read": 63,
+  "source_chars_read": 2182,
+  "source_blocks": [
+    {
+      "start_line": 175762,
+      "end_line": 175824,
+      "status": "read_and_analyzed_first_pass"
+    }
+  ],
+  "evidence_refs": [
+    {
+      "start_line": 175762,
+      "end_line": 175824,
+      "abstract_evidence": "完整章节正文已读取；本卡依据章节全段的起始状态、行动选择、对抗反应与结束状态抽象。"
+    }
+  ],
+  "not_for_training": true
+}

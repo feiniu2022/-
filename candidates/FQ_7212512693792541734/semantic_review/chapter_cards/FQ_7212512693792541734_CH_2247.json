@@ -1,0 +1,54 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_2247",
+  "chapter_no": 2247,
+  "chapter_key": "chapter_2247",
+  "title": "太过巧合",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 175981,
+    "end_line": 176061
+  },
+  "version": "book06.semantic.v2.full_coverage",
+  "visibility": "author_visible",
+  "confidence": "pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "主角被带走后，家人和同事从信息不完整的通知中判断这并非普通偶然；时间点与调查突破重合，使政治反制的疑问成立但尚无结论。",
+  "protagonist_goal": "在缺少明确指控时组织家人与同事获取可靠信息",
+  "protagonist_choice": "让身边人核实带离原因和程序，不把巧合直接当成定罪或阴谋证据",
+  "obstacle": "省级纪律程序、调查突破和家属焦虑叠加",
+  "causal_chain": [
+    "省级纪律程序、调查突破和家属焦虑叠加",
+    "让身边人核实带离原因和程序，不把巧合直接当成定罪或阴谋证据",
+    "主角的去向和罪名都处于未知状态，周茜开始寻求能够提供程序帮助的上级关系"
+  ],
+  "ending_change": "主角的去向和罪名都处于未知状态，周茜开始寻求能够提供程序帮助的上级关系",
+  "cost_or_constraint": "本批已完整读取章节源文首轮；抽象卡不复制原文，仍待独立二审与人工复核。",
+  "next_pressure": "是否存在针对调查的反制需要等待事实和正式通知",
+  "generalizable_rule_candidate": "不确定事件要把事实、时间关联和推断分开记录",
+  "coverage_method": "full_source_chapter_read_first_pass",
+  "source_read_coverage": 1,
+  "source_lines_read": 81,
+  "source_chars_read": 2240,
+  "source_blocks": [
+    {
+      "start_line": 175981,
+      "end_line": 176061,
+      "status": "read_and_analyzed_first_pass"
+    }
+  ],
+  "evidence_refs": [
+    {
+      "start_line": 175981,
+      "end_line": 176061,
+      "abstract_evidence": "完整章节正文已读取；本卡依据章节全段的起始状态、行动选择、对抗反应与结束状态抽象。"
+    }
+  ],
+  "not_for_training": true
+}
