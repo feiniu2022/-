@@ -1,0 +1,98 @@
+{
+  "qa_type": "independent_qa",
+  "qa_version": "independent_qa_v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0332",
+  "chapter_no": 332,
+  "chapter_title": "第332章 我批准的",
+  "status": "needs_revision",
+  "training_eligible": false,
+  "original_card_untouched": true,
+  "source": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "line_range": [
+      30552,
+      30636
+    ],
+    "source_refs_boundary": {
+      "status": "verified",
+      "evidence": "章节首行=30552、末行=30636；与授权源main blob一致，范围未跨章。"
+    }
+  },
+  "compared_records": {
+    "candidate_card_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0332.json",
+    "candidate_card_baseline_commit": "82266daaec39b7c485336137d59fae60a742d790",
+    "primary_audit_path": "candidates/FQ_7501902210347830334/semantic_review/chapter_audits/FQ_7501902210347830334_CH_0332.json",
+    "primary_audit_status": "primary_source_evidence_audit",
+    "primary_audit_semantic_match": "supported_by_source_context",
+    "primary_audit_commit": "82266daaec39b7c485336137d59fae60a742d790"
+  },
+  "field_evidence": {
+    "perspective_or_decision_owner": {
+      "status": "supported",
+      "evidence": "李修远／云彦昌"
+    },
+    "protagonist_and_action": {
+      "status": "supported",
+      "evidence": "提前在廉政会议门口等候，接过云彦昌物品；面对俞宏宇的打趣接受其特批旁听；回办公室泡茶并提醒出发，出车前通知张俊材组织工商局迎接。"
+    },
+    "obstacle_or_resistance": {
+      "status": "supported",
+      "evidence": "秘书既要体现细致又不能显得越位；朱威也在争取接近云彦昌，工商局必须在县长到达前完成接待准备。"
+    },
+    "action_reaction": {
+      "status": "supported",
+      "evidence": "俞宏宇批准李修远参加廉政会议；李修远按时安排车辆、茶水和迎检通知，张俊材随即组织局党委成员和科室准备。"
+    },
+    "gain_cost": {
+      "status": "supported",
+      "evidence": "收益是获得县委书记特批的政治可见度、云彦昌更强的信任以及控制接待节奏的机会；代价是曝光提高、朱威竞争加剧、迎检准备的执行压力。"
+    },
+    "relationship_change": {
+      "status": "supported",
+      "evidence": "俞宏宇以玩笑形式认可李修远；云彦昌对其细致更满意；庞志峰担忧李修远被领导留住；张俊材接受其通知并执行。"
+    },
+    "information_change": {
+      "status": "supported",
+      "evidence": "周围领导看到李修远得到特批；张俊材知道云彦昌即将到访；工商局全员知道迎检任务，但检查结果未知。"
+    },
+    "ending_change": {
+      "status": "supported",
+      "evidence": "工商局由静转动、全面进入迎检状态，县长车辆正在驶往现场。"
+    },
+    "next_pressure": {
+      "status": "supported",
+      "evidence": "工商局门口的站位、握手和现场检查将检验李修远与张俊材的安排。"
+    },
+    "character_knowledge_scope": {
+      "status": "supported",
+      "evidence": "李修远掌握出发时间；朱威只知道县长到访和接待机会；俞宏宇知道自己已特批；工商局其他科室只知道迎检安排。"
+    },
+    "future_information_leakage": {
+      "status": "none_detected",
+      "evidence": "复核该章完整授权源及相邻章节边界；未把后续结果当成本章已发生事实。"
+    },
+    "reversal_or_out_of_order": {
+      "status": "none_detected",
+      "evidence": "章节首行=30552、末行=30636；章节边界闭合，无倒置或跨章拼接。"
+    },
+    "source_refs_boundary": {
+      "status": "verified",
+      "evidence": "章节首行=30552、末行=30636；与授权源main blob一致，范围未跨章。"
+    }
+  },
+  "candidate_card_gaps": [
+    "首轮chapter_card主要由章名和通用模板占位，未准确记录本章主动选择/行动反应、具体阻力、收益与代价、关系和信息变化、章末状态、下一压力、角色知情边界。"
+  ],
+  "primary_audit_notes": [
+    "候选卡把本章概括为泛化工作压力，漏掉特批旁听、通知链和迎检尚未开始的边界。"
+  ],
+  "decision": {
+    "reason": "授权源行范围与candidate source_refs一致且章节边界闭合；首轮结构卡仍是章名驱动的泛化占位，未覆盖本次要求的完整字段，因此标记needs_revision，不修改原卡，不进入训练库。",
+    "source_conflict": false,
+    "failure": false
+  }
+}
