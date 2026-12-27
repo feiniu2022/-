@@ -1,0 +1,187 @@
+{
+  "book_id": "FQ_7501902210347830334",
+  "base_commit": "349aff78b8c754bfce774600b689a66b4cf34f82",
+  "source_blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+  "source_path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+  "version": "source_evidence_audit_v2",
+  "status": "partial",
+  "stage": "semantic_primary_pass",
+  "previous_structural_total": 1764,
+  "headings_matched": 20,
+  "distinct_source_grounded_semantic_audits": 20,
+  "first": 1191,
+  "last": 1210,
+  "failed_in_this_batch": 0,
+  "independent_semantic_reviewed_in_this_batch": 0,
+  "human_reviewed_in_this_batch": 0,
+  "cumulative_source_evidence_audits_since_91": 1120,
+  "source_read_scope": "1191–1210逐章读取全部非空正文，0空正文，不是抽样。包含标题的非空总行数809，其中正文789。",
+  "boundary_check": {
+    "previous_end_line": 101746,
+    "current_first_line": 101747,
+    "current_last_line": 103424,
+    "next_chapter_first_line": 103425,
+    "continuous": true
+  },
+  "source_nonblank_line_counts": {
+    "1191": 42,
+    "1192": 30,
+    "1193": 34,
+    "1194": 42,
+    "1195": 42,
+    "1196": 39,
+    "1197": 44,
+    "1198": 37,
+    "1199": 40,
+    "1200": 43,
+    "1201": 39,
+    "1202": 41,
+    "1203": 43,
+    "1204": 47,
+    "1205": 47,
+    "1206": 37,
+    "1207": 43,
+    "1208": 34,
+    "1209": 43,
+    "1210": 42
+  },
+  "source_nonblank_body_line_counts": {
+    "1191": 41,
+    "1192": 29,
+    "1193": 33,
+    "1194": 41,
+    "1195": 41,
+    "1196": 38,
+    "1197": 43,
+    "1198": 36,
+    "1199": 39,
+    "1200": 42,
+    "1201": 38,
+    "1202": 40,
+    "1203": 42,
+    "1204": 46,
+    "1205": 46,
+    "1206": 36,
+    "1207": 42,
+    "1208": 33,
+    "1209": 42,
+    "1210": 41
+  },
+  "source_nonblank_line_total": 809,
+  "source_nonblank_body_line_total": 789,
+  "card_path": "candidates/FQ_7501902210347830334/semantic_review/chapters1191_1210_semantic_cards_v2.jsonl",
+  "previous_candidate_path": null,
+  "previous_partial_audits_preserved": [],
+  "notes": [
+    "保持正式卡和既有候选不变；v2逐章独立重读来源并提取抽象语义，不覆盖旧版。",
+    "本批是来源证据初审候选，未独立二审或人工审核，不训练。",
+    "base_commit为本批生成前读取的最新分支HEAD。"
+  ],
+  "unreviewed_in_preparse_range_after_this_batch": {
+    "first": 1211,
+    "last": 1764,
+    "count": 554
+  },
+  "chapter_audits": [
+    {
+      "chapter_id": "FQ_7501902210347830334_CH_1191",
+      "chapter_no": 1191,
+      "path": "candidates/FQ_7501902210347830334/semantic_review/chapter_audits/FQ_7501902210347830334_CH_1191_v2.json"
+    },
+    {
+      "chapter_id": "FQ_7501902210347830334_CH_1192",
+      "chapter_no": 1192,
+      "path": "candidates/FQ_7501902210347830334/semantic_review/chapter_audits/FQ_7501902210347830334_CH_1192_v2.json"
+    },
+    {
+      "chapter_id": "FQ_7501902210347830334_CH_1193",
+      "chapter_no": 1193,
+      "path": "candidates/FQ_7501902210347830334/semantic_review/chapter_audits/FQ_7501902210347830334_CH_1193_v2.json"
+    },
+    {
+      "chapter_id": "FQ_7501902210347830334_CH_1194",
+      "chapter_no": 1194,
+      "path": "candidates/FQ_7501902210347830334/semantic_review/chapter_audits/FQ_7501902210347830334_CH_1194_v2.json"
+    },
+    {
+      "chapter_id": "FQ_7501902210347830334_CH_1195",
+      "chapter_no": 1195,
+      "path": "candidates/FQ_7501902210347830334/semantic_review/chapter_audits/FQ_7501902210347830334_CH_1195_v2.json"
+    },
+    {
+      "chapter_id": "FQ_7501902210347830334_CH_1196",
+      "chapter_no": 1196,
+      "path": "candidates/FQ_7501902210347830334/semantic_review/chapter_audits/FQ_7501902210347830334_CH_1196_v2.json"
+    },
+    {
+      "chapter_id": "FQ_7501902210347830334_CH_1197",
+      "chapter_no": 1197,
+      "path": "candidates/FQ_7501902210347830334/semantic_review/chapter_audits/FQ_7501902210347830334_CH_1197_v2.json"
+    },
+    {
+      "chapter_id": "FQ_7501902210347830334_CH_1198",
+      "chapter_no": 1198,
+      "path": "candidates/FQ_7501902210347830334/semantic_review/chapter_audits/FQ_7501902210347830334_CH_1198_v2.json"
+    },
+    {
+      "chapter_id": "FQ_7501902210347830334_CH_1199",
+      "chapter_no": 1199,
+      "path": "candidates/FQ_7501902210347830334/semantic_review/chapter_audits/FQ_7501902210347830334_CH_1199_v2.json"
+    },
+    {
+      "chapter_id": "FQ_7501902210347830334_CH_1200",
+      "chapter_no": 1200,
+      "path": "candidates/FQ_7501902210347830334/semantic_review/chapter_audits/FQ_7501902210347830334_CH_1200_v2.json"
+    },
+    {
+      "chapter_id": "FQ_7501902210347830334_CH_1201",
+      "chapter_no": 1201,
+      "path": "candidates/FQ_7501902210347830334/semantic_review/chapter_audits/FQ_7501902210347830334_CH_1201_v2.json"
+    },
+    {
+      "chapter_id": "FQ_7501902210347830334_CH_1202",
+      "chapter_no": 1202,
+      "path": "candidates/FQ_7501902210347830334/semantic_review/chapter_audits/FQ_7501902210347830334_CH_1202_v2.json"
+    },
+    {
+      "chapter_id": "FQ_7501902210347830334_CH_1203",
+      "chapter_no": 1203,
+      "path": "candidates/FQ_7501902210347830334/semantic_review/chapter_audits/FQ_7501902210347830334_CH_1203_v2.json"
+    },
+    {
+      "chapter_id": "FQ_7501902210347830334_CH_1204",
+      "chapter_no": 1204,
+      "path": "candidates/FQ_7501902210347830334/semantic_review/chapter_audits/FQ_7501902210347830334_CH_1204_v2.json"
+    },
+    {
+      "chapter_id": "FQ_7501902210347830334_CH_1205",
+      "chapter_no": 1205,
+      "path": "candidates/FQ_7501902210347830334/semantic_review/chapter_audits/FQ_7501902210347830334_CH_1205_v2.json"
+    },
+    {
+      "chapter_id": "FQ_7501902210347830334_CH_1206",
+      "chapter_no": 1206,
+      "path": "candidates/FQ_7501902210347830334/semantic_review/chapter_audits/FQ_7501902210347830334_CH_1206_v2.json"
+    },
+    {
+      "chapter_id": "FQ_7501902210347830334_CH_1207",
+      "chapter_no": 1207,
+      "path": "candidates/FQ_7501902210347830334/semantic_review/chapter_audits/FQ_7501902210347830334_CH_1207_v2.json"
+    },
+    {
+      "chapter_id": "FQ_7501902210347830334_CH_1208",
+      "chapter_no": 1208,
+      "path": "candidates/FQ_7501902210347830334/semantic_review/chapter_audits/FQ_7501902210347830334_CH_1208_v2.json"
+    },
+    {
+      "chapter_id": "FQ_7501902210347830334_CH_1209",
+      "chapter_no": 1209,
+      "path": "candidates/FQ_7501902210347830334/semantic_review/chapter_audits/FQ_7501902210347830334_CH_1209_v2.json"
+    },
+    {
+      "chapter_id": "FQ_7501902210347830334_CH_1210",
+      "chapter_no": 1210,
+      "path": "candidates/FQ_7501902210347830334/semantic_review/chapter_audits/FQ_7501902210347830334_CH_1210_v2.json"
+    }
+  ]
+}
