@@ -1,0 +1,98 @@
+{
+  "qa_type": "independent_qa",
+  "qa_version": "independent_qa_v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0349",
+  "chapter_no": 349,
+  "chapter_title": "第349章 该防备的要防备",
+  "status": "needs_revision",
+  "training_eligible": false,
+  "original_card_untouched": true,
+  "source": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "line_range": [
+      32097,
+      32203
+    ],
+    "source_refs_boundary": {
+      "status": "verified",
+      "evidence": "章节首行=32097、末行=32203；与授权源main blob一致，范围未跨章。"
+    }
+  },
+  "compared_records": {
+    "candidate_card_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0349.json",
+    "candidate_card_baseline_commit": "82266daaec39b7c485336137d59fae60a742d790",
+    "primary_audit_path": "candidates/FQ_7501902210347830334/semantic_review/chapter_audits/FQ_7501902210347830334_CH_0349.json",
+    "primary_audit_status": "primary_source_evidence_audit",
+    "primary_audit_semantic_match": "supported_by_source_context",
+    "primary_audit_commit": "82266daaec39b7c485336137d59fae60a742d790"
+  },
+  "field_evidence": {
+    "perspective_or_decision_owner": {
+      "status": "supported",
+      "evidence": "李修远／吴依依／李博阳"
+    },
+    "protagonist_and_action": {
+      "status": "supported",
+      "evidence": "让李博阳替王志涛结账并追查其被灌醉原因；听吴依依说谷凡蕾欣赏朱威后，决定不以未经证实的改龄传言去提醒谷凡蕾；入住前仔细检查家属院房子，确认无异常后致电杨少妇致谢。"
+    },
+    "obstacle_or_resistance": {
+      "status": "supported",
+      "evidence": "王志涛在乡镇被下属压制但必须自己成长；谷凡蕾偏向朱威，贸然上眼药可能适得其反；住房虽信任杨少妇仍有监控或安全风险。"
+    },
+    "action_reaction": {
+      "status": "supported",
+      "evidence": "李修远选择暂不向谷凡蕾透露改龄传言，把重心放回组织常委会和自身能拦的范围；他对房屋逐项检查后才接受杨少妇的布置。"
+    },
+    "gain_cost": {
+      "status": "supported",
+      "evidence": "收益是避免给吴依依和谷凡蕾留下反作用，同时确认临时住房安全；代价是朱威继续保有谷凡蕾支持，王志涛的冲突被留给其自我磨合。"
+    },
+    "relationship_change": {
+      "status": "supported",
+      "evidence": "李博阳受托关注王志涛；吴依依向李修远提供谷凡蕾态度并接受不再提醒；杨少妇获得感谢但未被怀疑。"
+    },
+    "information_change": {
+      "status": "supported",
+      "evidence": "李修远知道谷凡蕾喜欢朱威且不宜用捕风捉影线索；他确认房屋没有明显监控，但没有查清朱威全部事实。"
+    },
+    "ending_change": {
+      "status": "supported",
+      "evidence": "房屋检查完成，李修远打电话感谢杨少妇；局长考察和王志涛问题均未结案。"
+    },
+    "next_pressure": {
+      "status": "supported",
+      "evidence": "组织部考察以及年向文对接班人的推荐将推进，朱威仍可能争取谷凡蕾。"
+    },
+    "character_knowledge_scope": {
+      "status": "supported",
+      "evidence": "吴依依知道谷凡蕾态度；谷凡蕾不知道李修远手中的年龄传闻；王志涛不知道李修远已判断其下属不服。"
+    },
+    "future_information_leakage": {
+      "status": "none_detected",
+      "evidence": "复核该章完整授权源及相邻章节边界；未把后续结果当成本章已发生事实。"
+    },
+    "reversal_or_out_of_order": {
+      "status": "none_detected",
+      "evidence": "章节首行=32097、末行=32203；章节边界闭合，无倒置或跨章拼接。"
+    },
+    "source_refs_boundary": {
+      "status": "verified",
+      "evidence": "章节首行=32097、末行=32203；与授权源main blob一致，范围未跨章。"
+    }
+  },
+  "candidate_card_gaps": [
+    "首轮chapter_card主要由章名和通用模板占位，未准确记录本章主动选择/行动反应、具体阻力、收益与代价、关系和信息变化、章末状态、下一压力、角色知情边界。"
+  ],
+  "primary_audit_notes": [
+    "不能将谷凡蕾支持写成最终提名，也不能把检查房屋写成已排除所有安全风险。"
+  ],
+  "decision": {
+    "reason": "授权源行范围与candidate source_refs一致且章节边界闭合；首轮结构卡仍是章名驱动的泛化占位，未覆盖本次要求的完整字段，因此标记needs_revision，不修改原卡，不进入训练库。",
+    "source_conflict": false,
+    "failure": false
+  }
+}
