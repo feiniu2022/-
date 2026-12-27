@@ -1,0 +1,36 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_1584",
+  "chapter_no": 1584,
+  "chapter_key": "chapter_1584",
+  "title": "chapter_1584",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 120100,
+    "end_line": 120186
+  },
+  "version": "book06.semantic.v2",
+  "visibility": "author_visible",
+  "confidence": "limited_pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "辨别保护与程序；家庭线出现主动保护选择。",
+  "protagonist_goal": "辨别保护与程序",
+  "protagonist_choice": "拒绝把个人救援当成唯一出口",
+  "obstacle": "同僚立场发生分化",
+  "causal_chain": [
+    "同僚立场发生分化",
+    "拒绝把个人救援当成唯一出口",
+    "家庭线出现主动保护选择"
+  ],
+  "ending_change": "家庭线出现主动保护选择",
+  "cost_or_constraint": "私人与制度诉求冲突",
+  "next_pressure": "援助是否越界",
+  "generalizable_rule_candidate": "支持者不应抹去公共程序边界",
+  "not_for_training": true
+}

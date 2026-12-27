@@ -1,0 +1,36 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_1565",
+  "chapter_no": 1565,
+  "chapter_key": "chapter_1565",
+  "title": "chapter_1565",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 118693,
+    "end_line": 118763
+  },
+  "version": "book06.semantic.v2",
+  "visibility": "author_visible",
+  "confidence": "limited_pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "推进既定公共工程；建设进入可观察阶段。",
+  "protagonist_goal": "推进既定公共工程",
+  "protagonist_choice": "通过阶段启动展示进展",
+  "obstacle": "基础设施需要长期资金",
+  "causal_chain": [
+    "基础设施需要长期资金",
+    "通过阶段启动展示进展",
+    "建设进入可观察阶段"
+  ],
+  "ending_change": "建设进入可观察阶段",
+  "cost_or_constraint": "资金缺口仍未解决",
+  "next_pressure": "下一轮资源能否取得",
+  "generalizable_rule_candidate": "阶段回报必须留下剩余约束",
+  "not_for_training": true
+}

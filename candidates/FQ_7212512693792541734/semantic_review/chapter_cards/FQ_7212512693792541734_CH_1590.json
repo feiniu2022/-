@@ -1,0 +1,36 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_1590",
+  "chapter_no": 1590,
+  "chapter_key": "chapter_1590",
+  "title": "chapter_1590",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 120600,
+    "end_line": 120656
+  },
+  "version": "book06.semantic.v2",
+  "visibility": "author_visible",
+  "confidence": "limited_pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "面对进一步施压；危机进入等待后果的悬念。",
+  "protagonist_goal": "面对进一步施压",
+  "protagonist_choice": "坚持不以不实陈述换短期脱困",
+  "obstacle": "审查者继续施加不当压力",
+  "causal_chain": [
+    "审查者继续施加不当压力",
+    "坚持不以不实陈述换短期脱困",
+    "危机进入等待后果的悬念"
+  ],
+  "ending_change": "危机进入等待后果的悬念",
+  "cost_or_constraint": "人身和程序风险上升",
+  "next_pressure": "下一阶段是否发生独立复核",
+  "generalizable_rule_candidate": "把胁迫呈现为问题而非有效策略",
+  "not_for_training": true
+}

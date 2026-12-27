@@ -1,0 +1,36 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_1581",
+  "chapter_no": 1581,
+  "chapter_key": "chapter_1581",
+  "title": "chapter_1581",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 119881,
+    "end_line": 119951
+  },
+  "version": "book06.semantic.v2",
+  "visibility": "author_visible",
+  "confidence": "limited_pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "面对证据缺口下的逼迫；压力转向个人口供。",
+  "protagonist_goal": "面对证据缺口下的逼迫",
+  "protagonist_choice": "保持陈述稳定而非猜测未来",
+  "obstacle": "审查者对材料不满意",
+  "causal_chain": [
+    "审查者对材料不满意",
+    "保持陈述稳定而非猜测未来",
+    "压力转向个人口供"
+  ],
+  "ending_change": "压力转向个人口供",
+  "cost_or_constraint": "程序与权利边界变重要",
+  "next_pressure": "口供会否被操控",
+  "generalizable_rule_candidate": "勿将胁迫描绘成合理取证",
+  "not_for_training": true
+}

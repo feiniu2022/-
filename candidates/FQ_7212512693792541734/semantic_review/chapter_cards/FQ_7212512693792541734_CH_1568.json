@@ -1,0 +1,36 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_1568",
+  "chapter_no": 1568,
+  "chapter_key": "chapter_1568",
+  "title": "chapter_1568",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 118912,
+    "end_line": 118996
+  },
+  "version": "book06.semantic.v2",
+  "visibility": "author_visible",
+  "confidence": "limited_pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "判断举报背后的不确定性；主角选择克制而非立即反击。",
+  "protagonist_goal": "判断举报背后的不确定性",
+  "protagonist_choice": "避免未经核实采取干预手段",
+  "obstacle": "舆论与举报动机不透明",
+  "causal_chain": [
+    "舆论与举报动机不透明",
+    "避免未经核实采取干预手段",
+    "主角选择克制而非立即反击"
+  ],
+  "ending_change": "主角选择克制而非立即反击",
+  "cost_or_constraint": "被动等待仍产生风险",
+  "next_pressure": "举报是否继续升级",
+  "generalizable_rule_candidate": "克制行为也应写成明确选择",
+  "not_for_training": true
+}

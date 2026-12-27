@@ -1,0 +1,36 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_1585",
+  "chapter_no": 1585,
+  "chapter_key": "chapter_1585",
+  "title": "chapter_1585",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 120187,
+    "end_line": 120267
+  },
+  "version": "book06.semantic.v2",
+  "visibility": "author_visible",
+  "confidence": "limited_pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "处理亲密关系的坚定表态；亲密关系因危机变得更明确。",
+  "protagonist_goal": "处理亲密关系的坚定表态",
+  "protagonist_choice": "承认家人的保护意愿",
+  "obstacle": "调查结论尚未确定",
+  "causal_chain": [
+    "调查结论尚未确定",
+    "承认家人的保护意愿",
+    "亲密关系因危机变得更明确"
+  ],
+  "ending_change": "亲密关系因危机变得更明确",
+  "cost_or_constraint": "情感承诺不等于事实判断",
+  "next_pressure": "如何在保护中守住规则",
+  "generalizable_rule_candidate": "关系强化与理性判断可以同时存在",
+  "not_for_training": true
+}

@@ -1,0 +1,36 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_1582",
+  "chapter_no": 1582,
+  "chapter_key": "chapter_1582",
+  "title": "chapter_1582",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 119952,
+    "end_line": 120040
+  },
+  "version": "book06.semantic.v2",
+  "visibility": "author_visible",
+  "confidence": "limited_pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "上级关注与家人支持同时出现；短暂亲密缓冲外部压力。",
+  "protagonist_goal": "上级关注与家人支持同时出现",
+  "protagonist_choice": "接受情感支持但不预判调查结论",
+  "obstacle": "职业危机延伸到家庭",
+  "causal_chain": [
+    "职业危机延伸到家庭",
+    "接受情感支持但不预判调查结论",
+    "短暂亲密缓冲外部压力"
+  ],
+  "ending_change": "短暂亲密缓冲外部压力",
+  "cost_or_constraint": "家庭承担持续担忧",
+  "next_pressure": "政治与家庭线如何共同收束",
+  "generalizable_rule_candidate": "情感支持应改变角色感受而非自动解决案件",
+  "not_for_training": true
+}

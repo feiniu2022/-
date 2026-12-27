@@ -1,0 +1,36 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_1563",
+  "chapter_no": 1563,
+  "chapter_key": "chapter_1563",
+  "title": "chapter_1563",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 118571,
+    "end_line": 118629
+  },
+  "version": "book06.semantic.v2",
+  "visibility": "author_visible",
+  "confidence": "limited_pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "寻找地方产业突破口；发展议题从抽象转向具体产品。",
+  "protagonist_goal": "寻找地方产业突破口",
+  "protagonist_choice": "听取基层提出的资源利用设想",
+  "obstacle": "本地资源出售和保存受限",
+  "causal_chain": [
+    "本地资源出售和保存受限",
+    "听取基层提出的资源利用设想",
+    "发展议题从抽象转向具体产品"
+  ],
+  "ending_change": "发展议题从抽象转向具体产品",
+  "cost_or_constraint": "产业条件尚不成熟",
+  "next_pressure": "产品能否形成市场",
+  "generalizable_rule_candidate": "地方优势需要与现实限制共同呈现",
+  "not_for_training": true
+}
