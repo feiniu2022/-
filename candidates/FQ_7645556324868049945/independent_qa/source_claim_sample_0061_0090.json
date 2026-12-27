@@ -1,0 +1,649 @@
+{
+  "schema_version": "independent_qa.semantic_sample_0061_0090.v1",
+  "book_id": "FQ_7645556324868049945",
+  "branch": "semantic-review-book07-20261228",
+  "source": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "path": "fulltext/read_urban_daily_都市日常/07_穿书反派，把阴湿女主养成病娇了_7645556324868049945.txt",
+    "ref": "main",
+    "blob_sha": "55ff33f1770bdabaa2d2eb546428e0de4b9931f5",
+    "line_convention": "1-based inclusive"
+  },
+  "candidate_sources": [
+    {
+      "path": "candidates/FQ_7645556324868049945/semantic_review/chunk_0061_0090.jsonl",
+      "blob_sha": "925a449fc6b38bbd892b4d7ab1bfc10040458aca"
+    },
+    {
+      "path": "candidates/FQ_7645556324868049945/semantic_review/chunk_0087_0090.jsonl",
+      "blob_sha": "ee4deb74e609d159ac76876328b9af91add7d768"
+    }
+  ],
+  "scope": {
+    "chapters_requested": [
+      61,
+      90
+    ],
+    "chapters_reviewed": 30,
+    "fully_supported": 25,
+    "partially_supported": 3,
+    "unsupported": 2,
+    "partial_chapters": [
+      67,
+      80,
+      86
+    ],
+    "unsupported_chapters": [
+      78,
+      79
+    ],
+    "source_headers_checked": 30,
+    "original_files_overwritten": 0,
+    "training_promotion": false,
+    "full_book_verified": false
+  },
+  "method": "逐章按source_range回到授权源TXT核对关键行动、时间边界和因果，不复制正文；独立QA不替代逐字段终审。",
+  "results": [
+    {
+      "physical_seq": 61,
+      "chapter_id": "FQ_7645556324868049945_CH_0061",
+      "title": "没兴趣",
+      "source_range": [
+        11181,
+        11333
+      ],
+      "candidate_summary": "林小小试图用酒店和暧昧承诺恢复对祁南的控制，祁南拒绝并把她推回叶凡；林小小第一次正面感到旧关系失去支配力。",
+      "verdict": "supported",
+      "source_evidence": [
+        11185,
+        11189,
+        11195,
+        11207
+      ],
+      "source_finding": "酒店暧昧提议被拒并被推回叶凡线，旧关系支配力下降",
+      "action": "no_correction"
+    },
+    {
+      "physical_seq": 62,
+      "chapter_id": "FQ_7645556324868049945_CH_0062",
+      "title": "我帮你挑",
+      "source_range": [
+        11334,
+        11532
+      ],
+      "candidate_summary": "夏柠柒为亲子活动挑选成熟穿搭，主动敲祁南房门确认他是否准备好；她的行动体现对共同活动的期待。",
+      "verdict": "supported",
+      "source_evidence": [
+        11344,
+        11354,
+        11496,
+        11506
+      ],
+      "source_finding": "女主挑选成熟亲子活动穿搭并替祁南挑衣",
+      "action": "no_correction"
+    },
+    {
+      "physical_seq": 63,
+      "chapter_id": "FQ_7645556324868049945_CH_0063",
+      "title": "不要说一个男人不行",
+      "source_range": [
+        11533,
+        11683
+      ],
+      "candidate_summary": "祁南和夏柠柒以父母身份进入亲子活动，苏晴和门卫的询问制造身份尴尬；两人开始承担对孩子的公开责任。",
+      "verdict": "supported",
+      "source_evidence": [
+        11551,
+        11555,
+        11561,
+        11569
+      ],
+      "source_finding": "门卫询问父母身份，苏晴牵两人入场并用父母姓名登记",
+      "action": "no_correction"
+    },
+    {
+      "physical_seq": 64,
+      "chapter_id": "FQ_7645556324868049945_CH_0064",
+      "title": "三人两足",
+      "source_range": [
+        11684,
+        11852
+      ],
+      "candidate_summary": "祁南为争取积分报名三人两足项目，和夏柠柒、苏晴讨论搭档安排；他用玩笑缓和尴尬，女主承担更多照料角色。",
+      "verdict": "supported",
+      "source_evidence": [
+        11686,
+        11688,
+        11694,
+        11832
+      ],
+      "source_finding": "为积分报名三人两足并讨论活动安排",
+      "action": "no_correction"
+    },
+    {
+      "physical_seq": 65,
+      "chapter_id": "FQ_7645556324868049945_CH_0065",
+      "title": "Q弹兔兔",
+      "source_range": [
+        11853,
+        12013
+      ],
+      "candidate_summary": "三人两足比赛中，苏晴与其他孩子比较家长实力，祁南和夏柠柒完成比赛；祁南的身体化玩笑再次让女主羞恼。",
+      "verdict": "supported",
+      "source_evidence": [
+        11857,
+        11873,
+        11887,
+        11901,
+        12001
+      ],
+      "source_finding": "孩子比较家长实力，比赛完成且祁南出现身体化视线",
+      "action": "no_correction"
+    },
+    {
+      "physical_seq": 66,
+      "chapter_id": "FQ_7645556324868049945_CH_0066",
+      "title": "一起吃吗？",
+      "source_range": [
+        12014,
+        12206
+      ],
+      "candidate_summary": "比赛结束后，夏柠柒揪住祁南的身体化评论反击，二人互相调侃；亲子活动的紧张转为私下暧昧。",
+      "verdict": "supported",
+      "source_evidence": [
+        12018,
+        12154,
+        12188,
+        12198
+      ],
+      "source_finding": "身体化评论引发反击，随后邀约共同吃火锅",
+      "action": "no_correction"
+    },
+    {
+      "physical_seq": 67,
+      "chapter_id": "FQ_7645556324868049945_CH_0067",
+      "title": "我害怕",
+      "source_range": [
+        12207,
+        12419
+      ],
+      "candidate_summary": "逛超市和准备晚餐时，夏柠柒得知祁南常去酒吧，出于嫉妒禁止他再吃某种食物和去夜场；控制欲首次明确浮出。",
+      "verdict": "partial",
+      "source_evidence": [
+        12221,
+        12225,
+        12227,
+        12231,
+        12387,
+        12401
+      ],
+      "source_finding": "明确禁止的是小龙虾；酒吧话题触发嫉妒，但本章没有明确禁止夜场",
+      "action": "tighten_claim"
+    },
+    {
+      "physical_seq": 68,
+      "chapter_id": "FQ_7645556324868049945_CH_0068",
+      "title": "帮我穿",
+      "source_range": [
+        12420,
+        12616
+      ],
+      "candidate_summary": "夏柠柒亲自做火锅并不断把食物夹给祁南，表面惩罚实则照顾；祁南接受她的关心并恢复日常相处。",
+      "verdict": "supported",
+      "source_evidence": [
+        12422,
+        12428,
+        12438,
+        12454,
+        12536
+      ],
+      "source_finding": "火锅夹菜与照料发生，鞋子相关互动延伸",
+      "action": "no_correction"
+    },
+    {
+      "physical_seq": 69,
+      "chapter_id": "FQ_7645556324868049945_CH_0069",
+      "title": "甜的",
+      "source_range": [
+        12617,
+        12801
+      ],
+      "candidate_summary": "祁南买糖葫芦与夏柠柒分享，酸甜口味引出轻松的互赠互动；两人在人群中保持暧昧距离。",
+      "verdict": "supported",
+      "source_evidence": [
+        12619,
+        12623,
+        12639,
+        12655,
+        12665,
+        12687
+      ],
+      "source_finding": "买糖葫芦、换食和酸甜互赠场景成立",
+      "action": "no_correction"
+    },
+    {
+      "physical_seq": 70,
+      "chapter_id": "FQ_7645556324868049945_CH_0070",
+      "title": "他的味道",
+      "source_range": [
+        12802,
+        12996
+      ],
+      "candidate_summary": "喷泉夜景中夏柠柒靠在祁南肩上睡着，醒后要求他只说自己的好话；亲密依赖和占有欲同时出现。",
+      "verdict": "supported",
+      "source_evidence": [
+        12804,
+        12810,
+        12818,
+        12986,
+        12990
+      ],
+      "source_finding": "喷泉后靠肩睡着、醒后提出只说好话",
+      "action": "no_correction"
+    },
+    {
+      "physical_seq": 71,
+      "chapter_id": "FQ_7645556324868049945_CH_0071",
+      "title": "只是条咸鱼",
+      "source_range": [
+        12997,
+        13171
+      ],
+      "candidate_summary": "回到祁家后，姜琴担心夏家报复，祁南安抚父母并透露夏柠柒不允许他恋爱；家庭从恐惧转为调侃。",
+      "verdict": "supported",
+      "source_evidence": [
+        13003,
+        13007,
+        13015,
+        13025,
+        13063
+      ],
+      "source_finding": "家庭担忧、恋爱限制和调侃安抚均在本章",
+      "action": "no_correction"
+    },
+    {
+      "physical_seq": 72,
+      "chapter_id": "FQ_7645556324868049945_CH_0072",
+      "title": "夺舍计划",
+      "source_range": [
+        13172,
+        13322
+      ],
+      "candidate_summary": "玲雅因家事离开，祁南决定复制原书商业路径并租下厂房；他从逃避转向主动建立独立资产。叶安苒则以暧昧逼问夏柠柒跨年经历。",
+      "verdict": "supported",
+      "source_evidence": [
+        13176,
+        13190,
+        13192,
+        13230,
+        13240,
+        13284
+      ],
+      "source_finding": "玲雅因家事离开，祁南租厂房，叶安苒逼问跨年",
+      "action": "no_correction"
+    },
+    {
+      "physical_seq": 73,
+      "chapter_id": "FQ_7645556324868049945_CH_0073",
+      "title": "老实交代",
+      "source_range": [
+        13323,
+        13489
+      ],
+      "candidate_summary": "叶安苒强迫夏柠柒交代跨年经历并分享成人向影视，逼问她是否想恋爱；夏柠柒第一次明确谈到对祁南的嫉妒和香水线索。",
+      "verdict": "supported",
+      "source_evidence": [
+        13325,
+        13345,
+        13359,
+        13447,
+        13453
+      ],
+      "source_finding": "暧昧逼问、恋爱话题和香水线索明确出现",
+      "action": "no_correction"
+    },
+    {
+      "physical_seq": 74,
+      "chapter_id": "FQ_7645556324868049945_CH_0074",
+      "title": "把她删了",
+      "source_range": [
+        13490,
+        13692
+      ],
+      "candidate_summary": "新学期女生向祁南表达感谢并请求联系方式，夏柠柒当场占座、限制交流；叶凡送早餐并成功加上她的联系方式，女主用反常热情回应。",
+      "verdict": "supported",
+      "source_evidence": [
+        13526,
+        13536,
+        13562,
+        13588,
+        13614,
+        13634
+      ],
+      "source_finding": "女生加联系方式、女主占座/限制聊天、叶凡早餐并加好友",
+      "action": "no_correction"
+    },
+    {
+      "physical_seq": 75,
+      "chapter_id": "FQ_7645556324868049945_CH_0075",
+      "title": "求我",
+      "source_range": [
+        13693,
+        13899
+      ],
+      "candidate_summary": "夏柠柒因祁南加女生而要求删除，提出自己也删除叶凡；祁南答应后获得考试辅导，关系交换继续以控制和条件为基础。",
+      "verdict": "supported",
+      "source_evidence": [
+        13719,
+        13845,
+        13849,
+        13885
+      ],
+      "source_finding": "要求删除并以辅导交换，关系保持条件化",
+      "action": "no_correction"
+    },
+    {
+      "physical_seq": 76,
+      "chapter_id": "FQ_7645556324868049945_CH_0076",
+      "title": "未命名草稿",
+      "source_range": [
+        13900,
+        14108
+      ],
+      "candidate_summary": "夏柠柒答应辅导祁南，二人共享耳机、骑车回公寓，身体距离自然缩短；祁南开始认真面对学业。",
+      "verdict": "supported",
+      "source_evidence": [
+        13938,
+        13946,
+        13962,
+        13982,
+        13996,
+        14557
+      ],
+      "source_finding": "共享耳机、骑车亲近与开始学习均有依据",
+      "action": "no_correction"
+    },
+    {
+      "physical_seq": 77,
+      "chapter_id": "FQ_7645556324868049945_CH_0077",
+      "title": "是我不配",
+      "source_range": [
+        14109,
+        14285
+      ],
+      "candidate_summary": "叶凡优化平台并诱导林小小继续贷款，项目即将遭遇监管；林小小的财务风险从情感依赖升级为现实债务。",
+      "verdict": "supported",
+      "source_evidence": [
+        14109,
+        14273,
+        14279
+      ],
+      "source_finding": "叶凡项目遭举报/整改，林小小财务风险线继续",
+      "action": "no_correction"
+    },
+    {
+      "physical_seq": 78,
+      "chapter_id": "FQ_7645556324868049945_CH_0078",
+      "title": "浴火重生?",
+      "source_range": [
+        14286,
+        14472
+      ],
+      "candidate_summary": "祁南对平台整改施压，夏柠柒在朋友建议下拍制服照并讨论奖惩；学习和暧昧奖励被混在一起。",
+      "verdict": "unsupported",
+      "source_evidence": [
+        14292,
+        14318,
+        14348,
+        14422,
+        14434
+      ],
+      "source_finding": "本章是平台整改、人脉与叶凡违规操作；制服拍照和奖惩出现在第82/83章",
+      "action": "replace_misaligned_summary"
+    },
+    {
+      "physical_seq": 79,
+      "chapter_id": "FQ_7645556324868049945_CH_0079",
+      "title": "错了错了",
+      "source_range": [
+        14473,
+        14665
+      ],
+      "candidate_summary": "夏柠柒以触碰作为学习奖励，祁南迅速完成重点；双方把身体接触当成奖惩工具，暧昧升级但同意边界模糊。",
+      "verdict": "unsupported",
+      "source_evidence": [
+        14495,
+        14537,
+        14549,
+        14557,
+        14601,
+        14637,
+        14613
+      ],
+      "source_finding": "本章实际是学习、做饭与制服幻想/惩罚抄题，不是触碰奖励",
+      "action": "replace_misaligned_summary"
+    },
+    {
+      "physical_seq": 80,
+      "chapter_id": "FQ_7645556324868049945_CH_0080",
+      "title": "比人脉?",
+      "source_range": [
+        14666,
+        14828
+      ],
+      "candidate_summary": "叶凡追加投入并诱导林小小借贷后，平台监管电话到来，危机即将爆发；林小小此前的投资判断被现实反噬。",
+      "verdict": "partial",
+      "source_evidence": [
+        14672,
+        14684,
+        14692,
+        14706,
+        14722,
+        14743
+      ],
+      "source_finding": "本章是叶凡宴请监管关系并确认创始人身份，未出现监管电话打断；危机为后续风险",
+      "action": "tighten_claim"
+    },
+    {
+      "physical_seq": 81,
+      "chapter_id": "FQ_7645556324868049945_CH_0081",
+      "title": "贷款",
+      "source_range": [
+        14829,
+        14975
+      ],
+      "candidate_summary": "林小小发现叶凡要为平台扩容并再次融资，叶凡要求她再投入三万元；她考虑贷款并诱导唐柔参与，财务依赖升级为共同风险。",
+      "verdict": "supported",
+      "source_evidence": [
+        14853,
+        14861,
+        14875,
+        14891,
+        14919
+      ],
+      "source_finding": "三万追加、贷款建议和决定贷款均有依据",
+      "action": "no_correction"
+    },
+    {
+      "physical_seq": 82,
+      "chapter_id": "FQ_7645556324868049945_CH_0082",
+      "title": "制服",
+      "source_range": [
+        14976,
+        15168
+      ],
+      "candidate_summary": "祁南继续上课并准备对平台整改，夏柠柒接受叶安苒建议拍制服照讨论奖惩；学习、事业和暧昧奖励被放在同一场景。",
+      "verdict": "supported",
+      "source_evidence": [
+        14978,
+        14990,
+        15014,
+        15018,
+        15026,
+        15162
+      ],
+      "source_finding": "课程/平台整改、制服照片和奖惩讨论同章",
+      "action": "no_correction"
+    },
+    {
+      "physical_seq": 83,
+      "chapter_id": "FQ_7645556324868049945_CH_0083",
+      "title": "暧昧",
+      "source_range": [
+        15169,
+        15371
+      ],
+      "candidate_summary": "夏柠柒用触碰作为祁南认真学习的奖励，祁南迅速掌握重点；双方把亲密接触当作谈判筹码，暧昧升级而同意边界不明。",
+      "verdict": "supported",
+      "source_evidence": [
+        15171,
+        15175,
+        15179,
+        15189
+      ],
+      "source_finding": "触碰奖励和学习迅速完成明确发生",
+      "action": "no_correction"
+    },
+    {
+      "physical_seq": 84,
+      "chapter_id": "FQ_7645556324868049945_CH_0084",
+      "title": "突发情况",
+      "source_range": [
+        15372,
+        15530
+      ],
+      "candidate_summary": "叶凡扩大平台、追加运营费用并让林小小继续背贷款，庆祝时监管电话打断；前期借贷和合规风险开始兑现。",
+      "verdict": "supported",
+      "source_evidence": [
+        15376,
+        15382,
+        15388,
+        15500,
+        15510
+      ],
+      "source_finding": "平台运营扩张、贷款和监管电话打断兑现风险",
+      "action": "no_correction"
+    },
+    {
+      "physical_seq": 85,
+      "chapter_id": "FQ_7645556324868049945_CH_0085",
+      "title": "出手相助",
+      "source_range": [
+        15531,
+        15701
+      ],
+      "candidate_summary": "祁南得知玲雅父亲留下高利贷，催收者以让她用身体抵债相威胁；他介入并考虑让玲雅管理厂房，救援与事业安排同时出现。",
+      "verdict": "supported",
+      "source_evidence": [
+        15533,
+        15551,
+        15559,
+        15575,
+        15645,
+        15661
+      ],
+      "source_finding": "高利贷以身体抵债相威胁，祁南抵押车辆并提议让玲雅管理创业项目",
+      "action": "no_correction"
+    },
+    {
+      "physical_seq": 86,
+      "chapter_id": "FQ_7645556324868049945_CH_0086",
+      "title": "猫质",
+      "source_range": [
+        15702,
+        15890
+      ],
+      "candidate_summary": "苏晴独自夜间到夏柠柒公寓，因祁南不辅导功课而赌气；儿童独行和监护缺位被喜剧化处理。",
+      "verdict": "partial",
+      "source_evidence": [
+        15744,
+        15752,
+        15766,
+        15776,
+        15800
+      ],
+      "source_finding": "苏晴自己来公寓找夏柠柒辅导并因祁南不辅导而赌气；‘夜间独行’表述需保守",
+      "action": "tighten_claim"
+    },
+    {
+      "physical_seq": 87,
+      "chapter_id": "FQ_7645556324868049945_CH_0087",
+      "title": "煤团",
+      "source_range": [
+        15891,
+        16103
+      ],
+      "candidate_summary": "祁南把黑猫送给夏柠柒并为先前触碰腿部道歉；猫成为礼物和重新接近的媒介。",
+      "verdict": "supported",
+      "source_evidence": [
+        15893,
+        15925,
+        15955,
+        15967,
+        15969
+      ],
+      "source_finding": "黑猫作为道歉礼物送给女主，触碰腿部被明确道歉",
+      "action": "no_correction"
+    },
+    {
+      "physical_seq": 88,
+      "chapter_id": "FQ_7645556324868049945_CH_0088",
+      "title": "月色真美",
+      "source_range": [
+        16104,
+        16322
+      ],
+      "candidate_summary": "夏柠柒在学习时替打瞌睡的祁南盖外套，未叫醒他；照顾从控制转成温和、无回报的行动。",
+      "verdict": "supported",
+      "source_evidence": [
+        16108,
+        16128,
+        16150,
+        16166
+      ],
+      "source_finding": "睡着、盖外套和互相照顾均有依据",
+      "action": "no_correction"
+    },
+    {
+      "physical_seq": 89,
+      "chapter_id": "FQ_7645556324868049945_CH_0089",
+      "title": "想听你弹",
+      "source_range": [
+        16323,
+        16539
+      ],
+      "candidate_summary": "祁南准备睡垫留在夏柠柒家辅导，二人以威胁和玩笑讨论夜间踩踏；空间边界被重新协商。",
+      "verdict": "supported",
+      "source_evidence": [
+        16331,
+        16335,
+        16345
+      ],
+      "source_finding": "睡垫、踩踏玩笑和边界重协商均有依据",
+      "action": "no_correction"
+    },
+    {
+      "physical_seq": 90,
+      "chapter_id": "FQ_7645556324868049945_CH_0090",
+      "title": "早餐",
+      "source_range": [
+        16540,
+        16726
+      ],
+      "candidate_summary": "苏晴晨读后，夏柠柒准备早餐并照顾两人；短暂家庭日常形成，学习和生活线暂时汇合。",
+      "verdict": "supported",
+      "source_evidence": [
+        16556,
+        16562,
+        16574,
+        16580,
+        16630,
+        16634
+      ],
+      "source_finding": "晨读、做早餐、照顾两人和合并学习生活线均有依据",
+      "action": "no_correction"
+    }
+  ],
+  "status": "candidate_needs_revision",
+  "critical_note": "第78–79章的候选摘要把第82–83章的制服/触碰奖励提前倒填；第80章将宴请监管关系写成监管电话打断；第67章把酒吧态度写成明确禁止夜场；第86章‘夜间独行’应改为保守表述。"
+}
