@@ -15,10 +15,10 @@
   "source_coverage": 1,
   "status": "completed_with_metadata_note",
   "semantic_status": "paused_rights_review_required",
-  "next_action": "暂停871–977，先核验源TXT作者声明与授权；保持223空正文失败与781–810模板异常",
+  "next_action": "暂停871–977；仅等待权属核验，不处理更多源章节",
   "source_blob_sha": "59a79317c8915975cebf2ab32b670b4b6b1e5018",
   "note": "Physical sequence 1..977 preserved. No chapter content invented for missing numbers.",
-  "updated_at": "2026-12-27T19:08:06.332Z",
+  "updated_at": "2026-12-27T19:09:52.204Z",
   "semantic_review": {
     "status": "paused_rights_review_required",
     "reviewed_ranges": [
@@ -670,8 +670,10 @@
     "quality_exceptions": [
       "semantic_review/qa/781_810_template_exception.json",
       "semantic_review/qa/source_rights_exception_861.json"
-    ]
+    ],
+    "rights_review_report": "rights_review/metadata_report.json"
   },
   "training_eligible": false,
-  "rights_status": "rights_review_required"
+  "rights_status": "rights_review_required",
+  "rights_review_report": "rights_review/metadata_report.json"
 }

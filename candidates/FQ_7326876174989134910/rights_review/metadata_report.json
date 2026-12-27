@@ -1,0 +1,53 @@
+{
+  "report_version": "book05.rights-review-metadata.v1",
+  "book_id": "FQ_7326876174989134910",
+  "title": "天眼风水师",
+  "scope": "metadata_only_non_training",
+  "status": "rights_review_required",
+  "training_eligible": false,
+  "source_identity": {
+    "source_ref": "main",
+    "source_path": "fulltext/read_urban_daily_都市日常/05_天眼风水师_7326876174989134910.txt",
+    "source_blob_sha": "59a79317c8915975cebf2ab32b670b4b6b1e5018",
+    "physical_sections": 977
+  },
+  "progress_snapshot": {
+    "structural_sections": "977/977",
+    "semantic_candidate_processed": "870/977",
+    "semantic_candidate_remaining": 107,
+    "independent_semantic_verified": null,
+    "failed_source_units": [
+      "sequence_223_empty_body"
+    ],
+    "template_exception_batch": "781-810"
+  },
+  "conflict": {
+    "conflict_type": "source_rights_assertion_vs_repository_license",
+    "evidence_location": {
+      "physical_sequence": 861,
+      "chapter_key": "chapter_866",
+      "source_span": {
+        "start_char": 1353711,
+        "end_char": 1353738
+      },
+      "offset_unit": "UTF-16, CRLF retained, half-open"
+    },
+    "evidence_kind": "source-internal authorial rights assertion",
+    "copied_source_text": false,
+    "resolution_status": "unresolved",
+    "assessment": "源文件内部的权属声明与仓库层级授权自述可能不一致；仅凭任一方不能确认完整训练许可范围。"
+  },
+  "safeguards": {
+    "future_source_processing": "paused",
+    "candidate_promotion": "blocked",
+    "cross_book_rule_extraction": "blocked",
+    "preserve_existing_candidates": true,
+    "do_not_invent_missing_sections": true
+  },
+  "required_resolution": [
+    "取得权利人或平台对本书用于结构分析、训练和商业用途的明确授权范围",
+    "确认仓库授权声明是否覆盖该具体作品、衍生版本及历史上传",
+    "在授权证据归档前，不把本书任何候选写入正式训练库"
+  ],
+  "note": "本报告只保存书籍元数据、进度和冲突位置，不保存原文摘录。"
+}
