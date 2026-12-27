@@ -1,0 +1,37 @@
+{
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0505",
+  "physical_sequence": 505,
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "chapter_first_line": 46453,
+    "chapter_last_line": 46537,
+    "evidence_lines": [
+      46463,
+      46483,
+      46503,
+      46533
+    ]
+  },
+  "comparison": {
+    "candidate_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0505.json",
+    "candidate_commit": "09248c2d04ca62967d23967b92de1a0ca5a36271",
+    "baseline_status": "candidate_needs_model_review"
+  },
+  "observed": {
+    "perspective_or_decision_owner": "李修远／周俊良／煤林村村干部",
+    "choice_and_obstacle": "李修远要求周建中邀请其他村干部共同吃饭并明确竞争规则，继续按项目表现分配未来机会；周俊良因落选失望离席。",
+    "consequence_or_change": "村干部被纳入统一的绩效竞争，周俊良暂时退出现场；李修远转入确认人员、机械和污染处理方案。"
+  },
+  "interpretation": {
+    "certainty_boundary_or_cost": "周俊良的离席不是公开反抗；“机会均等”在实际资源分配中仍由李修远掌握。",
+    "possible_writing_rule": "把亲缘关系让位于项目目标，并以公开竞争承接被剥夺的私人期待。"
+  },
+  "verification_scope": "本批按完整章节范围定位来源证据；语义判断是有来源的初审，不是逐句独立二审。",
+  "review_status": "primary_source_evidence_audit",
+  "independent_review": "pending",
+  "training_eligible": false,
+  "human_approved": false
+}
