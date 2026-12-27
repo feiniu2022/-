@@ -1,0 +1,55 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_2576",
+  "chapter_no": 2576,
+  "title": "男人都是骗子",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 205590,
+    "end_line": 205694
+  },
+  "version": "book06.semantic.v2.full_coverage",
+  "visibility": "author_visible",
+  "confidence": "pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "完整读取后的结构候选，抽象本章行动、阻力和后果。",
+  "protagonist_goal": "处理杨雨欣对家庭与情感的失望，避免给出虚假承诺",
+  "protagonist_choice": "倾听她讲述母亲被害和家族疏离，提供有限安慰而不承诺改变其家庭",
+  "obstacle": "杨雨欣长期孤独、不信任亲人，容易把秦峰的关心视作唯一救赎",
+  "opposing_force": "家族创伤与亲密关系依赖",
+  "causal_chain": [
+    "杨雨欣描述童年目睹母亲遇害",
+    "她解释出国和回沙洲的动机",
+    "秦峰试图安慰她与家人仍有联系",
+    "杨雨欣质疑自己是否拥有真正的家"
+  ],
+  "ending_change": "杨雨欣把秦峰当作少数关心她的人，情感依赖加深",
+  "cost_or_constraint": "秦峰无法替代她的家人，任何安慰都可能变成更深期待",
+  "next_pressure": "夜间露营将继续暴露两人的情感和安全脆弱点",
+  "generalizable_rule_candidate": "对创伤人物的安慰要承认痛苦而不许诺无法兑现的救赎",
+  "coverage_method": "full_source_chapter_read_first_pass",
+  "source_read_coverage": 1,
+  "source_lines_read": 105,
+  "source_chars_read": 2370,
+  "source_blocks": [
+    {
+      "start_line": 205590,
+      "end_line": 205694,
+      "status": "read_and_analyzed_first_pass"
+    }
+  ],
+  "evidence_refs": [
+    {
+      "start_line": 205590,
+      "end_line": 205694,
+      "abstract_evidence": "完整正文已读取并抽象。"
+    }
+  ],
+  "not_for_training": true
+}

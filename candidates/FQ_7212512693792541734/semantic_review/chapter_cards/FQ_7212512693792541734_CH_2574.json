@@ -1,0 +1,55 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_2574",
+  "chapter_no": 2574,
+  "title": "楼下的那辆车",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 205382,
+    "end_line": 205498
+  },
+  "version": "book06.semantic.v2.full_coverage",
+  "visibility": "author_visible",
+  "confidence": "pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "完整读取后的结构候选，抽象本章行动、阻力和后果。",
+  "protagonist_goal": "处理自己对杨雨欣露营承诺和职业边界的冲突",
+  "protagonist_choice": "起初拒绝赴约，发现杨雨欣一直等候后选择上车并当面说明不合适",
+  "obstacle": "杨雨欣以等待和梦想施压，秦峰已婚且担任公职，瓜田李下风险明显",
+  "opposing_force": "个人承诺、婚姻伦理与情感拉扯",
+  "causal_chain": [
+    "秦峰多次用工作借口推迟",
+    "杨雨欣坚持等到他下楼",
+    "秦峰说明已婚和公务身份的边界",
+    "最终因不愿失信而上车"
+  ],
+  "ending_change": "秦峰以道德解释为前提进入露营行程，关系从线上试探转为线下共处",
+  "cost_or_constraint": "兑现承诺本身创造更大误会和安全风险",
+  "next_pressure": "露营过程中两人会继续谈感情、家庭和杨家往事",
+  "generalizable_rule_candidate": "先明确边界再兑现承诺，能减少误解但不能消除关系风险",
+  "coverage_method": "full_source_chapter_read_first_pass",
+  "source_read_coverage": 1,
+  "source_lines_read": 117,
+  "source_chars_read": 2410,
+  "source_blocks": [
+    {
+      "start_line": 205382,
+      "end_line": 205498,
+      "status": "read_and_analyzed_first_pass"
+    }
+  ],
+  "evidence_refs": [
+    {
+      "start_line": 205382,
+      "end_line": 205498,
+      "abstract_evidence": "完整正文已读取并抽象。"
+    }
+  ],
+  "not_for_training": true
+}

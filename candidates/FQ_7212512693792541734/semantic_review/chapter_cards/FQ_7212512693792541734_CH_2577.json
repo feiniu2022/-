@@ -1,0 +1,55 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_2577",
+  "chapter_no": 2577,
+  "title": "我没有家",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 205695,
+    "end_line": 205779
+  },
+  "version": "book06.semantic.v2.full_coverage",
+  "visibility": "author_visible",
+  "confidence": "pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "完整读取后的结构候选，抽象本章行动、阻力和后果。",
+  "protagonist_goal": "在露营谈话中确认杨雨欣的家庭断裂与情感需求",
+  "protagonist_choice": "以‘坚强’而非‘可怜’评价她，听取其对父兄的彻底否定",
+  "obstacle": "杨雨欣拒绝亲情、缺乏安全感，秦峰的关注被她视作罕见情感资源",
+  "opposing_force": "杨家内部的暴力历史与杨雨欣的孤独",
+  "causal_chain": [
+    "她说明母亲去世后与父兄决裂",
+    "杨雨欣把自己定义为独立且不在乎他人眼光",
+    "她称秦峰是除母亲外唯一关心她的人",
+    "秦峰试图解释自己的关心并保持普通朋友定位"
+  ],
+  "ending_change": "杨雨欣的依赖和秦峰的自我防御同时上升，露营关系变得危险而亲密",
+  "cost_or_constraint": "两人饮酒且身处荒野，判断和边界控制能力下降",
+  "next_pressure": "夜间意外将把情感依赖转为生死救援",
+  "generalizable_rule_candidate": "人物宣称不需要家人时，真正需求往往会转移到唯一可信任对象",
+  "coverage_method": "full_source_chapter_read_first_pass",
+  "source_read_coverage": 1,
+  "source_lines_read": 85,
+  "source_chars_read": 2295,
+  "source_blocks": [
+    {
+      "start_line": 205695,
+      "end_line": 205779,
+      "status": "read_and_analyzed_first_pass"
+    }
+  ],
+  "evidence_refs": [
+    {
+      "start_line": 205695,
+      "end_line": 205779,
+      "abstract_evidence": "完整正文已读取并抽象。"
+    }
+  ],
+  "not_for_training": true
+}

@@ -1,0 +1,55 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_2578",
+  "chapter_no": 2578,
+  "title": "秦峰救我！",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 205780,
+    "end_line": 205874
+  },
+  "version": "book06.semantic.v2.full_coverage",
+  "visibility": "author_visible",
+  "confidence": "pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "完整读取后的结构候选，抽象本章行动、阻力和后果。",
+  "protagonist_goal": "在突发野外危险中保护杨雨欣并阻止悲剧",
+  "protagonist_choice": "听到呼救后立即离开帐篷持铲迎上野狼，把杨雨欣挡在身后",
+  "obstacle": "荒野缺乏救援，杨雨欣逃跑引来追逐，秦峰也没有可靠防护",
+  "opposing_force": "野外猛兽与两人的临时安全装备",
+  "causal_chain": [
+    "杨雨欣独自离开营地后遭遇狼",
+    "秦峰不顾穿着和酒意冲出帐篷",
+    "他让杨雨欣躲在身后并与狼对峙",
+    "通过扩大体态和声势迫使狼退走"
+  ],
+  "ending_change": "两人暂时脱离狼袭，秦峰承担保护者角色，杨雨欣产生强烈安全依赖",
+  "cost_or_constraint": "秦峰可能受伤，二人夜间继续暴露在荒野风险中",
+  "next_pressure": "杨雨欣会把救命经历转化为对秦峰的情感和债务承诺",
+  "generalizable_rule_candidate": "突发危机中的主动保护会重塑关系，但不等于授权越过长期边界",
+  "coverage_method": "full_source_chapter_read_first_pass",
+  "source_read_coverage": 1,
+  "source_lines_read": 95,
+  "source_chars_read": 2350,
+  "source_blocks": [
+    {
+      "start_line": 205780,
+      "end_line": 205874,
+      "status": "read_and_analyzed_first_pass"
+    }
+  ],
+  "evidence_refs": [
+    {
+      "start_line": 205780,
+      "end_line": 205874,
+      "abstract_evidence": "完整正文已读取并抽象。"
+    }
+  ],
+  "not_for_training": true
+}

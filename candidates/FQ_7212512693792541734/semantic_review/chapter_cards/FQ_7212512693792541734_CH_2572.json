@@ -1,0 +1,55 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_2572",
+  "chapter_no": 2572,
+  "title": "变成女强人",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 205196,
+    "end_line": 205292
+  },
+  "version": "book06.semantic.v2.full_coverage",
+  "visibility": "author_visible",
+  "confidence": "pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "完整读取后的结构候选，抽象本章行动、阻力和后果。",
+  "protagonist_goal": "在家庭边界下维持与旧关系的适当距离",
+  "protagonist_choice": "与前任李静和洪月分别联系，推动退股并确认洪月康复与工作成长",
+  "obstacle": "旧情、债务和家庭关系容易越过职业边界，个人资产还与旧关系绑定",
+  "opposing_force": "秦峰的家庭忠诚、旧情与私人责任",
+  "causal_chain": [
+    "秦峰要求李静尽快退出合伙生意",
+    "与洪月通话得知她已能独立组织慈善活动",
+    "确认洪月即将承担更大工作责任",
+    "他意识到联系洪月仍会动摇彼此边界"
+  ],
+  "ending_change": "秦峰确认洪月已成长为能独当一面的女性，但旧情联络重新打开情感风险",
+  "cost_or_constraint": "退出生意会影响洪月等人的利益安排，联系也可能破坏静默关系",
+  "next_pressure": "洪月会谈及债务与捐赠，秦峰需要明确关系定位",
+  "generalizable_rule_candidate": "处理旧关系要同时清理经济纽带和情感期待",
+  "coverage_method": "full_source_chapter_read_first_pass",
+  "source_read_coverage": 1,
+  "source_lines_read": 97,
+  "source_chars_read": 2350,
+  "source_blocks": [
+    {
+      "start_line": 205196,
+      "end_line": 205292,
+      "status": "read_and_analyzed_first_pass"
+    }
+  ],
+  "evidence_refs": [
+    {
+      "start_line": 205196,
+      "end_line": 205292,
+      "abstract_evidence": "完整正文已读取并抽象。"
+    }
+  ],
+  "not_for_training": true
+}
