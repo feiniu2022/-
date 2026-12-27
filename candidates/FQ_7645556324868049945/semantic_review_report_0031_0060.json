@@ -1,0 +1,144 @@
+{
+  "schema_version": "semantic_review.report.v1",
+  "book_id": "FQ_7645556324868049945",
+  "review_scope": {
+    "physical_start": 31,
+    "physical_end": 60,
+    "requested_chapters": 30,
+    "covered_chapters": 22,
+    "source_ref": "main",
+    "source_blob_sha": "55ff33f1770bdabaa2d2eb546428e0de4b9931f5"
+  },
+  "status": "completed_with_revision_notes",
+  "method": "chapter-level semantic contract audit by reading source ranges and preparse cards; abstract-only output",
+  "counts": {
+    "covered": 22,
+    "failed": 0,
+    "needs_revision": 1,
+    "pass_with_notes": 21,
+    "severity_counts": {
+      "medium": 14,
+      "low": 2,
+      "high": 5,
+      "critical": 1
+    },
+    "issue_code_counts": {
+      "body_objectification": 1,
+      "gift_dependency": 1,
+      "possessive_without_commitment": 1,
+      "appearance_ranking": 1,
+      "physical_contact_consent": 1,
+      "public_success_convenience": 1,
+      "boundary_testing": 1,
+      "wealth_as_access": 1,
+      "possessive_protection": 1,
+      "public_violence_risk": 1,
+      "identity_reveal_pacing": 1,
+      "secondary_character_reduction": 1,
+      "manipulative_friendship": 1,
+      "plot_leverage": 1,
+      "class_based_rejection": 1,
+      "emotional_insecurity": 1,
+      "wealth_gap": 1,
+      "intermediary_dependency": 1,
+      "anonymous_success_convenience": 1,
+      "abandonment_by_plot_logic": 1,
+      "misread_expectation": 1,
+      "consent_violation": 1,
+      "coercive_entry": 1,
+      "threatening_contact": 1,
+      "redemption_contradiction": 1,
+      "medical_advice_limit": 1,
+      "identity_convenience": 1,
+      "time_skip": 1,
+      "grandmother_separation": 1,
+      "protagonist_avoidance": 1,
+      "avoidance_arc": 1,
+      "glamorized_nightlife": 1,
+      "substance_normalization": 1,
+      "school_absence": 1,
+      "suicide_adjacent_fatalism": 1,
+      "suicide_adjacent_setting": 1,
+      "jealousy_without_communication": 1,
+      "voyeuristic_body_framing": 1,
+      "unresolved_absence": 1,
+      "manipulative_matchmaking": 1,
+      "female_agency_friction": 1,
+      "male_lead_commodification": 1
+    }
+  },
+  "global_findings": [
+    {
+      "severity": "critical",
+      "code": "consent_violation",
+      "chapters": [
+        44
+      ],
+      "finding": "第44章以阿嫲作为压力强行进入私人空间并握住女主脖子，重复前批第13章的救赎线边界问题，必须重写。"
+    },
+    {
+      "severity": "high",
+      "code": "plot_logic_over_relationship",
+      "chapters": [
+        43,
+        46,
+        60
+      ],
+      "finding": "祁南多次以原书剧情为理由退出或替女主安排关系，导致真实人物需求被降级为改命策略。"
+    },
+    {
+      "severity": "high",
+      "code": "age_sensitive_or_sexualized_comedy",
+      "chapters": [
+        31,
+        32,
+        54
+      ],
+      "finding": "身体凝视、未成年人面前的性暗示和内衣玩笑会削弱人物安全感与调性一致性。"
+    },
+    {
+      "severity": "high",
+      "code": "avoidance_and_fatalism",
+      "chapters": [
+        47,
+        48,
+        49,
+        50,
+        55,
+        56,
+        57
+      ],
+      "finding": "身份认亲后祁南用夜场、旷课和消极命运观逃避后果，需要现实代价与心理转折。"
+    },
+    {
+      "severity": "medium",
+      "code": "identity_and_time_skip",
+      "chapters": [
+        37,
+        42,
+        45,
+        46
+      ],
+      "finding": "夏家认亲证据链有效但推进很快，半个月跳跃压缩了阿嫲分离和女主自主适应。"
+    },
+    {
+      "severity": "medium",
+      "code": "wealth_and_class_shortcuts",
+      "chapters": [
+        35,
+        41,
+        42,
+        50,
+        55
+      ],
+      "finding": "豪门资源快速解决关系和事业问题，需加强授权、风险和主体性。"
+    }
+  ],
+  "strengths": [
+    "31至34章把共同舞台变成可见能力成果，关系推进有外部反馈。",
+    "37至46章将女主身份揭示与祁南家庭危机并置，主线 stakes 明显升级。",
+    "51至58章给夏柠柒、玲雅等配角更多主动情绪和生活愿望。",
+    "第60章女主用早餐反制撮合，体现她不再被动接受安排。"
+  ],
+  "next_action": "优先重写第44章；随后复核43、46、54、60章的边界和主体性，再处理47至50章的逃避线后果。"
+}
