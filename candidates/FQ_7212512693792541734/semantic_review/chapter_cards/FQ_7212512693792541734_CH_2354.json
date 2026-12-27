@@ -1,0 +1,54 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_2354",
+  "chapter_no": 2354,
+  "chapter_key": "chapter_2354",
+  "title": "湖边夜谈",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 185836,
+    "end_line": 185940
+  },
+  "version": "book06.semantic.v2.full_coverage",
+  "visibility": "author_visible",
+  "confidence": "pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "主角借湖区和矿产经济与陈国华深聊，识别沙洲经济脉络及陈国华与邵宏利、彭震之间的死敌关系；陈国华开始把自己当作潜在盟友。",
+  "protagonist_goal": "从经济史和个人处境中建立第一张地方权力地图",
+  "protagonist_choice": "让陈国华说明矿产、开发和派系关系，并指出其处境而不马上承诺保护",
+  "obstacle": "旧派系斗争、祁亚秋去世后的权力真空和办公室主任的生存危机",
+  "causal_chain": [
+    "旧派系斗争、祁亚秋去世后的权力真空和办公室主任的生存危机",
+    "让陈国华说明矿产、开发和派系关系，并指出其处境而不马上承诺保护",
+    "主角确认陈国华需要市长保护，自己也可利用其信息优势"
+  ],
+  "ending_change": "主角确认陈国华需要市长保护，自己也可利用其信息优势",
+  "cost_or_constraint": "本批已完整读取章节源文首轮；抽象卡不复制原文，仍待独立二审与人工复核。",
+  "next_pressure": "陈国华会提出更具体的立新集团和三股势力分析",
+  "generalizable_rule_candidate": "把经济项目作为派系关系入口，比直接问谁忠于谁更可靠",
+  "coverage_method": "full_source_chapter_read_first_pass",
+  "source_read_coverage": 1,
+  "source_lines_read": 105,
+  "source_chars_read": 2333,
+  "source_blocks": [
+    {
+      "start_line": 185836,
+      "end_line": 185940,
+      "status": "read_and_analyzed_first_pass"
+    }
+  ],
+  "evidence_refs": [
+    {
+      "start_line": 185836,
+      "end_line": 185940,
+      "abstract_evidence": "完整章节正文已读取；本卡依据章节全段的起始状态、行动选择、对抗反应与结束状态抽象。"
+    }
+  ],
+  "not_for_training": true
+}

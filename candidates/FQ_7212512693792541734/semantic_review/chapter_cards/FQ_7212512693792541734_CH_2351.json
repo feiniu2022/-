@@ -1,0 +1,54 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_2351",
+  "chapter_no": 2351,
+  "chapter_key": "chapter_2351",
+  "title": "宏利市长",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 185601,
+    "end_line": 185681
+  },
+  "version": "book06.semantic.v2.full_coverage",
+  "visibility": "author_visible",
+  "confidence": "pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "主角主动拜访常务副市长，带上简单茶礼并接受对方缺席会议的借口，以极低姿态换取第一次面对面交流。",
+  "protagonist_goal": "在班子敌意中争取副手的最低合作并避免过早对抗",
+  "protagonist_choice": "主动拜访、送茶、承认自己不了解沙洲，不在第一天争权",
+  "obstacle": "副市长的敌意、班子不合作和外来市长的信息劣势",
+  "causal_chain": [
+    "副市长的敌意、班子不合作和外来市长的信息劣势",
+    "主动拜访、送茶、承认自己不了解沙洲，不在第一天争权",
+    "主角把主动权暂时让出，换取了接近副手和观察其权力边界的机会"
+  ],
+  "ending_change": "主角把主动权暂时让出，换取了接近副手和观察其权力边界的机会",
+  "cost_or_constraint": "本批已完整读取章节源文首轮；抽象卡不复制原文，仍待独立二审与人工复核。",
+  "next_pressure": "表面合作会让副市长误判主角软弱，主角必须控制误判程度",
+  "generalizable_rule_candidate": "策略性让步要服务于信息获取，不能变成无条件交权",
+  "coverage_method": "full_source_chapter_read_first_pass",
+  "source_read_coverage": 1,
+  "source_lines_read": 81,
+  "source_chars_read": 2262,
+  "source_blocks": [
+    {
+      "start_line": 185601,
+      "end_line": 185681,
+      "status": "read_and_analyzed_first_pass"
+    }
+  ],
+  "evidence_refs": [
+    {
+      "start_line": 185601,
+      "end_line": 185681,
+      "abstract_evidence": "完整章节正文已读取；本卡依据章节全段的起始状态、行动选择、对抗反应与结束状态抽象。"
+    }
+  ],
+  "not_for_training": true
+}
