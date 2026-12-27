@@ -309,7 +309,7 @@
   },
   "status": "partial_semantic_review_first2590_candidates",
   "next_step": "Continue complete source coverage.",
-  "updated_at": "2026-12-27T21:11:47.721Z",
+  "updated_at": "2026-12-27T21:12:05.554Z",
   "model_review_status": "first_pass_only",
   "batches": [
     {
@@ -1656,7 +1656,7 @@
       "semantic_cards_regenerated": true,
       "coverage_method": "full_source_chapter_read_first_pass",
       "source_coverage": 1,
-      "source_lines_read": 1089,
+      "source_lines_read": 988,
       "source_chars_read": 23158,
       "status": "completed_needs_independent_second_pass"
     }
