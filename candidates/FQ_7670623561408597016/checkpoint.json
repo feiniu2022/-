@@ -38,7 +38,8 @@
     "candidates/FQ_7670623561408597016/semantic_review_batch_121_150.json",
     "candidates/FQ_7670623561408597016/semantic_review_batch_151_180.json",
     "candidates/FQ_7670623561408597016/semantic_review_batch_181_210.json",
-    "candidates/FQ_7670623561408597016/semantic_review_batch_211_240.json"
+    "candidates/FQ_7670623561408597016/semantic_review_batch_211_240.json",
+    "candidates/FQ_7670623561408597016/semantic_review_batch_241_270.json"
   ],
   "note": "content_commit_sha points to commit containing all distillation artifacts; checkpoint is updated in a follow-up commit.",
   "independent_verification": {
@@ -47,7 +48,7 @@
     "rows_verified": 280,
     "failure_count": 0
   },
-  "semantic_reviewed_chapters": 240,
+  "semantic_reviewed_chapters": 270,
   "semantic_review_type": "agent_structured_review",
   "semantic_batches": [
     {
@@ -383,6 +384,68 @@
         240
       ],
       "source_commit_blob": "4bef0f1403490f664b8c22d0b08b71c772edb3f4",
+      "branch": "semantic-review-book04-20261228"
+    },
+    {
+      "batch_id": "semantic-review-241-270",
+      "range": [
+        241,
+        270
+      ],
+      "completed": 30,
+      "needs_revision_chapters": [
+        241,
+        243,
+        244,
+        245,
+        246,
+        247,
+        248,
+        249,
+        251,
+        252,
+        253,
+        254,
+        255,
+        256,
+        258,
+        259,
+        262,
+        264,
+        265,
+        266,
+        267,
+        268,
+        269,
+        270
+      ],
+      "followup_chapters": [
+        241,
+        243,
+        244,
+        245,
+        246,
+        247,
+        248,
+        249,
+        251,
+        252,
+        253,
+        254,
+        255,
+        256,
+        258,
+        259,
+        262,
+        264,
+        265,
+        266,
+        267,
+        268,
+        269,
+        270
+      ],
+      "source_commit_blob": "5f17e67668d9155b5eeebf5c5c9698e95157d340",
       "branch": "semantic-review-book04-20261228"
     }
   ]

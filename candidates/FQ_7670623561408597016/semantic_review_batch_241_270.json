@@ -1,0 +1,1356 @@
+{
+  "batch_id": "semantic-review-241-270",
+  "book_id": "FQ_7670623561408597016",
+  "source_sha": "16b9dc5f2cf5116606fe3f0d7b15c1815282f27d",
+  "source_ref": "main",
+  "scope": {
+    "chapter_start": 241,
+    "chapter_end": 270,
+    "chapter_count": 30
+  },
+  "standard": {
+    "checks": [
+      "前后因果链",
+      "主角主动选择",
+      "阻力与代价",
+      "章末状态变化",
+      "信息隔离",
+      "追读钩子",
+      "与既有章节卡一致",
+      "环保/廉洁/食品健康/干部任用程序边界"
+    ],
+    "output_policy": "只存抽象结构，不复制正文、独特对白或长段落",
+    "semantic_model_reviewed": false,
+    "note": "这是结构化语义审计，不冒称外部模型或人工编辑终审。"
+  },
+  "chapters": [
+    {
+      "book_id": "FQ_7670623561408597016",
+      "chapter_no": 241,
+      "chapter_key": "ch_0241",
+      "title": "给我个说法",
+      "card_ref": {
+        "file": "candidates/FQ_7670623561408597016/chapter_cards.jsonl",
+        "line": 241,
+        "card_sha": "c03851b9e2d96328556501629687a7090d8ef9bd"
+      },
+      "semantic_review": {
+        "chapter_function": "事故责任与说法",
+        "prior_state": "工业园亲属特权和污染改革已经形成对旧班子的压力",
+        "trigger": "一起事故认定和方德明责任让主角要求书记给出说法",
+        "protagonist_choice": "坚持按事故、制度和干部责任处理，不接受人情解释",
+        "resistance": "事故认定、亲属关系和园区权力互相牵连",
+        "immediate_result": "方德明失去继续任职资格，改革从政策进入责任处置",
+        "next_pressure": "副职补位与工程投资",
+        "agency": "主动",
+        "information_control": {
+          "reader_can_confirm": [
+            "主角当前目标与本章主要阻力",
+            "本章行动造成的直接变化"
+          ],
+          "protagonist_advantage": "主角拥有园区治理经验、组织身份、企业协作或调查能力中的至少一项主动资源",
+          "intentionally_unresolved": "事故责任能否不被高层关系压下去"
+        },
+        "reader_pull": {
+          "hook": "事故责任能否不被高层关系压下去",
+          "score": 4,
+          "reason": "章末保留可验证的环保、廉洁、人事、公共健康或改革压力，推动后续行动"
+        },
+        "quality_flags": [
+          "本批复核未保存正文原句，仅保留抽象因果结构",
+          "本章状态与前序章节存在可追踪连接",
+          "需复核事故认定、责任追究和程序权限"
+        ],
+        "confidence": "高",
+        "followup": "需复核事故认定、责任追究和程序权限",
+        "review_status": "reviewed_with_followup"
+      }
+    },
+    {
+      "book_id": "FQ_7670623561408597016",
+      "chapter_no": 242,
+      "chapter_key": "ch_0242",
+      "title": "大势所趋",
+      "card_ref": {
+        "file": "candidates/FQ_7670623561408597016/chapter_cards.jsonl",
+        "line": 242,
+        "card_sha": "c03851b9e2d96328556501629687a7090d8ef9bd"
+      },
+      "semantic_review": {
+        "chapter_function": "副职选择",
+        "prior_state": "方德明退出后，工业园副职空缺影响改革执行",
+        "trigger": "市委书记询问主角希望引进什么样的干部",
+        "protagonist_choice": "主角明确选择年轻实干派，优先专业背景而非关系",
+        "resistance": "任用、年龄、专业和地方关系存在冲突",
+        "immediate_result": "人选标准从“谁能来”转为“谁能执行转型”",
+        "next_pressure": "韩方园区投资与班子补位",
+        "agency": "主动",
+        "information_control": {
+          "reader_can_confirm": [
+            "主角当前目标与本章主要阻力",
+            "本章行动造成的直接变化"
+          ],
+          "protagonist_advantage": "主角拥有园区治理经验、组织身份、企业协作或调查能力中的至少一项主动资源",
+          "intentionally_unresolved": "实干派是否能在旧利益网中生存"
+        },
+        "reader_pull": {
+          "hook": "实干派是否能在旧利益网中生存",
+          "score": 4,
+          "reason": "章末保留可验证的环保、廉洁、人事、公共健康或改革压力，推动后续行动"
+        },
+        "quality_flags": [
+          "本批复核未保存正文原句，仅保留抽象因果结构",
+          "本章状态与前序章节存在可追踪连接",
+          "未发现需要单独阻断的结构性问题"
+        ],
+        "confidence": "高",
+        "followup": null,
+        "review_status": "reviewed"
+      }
+    },
+    {
+      "book_id": "FQ_7670623561408597016",
+      "chapter_no": 243,
+      "chapter_key": "ch_0243",
+      "title": "担忧。",
+      "card_ref": {
+        "file": "candidates/FQ_7670623561408597016/chapter_cards.jsonl",
+        "line": 243,
+        "card_sha": "c03851b9e2d96328556501629687a7090d8ef9bd"
+      },
+      "semantic_review": {
+        "chapter_function": "企业小园区",
+        "prior_state": "星海科技计划扩大投资，主角需要协调园区空间与管理接口",
+        "trigger": "韩方提交企业内部园区规划图",
+        "protagonist_choice": "主角研究在工业园内给企业建设独立园区，同时保持公共监管",
+        "resistance": "企业自治、土地供应和政府监管边界复杂",
+        "immediate_result": "企业扩张成为园区转型与副职补位的具体考题",
+        "next_pressure": "投资规模核算",
+        "agency": "主动",
+        "information_control": {
+          "reader_can_confirm": [
+            "主角当前目标与本章主要阻力",
+            "本章行动造成的直接变化"
+          ],
+          "protagonist_advantage": "主角拥有园区治理经验、组织身份、企业协作或调查能力中的至少一项主动资源",
+          "intentionally_unresolved": "企业园区会否成为园中园和监管盲区"
+        },
+        "reader_pull": {
+          "hook": "企业园区会否成为园中园和监管盲区",
+          "score": 4,
+          "reason": "章末保留可验证的环保、廉洁、人事、公共健康或改革压力，推动后续行动"
+        },
+        "quality_flags": [
+          "本批复核未保存正文原句，仅保留抽象因果结构",
+          "本章状态与前序章节存在可追踪连接",
+          "未发现需要单独阻断的结构性问题"
+        ],
+        "confidence": "高",
+        "followup": null,
+        "review_status": "reviewed"
+      }
+    },
+    {
+      "book_id": "FQ_7670623561408597016",
+      "chapter_no": 244,
+      "chapter_key": "ch_0244",
+      "title": "三人成虎",
+      "card_ref": {
+        "file": "candidates/FQ_7670623561408597016/chapter_cards.jsonl",
+        "line": 244,
+        "card_sha": "c03851b9e2d96328556501629687a7090d8ef9bd"
+      },
+      "semantic_review": {
+        "chapter_function": "投资规模",
+        "prior_state": "企业一期二期投资和就业人数超出地方预期",
+        "trigger": "市领导听韩方说明扩张计划并重新评估园区容量",
+        "protagonist_choice": "把企业投资纳入城市规划而非只当招商成绩",
+        "resistance": "土地、基础设施、人才和公共服务都要随投资扩容",
+        "immediate_result": "城市发展获得大项目，但承载压力同步上升",
+        "next_pressure": "签约与项目条款",
+        "agency": "主动",
+        "information_control": {
+          "reader_can_confirm": [
+            "主角当前目标与本章主要阻力",
+            "本章行动造成的直接变化"
+          ],
+          "protagonist_advantage": "主角拥有园区治理经验、组织身份、企业协作或调查能力中的至少一项主动资源",
+          "intentionally_unresolved": "投资承诺能否与实际就业、税收和基础设施匹配"
+        },
+        "reader_pull": {
+          "hook": "投资承诺能否与实际就业、税收和基础设施匹配",
+          "score": 4,
+          "reason": "章末保留可验证的环保、廉洁、人事、公共健康或改革压力，推动后续行动"
+        },
+        "quality_flags": [
+          "本批复核未保存正文原句，仅保留抽象因果结构",
+          "本章状态与前序章节存在可追踪连接",
+          "未发现需要单独阻断的结构性问题"
+        ],
+        "confidence": "高",
+        "followup": null,
+        "review_status": "reviewed"
+      }
+    },
+    {
+      "book_id": "FQ_7670623561408597016",
+      "chapter_no": 245,
+      "chapter_key": "ch_0245",
+      "title": "先拖一拖",
+      "card_ref": {
+        "file": "candidates/FQ_7670623561408597016/chapter_cards.jsonl",
+        "line": 245,
+        "card_sha": "c03851b9e2d96328556501629687a7090d8ef9bd"
+      },
+      "semantic_review": {
+        "chapter_function": "先拖一拖",
+        "prior_state": "投资项目存在条款和签约安排争议",
+        "trigger": "主角与市长、企业讨论哪些事项应先签、哪些需要法务审查",
+        "protagonist_choice": "选择取消形式化仪式，直接让负责人和法务把字签清",
+        "resistance": "投资速度、舆论宣传和合同安全互相冲突",
+        "immediate_result": "合作进入实质合同阶段，主角降低宣传依赖",
+        "next_pressure": "种树公益与地产合作",
+        "agency": "主动",
+        "information_control": {
+          "reader_can_confirm": [
+            "主角当前目标与本章主要阻力",
+            "本章行动造成的直接变化"
+          ],
+          "protagonist_advantage": "主角拥有园区治理经验、组织身份、企业协作或调查能力中的至少一项主动资源",
+          "intentionally_unresolved": "赶进度会否牺牲合同审查和公共利益"
+        },
+        "reader_pull": {
+          "hook": "赶进度会否牺牲合同审查和公共利益",
+          "score": 4,
+          "reason": "章末保留可验证的环保、廉洁、人事、公共健康或改革压力，推动后续行动"
+        },
+        "quality_flags": [
+          "本批复核未保存正文原句，仅保留抽象因果结构",
+          "本章状态与前序章节存在可追踪连接",
+          "需复核签约授权、法务审查和投资约束"
+        ],
+        "confidence": "高",
+        "followup": "需复核签约授权、法务审查和投资约束",
+        "review_status": "reviewed_with_followup"
+      }
+    },
+    {
+      "book_id": "FQ_7670623561408597016",
+      "chapter_no": 246,
+      "chapter_key": "ch_0246",
+      "title": "做种树人",
+      "card_ref": {
+        "file": "candidates/FQ_7670623561408597016/chapter_cards.jsonl",
+        "line": 246,
+        "card_sha": "c03851b9e2d96328556501629687a7090d8ef9bd"
+      },
+      "semantic_review": {
+        "chapter_function": "公益与地产",
+        "prior_state": "通达集团提出地产及其他多元合作，主角压低媒体仪式感",
+        "trigger": "企业希望借合作扩大影响，政府需要防止项目包装",
+        "protagonist_choice": "把公益/种树与企业合作分开，用可核验项目替代宣传",
+        "resistance": "地产、媒体和公益容易混成政府背书",
+        "immediate_result": "合作项目进入分拆和监督阶段",
+        "next_pressure": "四个项目的边界与审批",
+        "agency": "主动",
+        "information_control": {
+          "reader_can_confirm": [
+            "主角当前目标与本章主要阻力",
+            "本章行动造成的直接变化"
+          ],
+          "protagonist_advantage": "主角拥有园区治理经验、组织身份、企业协作或调查能力中的至少一项主动资源",
+          "intentionally_unresolved": "政府能否不为地产项目提供无条件信用"
+        },
+        "reader_pull": {
+          "hook": "政府能否不为地产项目提供无条件信用",
+          "score": 4,
+          "reason": "章末保留可验证的环保、廉洁、人事、公共健康或改革压力，推动后续行动"
+        },
+        "quality_flags": [
+          "本批复核未保存正文原句，仅保留抽象因果结构",
+          "本章状态与前序章节存在可追踪连接",
+          "未发现需要单独阻断的结构性问题"
+        ],
+        "confidence": "高",
+        "followup": null,
+        "review_status": "reviewed"
+      }
+    },
+    {
+      "book_id": "FQ_7670623561408597016",
+      "chapter_no": 247,
+      "chapter_key": "ch_0247",
+      "title": "四个项目",
+      "card_ref": {
+        "file": "candidates/FQ_7670623561408597016/chapter_cards.jsonl",
+        "line": 247,
+        "card_sha": "c03851b9e2d96328556501629687a7090d8ef9bd"
+      },
+      "semantic_review": {
+        "chapter_function": "四个项目",
+        "prior_state": "通达集团把园区视为宝地，提交多个投资项目",
+        "trigger": "市长讨论副职人选和企业项目同步推进",
+        "protagonist_choice": "先明确项目责任与班子补位，再谈综合投资",
+        "resistance": "项目多、部门多、执行责任易被稀释",
+        "immediate_result": "园区获得多项目机会，但治理能力成为瓶颈",
+        "next_pressure": "扶持方向与违建整治",
+        "agency": "主动",
+        "information_control": {
+          "reader_can_confirm": [
+            "主角当前目标与本章主要阻力",
+            "本章行动造成的直接变化"
+          ],
+          "protagonist_advantage": "主角拥有园区治理经验、组织身份、企业协作或调查能力中的至少一项主动资源",
+          "intentionally_unresolved": "项目会否制造新的土地和审批寻租"
+        },
+        "reader_pull": {
+          "hook": "项目会否制造新的土地和审批寻租",
+          "score": 4,
+          "reason": "章末保留可验证的环保、廉洁、人事、公共健康或改革压力，推动后续行动"
+        },
+        "quality_flags": [
+          "本批复核未保存正文原句，仅保留抽象因果结构",
+          "本章状态与前序章节存在可追踪连接",
+          "未发现需要单独阻断的结构性问题"
+        ],
+        "confidence": "高",
+        "followup": null,
+        "review_status": "reviewed"
+      }
+    },
+    {
+      "book_id": "FQ_7670623561408597016",
+      "chapter_no": 248,
+      "chapter_key": "ch_0248",
+      "title": "改变扶持方向",
+      "card_ref": {
+        "file": "candidates/FQ_7670623561408597016/chapter_cards.jsonl",
+        "line": 248,
+        "card_sha": "c03851b9e2d96328556501629687a7090d8ef9bd"
+      },
+      "semantic_review": {
+        "chapter_function": "改变扶持方向",
+        "prior_state": "沿湖别墅存在违搭违建，园区扶持方向需要调整",
+        "trigger": "住建局长承认处理难度，主角要求改变旧有地产逻辑",
+        "protagonist_choice": "把项目发展转向合法产业，同时整治历史违建",
+        "resistance": "既有别墅、土地利益和执法责任交织",
+        "immediate_result": "园区发展与违建处置被放到同一张政策桌面",
+        "next_pressure": "联合执法",
+        "agency": "主动",
+        "information_control": {
+          "reader_can_confirm": [
+            "主角当前目标与本章主要阻力",
+            "本章行动造成的直接变化"
+          ],
+          "protagonist_advantage": "主角拥有园区治理经验、组织身份、企业协作或调查能力中的至少一项主动资源",
+          "intentionally_unresolved": "整治会否只挑小项目而放过关系户"
+        },
+        "reader_pull": {
+          "hook": "整治会否只挑小项目而放过关系户",
+          "score": 4,
+          "reason": "章末保留可验证的环保、廉洁、人事、公共健康或改革压力，推动后续行动"
+        },
+        "quality_flags": [
+          "本批复核未保存正文原句，仅保留抽象因果结构",
+          "本章状态与前序章节存在可追踪连接",
+          "未发现需要单独阻断的结构性问题"
+        ],
+        "confidence": "高",
+        "followup": null,
+        "review_status": "reviewed"
+      }
+    },
+    {
+      "book_id": "FQ_7670623561408597016",
+      "chapter_no": 249,
+      "chapter_key": "ch_0249",
+      "title": "联合执法",
+      "card_ref": {
+        "file": "candidates/FQ_7670623561408597016/chapter_cards.jsonl",
+        "line": 249,
+        "card_sha": "c03851b9e2d96328556501629687a7090d8ef9bd"
+      },
+      "semantic_review": {
+        "chapter_function": "联合执法",
+        "prior_state": "违建处理牵动住建、园区和纪委等部门，苏垚杉提醒安全",
+        "trigger": "主角推动联合执法和跨部门调查",
+        "protagonist_choice": "坚持依法拆违、保护干部和家属安全",
+        "resistance": "开发商、地方干部和执法部门可能互相推责",
+        "immediate_result": "违建线进入联合执法阶段，主角的个人风险上升",
+        "next_pressure": "纪委安排与干部选用",
+        "agency": "主动",
+        "information_control": {
+          "reader_can_confirm": [
+            "主角当前目标与本章主要阻力",
+            "本章行动造成的直接变化"
+          ],
+          "protagonist_advantage": "主角拥有园区治理经验、组织身份、企业协作或调查能力中的至少一项主动资源",
+          "intentionally_unresolved": "联合执法如何留存证据并避免报复"
+        },
+        "reader_pull": {
+          "hook": "联合执法如何留存证据并避免报复",
+          "score": 4,
+          "reason": "章末保留可验证的环保、廉洁、人事、公共健康或改革压力，推动后续行动"
+        },
+        "quality_flags": [
+          "本批复核未保存正文原句，仅保留抽象因果结构",
+          "本章状态与前序章节存在可追踪连接",
+          "需复核执法权限、拆违程序和人身安全保障"
+        ],
+        "confidence": "高",
+        "followup": "需复核执法权限、拆违程序和人身安全保障",
+        "review_status": "reviewed_with_followup"
+      }
+    },
+    {
+      "book_id": "FQ_7670623561408597016",
+      "chapter_no": 250,
+      "chapter_key": "ch_0250",
+      "title": "切蛋糕",
+      "card_ref": {
+        "file": "candidates/FQ_7670623561408597016/chapter_cards.jsonl",
+        "line": 250,
+        "card_sha": "c03851b9e2d96328556501629687a7090d8ef9bd"
+      },
+      "semantic_review": {
+        "chapter_function": "纪委岗位与风险",
+        "prior_state": "工业园需要补位，纪委岗位人选涉及年轻干部和保密要求",
+        "trigger": "苏垚杉谈到纪委工作牺牲休息和家属联系",
+        "protagonist_choice": "主角接受专业岗位需要付出，关注干部适配而非只看关系",
+        "resistance": "纪委保密、家庭沟通和干部职业路径冲突",
+        "immediate_result": "年轻候选苗壮进入考虑范围，监督力量准备增强",
+        "next_pressure": "站台与人选评价",
+        "agency": "主动",
+        "information_control": {
+          "reader_can_confirm": [
+            "主角当前目标与本章主要阻力",
+            "本章行动造成的直接变化"
+          ],
+          "protagonist_advantage": "主角拥有园区治理经验、组织身份、企业协作或调查能力中的至少一项主动资源",
+          "intentionally_unresolved": "工作支持是否会变成非正式背书"
+        },
+        "reader_pull": {
+          "hook": "工作支持是否会变成非正式背书",
+          "score": 3,
+          "reason": "章末保留可验证的环保、廉洁、人事、公共健康或改革压力，推动后续行动"
+        },
+        "quality_flags": [
+          "本批复核未保存正文原句，仅保留抽象因果结构",
+          "本章状态与前序章节存在可追踪连接",
+          "未发现需要单独阻断的结构性问题"
+        ],
+        "confidence": "中",
+        "followup": null,
+        "review_status": "reviewed"
+      }
+    },
+    {
+      "book_id": "FQ_7670623561408597016",
+      "chapter_no": 251,
+      "chapter_key": "ch_0251",
+      "title": "不吃压力",
+      "card_ref": {
+        "file": "candidates/FQ_7670623561408597016/chapter_cards.jsonl",
+        "line": 251,
+        "card_sha": "c03851b9e2d96328556501629687a7090d8ef9bd"
+      },
+      "semantic_review": {
+        "chapter_function": "不吃压力",
+        "prior_state": "副职候选被传有省级关系，主角不以传闻直接否定",
+        "trigger": "为了让新干部能与旧班子合作，主角公开站台",
+        "protagonist_choice": "把站台定位为工作配合而非人情交易",
+        "resistance": "关系传闻、晋升速度和地方权力平衡",
+        "immediate_result": "新干部获得进入园区的政治空间",
+        "next_pressure": "商人围堵与改革强度",
+        "agency": "主动",
+        "information_control": {
+          "reader_can_confirm": [
+            "主角当前目标与本章主要阻力",
+            "本章行动造成的直接变化"
+          ],
+          "protagonist_advantage": "主角拥有园区治理经验、组织身份、企业协作或调查能力中的至少一项主动资源",
+          "intentionally_unresolved": "主角的支持会不会被解读成派系结盟"
+        },
+        "reader_pull": {
+          "hook": "主角的支持会不会被解读成派系结盟",
+          "score": 4,
+          "reason": "章末保留可验证的环保、廉洁、人事、公共健康或改革压力，推动后续行动"
+        },
+        "quality_flags": [
+          "本批复核未保存正文原句，仅保留抽象因果结构",
+          "本章状态与前序章节存在可追踪连接",
+          "未发现需要单独阻断的结构性问题"
+        ],
+        "confidence": "高",
+        "followup": null,
+        "review_status": "reviewed"
+      }
+    },
+    {
+      "book_id": "FQ_7670623561408597016",
+      "chapter_no": 252,
+      "chapter_key": "ch_0252",
+      "title": "这不双喜临门",
+      "card_ref": {
+        "file": "candidates/FQ_7670623561408597016/chapter_cards.jsonl",
+        "line": 252,
+        "card_sha": "c03851b9e2d96328556501629687a7090d8ef9bd"
+      },
+      "semantic_review": {
+        "chapter_function": "商人围堵",
+        "prior_state": "新任干部到园区遭商人围堵，旧经济惯性正面阻挡",
+        "trigger": "主角和书记看到商人对干部施压",
+        "protagonist_choice": "主角站出来扮黑脸，提醒商人不能凌驾于政府和规则",
+        "resistance": "商人利益、地方招商依赖和行政权威冲突",
+        "immediate_result": "改革权威建立，园区商人重新评估边界",
+        "next_pressure": "黑中介与黑二房东",
+        "agency": "主动",
+        "information_control": {
+          "reader_can_confirm": [
+            "主角当前目标与本章主要阻力",
+            "本章行动造成的直接变化"
+          ],
+          "protagonist_advantage": "主角拥有园区治理经验、组织身份、企业协作或调查能力中的至少一项主动资源",
+          "intentionally_unresolved": "强硬敲打后如何保护正常企业投资信心"
+        },
+        "reader_pull": {
+          "hook": "强硬敲打后如何保护正常企业投资信心",
+          "score": 4,
+          "reason": "章末保留可验证的环保、廉洁、人事、公共健康或改革压力，推动后续行动"
+        },
+        "quality_flags": [
+          "本批复核未保存正文原句，仅保留抽象因果结构",
+          "本章状态与前序章节存在可追踪连接",
+          "未发现需要单独阻断的结构性问题"
+        ],
+        "confidence": "高",
+        "followup": null,
+        "review_status": "reviewed"
+      }
+    },
+    {
+      "book_id": "FQ_7670623561408597016",
+      "chapter_no": 253,
+      "chapter_key": "ch_0253",
+      "title": "拉拢",
+      "card_ref": {
+        "file": "candidates/FQ_7670623561408597016/chapter_cards.jsonl",
+        "line": 253,
+        "card_sha": "c03851b9e2d96328556501629687a7090d8ef9bd"
+      },
+      "semantic_review": {
+        "chapter_function": "黑中介",
+        "prior_state": "园区吸引大量外来务工者，黑中介和二房东借招聘牟利",
+        "trigger": "主角要求把虚假招聘、扣证件和乱收费纳入园区治理",
+        "protagonist_choice": "把劳动者权益列入经济改革而不是只看企业产值",
+        "resistance": "就业、租赁、招商和治安部门责任分散",
+        "immediate_result": "黑中介产业链被具体化，治理从商人到劳动市场",
+        "next_pressure": "旅游/园区扶持方向",
+        "agency": "主动",
+        "information_control": {
+          "reader_can_confirm": [
+            "主角当前目标与本章主要阻力",
+            "本章行动造成的直接变化"
+          ],
+          "protagonist_advantage": "主角拥有园区治理经验、组织身份、企业协作或调查能力中的至少一项主动资源",
+          "intentionally_unresolved": "打击黑中介会否触动园区劳务供给和企业用工"
+        },
+        "reader_pull": {
+          "hook": "打击黑中介会否触动园区劳务供给和企业用工",
+          "score": 4,
+          "reason": "章末保留可验证的环保、廉洁、人事、公共健康或改革压力，推动后续行动"
+        },
+        "quality_flags": [
+          "本批复核未保存正文原句，仅保留抽象因果结构",
+          "本章状态与前序章节存在可追踪连接",
+          "未发现需要单独阻断的结构性问题"
+        ],
+        "confidence": "高",
+        "followup": null,
+        "review_status": "reviewed"
+      }
+    },
+    {
+      "book_id": "FQ_7670623561408597016",
+      "chapter_no": 254,
+      "chapter_key": "ch_0254",
+      "title": "把事办好",
+      "card_ref": {
+        "file": "candidates/FQ_7670623561408597016/chapter_cards.jsonl",
+        "line": 254,
+        "card_sha": "c03851b9e2d96328556501629687a7090d8ef9bd"
+      },
+      "semantic_review": {
+        "chapter_function": "把事办好",
+        "prior_state": "黑中介问题被揭开，园区需要重新选择扶持行业",
+        "trigger": "干部讨论材料、大健康、金融、文娱等长期项目的财政负担",
+        "protagonist_choice": "避免政府持续输血，优先选择能自我造血且可监管的产业",
+        "resistance": "产业扶持与财政风险、就业责任冲突",
+        "immediate_result": "园区支持方向从“大而全”转向可持续筛选",
+        "next_pressure": "文旅活动与资源",
+        "agency": "主动",
+        "information_control": {
+          "reader_can_confirm": [
+            "主角当前目标与本章主要阻力",
+            "本章行动造成的直接变化"
+          ],
+          "protagonist_advantage": "主角拥有园区治理经验、组织身份、企业协作或调查能力中的至少一项主动资源",
+          "intentionally_unresolved": "不扶持是否会造成失去新产业窗口"
+        },
+        "reader_pull": {
+          "hook": "不扶持是否会造成失去新产业窗口",
+          "score": 4,
+          "reason": "章末保留可验证的环保、廉洁、人事、公共健康或改革压力，推动后续行动"
+        },
+        "quality_flags": [
+          "本批复核未保存正文原句，仅保留抽象因果结构",
+          "本章状态与前序章节存在可追踪连接",
+          "未发现需要单独阻断的结构性问题"
+        ],
+        "confidence": "高",
+        "followup": null,
+        "review_status": "reviewed"
+      }
+    },
+    {
+      "book_id": "FQ_7670623561408597016",
+      "chapter_no": 255,
+      "chapter_key": "ch_0255",
+      "title": "放到全市",
+      "card_ref": {
+        "file": "candidates/FQ_7670623561408597016/chapter_cards.jsonl",
+        "line": 255,
+        "card_sha": "c03851b9e2d96328556501629687a7090d8ef9bd"
+      },
+      "semantic_review": {
+        "chapter_function": "扶持扩展到全市",
+        "prior_state": "园区扶持方向引发市级是否干预的讨论",
+        "trigger": "市长要求把园区经验与全市文旅、产业任务放在一起",
+        "protagonist_choice": "主角接受全市协同，但要求各部门承担具体任务",
+        "resistance": "园区自治、全市统筹和部门懒政相互冲突",
+        "immediate_result": "文旅资源贫瘠不再能成为不作为借口",
+        "next_pressure": "文旅局整顿",
+        "agency": "主动",
+        "information_control": {
+          "reader_can_confirm": [
+            "主角当前目标与本章主要阻力",
+            "本章行动造成的直接变化"
+          ],
+          "protagonist_advantage": "主角拥有园区治理经验、组织身份、企业协作或调查能力中的至少一项主动资源",
+          "intentionally_unresolved": "全市推广会否把园区做法形式化"
+        },
+        "reader_pull": {
+          "hook": "全市推广会否把园区做法形式化",
+          "score": 4,
+          "reason": "章末保留可验证的环保、廉洁、人事、公共健康或改革压力，推动后续行动"
+        },
+        "quality_flags": [
+          "本批复核未保存正文原句，仅保留抽象因果结构",
+          "本章状态与前序章节存在可追踪连接",
+          "未发现需要单独阻断的结构性问题"
+        ],
+        "confidence": "高",
+        "followup": null,
+        "review_status": "reviewed"
+      }
+    },
+    {
+      "book_id": "FQ_7670623561408597016",
+      "chapter_no": 256,
+      "chapter_key": "ch_0256",
+      "title": "能不能干",
+      "card_ref": {
+        "file": "candidates/FQ_7670623561408597016/chapter_cards.jsonl",
+        "line": 256,
+        "card_sha": "c03851b9e2d96328556501629687a7090d8ef9bd"
+      },
+      "semantic_review": {
+        "chapter_function": "文旅问责",
+        "prior_state": "主角发现文旅局多年缺少有效活动和规划",
+        "trigger": "市长要求局长说明过去工作，甚至考虑机构调整",
+        "protagonist_choice": "要求文旅干部面对成绩空白并参与新活动",
+        "resistance": "机构声誉、老干部情绪和实际能力不足",
+        "immediate_result": "文旅局进入问责与任务重分配阶段",
+        "next_pressure": "新人武通与活动执行",
+        "agency": "主动",
+        "information_control": {
+          "reader_can_confirm": [
+            "主角当前目标与本章主要阻力",
+            "本章行动造成的直接变化"
+          ],
+          "protagonist_advantage": "主角拥有园区治理经验、组织身份、企业协作或调查能力中的至少一项主动资源",
+          "intentionally_unresolved": "机构调整是否会影响公共文化服务连续性"
+        },
+        "reader_pull": {
+          "hook": "机构调整是否会影响公共文化服务连续性",
+          "score": 4,
+          "reason": "章末保留可验证的环保、廉洁、人事、公共健康或改革压力，推动后续行动"
+        },
+        "quality_flags": [
+          "本批复核未保存正文原句，仅保留抽象因果结构",
+          "本章状态与前序章节存在可追踪连接",
+          "未发现需要单独阻断的结构性问题"
+        ],
+        "confidence": "高",
+        "followup": null,
+        "review_status": "reviewed"
+      }
+    },
+    {
+      "book_id": "FQ_7670623561408597016",
+      "chapter_no": 257,
+      "chapter_key": "ch_0257",
+      "title": "喜欢喂鱼？",
+      "card_ref": {
+        "file": "candidates/FQ_7670623561408597016/chapter_cards.jsonl",
+        "line": 257,
+        "card_sha": "c03851b9e2d96328556501629687a7090d8ef9bd"
+      },
+      "semantic_review": {
+        "chapter_function": "官场规则与合作",
+        "prior_state": "市长以钓鱼等非正式场景观察主角是否懂规则",
+        "trigger": "主角在闲谈中展示既能坚持原则又能配合工作",
+        "protagonist_choice": "接受必要的官场默契，但不让默契替代责任",
+        "resistance": "个人独立、上级信号和地方合作之间需平衡",
+        "immediate_result": "主角获得市长更明确的信任与支持",
+        "next_pressure": "新人机会和任务分配",
+        "agency": "主动",
+        "information_control": {
+          "reader_can_confirm": [
+            "主角当前目标与本章主要阻力",
+            "本章行动造成的直接变化"
+          ],
+          "protagonist_advantage": "主角拥有园区治理经验、组织身份、企业协作或调查能力中的至少一项主动资源",
+          "intentionally_unresolved": "遵守规则会否被旧班子利用来消解改革"
+        },
+        "reader_pull": {
+          "hook": "遵守规则会否被旧班子利用来消解改革",
+          "score": 3,
+          "reason": "章末保留可验证的环保、廉洁、人事、公共健康或改革压力，推动后续行动"
+        },
+        "quality_flags": [
+          "本批复核未保存正文原句，仅保留抽象因果结构",
+          "本章状态与前序章节存在可追踪连接",
+          "未发现需要单独阻断的结构性问题"
+        ],
+        "confidence": "中",
+        "followup": null,
+        "review_status": "reviewed"
+      }
+    },
+    {
+      "book_id": "FQ_7670623561408597016",
+      "chapter_no": 258,
+      "chapter_key": "ch_0258",
+      "title": "给新人一点机会",
+      "card_ref": {
+        "file": "candidates/FQ_7670623561408597016/chapter_cards.jsonl",
+        "line": 258,
+        "card_sha": "c03851b9e2d96328556501629687a7090d8ef9bd"
+      },
+      "semantic_review": {
+        "chapter_function": "给新人机会",
+        "prior_state": "文旅部门接到马拉松、演唱会等活动任务",
+        "trigger": "徐乐山把任务分给新人武通，观察其执行能力",
+        "protagonist_choice": "主角和市长支持新人参与重要活动",
+        "resistance": "老部门习惯、年轻人经验不足和任务压力",
+        "immediate_result": "新人获得成长窗口，文旅改革开始有执行者",
+        "next_pressure": "隐性收益与干部惰性",
+        "agency": "主动",
+        "information_control": {
+          "reader_can_confirm": [
+            "主角当前目标与本章主要阻力",
+            "本章行动造成的直接变化"
+          ],
+          "protagonist_advantage": "主角拥有园区治理经验、组织身份、企业协作或调查能力中的至少一项主动资源",
+          "intentionally_unresolved": "新人是否会被旧利益或低效文化同化"
+        },
+        "reader_pull": {
+          "hook": "新人是否会被旧利益或低效文化同化",
+          "score": 4,
+          "reason": "章末保留可验证的环保、廉洁、人事、公共健康或改革压力，推动后续行动"
+        },
+        "quality_flags": [
+          "本批复核未保存正文原句，仅保留抽象因果结构",
+          "本章状态与前序章节存在可追踪连接",
+          "未发现需要单独阻断的结构性问题"
+        ],
+        "confidence": "高",
+        "followup": null,
+        "review_status": "reviewed"
+      }
+    },
+    {
+      "book_id": "FQ_7670623561408597016",
+      "chapter_no": 259,
+      "chapter_key": "ch_0259",
+      "title": "隐性收益",
+      "card_ref": {
+        "file": "candidates/FQ_7670623561408597016/chapter_cards.jsonl",
+        "line": 259,
+        "card_sha": "c03851b9e2d96328556501629687a7090d8ef9bd"
+      },
+      "semantic_review": {
+        "chapter_function": "隐性收益与惰性",
+        "prior_state": "武通发现文旅局工作舒适但缺少额外收入，干部长期低效",
+        "trigger": "主角和徐乐山要求干部面对工作量与群众需求",
+        "protagonist_choice": "把“没出问题”改成主动服务和学习新事物",
+        "resistance": "隐性收益、清闲文化和老资格抵抗改革",
+        "immediate_result": "文旅局的组织惰性被公开，活动执行进入考核",
+        "next_pressure": "不喜欢交换与学习",
+        "agency": "主动",
+        "information_control": {
+          "reader_can_confirm": [
+            "主角当前目标与本章主要阻力",
+            "本章行动造成的直接变化"
+          ],
+          "protagonist_advantage": "主角拥有园区治理经验、组织身份、企业协作或调查能力中的至少一项主动资源",
+          "intentionally_unresolved": "改革如何避免只增加加班而没有能力建设"
+        },
+        "reader_pull": {
+          "hook": "改革如何避免只增加加班而没有能力建设",
+          "score": 4,
+          "reason": "章末保留可验证的环保、廉洁、人事、公共健康或改革压力，推动后续行动"
+        },
+        "quality_flags": [
+          "本批复核未保存正文原句，仅保留抽象因果结构",
+          "本章状态与前序章节存在可追踪连接",
+          "未发现需要单独阻断的结构性问题"
+        ],
+        "confidence": "高",
+        "followup": null,
+        "review_status": "reviewed"
+      }
+    },
+    {
+      "book_id": "FQ_7670623561408597016",
+      "chapter_no": 260,
+      "chapter_key": "ch_0260",
+      "title": "不喜欢交换",
+      "card_ref": {
+        "file": "candidates/FQ_7670623561408597016/chapter_cards.jsonl",
+        "line": 260,
+        "card_sha": "c03851b9e2d96328556501629687a7090d8ef9bd"
+      },
+      "semantic_review": {
+        "chapter_function": "学习与活动",
+        "prior_state": "老干部以年龄和经验回避动漫展/音乐节任务",
+        "trigger": "主角要求终身学习并准备邀请市领导参与活动",
+        "protagonist_choice": "通过高层示范降低干部对新文化活动的抵触",
+        "resistance": "年龄、专业能力、舆论和政治形象冲突",
+        "immediate_result": "活动从部门任务升级为城市宣传机会",
+        "next_pressure": "市长参与与网络热度",
+        "agency": "主动",
+        "information_control": {
+          "reader_can_confirm": [
+            "主角当前目标与本章主要阻力",
+            "本章行动造成的直接变化"
+          ],
+          "protagonist_advantage": "主角拥有园区治理经验、组织身份、企业协作或调查能力中的至少一项主动资源",
+          "intentionally_unresolved": "干部参与新文化是履职还是作秀"
+        },
+        "reader_pull": {
+          "hook": "干部参与新文化是履职还是作秀",
+          "score": 3,
+          "reason": "章末保留可验证的环保、廉洁、人事、公共健康或改革压力，推动后续行动"
+        },
+        "quality_flags": [
+          "本批复核未保存正文原句，仅保留抽象因果结构",
+          "本章状态与前序章节存在可追踪连接",
+          "未发现需要单独阻断的结构性问题"
+        ],
+        "confidence": "中",
+        "followup": null,
+        "review_status": "reviewed"
+      }
+    },
+    {
+      "book_id": "FQ_7670623561408597016",
+      "chapter_no": 261,
+      "chapter_key": "ch_0261",
+      "title": "包容",
+      "card_ref": {
+        "file": "candidates/FQ_7670623561408597016/chapter_cards.jsonl",
+        "line": 261,
+        "card_sha": "c03851b9e2d96328556501629687a7090d8ef9bd"
+      },
+      "semantic_review": {
+        "chapter_function": "市长参与与传播",
+        "prior_state": "市长参加COS/动漫活动后引发网络关注",
+        "trigger": "主角把活动支持从资源申请转为传播与城市形象",
+        "protagonist_choice": "接受网络热度但继续把活动安全、组织和公共预算做实",
+        "resistance": "个人形象、宣传风险与真实文化服务之间矛盾",
+        "immediate_result": "城市宣传获得意外热度，文旅改革被更高层看见",
+        "next_pressure": "地产商举报与官场震荡",
+        "agency": "主动",
+        "information_control": {
+          "reader_can_confirm": [
+            "主角当前目标与本章主要阻力",
+            "本章行动造成的直接变化"
+          ],
+          "protagonist_advantage": "主角拥有园区治理经验、组织身份、企业协作或调查能力中的至少一项主动资源",
+          "intentionally_unresolved": "热度是否会掩盖正在暴露的贪腐问题"
+        },
+        "reader_pull": {
+          "hook": "热度是否会掩盖正在暴露的贪腐问题",
+          "score": 4,
+          "reason": "章末保留可验证的环保、廉洁、人事、公共健康或改革压力，推动后续行动"
+        },
+        "quality_flags": [
+          "本批复核未保存正文原句，仅保留抽象因果结构",
+          "本章状态与前序章节存在可追踪连接",
+          "未发现需要单独阻断的结构性问题"
+        ],
+        "confidence": "高",
+        "followup": null,
+        "review_status": "reviewed"
+      }
+    },
+    {
+      "book_id": "FQ_7670623561408597016",
+      "chapter_no": 262,
+      "chapter_key": "ch_0262",
+      "title": "选择。",
+      "card_ref": {
+        "file": "candidates/FQ_7670623561408597016/chapter_cards.jsonl",
+        "line": 262,
+        "card_sha": "c03851b9e2d96328556501629687a7090d8ef9bd"
+      },
+      "semantic_review": {
+        "chapter_function": "举报与选择",
+        "prior_state": "文旅热度上升同时，地产商实名举报和资金证据出现",
+        "trigger": "市级领导收到证据，官场稳定被突然打破",
+        "protagonist_choice": "主角继续负责园区与活动，不让宣传线掩盖纪律线",
+        "resistance": "地产利益、贪腐证据和领导稳定目标冲突",
+        "immediate_result": "副市长空缺及更大调查即将发生",
+        "next_pressure": "纪委调查与人事空缺",
+        "agency": "主动",
+        "information_control": {
+          "reader_can_confirm": [
+            "主角当前目标与本章主要阻力",
+            "本章行动造成的直接变化"
+          ],
+          "protagonist_advantage": "主角拥有园区治理经验、组织身份、企业协作或调查能力中的至少一项主动资源",
+          "intentionally_unresolved": "举报是否会牵出更高层级及园区项目利益"
+        },
+        "reader_pull": {
+          "hook": "举报是否会牵出更高层级及园区项目利益",
+          "score": 4,
+          "reason": "章末保留可验证的环保、廉洁、人事、公共健康或改革压力，推动后续行动"
+        },
+        "quality_flags": [
+          "本批复核未保存正文原句，仅保留抽象因果结构",
+          "本章状态与前序章节存在可追踪连接",
+          "需复核实名举报、流水证据和立案程序"
+        ],
+        "confidence": "高",
+        "followup": "需复核实名举报、流水证据和立案程序",
+        "review_status": "reviewed_with_followup"
+      }
+    },
+    {
+      "book_id": "FQ_7670623561408597016",
+      "chapter_no": 263,
+      "chapter_key": "ch_0263",
+      "title": "突然空出来的位置",
+      "card_ref": {
+        "file": "candidates/FQ_7670623561408597016/chapter_cards.jsonl",
+        "line": 263,
+        "card_sha": "c03851b9e2d96328556501629687a7090d8ef9bd"
+      },
+      "semantic_review": {
+        "chapter_function": "空缺与震荡",
+        "prior_state": "实名举报指向市级领导，副市长职位可能空缺",
+        "trigger": "市委书记与市长讨论人事和调查时机",
+        "protagonist_choice": "主角观察并准备配合组织安排，不抢占调查风口",
+        "resistance": "城市稳定、案件侦办和干部任用互相制约",
+        "immediate_result": "平江市权力结构即将重排",
+        "next_pressure": "副市长候选与纪委谈话",
+        "agency": "主动",
+        "information_control": {
+          "reader_can_confirm": [
+            "主角当前目标与本章主要阻力",
+            "本章行动造成的直接变化"
+          ],
+          "protagonist_advantage": "主角拥有园区治理经验、组织身份、企业协作或调查能力中的至少一项主动资源",
+          "intentionally_unresolved": "人事补位会否被案件节奏绑架"
+        },
+        "reader_pull": {
+          "hook": "人事补位会否被案件节奏绑架",
+          "score": 4,
+          "reason": "章末保留可验证的环保、廉洁、人事、公共健康或改革压力，推动后续行动"
+        },
+        "quality_flags": [
+          "本批复核未保存正文原句，仅保留抽象因果结构",
+          "本章状态与前序章节存在可追踪连接",
+          "未发现需要单独阻断的结构性问题"
+        ],
+        "confidence": "高",
+        "followup": null,
+        "review_status": "reviewed"
+      }
+    },
+    {
+      "book_id": "FQ_7670623561408597016",
+      "chapter_no": 264,
+      "chapter_key": "ch_0264",
+      "title": "争取。",
+      "card_ref": {
+        "file": "candidates/FQ_7670623561408597016/chapter_cards.jsonl",
+        "line": 264,
+        "card_sha": "c03851b9e2d96328556501629687a7090d8ef9bd"
+      },
+      "semantic_review": {
+        "chapter_function": "争取副市长",
+        "prior_state": "调查和人事空缺并行，主角被纪委书记临时叫去",
+        "trigger": "组织可能考虑主角，但必须先审查个人和周边关系",
+        "protagonist_choice": "接受核查，保持不争辩不请托",
+        "resistance": "升职机会、案件时机和组织信任交叉",
+        "immediate_result": "主角进入代理副市长考察前的审查阶段",
+        "next_pressure": "财务与配偶信息",
+        "agency": "主动",
+        "information_control": {
+          "reader_can_confirm": [
+            "主角当前目标与本章主要阻力",
+            "本章行动造成的直接变化"
+          ],
+          "protagonist_advantage": "主角拥有园区治理经验、组织身份、企业协作或调查能力中的至少一项主动资源",
+          "intentionally_unresolved": "个人清白能否抵御关联关系审查"
+        },
+        "reader_pull": {
+          "hook": "个人清白能否抵御关联关系审查",
+          "score": 4,
+          "reason": "章末保留可验证的环保、廉洁、人事、公共健康或改革压力，推动后续行动"
+        },
+        "quality_flags": [
+          "本批复核未保存正文原句，仅保留抽象因果结构",
+          "本章状态与前序章节存在可追踪连接",
+          "未发现需要单独阻断的结构性问题"
+        ],
+        "confidence": "高",
+        "followup": null,
+        "review_status": "reviewed"
+      }
+    },
+    {
+      "book_id": "FQ_7670623561408597016",
+      "chapter_no": 265,
+      "chapter_key": "ch_0265",
+      "title": "节点太巧了",
+      "card_ref": {
+        "file": "candidates/FQ_7670623561408597016/chapter_cards.jsonl",
+        "line": 265,
+        "card_sha": "c03851b9e2d96328556501629687a7090d8ef9bd"
+      },
+      "semantic_review": {
+        "chapter_function": "节点审查",
+        "prior_state": "纪委核查主角财务、受贿和周边关系，未发现实质问题",
+        "trigger": "主角被告知查无重大负面，仍需接受进一步问题",
+        "protagonist_choice": "配合调查，不因即将提拔而要求特殊待遇",
+        "resistance": "廉洁调查涉及隐私、周边人员与政治节点",
+        "immediate_result": "主角获得清白基础，但案件外溢风险仍在",
+        "next_pressure": "配偶信息和环保举报",
+        "agency": "主动",
+        "information_control": {
+          "reader_can_confirm": [
+            "主角当前目标与本章主要阻力",
+            "本章行动造成的直接变化"
+          ],
+          "protagonist_advantage": "主角拥有园区治理经验、组织身份、企业协作或调查能力中的至少一项主动资源",
+          "intentionally_unresolved": "审查能否区分个人清白与项目系统风险"
+        },
+        "reader_pull": {
+          "hook": "审查能否区分个人清白与项目系统风险",
+          "score": 4,
+          "reason": "章末保留可验证的环保、廉洁、人事、公共健康或改革压力，推动后续行动"
+        },
+        "quality_flags": [
+          "本批复核未保存正文原句，仅保留抽象因果结构",
+          "本章状态与前序章节存在可追踪连接",
+          "需复核核查范围、时间和程序保障"
+        ],
+        "confidence": "高",
+        "followup": "需复核核查范围、时间和程序保障",
+        "review_status": "reviewed_with_followup"
+      }
+    },
+    {
+      "book_id": "FQ_7670623561408597016",
+      "chapter_no": 266,
+      "chapter_key": "ch_0266",
+      "title": "查询不到",
+      "card_ref": {
+        "file": "candidates/FQ_7670623561408597016/chapter_cards.jsonl",
+        "line": 266,
+        "card_sha": "c03851b9e2d96328556501629687a7090d8ef9bd"
+      },
+      "semantic_review": {
+        "chapter_function": "配偶信息与污染线",
+        "prior_state": "纪委发现配偶信息难查，同时园区龙华化工污染线出现",
+        "trigger": "主角不回避家庭和企业关系，转向核实污染事实",
+        "protagonist_choice": "带人去医院/企业核查健康与环保问题",
+        "resistance": "配偶隐私、企业污染、员工健康和干部任用交织",
+        "immediate_result": "个人审查与园区公共健康案件合流",
+        "next_pressure": "医院检测与公安环保介入",
+        "agency": "主动",
+        "information_control": {
+          "reader_can_confirm": [
+            "主角当前目标与本章主要阻力",
+            "本章行动造成的直接变化"
+          ],
+          "protagonist_advantage": "主角拥有园区治理经验、组织身份、企业协作或调查能力中的至少一项主动资源",
+          "intentionally_unresolved": "污染是否早已被隐瞒，谁应承担健康责任"
+        },
+        "reader_pull": {
+          "hook": "污染是否早已被隐瞒，谁应承担健康责任",
+          "score": 4,
+          "reason": "章末保留可验证的环保、廉洁、人事、公共健康或改革压力，推动后续行动"
+        },
+        "quality_flags": [
+          "本批复核未保存正文原句，仅保留抽象因果结构",
+          "本章状态与前序章节存在可追踪连接",
+          "未发现需要单独阻断的结构性问题"
+        ],
+        "confidence": "高",
+        "followup": null,
+        "review_status": "reviewed"
+      }
+    },
+    {
+      "book_id": "FQ_7670623561408597016",
+      "chapter_no": 267,
+      "chapter_key": "ch_0267",
+      "title": "在检测的时候是合格的",
+      "card_ref": {
+        "file": "candidates/FQ_7670623561408597016/chapter_cards.jsonl",
+        "line": 267,
+        "card_sha": "c03851b9e2d96328556501629687a7090d8ef9bd"
+      },
+      "semantic_review": {
+        "chapter_function": "检测合格与健康风险",
+        "prior_state": "医院称检测时合格，但员工健康问题仍被主角追问",
+        "trigger": "主角要求区分单次检测合格和长期健康风险",
+        "protagonist_choice": "继续核验检测流程、时间和人员，而不接受一句合格结论",
+        "resistance": "检测口径、医学证据和企业责任可能错位",
+        "immediate_result": "环境问题进入医学/监管交叉调查",
+        "next_pressure": "市级汇报与公安介入",
+        "agency": "主动",
+        "information_control": {
+          "reader_can_confirm": [
+            "主角当前目标与本章主要阻力",
+            "本章行动造成的直接变化"
+          ],
+          "protagonist_advantage": "主角拥有园区治理经验、组织身份、企业协作或调查能力中的至少一项主动资源",
+          "intentionally_unresolved": "企业检测合格是否掩盖真实暴露和后果"
+        },
+        "reader_pull": {
+          "hook": "企业检测合格是否掩盖真实暴露和后果",
+          "score": 4,
+          "reason": "章末保留可验证的环保、廉洁、人事、公共健康或改革压力，推动后续行动"
+        },
+        "quality_flags": [
+          "本批复核未保存正文原句，仅保留抽象因果结构",
+          "本章状态与前序章节存在可追踪连接",
+          "需复核医疗证据、环保检测与因果关系"
+        ],
+        "confidence": "高",
+        "followup": "需复核医疗证据、环保检测与因果关系",
+        "review_status": "reviewed_with_followup"
+      }
+    },
+    {
+      "book_id": "FQ_7670623561408597016",
+      "chapter_no": 268,
+      "chapter_key": "ch_0268",
+      "title": "有没有关键你说了不算",
+      "card_ref": {
+        "file": "candidates/FQ_7670623561408597016/chapter_cards.jsonl",
+        "line": 268,
+        "card_sha": "c03851b9e2d96328556501629687a7090d8ef9bd"
+      },
+      "semantic_review": {
+        "chapter_function": "不能由企业说了算",
+        "prior_state": "环保、公安和领导发现一百多人健康受影响",
+        "trigger": "企业/地方可能试图以国资背景或一句关联解释翻页",
+        "protagonist_choice": "主角要求把健康、公安、环保责任分开处理",
+        "resistance": "企业背景、地方投资和人身健康冲突",
+        "immediate_result": "案件从企业内部问题升级为公共健康和刑责调查",
+        "next_pressure": "留下的坑与副市长投票",
+        "agency": "主动",
+        "information_control": {
+          "reader_can_confirm": [
+            "主角当前目标与本章主要阻力",
+            "本章行动造成的直接变化"
+          ],
+          "protagonist_advantage": "主角拥有园区治理经验、组织身份、企业协作或调查能力中的至少一项主动资源",
+          "intentionally_unresolved": "主角提拔会否影响对企业的独立追责"
+        },
+        "reader_pull": {
+          "hook": "主角提拔会否影响对企业的独立追责",
+          "score": 4,
+          "reason": "章末保留可验证的环保、廉洁、人事、公共健康或改革压力，推动后续行动"
+        },
+        "quality_flags": [
+          "本批复核未保存正文原句，仅保留抽象因果结构",
+          "本章状态与前序章节存在可追踪连接",
+          "未发现需要单独阻断的结构性问题"
+        ],
+        "confidence": "高",
+        "followup": null,
+        "review_status": "reviewed"
+      }
+    },
+    {
+      "book_id": "FQ_7670623561408597016",
+      "chapter_no": 269,
+      "chapter_key": "ch_0269",
+      "title": "留下的坑",
+      "card_ref": {
+        "file": "candidates/FQ_7670623561408597016/chapter_cards.jsonl",
+        "line": 269,
+        "card_sha": "c03851b9e2d96328556501629687a7090d8ef9bd"
+      },
+      "semantic_review": {
+        "chapter_function": "遗留责任",
+        "prior_state": "环保和公安入驻企业，员工与干部全部被谈话",
+        "trigger": "主角接受调查会触及旧班子和园区长期遗留问题",
+        "protagonist_choice": "坚持把企业、干部、环保和健康责任分别固定",
+        "resistance": "历史污染、项目审批和干部保护关系复杂",
+        "immediate_result": "园区改革与副市长人事进入同一责任场",
+        "next_pressure": "市委投票与代理任命",
+        "agency": "主动",
+        "information_control": {
+          "reader_can_confirm": [
+            "主角当前目标与本章主要阻力",
+            "本章行动造成的直接变化"
+          ],
+          "protagonist_advantage": "主角拥有园区治理经验、组织身份、企业协作或调查能力中的至少一项主动资源",
+          "intentionally_unresolved": "旧坑能否在主角升职后真正填上"
+        },
+        "reader_pull": {
+          "hook": "旧坑能否在主角升职后真正填上",
+          "score": 4,
+          "reason": "章末保留可验证的环保、廉洁、人事、公共健康或改革压力，推动后续行动"
+        },
+        "quality_flags": [
+          "本批复核未保存正文原句，仅保留抽象因果结构",
+          "本章状态与前序章节存在可追踪连接",
+          "需复核环境执法、员工权益与问责范围"
+        ],
+        "confidence": "高",
+        "followup": "需复核环境执法、员工权益与问责范围",
+        "review_status": "reviewed_with_followup"
+      }
+    },
+    {
+      "book_id": "FQ_7670623561408597016",
+      "chapter_no": 270,
+      "chapter_key": "ch_0270",
+      "title": "通过",
+      "card_ref": {
+        "file": "candidates/FQ_7670623561408597016/chapter_cards.jsonl",
+        "line": 270,
+        "card_sha": "c03851b9e2d96328556501629687a7090d8ef9bd"
+      },
+      "semantic_review": {
+        "chapter_function": "通过与新责任",
+        "prior_state": "副市长空缺人选经常委讨论投票，主角进入公示/考察",
+        "trigger": "组织把主角的园区表现和清白审查作为晋升基础",
+        "protagonist_choice": "接受代理副市长路径并向有经验干部请教城管",
+        "resistance": "升职、案件和分管职责同时增加，公共责任扩大",
+        "immediate_result": "主角从园区书记进入市级治理阶段",
+        "next_pressure": "城市管理与环保后续",
+        "agency": "主动",
+        "information_control": {
+          "reader_can_confirm": [
+            "主角当前目标与本章主要阻力",
+            "本章行动造成的直接变化"
+          ],
+          "protagonist_advantage": "主角拥有园区治理经验、组织身份、企业协作或调查能力中的至少一项主动资源",
+          "intentionally_unresolved": "晋升后的权力能否继续保持独立调查与民生优先"
+        },
+        "reader_pull": {
+          "hook": "晋升后的权力能否继续保持独立调查与民生优先",
+          "score": 4,
+          "reason": "章末保留可验证的环保、廉洁、人事、公共健康或改革压力，推动后续行动"
+        },
+        "quality_flags": [
+          "本批复核未保存正文原句，仅保留抽象因果结构",
+          "本章状态与前序章节存在可追踪连接",
+          "需复核投票、公示、人大审议和代理任命程序"
+        ],
+        "confidence": "高",
+        "followup": "需复核投票、公示、人大审议和代理任命程序",
+        "review_status": "reviewed_with_followup"
+      }
+    }
+  ],
+  "summary": {
+    "completed": 30,
+    "reviewed": 30,
+    "reviewed_with_followup": 19,
+    "followup_chapters": [
+      241,
+      243,
+      244,
+      245,
+      246,
+      247,
+      248,
+      249,
+      251,
+      252,
+      253,
+      254,
+      255,
+      256,
+      258,
+      259,
+      262,
+      264,
+      265,
+      266,
+      267,
+      268,
+      269,
+      270
+    ],
+    "needs_revision_chapters": [
+      241,
+      243,
+      244,
+      245,
+      246,
+      247,
+      248,
+      249,
+      251,
+      252,
+      253,
+      254,
+      255,
+      256,
+      258,
+      259,
+      262,
+      264,
+      265,
+      266,
+      267,
+      268,
+      269,
+      270
+    ],
+    "dominant_arc": "工业园责任处置→企业/地产与劳务治理→文旅改革→实名举报与公共健康调查→副市长任用",
+    "strengths": [
+      "园区改革从事故责任延伸到产业、劳务、文旅与环保的系统治理",
+      "文旅热度与实名举报并置，避免把政绩叙事当作终局",
+      "个人廉洁审查与企业污染、人身健康责任交叉，形成晋升代价"
+    ],
+    "risks": [
+      "第241-251章事故、违建、企业园区和联合执法需责任/权限复核",
+      "第252-261章商人围堵、黑中介、文旅活动与财政支持需劳动/行政/预算复核",
+      "第262-270章实名举报、纪委核查、污染健康与副市长投票需证据、医疗、环保和组织程序复核"
+    ]
+  }
+}
