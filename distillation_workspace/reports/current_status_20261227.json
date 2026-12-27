@@ -1,0 +1,17 @@
+{
+  "generated_at": "2026-12-27T14:14:53+08:00",
+  "project": "WritingOS-Agent v1.0",
+  "source_repo": "feiniu2022/fanqie-novel-fulltext",
+  "distillation_repo": "feiniu2022/-",
+  "branch": "recovery-distill-20261227",
+  "executor_status": "unavailable",
+  "write_policy": "主代理统一落盘；子代理只返回分析，避免隔离挂载写入失败",
+  "existing_artifacts": {
+    "first_book": "FQ_7646327973087300670",
+    "processed_chapters": 7,
+    "verified_chapters": 6,
+    "status": "partial"
+  },
+  "new_book_completed": 0,
+  "note": "本报告只记录真实状态，不把模型调用或任务启动当作完成"
+}
