@@ -1,0 +1,335 @@
+{
+  "schema_version": "independent_qa.candidate_corrections_0067_0086.v1",
+  "book_id": "FQ_7645556324868049945",
+  "branch": "semantic-review-book07-20261228",
+  "source": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "path": "fulltext/read_urban_daily_都市日常/07_穿书反派，把阴湿女主养成病娇了_7645556324868049945.txt",
+    "ref": "main",
+    "blob_sha": "55ff33f1770bdabaa2d2eb546428e0de4b9931f5",
+    "line_convention": "1-based inclusive"
+  },
+  "original_candidate": {
+    "repository": "feiniu2022/-",
+    "branch": "semantic-review-book07-20261228",
+    "paths": [
+      "candidates/FQ_7645556324868049945/semantic_review/chunk_0061_0090.jsonl",
+      "candidates/FQ_7645556324868049945/semantic_review/chunk_0087_0090.jsonl"
+    ],
+    "commits": [
+      "4215d41b450f0586b87f0a1371f0e044b306e6f5"
+    ],
+    "blobs": [
+      "925a449fc6b38bbd892b4d7ab1bfc10040458aca",
+      "ee4deb74e609d159ac76876328b9af91add7d768"
+    ]
+  },
+  "qa_basis": {
+    "repository": "feiniu2022/-",
+    "branch": "semantic-review-book07-20261228",
+    "path": "candidates/FQ_7645556324868049945/independent_qa/source_claim_sample_0061_0090.json",
+    "commit": "32701b41afd1dab091f8c91277b2314b9da03054",
+    "blob_sha": "c3c344c2b11a6229538a2c0e8b5c442bbcfb476b"
+  },
+  "scope": {
+    "correction_candidates": 5,
+    "chapters": [
+      67,
+      78,
+      79,
+      80,
+      86
+    ],
+    "unsupported_replaced": [
+      78,
+      79
+    ],
+    "partial_revised": [
+      67,
+      80,
+      86
+    ],
+    "original_files_overwritten": 0,
+    "training_promotion": false,
+    "full_book_verified": false
+  },
+  "method": "根据独立QA的partial/unsupported标记，回到各自source_range重建抽象事件卡；不复制正文、不覆盖原候选、不进入正式训练库。跨章时间边界附邻章证据。",
+  "corrections": [
+    {
+      "book_id": "FQ_7645556324868049945",
+      "chapter_id": "FQ_7645556324868049945_CH_0067",
+      "physical_seq": 67,
+      "chapter_title": "我害怕",
+      "source_ref": {
+        "path": "fulltext/read_urban_daily_都市日常/07_穿书反派，把阴湿女主养成病娇了_7645556324868049945.txt",
+        "ref": "main",
+        "blob_sha": "55ff33f1770bdabaa2d2eb546428e0de4b9931f5",
+        "range": [
+          12207,
+          12419
+        ]
+      },
+      "kind": "tighten_claim",
+      "issue": "nightlife_ban_overstated",
+      "replace": {
+        "semantic_summary": "祁南和夏柠柒去生鲜超市准备火锅。祁南提到去酒吧后常吃小龙虾，夏柠柒因在意酒吧话题明确说以后不准吃小龙虾；本章没有明确禁止他去夜场。随后两人买菜、回公寓做火锅，玲雅跨年邀约被祁南婉拒。",
+        "story_contract": {
+          "goal": "把共同做饭和隐性的嫉妒反应推进为可观察互动",
+          "protagonist_choice": "在夏柠柒提出禁吃后继续买菜并回她的公寓做火锅",
+          "immediate_result": "小龙虾被明确列为被禁止的食物，夜场禁令未成立；两人完成共同准备并开启生活化相处",
+          "carried_question": "夏柠柒的限制会不会从食物扩展到祁南的社交生活"
+        }
+      },
+      "evidence": [
+        {
+          "lines": [
+            12221,
+            12231
+          ],
+          "claim": "酒吧话题引出的是禁吃小龙虾的明确话语"
+        },
+        {
+          "lines": [
+            12361,
+            12375
+          ],
+          "claim": "两人分工洗菜、调锅并准备火锅"
+        },
+        {
+          "lines": [
+            12399,
+            12413
+          ],
+          "claim": "玲雅邀约跨年，祁南婉拒"
+        }
+      ],
+      "state": "candidate_correction_pending_acceptance"
+    },
+    {
+      "book_id": "FQ_7645556324868049945",
+      "chapter_id": "FQ_7645556324868049945_CH_0078",
+      "physical_seq": 78,
+      "chapter_title": "浴火重生?",
+      "source_ref": {
+        "path": "fulltext/read_urban_daily_都市日常/07_穿书反派，把阴湿女主养成病娇了_7645556324868049945.txt",
+        "ref": "main",
+        "blob_sha": "55ff33f1770bdabaa2d2eb546428e0de4b9931f5",
+        "range": [
+          14286,
+          14472
+        ]
+      },
+      "kind": "replace_misaligned_summary",
+      "issue": "uniform_reward_from_later_chapters",
+      "replace": {
+        "semantic_summary": "祁南得知校园二手平台被「非凡」举报并被要求下架整改，先联系父亲和副校长的关系准备反制；叶凡则在烧烤局向林小小说明，他通过向校内高层送礼让「闲猫」被下架。平台竞争进入人脉与合规冲突阶段，制服和学习奖惩不属于本章。",
+        "story_contract": {
+          "goal": "解决平台被不公平整改的问题并保住独立资产",
+          "protagonist_choice": "通过父亲关系联系副校长，暂缓立即出手并等待对手投入扩大",
+          "immediate_result": "祁南获得可能的反制渠道；叶凡的违规操作为后续风险埋下依据，制服/触碰奖励尚未发生",
+          "carried_question": "平台整改与人情关系的反制能否真正落地"
+        }
+      },
+      "evidence": [
+        {
+          "lines": [
+            14273,
+            14279
+          ],
+          "claim": "祁南得知举报、下架整改及对方平台未被处理"
+        },
+        {
+          "lines": [
+            14306,
+            14354
+          ],
+          "claim": "联系父亲与副校长，请求处理滥用职权"
+        },
+        {
+          "lines": [
+            14410,
+            14434
+          ],
+          "claim": "叶凡承认通过送礼让闲猫被下架"
+        },
+        {
+          "lines": [
+            14976,
+            15026
+          ],
+          "claim": "制服照片属于第82章，不得倒填本章"
+        }
+      ],
+      "state": "candidate_correction_pending_acceptance"
+    },
+    {
+      "book_id": "FQ_7645556324868049945",
+      "chapter_id": "FQ_7645556324868049945_CH_0079",
+      "physical_seq": 79,
+      "chapter_title": "错了错了",
+      "source_ref": {
+        "path": "fulltext/read_urban_daily_都市日常/07_穿书反派，把阴湿女主养成病娇了_7645556324868049945.txt",
+        "ref": "main",
+        "blob_sha": "55ff33f1770bdabaa2d2eb546428e0de4b9931f5",
+        "range": [
+          14473,
+          14665
+        ]
+      },
+      "kind": "replace_misaligned_summary",
+      "issue": "touch_reward_from_later_chapter",
+      "replace": {
+        "semantic_summary": "祁南回家后夏柠柒带教材来辅导。他先喂黑猫，随后接受学习安排；夏柠柒为他煮面，两人靠近学习。祁南走神幻想她穿制服，被她用教材打并罚抄例题，最终完成学习任务。本章没有以触碰作为奖励。",
+        "story_contract": {
+          "goal": "建立持续辅导关系并让祁南承担学习后果",
+          "protagonist_choice": "接受辅导、吃面后继续学习，并在走神后接受抄题惩罚",
+          "immediate_result": "祁南完成当日学习任务，亲密感来自照料和共同空间而不是触碰奖励",
+          "carried_question": "制服幻想是否会在后续变成现实互动"
+        }
+      },
+      "evidence": [
+        {
+          "lines": [
+            14489,
+            14557
+          ],
+          "claim": "夏柠柒要求预习重点，煮面后祁南开始认真学习"
+        },
+        {
+          "lines": [
+            14601,
+            14631
+          ],
+          "claim": "走神被发现并被罚抄例题"
+        },
+        {
+          "lines": [
+            14637,
+            14659
+          ],
+          "claim": "完成学习任务，制服只停留在幻想与后续暗示"
+        }
+      ],
+      "state": "candidate_correction_pending_acceptance"
+    },
+    {
+      "book_id": "FQ_7645556324868049945",
+      "chapter_id": "FQ_7645556324868049945_CH_0080",
+      "physical_seq": 80,
+      "chapter_title": "比人脉?",
+      "source_ref": {
+        "path": "fulltext/read_urban_daily_都市日常/07_穿书反派，把阴湿女主养成病娇了_7645556324868049945.txt",
+        "ref": "main",
+        "blob_sha": "55ff33f1770bdabaa2d2eb546428e0de4b9931f5",
+        "range": [
+          14666,
+          14828
+        ]
+      },
+      "kind": "tighten_claim",
+      "issue": "regulatory_phone_mislocated",
+      "replace": {
+        "semantic_summary": "叶凡宴请林主任并感谢其帮助整改「闲猫」，从他口中得知真正创始人是祁南；叶凡随后向林小小炫耀平台优势。祁南则收到父亲已向刘副校长打招呼的消息，准备借关系应对整改。本章没有监管电话打断庆祝，危机仍处于人脉与合规冲突阶段。",
+        "story_contract": {
+          "goal": "确认双方平台竞争的真实人脉结构并准备反制",
+          "protagonist_choice": "叶凡通过宴请确认祁南身份，祁南接受父亲提供的副校长关系",
+          "immediate_result": "叶凡识破祁南是竞争对手，祁南获得反制渠道；监管风险尚未在本章完成兑现",
+          "carried_question": "关系反制会否在平台整改结果中生效"
+        }
+      },
+      "evidence": [
+        {
+          "lines": [
+            14670,
+            14702
+          ],
+          "claim": "宴请林主任并确认创始人身份"
+        },
+        {
+          "lines": [
+            14706,
+            14734
+          ],
+          "claim": "向林小小炫耀，尚未有监管电话中断"
+        },
+        {
+          "lines": [
+            14742,
+            14748
+          ],
+          "claim": "祁南收到父亲已打通副校长的消息"
+        },
+        {
+          "lines": [
+            15388,
+            15486
+          ],
+          "claim": "监管电话属于第84章，不能倒填第80章"
+        }
+      ],
+      "state": "candidate_correction_pending_acceptance"
+    },
+    {
+      "book_id": "FQ_7645556324868049945",
+      "chapter_id": "FQ_7645556324868049945_CH_0086",
+      "physical_seq": 86,
+      "chapter_title": "猫质",
+      "source_ref": {
+        "path": "fulltext/read_urban_daily_都市日常/07_穿书反派，把阴湿女主养成病娇了_7645556324868049945.txt",
+        "ref": "main",
+        "blob_sha": "55ff33f1770bdabaa2d2eb546428e0de4b9931f5",
+        "range": [
+          15702,
+          15890
+        ]
+      },
+      "kind": "tighten_claim",
+      "issue": "nighttime_child_safety_overstatement",
+      "replace": {
+        "semantic_summary": "夏柠柒与叶安苒吃饭后回到公寓，苏晴自行来到公寓找夏柠柒补课，因祁南让她以后继承帮派而不愿辅导而赌气。夏柠柒把她带进屋并开始手把手教学；黑猫送礼与猫质玩笑承接到第87章。原文未明确以夜间独行作为冲突重点。",
+        "story_contract": {
+          "goal": "让苏晴的学习需求把两人重新拉进共同照料场景",
+          "protagonist_choice": "接纳自行到来的苏晴并开始辅导",
+          "immediate_result": "苏晴从赌气转为投入学习，祁南被迫寻找能让夏柠柒高兴的礼物",
+          "carried_question": "黑猫能否成为祁南修复关系的礼物"
+        }
+      },
+      "evidence": [
+        {
+          "lines": [
+            15706,
+            15716
+          ],
+          "claim": "女主回公寓并准备见祁南"
+        },
+        {
+          "lines": [
+            15744,
+            15776
+          ],
+          "claim": "苏晴自行到达、说明赌气原因并被带入屋"
+        },
+        {
+          "lines": [
+            15800,
+            15814
+          ],
+          "claim": "夏柠柒开始手把手辅导"
+        },
+        {
+          "lines": [
+            15870,
+            15882
+          ],
+          "claim": "祁南想到利用黑猫作为后续礼物"
+        }
+      ],
+      "state": "candidate_correction_pending_acceptance"
+    }
+  ],
+  "notes": [
+    "第78–79章去除第82–83章制服/触碰奖励倒填。",
+    "第67、80、86章只收紧过度断言，不把推测写成源文事实。",
+    "本文件只供合并验收和人工接受，不代表整书通过。"
+  ]
+}
