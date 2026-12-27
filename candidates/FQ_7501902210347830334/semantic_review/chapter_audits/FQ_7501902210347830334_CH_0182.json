@@ -1,0 +1,41 @@
+{
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0182",
+  "physical_sequence": 182,
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "chapter_first_line": 16462,
+    "chapter_last_line": 16544,
+    "evidence_lines": [
+      16474,
+      16484,
+      16494,
+      16504,
+      16514,
+      16524,
+      16534,
+      16540
+    ]
+  },
+  "comparison": {
+    "candidate_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0182.json",
+    "candidate_commit": "42b8a76885731f10ad14dc4461bc70c0fc8d5957",
+    "baseline_status": "candidate_needs_model_review"
+  },
+  "observed": {
+    "perspective_or_decision_owner": "云彦昌／李修远",
+    "choice_and_obstacle": "县长解释煤林村示范项目的风险，主角不只谈理想，还承认失败可能影响个人前途；县长以自身经历鼓励他继续走。",
+    "consequence_or_change": "中期目标从口号转成领导与主角共同承担的政治成本。"
+  },
+  "interpretation": {
+    "certainty_boundary_or_cost": "鼓励不是批准，失败风险仍然存在。",
+    "possible_writing_rule": "让核心目标由上级和下属共同承担，目标才有重量。"
+  },
+  "verification_scope": "本批按完整章节范围定位证据点；语义判断是有来源的初审，不是逐句独立二审。",
+  "review_status": "primary_source_evidence_audit",
+  "independent_review": "pending",
+  "training_eligible": false,
+  "human_approved": false
+}

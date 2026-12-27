@@ -1,0 +1,42 @@
+{
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0188",
+  "physical_sequence": 188,
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "chapter_first_line": 17018,
+    "chapter_last_line": 17110,
+    "evidence_lines": [
+      17030,
+      17040,
+      17050,
+      17060,
+      17070,
+      17080,
+      17090,
+      17100,
+      17106
+    ]
+  },
+  "comparison": {
+    "candidate_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0188.json",
+    "candidate_commit": "42b8a76885731f10ad14dc4461bc70c0fc8d5957",
+    "baseline_status": "candidate_needs_model_review"
+  },
+  "observed": {
+    "perspective_or_decision_owner": "云彦昌／李修远",
+    "choice_and_obstacle": "县长在全县干部大会提出资源与乡村并置的工作方向，主角观察煤炭单位的表情，意识到讲话会被不同利益方解读。",
+    "consequence_or_change": "讲话稿把前期矿村调研转成全县政策信号，旧利益方开始防备。"
+  },
+  "interpretation": {
+    "certainty_boundary_or_cost": "会场反应是推测，不能写成所有煤企已经反对。",
+    "possible_writing_rule": "政策发布要同时写听众的误读和主角的观察，形成后续阻力。"
+  },
+  "verification_scope": "本批按完整章节范围定位证据点；语义判断是有来源的初审，不是逐句独立二审。",
+  "review_status": "primary_source_evidence_audit",
+  "independent_review": "pending",
+  "training_eligible": false,
+  "human_approved": false
+}

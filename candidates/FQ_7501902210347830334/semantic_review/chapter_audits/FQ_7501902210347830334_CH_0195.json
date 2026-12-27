@@ -1,0 +1,41 @@
+{
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0195",
+  "physical_sequence": 195,
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "chapter_first_line": 17659,
+    "chapter_last_line": 17753,
+    "evidence_lines": [
+      17671,
+      17681,
+      17691,
+      17701,
+      17711,
+      17721,
+      17731,
+      17741
+    ]
+  },
+  "comparison": {
+    "candidate_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0195.json",
+    "candidate_commit": "42b8a76885731f10ad14dc4461bc70c0fc8d5957",
+    "baseline_status": "candidate_needs_model_review"
+  },
+  "observed": {
+    "perspective_or_decision_owner": "李修远／黄伟／袁强",
+    "choice_and_obstacle": "黄伟接送李修远并在饭局外等待，主角把他从司机式服务转为可被邀请的人；袁强安排不同圈层混席。",
+    "consequence_or_change": "旧下属通过持续服务争取回归，主角在饭局中拥有安排座次和气氛的能力。"
+  },
+  "interpretation": {
+    "certainty_boundary_or_cost": "等待与邀请不是正式重用；黄伟的动机带有明显人情计算。",
+    "possible_writing_rule": "让回归角色以可见服务换取机会，保持利益而非纯忠诚。"
+  },
+  "verification_scope": "本批按完整章节范围定位证据点；语义判断是有来源的初审，不是逐句独立二审。",
+  "review_status": "primary_source_evidence_audit",
+  "independent_review": "pending",
+  "training_eligible": false,
+  "human_approved": false
+}

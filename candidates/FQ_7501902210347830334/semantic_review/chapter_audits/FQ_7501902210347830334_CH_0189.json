@@ -1,0 +1,42 @@
+{
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0189",
+  "physical_sequence": 189,
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "chapter_first_line": 17111,
+    "chapter_last_line": 17209,
+    "evidence_lines": [
+      17123,
+      17133,
+      17143,
+      17153,
+      17163,
+      17173,
+      17183,
+      17193,
+      17203
+    ]
+  },
+  "comparison": {
+    "candidate_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0189.json",
+    "candidate_commit": "42b8a76885731f10ad14dc4461bc70c0fc8d5957",
+    "baseline_status": "candidate_needs_model_review"
+  },
+  "observed": {
+    "perspective_or_decision_owner": "云彦昌／李修远／朱威",
+    "choice_and_obstacle": "会议继续落实农业税改和煤矿要求；朱威再次请求汇报，主角没有隐瞒矛盾，只解释为误会后安排其见面。",
+    "consequence_or_change": "主角把个人报复边界放在公开政策和工作秩序之后，朱威终于获得正式入口。"
+  },
+  "interpretation": {
+    "certainty_boundary_or_cost": "“误会”是对外表述，朱威的怨气未消。",
+    "possible_writing_rule": "让主角在爽点后主动承担程序成本，避免权力滥用。"
+  },
+  "verification_scope": "本批按完整章节范围定位证据点；语义判断是有来源的初审，不是逐句独立二审。",
+  "review_status": "primary_source_evidence_audit",
+  "independent_review": "pending",
+  "training_eligible": false,
+  "human_approved": false
+}

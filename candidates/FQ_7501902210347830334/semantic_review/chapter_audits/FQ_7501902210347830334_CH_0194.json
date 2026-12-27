@@ -1,0 +1,41 @@
+{
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0194",
+  "physical_sequence": 194,
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "chapter_first_line": 17570,
+    "chapter_last_line": 17658,
+    "evidence_lines": [
+      17582,
+      17592,
+      17602,
+      17612,
+      17622,
+      17632,
+      17642,
+      17652
+    ]
+  },
+  "comparison": {
+    "candidate_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0194.json",
+    "candidate_commit": "42b8a76885731f10ad14dc4461bc70c0fc8d5957",
+    "baseline_status": "candidate_needs_model_review"
+  },
+  "observed": {
+    "perspective_or_decision_owner": "林静雅／朱建辉／袁强",
+    "choice_and_obstacle": "男友答应询问，林静雅想象李修远的形象；饭局座次显示有无背景，李修远即将成为缺席的主位人物。",
+    "consequence_or_change": "身份等级通过等待和座位提前显现，林静雅进一步被吸引。"
+  },
+  "interpretation": {
+    "certainty_boundary_or_cost": "想象不是事实，饭局邀请也尚未成功。",
+    "possible_writing_rule": "用等待中的空位制造目标人物存在感，避免提前让主角解释自己。"
+  },
+  "verification_scope": "本批按完整章节范围定位证据点；语义判断是有来源的初审，不是逐句独立二审。",
+  "review_status": "primary_source_evidence_audit",
+  "independent_review": "pending",
+  "training_eligible": false,
+  "human_approved": false
+}

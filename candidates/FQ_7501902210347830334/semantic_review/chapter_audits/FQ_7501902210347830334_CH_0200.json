@@ -1,0 +1,42 @@
+{
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0200",
+  "physical_sequence": 200,
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "chapter_first_line": 18138,
+    "chapter_last_line": 18236,
+    "evidence_lines": [
+      18150,
+      18160,
+      18170,
+      18180,
+      18190,
+      18200,
+      18210,
+      18220,
+      18230
+    ]
+  },
+  "comparison": {
+    "candidate_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0200.json",
+    "candidate_commit": "42b8a76885731f10ad14dc4461bc70c0fc8d5957",
+    "baseline_status": "candidate_needs_model_review"
+  },
+  "observed": {
+    "perspective_or_decision_owner": "李修远／林静雅／黄伟",
+    "choice_and_obstacle": "林静雅离席后在楼下遇到黄伟，试图通过买水买烟和询问成绩套出主角背景；黄伟确认主角已是县长秘书。",
+    "consequence_or_change": "主角身份由被拒者的旁观追问进一步确认，林静雅的后悔取代了入圈愿望。"
+  },
+  "interpretation": {
+    "certainty_boundary_or_cost": "黄伟的说法带有个人立场，不能当成全部事实。",
+    "possible_writing_rule": "让被拒绝的人通过第三者获取真相，形成迟来的信息回报。"
+  },
+  "verification_scope": "本批按完整章节范围定位证据点；语义判断是有来源的初审，不是逐句独立二审。",
+  "review_status": "primary_source_evidence_audit",
+  "independent_review": "pending",
+  "training_eligible": false,
+  "human_approved": false
+}

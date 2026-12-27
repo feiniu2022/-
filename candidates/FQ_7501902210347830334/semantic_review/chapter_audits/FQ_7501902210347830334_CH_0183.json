@@ -1,0 +1,41 @@
+{
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0183",
+  "physical_sequence": 183,
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "chapter_first_line": 16545,
+    "chapter_last_line": 16645,
+    "evidence_lines": [
+      16567,
+      16577,
+      16587,
+      16597,
+      16607,
+      16617,
+      16627,
+      16641
+    ]
+  },
+  "comparison": {
+    "candidate_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0183.json",
+    "candidate_commit": "42b8a76885731f10ad14dc4461bc70c0fc8d5957",
+    "baseline_status": "candidate_needs_model_review"
+  },
+  "observed": {
+    "perspective_or_decision_owner": "李修远／云彦昌／朱威",
+    "choice_and_obstacle": "主角承诺补充煤林村资料并安排走访，给讲话稿留出领导修改空间；他继续控制预约节奏，不立即接朱威。",
+    "consequence_or_change": "政策方案获得下一步调查动作，人事接待线仍有等待。"
+  },
+  "interpretation": {
+    "certainty_boundary_or_cost": "二手材料和初步走访不能取代完整调查；朱威尚未失去见面机会。",
+    "possible_writing_rule": "把大目标拆成资料、走访和文稿三个可检查步骤。"
+  },
+  "verification_scope": "本批按完整章节范围定位证据点；语义判断是有来源的初审，不是逐句独立二审。",
+  "review_status": "primary_source_evidence_audit",
+  "independent_review": "pending",
+  "training_eligible": false,
+  "human_approved": false
+}

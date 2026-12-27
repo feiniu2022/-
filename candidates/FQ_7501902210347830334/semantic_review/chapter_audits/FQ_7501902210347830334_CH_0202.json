@@ -1,0 +1,41 @@
+{
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0202",
+  "physical_sequence": 202,
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "chapter_first_line": 18334,
+    "chapter_last_line": 18420,
+    "evidence_lines": [
+      18346,
+      18356,
+      18366,
+      18376,
+      18386,
+      18396,
+      18406,
+      18416
+    ]
+  },
+  "comparison": {
+    "candidate_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0202.json",
+    "candidate_commit": "42b8a76885731f10ad14dc4461bc70c0fc8d5957",
+    "baseline_status": "candidate_needs_model_review"
+  },
+  "observed": {
+    "perspective_or_decision_owner": "李修远／吴依依家庭",
+    "choice_and_obstacle": "饭局中大家谈单身与感情，吴家父母讨论女儿和李修远的前途冲突，母亲直问是否愿为爱情放弃前途。",
+    "consequence_or_change": "私人感情被摆到职业选择的尺度上，双方家庭开始承认现实壁垒。"
+  },
+  "interpretation": {
+    "certainty_boundary_or_cost": "家人讨论不是吴依依的最终决定；爱情与前途不应被简化成单一答案。",
+    "possible_writing_rule": "把恋爱冲突放进家庭价值讨论，增加多方立场。"
+  },
+  "verification_scope": "本批按完整章节范围定位证据点；语义判断是有来源的初审，不是逐句独立二审。",
+  "review_status": "primary_source_evidence_audit",
+  "independent_review": "pending",
+  "training_eligible": false,
+  "human_approved": false
+}

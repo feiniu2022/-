@@ -1,0 +1,41 @@
+{
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0207",
+  "physical_sequence": 207,
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "chapter_first_line": 18785,
+    "chapter_last_line": 18877,
+    "evidence_lines": [
+      18797,
+      18807,
+      18817,
+      18827,
+      18837,
+      18847,
+      18857,
+      18867
+    ]
+  },
+  "comparison": {
+    "candidate_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0207.json",
+    "candidate_commit": "42b8a76885731f10ad14dc4461bc70c0fc8d5957",
+    "baseline_status": "candidate_needs_model_review"
+  },
+  "observed": {
+    "perspective_or_decision_owner": "李修远／云彦昌／救援现场",
+    "choice_and_obstacle": "主角在持续排水之外，回忆旧报道提出建立井下生命通道，得到县长允许讨论；会议继续争论可行性。",
+    "consequence_or_change": "主角把前文观察转成新方案，救援获得不同于惯例的突破口。"
+  },
+  "interpretation": {
+    "certainty_boundary_or_cost": "报道记忆和初步想法不等于成熟技术方案，必须让专业人员质疑。",
+    "possible_writing_rule": "金手指应提供方向，不直接替代专业审查和现场条件。"
+  },
+  "verification_scope": "本批按完整章节范围定位证据点；语义判断是有来源的初审，不是逐句独立二审。",
+  "review_status": "primary_source_evidence_audit",
+  "independent_review": "pending",
+  "training_eligible": false,
+  "human_approved": false
+}

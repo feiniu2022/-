@@ -1,0 +1,41 @@
+{
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0199",
+  "physical_sequence": 199,
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "chapter_first_line": 18053,
+    "chapter_last_line": 18137,
+    "evidence_lines": [
+      18065,
+      18075,
+      18085,
+      18095,
+      18105,
+      18115,
+      18125,
+      18133
+    ]
+  },
+  "comparison": {
+    "candidate_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0199.json",
+    "candidate_commit": "42b8a76885731f10ad14dc4461bc70c0fc8d5957",
+    "baseline_status": "candidate_needs_model_review"
+  },
+  "observed": {
+    "perspective_or_decision_owner": "李修远／雷阳／林静雅",
+    "choice_and_obstacle": "主角直接说与朱威有矛盾，要求不认识的林静雅离席，雷阳因带错人被迫站队，郑志宏公开支持主角。",
+    "consequence_or_change": "一场饭局转为立场检验，主角把私人冲突公开化并让带人者承担后果。"
+  },
+  "interpretation": {
+    "certainty_boundary_or_cost": "主角的处理可能影响与工商局关系，不能只写成爽快胜利。",
+    "possible_writing_rule": "公开边界会制造真实成本，让饭局爽点具有后续压力。"
+  },
+  "verification_scope": "本批按完整章节范围定位证据点；语义判断是有来源的初审，不是逐句独立二审。",
+  "review_status": "primary_source_evidence_audit",
+  "independent_review": "pending",
+  "training_eligible": false,
+  "human_approved": false
+}

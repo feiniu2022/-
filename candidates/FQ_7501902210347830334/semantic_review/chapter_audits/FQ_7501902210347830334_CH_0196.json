@@ -1,0 +1,41 @@
+{
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0196",
+  "physical_sequence": 196,
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "chapter_first_line": 17754,
+    "chapter_last_line": 17842,
+    "evidence_lines": [
+      17766,
+      17776,
+      17786,
+      17796,
+      17806,
+      17816,
+      17826,
+      17836
+    ]
+  },
+  "comparison": {
+    "candidate_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0196.json",
+    "candidate_commit": "42b8a76885731f10ad14dc4461bc70c0fc8d5957",
+    "baseline_status": "candidate_needs_model_review"
+  },
+  "observed": {
+    "perspective_or_decision_owner": "李修远／万欣欣／培训圈层",
+    "choice_and_obstacle": "饭局以师生联欢之名建立日常关系，主角拒绝把有背景的女学员的试探直接转成私人关系；圈层对他的礼遇来自职务而非亲密。",
+    "consequence_or_change": "社交收益和情感选择被拆开，主角维护职业边界。"
+  },
+  "interpretation": {
+    "certainty_boundary_or_cost": "对方的背景、好感与未来帮助都未证实。",
+    "possible_writing_rule": "商业写作里可让主角拥有选择权，但不必立即兑现恋爱或资源。"
+  },
+  "verification_scope": "本批按完整章节范围定位证据点；语义判断是有来源的初审，不是逐句独立二审。",
+  "review_status": "primary_source_evidence_audit",
+  "independent_review": "pending",
+  "training_eligible": false,
+  "human_approved": false
+}

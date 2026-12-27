@@ -1,0 +1,40 @@
+{
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0205",
+  "physical_sequence": 205,
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "chapter_first_line": 18599,
+    "chapter_last_line": 18689,
+    "evidence_lines": [
+      18611,
+      18621,
+      18631,
+      18641,
+      18651,
+      18661,
+      18681
+    ]
+  },
+  "comparison": {
+    "candidate_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0205.json",
+    "candidate_commit": "42b8a76885731f10ad14dc4461bc70c0fc8d5957",
+    "baseline_status": "candidate_needs_model_review"
+  },
+  "observed": {
+    "perspective_or_decision_owner": "李修远／云彦昌",
+    "choice_and_obstacle": "主角建议救援而非只考虑责任，县长决定连夜前往；两人以灾情等级和生还可能判断是否升级处置。",
+    "consequence_or_change": "领导与秘书形成快速决策链，政策讨论兑现为生命救援。"
+  },
+  "interpretation": {
+    "certainty_boundary_or_cost": "救援是否成功未知；现场信息需要核实。",
+    "possible_writing_rule": "让主角的主动意见影响调度，但把最终决定留给有权限的人。"
+  },
+  "verification_scope": "本批按完整章节范围定位证据点；语义判断是有来源的初审，不是逐句独立二审。",
+  "review_status": "primary_source_evidence_audit",
+  "independent_review": "pending",
+  "training_eligible": false,
+  "human_approved": false
+}

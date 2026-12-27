@@ -1,0 +1,41 @@
+{
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0190",
+  "physical_sequence": 190,
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "chapter_first_line": 17210,
+    "chapter_last_line": 17300,
+    "evidence_lines": [
+      17222,
+      17232,
+      17242,
+      17252,
+      17262,
+      17272,
+      17282,
+      17292
+    ]
+  },
+  "comparison": {
+    "candidate_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0190.json",
+    "candidate_commit": "42b8a76885731f10ad14dc4461bc70c0fc8d5957",
+    "baseline_status": "candidate_needs_model_review"
+  },
+  "observed": {
+    "perspective_or_decision_owner": "李修远／沈庆丰／党校",
+    "choice_and_obstacle": "市里临时会议改变县长开班行程，主角先通知沈庆丰和党校，再接待来访者，保证改期不变成失约。",
+    "consequence_or_change": "行程管理展示秘书的实际工作能力，县委与县政府之间形成协调。"
+  },
+  "interpretation": {
+    "certainty_boundary_or_cost": "安排会议不代表主角能够决定领导全部政治行程。",
+    "possible_writing_rule": "在高压插曲中用信息传递顺序展示专业度。"
+  },
+  "verification_scope": "本批按完整章节范围定位证据点；语义判断是有来源的初审，不是逐句独立二审。",
+  "review_status": "primary_source_evidence_audit",
+  "independent_review": "pending",
+  "training_eligible": false,
+  "human_approved": false
+}

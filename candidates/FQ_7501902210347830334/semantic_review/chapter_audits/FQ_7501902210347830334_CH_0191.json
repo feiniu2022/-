@@ -1,0 +1,41 @@
+{
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0191",
+  "physical_sequence": 191,
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "chapter_first_line": 17301,
+    "chapter_last_line": 17393,
+    "evidence_lines": [
+      17313,
+      17323,
+      17333,
+      17343,
+      17353,
+      17363,
+      17373,
+      17383
+    ]
+  },
+  "comparison": {
+    "candidate_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0191.json",
+    "candidate_commit": "42b8a76885731f10ad14dc4461bc70c0fc8d5957",
+    "baseline_status": "candidate_needs_model_review"
+  },
+  "observed": {
+    "perspective_or_decision_owner": "李修远／田伟／郑志宏",
+    "choice_and_obstacle": "党校学员借培训组织饭局并请求跟随县长，主角只承诺可在合适范围内安排见识；家人注意到他过劳。",
+    "consequence_or_change": "一场饭局成为年轻干部试探上升渠道的场景，主角开始筛选而非全盘答应。"
+  },
+  "interpretation": {
+    "certainty_boundary_or_cost": "跟随并非任用，学员的恭维也不代表能力。",
+    "possible_writing_rule": "让主角在社交资源分配上保留门槛，形成可持续的人情管理。"
+  },
+  "verification_scope": "本批按完整章节范围定位证据点；语义判断是有来源的初审，不是逐句独立二审。",
+  "review_status": "primary_source_evidence_audit",
+  "independent_review": "pending",
+  "training_eligible": false,
+  "human_approved": false
+}
