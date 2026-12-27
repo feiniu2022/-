@@ -1,0 +1,37 @@
+{
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0571",
+  "physical_sequence": 571,
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "chapter_first_line": 51819,
+    "chapter_last_line": 51897,
+    "evidence_lines": [
+      51829,
+      51849,
+      51869,
+      51893
+    ]
+  },
+  "comparison": {
+    "candidate_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0571.json",
+    "candidate_commit": "09248c2d04ca62967d23967b92de1a0ca5a36271",
+    "baseline_status": "candidate_needs_model_review"
+  },
+  "observed": {
+    "perspective_or_decision_owner": "李修远／皮楷／魏可／苏子莹",
+    "choice_and_obstacle": "皮楷因李修远与教育局的关系，周末安排人员办理魏可缺少的手续；李修远在晨跑时随意提及县城早餐，为未来约见铺垫，同时赴工地监督S弯清淤。",
+    "consequence_or_change": "魏可获得办理通道，苏子莹对未来早餐邀约有初步印象；主线工程进入难度较高的河段。"
+  },
+  "interpretation": {
+    "certainty_boundary_or_cost": "魏可全部手续仍有县里环节；苏子莹未接受一次具体邀约。",
+    "possible_writing_rule": "用一个看似随意的提议埋情感前因，同时保持项目推进。"
+  },
+  "verification_scope": "本批按完整章节范围定位来源证据；语义判断是有来源的初审，不是逐句独立二审。",
+  "review_status": "primary_source_evidence_audit",
+  "independent_review": "pending",
+  "training_eligible": false,
+  "human_approved": false
+}
