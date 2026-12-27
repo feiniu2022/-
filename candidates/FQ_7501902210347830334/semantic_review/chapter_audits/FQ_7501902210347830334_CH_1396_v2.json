@@ -1,0 +1,56 @@
+{
+  "schema_version": "semantic_chapter_card.v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_1396",
+  "chapter_no": 1396,
+  "chapter_title": "你干了我随意",
+  "source_refs": [
+    {
+      "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+      "source_blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+      "start_line": 117496,
+      "end_line": 117578,
+      "read_scope": "full_nonblank_lines"
+    }
+  ],
+  "chapter_goal": "在完成送袁强后回归家庭，同时维持亲属和乡镇关系的政治收益",
+  "protagonist_desire": "既让袁强暂时收手，又让家人和亲属感受到自己的权力资源",
+  "protagonist_choice": "以过年休息的名义敲打袁强，随后回家补年夜饭并承诺关照亲戚张超；接受邱佳大年初一登门拜年",
+  "obstacle": "袁强不可能真正停手，家人亲戚又把拜年和求助混在一起",
+  "opposing_force": "春节人情网络、家庭期待和干部对权力的依附",
+  "actions": [
+    "送到袁强家后叮嘱其好好过年",
+    "在家宴中控制饮酒、对亲属提出的工作请求留出关照口子",
+    "接待邱佳并观察其拜年目的"
+  ],
+  "reactions": [
+    "袁强表面道谢却急于翻盘；亲属对李修远越发依赖；邱佳姿态很低"
+  ],
+  "turning_point": "邱佳以镇长身份在大年初一登门，显露出她对李修远的政治需要",
+  "gain": "家庭和亲属网络继续绑定其资源，邱佳主动进入报答关系",
+  "cost": "个人时间被权力人情侵占，亲属和下属期待不断上升",
+  "relationship_changes": [
+    "李修远与邱佳从普通同僚转为有求有报的关系；家人以其仕途为荣"
+  ],
+  "information_changes": [
+    "邱佳可能借拜年谈县委办主任；花池镇可通过修路回报李家"
+  ],
+  "character_state_changes": [
+    "李修远在第1396章的政治可见度、资源与责任随本章选择发生变化"
+  ],
+  "foreshadowing_created": [
+    "邱佳将直接提出县委办主任竞争和修路安排"
+  ],
+  "foreshadowing_resolved": [],
+  "world_rules_used": [
+    "体制内人情、行政资源与基层财政约束共同决定项目和晋升"
+  ],
+  "ending_change": "邱佳大年初一登门，李修远准备听她说明来意",
+  "next_pressure": "回应邱佳的岗位请求并处理花池镇修路人情",
+  "confidence": 0.9,
+  "status": "candidate_first_pass",
+  "independent_review": "pending",
+  "human_approved": false,
+  "training_eligible": false,
+  "notes": "完整非空正文首轮候选；不是独立二审，不进入正式训练库。"
+}
