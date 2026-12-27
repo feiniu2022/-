@@ -1,0 +1,42 @@
+{
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0357",
+  "physical_sequence": 357,
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "chapter_first_line": 32861,
+    "chapter_last_line": 32959,
+    "parser_correction": null,
+    "evidence_lines": [
+      32873,
+      32883,
+      32893,
+      32903,
+      32913,
+      32923,
+      32933,
+      32943
+    ]
+  },
+  "comparison": {
+    "candidate_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0357.json",
+    "candidate_commit": "1317090add4ce0626c31f82af08570755bf33ad1",
+    "baseline_status": "candidate_needs_model_review"
+  },
+  "observed": {
+    "perspective_or_decision_owner": "李修远／朱威",
+    "choice_and_obstacle": "朱威试探主角是否曾得罪自己，主角不直接承认，保留谈判空间。",
+    "consequence_or_change": "双方开始正面确认旧怨。"
+  },
+  "interpretation": {
+    "certainty_boundary_or_cost": "未达成和解或冲突升级。",
+    "possible_writing_rule": "让人物说半句、留半句，保持真实。"
+  },
+  "verification_scope": "本批按完整章节范围定位证据点；语义判断是有来源的初审，不是逐句独立二审。",
+  "review_status": "primary_source_evidence_audit",
+  "independent_review": "pending",
+  "training_eligible": false,
+  "human_approved": false
+}

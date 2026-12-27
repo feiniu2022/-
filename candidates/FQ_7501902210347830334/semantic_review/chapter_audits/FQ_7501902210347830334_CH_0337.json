@@ -1,0 +1,42 @@
+{
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0337",
+  "physical_sequence": 337,
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "chapter_first_line": 30985,
+    "chapter_last_line": 31071,
+    "parser_correction": null,
+    "evidence_lines": [
+      30997,
+      31007,
+      31017,
+      31027,
+      31037,
+      31047,
+      31057,
+      31067
+    ]
+  },
+  "comparison": {
+    "candidate_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0337.json",
+    "candidate_commit": "1317090add4ce0626c31f82af08570755bf33ad1",
+    "baseline_status": "candidate_needs_model_review"
+  },
+  "observed": {
+    "perspective_or_decision_owner": "李修远／云彦昌／张俊材",
+    "choice_and_obstacle": "主角让张俊材将茶叶转送领导并说明廉政边界，自己准备更合适的保温杯给县长；工作进入年末总结。",
+    "consequence_or_change": "主角把人情变成可公开的礼物和服务。"
+  },
+  "interpretation": {
+    "certainty_boundary_or_cost": "礼物能否被领导接受仍未知。",
+    "possible_writing_rule": "让主角把交换转化为可解释的公务行为。"
+  },
+  "verification_scope": "本批按完整章节范围定位证据点；语义判断是有来源的初审，不是逐句独立二审。",
+  "review_status": "primary_source_evidence_audit",
+  "independent_review": "pending",
+  "training_eligible": false,
+  "human_approved": false
+}

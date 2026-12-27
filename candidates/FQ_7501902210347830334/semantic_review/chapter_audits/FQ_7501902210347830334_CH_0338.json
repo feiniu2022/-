@@ -1,0 +1,42 @@
+{
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0338",
+  "physical_sequence": 338,
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "chapter_first_line": 31072,
+    "chapter_last_line": 31164,
+    "parser_correction": null,
+    "evidence_lines": [
+      31084,
+      31094,
+      31104,
+      31114,
+      31124,
+      31134,
+      31144,
+      31154
+    ]
+  },
+  "comparison": {
+    "candidate_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0338.json",
+    "candidate_commit": "1317090add4ce0626c31f82af08570755bf33ad1",
+    "baseline_status": "candidate_needs_model_review"
+  },
+  "observed": {
+    "perspective_or_decision_owner": "庞志峰／李修远",
+    "choice_and_obstacle": "主任请主角吃饭并谈自己被边缘化的经历，主角听出建议有价值但不立即行动。",
+    "consequence_or_change": "旧敌转成经验提供者，主角获得反面教材。"
+  },
+  "interpretation": {
+    "certainty_boundary_or_cost": "主任动机不纯，建议不是结论。",
+    "possible_writing_rule": "允许反派说出有道理的话，增强真人感。"
+  },
+  "verification_scope": "本批按完整章节范围定位证据点；语义判断是有来源的初审，不是逐句独立二审。",
+  "review_status": "primary_source_evidence_audit",
+  "independent_review": "pending",
+  "training_eligible": false,
+  "human_approved": false
+}

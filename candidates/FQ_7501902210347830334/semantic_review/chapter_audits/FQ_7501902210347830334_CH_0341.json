@@ -1,0 +1,42 @@
+{
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0341",
+  "physical_sequence": 341,
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "chapter_first_line": 31347,
+    "chapter_last_line": 31437,
+    "parser_correction": null,
+    "evidence_lines": [
+      31359,
+      31369,
+      31379,
+      31389,
+      31399,
+      31409,
+      31419,
+      31429
+    ]
+  },
+  "comparison": {
+    "candidate_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0341.json",
+    "candidate_commit": "1317090add4ce0626c31f82af08570755bf33ad1",
+    "baseline_status": "candidate_needs_model_review"
+  },
+  "observed": {
+    "perspective_or_decision_owner": "李修远／综合科新人",
+    "choice_and_obstacle": "新借调人员到综合科，主角说明借调与正式调动、工资与评优差别，给新人现实预期。",
+    "consequence_or_change": "团队变化带来制度知识传递。"
+  },
+  "interpretation": {
+    "certainty_boundary_or_cost": "新人未来位置未定。",
+    "possible_writing_rule": "用工作解释自然交代制度，而非信息硬塞。"
+  },
+  "verification_scope": "本批按完整章节范围定位证据点；语义判断是有来源的初审，不是逐句独立二审。",
+  "review_status": "primary_source_evidence_audit",
+  "independent_review": "pending",
+  "training_eligible": false,
+  "human_approved": false
+}

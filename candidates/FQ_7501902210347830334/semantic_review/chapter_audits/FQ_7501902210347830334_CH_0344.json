@@ -1,0 +1,42 @@
+{
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0344",
+  "physical_sequence": 344,
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "chapter_first_line": 31630,
+    "chapter_last_line": 31712,
+    "parser_correction": null,
+    "evidence_lines": [
+      31642,
+      31652,
+      31662,
+      31672,
+      31682,
+      31692,
+      31702,
+      31706
+    ]
+  },
+  "comparison": {
+    "candidate_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0344.json",
+    "candidate_commit": "1317090add4ce0626c31f82af08570755bf33ad1",
+    "baseline_status": "candidate_needs_model_review"
+  },
+  "observed": {
+    "perspective_or_decision_owner": "李修远／同事",
+    "choice_and_obstacle": "主角以“你想不想知道”式信息交换稳定团队，同时掌握谁真正关心岗位变化。",
+    "consequence_or_change": "信息成为激励和筛选工具。"
+  },
+  "interpretation": {
+    "certainty_boundary_or_cost": "知道消息不等于有职位。",
+    "possible_writing_rule": "让信息差服务关系建立。"
+  },
+  "verification_scope": "本批按完整章节范围定位证据点；语义判断是有来源的初审，不是逐句独立二审。",
+  "review_status": "primary_source_evidence_audit",
+  "independent_review": "pending",
+  "training_eligible": false,
+  "human_approved": false
+}

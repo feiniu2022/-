@@ -1,0 +1,42 @@
+{
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0336",
+  "physical_sequence": 336,
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "chapter_first_line": 30900,
+    "chapter_last_line": 30984,
+    "parser_correction": null,
+    "evidence_lines": [
+      30912,
+      30922,
+      30932,
+      30942,
+      30952,
+      30962,
+      30972,
+      30978
+    ]
+  },
+  "comparison": {
+    "candidate_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0336.json",
+    "candidate_commit": "1317090add4ce0626c31f82af08570755bf33ad1",
+    "baseline_status": "candidate_needs_model_review"
+  },
+  "observed": {
+    "perspective_or_decision_owner": "张俊材／李修远",
+    "choice_and_obstacle": "张俊材送贵重现金和保温杯，主角只收杯子并拒绝现金，随后要求其调查朱威年龄与违规线索。",
+    "consequence_or_change": "人情交换转成任务交换，主角守住受礼底线。"
+  },
+  "interpretation": {
+    "certainty_boundary_or_cost": "调查不能借机诬陷，现金拒绝不等于关系清白。",
+    "possible_writing_rule": "把礼物按价值分层，保留合法边界。"
+  },
+  "verification_scope": "本批按完整章节范围定位证据点；语义判断是有来源的初审，不是逐句独立二审。",
+  "review_status": "primary_source_evidence_audit",
+  "independent_review": "pending",
+  "training_eligible": false,
+  "human_approved": false
+}

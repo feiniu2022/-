@@ -1,0 +1,42 @@
+{
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0347",
+  "physical_sequence": 347,
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "chapter_first_line": 31897,
+    "chapter_last_line": 31993,
+    "parser_correction": null,
+    "evidence_lines": [
+      31909,
+      31919,
+      31929,
+      31939,
+      31949,
+      31959,
+      31969,
+      31979
+    ]
+  },
+  "comparison": {
+    "candidate_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0347.json",
+    "candidate_commit": "1317090add4ce0626c31f82af08570755bf33ad1",
+    "baseline_status": "candidate_needs_model_review"
+  },
+  "observed": {
+    "perspective_or_decision_owner": "李修远／张俊材",
+    "choice_and_obstacle": "主角收到张俊材调查进展并判断工商局竞争形势，要求证据而非传闻。",
+    "consequence_or_change": "候选人竞争增加了事实调查线。"
+  },
+  "interpretation": {
+    "certainty_boundary_or_cost": "调查尚未确认年龄或违规。",
+    "possible_writing_rule": "让信息搜集有门槛。"
+  },
+  "verification_scope": "本批按完整章节范围定位证据点；语义判断是有来源的初审，不是逐句独立二审。",
+  "review_status": "primary_source_evidence_audit",
+  "independent_review": "pending",
+  "training_eligible": false,
+  "human_approved": false
+}
