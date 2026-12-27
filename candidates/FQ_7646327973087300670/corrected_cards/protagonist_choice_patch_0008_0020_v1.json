@@ -1,0 +1,246 @@
+{
+  "format": "book_scoped_corrected_card_patch_v1",
+  "book_id": "FQ_7646327973087300670",
+  "source_repository": "feiniu2022/fanqie-novel-fulltext",
+  "source_path": "fulltext/read_urban_daily_都市日常/01_公安局长之扫黑风暴_7646327973087300670.txt",
+  "source_blob_sha": "c45a71e46dbcfff232a982d3c4ac9e68f0df0418",
+  "base_qa_commit": "76ed008e270d502b720169bbfed26cb55fe76145",
+  "scope": {
+    "patched_chapters": 10,
+    "chapters": [
+      8,
+      9,
+      10,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20
+    ],
+    "missing_field": "protagonist_choice",
+    "original_proposals_overwritten": 0,
+    "patch_reverified": 0,
+    "human_approved": 0,
+    "training_eligible": false
+  },
+  "method": "add only missing protagonist_choice fields; preserve original candidates and QA; source-grounded",
+  "limitations": [
+    "本补丁只补齐标准字段，不代表整张卡通过。",
+    "第18章同时记录林英的克制和刘义雄的动作，避免把配角动作误写成主角选择。",
+    "补丁仍需独立源文复核后才能考虑替代旧卡。"
+  ],
+  "records": [
+    {
+      "book_id": "FQ_7646327973087300670",
+      "chapter_id": "FQ_7646327973087300670_CH_0008",
+      "chapter_no": 8,
+      "field": "protagonist_choice",
+      "value": "卢秀娟在对方以母亲为筹码逼交报告时，选择反向威胁将报告寄给市纪委，拒绝单方面交付，以公开证据换取谈判空间。",
+      "source_ref": {
+        "repository": "feiniu2022/fanqie-novel-fulltext",
+        "path": "fulltext/read_urban_daily_都市日常/01_公安局长之扫黑风暴_7646327973087300670.txt",
+        "blob_sha": "c45a71e46dbcfff232a982d3c4ac9e68f0df0418",
+        "lines_inclusive": [
+          709,
+          721
+        ]
+      },
+      "evidence_status": "source-supported",
+      "applies_to": "candidates/FQ_7646327973087300670/corrected_cards/correction_proposals_0006_0010_v1.json",
+      "preserve_original": true,
+      "status": "candidate_patch_pending_reverification",
+      "training_eligible": false
+    },
+    {
+      "book_id": "FQ_7646327973087300670",
+      "chapter_id": "FQ_7646327973087300670_CH_0009",
+      "chapter_no": 9,
+      "field": "protagonist_choice",
+      "value": "卢秀娟意识到交换可能是灭口陷阱后，选择主动联系陈正阳，向他说明报告、人质和来电者身份判断，寻找可信援手。",
+      "source_ref": {
+        "repository": "feiniu2022/fanqie-novel-fulltext",
+        "path": "fulltext/read_urban_daily_都市日常/01_公安局长之扫黑风暴_7646327973087300670.txt",
+        "blob_sha": "c45a71e46dbcfff232a982d3c4ac9e68f0df0418",
+        "lines_inclusive": [
+          762,
+          812
+        ]
+      },
+      "evidence_status": "source-supported",
+      "applies_to": "candidates/FQ_7646327973087300670/corrected_cards/correction_proposals_0006_0010_v1.json",
+      "preserve_original": true,
+      "status": "candidate_patch_pending_reverification",
+      "training_eligible": false
+    },
+    {
+      "book_id": "FQ_7646327973087300670",
+      "chapter_id": "FQ_7646327973087300670_CH_0010",
+      "chapter_no": 10,
+      "field": "protagonist_choice",
+      "value": "林英接到求助后选择通过局外团队安排救援，同时向政工室发出突击体能抽查命令来观察局内服从，不直接公开进入警局。",
+      "source_ref": {
+        "repository": "feiniu2022/fanqie-novel-fulltext",
+        "path": "fulltext/read_urban_daily_都市日常/01_公安局长之扫黑风暴_7646327973087300670.txt",
+        "blob_sha": "c45a71e46dbcfff232a982d3c4ac9e68f0df0418",
+        "lines_inclusive": [
+          871,
+          907
+        ]
+      },
+      "evidence_status": "source-supported",
+      "applies_to": "candidates/FQ_7646327973087300670/corrected_cards/correction_proposals_0006_0010_v1.json",
+      "preserve_original": true,
+      "status": "candidate_patch_pending_reverification",
+      "training_eligible": false
+    },
+    {
+      "book_id": "FQ_7646327973087300670",
+      "chapter_id": "FQ_7646327973087300670_CH_0014",
+      "chapter_no": 14,
+      "field": "protagonist_choice",
+      "value": "刘义雄在卢母被救、追捕受阻后，选择调动大龙搜索卢秀娟，暂不向马国良报告，并把体能抽查视为林英布局继续观察。",
+      "source_ref": {
+        "repository": "feiniu2022/fanqie-novel-fulltext",
+        "path": "fulltext/read_urban_daily_都市日常/01_公安局长之扫黑风暴_7646327973087300670.txt",
+        "blob_sha": "c45a71e46dbcfff232a982d3c4ac9e68f0df0418",
+        "lines_inclusive": [
+          1175,
+          1251
+        ]
+      },
+      "evidence_status": "source-supported",
+      "applies_to": "candidates/FQ_7646327973087300670/corrected_cards/correction_proposals_0011_0020_v1.json",
+      "preserve_original": true,
+      "status": "candidate_patch_pending_reverification",
+      "training_eligible": false
+    },
+    {
+      "book_id": "FQ_7646327973087300670",
+      "chapter_id": "FQ_7646327973087300670_CH_0015",
+      "chapter_no": 15,
+      "field": "protagonist_choice",
+      "value": "林英选择向孟建国完整汇报报告内容，接受先保证安全、不要在证据不足时打草惊蛇并等待支援的行动边界。",
+      "source_ref": {
+        "repository": "feiniu2022/fanqie-novel-fulltext",
+        "path": "fulltext/read_urban_daily_都市日常/01_公安局长之扫黑风暴_7646327973087300670.txt",
+        "blob_sha": "c45a71e46dbcfff232a982d3c4ac9e68f0df0418",
+        "lines_inclusive": [
+          1258,
+          1294
+        ]
+      },
+      "evidence_status": "source-supported",
+      "applies_to": "candidates/FQ_7646327973087300670/corrected_cards/correction_proposals_0011_0020_v1.json",
+      "preserve_original": true,
+      "status": "candidate_patch_pending_reverification",
+      "training_eligible": false
+    },
+    {
+      "book_id": "FQ_7646327973087300670",
+      "chapter_id": "FQ_7646327973087300670_CH_0016",
+      "chapter_no": 16,
+      "field": "protagonist_choice",
+      "value": "林英看到U盘腐败数据后，选择把调查转向高兰命案现场；在获知制高点有人使用后，决定带队回公安局。",
+      "source_ref": {
+        "repository": "feiniu2022/fanqie-novel-fulltext",
+        "path": "fulltext/read_urban_daily_都市日常/01_公安局长之扫黑风暴_7646327973087300670.txt",
+        "blob_sha": "c45a71e46dbcfff232a982d3c4ac9e68f0df0418",
+        "lines_inclusive": [
+          1411,
+          1437
+        ]
+      },
+      "evidence_status": "source-supported",
+      "applies_to": "candidates/FQ_7646327973087300670/corrected_cards/correction_proposals_0011_0020_v1.json",
+      "preserve_original": true,
+      "status": "candidate_patch_pending_reverification",
+      "training_eligible": false
+    },
+    {
+      "book_id": "FQ_7646327973087300670",
+      "chapter_id": "FQ_7646327973087300670_CH_0017",
+      "chapter_no": 17,
+      "field": "protagonist_choice",
+      "value": "林英选择带队直接进入公安局并当众公开自己的职务，不接受地方预设的隐形到任安排，以公开身份建立领导关系。",
+      "source_ref": {
+        "repository": "feiniu2022/fanqie-novel-fulltext",
+        "path": "fulltext/read_urban_daily_都市日常/01_公安局长之扫黑风暴_7646327973087300670.txt",
+        "blob_sha": "c45a71e46dbcfff232a982d3c4ac9e68f0df0418",
+        "lines_inclusive": [
+          1444,
+          1526
+        ]
+      },
+      "evidence_status": "source-supported",
+      "applies_to": "candidates/FQ_7646327973087300670/corrected_cards/correction_proposals_0011_0020_v1.json",
+      "preserve_original": true,
+      "status": "candidate_patch_pending_reverification",
+      "training_eligible": false
+    },
+    {
+      "book_id": "FQ_7646327973087300670",
+      "chapter_id": "FQ_7646327973087300670_CH_0018",
+      "chapter_no": 18,
+      "field": "protagonist_choice",
+      "value": "刘义雄选择以尽快草率结案和接风安排争取时间，林英在本章则保持公开礼貌和观察，不提前抢夺案卷。",
+      "source_ref": {
+        "repository": "feiniu2022/fanqie-novel-fulltext",
+        "path": "fulltext/read_urban_daily_都市日常/01_公安局长之扫黑风暴_7646327973087300670.txt",
+        "blob_sha": "c45a71e46dbcfff232a982d3c4ac9e68f0df0418",
+        "lines_inclusive": [
+          1533,
+          1585
+        ]
+      },
+      "evidence_status": "source-supported",
+      "applies_to": "candidates/FQ_7646327973087300670/corrected_cards/correction_proposals_0011_0020_v1.json",
+      "preserve_original": true,
+      "status": "candidate_patch_pending_reverification",
+      "training_eligible": false
+    },
+    {
+      "book_id": "FQ_7646327973087300670",
+      "chapter_id": "FQ_7646327973087300670_CH_0019",
+      "chapter_no": 19,
+      "field": "protagonist_choice",
+      "value": "林英选择用正式调阅令绕过李建民的拖延，直接取得518案卷并宣布案件移交自己亲自调查。",
+      "source_ref": {
+        "repository": "feiniu2022/fanqie-novel-fulltext",
+        "path": "fulltext/read_urban_daily_都市日常/01_公安局长之扫黑风暴_7646327973087300670.txt",
+        "blob_sha": "c45a71e46dbcfff232a982d3c4ac9e68f0df0418",
+        "lines_inclusive": [
+          1604,
+          1681
+        ]
+      },
+      "evidence_status": "source-supported",
+      "applies_to": "candidates/FQ_7646327973087300670/corrected_cards/correction_proposals_0011_0020_v1.json",
+      "preserve_original": true,
+      "status": "candidate_patch_pending_reverification",
+      "training_eligible": false
+    },
+    {
+      "book_id": "FQ_7646327973087300670",
+      "chapter_id": "FQ_7646327973087300670_CH_0020",
+      "chapter_no": 20,
+      "field": "protagonist_choice",
+      "value": "林英选择戴手套取出办公室现金并交给县纪委，明确拒绝王大龙的收买，不以私下交易换取安全。",
+      "source_ref": {
+        "repository": "feiniu2022/fanqie-novel-fulltext",
+        "path": "fulltext/read_urban_daily_都市日常/01_公安局长之扫黑风暴_7646327973087300670.txt",
+        "blob_sha": "c45a71e46dbcfff232a982d3c4ac9e68f0df0418",
+        "lines_inclusive": [
+          1687,
+          1705
+        ]
+      },
+      "evidence_status": "source-supported",
+      "applies_to": "candidates/FQ_7646327973087300670/corrected_cards/correction_proposals_0011_0020_v1.json",
+      "preserve_original": true,
+      "status": "candidate_patch_pending_reverification",
+      "training_eligible": false
+    }
+  ]
+}
