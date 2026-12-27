@@ -1,0 +1,58 @@
+{
+  "schema_version": "semantic_chapter_card.v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_1080",
+  "chapter_no": 1080,
+  "chapter_title": "一言为定",
+  "source_refs": [
+    {
+      "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+      "source_blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+      "start_line": 93204,
+      "end_line": 93276,
+      "read_scope": "full_nonblank_lines"
+    }
+  ],
+  "chapter_goal": "让苏子莹获得继续支教的正式理由和时间",
+  "protagonist_desire": "延长两人相处并降低未来婚恋阻力",
+  "protagonist_choice": "苏子莹接受梁泽群建议，承诺继续支教约一年",
+  "obstacle": "省委书记知悉苏子莹身份，父母可能希望她回省城",
+  "opposing_force": "家族关系、组织观感与支教期限",
+  "actions": [
+    "梁泽群先确认生活状况",
+    "说明省委书记关注并请求她多留",
+    "苏子莹以热爱支教为由答应一年并请求说服父母"
+  ],
+  "reactions": [
+    "梁泽群愿意替她说服父亲",
+    "苏子莹表现出明显惊喜，李修远获知后兴奋"
+  ],
+  "turning_point": "苏子莹离开酒店，梁泽群安排安全送回",
+  "gain": "关系得到额外一年缓冲，支教留下有正当理由",
+  "cost": "需要处理父母和小姑的说服工作，私人动机被包装成公共理由",
+  "relationship_changes": [
+    "苏子莹与梁泽群的信任加强，李修远与苏子莹关系更稳定"
+  ],
+  "information_changes": [
+    "省委书记已知道苏子莹身份及支教经历",
+    "她至少可继续留村一年"
+  ],
+  "character_state_changes": [
+    "李修远的政治可见度、资源和责任随本章推进而变化"
+  ],
+  "foreshadowing_created": [
+    "调研余波转入李修远仕途与人事安排"
+  ],
+  "foreshadowing_resolved": [],
+  "world_rules_used": [
+    "体制内礼序、宣传、任职年限与人情关系规则"
+  ],
+  "ending_change": "苏子莹离开酒店，梁泽群安排安全送回",
+  "next_pressure": "调研余波转入李修远仕途与人事安排",
+  "confidence": 0.9,
+  "status": "candidate_first_pass",
+  "independent_review": "pending",
+  "human_approved": false,
+  "training_eligible": false,
+  "notes": "完整非空正文首轮候选；不是独立二审，不进入正式训练库。"
+}
