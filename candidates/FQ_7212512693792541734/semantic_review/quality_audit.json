@@ -13,21 +13,22 @@
       "1-30",
       "31-60",
       "61-90",
-      "91-120"
+      "91-120",
+      "121-150"
     ],
-    "total_reviewed": 120
+    "total_reviewed": 150
   },
   "review": {
-    "semantic_cards_written": 120,
+    "semantic_cards_written": 150,
     "semantic_review_status": "completed",
     "reviewer": "subagent semantic review pass",
     "model_identity": "not_asserted",
     "independent_second_model_review": "pending",
     "raw_text_copied": false,
-    "model_review_status": "completed_first120"
+    "model_review_status": "completed_first150"
   },
   "audit": {
-    "structural_cards_with_semantic_audit": 120,
+    "structural_cards_with_semantic_audit": 150,
     "structural_fidelity": "low_to_medium",
     "common_defects": [
       "generic template beats",
@@ -53,17 +54,21 @@
       "99-102民政人事、权色交易与程序",
       "103-108媒体商业、家庭权力和县域治理叙事",
       "109-114连坐调动、道路死亡与医疗照护",
-      "115-120拦车抗议、证据、辞职和村级封口"
+      "115-120拦车抗议、证据、辞职和村级封口",
+      "121-128道路真相、书记问责与干部任用",
+      "129-135组织考验、承包商利益和假男友边界",
+      "136-145夜店/酒后照护、酒店性侵误会与家庭压力",
+      "146-150财政卡款、民政腐败、亮化工程和程序表决"
     ]
   },
   "coverage": {
-    "reviewed": 120,
+    "reviewed": 150,
     "failed": 0,
-    "remaining_chapters": 3512
+    "remaining_chapters": 3482
   },
-  "status": "partial_semantic_review_first120_completed",
+  "status": "partial_semantic_review_first150_completed",
   "next_step": "Continue semantic review in bounded batches and run independent second-model or human quality check before marking book semantic_complete.",
-  "updated_at": "2026-12-27T16:45:50.043Z",
+  "updated_at": "2026-12-27T16:47:02.742Z",
   "model_review_status": "completed_first30",
   "batches": [
     {
@@ -116,6 +121,23 @@
         "103-108媒体商业、家庭权力和县域治理叙事",
         "109-114连坐调动、道路死亡与医疗照护",
         "115-120拦车抗议、证据、辞职和村级封口"
+      ],
+      "status": "completed_needs_independent_second_pass"
+    },
+    {
+      "batch": "121-150",
+      "reviewed": 30,
+      "failed": 0,
+      "model_review_status": "completed",
+      "model_identity": "not_asserted",
+      "independent_review": "pending",
+      "structural_cards_reused": true,
+      "semantic_cards_regenerated": false,
+      "high_priority_flags": [
+        "121-128道路真相、书记问责与干部任用",
+        "129-135组织考验、承包商利益和假男友边界",
+        "136-145夜店/酒后照护、酒店性侵误会与家庭压力",
+        "146-150财政卡款、民政腐败、亮化工程和程序表决"
       ],
       "status": "completed_needs_independent_second_pass"
     }
