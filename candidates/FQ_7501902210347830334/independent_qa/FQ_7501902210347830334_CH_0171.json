@@ -1,0 +1,78 @@
+{
+  "qa_type": "independent_qa",
+  "qa_version": "independent_qa_v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0171",
+  "chapter_no": 171,
+  "chapter_title": "第171章 中心镇",
+  "status": "needs_revision",
+  "training_eligible": false,
+  "original_card_untouched": true,
+  "source": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "line_range": [
+      15495,
+      15581
+    ],
+    "source_refs_boundary": {
+      "status": "verified",
+      "evidence": "章节首行=15495、末行=15581；与授权源blob一致，范围未跨章。"
+    }
+  },
+  "compared_records": {
+    "candidate_card_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0171.json",
+    "candidate_card_baseline_commit": "c51828cbda6b5513272b48309f87f7b7203b8911",
+    "primary_audit_path": "candidates/FQ_7501902210347830334/semantic_review/chapter_audits/FQ_7501902210347830334_CH_0171.json",
+    "primary_audit_status": "primary_source_evidence_audit",
+    "primary_audit_semantic_match": "supported_by_source_context"
+  },
+  "field_evidence": {
+    "protagonist_and_action": {
+      "status": "supported",
+      "evidence": "李修远记录培训和讲话安排，陪云彦昌到中心镇调研，并指出煤炭乡镇靠近县城、农业乡镇偏远的结构差异。"
+    },
+    "obstacle_or_resistance": {
+      "status": "supported",
+      "evidence": "初任培训与秘书工作发生时间冲突；中心镇的煤矿安全、农业贫困和乡镇接待压力同时存在。"
+    },
+    "gain_cost": {
+      "status": "supported",
+      "evidence": "得到中心镇煤矿、医院和产业分布的一手观察，行政事务被接入资源型县域治理议题。 代价：需继续承担县长行程与讲话材料工作，晚间返程且更换司机等日常安排增加负担。"
+    },
+    "relationship_change": {
+      "status": "supported",
+      "evidence": "沈庆丰的培训请托与云彦昌的工作信任继续推进；中心镇干部因李修远秘书身份提高接待规格。"
+    },
+    "information_change": {
+      "status": "supported",
+      "evidence": "李修远、云彦昌知道培训、煤炭分布和调研结果；乡镇人员只知道来调研，不知后续政策取向。"
+    },
+    "ending_change": {
+      "status": "supported",
+      "evidence": "完成煤矿、医院和饭局调研后晚间返县，留下讲话准备和后续考察压力。"
+    },
+    "next_pressure": {
+      "status": "supported",
+      "evidence": "需把调研观察转成讲话稿，并继续安排剩余乡镇/培训行程。"
+    },
+    "character_knowledge_scope": {
+      "status": "supported",
+      "evidence": "按在场角色区分培训、调研和领导意图；未将后续政策实施写成已知事实。"
+    },
+    "future_information_leakage": {
+      "status": "none_detected",
+      "evidence": "没有把下一章及更后续任命、调查结论、项目成败或人物最终态度提前写入本章事实。"
+    }
+  },
+  "candidate_card_gaps": [
+    "首轮chapter_card主要由章名和通用模板占位，未准确记录本章主动选择、具体阻力、收益/代价、关系与信息变化、章末状态、下一压力及角色知情边界。"
+  ],
+  "decision": {
+    "reason": "授权源行范围、首轮primary audit与本次独立语义复核一致；但原结构卡仍是章名驱动的泛化占位，未覆盖本次要求的完整字段，因此标记needs_revision，不修改原卡，不进入训练库。",
+    "source_conflict": false,
+    "failure": false
+  }
+}
