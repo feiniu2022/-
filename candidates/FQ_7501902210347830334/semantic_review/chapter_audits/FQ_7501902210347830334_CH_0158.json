@@ -1,0 +1,43 @@
+{
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0158",
+  "physical_sequence": 158,
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "chapter_first_line": 14222,
+    "chapter_last_line": 14322,
+    "parser_correction": null,
+    "evidence_lines": [
+      14234,
+      14244,
+      14254,
+      14264,
+      14274,
+      14284,
+      14294,
+      14304,
+      14314
+    ]
+  },
+  "comparison": {
+    "candidate_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0158.json",
+    "candidate_commit": "c51828cbda6b5513272b48309f87f7b7203b8911",
+    "baseline_status": "candidate_needs_model_review"
+  },
+  "observed": {
+    "perspective_or_decision_owner": "李修远／综合科同事／吴依依",
+    "choice_and_obstacle": "曲辉收拾离开，同事对李修远的权威和聚餐反应发生变化；吴依依以短信婉拒，主角在庆祝局上不主动解释。",
+    "consequence_or_change": "职位胜利带来团队聚餐，但私人关系显出冷淡的边界。"
+  },
+  "interpretation": {
+    "certainty_boundary_or_cost": "短信的冷淡不是彻底决裂；聚餐热闹也不是所有人真心归附。",
+    "possible_writing_rule": "将工作胜利和情感损失并置，避免单向爽点。"
+  },
+  "verification_scope": "本批对完整章节行范围做了定位并抽取若干证据点；语义判断不等同逐句独立二审。",
+  "review_status": "primary_source_evidence_audit",
+  "independent_review": "pending",
+  "training_eligible": false,
+  "human_approved": false
+}

@@ -1,0 +1,44 @@
+{
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0151",
+  "physical_sequence": 151,
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "chapter_first_line": 13535,
+    "chapter_last_line": 13633,
+    "parser_correction": null,
+    "evidence_lines": [
+      13537,
+      13547,
+      13557,
+      13567,
+      13577,
+      13587,
+      13597,
+      13607,
+      13617,
+      13627
+    ]
+  },
+  "comparison": {
+    "candidate_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0151.json",
+    "candidate_commit": "c51828cbda6b5513272b48309f87f7b7203b8911",
+    "baseline_status": "candidate_needs_model_review"
+  },
+  "observed": {
+    "perspective_or_decision_owner": "李修远／黄伟",
+    "choice_and_obstacle": "通过李博阳传话，主角向被调往街道的黄伟释放了一个可返回的可能，自己却没有直接出现。黄伟从旧文件和现实待遇判断这是带条件的机会。",
+    "consequence_or_change": "黄伟的处境从被动等待转为可以用信息交换机会；李博阳承担了传话而非立功。"
+  },
+  "interpretation": {
+    "certainty_boundary_or_cost": "召回不是任命，黄伟对主角的忌惮也不是忠诚证明。",
+    "possible_writing_rule": "让回收旧角色先以传话和等待出现，给对方自主判断和代价。"
+  },
+  "verification_scope": "本批对完整章节行范围做了定位并抽取若干证据点；语义判断不等同逐句独立二审。",
+  "review_status": "primary_source_evidence_audit",
+  "independent_review": "pending",
+  "training_eligible": false,
+  "human_approved": false
+}

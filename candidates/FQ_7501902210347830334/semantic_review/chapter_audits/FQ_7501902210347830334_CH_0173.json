@@ -1,0 +1,43 @@
+{
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0173",
+  "physical_sequence": 173,
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "chapter_first_line": 15675,
+    "chapter_last_line": 15739,
+    "parser_correction": null,
+    "evidence_lines": [
+      15687,
+      15697,
+      15707,
+      15717,
+      15727,
+      15735,
+      15733,
+      15735,
+      15738
+    ]
+  },
+  "comparison": {
+    "candidate_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0173.json",
+    "candidate_commit": "c51828cbda6b5513272b48309f87f7b7203b8911",
+    "baseline_status": "candidate_needs_model_review"
+  },
+  "observed": {
+    "perspective_or_decision_owner": "李修远／云彦昌",
+    "choice_and_obstacle": "云彦昌起初因改稿幅度大而凝重，随后被“黑金反哺三农”和矿村案例吸引，继续阅读并认可核心思路。",
+    "consequence_or_change": "主角将当地观察转成领导可用的表达，稿件从冒险改写变为双方共同打磨的方案。"
+  },
+  "interpretation": {
+    "certainty_boundary_or_cost": "这是领导对稿件的认可，不等于政策已实施；“三年”目标仍是愿景。",
+    "possible_writing_rule": "通过读者视线和停顿表现方案被接受，比直接说天才更有说服力。"
+  },
+  "verification_scope": "本批对完整章节行范围做了定位并抽取若干证据点；语义判断不等同逐句独立二审。",
+  "review_status": "primary_source_evidence_audit",
+  "independent_review": "pending",
+  "training_eligible": false,
+  "human_approved": false
+}

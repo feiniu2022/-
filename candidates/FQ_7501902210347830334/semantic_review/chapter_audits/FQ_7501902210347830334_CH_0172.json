@@ -1,0 +1,43 @@
+{
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0172",
+  "physical_sequence": 172,
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "chapter_first_line": 15582,
+    "chapter_last_line": 15674,
+    "parser_correction": null,
+    "evidence_lines": [
+      15594,
+      15604,
+      15614,
+      15624,
+      15634,
+      15644,
+      15654,
+      15664,
+      15670
+    ]
+  },
+  "comparison": {
+    "candidate_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0172.json",
+    "candidate_commit": "c51828cbda6b5513272b48309f87f7b7203b8911",
+    "baseline_status": "candidate_needs_model_review"
+  },
+  "observed": {
+    "perspective_or_decision_owner": "李修远／云彦昌",
+    "choice_and_obstacle": "主角把县长原稿中的严厉煤炭立场与本地利益结构结合，提出将煤炭产业与三农改革放在同一讲话框架，并冒险提交。",
+    "consequence_or_change": "专业判断从口头建议升级为书面成果，县长可能接受也可能否定。"
+  },
+  "interpretation": {
+    "certainty_boundary_or_cost": "稿件尚未被领导认可；主角的成长不能直接跳成政策专家。",
+    "possible_writing_rule": "让主角的专长经过一次可退回的文稿试验，而非即时变成决定。"
+  },
+  "verification_scope": "本批对完整章节行范围做了定位并抽取若干证据点；语义判断不等同逐句独立二审。",
+  "review_status": "primary_source_evidence_audit",
+  "independent_review": "pending",
+  "training_eligible": false,
+  "human_approved": false
+}

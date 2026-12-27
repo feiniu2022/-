@@ -1,0 +1,43 @@
+{
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0157",
+  "physical_sequence": 157,
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "chapter_first_line": 14123,
+    "chapter_last_line": 14221,
+    "parser_correction": null,
+    "evidence_lines": [
+      14135,
+      14145,
+      14155,
+      14165,
+      14175,
+      14185,
+      14195,
+      14205,
+      14215
+    ]
+  },
+  "comparison": {
+    "candidate_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0157.json",
+    "candidate_commit": "c51828cbda6b5513272b48309f87f7b7203b8911",
+    "baseline_status": "candidate_needs_model_review"
+  },
+  "observed": {
+    "perspective_or_decision_owner": "李修远／庞志峰",
+    "choice_and_obstacle": "主任提出将曲辉调到偏远的龙挂钩乡，主角装作不知并以“不成熟建议”退回决定；实际结果却符合他的目标。",
+    "consequence_or_change": "对手离开原岗位的路径从处罚转成调动，主角获得了不直接背锅的成果。"
+  },
+  "interpretation": {
+    "certainty_boundary_or_cost": "调动尚未完全落地，不能把主角暗示写成官方决定。",
+    "possible_writing_rule": "让主角用留白代替命令，成果通过组织决定落地，减少全知式掌控。"
+  },
+  "verification_scope": "本批对完整章节行范围做了定位并抽取若干证据点；语义判断不等同逐句独立二审。",
+  "review_status": "primary_source_evidence_audit",
+  "independent_review": "pending",
+  "training_eligible": false,
+  "human_approved": false
+}

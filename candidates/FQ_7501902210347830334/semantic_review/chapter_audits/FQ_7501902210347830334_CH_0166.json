@@ -1,0 +1,43 @@
+{
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0166",
+  "physical_sequence": 166,
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "chapter_first_line": 15026,
+    "chapter_last_line": 15112,
+    "parser_correction": null,
+    "evidence_lines": [
+      15038,
+      15048,
+      15058,
+      15068,
+      15078,
+      15088,
+      15098,
+      15108,
+      15106
+    ]
+  },
+  "comparison": {
+    "candidate_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0166.json",
+    "candidate_commit": "c51828cbda6b5513272b48309f87f7b7203b8911",
+    "baseline_status": "candidate_needs_model_review"
+  },
+  "observed": {
+    "perspective_or_decision_owner": "黄伟／李修远／李博阳",
+    "choice_and_obstacle": "黄伟接到回政府办通知后立刻收拾；他先向李修远报到，李修远安排其暂回原位并暗示科长人选。黄伟的热情和李博阳的礼貌形成对照。",
+    "consequence_or_change": "旧人物回归带来可见的阵营变化，李博阳的晋升预期被身边人行为确认。"
+  },
+  "interpretation": {
+    "certainty_boundary_or_cost": "回归不等于科长已任命；黄伟的恭维不能写成真诚忠诚。",
+    "possible_writing_rule": "用回归者的行为先标记权力方向，再等待正式职位结果。"
+  },
+  "verification_scope": "本批对完整章节行范围做了定位并抽取若干证据点；语义判断不等同逐句独立二审。",
+  "review_status": "primary_source_evidence_audit",
+  "independent_review": "pending",
+  "training_eligible": false,
+  "human_approved": false
+}

@@ -1,0 +1,44 @@
+{
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0180",
+  "physical_sequence": 180,
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "chapter_first_line": 16278,
+    "chapter_last_line": 16378,
+    "parser_correction": "原结构卡行范围16278-16277倒置；按下一章起始16379修正为16278-16378。",
+    "evidence_lines": [
+      16280,
+      16292,
+      16296,
+      16300,
+      16308,
+      16320,
+      16330,
+      16336,
+      16342,
+      16358
+    ]
+  },
+  "comparison": {
+    "candidate_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0180.json",
+    "candidate_commit": "c51828cbda6b5513272b48309f87f7b7203b8911",
+    "baseline_status": "candidate_needs_model_review"
+  },
+  "observed": {
+    "perspective_or_decision_owner": "李修远／庞志峰／朱威",
+    "choice_and_obstacle": "县长回县后未立即回办公室，主角整理煤林村资料；主任借朱副局长请求见领导来争取安排，主角以县长行程和其他预约为由掌握入口。",
+    "consequence_or_change": "调研结果迅速变成办公桌上的资料和预约竞争，主角的秘书权力与主任再次碰撞。"
+  },
+  "interpretation": {
+    "certainty_boundary_or_cost": "180章原结构卡行范围16278–16277倒置，已用正文实际第16278行起修复证据；不把“我也行”提前解释成最终职位。",
+    "possible_writing_rule": "场景从现场回到日程管理时，保留上一章的政策压力和新一轮权限竞争。"
+  },
+  "verification_scope": "本批对完整章节行范围做了定位并抽取若干证据点；语义判断不等同逐句独立二审。",
+  "review_status": "primary_source_evidence_audit",
+  "independent_review": "pending",
+  "training_eligible": false,
+  "human_approved": false
+}

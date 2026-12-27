@@ -1,0 +1,42 @@
+{
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0156",
+  "physical_sequence": 156,
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "chapter_first_line": 14032,
+    "chapter_last_line": 14122,
+    "parser_correction": null,
+    "evidence_lines": [
+      14044,
+      14054,
+      14064,
+      14074,
+      14084,
+      14094,
+      14104,
+      14114
+    ]
+  },
+  "comparison": {
+    "candidate_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0156.json",
+    "candidate_commit": "c51828cbda6b5513272b48309f87f7b7203b8911",
+    "baseline_status": "candidate_needs_model_review"
+  },
+  "observed": {
+    "perspective_or_decision_owner": "李修远／赵慧兰／庞志峰",
+    "choice_and_obstacle": "李修远游说赵副主任不要在未核实阶段站队，随后在主任拆开的举报材料中留下大量可查事项；他向云彦昌汇报后转达其不愿扩大与谷副县长冲突的态度。",
+    "consequence_or_change": "组织中的调查风险和领导间的边界同时升高；赵慧兰选择谨慎而非明确支持任一方。"
+  },
+  "interpretation": {
+    "certainty_boundary_or_cost": "材料详实不代表结论已定，领导的谨慎也不是无条件授权。",
+    "possible_writing_rule": "当冲突跨两个权力层级时，至少写出一个选择不站队的中间人物。"
+  },
+  "verification_scope": "本批对完整章节行范围做了定位并抽取若干证据点；语义判断不等同逐句独立二审。",
+  "review_status": "primary_source_evidence_audit",
+  "independent_review": "pending",
+  "training_eligible": false,
+  "human_approved": false
+}

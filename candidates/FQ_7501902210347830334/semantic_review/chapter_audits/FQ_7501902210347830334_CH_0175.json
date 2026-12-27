@@ -1,0 +1,43 @@
+{
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0175",
+  "physical_sequence": 175,
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "chapter_first_line": 15833,
+    "chapter_last_line": 15915,
+    "parser_correction": null,
+    "evidence_lines": [
+      15845,
+      15855,
+      15865,
+      15875,
+      15885,
+      15895,
+      15905,
+      15911,
+      15909
+    ]
+  },
+  "comparison": {
+    "candidate_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0175.json",
+    "candidate_commit": "c51828cbda6b5513272b48309f87f7b7203b8911",
+    "baseline_status": "candidate_needs_model_review"
+  },
+  "observed": {
+    "perspective_or_decision_owner": "庞志峰／云彦昌／李修远",
+    "choice_and_obstacle": "主任观察到县长对秘书的信任远超预期，意识到自己的排程和对接权正在被削弱；李修远仍要面对日常安排。",
+    "consequence_or_change": "权力冲突从人事竞争升级为信息入口之争。"
+  },
+  "interpretation": {
+    "certainty_boundary_or_cost": "主任没有立即反击，不能把威胁写成已发生行动。",
+    "possible_writing_rule": "把敌人的不安落到工作流程权限，比反派突然下毒更自然。"
+  },
+  "verification_scope": "本批对完整章节行范围做了定位并抽取若干证据点；语义判断不等同逐句独立二审。",
+  "review_status": "primary_source_evidence_audit",
+  "independent_review": "pending",
+  "training_eligible": false,
+  "human_approved": false
+}
