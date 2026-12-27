@@ -1,0 +1,42 @@
+{
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0246",
+  "physical_sequence": 246,
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "chapter_first_line": 22358,
+    "chapter_last_line": 22464,
+    "parser_correction": null,
+    "evidence_lines": [
+      22370,
+      22380,
+      22390,
+      22400,
+      22410,
+      22420,
+      22430,
+      22440
+    ]
+  },
+  "comparison": {
+    "candidate_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0246.json",
+    "candidate_commit": "47c1726fb04b50f578791e911a2cb190b0b411aa",
+    "baseline_status": "candidate_needs_model_review"
+  },
+  "observed": {
+    "perspective_or_decision_owner": "李修远／刘福生／罗毅",
+    "choice_and_obstacle": "主角按名单与领导沟通，面对刘副县长试图换人时用退让式威胁维护安排；罗毅向他示好。",
+    "consequence_or_change": "新班子成员的分工带来第一场公开交锋。"
+  },
+  "interpretation": {
+    "certainty_boundary_or_cost": "刘福生未真正换人，主角也未得到无条件授权。",
+    "possible_writing_rule": "让反击通过职位选择和汇报路径发生。"
+  },
+  "verification_scope": "本批按完整章节范围定位证据点；语义判断是有来源的初审，不是逐句独立二审。",
+  "review_status": "primary_source_evidence_audit",
+  "independent_review": "pending",
+  "training_eligible": false,
+  "human_approved": false
+}

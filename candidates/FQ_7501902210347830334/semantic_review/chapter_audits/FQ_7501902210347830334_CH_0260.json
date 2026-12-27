@@ -1,0 +1,42 @@
+{
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0260",
+  "physical_sequence": 260,
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "chapter_first_line": 23646,
+    "chapter_last_line": 23734,
+    "parser_correction": null,
+    "evidence_lines": [
+      23658,
+      23668,
+      23678,
+      23688,
+      23698,
+      23708,
+      23718,
+      23728
+    ]
+  },
+  "comparison": {
+    "candidate_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0260.json",
+    "candidate_commit": "47c1726fb04b50f578791e911a2cb190b0b411aa",
+    "baseline_status": "candidate_needs_model_review"
+  },
+  "observed": {
+    "perspective_or_decision_owner": "李修远／杨少妇／黄伟",
+    "choice_and_obstacle": "杨少妇承认旧关系已弱，主角给她两条路：退出项目或守住工作，并要求黄伟继续执行。",
+    "consequence_or_change": "她被迫在旧靠山和新阵营间选择，主角获得主动权。"
+  },
+  "interpretation": {
+    "certainty_boundary_or_cost": "选择仍由她确认，黄伟没有替她决定。",
+    "possible_writing_rule": "给角色可见选择，不把胁迫写成自动忠诚。"
+  },
+  "verification_scope": "本批按完整章节范围定位证据点；语义判断是有来源的初审，不是逐句独立二审。",
+  "review_status": "primary_source_evidence_audit",
+  "independent_review": "pending",
+  "training_eligible": false,
+  "human_approved": false
+}

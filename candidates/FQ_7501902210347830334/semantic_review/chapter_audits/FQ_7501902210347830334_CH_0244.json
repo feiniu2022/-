@@ -1,0 +1,42 @@
+{
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0244",
+  "physical_sequence": 244,
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "chapter_first_line": 22174,
+    "chapter_last_line": 22268,
+    "parser_correction": null,
+    "evidence_lines": [
+      22186,
+      22196,
+      22206,
+      22216,
+      22226,
+      22236,
+      22246,
+      22256
+    ]
+  },
+  "comparison": {
+    "candidate_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0244.json",
+    "candidate_commit": "47c1726fb04b50f578791e911a2cb190b0b411aa",
+    "baseline_status": "candidate_needs_model_review"
+  },
+  "observed": {
+    "perspective_or_decision_owner": "庞志峰／李修远／云彦昌",
+    "choice_and_obstacle": "主任出院后热情接待主角，试图了解名单和修复关系；县长安排他推进班子调整。",
+    "consequence_or_change": "对手由阻挠转为被迫执行，主角获得信息入口。"
+  },
+  "interpretation": {
+    "certainty_boundary_or_cost": "主任仍有权力，不能写成完全失势。",
+    "possible_writing_rule": "让旧敌在新秩序下继续有工作功能。"
+  },
+  "verification_scope": "本批按完整章节范围定位证据点；语义判断是有来源的初审，不是逐句独立二审。",
+  "review_status": "primary_source_evidence_audit",
+  "independent_review": "pending",
+  "training_eligible": false,
+  "human_approved": false
+}

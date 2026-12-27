@@ -1,0 +1,42 @@
+{
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0242",
+  "physical_sequence": 242,
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "chapter_first_line": 21998,
+    "chapter_last_line": 22090,
+    "parser_correction": null,
+    "evidence_lines": [
+      22010,
+      22020,
+      22030,
+      22040,
+      22050,
+      22060,
+      22070,
+      22080
+    ]
+  },
+  "comparison": {
+    "candidate_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0242.json",
+    "candidate_commit": "47c1726fb04b50f578791e911a2cb190b0b411aa",
+    "baseline_status": "candidate_needs_model_review"
+  },
+  "observed": {
+    "perspective_or_decision_owner": "云彦昌／罗毅／李修远",
+    "choice_and_obstacle": "县长探望主任后仍未明确支持，罗毅担心被反噬；主角把自己放在秘书位置而非直接争职。",
+    "consequence_or_change": "多方都在等待，权力变化进入冷却期。"
+  },
+  "interpretation": {
+    "certainty_boundary_or_cost": "人物猜测不是决定，吴依依是否支持未定。",
+    "possible_writing_rule": "用等待和不确定延长悬念，避免连续兑现。"
+  },
+  "verification_scope": "本批按完整章节范围定位证据点；语义判断是有来源的初审，不是逐句独立二审。",
+  "review_status": "primary_source_evidence_audit",
+  "independent_review": "pending",
+  "training_eligible": false,
+  "human_approved": false
+}

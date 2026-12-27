@@ -1,0 +1,42 @@
+{
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0266",
+  "physical_sequence": 266,
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "chapter_first_line": 24212,
+    "chapter_last_line": 24316,
+    "parser_correction": null,
+    "evidence_lines": [
+      24224,
+      24234,
+      24244,
+      24254,
+      24264,
+      24274,
+      24284,
+      24294
+    ]
+  },
+  "comparison": {
+    "candidate_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0266.json",
+    "candidate_commit": "47c1726fb04b50f578791e911a2cb190b0b411aa",
+    "baseline_status": "candidate_needs_model_review"
+  },
+  "observed": {
+    "perspective_or_decision_owner": "李修远／宋涛／杨少妇",
+    "choice_and_obstacle": "宋涛被要求主动申请卸任，杨少妇带来矿企答应出资的消息；主角确认她掌握旧交易。",
+    "consequence_or_change": "一边是内部职位让步，一边是外部资金承诺，主角掌握了新筹码。"
+  },
+  "interpretation": {
+    "certainty_boundary_or_cost": "矿企出资承诺尚未到账，旧交易仍需证据。",
+    "possible_writing_rule": "让人物用新信息改变既有职位谈判。"
+  },
+  "verification_scope": "本批按完整章节范围定位证据点；语义判断是有来源的初审，不是逐句独立二审。",
+  "review_status": "primary_source_evidence_audit",
+  "independent_review": "pending",
+  "training_eligible": false,
+  "human_approved": false
+}

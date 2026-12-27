@@ -1,0 +1,43 @@
+{
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0270",
+  "physical_sequence": 270,
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "chapter_first_line": 24606,
+    "chapter_last_line": 24706,
+    "parser_correction": "原结构卡行范围24606-24605倒置；依据下一章起点24707修正为24606-24706。",
+    "evidence_lines": [
+      24608,
+      24618,
+      24628,
+      24638,
+      24648,
+      24658,
+      24668,
+      24678,
+      24688
+    ]
+  },
+  "comparison": {
+    "candidate_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0270.json",
+    "candidate_commit": "47c1726fb04b50f578791e911a2cb190b0b411aa",
+    "baseline_status": "candidate_needs_model_review"
+  },
+  "observed": {
+    "perspective_or_decision_owner": "李修远／杨少妇／云彦昌／家人",
+    "choice_and_obstacle": "班子任命杨少妇为科长；主角面对礼物规则，区分正常节礼与贵重受贿，并回家过中秋。",
+    "consequence_or_change": "人事收益落地后，礼物和家庭让主角处理“如何收获”这一新问题。"
+  },
+  "interpretation": {
+    "certainty_boundary_or_cost": "礼物是否合规取决于具体价值与制度，不能概括成都可收。",
+    "possible_writing_rule": "阶段结束用节日生活细节检验权力边界。"
+  },
+  "verification_scope": "本批按完整章节范围定位证据点；语义判断是有来源的初审，不是逐句独立二审。",
+  "review_status": "primary_source_evidence_audit",
+  "independent_review": "pending",
+  "training_eligible": false,
+  "human_approved": false
+}

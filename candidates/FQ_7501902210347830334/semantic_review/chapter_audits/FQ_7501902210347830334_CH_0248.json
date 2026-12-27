@@ -1,0 +1,42 @@
+{
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0248",
+  "physical_sequence": 248,
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "chapter_first_line": 22560,
+    "chapter_last_line": 22648,
+    "parser_correction": null,
+    "evidence_lines": [
+      22572,
+      22582,
+      22592,
+      22602,
+      22612,
+      22622,
+      22632,
+      22642
+    ]
+  },
+  "comparison": {
+    "candidate_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0248.json",
+    "candidate_commit": "47c1726fb04b50f578791e911a2cb190b0b411aa",
+    "baseline_status": "candidate_needs_model_review"
+  },
+  "observed": {
+    "perspective_or_decision_owner": "李修远／政府办成员",
+    "choice_and_obstacle": "主角继续打电话确定指导小组人选，面对刘福生的干扰保留公开礼貌；县长项目获得具体成员。",
+    "consequence_or_change": "中期政策开始具备组织骨架。"
+  },
+  "interpretation": {
+    "certainty_boundary_or_cost": "小组尚未开会，项目成败未定。",
+    "possible_writing_rule": "把宏大目标落到名单、电话和座次。"
+  },
+  "verification_scope": "本批按完整章节范围定位证据点；语义判断是有来源的初审，不是逐句独立二审。",
+  "review_status": "primary_source_evidence_audit",
+  "independent_review": "pending",
+  "training_eligible": false,
+  "human_approved": false
+}

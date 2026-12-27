@@ -1,0 +1,42 @@
+{
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0241",
+  "physical_sequence": 241,
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "chapter_first_line": 21903,
+    "chapter_last_line": 21997,
+    "parser_correction": null,
+    "evidence_lines": [
+      21915,
+      21925,
+      21935,
+      21945,
+      21955,
+      21965,
+      21975,
+      21985
+    ]
+  },
+  "comparison": {
+    "candidate_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0241.json",
+    "candidate_commit": "47c1726fb04b50f578791e911a2cb190b0b411aa",
+    "baseline_status": "candidate_needs_model_review"
+  },
+  "observed": {
+    "perspective_or_decision_owner": "李修远／云彦昌／罗毅",
+    "choice_and_obstacle": "县长暂缓增加班子成员，要求方案以工作需要为依据；罗毅意识到若失败由自己承受，主角却继续以病房和人情推动。",
+    "consequence_or_change": "人事方案从私下谋划进入领导审核，罗毅的风险显性化。"
+  },
+  "interpretation": {
+    "certainty_boundary_or_cost": "暂缓不是否决；探病场景不等于已获授权。",
+    "possible_writing_rule": "让推进者承担执行风险，主角保持建议者位置。"
+  },
+  "verification_scope": "本批按完整章节范围定位证据点；语义判断是有来源的初审，不是逐句独立二审。",
+  "review_status": "primary_source_evidence_audit",
+  "independent_review": "pending",
+  "training_eligible": false,
+  "human_approved": false
+}

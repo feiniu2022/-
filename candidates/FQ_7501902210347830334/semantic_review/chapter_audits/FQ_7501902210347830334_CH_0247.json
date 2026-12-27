@@ -1,0 +1,42 @@
+{
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0247",
+  "physical_sequence": 247,
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "chapter_first_line": 22465,
+    "chapter_last_line": 22559,
+    "parser_correction": null,
+    "evidence_lines": [
+      22477,
+      22487,
+      22497,
+      22507,
+      22517,
+      22527,
+      22537,
+      22547
+    ]
+  },
+  "comparison": {
+    "candidate_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0247.json",
+    "candidate_commit": "47c1726fb04b50f578791e911a2cb190b0b411aa",
+    "baseline_status": "candidate_needs_model_review"
+  },
+  "observed": {
+    "perspective_or_decision_owner": "李修远／杨少妇／黄伟",
+    "choice_and_obstacle": "主角把成员机会分给旧部并让杨少妇参与示范项目，借成员名单搭建自己的工作网络。",
+    "consequence_or_change": "新班子从名单变成执行小组，旧人物得到不同位置。"
+  },
+  "interpretation": {
+    "certainty_boundary_or_cost": "机会不等于忠诚；杨少妇的感激仍带利益计算。",
+    "possible_writing_rule": "分配资源时保留人物各自的动机。"
+  },
+  "verification_scope": "本批按完整章节范围定位证据点；语义判断是有来源的初审，不是逐句独立二审。",
+  "review_status": "primary_source_evidence_audit",
+  "independent_review": "pending",
+  "training_eligible": false,
+  "human_approved": false
+}

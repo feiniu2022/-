@@ -1,0 +1,42 @@
+{
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0264",
+  "physical_sequence": 264,
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "chapter_first_line": 24020,
+    "chapter_last_line": 24124,
+    "parser_correction": null,
+    "evidence_lines": [
+      24032,
+      24042,
+      24052,
+      24062,
+      24072,
+      24082,
+      24092,
+      24102
+    ]
+  },
+  "comparison": {
+    "candidate_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0264.json",
+    "candidate_commit": "47c1726fb04b50f578791e911a2cb190b0b411aa",
+    "baseline_status": "candidate_needs_model_review"
+  },
+  "observed": {
+    "perspective_or_decision_owner": "李修远／赵慧兰／宋涛",
+    "choice_and_obstacle": "赵慧兰出面保宋涛，主角提出撤其兼任科长，双方都知道这不只是检查问题。",
+    "consequence_or_change": "主角把一次工作失误转成领导班子权力交换。"
+  },
+  "interpretation": {
+    "certainty_boundary_or_cost": "撤职未定，平级身份冲突仍在。",
+    "possible_writing_rule": "把“小事”升级为制度问题，但保留中间结果。"
+  },
+  "verification_scope": "本批按完整章节范围定位证据点；语义判断是有来源的初审，不是逐句独立二审。",
+  "review_status": "primary_source_evidence_audit",
+  "independent_review": "pending",
+  "training_eligible": false,
+  "human_approved": false
+}

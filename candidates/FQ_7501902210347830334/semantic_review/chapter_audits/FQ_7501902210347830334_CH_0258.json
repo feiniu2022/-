@@ -1,0 +1,42 @@
+{
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0258",
+  "physical_sequence": 258,
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "chapter_first_line": 23470,
+    "chapter_last_line": 23556,
+    "parser_correction": null,
+    "evidence_lines": [
+      23482,
+      23492,
+      23502,
+      23512,
+      23522,
+      23532,
+      23542,
+      23552
+    ]
+  },
+  "comparison": {
+    "candidate_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0258.json",
+    "candidate_commit": "47c1726fb04b50f578791e911a2cb190b0b411aa",
+    "baseline_status": "candidate_needs_model_review"
+  },
+  "observed": {
+    "perspective_or_decision_owner": "云彦昌／李修远／杨少妇",
+    "choice_and_obstacle": "县长讨论矿企整改资金，杨少妇试图用关系换保护；主角拒绝暧昧回应。",
+    "consequence_or_change": "政策资金和私人关系同时压来，主角面对诱惑。"
+  },
+  "interpretation": {
+    "certainty_boundary_or_cost": "资金尚未到位，杨少妇关系未证实。",
+    "possible_writing_rule": "把权力与情感交易放在同一场景，考验边界。"
+  },
+  "verification_scope": "本批按完整章节范围定位证据点；语义判断是有来源的初审，不是逐句独立二审。",
+  "review_status": "primary_source_evidence_audit",
+  "independent_review": "pending",
+  "training_eligible": false,
+  "human_approved": false
+}

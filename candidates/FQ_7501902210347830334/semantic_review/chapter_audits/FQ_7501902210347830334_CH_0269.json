@@ -1,0 +1,42 @@
+{
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0269",
+  "physical_sequence": 269,
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "chapter_first_line": 24505,
+    "chapter_last_line": 24605,
+    "parser_correction": null,
+    "evidence_lines": [
+      24517,
+      24527,
+      24537,
+      24547,
+      24557,
+      24567,
+      24577,
+      24587
+    ]
+  },
+  "comparison": {
+    "candidate_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0269.json",
+    "candidate_commit": "47c1726fb04b50f578791e911a2cb190b0b411aa",
+    "baseline_status": "candidate_needs_model_review"
+  },
+  "observed": {
+    "perspective_or_decision_owner": "丁耀阳／云彦昌／李修远",
+    "choice_and_obstacle": "丁耀阳主动求见，县长以生态基金、工人安置和停止调查换取短期稳定；主角观察到对方的退让。",
+    "consequence_or_change": "矿企交出一千万和安置承诺，政策目标获得阶段收益，但调查暂缓。"
+  },
+  "interpretation": {
+    "certainty_boundary_or_cost": "承诺尚未执行，证据不足的调查并非彻底结束。",
+    "possible_writing_rule": "胜利可以是有条件交换，而非单纯打败对手。"
+  },
+  "verification_scope": "本批按完整章节范围定位证据点；语义判断是有来源的初审，不是逐句独立二审。",
+  "review_status": "primary_source_evidence_audit",
+  "independent_review": "pending",
+  "training_eligible": false,
+  "human_approved": false
+}
