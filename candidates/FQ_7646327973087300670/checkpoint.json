@@ -1,11 +1,19 @@
 {
   "book_id": "FQ_7646327973087300670",
   "processed_chapters": 30,
-  "verified_chapters": 29,
+  "verified_chapters": 25,
   "failed_chapters": 0,
   "source_coverage": "partial",
   "status": "partial",
-  "next_action": "continue fetching source chunks from line 2534",
+  "next_action": "repair chapters 25, 28, 29, 30 and independently verify; complete chapter 7; then continue from line 2534",
   "version": "v1.0-distill-1",
-  "last_update": "chapters_29_30_cards_and_verifications_committed"
+  "last_update": "audit_reclassified_four_chapter_verifications",
+  "needs_review_chapters": [
+    7,
+    25,
+    28,
+    29,
+    30
+  ],
+  "verification_note": "复查发现四章候选含跨章信息，已撤销其通过标记；其余通过记录尚待独立语义复核。部分文件名与内部章节ID长度不一致，后续统一索引，暂不删除旧文件。"
 }
