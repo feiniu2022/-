@@ -1,0 +1,1354 @@
+{
+  "batch_id": "semantic-review-211-240",
+  "book_id": "FQ_7670623561408597016",
+  "source_sha": "16b9dc5f2cf5116606fe3f0d7b15c1815282f27d",
+  "source_ref": "main",
+  "scope": {
+    "chapter_start": 211,
+    "chapter_end": 240,
+    "chapter_count": 30
+  },
+  "standard": {
+    "checks": [
+      "前后因果链",
+      "主角主动选择",
+      "阻力与代价",
+      "章末状态变化",
+      "信息隔离",
+      "追读钩子",
+      "与既有章节卡一致",
+      "招商/公益/土地/干部任用/环保边界"
+    ],
+    "output_policy": "只存抽象结构，不复制正文、独特对白或长段落",
+    "semantic_model_reviewed": false,
+    "note": "这是结构化语义审计，不冒称外部模型或人工编辑终审。"
+  },
+  "chapters": [
+    {
+      "book_id": "FQ_7670623561408597016",
+      "chapter_no": 211,
+      "chapter_key": "ch_0211",
+      "title": "想法",
+      "card_ref": {
+        "file": "candidates/FQ_7670623561408597016/chapter_cards.jsonl",
+        "line": 211,
+        "card_sha": "c03851b9e2d96328556501629687a7090d8ef9bd"
+      },
+      "semantic_review": {
+        "chapter_function": "边远县的计划",
+        "prior_state": "主角到巩县后对地图和资源进行系统盘点",
+        "trigger": "县委书记阅读其材料并等待发展方案",
+        "protagonist_choice": "不凭空承诺，先建立县域项目清单和优先级",
+        "resistance": "资源稀缺、项目失败成本高、地方期待集中",
+        "immediate_result": "主角找到若干可开发方向并获得书记初步认可",
+        "next_pressure": "企业合作与投资落地",
+        "agency": "主动",
+        "information_control": {
+          "reader_can_confirm": [
+            "主角当前目标与本章主要阻力",
+            "本章行动造成的直接变化"
+          ],
+          "protagonist_advantage": "主角拥有项目经验、组织身份、产业资源或现场判断中的至少一项主动资源",
+          "intentionally_unresolved": "计划能否从纸面优势变成真实资金和就业"
+        },
+        "reader_pull": {
+          "hook": "计划能否从纸面优势变成真实资金和就业",
+          "score": 4,
+          "reason": "章末保留可验证的投资、公共利益、婚姻、任用或园区改革压力，推动后续行动"
+        },
+        "quality_flags": [
+          "本批复核未保存正文原句，仅保留抽象因果结构",
+          "本章状态与前序章节存在可追踪连接",
+          "未发现需要单独阻断的结构性问题"
+        ],
+        "confidence": "高",
+        "followup": null,
+        "review_status": "reviewed"
+      }
+    },
+    {
+      "book_id": "FQ_7670623561408597016",
+      "chapter_no": 212,
+      "chapter_key": "ch_0212",
+      "title": "计划",
+      "card_ref": {
+        "file": "candidates/FQ_7670623561408597016/chapter_cards.jsonl",
+        "line": 212,
+        "card_sha": "c03851b9e2d96328556501629687a7090d8ef9bd"
+      },
+      "semantic_review": {
+        "chapter_function": "计划与独角兽",
+        "prior_state": "巩县项目与星海科技成长同时出现，企业形成海外销量和现金流",
+        "trigger": "领导把主角视为经济发展高手并肯定计划",
+        "protagonist_choice": "把企业成功和县域发展关联，但不把企业当作政府提款机",
+        "resistance": "企业扩张、县域资源和政策支持相互牵引",
+        "immediate_result": "巩县获得借力发展的窗口，星海科技也被视为合作核心",
+        "next_pressure": "通达集团考察",
+        "agency": "主动",
+        "information_control": {
+          "reader_can_confirm": [
+            "主角当前目标与本章主要阻力",
+            "本章行动造成的直接变化"
+          ],
+          "protagonist_advantage": "主角拥有项目经验、组织身份、产业资源或现场判断中的至少一项主动资源",
+          "intentionally_unresolved": "企业成功是否会导致地方过度依赖单一公司"
+        },
+        "reader_pull": {
+          "hook": "企业成功是否会导致地方过度依赖单一公司",
+          "score": 3,
+          "reason": "章末保留可验证的投资、公共利益、婚姻、任用或园区改革压力，推动后续行动"
+        },
+        "quality_flags": [
+          "本批复核未保存正文原句，仅保留抽象因果结构",
+          "本章状态与前序章节存在可追踪连接",
+          "未发现需要单独阻断的结构性问题"
+        ],
+        "confidence": "中",
+        "followup": null,
+        "review_status": "reviewed"
+      }
+    },
+    {
+      "book_id": "FQ_7670623561408597016",
+      "chapter_no": 213,
+      "chapter_key": "ch_0213",
+      "title": "说动？",
+      "card_ref": {
+        "file": "candidates/FQ_7670623561408597016/chapter_cards.jsonl",
+        "line": 213,
+        "card_sha": "c03851b9e2d96328556501629687a7090d8ef9bd"
+      },
+      "semantic_review": {
+        "chapter_function": "外部考察邀请",
+        "prior_state": "巩县需要大型集团投资，主角与韩方接触通达集团",
+        "trigger": "企业负责人提出带队考察县域",
+        "protagonist_choice": "准备五天后的全方位考察并协调地方接待",
+        "resistance": "大企业尚未承诺，地方容易过度包装项目",
+        "immediate_result": "招商从口头兴趣进入实地尽调阶段",
+        "next_pressure": "谈判与企业条件",
+        "agency": "主动",
+        "information_control": {
+          "reader_can_confirm": [
+            "主角当前目标与本章主要阻力",
+            "本章行动造成的直接变化"
+          ],
+          "protagonist_advantage": "主角拥有项目经验、组织身份、产业资源或现场判断中的至少一项主动资源",
+          "intentionally_unresolved": "地方能否让企业看到真实资源而不是只看宣传"
+        },
+        "reader_pull": {
+          "hook": "地方能否让企业看到真实资源而不是只看宣传",
+          "score": 4,
+          "reason": "章末保留可验证的投资、公共利益、婚姻、任用或园区改革压力，推动后续行动"
+        },
+        "quality_flags": [
+          "本批复核未保存正文原句，仅保留抽象因果结构",
+          "本章状态与前序章节存在可追踪连接",
+          "未发现需要单独阻断的结构性问题"
+        ],
+        "confidence": "高",
+        "followup": null,
+        "review_status": "reviewed"
+      }
+    },
+    {
+      "book_id": "FQ_7670623561408597016",
+      "chapter_no": 214,
+      "chapter_key": "ch_0214",
+      "title": "我听你的",
+      "card_ref": {
+        "file": "candidates/FQ_7670623561408597016/chapter_cards.jsonl",
+        "line": 214,
+        "card_sha": "c03851b9e2d96328556501629687a7090d8ef9bd"
+      },
+      "semantic_review": {
+        "chapter_function": "时间与身份差距",
+        "prior_state": "主角要在两地奔波，离开繁华城市回到边远县",
+        "trigger": "结束谈判后赶飞机，直面巩县和大城市的落差",
+        "protagonist_choice": "接受高强度往返与身份切换，优先保障项目推进",
+        "resistance": "交通、时间、城市资源差异显著",
+        "immediate_result": "合作谈判和边远县执行节奏形成压力对比",
+        "next_pressure": "省级支持与投资承诺",
+        "agency": "主动",
+        "information_control": {
+          "reader_can_confirm": [
+            "主角当前目标与本章主要阻力",
+            "本章行动造成的直接变化"
+          ],
+          "protagonist_advantage": "主角拥有项目经验、组织身份、产业资源或现场判断中的至少一项主动资源",
+          "intentionally_unresolved": "大企业能否适应边远县而非要求地方变成城市"
+        },
+        "reader_pull": {
+          "hook": "大企业能否适应边远县而非要求地方变成城市",
+          "score": 3,
+          "reason": "章末保留可验证的投资、公共利益、婚姻、任用或园区改革压力，推动后续行动"
+        },
+        "quality_flags": [
+          "本批复核未保存正文原句，仅保留抽象因果结构",
+          "本章状态与前序章节存在可追踪连接",
+          "未发现需要单独阻断的结构性问题"
+        ],
+        "confidence": "中",
+        "followup": null,
+        "review_status": "reviewed"
+      }
+    },
+    {
+      "book_id": "FQ_7670623561408597016",
+      "chapter_no": 215,
+      "chapter_key": "ch_0215",
+      "title": "身份转换",
+      "card_ref": {
+        "file": "candidates/FQ_7670623561408597016/chapter_cards.jsonl",
+        "line": 215,
+        "card_sha": "c03851b9e2d96328556501629687a7090d8ef9bd"
+      },
+      "semantic_review": {
+        "chapter_function": "五十亿承诺",
+        "prior_state": "通达集团提出大额投资，巩县和省级领导都被迫提高预期",
+        "trigger": "各方讨论投资能否真正落地",
+        "protagonist_choice": "主角把投资看成必须完成的公共项目而非个人功劳",
+        "resistance": "金额巨大、执行周期长、地方承载能力不足",
+        "immediate_result": "项目被提升为省级窗口，成功与否影响整个地区",
+        "next_pressure": "领导协调与项目落地",
+        "agency": "主动",
+        "information_control": {
+          "reader_can_confirm": [
+            "主角当前目标与本章主要阻力",
+            "本章行动造成的直接变化"
+          ],
+          "protagonist_advantage": "主角拥有项目经验、组织身份、产业资源或现场判断中的至少一项主动资源",
+          "intentionally_unresolved": "五十亿是否有真实资金、用地和时间表支撑"
+        },
+        "reader_pull": {
+          "hook": "五十亿是否有真实资金、用地和时间表支撑",
+          "score": 4,
+          "reason": "章末保留可验证的投资、公共利益、婚姻、任用或园区改革压力，推动后续行动"
+        },
+        "quality_flags": [
+          "本批复核未保存正文原句，仅保留抽象因果结构",
+          "本章状态与前序章节存在可追踪连接",
+          "需复核投资承诺、资金来源和政府责任"
+        ],
+        "confidence": "高",
+        "followup": "需复核投资承诺、资金来源和政府责任",
+        "review_status": "reviewed_with_followup"
+      }
+    },
+    {
+      "book_id": "FQ_7670623561408597016",
+      "chapter_no": 216,
+      "chapter_key": "ch_0216",
+      "title": "必须成",
+      "card_ref": {
+        "file": "candidates/FQ_7670623561408597016/chapter_cards.jsonl",
+        "line": 216,
+        "card_sha": "c03851b9e2d96328556501629687a7090d8ef9bd"
+      },
+      "semantic_review": {
+        "chapter_function": "必须成功",
+        "prior_state": "投资承诺已公开，其他地区可能竞争同类扶持",
+        "trigger": "地方领导认为巩县抢到先机，必须把项目做成",
+        "protagonist_choice": "主角推动各部门形成配套条件，不让承诺停留在口号",
+        "resistance": "项目失败会伤害企业、县域和省级信用",
+        "immediate_result": "巩县进入高压执行期，主角承担协调责任",
+        "next_pressure": "签约与现场负责人",
+        "agency": "主动",
+        "information_control": {
+          "reader_can_confirm": [
+            "主角当前目标与本章主要阻力",
+            "本章行动造成的直接变化"
+          ],
+          "protagonist_advantage": "主角拥有项目经验、组织身份、产业资源或现场判断中的至少一项主动资源",
+          "intentionally_unresolved": "必须成功会否诱发形式主义、违规审批或过度招商"
+        },
+        "reader_pull": {
+          "hook": "必须成功会否诱发形式主义、违规审批或过度招商",
+          "score": 4,
+          "reason": "章末保留可验证的投资、公共利益、婚姻、任用或园区改革压力，推动后续行动"
+        },
+        "quality_flags": [
+          "本批复核未保存正文原句，仅保留抽象因果结构",
+          "本章状态与前序章节存在可追踪连接",
+          "需复核省级扶持是否排他与考核依据"
+        ],
+        "confidence": "高",
+        "followup": "需复核省级扶持是否排他与考核依据",
+        "review_status": "reviewed_with_followup"
+      }
+    },
+    {
+      "book_id": "FQ_7670623561408597016",
+      "chapter_no": 217,
+      "chapter_key": "ch_0217",
+      "title": "交个朋友",
+      "card_ref": {
+        "file": "candidates/FQ_7670623561408597016/chapter_cards.jsonl",
+        "line": 217,
+        "card_sha": "c03851b9e2d96328556501629687a7090d8ef9bd"
+      },
+      "semantic_review": {
+        "chapter_function": "谈判中的个人信用",
+        "prior_state": "企业负责人到机场与主角接触，双方讨论合作关系",
+        "trigger": "主角用个人信誉和地方承诺促成更深合作",
+        "protagonist_choice": "以工作关系和透明条件交朋友，不把私人关系当权力交换",
+        "resistance": "企业对地方干部和项目风险存在防备",
+        "immediate_result": "合作关系基本建立，地方获得更强执行信心",
+        "next_pressure": "合同签署与后续养殖项目",
+        "agency": "主动",
+        "information_control": {
+          "reader_can_confirm": [
+            "主角当前目标与本章主要阻力",
+            "本章行动造成的直接变化"
+          ],
+          "protagonist_advantage": "主角拥有项目经验、组织身份、产业资源或现场判断中的至少一项主动资源",
+          "intentionally_unresolved": "个人信用能否在干部更替后继续约束企业和地方"
+        },
+        "reader_pull": {
+          "hook": "个人信用能否在干部更替后继续约束企业和地方",
+          "score": 3,
+          "reason": "章末保留可验证的投资、公共利益、婚姻、任用或园区改革压力，推动后续行动"
+        },
+        "quality_flags": [
+          "本批复核未保存正文原句，仅保留抽象因果结构",
+          "本章状态与前序章节存在可追踪连接",
+          "未发现需要单独阻断的结构性问题"
+        ],
+        "confidence": "中",
+        "followup": null,
+        "review_status": "reviewed"
+      }
+    },
+    {
+      "book_id": "FQ_7670623561408597016",
+      "chapter_no": 218,
+      "chapter_key": "ch_0218",
+      "title": "翻天覆地",
+      "card_ref": {
+        "file": "candidates/FQ_7670623561408597016/chapter_cards.jsonl",
+        "line": 218,
+        "card_sha": "c03851b9e2d96328556501629687a7090d8ef9bd"
+      },
+      "semantic_review": {
+        "chapter_function": "合同与新产业",
+        "prior_state": "投资合同签署后，主角寻找冷水鱼/水产等新项目补充县域产业",
+        "trigger": "发现外地类似项目资料不完整，决定实地核验",
+        "protagonist_choice": "不照搬案例，先追踪项目是否真实可持续",
+        "resistance": "产业试验、生态环境和技术门槛未知",
+        "immediate_result": "巩县产业拓展从大项目转向多条可验证支线",
+        "next_pressure": "冷水养殖与审批",
+        "agency": "主动",
+        "information_control": {
+          "reader_can_confirm": [
+            "主角当前目标与本章主要阻力",
+            "本章行动造成的直接变化"
+          ],
+          "protagonist_advantage": "主角拥有项目经验、组织身份、产业资源或现场判断中的至少一项主动资源",
+          "intentionally_unresolved": "新产业是否会重复“只看宣传不看成效”"
+        },
+        "reader_pull": {
+          "hook": "新产业是否会重复“只看宣传不看成效”",
+          "score": 4,
+          "reason": "章末保留可验证的投资、公共利益、婚姻、任用或园区改革压力，推动后续行动"
+        },
+        "quality_flags": [
+          "本批复核未保存正文原句，仅保留抽象因果结构",
+          "本章状态与前序章节存在可追踪连接",
+          "未发现需要单独阻断的结构性问题"
+        ],
+        "confidence": "高",
+        "followup": null,
+        "review_status": "reviewed"
+      }
+    },
+    {
+      "book_id": "FQ_7670623561408597016",
+      "chapter_no": 219,
+      "chapter_key": "ch_0219",
+      "title": "冷水",
+      "card_ref": {
+        "file": "candidates/FQ_7670623561408597016/chapter_cards.jsonl",
+        "line": 219,
+        "card_sha": "c03851b9e2d96328556501629687a7090d8ef9bd"
+      },
+      "semantic_review": {
+        "chapter_function": "冷水项目与官场执行",
+        "prior_state": "主角联系外地水库和项目方，准备学习冷水养殖经验",
+        "trigger": "发现巩县内部行政效率和吃拿卡要可能拖慢项目",
+        "protagonist_choice": "要求组织部门公开处理拖延、索取利益和推诿",
+        "resistance": "地方审批惯性、部门利益和企业时间成本冲突",
+        "immediate_result": "项目进入行政效率整顿，白脸/红脸策略被安排",
+        "next_pressure": "明确权责会议",
+        "agency": "主动",
+        "information_control": {
+          "reader_can_confirm": [
+            "主角当前目标与本章主要阻力",
+            "本章行动造成的直接变化"
+          ],
+          "protagonist_advantage": "主角拥有项目经验、组织身份、产业资源或现场判断中的至少一项主动资源",
+          "intentionally_unresolved": "整顿会否变成只处理小人物而不触及关系网"
+        },
+        "reader_pull": {
+          "hook": "整顿会否变成只处理小人物而不触及关系网",
+          "score": 4,
+          "reason": "章末保留可验证的投资、公共利益、婚姻、任用或园区改革压力，推动后续行动"
+        },
+        "quality_flags": [
+          "本批复核未保存正文原句，仅保留抽象因果结构",
+          "本章状态与前序章节存在可追踪连接",
+          "需复核外地项目真实性和行政整顿权限"
+        ],
+        "confidence": "高",
+        "followup": "需复核外地项目真实性和行政整顿权限",
+        "review_status": "reviewed_with_followup"
+      }
+    },
+    {
+      "book_id": "FQ_7670623561408597016",
+      "chapter_no": 220,
+      "chapter_key": "ch_0220",
+      "title": "明确权责",
+      "card_ref": {
+        "file": "candidates/FQ_7670623561408597016/chapter_cards.jsonl",
+        "line": 220,
+        "card_sha": "c03851b9e2d96328556501629687a7090d8ef9bd"
+      },
+      "semantic_review": {
+        "chapter_function": "先分权责再问责",
+        "prior_state": "通达集团现场负责人到县，项目需要多部门协同",
+        "trigger": "主角召集副县长、局长，要求一次性划清责任",
+        "protagonist_choice": "把权责、时间节点和问责顺序写清，先分工后追责",
+        "resistance": "多部门可能相互推诿，企业无法知道找谁",
+        "immediate_result": "重大投资项目形成责任矩阵，执行可追踪性增强",
+        "next_pressure": "常委/扩大会议",
+        "agency": "主动",
+        "information_control": {
+          "reader_can_confirm": [
+            "主角当前目标与本章主要阻力",
+            "本章行动造成的直接变化"
+          ],
+          "protagonist_advantage": "主角拥有项目经验、组织身份、产业资源或现场判断中的至少一项主动资源",
+          "intentionally_unresolved": "责任清单能否落实到个人而非再次空转"
+        },
+        "reader_pull": {
+          "hook": "责任清单能否落实到个人而非再次空转",
+          "score": 4,
+          "reason": "章末保留可验证的投资、公共利益、婚姻、任用或园区改革压力，推动后续行动"
+        },
+        "quality_flags": [
+          "本批复核未保存正文原句，仅保留抽象因果结构",
+          "本章状态与前序章节存在可追踪连接",
+          "未发现需要单独阻断的结构性问题"
+        ],
+        "confidence": "高",
+        "followup": null,
+        "review_status": "reviewed"
+      }
+    },
+    {
+      "book_id": "FQ_7670623561408597016",
+      "chapter_no": 221,
+      "chapter_key": "ch_0221",
+      "title": "太客气",
+      "card_ref": {
+        "file": "candidates/FQ_7670623561408597016/chapter_cards.jsonl",
+        "line": 221,
+        "card_sha": "c03851b9e2d96328556501629687a7090d8ef9bd"
+      },
+      "semantic_review": {
+        "chapter_function": "审批提速与边界",
+        "prior_state": "县委会议汇集发改、财政、土地、公安等部门和企业公用单位",
+        "trigger": "主角要求项目审批提速、问题限时解决",
+        "protagonist_choice": "在不跳过法定审批的前提下压缩内部拖延",
+        "resistance": "效率、程序和地方特权之间容易失衡",
+        "immediate_result": "项目审批效率暂时提高，主角获得执行威信",
+        "next_pressure": "公益项目与群众承诺",
+        "agency": "主动",
+        "information_control": {
+          "reader_can_confirm": [
+            "主角当前目标与本章主要阻力",
+            "本章行动造成的直接变化"
+          ],
+          "protagonist_advantage": "主角拥有项目经验、组织身份、产业资源或现场判断中的至少一项主动资源",
+          "intentionally_unresolved": "提速是否会变成越权或为企业开绿灯"
+        },
+        "reader_pull": {
+          "hook": "提速是否会变成越权或为企业开绿灯",
+          "score": 4,
+          "reason": "章末保留可验证的投资、公共利益、婚姻、任用或园区改革压力，推动后续行动"
+        },
+        "quality_flags": [
+          "本批复核未保存正文原句，仅保留抽象因果结构",
+          "本章状态与前序章节存在可追踪连接",
+          "需复核会议决议是否改变法定审批"
+        ],
+        "confidence": "高",
+        "followup": "需复核会议决议是否改变法定审批",
+        "review_status": "reviewed_with_followup"
+      }
+    },
+    {
+      "book_id": "FQ_7670623561408597016",
+      "chapter_no": 222,
+      "chapter_key": "ch_0222",
+      "title": "公益项目",
+      "card_ref": {
+        "file": "candidates/FQ_7670623561408597016/chapter_cards.jsonl",
+        "line": 222,
+        "card_sha": "c03851b9e2d96328556501629687a7090d8ef9bd"
+      },
+      "semantic_review": {
+        "chapter_function": "公益项目与信誉",
+        "prior_state": "主角安排企业参与种树/公益项目，担心企业信誉被消费",
+        "trigger": "公益项目缺少科学方案，容易变成宣传工程",
+        "protagonist_choice": "要求农科院指导、按科学方法实施并公开责任",
+        "resistance": "公益、企业品牌、生态和政府背书相互牵连",
+        "immediate_result": "公益项目被纳入可核验的专业流程",
+        "next_pressure": "一语点醒与外部交流",
+        "agency": "主动",
+        "information_control": {
+          "reader_can_confirm": [
+            "主角当前目标与本章主要阻力",
+            "本章行动造成的直接变化"
+          ],
+          "protagonist_advantage": "主角拥有项目经验、组织身份、产业资源或现场判断中的至少一项主动资源",
+          "intentionally_unresolved": "公益是否真正改善生态而非只做品牌营销"
+        },
+        "reader_pull": {
+          "hook": "公益是否真正改善生态而非只做品牌营销",
+          "score": 4,
+          "reason": "章末保留可验证的投资、公共利益、婚姻、任用或园区改革压力，推动后续行动"
+        },
+        "quality_flags": [
+          "本批复核未保存正文原句，仅保留抽象因果结构",
+          "本章状态与前序章节存在可追踪连接",
+          "未发现需要单独阻断的结构性问题"
+        ],
+        "confidence": "高",
+        "followup": null,
+        "review_status": "reviewed"
+      }
+    },
+    {
+      "book_id": "FQ_7670623561408597016",
+      "chapter_no": 223,
+      "chapter_key": "ch_0223",
+      "title": "一语点醒",
+      "card_ref": {
+        "file": "candidates/FQ_7670623561408597016/chapter_cards.jsonl",
+        "line": 223,
+        "card_sha": "c03851b9e2d96328556501629687a7090d8ef9bd"
+      },
+      "semantic_review": {
+        "chapter_function": "科学公益与政策传播",
+        "prior_state": "公益方案得到企业执行，主角向上级干部交流经验",
+        "trigger": "主角强调好心不能造成生态或财政后果",
+        "protagonist_choice": "把公益项目和长期治理方法结合，而非追求短期口碑",
+        "resistance": "科学评估、财政投入和干部宣传节奏存在差异",
+        "immediate_result": "巩县改革被高层看见，主角继续往返两地",
+        "next_pressure": "秋季工程与文旅价格",
+        "agency": "主动",
+        "information_control": {
+          "reader_can_confirm": [
+            "主角当前目标与本章主要阻力",
+            "本章行动造成的直接变化"
+          ],
+          "protagonist_advantage": "主角拥有项目经验、组织身份、产业资源或现场判断中的至少一项主动资源",
+          "intentionally_unresolved": "成果传播能否伴随真实维护责任"
+        },
+        "reader_pull": {
+          "hook": "成果传播能否伴随真实维护责任",
+          "score": 3,
+          "reason": "章末保留可验证的投资、公共利益、婚姻、任用或园区改革压力，推动后续行动"
+        },
+        "quality_flags": [
+          "本批复核未保存正文原句，仅保留抽象因果结构",
+          "本章状态与前序章节存在可追踪连接",
+          "未发现需要单独阻断的结构性问题"
+        ],
+        "confidence": "中",
+        "followup": null,
+        "review_status": "reviewed"
+      }
+    },
+    {
+      "book_id": "FQ_7670623561408597016",
+      "chapter_no": 224,
+      "chapter_key": "ch_0224",
+      "title": "匆匆",
+      "card_ref": {
+        "file": "candidates/FQ_7670623561408597016/chapter_cards.jsonl",
+        "line": 224,
+        "card_sha": "c03851b9e2d96328556501629687a7090d8ef9bd"
+      },
+      "semantic_review": {
+        "chapter_function": "文旅价格与服务风险",
+        "prior_state": "工程接近尾声，外来施工人员和游客增多",
+        "trigger": "主角发现餐饮价格高、服务质量可能伤害县域口碑",
+        "protagonist_choice": "要求把文旅发展与价格监管、服务标准一起考虑",
+        "resistance": "商家逐利、游客预期和贫困县形象冲突",
+        "immediate_result": "文旅项目出现早期服务治理议题",
+        "next_pressure": "休假与市场整顿",
+        "agency": "主动",
+        "information_control": {
+          "reader_can_confirm": [
+            "主角当前目标与本章主要阻力",
+            "本章行动造成的直接变化"
+          ],
+          "protagonist_advantage": "主角拥有项目经验、组织身份、产业资源或现场判断中的至少一项主动资源",
+          "intentionally_unresolved": "游客增加后，地方是否会用涨价透支口碑"
+        },
+        "reader_pull": {
+          "hook": "游客增加后，地方是否会用涨价透支口碑",
+          "score": 4,
+          "reason": "章末保留可验证的投资、公共利益、婚姻、任用或园区改革压力，推动后续行动"
+        },
+        "quality_flags": [
+          "本批复核未保存正文原句，仅保留抽象因果结构",
+          "本章状态与前序章节存在可追踪连接",
+          "未发现需要单独阻断的结构性问题"
+        ],
+        "confidence": "高",
+        "followup": null,
+        "review_status": "reviewed"
+      }
+    },
+    {
+      "book_id": "FQ_7670623561408597016",
+      "chapter_no": 225,
+      "chapter_key": "ch_0225",
+      "title": "时间匆匆",
+      "card_ref": {
+        "file": "candidates/FQ_7670623561408597016/chapter_cards.jsonl",
+        "line": 225,
+        "card_sha": "c03851b9e2d96328556501629687a7090d8ef9bd"
+      },
+      "semantic_review": {
+        "chapter_function": "私人生活与离任节奏",
+        "prior_state": "主角长期忙于县域项目，私人生活被压缩",
+        "trigger": "苏垚杉来巩县，主角在工作和陪伴之间安排时间",
+        "protagonist_choice": "接受短暂私人相处但不放弃工作响应",
+        "resistance": "异地挂职、婚恋关系和高压工作互相拉扯",
+        "immediate_result": "私人关系进入稳定化阶段，主角仍被突发事务牵回工作",
+        "next_pressure": "金顶乡羊群冲突",
+        "agency": "主动",
+        "information_control": {
+          "reader_can_confirm": [
+            "主角当前目标与本章主要阻力",
+            "本章行动造成的直接变化"
+          ],
+          "protagonist_advantage": "主角拥有项目经验、组织身份、产业资源或现场判断中的至少一项主动资源",
+          "intentionally_unresolved": "主角能否在家庭与公共责任之间分配时间"
+        },
+        "reader_pull": {
+          "hook": "主角能否在家庭与公共责任之间分配时间",
+          "score": 3,
+          "reason": "章末保留可验证的投资、公共利益、婚姻、任用或园区改革压力，推动后续行动"
+        },
+        "quality_flags": [
+          "本批复核未保存正文原句，仅保留抽象因果结构",
+          "本章状态与前序章节存在可追踪连接",
+          "未发现需要单独阻断的结构性问题"
+        ],
+        "confidence": "中",
+        "followup": null,
+        "review_status": "reviewed"
+      }
+    },
+    {
+      "book_id": "FQ_7670623561408597016",
+      "chapter_no": 226,
+      "chapter_key": "ch_0226",
+      "title": "总是匆匆",
+      "card_ref": {
+        "file": "candidates/FQ_7670623561408597016/chapter_cards.jsonl",
+        "line": 226,
+        "card_sha": "c03851b9e2d96328556501629687a7090d8ef9bd"
+      },
+      "semantic_review": {
+        "chapter_function": "羊群冲突",
+        "prior_state": "主角刚安排私人休息就接到金顶乡冲突电话",
+        "trigger": "施工/企业方与村民养羊问题激化",
+        "protagonist_choice": "赶往现场并要求双方暂缓升级，准备让县乡共同处理",
+        "resistance": "施工进度、牧民生计和企业利益冲突",
+        "immediate_result": "公共工程引发的利益纠纷成为主角临时危机",
+        "next_pressure": "法理和情理",
+        "agency": "主动",
+        "information_control": {
+          "reader_can_confirm": [
+            "主角当前目标与本章主要阻力",
+            "本章行动造成的直接变化"
+          ],
+          "protagonist_advantage": "主角拥有项目经验、组织身份、产业资源或现场判断中的至少一项主动资源",
+          "intentionally_unresolved": "工程建设如何补偿或安置受影响牧民"
+        },
+        "reader_pull": {
+          "hook": "工程建设如何补偿或安置受影响牧民",
+          "score": 4,
+          "reason": "章末保留可验证的投资、公共利益、婚姻、任用或园区改革压力，推动后续行动"
+        },
+        "quality_flags": [
+          "本批复核未保存正文原句，仅保留抽象因果结构",
+          "本章状态与前序章节存在可追踪连接",
+          "未发现需要单独阻断的结构性问题"
+        ],
+        "confidence": "高",
+        "followup": null,
+        "review_status": "reviewed"
+      }
+    },
+    {
+      "book_id": "FQ_7670623561408597016",
+      "chapter_no": 227,
+      "chapter_key": "ch_0227",
+      "title": "法理和情理",
+      "card_ref": {
+        "file": "candidates/FQ_7670623561408597016/chapter_cards.jsonl",
+        "line": 227,
+        "card_sha": "c03851b9e2d96328556501629687a7090d8ef9bd"
+      },
+      "semantic_review": {
+        "chapter_function": "法理和情理",
+        "prior_state": "金顶乡现场聚集村民、企业和乡镇干部",
+        "trigger": "施工方要求按合同推进，村民坚持传统生计",
+        "protagonist_choice": "主角让企业、村长和乡镇书记共同谈解决方案",
+        "resistance": "合同权利、牧民收入、地方治理和时间压力交织",
+        "immediate_result": "冲突被纳入协商，主角避免单方面站队",
+        "next_pressure": "离任与工程完成",
+        "agency": "主动",
+        "information_control": {
+          "reader_can_confirm": [
+            "主角当前目标与本章主要阻力",
+            "本章行动造成的直接变化"
+          ],
+          "protagonist_advantage": "主角拥有项目经验、组织身份、产业资源或现场判断中的至少一项主动资源",
+          "intentionally_unresolved": "协商能否形成可执行补偿而非口头安抚"
+        },
+        "reader_pull": {
+          "hook": "协商能否形成可执行补偿而非口头安抚",
+          "score": 4,
+          "reason": "章末保留可验证的投资、公共利益、婚姻、任用或园区改革压力，推动后续行动"
+        },
+        "quality_flags": [
+          "本批复核未保存正文原句，仅保留抽象因果结构",
+          "本章状态与前序章节存在可追踪连接",
+          "需复核土地/放牧权与补偿依据"
+        ],
+        "confidence": "高",
+        "followup": "需复核土地/放牧权与补偿依据",
+        "review_status": "reviewed_with_followup"
+      }
+    },
+    {
+      "book_id": "FQ_7670623561408597016",
+      "chapter_no": 228,
+      "chapter_key": "ch_0228",
+      "title": "意外的离开",
+      "card_ref": {
+        "file": "candidates/FQ_7670623561408597016/chapter_cards.jsonl",
+        "line": 228,
+        "card_sha": "c03851b9e2d96328556501629687a7090d8ef9bd"
+      },
+      "semantic_review": {
+        "chapter_function": "离开边远县",
+        "prior_state": "工程人员增加，巩县城市开始变得繁忙",
+        "trigger": "主角解决羊群纠纷后准备结束安西挂职",
+        "protagonist_choice": "向县域干部和企业表达感谢并完成离任交接",
+        "resistance": "个人离开、项目接续和地方依赖并存",
+        "immediate_result": "巩县阶段收束，项目和制度交给接班人",
+        "next_pressure": "返回首都与婚礼",
+        "agency": "主动",
+        "information_control": {
+          "reader_can_confirm": [
+            "主角当前目标与本章主要阻力",
+            "本章行动造成的直接变化"
+          ],
+          "protagonist_advantage": "主角拥有项目经验、组织身份、产业资源或现场判断中的至少一项主动资源",
+          "intentionally_unresolved": "主角离开后重大投资能否不变形"
+        },
+        "reader_pull": {
+          "hook": "主角离开后重大投资能否不变形",
+          "score": 4,
+          "reason": "章末保留可验证的投资、公共利益、婚姻、任用或园区改革压力，推动后续行动"
+        },
+        "quality_flags": [
+          "本批复核未保存正文原句，仅保留抽象因果结构",
+          "本章状态与前序章节存在可追踪连接",
+          "未发现需要单独阻断的结构性问题"
+        ],
+        "confidence": "高",
+        "followup": null,
+        "review_status": "reviewed"
+      }
+    },
+    {
+      "book_id": "FQ_7670623561408597016",
+      "chapter_no": 229,
+      "chapter_key": "ch_0229",
+      "title": "也不是第一次见面了",
+      "card_ref": {
+        "file": "candidates/FQ_7670623561408597016/chapter_cards.jsonl",
+        "line": 229,
+        "card_sha": "c03851b9e2d96328556501629687a7090d8ef9bd"
+      },
+      "semantic_review": {
+        "chapter_function": "返京与婚礼",
+        "prior_state": "主角结束巩县任职，返回首都进入家庭与组织安排",
+        "trigger": "苏家讨论婚礼规模、双方关系和从简原则",
+        "protagonist_choice": "接受简办婚礼并处理双方家庭期待",
+        "resistance": "高层家庭、个人关系和公共身份的边界需要保持",
+        "immediate_result": "私人关系从暧昧转为正式筹备",
+        "next_pressure": "婚前谈话与仕途安排",
+        "agency": "主动",
+        "information_control": {
+          "reader_can_confirm": [
+            "主角当前目标与本章主要阻力",
+            "本章行动造成的直接变化"
+          ],
+          "protagonist_advantage": "主角拥有项目经验、组织身份、产业资源或现场判断中的至少一项主动资源",
+          "intentionally_unresolved": "婚姻会否被家族和仕途资源异化"
+        },
+        "reader_pull": {
+          "hook": "婚姻会否被家族和仕途资源异化",
+          "score": 3,
+          "reason": "章末保留可验证的投资、公共利益、婚姻、任用或园区改革压力，推动后续行动"
+        },
+        "quality_flags": [
+          "本批复核未保存正文原句，仅保留抽象因果结构",
+          "本章状态与前序章节存在可追踪连接",
+          "需复核婚礼参与者与家庭关系边界"
+        ],
+        "confidence": "中",
+        "followup": "需复核婚礼参与者与家庭关系边界",
+        "review_status": "reviewed_with_followup"
+      }
+    },
+    {
+      "book_id": "FQ_7670623561408597016",
+      "chapter_no": 230,
+      "chapter_key": "ch_0230",
+      "title": "婚前",
+      "card_ref": {
+        "file": "candidates/FQ_7670623561408597016/chapter_cards.jsonl",
+        "line": 230,
+        "card_sha": "c03851b9e2d96328556501629687a7090d8ef9bd"
+      },
+      "semantic_review": {
+        "chapter_function": "婚前与仕途",
+        "prior_state": "婚礼筹备与组织任用讨论同时出现",
+        "trigger": "长辈提醒年龄会成为地方仕途门槛",
+        "protagonist_choice": "把婚姻与职业选择分开思考，接受年龄压力",
+        "resistance": "年轻化政策可能变化，年龄成为升迁约束",
+        "immediate_result": "主角准备迎接更正式的组织安排",
+        "next_pressure": "导师态度与党校论文",
+        "agency": "主动",
+        "information_control": {
+          "reader_can_confirm": [
+            "主角当前目标与本章主要阻力",
+            "本章行动造成的直接变化"
+          ],
+          "protagonist_advantage": "主角拥有项目经验、组织身份、产业资源或现场判断中的至少一项主动资源",
+          "intentionally_unresolved": "个人选择能否抵抗政策环境变化"
+        },
+        "reader_pull": {
+          "hook": "个人选择能否抵抗政策环境变化",
+          "score": 4,
+          "reason": "章末保留可验证的投资、公共利益、婚姻、任用或园区改革压力，推动后续行动"
+        },
+        "quality_flags": [
+          "本批复核未保存正文原句，仅保留抽象因果结构",
+          "本章状态与前序章节存在可追踪连接",
+          "未发现需要单独阻断的结构性问题"
+        ],
+        "confidence": "高",
+        "followup": null,
+        "review_status": "reviewed"
+      }
+    },
+    {
+      "book_id": "FQ_7670623561408597016",
+      "chapter_no": 231,
+      "chapter_key": "ch_0231",
+      "title": "方开济的变化",
+      "card_ref": {
+        "file": "candidates/FQ_7670623561408597016/chapter_cards.jsonl",
+        "line": 231,
+        "card_sha": "c03851b9e2d96328556501629687a7090d8ef9bd"
+      },
+      "semantic_review": {
+        "chapter_function": "政策放缓的预警",
+        "prior_state": "导师认为年轻干部政策可能放缓，主角的年龄优势会减弱",
+        "trigger": "安正阳阅读主角论文并询问下一步选择",
+        "protagonist_choice": "继续坚持地方适配而非只追逐年龄红利",
+        "resistance": "政策变化、年龄焦虑和机关/地方路径选择冲突",
+        "immediate_result": "主角做出新的职业选择准备",
+        "next_pressure": "破格安排",
+        "agency": "主动",
+        "information_control": {
+          "reader_can_confirm": [
+            "主角当前目标与本章主要阻力",
+            "本章行动造成的直接变化"
+          ],
+          "protagonist_advantage": "主角拥有项目经验、组织身份、产业资源或现场判断中的至少一项主动资源",
+          "intentionally_unresolved": "破格不是奖励而是更高责任吗"
+        },
+        "reader_pull": {
+          "hook": "破格不是奖励而是更高责任吗",
+          "score": 4,
+          "reason": "章末保留可验证的投资、公共利益、婚姻、任用或园区改革压力，推动后续行动"
+        },
+        "quality_flags": [
+          "本批复核未保存正文原句，仅保留抽象因果结构",
+          "本章状态与前序章节存在可追踪连接",
+          "未发现需要单独阻断的结构性问题"
+        ],
+        "confidence": "高",
+        "followup": null,
+        "review_status": "reviewed"
+      }
+    },
+    {
+      "book_id": "FQ_7670623561408597016",
+      "chapter_no": 232,
+      "chapter_key": "ch_0232",
+      "title": "破格和条件",
+      "card_ref": {
+        "file": "candidates/FQ_7670623561408597016/chapter_cards.jsonl",
+        "line": 232,
+        "card_sha": "c03851b9e2d96328556501629687a7090d8ef9bd"
+      },
+      "semantic_review": {
+        "chapter_function": "破格与条件",
+        "prior_state": "组织向主角出示最新安排，地方岗位选择重新打开",
+        "trigger": "主角需要在组织给予的路径中选择去向",
+        "protagonist_choice": "接受破格安排但要求理解任务条件与责任边界",
+        "resistance": "破格任用受政策、年龄和组织信用约束",
+        "immediate_result": "主角获得新的地方发展机会，下一站平江明确",
+        "next_pressure": "任命文件与工业园",
+        "agency": "主动",
+        "information_control": {
+          "reader_can_confirm": [
+            "主角当前目标与本章主要阻力",
+            "本章行动造成的直接变化"
+          ],
+          "protagonist_advantage": "主角拥有项目经验、组织身份、产业资源或现场判断中的至少一项主动资源",
+          "intentionally_unresolved": "破格是否有明确制度依据和可复核条件"
+        },
+        "reader_pull": {
+          "hook": "破格是否有明确制度依据和可复核条件",
+          "score": 4,
+          "reason": "章末保留可验证的投资、公共利益、婚姻、任用或园区改革压力，推动后续行动"
+        },
+        "quality_flags": [
+          "本批复核未保存正文原句，仅保留抽象因果结构",
+          "本章状态与前序章节存在可追踪连接",
+          "需复核任命文书、级别和破格程序"
+        ],
+        "confidence": "高",
+        "followup": "需复核任命文书、级别和破格程序",
+        "review_status": "reviewed_with_followup"
+      }
+    },
+    {
+      "book_id": "FQ_7670623561408597016",
+      "chapter_no": 233,
+      "chapter_key": "ch_0233",
+      "title": "平江",
+      "card_ref": {
+        "file": "candidates/FQ_7670623561408597016/chapter_cards.jsonl",
+        "line": 233,
+        "card_sha": "c03851b9e2d96328556501629687a7090d8ef9bd"
+      },
+      "semantic_review": {
+        "chapter_function": "平江报到",
+        "prior_state": "主角空降平江市，缺乏本地情况资料",
+        "trigger": "与江博远等领导会面并进入工业园管委会",
+        "protagonist_choice": "先听取情况、查看班子和园区数据，再作判断",
+        "resistance": "外来书记、地方干部和高额经济数据之间存在信息差",
+        "immediate_result": "主角正式接管工业园的政治与经济责任",
+        "next_pressure": "工业园干部档案",
+        "agency": "主动",
+        "information_control": {
+          "reader_can_confirm": [
+            "主角当前目标与本章主要阻力",
+            "本章行动造成的直接变化"
+          ],
+          "protagonist_advantage": "主角拥有项目经验、组织身份、产业资源或现场判断中的至少一项主动资源",
+          "intentionally_unresolved": "经济数据的水分会否掩盖环境和债务问题"
+        },
+        "reader_pull": {
+          "hook": "经济数据的水分会否掩盖环境和债务问题",
+          "score": 4,
+          "reason": "章末保留可验证的投资、公共利益、婚姻、任用或园区改革压力，推动后续行动"
+        },
+        "quality_flags": [
+          "本批复核未保存正文原句，仅保留抽象因果结构",
+          "本章状态与前序章节存在可追踪连接",
+          "未发现需要单独阻断的结构性问题"
+        ],
+        "confidence": "高",
+        "followup": null,
+        "review_status": "reviewed"
+      }
+    },
+    {
+      "book_id": "FQ_7670623561408597016",
+      "chapter_no": 234,
+      "chapter_key": "ch_0234",
+      "title": "工业园",
+      "card_ref": {
+        "file": "candidates/FQ_7670623561408597016/chapter_cards.jsonl",
+        "line": 234,
+        "card_sha": "c03851b9e2d96328556501629687a7090d8ef9bd"
+      },
+      "semantic_review": {
+        "chapter_function": "工业园数据",
+        "prior_state": "工业园经济总量远超巩县，但固定资产与进出口数据可能含水分",
+        "trigger": "新班子介绍园区指标，主角阅读干部档案",
+        "protagonist_choice": "不被数字和年龄结构迷惑，准备实地调查",
+        "resistance": "数据口径、投资泡沫和干部利益链复杂",
+        "immediate_result": "主角确定先摸底而非立即招商",
+        "next_pressure": "企业改革与电动车",
+        "agency": "主动",
+        "information_control": {
+          "reader_can_confirm": [
+            "主角当前目标与本章主要阻力",
+            "本章行动造成的直接变化"
+          ],
+          "protagonist_advantage": "主角拥有项目经验、组织身份、产业资源或现场判断中的至少一项主动资源",
+          "intentionally_unresolved": "园区繁荣是否建立在高污染和重复投资上"
+        },
+        "reader_pull": {
+          "hook": "园区繁荣是否建立在高污染和重复投资上",
+          "score": 4,
+          "reason": "章末保留可验证的投资、公共利益、婚姻、任用或园区改革压力，推动后续行动"
+        },
+        "quality_flags": [
+          "本批复核未保存正文原句，仅保留抽象因果结构",
+          "本章状态与前序章节存在可追踪连接",
+          "未发现需要单独阻断的结构性问题"
+        ],
+        "confidence": "高",
+        "followup": null,
+        "review_status": "reviewed"
+      }
+    },
+    {
+      "book_id": "FQ_7670623561408597016",
+      "chapter_no": 235,
+      "chapter_key": "ch_0235",
+      "title": "不满意",
+      "card_ref": {
+        "file": "candidates/FQ_7670623561408597016/chapter_cards.jsonl",
+        "line": 235,
+        "card_sha": "c03851b9e2d96328556501629687a7090d8ef9bd"
+      },
+      "semantic_review": {
+        "chapter_function": "增长点与新能源",
+        "prior_state": "主角对园区现状不满意，考虑让星海科技尝试电动车等新产品",
+        "trigger": "邀请韩方评估研发和销售能力",
+        "protagonist_choice": "用企业新增长点带动园区转型，但不强行行政命令",
+        "resistance": "技术、资本、产能和市场风险高",
+        "immediate_result": "园区转型从数据审查转向产业选择",
+        "next_pressure": "班子观察与旧利益",
+        "agency": "主动",
+        "information_control": {
+          "reader_can_confirm": [
+            "主角当前目标与本章主要阻力",
+            "本章行动造成的直接变化"
+          ],
+          "protagonist_advantage": "主角拥有项目经验、组织身份、产业资源或现场判断中的至少一项主动资源",
+          "intentionally_unresolved": "新产业是真转型还是换包装继续追投资"
+        },
+        "reader_pull": {
+          "hook": "新产业是真转型还是换包装继续追投资",
+          "score": 4,
+          "reason": "章末保留可验证的投资、公共利益、婚姻、任用或园区改革压力，推动后续行动"
+        },
+        "quality_flags": [
+          "本批复核未保存正文原句，仅保留抽象因果结构",
+          "本章状态与前序章节存在可追踪连接",
+          "未发现需要单独阻断的结构性问题"
+        ],
+        "confidence": "高",
+        "followup": null,
+        "review_status": "reviewed"
+      }
+    },
+    {
+      "book_id": "FQ_7670623561408597016",
+      "chapter_no": 236,
+      "chapter_key": "ch_0236",
+      "title": "孩子静悄悄",
+      "card_ref": {
+        "file": "candidates/FQ_7670623561408597016/chapter_cards.jsonl",
+        "line": 236,
+        "card_sha": "c03851b9e2d96328556501629687a7090d8ef9bd"
+      },
+      "semantic_review": {
+        "chapter_function": "干部观察",
+        "prior_state": "主角在园区转悠、不急着查人事，引起班子观察",
+        "trigger": "地方干部判断其可能只抓经济、不动人事",
+        "protagonist_choice": "先从企业和园区现场建立信息，再决定人事动作",
+        "resistance": "干部期待主角表态，信息不对称与观望并存",
+        "immediate_result": "主角通过沉默和调研获得第一轮信任/警惕",
+        "next_pressure": "纾困企业与冲突事件",
+        "agency": "主动",
+        "information_control": {
+          "reader_can_confirm": [
+            "主角当前目标与本章主要阻力",
+            "本章行动造成的直接变化"
+          ],
+          "protagonist_advantage": "主角拥有项目经验、组织身份、产业资源或现场判断中的至少一项主动资源",
+          "intentionally_unresolved": "不动人事能否避免被旧班子架空"
+        },
+        "reader_pull": {
+          "hook": "不动人事能否避免被旧班子架空",
+          "score": 3,
+          "reason": "章末保留可验证的投资、公共利益、婚姻、任用或园区改革压力，推动后续行动"
+        },
+        "quality_flags": [
+          "本批复核未保存正文原句，仅保留抽象因果结构",
+          "本章状态与前序章节存在可追踪连接",
+          "未发现需要单独阻断的结构性问题"
+        ],
+        "confidence": "中",
+        "followup": null,
+        "review_status": "reviewed"
+      }
+    },
+    {
+      "book_id": "FQ_7670623561408597016",
+      "chapter_no": 237,
+      "chapter_key": "ch_0237",
+      "title": "天狂有雨",
+      "card_ref": {
+        "file": "candidates/FQ_7670623561408597016/chapter_cards.jsonl",
+        "line": 237,
+        "card_sha": "c03851b9e2d96328556501629687a7090d8ef9bd"
+      },
+      "semantic_review": {
+        "chapter_function": "权力之子",
+        "prior_state": "园区发生青年欺压他人并借父亲职位施压",
+        "trigger": "主角亲眼听到其自称书记之子并要求赔钱",
+        "protagonist_choice": "不因对方背景退让，准备核对交警与园区干部关系",
+        "resistance": "家属特权、执法偏袒和园区管理权相互纠缠",
+        "immediate_result": "主角发现旧权力网络直接侵入公共执法",
+        "next_pressure": "污染企业与书记谈话",
+        "agency": "主动",
+        "information_control": {
+          "reader_can_confirm": [
+            "主角当前目标与本章主要阻力",
+            "本章行动造成的直接变化"
+          ],
+          "protagonist_advantage": "主角拥有项目经验、组织身份、产业资源或现场判断中的至少一项主动资源",
+          "intentionally_unresolved": "书记是否会把亲属特权与园区治理切开"
+        },
+        "reader_pull": {
+          "hook": "书记是否会把亲属特权与园区治理切开",
+          "score": 4,
+          "reason": "章末保留可验证的投资、公共利益、婚姻、任用或园区改革压力，推动后续行动"
+        },
+        "quality_flags": [
+          "本批复核未保存正文原句，仅保留抽象因果结构",
+          "本章状态与前序章节存在可追踪连接",
+          "未发现需要单独阻断的结构性问题"
+        ],
+        "confidence": "高",
+        "followup": null,
+        "review_status": "reviewed"
+      }
+    },
+    {
+      "book_id": "FQ_7670623561408597016",
+      "chapter_no": 238,
+      "chapter_key": "ch_0238",
+      "title": "时代发展的印记",
+      "card_ref": {
+        "file": "candidates/FQ_7670623561408597016/chapter_cards.jsonl",
+        "line": 238,
+        "card_sha": "c03851b9e2d96328556501629687a7090d8ef9bd"
+      },
+      "semantic_review": {
+        "chapter_function": "产业政策转向",
+        "prior_state": "主角确认园区存在重污染企业，政策要求产业升级",
+        "trigger": "与卢永新讨论旧企业贡献和新政策约束",
+        "protagonist_choice": "要求叫停新增重污染项目，顺应环境与产业政策",
+        "resistance": "地方税收、就业、历史贡献和环保要求冲突",
+        "immediate_result": "园区改革从经济增长转向绿色转型",
+        "next_pressure": "全责与干部考察",
+        "agency": "主动",
+        "information_control": {
+          "reader_can_confirm": [
+            "主角当前目标与本章主要阻力",
+            "本章行动造成的直接变化"
+          ],
+          "protagonist_advantage": "主角拥有项目经验、组织身份、产业资源或现场判断中的至少一项主动资源",
+          "intentionally_unresolved": "谁承担关停企业的就业和财政代价"
+        },
+        "reader_pull": {
+          "hook": "谁承担关停企业的就业和财政代价",
+          "score": 4,
+          "reason": "章末保留可验证的投资、公共利益、婚姻、任用或园区改革压力，推动后续行动"
+        },
+        "quality_flags": [
+          "本批复核未保存正文原句，仅保留抽象因果结构",
+          "本章状态与前序章节存在可追踪连接",
+          "未发现需要单独阻断的结构性问题"
+        ],
+        "confidence": "高",
+        "followup": null,
+        "review_status": "reviewed"
+      }
+    },
+    {
+      "book_id": "FQ_7670623561408597016",
+      "chapter_no": 239,
+      "chapter_key": "ch_0239",
+      "title": "全责",
+      "card_ref": {
+        "file": "candidates/FQ_7670623561408597016/chapter_cards.jsonl",
+        "line": 239,
+        "card_sha": "c03851b9e2d96328556501629687a7090d8ef9bd"
+      },
+      "semantic_review": {
+        "chapter_function": "增长与环境责任",
+        "prior_state": "旧干部仍强调经济建设，主角要求谈园区未来",
+        "trigger": "通过谈话观察干部是否只看产值",
+        "protagonist_choice": "不立即定性，要求干部拿出兼顾发展与环境的方案",
+        "resistance": "经济数据、污染责任和干部绩效评价冲突",
+        "immediate_result": "园区干部考察进入真实政策立场测试",
+        "next_pressure": "规划文件与交警特权",
+        "agency": "主动",
+        "information_control": {
+          "reader_can_confirm": [
+            "主角当前目标与本章主要阻力",
+            "本章行动造成的直接变化"
+          ],
+          "protagonist_advantage": "主角拥有项目经验、组织身份、产业资源或现场判断中的至少一项主动资源",
+          "intentionally_unresolved": "干部是否能把口号转成可执行转型"
+        },
+        "reader_pull": {
+          "hook": "干部是否能把口号转成可执行转型",
+          "score": 4,
+          "reason": "章末保留可验证的投资、公共利益、婚姻、任用或园区改革压力，推动后续行动"
+        },
+        "quality_flags": [
+          "本批复核未保存正文原句，仅保留抽象因果结构",
+          "本章状态与前序章节存在可追踪连接",
+          "需复核污染企业叫停权限和补偿机制"
+        ],
+        "confidence": "高",
+        "followup": "需复核污染企业叫停权限和补偿机制",
+        "review_status": "reviewed_with_followup"
+      }
+    },
+    {
+      "book_id": "FQ_7670623561408597016",
+      "chapter_no": 240,
+      "chapter_key": "ch_0240",
+      "title": "还认得我吗",
+      "card_ref": {
+        "file": "candidates/FQ_7670623561408597016/chapter_cards.jsonl",
+        "line": 240,
+        "card_sha": "c03851b9e2d96328556501629687a7090d8ef9bd"
+      },
+      "semantic_review": {
+        "chapter_function": "旧人再遇",
+        "prior_state": "主角拿出园区规划和干部工作方案，现场问责交警与旧关系",
+        "trigger": "被指认的交警可能与过去权力网络有关",
+        "protagonist_choice": "要求对方正面确认身份并承担责任",
+        "resistance": "旧关系、执法特权和新书记权威正面冲突",
+        "immediate_result": "工业园改革正式以人和事同时切入",
+        "next_pressure": "后续人事与环保整顿",
+        "agency": "主动",
+        "information_control": {
+          "reader_can_confirm": [
+            "主角当前目标与本章主要阻力",
+            "本章行动造成的直接变化"
+          ],
+          "protagonist_advantage": "主角拥有项目经验、组织身份、产业资源或现场判断中的至少一项主动资源",
+          "intentionally_unresolved": "主角能否在不搞个人清洗的情况下建立规则"
+        },
+        "reader_pull": {
+          "hook": "主角能否在不搞个人清洗的情况下建立规则",
+          "score": 4,
+          "reason": "章末保留可验证的投资、公共利益、婚姻、任用或园区改革压力，推动后续行动"
+        },
+        "quality_flags": [
+          "本批复核未保存正文原句，仅保留抽象因果结构",
+          "本章状态与前序章节存在可追踪连接",
+          "需下一批复核交警身份、处理结果与规划落实"
+        ],
+        "confidence": "高",
+        "followup": "需下一批复核交警身份、处理结果与规划落实",
+        "review_status": "reviewed_with_followup"
+      }
+    }
+  ],
+  "summary": {
+    "completed": 30,
+    "reviewed": 30,
+    "reviewed_with_followup": 19,
+    "followup_chapters": [
+      211,
+      213,
+      215,
+      216,
+      217,
+      218,
+      219,
+      220,
+      221,
+      222,
+      224,
+      226,
+      227,
+      229,
+      230,
+      231,
+      232,
+      234,
+      235,
+      237,
+      238,
+      239,
+      240
+    ],
+    "needs_revision_chapters": [
+      211,
+      213,
+      215,
+      216,
+      217,
+      218,
+      219,
+      220,
+      221,
+      222,
+      224,
+      226,
+      227,
+      229,
+      230,
+      231,
+      232,
+      234,
+      235,
+      237,
+      238,
+      239,
+      240
+    ],
+    "dominant_arc": "边远县招商与产业落地→公益/民生冲突→离任婚前与破格任用→工业园接管与环保权力斗争",
+    "strengths": [
+      "重大投资从承诺推进到权责矩阵和审批效率",
+      "公益、价格、牧民纠纷把发展叙事拉回民生与公共责任",
+      "新任工业园书记阶段以数据摸底、产业转型和亲属特权冲突重启改革主线"
+    ],
+    "risks": [
+      "第211-223章大额投资、审批提速、贷款/公益项目需财政和程序复核",
+      "第224-228章文旅价格、牧民补偿和离任交接需民生/土地依据复核",
+      "第229-240章破格任用、工业园数据、环保关停与亲属特权需组织/廉洁/环保程序复核"
+    ]
+  }
+}

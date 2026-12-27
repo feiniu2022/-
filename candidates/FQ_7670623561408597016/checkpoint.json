@@ -37,7 +37,8 @@
     "candidates/FQ_7670623561408597016/semantic_review_batch_091_120.json",
     "candidates/FQ_7670623561408597016/semantic_review_batch_121_150.json",
     "candidates/FQ_7670623561408597016/semantic_review_batch_151_180.json",
-    "candidates/FQ_7670623561408597016/semantic_review_batch_181_210.json"
+    "candidates/FQ_7670623561408597016/semantic_review_batch_181_210.json",
+    "candidates/FQ_7670623561408597016/semantic_review_batch_211_240.json"
   ],
   "note": "content_commit_sha points to commit containing all distillation artifacts; checkpoint is updated in a follow-up commit.",
   "independent_verification": {
@@ -46,7 +47,7 @@
     "rows_verified": 280,
     "failure_count": 0
   },
-  "semantic_reviewed_chapters": 210,
+  "semantic_reviewed_chapters": 240,
   "semantic_review_type": "agent_structured_review",
   "semantic_batches": [
     {
@@ -322,6 +323,66 @@
         210
       ],
       "source_commit_blob": "52873fb5ab0f127e09cba9dd91a91671f738121f",
+      "branch": "semantic-review-book04-20261228"
+    },
+    {
+      "batch_id": "semantic-review-211-240",
+      "range": [
+        211,
+        240
+      ],
+      "completed": 30,
+      "needs_revision_chapters": [
+        211,
+        213,
+        215,
+        216,
+        217,
+        218,
+        219,
+        220,
+        221,
+        222,
+        224,
+        226,
+        227,
+        229,
+        230,
+        231,
+        232,
+        234,
+        235,
+        237,
+        238,
+        239,
+        240
+      ],
+      "followup_chapters": [
+        211,
+        213,
+        215,
+        216,
+        217,
+        218,
+        219,
+        220,
+        221,
+        222,
+        224,
+        226,
+        227,
+        229,
+        230,
+        231,
+        232,
+        234,
+        235,
+        237,
+        238,
+        239,
+        240
+      ],
+      "source_commit_blob": "4bef0f1403490f664b8c22d0b08b71c772edb3f4",
       "branch": "semantic-review-book04-20261228"
     }
   ]
