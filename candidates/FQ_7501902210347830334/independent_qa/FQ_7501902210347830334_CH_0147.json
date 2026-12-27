@@ -1,0 +1,78 @@
+{
+  "qa_type": "independent_qa",
+  "qa_version": "independent_qa_v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0147",
+  "chapter_no": 147,
+  "chapter_title": "第147章 君向潇湘我向秦！",
+  "status": "needs_revision",
+  "training_eligible": false,
+  "original_card_untouched": true,
+  "source": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "line_range": [
+      13131,
+      13237
+    ],
+    "source_refs_boundary": {
+      "status": "verified",
+      "evidence": "章节首行=13131、末行=13237；与授权源blob一致，范围未跨章。"
+    }
+  },
+  "compared_records": {
+    "candidate_card_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0147.json",
+    "candidate_card_baseline_commit": "bc3b692bb4a1b221a3020962d04e61da2d58e2bc",
+    "primary_audit_path": "candidates/FQ_7501902210347830334/semantic_review/chapter_audits/FQ_7501902210347830334_CH_0147.json",
+    "primary_audit_status": "primary_source_evidence_audit",
+    "primary_audit_semantic_match": "supported_by_source_context"
+  },
+  "field_evidence": {
+    "protagonist_and_action": {
+      "status": "supported",
+      "evidence": "吴依依把谷凡蕾的询问和风险提醒告知李修远；李修远选择不主动向云彦昌解释，却准备应答，并接受罗涛代表罗毅的饭局邀请。"
+    },
+    "obstacle_or_resistance": {
+      "status": "supported",
+      "evidence": "事业与感情取舍、是否主动汇报以及与罗毅建立合作都需要在工作压力下做决定。"
+    },
+    "gain_cost": {
+      "status": "supported",
+      "evidence": "收益：保持不主动自证的稳态，并打开与罗毅的潜在合作入口。代价：主动放弃推进和吴依依关系的可能，且把风险留到领导提问时。"
+    },
+    "relationship_change": {
+      "status": "supported",
+      "evidence": "李修远与吴依依明确退回同事关系；罗涛、罗毅与李修远的接触从请求转向可能的互惠合作。"
+    },
+    "information_change": {
+      "status": "supported",
+      "evidence": "李修远知道传言已到谷凡蕾处，但不知道云彦昌是否听闻；云彦昌知道有人报告，仍不知道李修远的真实情感选择。"
+    },
+    "ending_change": {
+      "status": "supported",
+      "evidence": "章末云彦昌在加班后直接询问恋爱传闻，真正回答尚未开始。"
+    },
+    "next_pressure": {
+      "status": "supported",
+      "evidence": "在不泄露未来结果的情况下回答云彦昌，解释职业与私人关系边界。"
+    },
+    "character_knowledge_scope": {
+      "status": "supported",
+      "evidence": "李修远的预演不等于云彦昌已接受解释；罗毅的饭局也尚未谈成具体交换。"
+    },
+    "future_information_leakage": {
+      "status": "none_detected",
+      "evidence": "没有提前写入云彦昌被说服或罗毅成为盟友。"
+    }
+  },
+  "candidate_card_gaps": [
+    "首轮chapter_card主要由章名和通用模板占位，未准确记录本章主动选择、具体阻力、收益/代价、关系与信息变化、章末状态、下一压力及角色知情边界。"
+  ],
+  "decision": {
+    "reason": "授权源行范围与首轮primary audit均可支持本章事件，但原结构卡仍是章名驱动的泛化占位，未覆盖本次要求的完整字段；因此标记needs_revision，不修改原卡，不进入训练库。",
+    "source_conflict": false,
+    "failure": false
+  }
+}

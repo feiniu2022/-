@@ -1,0 +1,78 @@
+{
+  "qa_type": "independent_qa",
+  "qa_version": "independent_qa_v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0137",
+  "chapter_no": 137,
+  "chapter_title": "第137章 你想要干什么？",
+  "status": "needs_revision",
+  "training_eligible": false,
+  "original_card_untouched": true,
+  "source": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "line_range": [
+      12171,
+      12261
+    ],
+    "source_refs_boundary": {
+      "status": "verified",
+      "evidence": "章节首行=12171、末行=12261；与授权源blob一致，范围未跨章。"
+    }
+  },
+  "compared_records": {
+    "candidate_card_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0137.json",
+    "candidate_card_baseline_commit": "bc3b692bb4a1b221a3020962d04e61da2d58e2bc",
+    "primary_audit_path": "candidates/FQ_7501902210347830334/semantic_review/chapter_audits/FQ_7501902210347830334_CH_0137.json",
+    "primary_audit_status": "primary_source_evidence_audit",
+    "primary_audit_semantic_match": "supported_by_source_context"
+  },
+  "field_evidence": {
+    "protagonist_and_action": {
+      "status": "supported",
+      "evidence": "曲辉误以为秘书尚未确定，主动送烟灰缸、擦玻璃以抢先示好；得知李修远就是受益者后又试图取回礼物。"
+    },
+    "obstacle_or_resistance": {
+      "status": "supported",
+      "evidence": "错误的时机判断让曲辉必须在旧仇与讨好之间表演，且擦三楼外窗带来现实安全风险。"
+    },
+    "gain_cost": {
+      "status": "supported",
+      "evidence": "收益：李修远获得曲辉主动暴露的示好证据。代价：曲辉当众失算并承受庞志峰召见，矛盾进一步升级。"
+    },
+    "relationship_change": {
+      "status": "supported",
+      "evidence": "李修远与曲辉的敌对关系被公开化；曲辉与庞志峰的上下级压力重新接通。"
+    },
+    "information_change": {
+      "status": "supported",
+      "evidence": "李修远知道曲辉是在抢机会，但不知道庞志峰将如何处理；曲辉知道礼物已被看见，却不知道李修远会如何利用。"
+    },
+    "ending_change": {
+      "status": "supported",
+      "evidence": "曲辉落荒而逃，李修远继续在秘书室工作，庞志峰的电话成为下一步压力。"
+    },
+    "next_pressure": {
+      "status": "supported",
+      "evidence": "解释曲辉示好的动机并面对主任责问，同时把秘书工作从清洁转入日常事务。"
+    },
+    "character_knowledge_scope": {
+      "status": "supported",
+      "evidence": "不能把曲辉的礼物写成李修远主动索取；庞志峰也不知道李修远的内心计划。"
+    },
+    "future_information_leakage": {
+      "status": "none_detected",
+      "evidence": "没有提前写入庞志峰惩罚曲辉的具体结果。"
+    }
+  },
+  "candidate_card_gaps": [
+    "首轮chapter_card主要由章名和通用模板占位，未准确记录本章主动选择、具体阻力、收益/代价、关系与信息变化、章末状态、下一压力及角色知情边界。"
+  ],
+  "decision": {
+    "reason": "授权源行范围与首轮primary audit均可支持本章事件，但原结构卡仍是章名驱动的泛化占位，未覆盖本次要求的完整字段；因此标记needs_revision，不修改原卡，不进入训练库。",
+    "source_conflict": false,
+    "failure": false
+  }
+}

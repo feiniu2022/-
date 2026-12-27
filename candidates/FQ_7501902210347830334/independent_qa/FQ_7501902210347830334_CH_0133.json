@@ -1,0 +1,78 @@
+{
+  "qa_type": "independent_qa",
+  "qa_version": "independent_qa_v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0133",
+  "chapter_no": 133,
+  "chapter_title": "第133章 一朝权在手便把令来行",
+  "status": "needs_revision",
+  "training_eligible": false,
+  "original_card_untouched": true,
+  "source": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "line_range": [
+      11809,
+      11913
+    ],
+    "source_refs_boundary": {
+      "status": "verified",
+      "evidence": "章节首行=11809、末行=11913；与授权源blob一致，范围未跨章。"
+    }
+  },
+  "compared_records": {
+    "candidate_card_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0133.json",
+    "candidate_card_baseline_commit": "bc3b692bb4a1b221a3020962d04e61da2d58e2bc",
+    "primary_audit_path": "candidates/FQ_7501902210347830334/semantic_review/chapter_audits/FQ_7501902210347830334_CH_0133.json",
+    "primary_audit_status": "primary_source_evidence_audit",
+    "primary_audit_semantic_match": "supported_by_source_context"
+  },
+  "field_evidence": {
+    "protagonist_and_action": {
+      "status": "supported",
+      "evidence": "李修远毫不犹豫接受云彦昌邀请，领取工作手机并承接整理办公室、参加晚间饭局等首批职责；出门后又要求庞志峰暂勿打扰县长。"
+    },
+    "obstacle_or_resistance": {
+      "status": "supported",
+      "evidence": "新身份刚落地就遇到与原主任的权限边界冲突，李修远必须证明传话资格而不能直接命令上级。"
+    },
+    "gain_cost": {
+      "status": "supported",
+      "evidence": "收益：正式成为县长秘书，获得工作手机和首批任务。代价：以新权限当场顶住庞志峰，旧关系几乎不可逆地恶化。"
+    },
+    "relationship_change": {
+      "status": "supported",
+      "evidence": "云彦昌对李修远表现出直接信任；李修远与庞志峰从隐性竞争转为公开对峙。"
+    },
+    "information_change": {
+      "status": "supported",
+      "evidence": "李修远知道自己已被任命并可代表县长传话；庞志峰只知道他态度异常，仍不确定命令是否真实。"
+    },
+    "ending_change": {
+      "status": "supported",
+      "evidence": "李修远离开办公室后仍与庞志峰僵持，尚未完成秘书室搬迁或正式工作交接。"
+    },
+    "next_pressure": {
+      "status": "supported",
+      "evidence": "在原科室确认任命、搬入秘书室并处理同事对新身份的反应。"
+    },
+    "character_knowledge_scope": {
+      "status": "supported",
+      "evidence": "李修远不能假定庞志峰会永远退让；庞志峰也不能把县长任命写成自己已掌握的内部决定。"
+    },
+    "future_information_leakage": {
+      "status": "none_detected",
+      "evidence": "章末没有提前写入庞志峰后续报复或秘书室人事结果。"
+    }
+  },
+  "candidate_card_gaps": [
+    "首轮chapter_card主要由章名和通用模板占位，未准确记录本章主动选择、具体阻力、收益/代价、关系与信息变化、章末状态、下一压力及角色知情边界。"
+  ],
+  "decision": {
+    "reason": "授权源行范围与首轮primary audit均可支持本章事件，但原结构卡仍是章名驱动的泛化占位，未覆盖本次要求的完整字段；因此标记needs_revision，不修改原卡，不进入训练库。",
+    "source_conflict": false,
+    "failure": false
+  }
+}

@@ -1,0 +1,78 @@
+{
+  "qa_type": "independent_qa",
+  "qa_version": "independent_qa_v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0136",
+  "chapter_no": 136,
+  "chapter_title": "第136章 有心人",
+  "status": "needs_revision",
+  "training_eligible": false,
+  "original_card_untouched": true,
+  "source": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "line_range": [
+      12086,
+      12170
+    ],
+    "source_refs_boundary": {
+      "status": "verified",
+      "evidence": "章节首行=12086、末行=12170；与授权源blob一致，范围未跨章。"
+    }
+  },
+  "compared_records": {
+    "candidate_card_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0136.json",
+    "candidate_card_baseline_commit": "bc3b692bb4a1b221a3020962d04e61da2d58e2bc",
+    "primary_audit_path": "candidates/FQ_7501902210347830334/semantic_review/chapter_audits/FQ_7501902210347830334_CH_0136.json",
+    "primary_audit_status": "primary_source_evidence_audit",
+    "primary_audit_semantic_match": "supported_by_source_context"
+  },
+  "field_evidence": {
+    "protagonist_and_action": {
+      "status": "supported",
+      "evidence": "王志涛答应搬箱子，杨少妇主动去清理秘书室；李修远把这一行动当作对王志涛的照顾和新团队信号。"
+    },
+    "obstacle_or_resistance": {
+      "status": "supported",
+      "evidence": "秘书任命刚公开，其他科室仍误以为清洁是综合科的常规工作，信息差给曲辉留下了抢先示好的机会。"
+    },
+    "gain_cost": {
+      "status": "supported",
+      "evidence": "收益：李修远得到实际搬迁和清扫帮助，并把王志涛纳入可用的同盟。代价：秘书室成为公开权力符号，吸引曲辉和更多投机者。"
+    },
+    "relationship_change": {
+      "status": "supported",
+      "evidence": "王志涛以不满但重感情的方式执行；杨少妇主动靠拢；曲辉从敌对转向准备献殷勤。"
+    },
+    "information_change": {
+      "status": "supported",
+      "evidence": "李修远知道自己已被任命；彭明杰、金启文等人只从清洁动静猜测，曲辉尚未确认受益者就是李修远。"
+    },
+    "ending_change": {
+      "status": "supported",
+      "evidence": "曲辉带着抹布、工具和烟灰缸前往秘书室，新的示好行动即将发生。"
+    },
+    "next_pressure": {
+      "status": "supported",
+      "evidence": "识别曲辉的意图并处理其示好，同时开始承担秘书室日常工作。"
+    },
+    "character_knowledge_scope": {
+      "status": "supported",
+      "evidence": "不能把外部人员对清洁行动的误判写成已知事实；曲辉也不知道李修远已正式上任。"
+    },
+    "future_information_leakage": {
+      "status": "none_detected",
+      "evidence": "未提前写入曲辉得知真相后的羞辱或主任召见。"
+    }
+  },
+  "candidate_card_gaps": [
+    "首轮chapter_card主要由章名和通用模板占位，未准确记录本章主动选择、具体阻力、收益/代价、关系与信息变化、章末状态、下一压力及角色知情边界。"
+  ],
+  "decision": {
+    "reason": "授权源行范围与首轮primary audit均可支持本章事件，但原结构卡仍是章名驱动的泛化占位，未覆盖本次要求的完整字段；因此标记needs_revision，不修改原卡，不进入训练库。",
+    "source_conflict": false,
+    "failure": false
+  }
+}

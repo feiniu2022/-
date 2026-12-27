@@ -1,0 +1,78 @@
+{
+  "qa_type": "independent_qa",
+  "qa_version": "independent_qa_v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0135",
+  "chapter_no": 135,
+  "chapter_title": "第135章 舍不得就送我一程",
+  "status": "needs_revision",
+  "training_eligible": false,
+  "original_card_untouched": true,
+  "source": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "line_range": [
+      12001,
+      12085
+    ],
+    "source_refs_boundary": {
+      "status": "verified",
+      "evidence": "章节首行=12001、末行=12085；与授权源blob一致，范围未跨章。"
+    }
+  },
+  "compared_records": {
+    "candidate_card_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0135.json",
+    "candidate_card_baseline_commit": "bc3b692bb4a1b221a3020962d04e61da2d58e2bc",
+    "primary_audit_path": "candidates/FQ_7501902210347830334/semantic_review/chapter_audits/FQ_7501902210347830334_CH_0135.json",
+    "primary_audit_status": "primary_source_evidence_audit",
+    "primary_audit_semantic_match": "supported_by_source_context"
+  },
+  "field_evidence": {
+    "protagonist_and_action": {
+      "status": "supported",
+      "evidence": "李修远公开确认任职，推迟庆祝以避免飘浮，并主动邀请此前有摩擦的张大姐；随后请王志涛送办公用品到秘书室。"
+    },
+    "obstacle_or_resistance": {
+      "status": "supported",
+      "evidence": "公开升职触发同事失落、嫉妒与重新站队，他要把庆祝变成工作合作而非炫耀。"
+    },
+    "gain_cost": {
+      "status": "supported",
+      "evidence": "收益：用客气话修复与张大姐的裂痕并争取科室支持。代价：让落选且不甘的王志涛搬箱子，承担‘杀人诛心’式误读。"
+    },
+    "relationship_change": {
+      "status": "supported",
+      "evidence": "张大姐选择低头靠近，杨少妇和老朱主动示好；李博阳、王志涛仍在消化落选情绪。"
+    },
+    "information_change": {
+      "status": "supported",
+      "evidence": "李修远知道自己将搬入秘书室，但不知道同事支持能否持续；同事只看到公开任命和搬迁安排。"
+    },
+    "ending_change": {
+      "status": "supported",
+      "evidence": "庆祝尚未举行，办公用品仍需送往秘书室，身份转换停在行动起点。"
+    },
+    "next_pressure": {
+      "status": "supported",
+      "evidence": "把新办公室整理好并让原科室的关系转为可用的工作网络。"
+    },
+    "character_knowledge_scope": {
+      "status": "supported",
+      "evidence": "不能把客气邀请当作旧矛盾已经消失，也不能把王志涛的口头答应当成心服口服。"
+    },
+    "future_information_leakage": {
+      "status": "none_detected",
+      "evidence": "没有提前写入王志涛未来是否真正成为盟友。"
+    }
+  },
+  "candidate_card_gaps": [
+    "首轮chapter_card主要由章名和通用模板占位，未准确记录本章主动选择、具体阻力、收益/代价、关系与信息变化、章末状态、下一压力及角色知情边界。"
+  ],
+  "decision": {
+    "reason": "授权源行范围与首轮primary audit均可支持本章事件，但原结构卡仍是章名驱动的泛化占位，未覆盖本次要求的完整字段；因此标记needs_revision，不修改原卡，不进入训练库。",
+    "source_conflict": false,
+    "failure": false
+  }
+}

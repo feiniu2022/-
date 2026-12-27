@@ -1,0 +1,78 @@
+{
+  "qa_type": "independent_qa",
+  "qa_version": "independent_qa_v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0132",
+  "chapter_no": 132,
+  "chapter_title": "第132章 站在时代巨人的肩膀上",
+  "status": "needs_revision",
+  "training_eligible": false,
+  "original_card_untouched": true,
+  "source": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "line_range": [
+      11720,
+      11808
+    ],
+    "source_refs_boundary": {
+      "status": "verified",
+      "evidence": "章节首行=11720、末行=11808；与授权源blob一致，范围未跨章。"
+    }
+  },
+  "compared_records": {
+    "candidate_card_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0132.json",
+    "candidate_card_baseline_commit": "bc3b692bb4a1b221a3020962d04e61da2d58e2bc",
+    "primary_audit_path": "candidates/FQ_7501902210347830334/semantic_review/chapter_audits/FQ_7501902210347830334_CH_0132.json",
+    "primary_audit_status": "primary_source_evidence_audit",
+    "primary_audit_semantic_match": "supported_by_source_context"
+  },
+  "field_evidence": {
+    "protagonist_and_action": {
+      "status": "supported",
+      "evidence": "李修远继续解释工业化、城乡二元结构和人地关系，并给出发展非农产业、转移劳动力与城镇化三项办法。"
+    },
+    "obstacle_or_resistance": {
+      "status": "supported",
+      "evidence": "云彦昌追问数据来源，李修远需要在自信表达与上下级礼节之间保持分寸，且还未拿到职位承诺。"
+    },
+    "gain_cost": {
+      "status": "supported",
+      "evidence": "收益：云彦昌拿出笔记本记录并在结尾鼓掌，能力反馈变成可见认可。代价：李修远几乎把面谈变成授课，显露出逾越礼节的风险。"
+    },
+    "relationship_change": {
+      "status": "supported",
+      "evidence": "云彦昌由考察者转为认真学习和欣赏者；李修远获得内容上的优势但仍处在被选择位置。"
+    },
+    "information_change": {
+      "status": "supported",
+      "evidence": "云彦昌掌握了李修远对三农问题的完整框架；李修远意识到自己可能过于张扬，但不知道最终是否被选。"
+    },
+    "ending_change": {
+      "status": "supported",
+      "evidence": "云彦昌明确称赞‘说得太好’，但本章没有写出秘书任命，面谈结果仍需下一步落地。"
+    },
+    "next_pressure": {
+      "status": "supported",
+      "evidence": "完成面谈收束并接受云彦昌的正式用人判断。"
+    },
+    "character_knowledge_scope": {
+      "status": "supported",
+      "evidence": "不能把云彦昌记笔记、鼓掌直接解释为已经决定任用；门外等待者也只知道时间很长。"
+    },
+    "future_information_leakage": {
+      "status": "none_detected",
+      "evidence": "未提前写入下一章的正式任职通知。"
+    }
+  },
+  "candidate_card_gaps": [
+    "首轮chapter_card主要由章名和通用模板占位，未准确记录本章主动选择、具体阻力、收益/代价、关系与信息变化、章末状态、下一压力及角色知情边界。"
+  ],
+  "decision": {
+    "reason": "授权源行范围与首轮primary audit均可支持本章事件，但原结构卡仍是章名驱动的泛化占位，未覆盖本次要求的完整字段；因此标记needs_revision，不修改原卡，不进入训练库。",
+    "source_conflict": false,
+    "failure": false
+  }
+}

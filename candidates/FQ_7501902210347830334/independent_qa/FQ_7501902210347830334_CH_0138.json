@@ -1,0 +1,78 @@
+{
+  "qa_type": "independent_qa",
+  "qa_version": "independent_qa_v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0138",
+  "chapter_no": 138,
+  "chapter_title": "第138章 又开始了",
+  "status": "needs_revision",
+  "training_eligible": false,
+  "original_card_untouched": true,
+  "source": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "line_range": [
+      12262,
+      12344
+    ],
+    "source_refs_boundary": {
+      "status": "verified",
+      "evidence": "章节首行=12262、末行=12344；与授权源blob一致，范围未跨章。"
+    }
+  },
+  "compared_records": {
+    "candidate_card_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0138.json",
+    "candidate_card_baseline_commit": "bc3b692bb4a1b221a3020962d04e61da2d58e2bc",
+    "primary_audit_path": "candidates/FQ_7501902210347830334/semantic_review/chapter_audits/FQ_7501902210347830334_CH_0138.json",
+    "primary_audit_status": "primary_source_evidence_audit",
+    "primary_audit_semantic_match": "supported_by_source_context"
+  },
+  "field_evidence": {
+    "protagonist_and_action": {
+      "status": "supported",
+      "evidence": "李修远把烟灰缸当作曲辉的提醒，盘算如何清除对手；随后开始背通讯录、接待科室来访，并回答云彦昌关于农业税费改革的问题。"
+    },
+    "obstacle_or_resistance": {
+      "status": "supported",
+      "evidence": "升任秘书后要同时处理报到礼数、工作量和旧冲突，任何一次权力使用都可能暴露野心。"
+    },
+    "gain_cost": {
+      "status": "supported",
+      "evidence": "收益：获得新岗位的工作网络，并在三农议题上继续成为云彦昌的咨询对象。代价：对曲辉的报复意图加深，可能把工作关系拖入私人斗争。"
+    },
+    "relationship_change": {
+      "status": "supported",
+      "evidence": "云彦昌把李修远当作农业问题的智囊；曲辉因示好失败而受到庞志峰责骂，双方敌意加剧。"
+    },
+    "information_change": {
+      "status": "supported",
+      "evidence": "李修远掌握农业税费改革的观察和自己的工作安排；云彦昌不知道李修远对曲辉的报复盘算。"
+    },
+    "ending_change": {
+      "status": "supported",
+      "evidence": "李修远和云彦昌关于税费改革的讨论尚未结束，核心解释仍在继续。"
+    },
+    "next_pressure": {
+      "status": "supported",
+      "evidence": "继续说明改革问题并完成县长晚间行程与司机安排。"
+    },
+    "character_knowledge_scope": {
+      "status": "supported",
+      "evidence": "不能把李修远的报复计划当成云彦昌已知，也不能把农业意见直接等同于政策决定。"
+    },
+    "future_information_leakage": {
+      "status": "none_detected",
+      "evidence": "没有提前写入曲辉之后的具体处置。"
+    }
+  },
+  "candidate_card_gaps": [
+    "首轮chapter_card主要由章名和通用模板占位，未准确记录本章主动选择、具体阻力、收益/代价、关系与信息变化、章末状态、下一压力及角色知情边界。"
+  ],
+  "decision": {
+    "reason": "授权源行范围与首轮primary audit均可支持本章事件，但原结构卡仍是章名驱动的泛化占位，未覆盖本次要求的完整字段；因此标记needs_revision，不修改原卡，不进入训练库。",
+    "source_conflict": false,
+    "failure": false
+  }
+}

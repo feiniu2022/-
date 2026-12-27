@@ -1,0 +1,78 @@
+{
+  "qa_type": "independent_qa",
+  "qa_version": "independent_qa_v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0131",
+  "chapter_no": 131,
+  "chapter_title": "第131章 爆发",
+  "status": "needs_revision",
+  "training_eligible": false,
+  "original_card_untouched": true,
+  "source": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "line_range": [
+      11633,
+      11719
+    ],
+    "source_refs_boundary": {
+      "status": "verified",
+      "evidence": "章节首行=11633、末行=11719；与授权源blob一致，范围未跨章。"
+    }
+  },
+  "compared_records": {
+    "candidate_card_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0131.json",
+    "candidate_card_baseline_commit": "bc3b692bb4a1b221a3020962d04e61da2d58e2bc",
+    "primary_audit_path": "candidates/FQ_7501902210347830334/semantic_review/chapter_audits/FQ_7501902210347830334_CH_0131.json",
+    "primary_audit_status": "primary_source_evidence_audit",
+    "primary_audit_semantic_match": "supported_by_source_context"
+  },
+  "field_evidence": {
+    "protagonist_and_action": {
+      "status": "supported",
+      "evidence": "李修远没有退缩，直视云彦昌并把城乡差距、农民收入与三农问题展开为连续论证。"
+    },
+    "obstacle_or_resistance": {
+      "status": "supported",
+      "evidence": "这是对新县长的高压面谈；他既要证明洞察力，又要避免把宏大判断说成空泛口号，门外庞志峰还在等待结果。"
+    },
+    "gain_cost": {
+      "status": "supported",
+      "evidence": "收益：云彦昌由试探转为认真听讲并主动倒茶，李修远获得继续展开的机会。代价：主动使用大量判断和数据，后续论证一旦失稳会反噬可信度。"
+    },
+    "relationship_change": {
+      "status": "supported",
+      "evidence": "云彦昌与李修远从问答关系转为真正的内容交流；庞志峰因谈话持续而确认自己面临秘书竞争威胁。"
+    },
+    "information_change": {
+      "status": "supported",
+      "evidence": "云彦昌知道李修远的三农知识与乡村经验；李修远只知道对方认真倾听，仍不知道是否会录用；庞志峰听不到谈话内容。"
+    },
+    "ending_change": {
+      "status": "supported",
+      "evidence": "章末仍在解释根本原因，面谈尚未结束，没有出现任命结果。"
+    },
+    "next_pressure": {
+      "status": "supported",
+      "evidence": "继续说明三农问题的核心矛盾及可执行的解决方向，并承受领导判断。"
+    },
+    "character_knowledge_scope": {
+      "status": "supported",
+      "evidence": "李修远不能把云彦昌的欣赏等同于录用；庞志峰只能依据等待时长推测，不能得知室内细节。"
+    },
+    "future_information_leakage": {
+      "status": "none_detected",
+      "evidence": "没有提前写入秘书任命或云彦昌最终评价。"
+    }
+  },
+  "candidate_card_gaps": [
+    "首轮chapter_card主要由章名和通用模板占位，未准确记录本章主动选择、具体阻力、收益/代价、关系与信息变化、章末状态、下一压力及角色知情边界。"
+  ],
+  "decision": {
+    "reason": "授权源行范围与首轮primary audit均可支持本章事件，但原结构卡仍是章名驱动的泛化占位，未覆盖本次要求的完整字段；因此标记needs_revision，不修改原卡，不进入训练库。",
+    "source_conflict": false,
+    "failure": false
+  }
+}

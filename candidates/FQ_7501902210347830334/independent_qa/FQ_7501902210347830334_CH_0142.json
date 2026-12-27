@@ -1,0 +1,78 @@
+{
+  "qa_type": "independent_qa",
+  "qa_version": "independent_qa_v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0142",
+  "chapter_no": 142,
+  "chapter_title": "第142章 先下手为强",
+  "status": "needs_revision",
+  "training_eligible": false,
+  "original_card_untouched": true,
+  "source": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "line_range": [
+      12630,
+      12724
+    ],
+    "source_refs_boundary": {
+      "status": "verified",
+      "evidence": "章节首行=12630、末行=12724；与授权源blob一致，范围未跨章。"
+    }
+  },
+  "compared_records": {
+    "candidate_card_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0142.json",
+    "candidate_card_baseline_commit": "bc3b692bb4a1b221a3020962d04e61da2d58e2bc",
+    "primary_audit_path": "candidates/FQ_7501902210347830334/semantic_review/chapter_audits/FQ_7501902210347830334_CH_0142.json",
+    "primary_audit_status": "primary_source_evidence_audit",
+    "primary_audit_semantic_match": "supported_by_source_context"
+  },
+  "field_evidence": {
+    "protagonist_and_action": {
+      "status": "supported",
+      "evidence": "曲辉把与吴依依的接触和传言告诉庞志峰，提出实名向云彦昌汇报；在主任诱导下，他最终决定先下手。"
+    },
+    "obstacle_or_resistance": {
+      "status": "supported",
+      "evidence": "证据只有见面、用车和亲密举止等传闻，曲辉还要承担实名举报失败后被县长记恨的风险。"
+    },
+    "gain_cost": {
+      "status": "supported",
+      "evidence": "收益：曲辉取得向县长直接施压的路径并把私人关系转成政治问题。代价：一旦被识破，自己的名声和晋升机会都会受损。"
+    },
+    "relationship_change": {
+      "status": "supported",
+      "evidence": "庞志峰把风险推回曲辉，二人表面合作、实际责任不对等；李修远仍不知道计划。"
+    },
+    "information_change": {
+      "status": "supported",
+      "evidence": "曲辉、庞志峰知道的是传闻而非恋爱事实；他们不知道李修远和吴依依真实关系，也不知道云彦昌会否相信。"
+    },
+    "ending_change": {
+      "status": "supported",
+      "evidence": "曲辉离开后仍在犹豫，章末才决定行动，举报尚未发生。"
+    },
+    "next_pressure": {
+      "status": "supported",
+      "evidence": "寻找合适时机、借讲话稿等工作入口向云彦昌报告。"
+    },
+    "character_knowledge_scope": {
+      "status": "supported",
+      "evidence": "不能把庞志峰的暗示当作曲辉已经得到明确授权，不能把恋爱传言升级为事实。"
+    },
+    "future_information_leakage": {
+      "status": "none_detected",
+      "evidence": "没有提前写入云彦昌听到举报后的判断。"
+    }
+  },
+  "candidate_card_gaps": [
+    "首轮chapter_card主要由章名和通用模板占位，未准确记录本章主动选择、具体阻力、收益/代价、关系与信息变化、章末状态、下一压力及角色知情边界。"
+  ],
+  "decision": {
+    "reason": "授权源行范围与首轮primary audit均可支持本章事件，但原结构卡仍是章名驱动的泛化占位，未覆盖本次要求的完整字段；因此标记needs_revision，不修改原卡，不进入训练库。",
+    "source_conflict": false,
+    "failure": false
+  }
+}

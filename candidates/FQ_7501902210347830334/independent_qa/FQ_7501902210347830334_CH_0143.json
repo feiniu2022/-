@@ -1,0 +1,78 @@
+{
+  "qa_type": "independent_qa",
+  "qa_version": "independent_qa_v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0143",
+  "chapter_no": 143,
+  "chapter_title": "第143章 补救",
+  "status": "needs_revision",
+  "training_eligible": false,
+  "original_card_untouched": true,
+  "source": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "line_range": [
+      12725,
+      12841
+    ],
+    "source_refs_boundary": {
+      "status": "verified",
+      "evidence": "章节首行=12725、末行=12841；与授权源blob一致，范围未跨章。"
+    }
+  },
+  "compared_records": {
+    "candidate_card_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0143.json",
+    "candidate_card_baseline_commit": "bc3b692bb4a1b221a3020962d04e61da2d58e2bc",
+    "primary_audit_path": "candidates/FQ_7501902210347830334/semantic_review/chapter_audits/FQ_7501902210347830334_CH_0143.json",
+    "primary_audit_status": "primary_source_evidence_audit",
+    "primary_audit_semantic_match": "supported_by_source_context"
+  },
+  "field_evidence": {
+    "protagonist_and_action": {
+      "status": "supported",
+      "evidence": "邵副局长和刘宏认出李修远的新身份，讨论如何弥补旧日晾客；李修远回家后反复编辑吴依依短信，最后只发出简短回应。"
+    },
+    "obstacle_or_resistance": {
+      "status": "supported",
+      "evidence": "旧工作摩擦与秘书新身份产生声誉压力，李修远又面对和吴依依关系停滞的情感阻力。"
+    },
+    "gain_cost": {
+      "status": "supported",
+      "evidence": "收益：财政局方面出现主动示好和未来饭局可能。代价：李修远无法自然回应吴依依，双方关系从暧昧转入停滞。"
+    },
+    "relationship_change": {
+      "status": "supported",
+      "evidence": "财政局的刘宏、邵副局长由轻视转为寻求补救；李修远与吴依依仍有联系但情感距离拉开。"
+    },
+    "information_change": {
+      "status": "supported",
+      "evidence": "李修远知道对方因旧事想补救，也知道吴依依在询问任职；他不知道传言是否已到云彦昌耳中。"
+    },
+    "ending_change": {
+      "status": "supported",
+      "evidence": "李修远最终只发出‘嗯’，在等待吴依依回应的情绪状态中结束。"
+    },
+    "next_pressure": {
+      "status": "supported",
+      "evidence": "面对次日与云彦昌晨练及工作礼仪，同时决定是否回应外部示好。"
+    },
+    "character_knowledge_scope": {
+      "status": "supported",
+      "evidence": "不能把吴依依的情绪直接解释为已经放弃，也不能把财政局的示好写成已达成关系。"
+    },
+    "future_information_leakage": {
+      "status": "none_detected",
+      "evidence": "没有提前写入吴依依家庭或领导对关系的明确态度。"
+    }
+  },
+  "candidate_card_gaps": [
+    "首轮chapter_card主要由章名和通用模板占位，未准确记录本章主动选择、具体阻力、收益/代价、关系与信息变化、章末状态、下一压力及角色知情边界。"
+  ],
+  "decision": {
+    "reason": "授权源行范围与首轮primary audit均可支持本章事件，但原结构卡仍是章名驱动的泛化占位，未覆盖本次要求的完整字段；因此标记needs_revision，不修改原卡，不进入训练库。",
+    "source_conflict": false,
+    "failure": false
+  }
+}

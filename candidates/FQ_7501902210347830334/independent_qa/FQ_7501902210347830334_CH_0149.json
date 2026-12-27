@@ -1,0 +1,78 @@
+{
+  "qa_type": "independent_qa",
+  "qa_version": "independent_qa_v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0149",
+  "chapter_no": 149,
+  "chapter_title": "第149章 先收拾曲辉一定没错",
+  "status": "needs_revision",
+  "training_eligible": false,
+  "original_card_untouched": true,
+  "source": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "line_range": [
+      13331,
+      13433
+    ],
+    "source_refs_boundary": {
+      "status": "verified",
+      "evidence": "章节首行=13331、末行=13433；与授权源blob一致，范围未跨章。"
+    }
+  },
+  "compared_records": {
+    "candidate_card_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0149.json",
+    "candidate_card_baseline_commit": "bc3b692bb4a1b221a3020962d04e61da2d58e2bc",
+    "primary_audit_path": "candidates/FQ_7501902210347830334/semantic_review/chapter_audits/FQ_7501902210347830334_CH_0149.json",
+    "primary_audit_status": "primary_source_evidence_audit",
+    "primary_audit_semantic_match": "supported_by_source_context"
+  },
+  "field_evidence": {
+    "protagonist_and_action": {
+      "status": "supported",
+      "evidence": "李修远送走云彦昌后判断有人故意告状，决定先把曲辉作为优先处理目标；随后在饭局上与罗毅保持称谓和谈判边界。"
+    },
+    "obstacle_or_resistance": {
+      "status": "supported",
+      "evidence": "报告来源不明、可疑对象众多，直接调查成本高，李修远需要以有限信息选择可控的反击对象。"
+    },
+    "gain_cost": {
+      "status": "supported",
+      "evidence": "收益：建立‘先处理曲辉’的行动方向，并获得与罗毅继续谈合作的场合。代价：把模糊怀疑转为报复计划，可能升级办公室斗争。"
+    },
+    "relationship_change": {
+      "status": "supported",
+      "evidence": "云彦昌与李修远的即时信任恢复；李修远与罗毅从旧识寒暄转入权力合作谈判。"
+    },
+    "information_change": {
+      "status": "supported",
+      "evidence": "李修远只知道有人把传言递给云彦昌，不知道究竟是曲辉、庞志峰还是其他竞争者；罗毅知道自己要争取李修远但不知其完整计划。"
+    },
+    "ending_change": {
+      "status": "supported",
+      "evidence": "饭局上罗毅开始提出请李修远帮助接触云彦昌，曲辉的处理仍未落实。"
+    },
+    "next_pressure": {
+      "status": "supported",
+      "evidence": "在饭局中确认罗毅的资源与意图，并寻找能对付曲辉的证据或盟友。"
+    },
+    "character_knowledge_scope": {
+      "status": "supported",
+      "evidence": "不能把‘曲辉一定是举报人’写成已证实事实，也不能把罗毅的示好写成无条件同盟。"
+    },
+    "future_information_leakage": {
+      "status": "none_detected",
+      "evidence": "没有提前写入曲辉遭到处分或罗毅正式站队。"
+    }
+  },
+  "candidate_card_gaps": [
+    "首轮chapter_card主要由章名和通用模板占位，未准确记录本章主动选择、具体阻力、收益/代价、关系与信息变化、章末状态、下一压力及角色知情边界。"
+  ],
+  "decision": {
+    "reason": "授权源行范围与首轮primary audit均可支持本章事件，但原结构卡仍是章名驱动的泛化占位，未覆盖本次要求的完整字段；因此标记needs_revision，不修改原卡，不进入训练库。",
+    "source_conflict": false,
+    "failure": false
+  }
+}

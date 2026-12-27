@@ -1,0 +1,78 @@
+{
+  "qa_type": "independent_qa",
+  "qa_version": "independent_qa_v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0145",
+  "chapter_no": 145,
+  "chapter_title": "第145章 高处不胜寒",
+  "status": "needs_revision",
+  "training_eligible": false,
+  "original_card_untouched": true,
+  "source": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "line_range": [
+      12945,
+      13039
+    ],
+    "source_refs_boundary": {
+      "status": "verified",
+      "evidence": "章节首行=12945、末行=13039；与授权源blob一致，范围未跨章。"
+    }
+  },
+  "compared_records": {
+    "candidate_card_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0145.json",
+    "candidate_card_baseline_commit": "bc3b692bb4a1b221a3020962d04e61da2d58e2bc",
+    "primary_audit_path": "candidates/FQ_7501902210347830334/semantic_review/chapter_audits/FQ_7501902210347830334_CH_0145.json",
+    "primary_audit_status": "primary_source_evidence_audit",
+    "primary_audit_semantic_match": "supported_by_source_context"
+  },
+  "field_evidence": {
+    "protagonist_and_action": {
+      "status": "supported",
+      "evidence": "李修远向父母说明秘书身份和收礼风险，随后提前打扫县长办公室；在云彦昌授权下准备安排乡镇调研并排除庞志峰作为陪同人选。"
+    },
+    "obstacle_or_resistance": {
+      "status": "supported",
+      "evidence": "高位近身工作的风险从办公室延伸到父母和乡镇调研，陪同人选还涉及县政府内部权力。"
+    },
+    "gain_cost": {
+      "status": "supported",
+      "evidence": "收益：家庭建立拒收礼物的防线，李修远获得组织乡镇调研的任务。代价：需要承担接下来调研安排和政治选人的责任，不能再只做辅助者。"
+    },
+    "relationship_change": {
+      "status": "supported",
+      "evidence": "父母由单纯兴奋转为接受纪律提醒；云彦昌把调研执行交给李修远；曲辉仍在等待机会报告。"
+    },
+    "information_change": {
+      "status": "supported",
+      "evidence": "父母知道秘书职位但不知道办公室内部斗争；李修远知道云彦昌要轻车简从，却尚未确定陪同人选；曲辉知道讲话稿入口但未知领导态度。"
+    },
+    "ending_change": {
+      "status": "supported",
+      "evidence": "调研安排尚未落定，曲辉拿着讲话稿准备敲门，报告线与工作线即将交叉。"
+    },
+    "next_pressure": {
+      "status": "supported",
+      "evidence": "选定经验陪同者、落实下乡路线，并承受曲辉可能带来的关系审查。"
+    },
+    "character_knowledge_scope": {
+      "status": "supported",
+      "evidence": "不能把调研陪同人选或云彦昌对传言的态度提前写成定案。"
+    },
+    "future_information_leakage": {
+      "status": "none_detected",
+      "evidence": "没有提前写入曲辉报告已经被听取或云彦昌已决定处理。"
+    }
+  },
+  "candidate_card_gaps": [
+    "首轮chapter_card主要由章名和通用模板占位，未准确记录本章主动选择、具体阻力、收益/代价、关系与信息变化、章末状态、下一压力及角色知情边界。"
+  ],
+  "decision": {
+    "reason": "授权源行范围与首轮primary audit均可支持本章事件，但原结构卡仍是章名驱动的泛化占位，未覆盖本次要求的完整字段；因此标记needs_revision，不修改原卡，不进入训练库。",
+    "source_conflict": false,
+    "failure": false
+  }
+}

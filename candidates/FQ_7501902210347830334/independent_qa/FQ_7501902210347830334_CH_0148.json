@@ -1,0 +1,78 @@
+{
+  "qa_type": "independent_qa",
+  "qa_version": "independent_qa_v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0148",
+  "chapter_no": 148,
+  "chapter_title": "第148章 不想谈感情，只想搞事业",
+  "status": "needs_revision",
+  "training_eligible": false,
+  "original_card_untouched": true,
+  "source": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "line_range": [
+      13238,
+      13330
+    ],
+    "source_refs_boundary": {
+      "status": "verified",
+      "evidence": "章节首行=13238、末行=13330；与授权源blob一致，范围未跨章。"
+    }
+  },
+  "compared_records": {
+    "candidate_card_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0148.json",
+    "candidate_card_baseline_commit": "bc3b692bb4a1b221a3020962d04e61da2d58e2bc",
+    "primary_audit_path": "candidates/FQ_7501902210347830334/semantic_review/chapter_audits/FQ_7501902210347830334_CH_0148.json",
+    "primary_audit_status": "primary_source_evidence_audit",
+    "primary_audit_semantic_match": "supported_by_source_context"
+  },
+  "field_evidence": {
+    "protagonist_and_action": {
+      "status": "supported",
+      "evidence": "面对云彦昌询问，李修远通过大学恋情、分手经历和对前女友家庭的叙述解释自己目前只想搞事业，并明确否认与吴依依恋爱。"
+    },
+    "obstacle_or_resistance": {
+      "status": "supported",
+      "evidence": "他必须在不显得回避的情况下给出可信叙述，同时把私人伤痛转为领导可理解的职业动机。"
+    },
+    "gain_cost": {
+      "status": "supported",
+      "evidence": "收益：云彦昌从怀疑转向同情和信任，并把注意力转向工商局朱副局长。代价：李修远暴露个人软肋并引导领导对前女友及其家人产生负面判断。"
+    },
+    "relationship_change": {
+      "status": "supported",
+      "evidence": "李修远与云彦昌的信任加深；吴依依虽未在场，但其与李修远的关系被正式放入‘同事’框架。"
+    },
+    "information_change": {
+      "status": "supported",
+      "evidence": "云彦昌知道李修远的前任经历与对吴依依的否认；李修远知道领导已接受叙述的大方向，但不知道后续会如何处理朱副局长。"
+    },
+    "ending_change": {
+      "status": "supported",
+      "evidence": "谈话以‘不想谈感情，只想搞事业’收束，领导的即时疑虑被解除，消息来源仍待追查。"
+    },
+    "next_pressure": {
+      "status": "supported",
+      "evidence": "送云彦昌离开后查找传言来源，并决定如何处理内部对手。"
+    },
+    "character_knowledge_scope": {
+      "status": "supported",
+      "evidence": "不能把云彦昌的同情直接等同于对朱副局长的正式处理，也不能把李修远的叙述当作全知事实。"
+    },
+    "future_information_leakage": {
+      "status": "none_detected",
+      "evidence": "未提前写入朱副局长被调查或前女友被处分。"
+    }
+  },
+  "candidate_card_gaps": [
+    "首轮chapter_card主要由章名和通用模板占位，未准确记录本章主动选择、具体阻力、收益/代价、关系与信息变化、章末状态、下一压力及角色知情边界。"
+  ],
+  "decision": {
+    "reason": "授权源行范围与首轮primary audit均可支持本章事件，但原结构卡仍是章名驱动的泛化占位，未覆盖本次要求的完整字段；因此标记needs_revision，不修改原卡，不进入训练库。",
+    "source_conflict": false,
+    "failure": false
+  }
+}
