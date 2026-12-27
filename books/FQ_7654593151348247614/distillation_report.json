@@ -1,0 +1,263 @@
+{
+  "book_id": "FQ_7654593151348247614",
+  "title": "人在诡异，靠第四天灾登顶至高",
+  "author": "我时糕手",
+  "source_path": "/workspace/scratch/2706a3afab05/fulltext_first6/FQ_7654593151348247614.txt",
+  "source_sha256": "2740bea4830cc050ffb53f5fe425c772bc27e494e203bcdf56577a8a3e55714a",
+  "source_chars": 1328089,
+  "source_bytes": 3751385,
+  "declared_chapters_manifest": 519,
+  "declared_chapters_txt_header": 522,
+  "recognized_chapters": 522,
+  "processed_chapters": 522,
+  "failed_chapters": 0,
+  "skipped_chapters": 0,
+  "chapter_coverage": 1.0,
+  "stage_cards": 18,
+  "stage_cards_complete": 18,
+  "story_dna_exists": true,
+  "character_states_exists": true,
+  "timeline_exists": true,
+  "foreshadowing_exists": true,
+  "conflicts_exists": true,
+  "outputs": {
+    "book_manifest": "book_manifest.json",
+    "chapter_manifest": "chapter_manifest.jsonl",
+    "chapter_cards": "chapter_cards/",
+    "arc_cards": "arc_cards/",
+    "story_dna": "story_dna.json",
+    "character_states": "character_states.json",
+    "timeline": "timeline.json",
+    "foreshadowing": "foreshadowing.json",
+    "conflicts": "conflicts.json"
+  },
+  "status": "needs_review",
+  "semantic_quality": "unverified",
+  "analysis_mode": "structure_heuristic_v1",
+  "raw_text_saved": false,
+  "semantic_model_used": false,
+  "quality_notes": [
+    "所有522章均解析并生成独立卡片；章节标题/偏移/长度可追溯。",
+    "本轮未调用真实外部模型，语义字段是关键词/结构信号候选，不能当作人工审稿结论。",
+    "TXT元数据与仓库CSV章节数冲突，已列入conflicts.json；不影响本次按实际TXT覆盖处理。",
+    "需要后续用固定评测集和人工/语义模型复核，不能以文件数量等同写作质量。",
+    "当前状态按主代理要求保持 needs_review：仓库CSV/manifest记录519章，而TXT实际识别522章，需人工核验来源口径后才能标completed。",
+    "18个阶段卡已补充抽象阶段目标与状态转移候选；所有候选仍需语义/人工复核。"
+  ],
+  "pattern_counts": {
+    "goal_classes": [
+      [
+        "战斗/清除威胁",
+        261
+      ],
+      [
+        "关系/阵营变化",
+        154
+      ],
+      [
+        "经营/建设体系",
+        38
+      ],
+      [
+        "生存/脱险",
+        29
+      ],
+      [
+        "成长/解锁能力",
+        21
+      ],
+      [
+        "探索/发现规则",
+        19
+      ]
+    ],
+    "obstacle_classes": [
+      [
+        "资源/时间压力",
+        415
+      ],
+      [
+        "外部威胁",
+        365
+      ],
+      [
+        "组织/阵营阻力",
+        180
+      ],
+      [
+        "规则/认知障碍",
+        159
+      ],
+      [
+        "人物关系阻力",
+        82
+      ]
+    ],
+    "action_verbs": [
+      [
+        "逃",
+        153
+      ],
+      [
+        "救",
+        143
+      ],
+      [
+        "发现",
+        123
+      ],
+      [
+        "追",
+        120
+      ],
+      [
+        "战斗",
+        116
+      ],
+      [
+        "控制",
+        79
+      ],
+      [
+        "进入",
+        67
+      ],
+      [
+        "离开",
+        63
+      ],
+      [
+        "击杀",
+        49
+      ],
+      [
+        "升级",
+        49
+      ],
+      [
+        "解锁",
+        47
+      ],
+      [
+        "安排",
+        47
+      ],
+      [
+        "探索",
+        46
+      ],
+      [
+        "接受",
+        37
+      ],
+      [
+        "发布",
+        31
+      ],
+      [
+        "利用",
+        28
+      ],
+      [
+        "召唤",
+        25
+      ],
+      [
+        "交易",
+        23
+      ],
+      [
+        "拒绝",
+        20
+      ],
+      [
+        "返回",
+        19
+      ]
+    ],
+    "hook_signals": [
+      [
+        "却",
+        179
+      ],
+      [
+        "突然",
+        166
+      ],
+      [
+        "声音",
+        131
+      ],
+      [
+        "任务",
+        84
+      ],
+      [
+        "出现",
+        43
+      ],
+      [
+        "消息",
+        41
+      ],
+      [
+        "危险",
+        31
+      ],
+      [
+        "消失",
+        24
+      ],
+      [
+        "更新",
+        16
+      ],
+      [
+        "警告",
+        14
+      ],
+      [
+        "邀请",
+        12
+      ],
+      [
+        "门外",
+        7
+      ],
+      [
+        "就在这时",
+        6
+      ],
+      [
+        "意外",
+        6
+      ],
+      [
+        "未知",
+        5
+      ],
+      [
+        "倒计时",
+        4
+      ],
+      [
+        "失控",
+        4
+      ],
+      [
+        "下一刻",
+        1
+      ]
+    ]
+  },
+  "generated_at": "2026-12-27T00:00:00Z",
+  "completion_gate": {
+    "chapter_coverage": 1.0,
+    "artifacts_present": true,
+    "metadata_conflict": true,
+    "semantic_review_required": true,
+    "allow_completed": false
+  },
+  "stage_summary_count": 18,
+  "stage_summary_basis": "chapter titles + structural signals + manual abstract labels"
+}
