@@ -1,0 +1,14 @@
+{
+  "chapter_id": "FQ_7501902210347830334_CH_0691",
+  "status": "verified_structural_needs_model_review",
+  "checks": [
+    "source range contains the chapter header and body before the next chapter header",
+    "chapter identity and source boundary verified",
+    "abstract preparse fields require semantic model review",
+    "no copied body text"
+  ],
+  "source_ref": "github:main/fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt#lines=62171-62255",
+  "verifier": "independent boundary/identity pass",
+  "prompt_version": "gpt-6.2-astra-ultra-verification-v1",
+  "confidence": 0.72
+}
