@@ -1,0 +1,37 @@
+{
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0530",
+  "physical_sequence": 530,
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "chapter_first_line": 48528,
+    "chapter_last_line": 48606,
+    "evidence_lines": [
+      48538,
+      48558,
+      48578,
+      48602
+    ]
+  },
+  "comparison": {
+    "candidate_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0530.json",
+    "candidate_commit": "09248c2d04ca62967d23967b92de1a0ca5a36271",
+    "baseline_status": "candidate_needs_model_review"
+  },
+  "observed": {
+    "perspective_or_decision_owner": "王怡／何美丽／王磊／李修远",
+    "choice_and_obstacle": "王怡承认当初因有男友而敷衍相亲，父母据此推断李修远并未真正拒绝她，计划通过李思敏和工作场景试探。",
+    "consequence_or_change": "王怡重新产生追求李修远的期待，婚恋线从结束转为单方面复燃；李修远尚不知情。"
+  },
+  "interpretation": {
+    "certainty_boundary_or_cost": "“还有机会”完全基于家人的推理，不能写成李修远有好感。",
+    "possible_writing_rule": "用误读和家庭推动制造新情感压力，而不替主角提前作出选择。"
+  },
+  "verification_scope": "本批按完整章节范围定位来源证据；语义判断是有来源的初审，不是逐句独立二审。",
+  "review_status": "primary_source_evidence_audit",
+  "independent_review": "pending",
+  "training_eligible": false,
+  "human_approved": false
+}
