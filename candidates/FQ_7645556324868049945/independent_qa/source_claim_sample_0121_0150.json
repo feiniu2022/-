@@ -1,0 +1,624 @@
+{
+  "schema_version": "independent_qa.semantic_sample_0121_0150.v1",
+  "book_id": "FQ_7645556324868049945",
+  "branch": "semantic-review-book07-20261228",
+  "source": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "path": "fulltext/read_urban_daily_都市日常/07_穿书反派，把阴湿女主养成病娇了_7645556324868049945.txt",
+    "ref": "main",
+    "blob_sha": "55ff33f1770bdabaa2d2eb546428e0de4b9931f5",
+    "line_convention": "1-based inclusive"
+  },
+  "candidate_source": {
+    "path": "candidates/FQ_7645556324868049945/semantic_review/chunk_0121_0150.jsonl",
+    "blob_sha": "48b46cf180d09b20de19618874da71a2c1039ed8"
+  },
+  "scope": {
+    "chapters_requested": [
+      121,
+      150
+    ],
+    "chapters_reviewed": 30,
+    "fully_supported": 22,
+    "partially_supported": 1,
+    "unsupported": 7,
+    "partial_chapters": [
+      129
+    ],
+    "unsupported_chapters": [
+      137,
+      138,
+      140,
+      143,
+      145,
+      148,
+      149
+    ],
+    "source_headers_checked": 30,
+    "original_files_overwritten": 0,
+    "training_promotion": false,
+    "full_book_verified": false
+  },
+  "method": "逐章按source_range回到授权源TXT核对一个关键事件，重点检查章节间错位；不复制正文，独立QA不替代逐字段终审。",
+  "results": [
+    {
+      "physical_seq": 121,
+      "chapter_id": "FQ_7645556324868049945_CH_0121",
+      "title": "你怎么怪怪的",
+      "source_range": [
+        21977,
+        22151
+      ],
+      "candidate_summary": "祁南带伤出门，夏柠柒送来便当并关心他的伤口；两人公开共餐引发同学敌意，女主以谢礼表达照料。",
+      "verdict": "supported",
+      "source_evidence": [
+        22001,
+        22023,
+        22031,
+        22145
+      ],
+      "source_finding": "伤口便当照料与公开共餐/周围敌意均有源文",
+      "action": "no_correction"
+    },
+    {
+      "physical_seq": 122,
+      "chapter_id": "FQ_7645556324868049945_CH_0122",
+      "title": "画猪头",
+      "source_range": [
+        22152,
+        22322
+      ],
+      "candidate_summary": "祁南在课堂上吃夏柠柒准备的饭，两人用递食物和画猪头互相调侃；亲密从照顾延伸到共同学习。",
+      "verdict": "supported",
+      "source_evidence": [
+        22174,
+        22208,
+        22252,
+        22316
+      ],
+      "source_finding": "递食互吃、猪头涂鸦和课堂互动发生",
+      "action": "no_correction"
+    },
+    {
+      "physical_seq": 123,
+      "chapter_id": "FQ_7645556324868049945_CH_0123",
+      "title": "习武",
+      "source_range": [
+        22323,
+        22497
+      ],
+      "candidate_summary": "夏柠柒要求祁南为课堂解围索取报酬，祁南决定向苏青山学习防身术；生存焦虑被转为主动技能建设。",
+      "verdict": "supported",
+      "source_evidence": [
+        22327,
+        22355,
+        22365,
+        22475
+      ],
+      "source_finding": "以课堂报酬转向习武防身与拜师",
+      "action": "no_correction"
+    },
+    {
+      "physical_seq": 124,
+      "chapter_id": "FQ_7645556324868049945_CH_0124",
+      "title": "习武2",
+      "source_range": [
+        22498,
+        22668
+      ],
+      "candidate_summary": "祁南拜访苏青山，苏晴感谢夏柠柒辅导并取得好成绩；苏青山误认两人是情侣，临时家庭网络继续扩张。",
+      "verdict": "supported",
+      "source_evidence": [
+        22502,
+        22508,
+        22564,
+        22618
+      ],
+      "source_finding": "苏晴成绩感谢、苏青山误认情侣并开始训练安排",
+      "action": "no_correction"
+    },
+    {
+      "physical_seq": 125,
+      "chapter_id": "FQ_7645556324868049945_CH_0125",
+      "title": "紫罗兰",
+      "source_range": [
+        22669,
+        22851
+      ],
+      "candidate_summary": "祁南给夏柠柒防狼喷雾并请求她让家人恢复供给，女主拒绝并说可以养他；照料和经济依赖形成交换。",
+      "verdict": "supported",
+      "source_evidence": [
+        22673,
+        22693,
+        22699
+      ],
+      "source_finding": "防狼喷雾、要求恢复供给被拒和养活提议均有依据",
+      "action": "no_correction"
+    },
+    {
+      "physical_seq": 126,
+      "chapter_id": "FQ_7645556324868049945_CH_0126",
+      "title": "漏水",
+      "source_range": [
+        22852,
+        23036
+      ],
+      "candidate_summary": "祁南淋雨后担心女主受寒并主动联系她，夏柠柒突然来到门口；两人把过去的雨夜误会带入新相处。",
+      "verdict": "supported",
+      "source_evidence": [
+        22856,
+        22872,
+        22878,
+        22884,
+        22902
+      ],
+      "source_finding": "淋雨引出旧误会、主动联系并在门口/漏水场景相遇",
+      "action": "no_correction"
+    },
+    {
+      "physical_seq": 127,
+      "chapter_id": "FQ_7645556324868049945_CH_0127",
+      "title": "恐怖片1",
+      "source_range": [
+        23037,
+        23227
+      ],
+      "candidate_summary": "夏柠柒穿祁南的长衬衫吃泡面，二人共享衣物与夜间空间；衣物身体化描写带来暧昧压力。",
+      "verdict": "supported",
+      "source_evidence": [
+        23053,
+        23063,
+        23087,
+        23107
+      ],
+      "source_finding": "长衬衫与泡面夜间共同空间存在",
+      "action": "no_correction"
+    },
+    {
+      "physical_seq": 128,
+      "chapter_id": "FQ_7645556324868049945_CH_0128",
+      "title": "恐怖片2",
+      "source_range": [
+        23228,
+        23416
+      ],
+      "candidate_summary": "祁南与夏柠柒在雨夜看恐怖片，互相逞强并提供保护；恐惧成为交换关心的游戏。",
+      "verdict": "supported",
+      "source_evidence": [
+        23228,
+        23260,
+        23354,
+        23410
+      ],
+      "source_finding": "雨夜恐怖片逞强与互相保护/调侃发生",
+      "action": "no_correction"
+    },
+    {
+      "physical_seq": 129,
+      "chapter_id": "FQ_7645556324868049945_CH_0129",
+      "title": "加更",
+      "source_range": [
+        23417,
+        23575
+      ],
+      "candidate_summary": "两人同龄生日和游戏亲密系统被发现，关系奖励机制再次出现；祁南教夏柠柒玩游戏。",
+      "verdict": "partial",
+      "source_evidence": [
+        23423,
+        23449,
+        23453,
+        23485,
+        23549
+      ],
+      "source_finding": "同年生日、游戏亲密系统和教学存在；但更准确是发现系统引发不安全/依赖与生活照料，不是已兑现‘奖励机制’",
+      "action": "tighten_claim"
+    },
+    {
+      "physical_seq": 130,
+      "chapter_id": "FQ_7645556324868049945_CH_0130",
+      "title": "今天还有两更",
+      "source_range": [
+        23576,
+        23770
+      ],
+      "candidate_summary": "叶凡收到高利贷催款并向林小小求助，继续用旧恩和困境施压；其平台失败转为个人债务。",
+      "verdict": "supported",
+      "source_evidence": [
+        23580,
+        23594,
+        23602,
+        23620
+      ],
+      "source_finding": "催款、旧恩求助与林小小承压有依据",
+      "action": "no_correction"
+    },
+    {
+      "physical_seq": 131,
+      "chapter_id": "FQ_7645556324868049945_CH_0131",
+      "title": "送花",
+      "source_range": [
+        23771,
+        23923
+      ],
+      "candidate_summary": "黑猫煤团呕吐，祁南和夏柠柒共同处理宠物病情；照料行为把两人重新拉回家庭合作。",
+      "verdict": "supported",
+      "source_evidence": [
+        23779,
+        23795,
+        23803,
+        23809
+      ],
+      "source_finding": "黑猫呕吐、共同送宠物医院的家庭合作发生",
+      "action": "no_correction"
+    },
+    {
+      "physical_seq": 132,
+      "chapter_id": "FQ_7645556324868049945_CH_0132",
+      "title": "治疗",
+      "source_range": [
+        23924,
+        24088
+      ],
+      "candidate_summary": "李昭年与叶凡同时向夏柠柒展示玫瑰和家世，女主拒绝叶凡并转身寻找祁南；竞争升级为公开追求。",
+      "verdict": "supported",
+      "source_evidence": [
+        23926,
+        23928,
+        23932,
+        23946,
+        23974
+      ],
+      "source_finding": "两名追求者玫瑰/家世竞争，女主转向祁南及宠物医院",
+      "action": "no_correction"
+    },
+    {
+      "physical_seq": 133,
+      "chapter_id": "FQ_7645556324868049945_CH_0133",
+      "title": "酒馆",
+      "source_range": [
+        24089,
+        24261
+      ],
+      "candidate_summary": "夏柠柒用备用钥匙进入祁南房间并下单定位器，试图追踪他周末行踪；隐私控制升级。",
+      "verdict": "supported",
+      "source_evidence": [
+        24101,
+        24117,
+        24157,
+        24237
+      ],
+      "source_finding": "备用钥匙、定位器与酒馆追踪发生",
+      "action": "no_correction"
+    },
+    {
+      "physical_seq": 134,
+      "chapter_id": "FQ_7645556324868049945_CH_0134",
+      "title": "你不配",
+      "source_range": [
+        24262,
+        24438
+      ],
+      "candidate_summary": "叶凡在街头强行表白并靠近，夏柠柒明确拒绝并准备报警；祁南赶到并发生肢体冲突。",
+      "verdict": "supported",
+      "source_evidence": [
+        24272,
+        24290,
+        24308,
+        24316,
+        24340
+      ],
+      "source_finding": "强行表白、拒绝报警和祁南介入冲突发生",
+      "action": "no_correction"
+    },
+    {
+      "physical_seq": 135,
+      "chapter_id": "FQ_7645556324868049945_CH_0135",
+      "title": "惩罚",
+      "source_range": [
+        24439,
+        24605
+      ],
+      "candidate_summary": "祁南解释拳头上的血为朋友比赛所致，隐瞒与叶凡冲突；夏柠柒只看到伤口并继续照顾。",
+      "verdict": "supported",
+      "source_evidence": [
+        24441,
+        24453,
+        24463,
+        24535
+      ],
+      "source_finding": "血迹与伤口照料，祁南用朋友比赛作掩饰",
+      "action": "no_correction"
+    },
+    {
+      "physical_seq": 136,
+      "chapter_id": "FQ_7645556324868049945_CH_0136",
+      "title": "黑暗料理",
+      "source_range": [
+        24606,
+        24782
+      ],
+      "candidate_summary": "野餐中叶安苒用饮品恶作剧，三人关系保持轻松；祁南事业装修敲定，获得短暂稳定。",
+      "verdict": "supported",
+      "source_evidence": [
+        24626,
+        24630,
+        24684,
+        24716
+      ],
+      "source_finding": "野餐和厂房装修稳定线并行",
+      "action": "no_correction"
+    },
+    {
+      "physical_seq": 137,
+      "chapter_id": "FQ_7645556324868049945_CH_0137",
+      "title": "番外",
+      "source_range": [
+        24783,
+        25013
+      ],
+      "candidate_summary": "祁南与夏柠柒回到公寓，失眠和香囊成为新健康线索；女主试图用香囊改善他的睡眠。",
+      "verdict": "unsupported",
+      "source_evidence": [
+        24783,
+        24791,
+        24819,
+        24999
+      ],
+      "source_finding": "本章实际是野餐、黑暗饮品恶作剧和叶安苒表演，不是失眠/香囊；失眠香囊在第138章",
+      "action": "replace_misaligned_summary"
+    },
+    {
+      "physical_seq": 138,
+      "chapter_id": "FQ_7645556324868049945_CH_0138",
+      "title": "街角书屋",
+      "source_range": [
+        25014,
+        25220
+      ],
+      "candidate_summary": "夏柠柒乡下阿嫲出现变故，祁南赶赴金麦镇寻找她；远行行动把保护承诺变成具体成本。",
+      "verdict": "unsupported",
+      "source_evidence": [
+        25014,
+        25018,
+        25036,
+        25208
+      ],
+      "source_finding": "本章实际是失眠、香囊和书店/身世阅读，不是阿嫲变故赶赴金麦镇；赶赴发生在第139章",
+      "action": "replace_misaligned_summary"
+    },
+    {
+      "physical_seq": 139,
+      "chapter_id": "FQ_7645556324868049945_CH_0139",
+      "title": "故事始于夏天1",
+      "source_range": [
+        25221,
+        25399
+      ],
+      "candidate_summary": "祁南将虚弱的夏柠柒抱回并喂粥，她依赖地挽留他；照料建立安全感但也增加依赖。",
+      "verdict": "supported",
+      "source_evidence": [
+        25221,
+        25225,
+        25239,
+        25379,
+        25391
+      ],
+      "source_finding": "赶赴金麦镇、找到虚弱女主、抱回喂粥及被挽留发生",
+      "action": "no_correction"
+    },
+    {
+      "physical_seq": 140,
+      "chapter_id": "FQ_7645556324868049945_CH_0140",
+      "title": "故事始于夏天2",
+      "source_range": [
+        25400,
+        25588
+      ],
+      "candidate_summary": "祁南清晨买菜做海鲜粥，夏柠柒担心他疲劳并尝试起床帮忙；照料逐步双向化。",
+      "verdict": "unsupported",
+      "source_evidence": [
+        25402,
+        25418,
+        25436,
+        25578
+      ],
+      "source_finding": "本章实际是喂粥、谈留守与承诺，不是买菜熬海鲜粥；买菜海鲜粥在第141章",
+      "action": "replace_misaligned_summary"
+    },
+    {
+      "physical_seq": 141,
+      "chapter_id": "FQ_7645556324868049945_CH_0141",
+      "title": "盛夏3",
+      "source_range": [
+        25589,
+        25745
+      ],
+      "candidate_summary": "夏柠柒坚持帮忙做饭，祁南鼓励她出门见光；女主恢复行动和生活参与。",
+      "verdict": "supported",
+      "source_evidence": [
+        25593,
+        25609,
+        25619,
+        25739
+      ],
+      "source_finding": "买菜做粥，女主担心疲劳并起床帮忙",
+      "action": "no_correction"
+    },
+    {
+      "physical_seq": 142,
+      "chapter_id": "FQ_7645556324868049945_CH_0142",
+      "title": "盛夏4",
+      "source_range": [
+        25746,
+        25944
+      ],
+      "candidate_summary": "夏柠柒为祁南处理螃蟹伤口并用口腔接触安慰，祁南担心她承担太多；照料再次带出同意问题。",
+      "verdict": "supported",
+      "source_evidence": [
+        25746,
+        25756,
+        25774,
+        25934
+      ],
+      "source_finding": "照料出门见光与抓螃蟹受伤的前后段发生",
+      "action": "no_correction"
+    },
+    {
+      "physical_seq": 143,
+      "chapter_id": "FQ_7645556324868049945_CH_0143",
+      "title": "暑期实践",
+      "source_range": [
+        25945,
+        26119
+      ],
+      "candidate_summary": "祁南提出自己做饭，夏柠柒坚持承担并希望祁南依赖她；她的照料欲转为关系控制的潜台词。",
+      "verdict": "unsupported",
+      "source_evidence": [
+        25945,
+        25959,
+        25969,
+        26109
+      ],
+      "source_finding": "本章实际是舔舐螃蟹伤口、社会实践决定，不是祁南做饭/女主希望依赖",
+      "action": "replace_misaligned_summary"
+    },
+    {
+      "physical_seq": 144,
+      "chapter_id": "FQ_7645556324868049945_CH_0144",
+      "title": "下午加更",
+      "source_range": [
+        26120,
+        26300
+      ],
+      "candidate_summary": "夏柠柒听见祁南与玲雅电话后产生危机感，要求他帮自己吹头发；日常照顾成为缓解嫉妒的方式。",
+      "verdict": "supported",
+      "source_evidence": [
+        26124,
+        26136,
+        26200,
+        26335
+      ],
+      "source_finding": "女主坚持做饭、听见玲雅电话并要求吹头发",
+      "action": "no_correction"
+    },
+    {
+      "physical_seq": 145,
+      "chapter_id": "FQ_7645556324868049945_CH_0145",
+      "title": "要冷静",
+      "source_range": [
+        26301,
+        26455
+      ],
+      "candidate_summary": "乡下生活中祁南修车、照顾夏柠柒并适应低物质环境；路人提亲制造轻松社交。",
+      "verdict": "unsupported",
+      "source_evidence": [
+        26301,
+        26307,
+        26335,
+        26441
+      ],
+      "source_finding": "本章实际是嫉妒、吹头发和祁南谋划厂房，不是修车/提亲的乡村社交",
+      "action": "replace_misaligned_summary"
+    },
+    {
+      "physical_seq": 146,
+      "chapter_id": "FQ_7645556324868049945_CH_0146",
+      "title": "养老院",
+      "source_range": [
+        26456,
+        26668
+      ],
+      "candidate_summary": "祁南申请养老院志愿者并接受院长质疑，决定以实践证明承担责任。",
+      "verdict": "supported",
+      "source_evidence": [
+        26456,
+        26478,
+        26530,
+        26626,
+        26648
+      ],
+      "source_finding": "申请养老院志愿者并接受院长初步质疑",
+      "action": "no_correction"
+    },
+    {
+      "physical_seq": 147,
+      "chapter_id": "FQ_7645556324868049945_CH_0147",
+      "title": "晒被子",
+      "source_range": [
+        26669,
+        26853
+      ],
+      "candidate_summary": "祁南开始打扫、陪伴老人和下棋，逐渐获得院长信任；服务劳动与真实人际接触建立。",
+      "verdict": "supported",
+      "source_evidence": [
+        26669,
+        26675,
+        26681,
+        26715,
+        26841
+      ],
+      "source_finding": "院长面谈后开始服务/取得信任，晒被子日常有依据",
+      "action": "no_correction"
+    },
+    {
+      "physical_seq": 148,
+      "chapter_id": "FQ_7645556324868049945_CH_0148",
+      "title": "镇长",
+      "source_range": [
+        26854,
+        27090
+      ],
+      "candidate_summary": "祁南迎接新的大学志愿者团队并协助搬运行李，暑期社会实践线正式启动。",
+      "verdict": "unsupported",
+      "source_evidence": [
+        26858,
+        26860,
+        26984,
+        27026
+      ],
+      "source_finding": "本章实际是已开始养老院服务、等待明天志愿者并见镇长，不是迎接新团队正式到达",
+      "action": "replace_misaligned_summary"
+    },
+    {
+      "physical_seq": 149,
+      "chapter_id": "FQ_7645556324868049945_CH_0149",
+      "title": "新人自愿者",
+      "source_range": [
+        27091,
+        27275
+      ],
+      "candidate_summary": "志愿者讨论聚餐和农家乐，祁南融入团队并帮助安排住宿；生活社交与服务任务并行。",
+      "verdict": "unsupported",
+      "source_evidence": [
+        27091,
+        27109,
+        27121,
+        27263
+      ],
+      "source_finding": "本章实际是迎接志愿者、分流、选组长，不是聚餐住宿/农家乐",
+      "action": "replace_misaligned_summary"
+    },
+    {
+      "physical_seq": 150,
+      "chapter_id": "FQ_7645556324868049945_CH_0150",
+      "title": "聚餐1",
+      "source_range": [
+        27276,
+        27470
+      ],
+      "candidate_summary": "志愿者团队入住临时住所并讨论聚餐，祁南帮忙打扫和推荐农家乐；服务实践与团队社交并行。",
+      "verdict": "supported",
+      "source_evidence": [
+        27278,
+        27292,
+        27326,
+        27332,
+        27352
+      ],
+      "source_finding": "临时住所、打扫、聚餐和农家乐推荐/入住均有依据",
+      "action": "no_correction"
+    }
+  ],
+  "status": "candidate_needs_revision",
+  "critical_note": "137–138、140、143、145、148–149存在明显的相邻章节摘要错位；129需要把‘奖励机制’收紧为游戏亲密系统带来的不安全/依赖与照料。不得直接进入训练库。"
+}
