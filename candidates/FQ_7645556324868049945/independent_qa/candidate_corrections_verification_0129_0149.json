@@ -1,0 +1,274 @@
+{
+  "schema_version": "independent_qa.candidate_corrections_verification_0129_0149.v1",
+  "book_id": "FQ_7645556324868049945",
+  "branch": "semantic-review-book07-20261228",
+  "source": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "path": "fulltext/read_urban_daily_都市日常/07_穿书反派，把阴湿女主养成病娇了_7645556324868049945.txt",
+    "ref": "main",
+    "blob_sha": "55ff33f1770bdabaa2d2eb546428e0de4b9931f5",
+    "line_convention": "1-based inclusive"
+  },
+  "candidate_input": {
+    "repository": "feiniu2022/-",
+    "branch": "semantic-review-book07-20261228",
+    "path": "candidates/FQ_7645556324868049945/independent_qa/candidate_corrections_0129_0149.json",
+    "commit": "73ddff078d3287665a71e5a448e313a999d2e5d3",
+    "blob_sha": "e403a4bef4f875cc92414d37dc0bc0abf8a1a227"
+  },
+  "verification_scope": {
+    "candidates_checked": 8,
+    "chapters": [
+      129,
+      137,
+      138,
+      140,
+      143,
+      145,
+      148,
+      149
+    ],
+    "independent_source_pass": true,
+    "original_cards_overwritten": 0,
+    "training_promotion": false,
+    "full_book_verified": false
+  },
+  "method": "逐项回读候选所列源范围，并抽查相邻章节边界；只判断抽象事件与章节归属，不复制正文。",
+  "results": [
+    {
+      "chapter": 129,
+      "status": "fully_supported",
+      "evidence_ranges": [
+        [
+          23423,
+          23453
+        ],
+        [
+          23461,
+          23485
+        ],
+        [
+          23523,
+          23551
+        ]
+      ],
+      "cross_chapter_ranges": [],
+      "checks": [
+        "同年生日与游戏教学均由本章源段支持",
+        "亲密系统检查、无情侣绑定与不安全感均由本章源段支持",
+        "继续陪玩及饮食、房租照料承诺均由本章源段支持",
+        "纠偏收紧了奖励机制表述，未把普通照料误写成系统奖励"
+      ]
+    },
+    {
+      "chapter": 137,
+      "status": "fully_supported",
+      "evidence_ranges": [
+        [
+          24783,
+          24797
+        ],
+        [
+          24807,
+          24819
+        ],
+        [
+          24999,
+          25007
+        ]
+      ],
+      "cross_chapter_ranges": [
+        [
+          25014,
+          25040
+        ]
+      ],
+      "checks": [
+        "野餐、自制饮品和群像互嘲均落在本章源段",
+        "汉堡恶作剧及相亲破坏表演在本章收束",
+        "失眠与助眠香囊从下一章138开始，纠偏未将其前置"
+      ]
+    },
+    {
+      "chapter": 138,
+      "status": "fully_supported",
+      "evidence_ranges": [
+        [
+          25014,
+          25040
+        ],
+        [
+          25186,
+          25208
+        ],
+        [
+          25214,
+          25219
+        ]
+      ],
+      "cross_chapter_ranges": [
+        [
+          25220,
+          25401
+        ]
+      ],
+      "checks": [
+        "失眠、助眠香囊和心理/焦虑线在本章出现",
+        "街角书屋的相似穿越文本与回归询问在本章出现",
+        "回公寓敲门构成本章收束",
+        "金麦镇和阿嫲变故属于下一章139的源段，未混入本章"
+      ]
+    },
+    {
+      "chapter": 140,
+      "status": "fully_supported",
+      "evidence_ranges": [
+        [
+          25402,
+          25418
+        ],
+        [
+          25426,
+          25438
+        ],
+        [
+          25572,
+          25582
+        ]
+      ],
+      "cross_chapter_ranges": [
+        [
+          25589,
+          25625
+        ]
+      ],
+      "checks": [
+        "喂粥、沈婉萍提出付费留人、祁南拒绝并承诺陪伴均有本章证据",
+        "买菜和海鲜粥实际从下一章141开头开始，纠偏正确移出"
+      ]
+    },
+    {
+      "chapter": 143,
+      "status": "fully_supported",
+      "evidence_ranges": [
+        [
+          25945,
+          25959
+        ],
+        [
+          25963,
+          25979
+        ],
+        [
+          26109,
+          26113
+        ]
+      ],
+      "cross_chapter_ranges": [
+        [
+          26114,
+          26180
+        ]
+      ],
+      "checks": [
+        "螃蟹伤口、口腔接触照料与阿嫲照料记忆均在本章",
+        "参加社会实践/支教的选择在本章收束",
+        "做饭、希望对方依赖自己的内容位于下一章144，纠偏未前置"
+      ]
+    },
+    {
+      "chapter": 145,
+      "status": "fully_supported",
+      "evidence_ranges": [
+        [
+          26301,
+          26315
+        ],
+        [
+          26333,
+          26339
+        ],
+        [
+          26435,
+          26441
+        ]
+      ],
+      "cross_chapter_ranges": [
+        [
+          26456,
+          26520
+        ]
+      ],
+      "checks": [
+        "玲雅通话引发的嫉妒、自省与吹头发照料均在本章",
+        "厂房与后续反制规划在本章出现",
+        "修车与农村养老院线从下一章146开始，纠偏未混入"
+      ]
+    },
+    {
+      "chapter": 148,
+      "status": "fully_supported",
+      "evidence_ranges": [
+        [
+          26854,
+          26860
+        ],
+        [
+          26984,
+          27026
+        ],
+        [
+          27054,
+          27080
+        ]
+      ],
+      "cross_chapter_ranges": [
+        [
+          27091,
+          27121
+        ]
+      ],
+      "checks": [
+        "养老院志愿服务已开始、接送安排与镇长到访均在本章",
+        "捐款背景、慰问与联系方式均有本章证据",
+        "新志愿者正式到达属于下一章149，纠偏明确保留为下一步压力"
+      ]
+    },
+    {
+      "chapter": 149,
+      "status": "fully_supported",
+      "evidence_ranges": [
+        [
+          27091,
+          27121
+        ],
+        [
+          27229,
+          27263
+        ],
+        [
+          27269,
+          27274
+        ]
+      ],
+      "cross_chapter_ranges": [
+        [
+          27275,
+          27330
+        ]
+      ],
+      "checks": [
+        "迎接大巴、分流志愿者、登记与路线熟悉均在本章",
+        "组长任命、补贴和实践证书规则均在本章",
+        "聚餐和临时住所场景从下一章150开始，纠偏未前置"
+      ]
+    }
+  ],
+  "summary": {
+    "fully_supported": 8,
+    "partial": 0,
+    "unsupported": 0,
+    "needs_review": 0,
+    "conclusion": "8项候选均与对应源范围及相邻章节边界一致，可作为候选纠偏提交合并验收；不自动覆盖原卡，不进入训练库。"
+  }
+}
