@@ -1,0 +1,37 @@
+{
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0551",
+  "physical_sequence": 551,
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "chapter_first_line": 50175,
+    "chapter_last_line": 50253,
+    "evidence_lines": [
+      50185,
+      50205,
+      50225,
+      50249
+    ]
+  },
+  "comparison": {
+    "candidate_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0551.json",
+    "candidate_commit": "09248c2d04ca62967d23967b92de1a0ca5a36271",
+    "baseline_status": "candidate_needs_model_review"
+  },
+  "observed": {
+    "perspective_or_decision_owner": "李修远／苏启宏／云彦昌",
+    "choice_and_obstacle": "李修远通过市政府熟人拿到调研照片，确认苏子莹父亲是省委组织部常务副部长苏启宏；同时和父母谈王怡的安排，拒绝把婚姻当资源交易。",
+    "consequence_or_change": "苏子莹的高干身份从猜测变成证据，李修远进入机会与风险权衡；家庭线暂时收束。"
+  },
+  "interpretation": {
+    "certainty_boundary_or_cost": "照片提供身份外部证据，但苏启宏对女儿恋情的态度未知；不应推断其会扶持主角。",
+    "possible_writing_rule": "以可回溯证据完成身份揭示，让前几章的车牌和新闻线索闭环。"
+  },
+  "verification_scope": "本批按完整章节范围定位来源证据；语义判断是有来源的初审，不是逐句独立二审。",
+  "review_status": "primary_source_evidence_audit",
+  "independent_review": "pending",
+  "training_eligible": false,
+  "human_approved": false
+}
