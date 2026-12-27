@@ -1,0 +1,78 @@
+{
+  "qa_type": "independent_qa",
+  "qa_version": "independent_qa_v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0181",
+  "chapter_no": 181,
+  "chapter_title": "第181章 慎重考虑",
+  "status": "needs_revision",
+  "training_eligible": false,
+  "original_card_untouched": true,
+  "source": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "line_range": [
+      16379,
+      16461
+    ],
+    "source_refs_boundary": {
+      "status": "verified",
+      "evidence": "章节首行=16379、末行=16461；与授权源blob一致，范围未跨章。"
+    }
+  },
+  "compared_records": {
+    "candidate_card_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0181.json",
+    "candidate_card_baseline_commit": "42b8a76885731f10ad14dc4461bc70c0fc8d5957",
+    "primary_audit_path": "candidates/FQ_7501902210347830334/semantic_review/chapter_audits/FQ_7501902210347830334_CH_0181.json",
+    "primary_audit_status": "primary_source_evidence_audit",
+    "primary_audit_semantic_match": "supported_by_source_context"
+  },
+  "field_evidence": {
+    "protagonist_and_action": {
+      "status": "supported",
+      "evidence": "李修远在庞志峰坚持后同意向云彦昌汇报朱威请求，并先承认私人恩怨再从工商工作重要性说明应按工作判断；云彦昌让朱威先回去。"
+    },
+    "obstacle_or_resistance": {
+      "status": "supported",
+      "evidence": "主任要求兑现朱威的等待，李修远要在个人报复与工作秩序之间划线；朱威无法验证汇报内容。"
+    },
+    "gain_cost": {
+      "status": "supported",
+      "evidence": "云彦昌认可李修远能承认情绪又守工作边界，朱威的请求被转为以后再约。 代价：李修远需要承受朱威和庞志峰的不满，且不能把秘书权力扩张成封锁渠道。"
+    },
+    "relationship_change": {
+      "status": "supported",
+      "evidence": "庞志峰与李修远暂时避免撕破脸；朱威确认两人有旧怨但误判了具体原因；云彦昌与李修远形成边界默契。"
+    },
+    "information_change": {
+      "status": "supported",
+      "evidence": "云彦昌知道父子旧怨和奥迪疑点；朱威只知道今天无法见面；李修远知道煤林村资料风险。"
+    },
+    "ending_change": {
+      "status": "supported",
+      "evidence": "朱威离开后，李修远转回煤林村资料，向云彦昌建议慎重考虑示范村选址。"
+    },
+    "next_pressure": {
+      "status": "supported",
+      "evidence": "领导将决定是否继续高风险煤林村项目，办公室预约竞争仍会持续。"
+    },
+    "character_knowledge_scope": {
+      "status": "supported",
+      "evidence": "明确县长未授权报复；将“慎重考虑”视为风险判断而非未来结果。"
+    },
+    "future_information_leakage": {
+      "status": "none_detected",
+      "evidence": "没有把下一章及更后续任命、调查结论、项目成败或人物最终态度提前写入本章事实。"
+    }
+  },
+  "candidate_card_gaps": [
+    "首轮chapter_card主要由章名和通用模板占位，未准确记录本章主动选择、具体阻力、收益/代价、关系与信息变化、章末状态、下一压力及角色知情边界。"
+  ],
+  "decision": {
+    "reason": "授权源行范围、首轮primary audit与本次独立语义复核一致；但原结构卡仍是章名驱动的泛化占位，未覆盖本次要求的完整字段，因此标记needs_revision，不修改原卡，不进入训练库。",
+    "source_conflict": false,
+    "failure": false
+  }
+}
