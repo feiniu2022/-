@@ -1,0 +1,37 @@
+{
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0588",
+  "physical_sequence": 588,
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "chapter_first_line": 53232,
+    "chapter_last_line": 53322,
+    "evidence_lines": [
+      53242,
+      53262,
+      53282,
+      53318
+    ]
+  },
+  "comparison": {
+    "candidate_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0588.json",
+    "candidate_commit": "09248c2d04ca62967d23967b92de1a0ca5a36271",
+    "baseline_status": "candidate_needs_model_review"
+  },
+  "observed": {
+    "perspective_or_decision_owner": "李修远／周建中／魏可／肖瑞",
+    "choice_and_obstacle": "李修远利用多人签约的势头，宣布早签家庭后续优先用工；魏可收拾行李并联系告别宴，向李修远致谢。",
+    "consequence_or_change": "签约队伍进一步扩张，魏可正式准备离开；支教岗位即将出现缺口。"
+  },
+  "interpretation": {
+    "certainty_boundary_or_cost": "优先用工是承诺，仍需后续实际执行；魏可的告别属于本章动作。",
+    "possible_writing_rule": "用第二层实惠延长胜利势头，并让旁观支线在高潮中启动。"
+  },
+  "verification_scope": "本批按完整章节范围定位来源证据；语义判断是有来源的初审，不是逐句独立二审。",
+  "review_status": "primary_source_evidence_audit",
+  "independent_review": "pending",
+  "training_eligible": false,
+  "human_approved": false
+}
