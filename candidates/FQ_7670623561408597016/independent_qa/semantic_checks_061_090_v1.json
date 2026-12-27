@@ -1,0 +1,566 @@
+{
+  "book_id": "FQ_7670623561408597016",
+  "branch": "semantic-review-book04-20261228",
+  "qa_type": "independent_source_anchored_spot_check",
+  "status": "completed_candidate_level_only",
+  "source": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "path": "fulltext/read_urban_daily_都市日常/04_放弃顶级选调，你说想要去乡镇？_7670623561408597016.txt",
+    "ref": "main",
+    "blob": "16b9dc5f2cf5116606fe3f0d7b15c1815282f27d",
+    "line_convention": "1-based inclusive physical lines; chapter boundaries checked against headings"
+  },
+  "inputs": {
+    "semantic_batch": {
+      "path": "candidates/FQ_7670623561408597016/semantic_review_batch_061_090.json",
+      "blob": "cf152055e3b4d143e57c1062e0725797f9b11d9c"
+    },
+    "chapter_cards": {
+      "path": "candidates/FQ_7670623561408597016/chapter_cards.jsonl",
+      "blob": "c03851b9e2d96328556501629687a7090d8ef9bd"
+    }
+  },
+  "method": [
+    "Checked one key semantic claim for every chapter 61–90 against cited source lines.",
+    "Kept source facts abstract; no original prose or dialogue was copied.",
+    "This is independent claim-level QA, not a full field audit, external-model review, or human-final review.",
+    "No result is promoted to training or applied to formal cards."
+  ],
+  "coverage": {
+    "chapter_start": 61,
+    "chapter_end": 90,
+    "chapter_records_checked": 30,
+    "unique_chapters": 30,
+    "cited_range_count": 53
+  },
+  "counts": {
+    "supported": 25,
+    "revise": 2,
+    "insufficient": 3,
+    "chapter_records_checked": 30,
+    "whole_chapters_accepted": 0,
+    "training_promotions": 0
+  },
+  "findings": [
+    {
+      "chapter": 61,
+      "chapter_key": "ch_0061",
+      "verdict": "insufficient",
+      "claim_checked": "主角用项目数据证明成绩来自基层执行而非个人包装",
+      "evidence_line_ranges": [
+        [
+          11088,
+          11112
+        ],
+        [
+          11138,
+          11148
+        ]
+      ],
+      "evidence_relation": "same_chapter_source_lines",
+      "basis": "本章可见主角邀请省委书记剪彩并把讲解交给石伟茂，且认为该机会对自己无用；没有支持其亲自用数据完成该证明的动作。"
+    },
+    {
+      "chapter": 62,
+      "chapter_key": "ch_0062",
+      "verdict": "supported",
+      "claim_checked": "主角把成绩归于市委、县委支持并回镇召开下一步规划会议",
+      "evidence_line_ranges": [
+        [
+          11245,
+          11257
+        ],
+        [
+          11261,
+          11311
+        ],
+        [
+          11411,
+          11411
+        ]
+      ],
+      "evidence_relation": "same_chapter_source_lines",
+      "basis": "主角明确提到两级书记的支持，说明保健品与科技方向，章末回镇开会讨论下一步。"
+    },
+    {
+      "chapter": 63,
+      "chapter_key": "ch_0063",
+      "verdict": "supported",
+      "claim_checked": "主角在冲突中保护伍思思并报警、按派出所程序处理",
+      "evidence_line_ranges": [
+        [
+          11496,
+          11520
+        ],
+        [
+          11598,
+          11616
+        ]
+      ],
+      "evidence_relation": "same_chapter_source_lines",
+      "basis": "主角介入阻止围堵、报警并在派出所做笔录，后续妇女闯入时维持现场秩序。"
+    },
+    {
+      "chapter": 64,
+      "chapter_key": "ch_0064",
+      "verdict": "supported",
+      "claim_checked": "主角不因对方干部家庭背景退让并通知县级领导介入",
+      "evidence_line_ranges": [
+        [
+          11665,
+          11691
+        ],
+        [
+          11731,
+          11737
+        ]
+      ],
+      "evidence_relation": "same_chapter_source_lines",
+      "basis": "主角拨打万弘图电话说明情况，要求处理闯入和背景施压，县级领导赶到。"
+    },
+    {
+      "chapter": 65,
+      "chapter_key": "ch_0065",
+      "verdict": "supported",
+      "claim_checked": "主角拒绝把涉毒线索当普通犯错，要求走正规调查流程",
+      "evidence_line_ranges": [
+        [
+          11838,
+          11852
+        ],
+        [
+          11888,
+          11906
+        ]
+      ],
+      "evidence_relation": "same_chapter_source_lines",
+      "basis": "主角当场反对网开一面，县委要求公安组织调查并前往娱乐场所核查。"
+    },
+    {
+      "chapter": 66,
+      "chapter_key": "ch_0066",
+      "verdict": "supported",
+      "claim_checked": "主角要求彻查KTV关系并推动干部禁毒红线",
+      "evidence_line_ranges": [
+        [
+          12029,
+          12045
+        ],
+        [
+          12055,
+          12083
+        ],
+        [
+          12207,
+          12209
+        ]
+      ],
+      "evidence_relation": "same_chapter_source_lines",
+      "basis": "主角要求彻查、推动毒检，并明确涉毒干部及经营者的纪律底线。"
+    },
+    {
+      "chapter": 67,
+      "chapter_key": "ch_0067",
+      "verdict": "supported",
+      "claim_checked": "主角把禁毒扩展到财政供养人员和合作资格",
+      "evidence_line_ranges": [
+        [
+          12222,
+          12244
+        ]
+      ],
+      "evidence_relation": "same_chapter_source_lines",
+      "basis": "主角提出对公务员、事业编、教师等财政开支人员统一毒检，并支持解除涉毒工厂合作。"
+    },
+    {
+      "chapter": 68,
+      "chapter_key": "ch_0068",
+      "verdict": "supported",
+      "claim_checked": "主角探索以政府信誉背书的新产业以隔离旧利益风险",
+      "evidence_line_ranges": [
+        [
+          12395,
+          12401
+        ],
+        [
+          12537,
+          12581
+        ]
+      ],
+      "evidence_relation": "same_chapter_source_lines",
+      "basis": "会议确立禁毒与干部红线，后续讨论健康产品和政府/镇政府信誉背书的产业设想。"
+    },
+    {
+      "chapter": 69,
+      "chapter_key": "ch_0069",
+      "verdict": "supported",
+      "claim_checked": "主角指导韩方建立创业路径并形成体制内外协作承诺",
+      "evidence_line_ranges": [
+        [
+          12598,
+          12644
+        ],
+        [
+          12748,
+          12760
+        ]
+      ],
+      "evidence_relation": "same_chapter_source_lines",
+      "basis": "主角拆解保健品利润、要求整理方案并明确愿意培养韩方，韩方家庭有后续承诺。"
+    },
+    {
+      "chapter": 70,
+      "chapter_key": "ch_0070",
+      "verdict": "supported",
+      "claim_checked": "主角提出对全县财政供养人员统一毒检并推进产业计划",
+      "evidence_line_ranges": [
+        [
+          12771,
+          12795
+        ],
+        [
+          12799,
+          12849
+        ]
+      ],
+      "evidence_relation": "same_chapter_source_lines",
+      "basis": "统一毒检被县委接受，主角同时提出保健品计划，县委支持并讨论县长助理安排。"
+    },
+    {
+      "chapter": 71,
+      "chapter_key": "ch_0071",
+      "verdict": "supported",
+      "claim_checked": "主角与县委书记对化工招商污染风险保持谨慎",
+      "evidence_line_ranges": [
+        [
+          12976,
+          13024
+        ],
+        [
+          13120,
+          13124
+        ]
+      ],
+      "evidence_relation": "same_chapter_source_lines",
+      "basis": "两人讨论毒检和发展方向，明确化工污染后果难以挽回，转向寻找其他产业。"
+    },
+    {
+      "chapter": 72,
+      "chapter_key": "ch_0072",
+      "verdict": "supported",
+      "claim_checked": "主角把沿河调研发现转为水资源产业假设",
+      "evidence_line_ranges": [
+        [
+          13131,
+          13267
+        ],
+        [
+          13293,
+          13295
+        ]
+      ],
+      "evidence_relation": "same_chapter_source_lines",
+      "basis": "主角看地图、沿河调研并发现清洁水资源优势，形成新的产业候选。"
+    },
+    {
+      "chapter": 73,
+      "chapter_key": "ch_0073",
+      "verdict": "revise",
+      "claim_checked": "主角保持工作合作且不让私人宴请替代正式论证",
+      "evidence_line_ranges": [
+        [
+          13300,
+          13474
+        ]
+      ],
+      "evidence_relation": "same_chapter_source_lines",
+      "basis": "源文支持调研后领导交流和宴请，但没有支持‘不让私人宴请替代正式论证’这一主动边界判断，需收窄为合作交流。"
+    },
+    {
+      "chapter": 74,
+      "chapter_key": "ch_0074",
+      "verdict": "supported",
+      "claim_checked": "主角区分吗啡阳性与直接吸毒，要求召集人员核查",
+      "evidence_line_ranges": [
+        [
+          13479,
+          13671
+        ],
+        [
+          13689,
+          13691
+        ]
+      ],
+      "evidence_relation": "same_chapter_source_lines",
+      "basis": "看到初筛阳性后，主角怀疑共同暴露并要求把相关人员召集核查，而非直接定罪。"
+    },
+    {
+      "chapter": 75,
+      "chapter_key": "ch_0075",
+      "verdict": "supported",
+      "claim_checked": "主角暂停直接定性，追查麻辣烫等共同暴露因素并安排复检",
+      "evidence_line_ranges": [
+        [
+          13696,
+          13770
+        ],
+        [
+          13818,
+          13876
+        ]
+      ],
+      "evidence_relation": "same_chapter_source_lines",
+      "basis": "主角和县委追问共同食物，要求检测机构复核，并将后续处理交给公安。"
+    },
+    {
+      "chapter": 76,
+      "chapter_key": "ch_0076",
+      "verdict": "supported",
+      "claim_checked": "主角将注意力转向保健品项目和资金合规，指导镇长落实",
+      "evidence_line_ranges": [
+        [
+          13883,
+          13947
+        ],
+        [
+          14021,
+          14055
+        ]
+      ],
+      "evidence_relation": "same_chapter_source_lines",
+      "basis": "他把后续涉毒处理交公安，转而核验项目、资金和手续，并对镇长明确资金、生产、宣传和责任安排。"
+    },
+    {
+      "chapter": 77,
+      "chapter_key": "ch_0077",
+      "verdict": "supported",
+      "claim_checked": "主角从地方晋升节奏反思中央选调与地方路径",
+      "evidence_line_ranges": [
+        [
+          14060,
+          14237
+        ]
+      ],
+      "evidence_relation": "same_chapter_source_lines",
+      "basis": "工作分工后主角讨论地方晋升速度和中央选调的相对快慢，形成职业尺度反思。"
+    },
+    {
+      "chapter": 78,
+      "chapter_key": "ch_0078",
+      "verdict": "supported",
+      "claim_checked": "主角面对导师对内衣产业的责备仍坚持基层工作价值",
+      "evidence_line_ranges": [
+        [
+          14239,
+          14440
+        ]
+      ],
+      "evidence_relation": "same_chapter_source_lines",
+      "basis": "导师以师门声誉批评项目，主角坚持项目和基层成果，不因责备放弃路线。"
+    },
+    {
+      "chapter": 79,
+      "chapter_key": "ch_0079",
+      "verdict": "supported",
+      "claim_checked": "主角以工作无贵贱、收入和基层效果回应导师",
+      "evidence_line_ranges": [
+        [
+          14442,
+          14448
+        ],
+        [
+          14500,
+          14679
+        ]
+      ],
+      "evidence_relation": "same_chapter_source_lines",
+      "basis": "主角明确辩护工作价值，并用收入/就业和地方成果回应质疑。"
+    },
+    {
+      "chapter": 80,
+      "chapter_key": "ch_0080",
+      "verdict": "revise",
+      "claim_checked": "主角接受私人关系与工作压力并行的短暂缓冲",
+      "evidence_line_ranges": [
+        [
+          14681,
+          14892
+        ]
+      ],
+      "evidence_relation": "same_chapter_source_lines",
+      "basis": "源文支持假期出行、门禁玩笑和关系互动，但‘接受工作压力并行的缓冲’是概括性心理判断，需改为具体休假和关系互动。"
+    },
+    {
+      "chapter": 81,
+      "chapter_key": "ch_0081",
+      "verdict": "supported",
+      "claim_checked": "旅行后主角回到项目执行并接受正常手续推进",
+      "evidence_line_ranges": [
+        [
+          14894,
+          15095
+        ]
+      ],
+      "evidence_relation": "same_chapter_source_lines",
+      "basis": "假期结束后，主角继续办理水资源项目并明确让相关手续正常跑。"
+    },
+    {
+      "chapter": 82,
+      "chapter_key": "ch_0082",
+      "verdict": "supported",
+      "claim_checked": "主角要求取水项目按检验、计算、申报和境外认证步骤推进",
+      "evidence_line_ranges": [
+        [
+          15097,
+          15115
+        ],
+        [
+          15297,
+          15301
+        ]
+      ],
+      "evidence_relation": "same_chapter_source_lines",
+      "basis": "主角明确合法合规和材料步骤，相关认证仍待完成。"
+    },
+    {
+      "chapter": 83,
+      "chapter_key": "ch_0083",
+      "verdict": "supported",
+      "claim_checked": "主角接受伍思思辞职并按组织程序送审",
+      "evidence_line_ranges": [
+        [
+          15306,
+          15342
+        ],
+        [
+          15512,
+          15514
+        ]
+      ],
+      "evidence_relation": "same_chapter_source_lines",
+      "basis": "人物辞职选择被接受，辞职表送组织部，没有开后门。"
+    },
+    {
+      "chapter": 84,
+      "chapter_key": "ch_0084",
+      "verdict": "supported",
+      "claim_checked": "主角不把人才当私产，间接接受伍思思的自主选择",
+      "evidence_line_ranges": [
+        [
+          15519,
+          15565
+        ],
+        [
+          15687,
+          15731
+        ]
+      ],
+      "evidence_relation": "same_chapter_source_lines",
+      "basis": "长辈讨论梦想与机会，伍思思离开通过，主角的报告和培养被间接肯定。"
+    },
+    {
+      "chapter": 85,
+      "chapter_key": "ch_0085",
+      "verdict": "supported",
+      "claim_checked": "主角把矿泉水项目纳入县域财政与产业长期支点",
+      "evidence_line_ranges": [
+        [
+          15736,
+          15770
+        ],
+        [
+          15888,
+          15894
+        ]
+      ],
+      "evidence_relation": "same_chapter_source_lines",
+      "basis": "项目检测和自我造血消息传来，主角将其视为财政改善的新支点。"
+    },
+    {
+      "chapter": 86,
+      "chapter_key": "ch_0086",
+      "verdict": "insufficient",
+      "claim_checked": "主角接受县长助理职位并要求新任领导服从县域规则",
+      "evidence_line_ranges": [
+        [
+          15899,
+          15921
+        ],
+        [
+          15989,
+          16089
+        ]
+      ],
+      "evidence_relation": "same_chapter_source_lines",
+      "basis": "职位由宋为民和组织程序推动，主角只是得知并思考；本章没有他提出‘新任领导服从规则’的明确行动。"
+    },
+    {
+      "chapter": 87,
+      "chapter_key": "ch_0087",
+      "verdict": "supported",
+      "claim_checked": "主角在离任前安排制度、干部和项目交接，留下可持续基础",
+      "evidence_line_ranges": [
+        [
+          16094,
+          16116
+        ],
+        [
+          16188,
+          16224
+        ]
+      ],
+      "evidence_relation": "same_chapter_source_lines",
+      "basis": "主角明确想给福乡镇留下礼物，考虑产业迁移、授权和接任班子，交接干部开始到位。"
+    },
+    {
+      "chapter": 88,
+      "chapter_key": "ch_0088",
+      "verdict": "supported",
+      "claim_checked": "主角给出保健品市场与产业前景判断，参与地方政治预期",
+      "evidence_line_ranges": [
+        [
+          16289,
+          16317
+        ]
+      ],
+      "evidence_relation": "same_chapter_source_lines",
+      "basis": "罗星询问市场与投产，主角给出足以推动其晋升的判断。"
+    },
+    {
+      "chapter": 89,
+      "chapter_key": "ch_0089",
+      "verdict": "insufficient",
+      "claim_checked": "主角保持推进同时主动防范组织利益分化",
+      "evidence_line_ranges": [
+        [
+          16322,
+          16430
+        ]
+      ],
+      "evidence_relation": "same_chapter_source_lines",
+      "basis": "本章能证实主角讨论市场和产业归属、各方各有盘算，但没有主角主动防范分化的具体动作。"
+    },
+    {
+      "chapter": 90,
+      "chapter_key": "ch_0090",
+      "verdict": "supported",
+      "claim_checked": "主角决定砸钱宣传并在调查期间暂停工作",
+      "evidence_line_ranges": [
+        [
+          16441,
+          16543
+        ]
+      ],
+      "evidence_relation": "same_chapter_source_lines",
+      "basis": "主角安排生产、将大量资金用于广告，随后因广告利益输送调查暂停工作。"
+    }
+  ],
+  "integrity": {
+    "range_errors": [],
+    "all_chapters_present": true,
+    "chapter_acceptances": 0,
+    "training_promotions": 0,
+    "semantic_model_reviewed": false,
+    "original_cards_modified": false
+  }
+}
