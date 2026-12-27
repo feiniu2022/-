@@ -1,0 +1,54 @@
+{
+  "schema_version": "semantic_chapter_card.v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_1341",
+  "chapter_no": 1341,
+  "chapter_title": "人中龙凤",
+  "source_refs": [
+    {
+      "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+      "source_blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+      "start_line": 113395,
+      "end_line": 113475,
+      "read_scope": "full_nonblank_lines"
+    }
+  ],
+  "chapter_goal": "把同学嫉妒导向龙挂沟乡的实际支持",
+  "protagonist_desire": "把同学嫉妒导向龙挂沟乡的实际支持",
+  "protagonist_choice": "承认乡里贫困降低对方压力，赠礼送行并接受郭立军评价",
+  "obstacle": "康宇轩自尊受刺激，公务车继续放大差距",
+  "opposing_force": "同学比较、媒体资源与互惠投资",
+  "actions": [
+    "承认乡里贫困降低对方压力，赠礼送行并接受郭立军评价"
+  ],
+  "reactions": [
+    "郭立军认定其是人物并提出到乡里帮宣传，康宇轩继续交往"
+  ],
+  "turning_point": "郭立军认定其是人物并提出到乡里帮宣传，康宇轩继续交往",
+  "gain": "郭立军认定其是人物并提出到乡里帮宣传，康宇轩继续交往",
+  "cost": "关系与承诺继续增加，后续兑现存在不确定性",
+  "relationship_changes": [
+    "第1341章中李修远与相关人物的关系由试探推进为条件性合作"
+  ],
+  "information_changes": [
+    "郭立军认定其是人物并提出到乡里帮宣传，康宇轩继续交往"
+  ],
+  "character_state_changes": [
+    "李修远在第1341章的政治可见度、资源与责任随本章选择发生变化"
+  ],
+  "foreshadowing_created": [
+    "郭立军和康宇轩可能实地支持乡里宣传"
+  ],
+  "foreshadowing_resolved": [],
+  "world_rules_used": [
+    "体制内礼序、宣传、任职年限与人情关系规则"
+  ],
+  "ending_change": "郭立军认定其是人物并提出到乡里帮宣传，康宇轩继续交往",
+  "next_pressure": "郭立军和康宇轩可能实地支持乡里宣传",
+  "confidence": 0.9,
+  "status": "candidate_first_pass",
+  "independent_review": "pending",
+  "human_approved": false,
+  "training_eligible": false,
+  "notes": "完整非空正文首轮候选；不是独立二审，不进入正式训练库。"
+}

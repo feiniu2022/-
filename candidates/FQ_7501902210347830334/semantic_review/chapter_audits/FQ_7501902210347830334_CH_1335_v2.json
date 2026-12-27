@@ -1,0 +1,54 @@
+{
+  "schema_version": "semantic_chapter_card.v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_1335",
+  "chapter_no": 1335,
+  "chapter_title": "这是遇到真大哥了？",
+  "source_refs": [
+    {
+      "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+      "source_blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+      "start_line": 112897,
+      "end_line": 112977,
+      "read_scope": "full_nonblank_lines"
+    }
+  ],
+  "chapter_goal": "把邢伟涛变成教育局可安排的盟友",
+  "protagonist_desire": "把邢伟涛变成教育局可安排的盟友",
+  "protagonist_choice": "承诺周玉堂离任前帮其动一动，借劝诫逼出明确表忠心",
+  "obstacle": "邢伟涛低落且岗位安排受调动时间限制",
+  "opposing_force": "教育局岗位竞争与青年干部依附",
+  "actions": [
+    "承诺周玉堂离任前帮其动一动，借劝诫逼出明确表忠心"
+  ],
+  "reactions": [
+    "邢伟涛把李修远视为贵人并承诺竭力效力"
+  ],
+  "turning_point": "邢伟涛把李修远视为贵人并承诺竭力效力",
+  "gain": "邢伟涛把李修远视为贵人并承诺竭力效力",
+  "cost": "关系与承诺继续增加，后续兑现存在不确定性",
+  "relationship_changes": [
+    "第1335章中李修远与相关人物的关系由试探推进为条件性合作"
+  ],
+  "information_changes": [
+    "邢伟涛把李修远视为贵人并承诺竭力效力"
+  ],
+  "character_state_changes": [
+    "李修远在第1335章的政治可见度、资源与责任随本章选择发生变化"
+  ],
+  "foreshadowing_created": [
+    "岗位兑现和邢伟涛的后续成绩将检验承诺"
+  ],
+  "foreshadowing_resolved": [],
+  "world_rules_used": [
+    "体制内礼序、宣传、任职年限与人情关系规则"
+  ],
+  "ending_change": "邢伟涛把李修远视为贵人并承诺竭力效力",
+  "next_pressure": "岗位兑现和邢伟涛的后续成绩将检验承诺",
+  "confidence": 0.9,
+  "status": "candidate_first_pass",
+  "independent_review": "pending",
+  "human_approved": false,
+  "training_eligible": false,
+  "notes": "完整非空正文首轮候选；不是独立二审，不进入正式训练库。"
+}

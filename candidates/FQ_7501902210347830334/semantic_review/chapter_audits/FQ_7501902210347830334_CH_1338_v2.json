@@ -1,0 +1,54 @@
+{
+  "schema_version": "semantic_chapter_card.v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_1338",
+  "chapter_no": 1338,
+  "chapter_title": "防备",
+  "source_refs": [
+    {
+      "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+      "source_blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+      "start_line": 113140,
+      "end_line": 113224,
+      "read_scope": "full_nonblank_lines"
+    }
+  ],
+  "chapter_goal": "消除黄天阔把来客当作托关系者的警惕",
+  "protagonist_desire": "消除黄天阔把来客当作托关系者的警惕",
+  "protagonist_choice": "如实说明顺路来访，讲黄土沟遗址和老人姓名，耐心等其回忆",
+  "obstacle": "门卫和保姆拦截，老人因副市长儿子形成反送礼防线",
+  "opposing_force": "老干部家庭对跑关系和送礼的防备",
+  "actions": [
+    "如实说明顺路来访，讲黄土沟遗址和老人姓名，耐心等其回忆"
+  ],
+  "reactions": [
+    "黄天阔确认他不是为副市长而来，主动让进门并提出可帮忙"
+  ],
+  "turning_point": "黄天阔确认他不是为副市长而来，主动让进门并提出可帮忙",
+  "gain": "黄天阔确认他不是为副市长而来，主动让进门并提出可帮忙",
+  "cost": "关系与承诺继续增加，后续兑现存在不确定性",
+  "relationship_changes": [
+    "第1338章中李修远与相关人物的关系由试探推进为条件性合作"
+  ],
+  "information_changes": [
+    "黄天阔确认他不是为副市长而来，主动让进门并提出可帮忙"
+  ],
+  "character_state_changes": [
+    "李修远在第1338章的政治可见度、资源与责任随本章选择发生变化"
+  ],
+  "foreshadowing_created": [
+    "红色教育资料和老人的帮助渠道已打开"
+  ],
+  "foreshadowing_resolved": [],
+  "world_rules_used": [
+    "体制内礼序、宣传、任职年限与人情关系规则"
+  ],
+  "ending_change": "黄天阔确认他不是为副市长而来，主动让进门并提出可帮忙",
+  "next_pressure": "红色教育资料和老人的帮助渠道已打开",
+  "confidence": 0.9,
+  "status": "candidate_first_pass",
+  "independent_review": "pending",
+  "human_approved": false,
+  "training_eligible": false,
+  "notes": "完整非空正文首轮候选；不是独立二审，不进入正式训练库。"
+}

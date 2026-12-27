@@ -1,0 +1,54 @@
+{
+  "schema_version": "semantic_chapter_card.v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_1343",
+  "chapter_no": 1343,
+  "chapter_title": "恨不起来",
+  "source_refs": [
+    {
+      "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+      "source_blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+      "start_line": 113549,
+      "end_line": 113617,
+      "read_scope": "full_nonblank_lines"
+    }
+  ],
+  "chapter_goal": "把投资收益转成家庭计划并恢复乡内项目推进",
+  "protagonist_desire": "把投资收益转成家庭计划并恢复乡内项目推进",
+  "protagonist_choice": "提出买房，返乡召开例会并让赵慧兰以借款为首要任务",
+  "obstacle": "门不当户不对、交通事故和项目竣工同时施压",
+  "opposing_force": "市场财富、基层工程与挂职人事并行",
+  "actions": [
+    "提出买房，返乡召开例会并让赵慧兰以借款为首要任务"
+  ],
+  "reactions": [
+    "赵慧兰因能参加竣工和获县长汇报而由怨转感激，道路必要性被事故验证"
+  ],
+  "turning_point": "赵慧兰因能参加竣工和获县长汇报而由怨转感激，道路必要性被事故验证",
+  "gain": "赵慧兰因能参加竣工和获县长汇报而由怨转感激，道路必要性被事故验证",
+  "cost": "关系与承诺继续增加，后续兑现存在不确定性",
+  "relationship_changes": [
+    "第1343章中李修远与相关人物的关系由试探推进为条件性合作"
+  ],
+  "information_changes": [
+    "赵慧兰因能参加竣工和获县长汇报而由怨转感激，道路必要性被事故验证"
+  ],
+  "character_state_changes": [
+    "李修远在第1343章的政治可见度、资源与责任随本章选择发生变化"
+  ],
+  "foreshadowing_created": [
+    "竣工仪式和融资到账必须兑现"
+  ],
+  "foreshadowing_resolved": [],
+  "world_rules_used": [
+    "体制内礼序、宣传、任职年限与人情关系规则"
+  ],
+  "ending_change": "赵慧兰因能参加竣工和获县长汇报而由怨转感激，道路必要性被事故验证",
+  "next_pressure": "竣工仪式和融资到账必须兑现",
+  "confidence": 0.9,
+  "status": "candidate_first_pass",
+  "independent_review": "pending",
+  "human_approved": false,
+  "training_eligible": false,
+  "notes": "完整非空正文首轮候选；不是独立二审，不进入正式训练库。"
+}

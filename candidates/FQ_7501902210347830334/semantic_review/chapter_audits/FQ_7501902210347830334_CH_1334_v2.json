@@ -1,0 +1,54 @@
+{
+  "schema_version": "semantic_chapter_card.v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_1334",
+  "chapter_no": 1334,
+  "chapter_title": "分寸感",
+  "source_refs": [
+    {
+      "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+      "source_blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+      "start_line": 112804,
+      "end_line": 112896,
+      "read_scope": "full_nonblank_lines"
+    }
+  ],
+  "chapter_goal": "在同学聚会保持领导距离并筛选盟友",
+  "protagonist_desire": "在同学聚会保持领导距离并筛选盟友",
+  "protagonist_choice": "让邻居先表达敬畏再替她改口，饭局展示关系并单独试探邢伟涛",
+  "obstacle": "过度亲近会被借名，过度疏远又显得忘本",
+  "opposing_force": "体制礼序、同学圈层和人事传闻",
+  "actions": [
+    "让邻居先表达敬畏再替她改口，饭局展示关系并单独试探邢伟涛"
+  ],
+  "reactions": [
+    "邢伟涛透露周玉堂可能调动，人事窗口被识别"
+  ],
+  "turning_point": "邢伟涛透露周玉堂可能调动，人事窗口被识别",
+  "gain": "邢伟涛透露周玉堂可能调动，人事窗口被识别",
+  "cost": "关系与承诺继续增加，后续兑现存在不确定性",
+  "relationship_changes": [
+    "第1334章中李修远与相关人物的关系由试探推进为条件性合作"
+  ],
+  "information_changes": [
+    "邢伟涛透露周玉堂可能调动，人事窗口被识别"
+  ],
+  "character_state_changes": [
+    "李修远在第1334章的政治可见度、资源与责任随本章选择发生变化"
+  ],
+  "foreshadowing_created": [
+    "周玉堂调动将成为邢伟涛安排的窗口"
+  ],
+  "foreshadowing_resolved": [],
+  "world_rules_used": [
+    "体制内礼序、宣传、任职年限与人情关系规则"
+  ],
+  "ending_change": "邢伟涛透露周玉堂可能调动，人事窗口被识别",
+  "next_pressure": "周玉堂调动将成为邢伟涛安排的窗口",
+  "confidence": 0.9,
+  "status": "candidate_first_pass",
+  "independent_review": "pending",
+  "human_approved": false,
+  "training_eligible": false,
+  "notes": "完整非空正文首轮候选；不是独立二审，不进入正式训练库。"
+}
