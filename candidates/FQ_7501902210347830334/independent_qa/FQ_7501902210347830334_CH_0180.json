@@ -1,0 +1,78 @@
+{
+  "qa_type": "independent_qa",
+  "qa_version": "independent_qa_v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0180",
+  "chapter_no": 180,
+  "chapter_title": "第180章 我也行",
+  "status": "source_conflict",
+  "training_eligible": false,
+  "original_card_untouched": true,
+  "source": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "line_range": [
+      16278,
+      16378
+    ],
+    "source_refs_boundary": {
+      "status": "conflict",
+      "evidence": "原chapter_card的source_refs为16278–16277，行范围倒置且无法表示本章；授权源正文和primary audit定位本章实际范围为16278–16378，保留冲突记录，不修改原卡。"
+    }
+  },
+  "compared_records": {
+    "candidate_card_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0180.json",
+    "candidate_card_baseline_commit": "42b8a76885731f10ad14dc4461bc70c0fc8d5957",
+    "primary_audit_path": "candidates/FQ_7501902210347830334/semantic_review/chapter_audits/FQ_7501902210347830334_CH_0180.json",
+    "primary_audit_status": "primary_source_evidence_audit",
+    "primary_audit_semantic_match": "supported_after_source_range_correction"
+  },
+  "field_evidence": {
+    "protagonist_and_action": {
+      "status": "supported",
+      "evidence": "李修远整理煤林村资料并继续掌握县长接待入口，庞志峰借朱威等候要求安排，李修远以县长行程和预约顺序暂缓。"
+    },
+    "obstacle_or_resistance": {
+      "status": "supported",
+      "evidence": "原卡source_refs写成16278–16277的倒置范围；实际本章为16278–16378。语义上还存在朱威等待、主任施压与县长不在办公室的调度冲突。"
+    },
+    "gain_cost": {
+      "status": "supported",
+      "evidence": "调研资料被转为人口、地理、沉陷和污染数据，李修远保住安排权并观察朱威/庞志峰关系。 代价：入口控制加深与庞志峰和朱威的公开摩擦，且依赖秘书对领导工作的持续信任。"
+    },
+    "relationship_change": {
+      "status": "supported",
+      "evidence": "庞志峰进一步把李修远视为阻力；朱威意识到自己可能拜错门，李修远与云彦昌开始共同评估示范村。"
+    },
+    "information_change": {
+      "status": "supported",
+      "evidence": "李修远知道朱威父子旧怨和资料细节；朱威只知道被拖延，不知真正原因；云彦昌稍后才看到资料。"
+    },
+    "ending_change": {
+      "status": "supported",
+      "evidence": "县长暂未见朱威，李修远继续整理并在章末面对煤林村方案难度。"
+    },
+    "next_pressure": {
+      "status": "supported",
+      "evidence": "需要决定是否安排朱威并向云彦昌汇报，同时评估示范村风险。"
+    },
+    "character_knowledge_scope": {
+      "status": "supported",
+      "evidence": "source_ref边界冲突已显式记录；不把“我也行”解释为未来职位或把预约控制写成无限权力。"
+    },
+    "future_information_leakage": {
+      "status": "none_detected",
+      "evidence": "没有把下一章及更后续任命、调查结论、项目成败或人物最终态度提前写入本章事实。"
+    }
+  },
+  "candidate_card_gaps": [
+    "首轮chapter_card主要由章名和通用模板占位，未准确记录本章主动选择、具体阻力、收益/代价、关系与信息变化、章末状态、下一压力及角色知情边界。"
+  ],
+  "decision": {
+    "reason": "授权源正文和primary audit能支持本章语义，但原chapter_card的source_refs行范围倒置，属于source_conflict；同时原卡仍是泛化占位，不修改原卡，不进入训练库。",
+    "source_conflict": true,
+    "failure": false
+  }
+}
