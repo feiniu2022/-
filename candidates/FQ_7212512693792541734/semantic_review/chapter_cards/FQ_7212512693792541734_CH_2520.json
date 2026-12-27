@@ -1,0 +1,55 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_2520",
+  "chapter_no": 2520,
+  "title": "孙元伟被袭击",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 200702,
+    "end_line": 200802
+  },
+  "version": "book06.semantic.v2.full_coverage",
+  "visibility": "author_visible",
+  "confidence": "pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "完整读取后的结构候选，抽象本章行动、阻力和后果。",
+  "protagonist_goal": "控制孙元伟受袭后的现场并避免刘家村事件全面失控",
+  "protagonist_choice": "立即赶往富昌区，命令救治孙元伟、控制冲突，同时要求公安处理同步爆发的网络舆情",
+  "obstacle": "袭击引发警民冲突，村民情绪失控，网络账号同时发布模板化指责，真假信息混杂",
+  "opposing_force": "现场暴力、公安处置失序与有组织舆论攻击",
+  "causal_chain": [
+    "秦峰决定亲自面对村民而不是继续躲避",
+    "孙元伟被袭后现场警民冲突升级",
+    "秦峰命令优先救治和控制局面",
+    "发现大量同模板网络内容指向政府，要求追查并控制影响"
+  ],
+  "ending_change": "危机从线下围堵扩展为人身安全与网络舆论双线爆发",
+  "cost_or_constraint": "秦峰必须在救人、维稳、舆情和政治责任之间同时应对",
+  "next_pressure": "富昌区现场和网络攻击需要并行处置，纪委与公安整顿的压力不减",
+  "generalizable_rule_candidate": "多线危机中先处理生命安全，再区分现场事实和同步舆论操纵",
+  "coverage_method": "full_source_chapter_read_first_pass",
+  "source_read_coverage": 1,
+  "source_lines_read": 101,
+  "source_chars_read": 2318,
+  "source_blocks": [
+    {
+      "start_line": 200702,
+      "end_line": 200802,
+      "status": "read_and_analyzed_first_pass"
+    }
+  ],
+  "evidence_refs": [
+    {
+      "start_line": 200702,
+      "end_line": 200802,
+      "abstract_evidence": "完整正文已读取并抽象。"
+    }
+  ],
+  "not_for_training": true
+}

@@ -1,0 +1,55 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_2514",
+  "chapter_no": 2514,
+  "title": "狭路相逢",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 200202,
+    "end_line": 200284
+  },
+  "version": "book06.semantic.v2.full_coverage",
+  "visibility": "author_visible",
+  "confidence": "pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "完整读取后的结构候选，抽象本章行动、阻力和后果。",
+  "protagonist_goal": "取得纪委支持并把与立新集团的对抗转成制度行动",
+  "protagonist_choice": "亲自约见纪委书记，公开计划清查公安局和追查立新集团，同时坚持把学校搬迁作为反制筹码",
+  "obstacle": "缺少稳定背景、事件处理窗口短，任何调查都可能造成系统震荡",
+  "opposing_force": "立新集团的公安关系网与秦峰的孤立处境",
+  "causal_chain": [
+    "秦峰把市委授权转化为要求纪委介入的依据",
+    "向陈国华说明已无退路并准备硬碰硬",
+    "常云兵随后去试探冯长俊是否仍会保护他",
+    "公安局内部开始围绕站队重新计算"
+  ],
+  "ending_change": "纪委介入和公安整顿成为现实选项，常云兵的求生试探启动",
+  "cost_or_constraint": "制度清查会把秦峰与立新集团的冲突公开化",
+  "next_pressure": "冯长俊需要明确是否彻底切断对常云兵的保护",
+  "generalizable_rule_candidate": "当谈判退路消失时，把个人对抗转成可审计的制度程序",
+  "coverage_method": "full_source_chapter_read_first_pass",
+  "source_read_coverage": 1,
+  "source_lines_read": 83,
+  "source_chars_read": 2256,
+  "source_blocks": [
+    {
+      "start_line": 200202,
+      "end_line": 200284,
+      "status": "read_and_analyzed_first_pass"
+    }
+  ],
+  "evidence_refs": [
+    {
+      "start_line": 200202,
+      "end_line": 200284,
+      "abstract_evidence": "完整正文已读取并抽象。"
+    }
+  ],
+  "not_for_training": true
+}

@@ -1,0 +1,55 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_2511",
+  "chapter_no": 2511,
+  "title": "要的就是你这句话",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 199947,
+    "end_line": 200025
+  },
+  "version": "book06.semantic.v2.full_coverage",
+  "visibility": "author_visible",
+  "confidence": "pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "完整读取后的结构候选，抽象本章行动、阻力和后果。",
+  "protagonist_goal": "取得公安局长对抓捕行动的真实承诺并建立共同承担关系",
+  "protagonist_choice": "向冯长俊坦白市委交易和案件底线，要求他给出抓人的明确方案",
+  "obstacle": "立新集团拒绝交人，公安局业务被常云兵控制，时间和政治风险都在压缩",
+  "opposing_force": "公安系统的内部控制链与市委的责任转移",
+  "causal_chain": [
+    "秦峰解释自己被召回及背锅条件",
+    "把秦峰、冯长俊、孙元伟置于同一责任船",
+    "要求抓人作为平息事件和谈判的唯一筹码",
+    "冯长俊承认自己不怕但缺乏业务指挥力"
+  ],
+  "ending_change": "冯长俊被迫明确立场，秦峰获得推进会议和施压常云兵的基础",
+  "cost_or_constraint": "秦峰将责任和风险进一步绑定在自己身上",
+  "next_pressure": "秦峰必须在公开会议上逼出公安系统的责任人和时间表",
+  "generalizable_rule_candidate": "先让关键盟友表态承担，再把隐性冲突转为可执行任务",
+  "coverage_method": "full_source_chapter_read_first_pass",
+  "source_read_coverage": 1,
+  "source_lines_read": 79,
+  "source_chars_read": 2246,
+  "source_blocks": [
+    {
+      "start_line": 199947,
+      "end_line": 200025,
+      "status": "read_and_analyzed_first_pass"
+    }
+  ],
+  "evidence_refs": [
+    {
+      "start_line": 199947,
+      "end_line": 200025,
+      "abstract_evidence": "完整正文已读取并抽象。"
+    }
+  ],
+  "not_for_training": true
+}

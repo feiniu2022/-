@@ -1,0 +1,55 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_2517",
+  "chapter_no": 2517,
+  "title": "我不会投降",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 200441,
+    "end_line": 200513
+  },
+  "version": "book06.semantic.v2.full_coverage",
+  "visibility": "author_visible",
+  "confidence": "pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "完整读取后的结构候选，抽象本章行动、阻力和后果。",
+  "protagonist_goal": "决定立新集团是否在抓人和学校搬迁条件上让步",
+  "protagonist_choice": "拒绝交人和认输，继续把市一中迁移作为核心筹码并准备逼秦峰退让",
+  "obstacle": "秦峰获得公安、纪委和市委支持，继续对抗可能暴露集团历史案件；集团自身资金和家族关系承压",
+  "opposing_force": "杨志杰的自负、立新集团的投资危机与杨家政治网络",
+  "causal_chain": [
+    "丁海洋说明公安清洗会牵出集团旧事",
+    "杨志杰把交人视为投降并拒绝",
+    "他解释以学校搬迁盘活新阳城投资的动机",
+    "把是否出手的选择推给父亲和姐姐的关系网"
+  ],
+  "ending_change": "杨志杰选择继续对抗，丁海洋随后告知秦峰将召开学校搬迁会议",
+  "cost_or_constraint": "集团继续保住面子，却把公安清查和投资风险同时推高",
+  "next_pressure": "杨志杰将决定网络舆论和刘家村下一步动作",
+  "generalizable_rule_candidate": "反派拒绝退让要有具体利益约束，否则冲突升级缺乏可信代价",
+  "coverage_method": "full_source_chapter_read_first_pass",
+  "source_read_coverage": 1,
+  "source_lines_read": 73,
+  "source_chars_read": 2266,
+  "source_blocks": [
+    {
+      "start_line": 200441,
+      "end_line": 200513,
+      "status": "read_and_analyzed_first_pass"
+    }
+  ],
+  "evidence_refs": [
+    {
+      "start_line": 200441,
+      "end_line": 200513,
+      "abstract_evidence": "完整正文已读取并抽象。"
+    }
+  ],
+  "not_for_training": true
+}

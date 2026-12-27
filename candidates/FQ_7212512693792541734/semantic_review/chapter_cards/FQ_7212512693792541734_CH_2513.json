@@ -1,0 +1,55 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_2513",
+  "chapter_no": 2513,
+  "title": "谁也别想好",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 200117,
+    "end_line": 200201
+  },
+  "version": "book06.semantic.v2.full_coverage",
+  "visibility": "author_visible",
+  "confidence": "pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "完整读取后的结构候选，抽象本章行动、阻力和后果。",
+  "protagonist_goal": "用明确期限迫使常云兵承担抓捕责任，同时保住现场安全",
+  "protagonist_choice": "给常云兵最后一夜至次日八点的期限，并把失职后果与纪委调查绑定",
+  "obstacle": "常云兵以客观困难推诿，公安局内部可能不执行，村民和副市长仍在高危现场",
+  "opposing_force": "常云兵背后的立新集团及其保护网络",
+  "causal_chain": [
+    "秦峰否定泛泛困难说明",
+    "指出撤回巡逻与案发的直接关联",
+    "宣布抓不到人将追责常云兵及专案组",
+    "要求保护并救助被围困的孙元伟"
+  ],
+  "ending_change": "秦峰把公安系统的选择压缩成抓人或被全面清查，并决定转向纪委",
+  "cost_or_constraint": "他不得不把治理权威押在一夜之内的行动结果上",
+  "next_pressure": "秦峰将请纪委书记介入并准备整顿公安系统",
+  "generalizable_rule_candidate": "用可核验的截止时间和责任后果替代空泛命令",
+  "coverage_method": "full_source_chapter_read_first_pass",
+  "source_read_coverage": 1,
+  "source_lines_read": 85,
+  "source_chars_read": 2417,
+  "source_blocks": [
+    {
+      "start_line": 200117,
+      "end_line": 200201,
+      "status": "read_and_analyzed_first_pass"
+    }
+  ],
+  "evidence_refs": [
+    {
+      "start_line": 200117,
+      "end_line": 200201,
+      "abstract_evidence": "完整正文已读取并抽象。"
+    }
+  ],
+  "not_for_training": true
+}

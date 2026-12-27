@@ -1,0 +1,55 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_2516",
+  "chapter_no": 2516,
+  "title": "他要对公安局下手",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 200360,
+    "end_line": 200440
+  },
+  "version": "book06.semantic.v2.full_coverage",
+  "visibility": "author_visible",
+  "confidence": "pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "完整读取后的结构候选，抽象本章行动、阻力和后果。",
+  "protagonist_goal": "让立新集团意识到秦峰已能推动公安清查并迫使其回应",
+  "protagonist_choice": "常云兵向丁海洋报告，丁海洋向杨志杰解释撤职和纪委介入的现实风险",
+  "obstacle": "立新集团长期控制公安局，杨志杰起初认为秦峰无权撼动其地盘",
+  "opposing_force": "立新集团对公安系统的既有控制与错误安全感",
+  "causal_chain": [
+    "常云兵将期限和撤职风险传出",
+    "丁海洋指出刘家村责任给秦峰提供了合法抓手",
+    "杨志杰从轻蔑转为认真评估",
+    "双方开始讨论是否交出涉案人员"
+  ],
+  "ending_change": "杨志杰确认秦峰可能借公安整顿追查集团旧案，危机从事件处置扩大为组织存亡",
+  "cost_or_constraint": "立新集团必须在交人、暴露旧案和继续对抗之间取舍",
+  "next_pressure": "丁海洋将继续劝杨志杰保集团而非争面子",
+  "generalizable_rule_candidate": "强势组织的弱点不是单点命令，而是其历史责任链可被重新串联",
+  "coverage_method": "full_source_chapter_read_first_pass",
+  "source_read_coverage": 1,
+  "source_lines_read": 81,
+  "source_chars_read": 2297,
+  "source_blocks": [
+    {
+      "start_line": 200360,
+      "end_line": 200440,
+      "status": "read_and_analyzed_first_pass"
+    }
+  ],
+  "evidence_refs": [
+    {
+      "start_line": 200360,
+      "end_line": 200440,
+      "abstract_evidence": "完整正文已读取并抽象。"
+    }
+  ],
+  "not_for_training": true
+}

@@ -1,0 +1,55 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_2518",
+  "chapter_no": 2518,
+  "title": "看谁先认输",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 200514,
+    "end_line": 200596
+  },
+  "version": "book06.semantic.v2.full_coverage",
+  "visibility": "author_visible",
+  "confidence": "pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "完整读取后的结构候选，抽象本章行动、阻力和后果。",
+  "protagonist_goal": "通过更高强度的行动迫使秦峰在公安和学校方案上先低头",
+  "protagonist_choice": "拒绝江龙军调停，部署网络舆论攻击并考虑让刘家村再发生针对孙元伟的冲突",
+  "obstacle": "立新集团面临资金链风险，秦峰不再顾忌仕途，任何升级都可能反噬集团",
+  "opposing_force": "杨志杰的赌局策略与立新集团的政治、财务压力",
+  "causal_chain": [
+    "杨志杰把秦峰的学校会议理解为反制",
+    "他命令统一文案在网上推责",
+    "提出利用村民冲突攻击孙元伟",
+    "拒绝给江龙军回旋空间，决定赌谁先认输"
+  ],
+  "ending_change": "立新集团主动把危机升级到舆论和人身安全层面，杨雨欣得到家族线报",
+  "cost_or_constraint": "集团可能因舆论与暴力证据遭到彻查，谈判空间继续收窄",
+  "next_pressure": "杨雨欣将判断是否介入并搜集涉案人员名单",
+  "generalizable_rule_candidate": "高风险对赌必须让对手的短期胜利同时带来长期不可逆损失",
+  "coverage_method": "full_source_chapter_read_first_pass",
+  "source_read_coverage": 1,
+  "source_lines_read": 83,
+  "source_chars_read": 2298,
+  "source_blocks": [
+    {
+      "start_line": 200514,
+      "end_line": 200596,
+      "status": "read_and_analyzed_first_pass"
+    }
+  ],
+  "evidence_refs": [
+    {
+      "start_line": 200514,
+      "end_line": 200596,
+      "abstract_evidence": "完整正文已读取并抽象。"
+    }
+  ],
+  "not_for_training": true
+}
