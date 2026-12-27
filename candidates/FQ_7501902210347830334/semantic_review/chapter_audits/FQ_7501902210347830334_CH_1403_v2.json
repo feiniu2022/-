@@ -1,0 +1,56 @@
+{
+  "schema_version": "semantic_chapter_card.v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_1403",
+  "chapter_no": 1403,
+  "chapter_title": "想得美",
+  "source_refs": [
+    {
+      "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+      "source_blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+      "start_line": 118013,
+      "end_line": 118089,
+      "read_scope": "full_nonblank_lines"
+    }
+  ],
+  "chapter_goal": "把恋爱暴露后的共同承诺接回工作线并准备年后干部考察",
+  "protagonist_desire": "维持与苏子莹的坚定关系，同时掌控陆平野、曲辉的提拔流程",
+  "protagonist_choice": "安抚苏子莹后带她回乡，召开收心会并提前释放组织部考察两人的信号",
+  "obstacle": "苏家可能突然来访，乡里又需在节后复工和干部调整间恢复秩序",
+  "opposing_force": "家庭审查、组织程序与基层复工",
+  "actions": [
+    "承诺必要时直接求婚，避免苏子莹继续焦虑",
+    "送苏子莹到学校后回乡开会，安排东平村项目复工",
+    "说明沈庆丰已打招呼，要求配合陆平野、曲辉考察"
+  ],
+  "reactions": [
+    "苏子莹接受承诺并回校；乡干部理解两人的晋升安排，组织部即将进场"
+  ],
+  "turning_point": "县委组织部确定考察陆平野和曲辉，李修远的预安排进入正式流程",
+  "gain": "恋爱关系稳定，两个关键下属进入副科/班子晋升轨道",
+  "cost": "对两人提拔的承诺增加用人责任，苏家调查也在逼近",
+  "relationship_changes": [
+    "李修远与曲辉、陆平野形成公开的提拔绑定；苏子莹与其婚房计划更具体"
+  ],
+  "information_changes": [
+    "陆平野从财政所调入乡政府并考察副乡长；曲辉考察进党委班子"
+  ],
+  "character_state_changes": [
+    "李修远在第1403章的政治可见度、资源与责任随本章选择发生变化"
+  ],
+  "foreshadowing_created": [
+    "三月组织部考察和常委会决定将检验李修远的人事布局"
+  ],
+  "foreshadowing_resolved": [],
+  "world_rules_used": [
+    "体制内人情、行政资源与基层财政约束共同决定项目和晋升"
+  ],
+  "ending_change": "组织部来电确认干部考察，李修远要求乡里正常配合",
+  "next_pressure": "等待市委县委人事调整并准备两名干部的正式任命",
+  "confidence": 0.9,
+  "status": "candidate_first_pass",
+  "independent_review": "pending",
+  "human_approved": false,
+  "training_eligible": false,
+  "notes": "完整非空正文首轮候选；不是独立二审，不进入正式训练库。"
+}
