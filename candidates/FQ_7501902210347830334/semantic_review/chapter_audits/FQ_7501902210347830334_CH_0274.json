@@ -1,0 +1,40 @@
+{
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0274",
+  "physical_sequence": 274,
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "chapter_first_line": 24988,
+    "chapter_last_line": 25072,
+    "evidence_lines": [
+      25010,
+      25020,
+      25030,
+      25040,
+      25050,
+      25060,
+      25066
+    ]
+  },
+  "comparison": {
+    "candidate_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0274.json",
+    "candidate_commit": "5c2e8073dbf42bb61f28fa1ebdca0e9c601043d6",
+    "baseline_status": "candidate_needs_model_review"
+  },
+  "observed": {
+    "perspective_or_decision_owner": "李修远／云彦昌／邵志行",
+    "choice_and_obstacle": "主角安排调研和媒体文章，县长将矿村项目公开化；同时刘福生继续阻挠签字，旧冲突持续。",
+    "consequence_or_change": "政策线获得公开表达，内部阻力没有消失。"
+  },
+  "interpretation": {
+    "certainty_boundary_or_cost": "文章和调研不是政策成果，刘福生的阻挠尚未造成后果。",
+    "possible_writing_rule": "让长期目标在不同场景同步推进与受阻。"
+  },
+  "verification_scope": "本批按完整章节范围定位证据点；语义判断是有来源的初审，不是逐句独立二审。",
+  "review_status": "primary_source_evidence_audit",
+  "independent_review": "pending",
+  "training_eligible": false,
+  "human_approved": false
+}

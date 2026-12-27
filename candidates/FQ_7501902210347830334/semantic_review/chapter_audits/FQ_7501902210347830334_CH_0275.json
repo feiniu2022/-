@@ -1,0 +1,41 @@
+{
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0275",
+  "physical_sequence": 275,
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "chapter_first_line": 25073,
+    "chapter_last_line": 25161,
+    "evidence_lines": [
+      25085,
+      25095,
+      25105,
+      25115,
+      25125,
+      25135,
+      25145,
+      25155
+    ]
+  },
+  "comparison": {
+    "candidate_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0275.json",
+    "candidate_commit": "5c2e8073dbf42bb61f28fa1ebdca0e9c601043d6",
+    "baseline_status": "candidate_needs_model_review"
+  },
+  "observed": {
+    "perspective_or_decision_owner": "李修远／张革／杨敏敏",
+    "choice_and_obstacle": "主角继续调查旧矿权问题，用模糊线索制造压力；杨敏敏因自保靠近他。",
+    "consequence_or_change": "旧调查线和新项目人选结合，主角获得更多内部资源。"
+  },
+  "interpretation": {
+    "certainty_boundary_or_cost": "“听说”不是证据，张革是否承担后果未定。",
+    "possible_writing_rule": "明确人物掌握信息的证据等级。"
+  },
+  "verification_scope": "本批按完整章节范围定位证据点；语义判断是有来源的初审，不是逐句独立二审。",
+  "review_status": "primary_source_evidence_audit",
+  "independent_review": "pending",
+  "training_eligible": false,
+  "human_approved": false
+}

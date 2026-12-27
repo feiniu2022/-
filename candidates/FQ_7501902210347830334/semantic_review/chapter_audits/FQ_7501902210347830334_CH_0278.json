@@ -1,0 +1,40 @@
+{
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0278",
+  "physical_sequence": 278,
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "chapter_first_line": 25366,
+    "chapter_last_line": 25470,
+    "evidence_lines": [
+      25378,
+      25388,
+      25398,
+      25408,
+      25428,
+      25438,
+      25448
+    ]
+  },
+  "comparison": {
+    "candidate_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0278.json",
+    "candidate_commit": "5c2e8073dbf42bb61f28fa1ebdca0e9c601043d6",
+    "baseline_status": "candidate_needs_model_review"
+  },
+  "observed": {
+    "perspective_or_decision_owner": "李修远／万欣欣／吴依依",
+    "choice_and_obstacle": "值班中万欣欣来送材料并邀请农家乐，吴依依也来办理工作，两人形成隐性的社交竞争。",
+    "consequence_or_change": "休假值班变成多条关系线交汇场景。"
+  },
+  "interpretation": {
+    "certainty_boundary_or_cost": "邀请不是恋情，吴依依的立场也未明确。",
+    "possible_writing_rule": "在低压日常中放入人物关系变化。"
+  },
+  "verification_scope": "本批按完整章节范围定位证据点；语义判断是有来源的初审，不是逐句独立二审。",
+  "review_status": "primary_source_evidence_audit",
+  "independent_review": "pending",
+  "training_eligible": false,
+  "human_approved": false
+}

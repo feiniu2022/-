@@ -1,0 +1,40 @@
+{
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0281",
+  "physical_sequence": 281,
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "chapter_first_line": 25683,
+    "chapter_last_line": 25777,
+    "evidence_lines": [
+      25695,
+      25705,
+      25715,
+      25725,
+      25745,
+      25755,
+      25765
+    ]
+  },
+  "comparison": {
+    "candidate_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0281.json",
+    "candidate_commit": "5c2e8073dbf42bb61f28fa1ebdca0e9c601043d6",
+    "baseline_status": "candidate_needs_model_review"
+  },
+  "observed": {
+    "perspective_or_decision_owner": "李修远／万欣欣家人",
+    "choice_and_obstacle": "农家乐亲属试图让邢伟涛帮忙，主角主动换桌避免喧宾夺主，观察到其不懂规则。",
+    "consequence_or_change": "主角以退让保持场面，万欣欣的亲属却暴露办事方式。"
+  },
+  "interpretation": {
+    "certainty_boundary_or_cost": "不会办手续只是印象，不是最终结论。",
+    "possible_writing_rule": "把社交失礼转化为后续行政阻力。"
+  },
+  "verification_scope": "本批按完整章节范围定位证据点；语义判断是有来源的初审，不是逐句独立二审。",
+  "review_status": "primary_source_evidence_audit",
+  "independent_review": "pending",
+  "training_eligible": false,
+  "human_approved": false
+}

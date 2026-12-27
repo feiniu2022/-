@@ -1,0 +1,40 @@
+{
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0287",
+  "physical_sequence": 287,
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "chapter_first_line": 26229,
+    "chapter_last_line": 26319,
+    "evidence_lines": [
+      26251,
+      26261,
+      26271,
+      26281,
+      26291,
+      26301,
+      26311
+    ]
+  },
+  "comparison": {
+    "candidate_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0287.json",
+    "candidate_commit": "5c2e8073dbf42bb61f28fa1ebdca0e9c601043d6",
+    "baseline_status": "candidate_needs_model_review"
+  },
+  "observed": {
+    "perspective_or_decision_owner": "刘福生／王来庆／李修远",
+    "choice_and_obstacle": "刘福生发现司机和材料都被卡，公开发火并准备找主角；周会等正式工作仍在进行。",
+    "consequence_or_change": "隐性对抗升级为公开冲突。"
+  },
+  "interpretation": {
+    "certainty_boundary_or_cost": "怒火不等于已获得支持。",
+    "possible_writing_rule": "在公共会议日让私人冲突爆发，增加曝光风险。"
+  },
+  "verification_scope": "本批按完整章节范围定位证据点；语义判断是有来源的初审，不是逐句独立二审。",
+  "review_status": "primary_source_evidence_audit",
+  "independent_review": "pending",
+  "training_eligible": false,
+  "human_approved": false
+}

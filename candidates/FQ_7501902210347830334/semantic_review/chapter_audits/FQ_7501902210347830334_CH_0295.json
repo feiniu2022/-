@@ -1,0 +1,41 @@
+{
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0295",
+  "physical_sequence": 295,
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "chapter_first_line": 27033,
+    "chapter_last_line": 27125,
+    "evidence_lines": [
+      27045,
+      27055,
+      27065,
+      27075,
+      27085,
+      27095,
+      27105,
+      27115
+    ]
+  },
+  "comparison": {
+    "candidate_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0295.json",
+    "candidate_commit": "5c2e8073dbf42bb61f28fa1ebdca0e9c601043d6",
+    "baseline_status": "candidate_needs_model_review"
+  },
+  "observed": {
+    "perspective_or_decision_owner": "李修远／云彦昌／中心镇干部",
+    "choice_and_obstacle": "县长与主角以普通身份暗访，观察村民和干部，压住立即发火；纪委介入后问题进入正式处理。",
+    "consequence_or_change": "暗访提供现场证据，领导选择先调查而非公开震怒。"
+  },
+  "interpretation": {
+    "certainty_boundary_or_cost": "纪委是否立案和调查范围未确定。",
+    "possible_writing_rule": "用克制的暗访替代立刻打脸。"
+  },
+  "verification_scope": "本批按完整章节范围定位证据点；语义判断是有来源的初审，不是逐句独立二审。",
+  "review_status": "primary_source_evidence_audit",
+  "independent_review": "pending",
+  "training_eligible": false,
+  "human_approved": false
+}

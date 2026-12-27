@@ -1,0 +1,41 @@
+{
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0276",
+  "physical_sequence": 276,
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "chapter_first_line": 25162,
+    "chapter_last_line": 25276,
+    "evidence_lines": [
+      25174,
+      25184,
+      25194,
+      25204,
+      25214,
+      25224,
+      25234,
+      25244
+    ]
+  },
+  "comparison": {
+    "candidate_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0276.json",
+    "candidate_commit": "5c2e8073dbf42bb61f28fa1ebdca0e9c601043d6",
+    "baseline_status": "candidate_needs_model_review"
+  },
+  "observed": {
+    "perspective_or_decision_owner": "李修远／云彦昌／林静雅",
+    "choice_and_obstacle": "国庆值班与股票收益体现主角的私生活；林静雅来面馆试探，他没有给情感回应。",
+    "consequence_or_change": "事业上升与旧情纠缠并存，主角选择维护边界。"
+  },
+  "interpretation": {
+    "certainty_boundary_or_cost": "股票收益与未来财富只是判断，不能当确定结果。",
+    "possible_writing_rule": "节假日让主角面对非工作诱惑。"
+  },
+  "verification_scope": "本批按完整章节范围定位证据点；语义判断是有来源的初审，不是逐句独立二审。",
+  "review_status": "primary_source_evidence_audit",
+  "independent_review": "pending",
+  "training_eligible": false,
+  "human_approved": false
+}

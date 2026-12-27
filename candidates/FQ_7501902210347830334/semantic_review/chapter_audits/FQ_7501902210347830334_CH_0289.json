@@ -1,0 +1,41 @@
+{
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0289",
+  "physical_sequence": 289,
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "chapter_first_line": 26429,
+    "chapter_last_line": 26539,
+    "evidence_lines": [
+      26441,
+      26451,
+      26461,
+      26471,
+      26481,
+      26491,
+      26501,
+      26511
+    ]
+  },
+  "comparison": {
+    "candidate_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0289.json",
+    "candidate_commit": "5c2e8073dbf42bb61f28fa1ebdca0e9c601043d6",
+    "baseline_status": "candidate_needs_model_review"
+  },
+  "observed": {
+    "perspective_or_decision_owner": "李修远／刘福生",
+    "choice_and_obstacle": "主角要求副县长打车或坐大巴去开会，并提示张革材料；刘福生被迫签字并放弃保司机。",
+    "consequence_or_change": "公开冲突以程序和旧材料为筹码，主角获得阶段胜利。"
+  },
+  "interpretation": {
+    "certainty_boundary_or_cost": "材料真假未核验，刘福生是否彻底服从未定。",
+    "possible_writing_rule": "胜利要让对手付出具体成本而非只惊讶。"
+  },
+  "verification_scope": "本批按完整章节范围定位证据点；语义判断是有来源的初审，不是逐句独立二审。",
+  "review_status": "primary_source_evidence_audit",
+  "independent_review": "pending",
+  "training_eligible": false,
+  "human_approved": false
+}

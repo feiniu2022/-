@@ -1,0 +1,41 @@
+{
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0300",
+  "physical_sequence": 300,
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "chapter_first_line": 27506,
+    "chapter_last_line": 27596,
+    "evidence_lines": [
+      27518,
+      27528,
+      27538,
+      27548,
+      27558,
+      27568,
+      27578,
+      27588
+    ]
+  },
+  "comparison": {
+    "candidate_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0300.json",
+    "candidate_commit": "5c2e8073dbf42bb61f28fa1ebdca0e9c601043d6",
+    "baseline_status": "candidate_needs_model_review"
+  },
+  "observed": {
+    "perspective_or_decision_owner": "李修远／罗毅／云彦昌",
+    "choice_and_obstacle": "主角盘算两年内积累资历并询问项目名额，罗毅介绍各部门席位；未来责任和人事资源进入准备期。",
+    "consequence_or_change": "下一阶段的项目班底与主角晋升路线形成。"
+  },
+  "interpretation": {
+    "certainty_boundary_or_cost": "名额只是规划，不能当成已分配。",
+    "possible_writing_rule": "章末用具体名额制造下一步期待。"
+  },
+  "verification_scope": "本批按完整章节范围定位证据点；语义判断是有来源的初审，不是逐句独立二审。",
+  "review_status": "primary_source_evidence_audit",
+  "independent_review": "pending",
+  "training_eligible": false,
+  "human_approved": false
+}

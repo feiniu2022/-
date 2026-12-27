@@ -1,0 +1,41 @@
+{
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0297",
+  "physical_sequence": 297,
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "chapter_first_line": 27227,
+    "chapter_last_line": 27317,
+    "evidence_lines": [
+      27239,
+      27249,
+      27259,
+      27269,
+      27279,
+      27289,
+      27299,
+      27309
+    ]
+  },
+  "comparison": {
+    "candidate_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0297.json",
+    "candidate_commit": "5c2e8073dbf42bb61f28fa1ebdca0e9c601043d6",
+    "baseline_status": "candidate_needs_model_review"
+  },
+  "observed": {
+    "perspective_or_decision_owner": "田志远／纪委／云彦昌",
+    "choice_and_obstacle": "纪委发现清淤工程利益分配，田志远牵出一百七十万私款；县长要求继续查中心镇。",
+    "consequence_or_change": "项目腐败线从传闻变成具体金额和调查行动。"
+  },
+  "interpretation": {
+    "certainty_boundary_or_cost": "田志军口供与事实仍需核验，涉案范围未定。",
+    "possible_writing_rule": "用金额和流程让调查有重量，不把所有人一次定罪。"
+  },
+  "verification_scope": "本批按完整章节范围定位证据点；语义判断是有来源的初审，不是逐句独立二审。",
+  "review_status": "primary_source_evidence_audit",
+  "independent_review": "pending",
+  "training_eligible": false,
+  "human_approved": false
+}

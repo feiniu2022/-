@@ -1,0 +1,41 @@
+{
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0285",
+  "physical_sequence": 285,
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "chapter_first_line": 26053,
+    "chapter_last_line": 26145,
+    "evidence_lines": [
+      26065,
+      26075,
+      26085,
+      26095,
+      26105,
+      26115,
+      26125,
+      26135
+    ]
+  },
+  "comparison": {
+    "candidate_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0285.json",
+    "candidate_commit": "5c2e8073dbf42bb61f28fa1ebdca0e9c601043d6",
+    "baseline_status": "candidate_needs_model_review"
+  },
+  "observed": {
+    "perspective_or_decision_owner": "刘福生／李修远／杨敏敏",
+    "choice_and_obstacle": "刘福生继续卡签字，县长询问后主角认为应按程序反制，但等待对方先动手。",
+    "consequence_or_change": "隐性阻挠积累成可公开反击的证据。"
+  },
+  "interpretation": {
+    "certainty_boundary_or_cost": "不能把不签字直接定性为违法。",
+    "possible_writing_rule": "让主角等待证据，体现节制。"
+  },
+  "verification_scope": "本批按完整章节范围定位证据点；语义判断是有来源的初审，不是逐句独立二审。",
+  "review_status": "primary_source_evidence_audit",
+  "independent_review": "pending",
+  "training_eligible": false,
+  "human_approved": false
+}

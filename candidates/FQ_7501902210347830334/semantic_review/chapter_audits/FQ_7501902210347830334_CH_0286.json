@@ -1,0 +1,40 @@
+{
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0286",
+  "physical_sequence": 286,
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "chapter_first_line": 26146,
+    "chapter_last_line": 26228,
+    "evidence_lines": [
+      26158,
+      26168,
+      26178,
+      26188,
+      26198,
+      26208,
+      26218
+    ]
+  },
+  "comparison": {
+    "candidate_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0286.json",
+    "candidate_commit": "5c2e8073dbf42bb61f28fa1ebdca0e9c601043d6",
+    "baseline_status": "candidate_needs_model_review"
+  },
+  "observed": {
+    "perspective_or_decision_owner": "杨敏敏／王来庆／刘福生",
+    "choice_and_obstacle": "杨敏敏按规定扣住司机票据，王来庆用领导名义施压却失败；另一边李博阳给刘福生联络员派难办工作。",
+    "consequence_or_change": "反制从领导层落到具体下属，刘福生的权威被消耗。"
+  },
+  "interpretation": {
+    "certainty_boundary_or_cost": "执行人员也可能只是按规则办事，不能一概视作报复。",
+    "possible_writing_rule": "用流程反击，而非凭空造冲突。"
+  },
+  "verification_scope": "本批按完整章节范围定位证据点；语义判断是有来源的初审，不是逐句独立二审。",
+  "review_status": "primary_source_evidence_audit",
+  "independent_review": "pending",
+  "training_eligible": false,
+  "human_approved": false
+}
