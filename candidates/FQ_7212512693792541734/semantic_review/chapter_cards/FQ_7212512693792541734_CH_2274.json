@@ -1,0 +1,54 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_2274",
+  "chapter_no": 2274,
+  "chapter_key": "chapter_2274",
+  "title": "刘小平死了",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 178182,
+    "end_line": 178282
+  },
+  "version": "book06.semantic.v2.full_coverage",
+  "visibility": "author_visible",
+  "confidence": "pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "刘小平被带离后死亡，胡佳芸和严文亮面临如何承担处置后果的问题；胡光祥出现，个人生命结果迅速转化为政治与法律责任。",
+  "protagonist_goal": "确认刘小平死亡对秦峰案件和组织责任的影响",
+  "protagonist_choice": "让执行者面对结果、保留调查责任链并向更高层汇报",
+  "obstacle": "被审查对象死亡、处置责任和高层政治后果",
+  "causal_chain": [
+    "被审查对象死亡、处置责任和高层政治后果",
+    "让执行者面对结果、保留调查责任链并向更高层汇报",
+    "刘小平不再能提供供述，很多关系链被截断，秦峰案件的解释空间更复杂"
+  ],
+  "ending_change": "刘小平不再能提供供述，很多关系链被截断，秦峰案件的解释空间更复杂",
+  "cost_or_constraint": "本批已完整读取章节源文首轮；抽象卡不复制原文，仍待独立二审与人工复核。",
+  "next_pressure": "组织必须决定如何定性死亡和如何继续处理秦峰",
+  "generalizable_rule_candidate": "关键人物死亡会改变证据结构，但不能自动替代责任调查",
+  "coverage_method": "full_source_chapter_read_first_pass",
+  "source_read_coverage": 1,
+  "source_lines_read": 101,
+  "source_chars_read": 2364,
+  "source_blocks": [
+    {
+      "start_line": 178182,
+      "end_line": 178282,
+      "status": "read_and_analyzed_first_pass"
+    }
+  ],
+  "evidence_refs": [
+    {
+      "start_line": 178182,
+      "end_line": 178282,
+      "abstract_evidence": "完整章节正文已读取；本卡依据章节全段的起始状态、行动选择、对抗反应与结束状态抽象。"
+    }
+  ],
+  "not_for_training": true
+}
