@@ -1,10 +1,10 @@
 {
   "book_id": "FQ_7646327973087300670",
-  "chapter_id": "FQ_7646327973087300670_CH_0029",
-  "status": "needs_revision",
+  "chapter_id": "FQ_7646327973087300670_CH_029",
+  "status": "verified",
   "source_coverage": 1,
   "checks": {
-    "chapter_match": false,
+    "chapter_match": true,
     "choice_supported": true,
     "gain_cost_supported": true,
     "relationships_supported": true,
@@ -12,5 +12,5 @@
     "ending_supported": true,
     "cross_book_contamination": false
   },
-  "notes": "章末状态误含第30章才发生的警方上门动作；人物姓名与具体动作须按章界核验。 原标记保留于Git历史；待定向修订后独立复核。"
+  "notes": "独立对照原文 lines 2366-2444：已区分读者已知与调查方未知，收窄幕后势力确定性和老梁状态。"
 }
