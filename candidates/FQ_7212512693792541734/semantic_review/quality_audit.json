@@ -1,9 +1,9 @@
 {
   "schema_version": "semantic_review_report.v1",
   "book_id": "FQ_7212512693792541734",
-  "scope": "first2460",
+  "scope": "first2470",
   "review": {
-    "semantic_cards_written": 2460,
+    "semantic_cards_written": 2470,
     "semantic_review_status": "partial",
     "reviewer": "subagent semantic review pass",
     "model_identity": "not_asserted",
@@ -115,10 +115,10 @@
     ]
   },
   "coverage": {
-    "reviewed": 2460,
+    "reviewed": 2470,
     "failed": 0,
-    "remaining": 1172,
-    "full_source_candidate_chapters_confirmed_this_method": 330,
+    "remaining": 1162,
+    "full_source_candidate_chapters_confirmed_this_method": 340,
     "full_source_candidate_ranges": [
       [
         2131,
@@ -251,13 +251,17 @@
       [
         2451,
         2460
+      ],
+      [
+        2461,
+        2470
       ]
     ],
     "prior_candidate_coverage_note": "Chapters 1–2130 mixed/sampled."
   },
-  "status": "partial_semantic_review_first2460_candidates",
+  "status": "partial_semantic_review_first2470_candidates",
   "next_step": "Continue complete source coverage.",
-  "updated_at": "2026-12-27T20:54:44.070Z",
+  "updated_at": "2026-12-27T20:55:19.524Z",
   "model_review_status": "first_pass_only",
   "batches": [
     {
