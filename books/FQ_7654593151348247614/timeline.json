@@ -1,0 +1,4375 @@
+{
+  "book_id": "FQ_7654593151348247614",
+  "analysis_mode": "structure_heuristic_v1",
+  "events": [
+    {
+      "event_id": "FQ_7654593151348247614_EVT_META",
+      "type": "opening_premise",
+      "chapter_ref": "FQ_7654593151348247614_CH_0001",
+      "description": "濒危核心角色在外部威胁和资源倒计时下开始寻求可行行动（结构概括）",
+      "status": "candidate",
+      "confidence": 0.72
+    }
+  ],
+  "arc_ranges": [
+    {
+      "arc_id": "FQ_7654593151348247614_ARC_001",
+      "chapter_range": [
+        1,
+        30
+      ],
+      "dominant_goal": "战斗/清除威胁",
+      "dominant_conflict": "资源/时间压力",
+      "source_coverage": 1.0
+    },
+    {
+      "arc_id": "FQ_7654593151348247614_ARC_002",
+      "chapter_range": [
+        31,
+        60
+      ],
+      "dominant_goal": "战斗/清除威胁",
+      "dominant_conflict": "外部威胁",
+      "source_coverage": 1.0
+    },
+    {
+      "arc_id": "FQ_7654593151348247614_ARC_003",
+      "chapter_range": [
+        61,
+        90
+      ],
+      "dominant_goal": "战斗/清除威胁",
+      "dominant_conflict": "外部威胁",
+      "source_coverage": 1.0
+    },
+    {
+      "arc_id": "FQ_7654593151348247614_ARC_004",
+      "chapter_range": [
+        91,
+        120
+      ],
+      "dominant_goal": "关系/阵营变化",
+      "dominant_conflict": "资源/时间压力",
+      "source_coverage": 1.0
+    },
+    {
+      "arc_id": "FQ_7654593151348247614_ARC_005",
+      "chapter_range": [
+        121,
+        150
+      ],
+      "dominant_goal": "关系/阵营变化",
+      "dominant_conflict": "资源/时间压力",
+      "source_coverage": 1.0
+    },
+    {
+      "arc_id": "FQ_7654593151348247614_ARC_006",
+      "chapter_range": [
+        151,
+        180
+      ],
+      "dominant_goal": "战斗/清除威胁",
+      "dominant_conflict": "资源/时间压力",
+      "source_coverage": 1.0
+    },
+    {
+      "arc_id": "FQ_7654593151348247614_ARC_007",
+      "chapter_range": [
+        181,
+        210
+      ],
+      "dominant_goal": "战斗/清除威胁",
+      "dominant_conflict": "外部威胁",
+      "source_coverage": 1.0
+    },
+    {
+      "arc_id": "FQ_7654593151348247614_ARC_008",
+      "chapter_range": [
+        211,
+        240
+      ],
+      "dominant_goal": "战斗/清除威胁",
+      "dominant_conflict": "资源/时间压力",
+      "source_coverage": 1.0
+    },
+    {
+      "arc_id": "FQ_7654593151348247614_ARC_009",
+      "chapter_range": [
+        241,
+        270
+      ],
+      "dominant_goal": "战斗/清除威胁",
+      "dominant_conflict": "外部威胁",
+      "source_coverage": 1.0
+    },
+    {
+      "arc_id": "FQ_7654593151348247614_ARC_010",
+      "chapter_range": [
+        271,
+        300
+      ],
+      "dominant_goal": "战斗/清除威胁",
+      "dominant_conflict": "资源/时间压力",
+      "source_coverage": 1.0
+    },
+    {
+      "arc_id": "FQ_7654593151348247614_ARC_011",
+      "chapter_range": [
+        301,
+        330
+      ],
+      "dominant_goal": "战斗/清除威胁",
+      "dominant_conflict": "外部威胁",
+      "source_coverage": 1.0
+    },
+    {
+      "arc_id": "FQ_7654593151348247614_ARC_012",
+      "chapter_range": [
+        331,
+        360
+      ],
+      "dominant_goal": "战斗/清除威胁",
+      "dominant_conflict": "资源/时间压力",
+      "source_coverage": 1.0
+    },
+    {
+      "arc_id": "FQ_7654593151348247614_ARC_013",
+      "chapter_range": [
+        361,
+        390
+      ],
+      "dominant_goal": "战斗/清除威胁",
+      "dominant_conflict": "资源/时间压力",
+      "source_coverage": 1.0
+    },
+    {
+      "arc_id": "FQ_7654593151348247614_ARC_014",
+      "chapter_range": [
+        391,
+        420
+      ],
+      "dominant_goal": "战斗/清除威胁",
+      "dominant_conflict": "资源/时间压力",
+      "source_coverage": 1.0
+    },
+    {
+      "arc_id": "FQ_7654593151348247614_ARC_015",
+      "chapter_range": [
+        421,
+        450
+      ],
+      "dominant_goal": "关系/阵营变化",
+      "dominant_conflict": "资源/时间压力",
+      "source_coverage": 1.0
+    },
+    {
+      "arc_id": "FQ_7654593151348247614_ARC_016",
+      "chapter_range": [
+        451,
+        480
+      ],
+      "dominant_goal": "关系/阵营变化",
+      "dominant_conflict": "资源/时间压力",
+      "source_coverage": 1.0
+    },
+    {
+      "arc_id": "FQ_7654593151348247614_ARC_017",
+      "chapter_range": [
+        481,
+        510
+      ],
+      "dominant_goal": "关系/阵营变化",
+      "dominant_conflict": "资源/时间压力",
+      "source_coverage": 1.0
+    },
+    {
+      "arc_id": "FQ_7654593151348247614_ARC_018",
+      "chapter_range": [
+        511,
+        522
+      ],
+      "dominant_goal": "战斗/清除威胁",
+      "dominant_conflict": "资源/时间压力",
+      "source_coverage": 1.0
+    }
+  ],
+  "chapter_index": [
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0001",
+      "chapter_no": 1,
+      "title": "第1章 快跑，神明大人要碎了！",
+      "char_count": 2687,
+      "goal_class": "经营/建设体系",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0002",
+      "chapter_no": 2,
+      "title": "第2章 一阶畸变腐尸",
+      "char_count": 2952,
+      "goal_class": "战斗/清除威胁",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0003",
+      "chapter_no": 3,
+      "title": "第3章 我不是嘉豪",
+      "char_count": 2869,
+      "goal_class": "战斗/清除威胁",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0004",
+      "chapter_no": 4,
+      "title": "第4章 以我多年的游戏经验，这玩意应该能吃！",
+      "char_count": 2775,
+      "goal_class": "战斗/清除威胁",
+      "hook": false
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0005",
+      "chapter_no": 5,
+      "title": "第5章 玩家们的强制下线",
+      "char_count": 2639,
+      "goal_class": "关系/阵营变化",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0006",
+      "chapter_no": 6,
+      "title": "第6章 灰烬币体系！全网最黑心的狗策划上线",
+      "char_count": 2646,
+      "goal_class": "成长/解锁能力",
+      "hook": false
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0007",
+      "chapter_no": 7,
+      "title": "第7章 来自马喽的私信",
+      "char_count": 2654,
+      "goal_class": "战斗/清除威胁",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0008",
+      "chapter_no": 8,
+      "title": "第8章 终结光头时代！这游戏居然连夜更新了捏脸？",
+      "char_count": 2614,
+      "goal_class": "战斗/清除威胁",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0009",
+      "chapter_no": 9,
+      "title": "第9章 强不强是策划的事，帅不帅是一辈子的事！",
+      "char_count": 2548,
+      "goal_class": "战斗/清除威胁",
+      "hook": false
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0010",
+      "chapter_no": 10,
+      "title": "第10章 玩家：狗策划万岁！",
+      "char_count": 2611,
+      "goal_class": "经营/建设体系",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0011",
+      "chapter_no": 11,
+      "title": "第11章 走出教堂安全区！",
+      "char_count": 2629,
+      "goal_class": "经营/建设体系",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0012",
+      "chapter_no": 12,
+      "title": "第12章 今日首杀诞生！",
+      "char_count": 2688,
+      "goal_class": "战斗/清除威胁",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0013",
+      "chapter_no": 13,
+      "title": "第13章 一刀一个小朋友！",
+      "char_count": 2482,
+      "goal_class": "战斗/清除威胁",
+      "hook": false
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0014",
+      "chapter_no": 14,
+      "title": "第14章 不要企图教玩家玩游戏",
+      "char_count": 2616,
+      "goal_class": "关系/阵营变化",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0015",
+      "chapter_no": 15,
+      "title": "第15章 发工资了！全服第一个违章建筑诞生",
+      "char_count": 2366,
+      "goal_class": "经营/建设体系",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0016",
+      "chapter_no": 16,
+      "title": "第16章 这竟然还是个搜打撤游戏？",
+      "char_count": 2868,
+      "goal_class": "战斗/清除威胁",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0017",
+      "chapter_no": 17,
+      "title": "第17章 睡个屁！全服第一卷王上线！",
+      "char_count": 2729,
+      "goal_class": "关系/阵营变化",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0018",
+      "chapter_no": 18,
+      "title": "第18章 一阶畸变种",
+      "char_count": 2782,
+      "goal_class": "战斗/清除威胁",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0019",
+      "chapter_no": 19,
+      "title": "第19章 大哥我错了，我再也不当卷王了！",
+      "char_count": 2620,
+      "goal_class": "战斗/清除威胁",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0020",
+      "chapter_no": 20,
+      "title": "第20章 吞噬濒死神格！林恩的转职计划",
+      "char_count": 2414,
+      "goal_class": "成长/解锁能力",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0021",
+      "chapter_no": 21,
+      "title": "第21章 那还等什么？出发！",
+      "char_count": 2749,
+      "goal_class": "战斗/清除威胁",
+      "hook": false
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0022",
+      "chapter_no": 22,
+      "title": "第22章 局部坏死流",
+      "char_count": 2557,
+      "goal_class": "战斗/清除威胁",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0023",
+      "chapter_no": 23,
+      "title": "第23章 进入贤者模式的马喽",
+      "char_count": 2748,
+      "goal_class": "成长/解锁能力",
+      "hook": false
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0024",
+      "chapter_no": 24,
+      "title": "第24章 灰烬螺旋枪",
+      "char_count": 2632,
+      "goal_class": "战斗/清除威胁",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0025",
+      "chapter_no": 25,
+      "title": "第25章 这破游戏要开二测了！",
+      "char_count": 2487,
+      "goal_class": "战斗/清除威胁",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0026",
+      "chapter_no": 26,
+      "title": "第26章 用老韭菜的血汗，浇灌新韭菜的幼苗！",
+      "char_count": 2623,
+      "goal_class": "战斗/清除威胁",
+      "hook": false
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0027",
+      "chapter_no": 27,
+      "title": "第27章 全自动打怪流水线",
+      "char_count": 2493,
+      "goal_class": "战斗/清除威胁",
+      "hook": false
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0028",
+      "chapter_no": 28,
+      "title": "第28章 全员冲到三级，黑森林边缘的大扫除",
+      "char_count": 2541,
+      "goal_class": "战斗/清除威胁",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0029",
+      "chapter_no": 29,
+      "title": "第29章 肝帝万岁！",
+      "char_count": 2641,
+      "goal_class": "战斗/清除威胁",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0030",
+      "chapter_no": 30,
+      "title": "第30章 在深夜兴奋数钱的林恩",
+      "char_count": 2655,
+      "goal_class": "战斗/清除威胁",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0031",
+      "chapter_no": 31,
+      "title": "第31章 愿灰烬保佑你，不死的勇士！",
+      "char_count": 2597,
+      "goal_class": "关系/阵营变化",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0032",
+      "chapter_no": 32,
+      "title": "第32章 凛冬城，凛冬与契约之主！",
+      "char_count": 2688,
+      "goal_class": "战斗/清除威胁",
+      "hook": false
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0033",
+      "chapter_no": 33,
+      "title": "第33章 村子里的怪异！",
+      "char_count": 2647,
+      "goal_class": "战斗/清除威胁",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0034",
+      "chapter_no": 34,
+      "title": "第34章 不好！它要出来了！",
+      "char_count": 2413,
+      "goal_class": "战斗/清除威胁",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0035",
+      "chapter_no": 35,
+      "title": "第35章 再次被团灭的五人组",
+      "char_count": 2436,
+      "goal_class": "战斗/清除威胁",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0036",
+      "chapter_no": 36,
+      "title": "第36章 钱是王八蛋，花了还能赚！",
+      "char_count": 2536,
+      "goal_class": "战斗/清除威胁",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0037",
+      "chapter_no": 37,
+      "title": "第37章 这帮玩家，真是群疯子啊！",
+      "char_count": 2457,
+      "goal_class": "战斗/清除威胁",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0038",
+      "chapter_no": 38,
+      "title": "第38章 血肉融合者的弱点！",
+      "char_count": 2436,
+      "goal_class": "战斗/清除威胁",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0039",
+      "chapter_no": 39,
+      "title": "第39章 大伙，一定要做到啊！",
+      "char_count": 2467,
+      "goal_class": "战斗/清除威胁",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0040",
+      "chapter_no": 40,
+      "title": "第40章 加强版灰烬螺旋枪",
+      "char_count": 2546,
+      "goal_class": "战斗/清除威胁",
+      "hook": false
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0041",
+      "chapter_no": 41,
+      "title": "第41章 绝版称号：灰烬引路人！",
+      "char_count": 2839,
+      "goal_class": "战斗/清除威胁",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0042",
+      "chapter_no": 42,
+      "title": "第42章 很遗憾，您未获得本次测试资格",
+      "char_count": 2478,
+      "goal_class": "战斗/清除威胁",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0043",
+      "chapter_no": 43,
+      "title": "第43章 游戏商城",
+      "char_count": 2589,
+      "goal_class": "关系/阵营变化",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0044",
+      "chapter_no": 44,
+      "title": "第44章 这是我的第二人生啊！",
+      "char_count": 2447,
+      "goal_class": "关系/阵营变化",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0045",
+      "chapter_no": 45,
+      "title": "第45章 首测大佬们的亮相",
+      "char_count": 2406,
+      "goal_class": "关系/阵营变化",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0046",
+      "chapter_no": 46,
+      "title": "第46章 这台词怎么没跟咱们说过？",
+      "char_count": 2514,
+      "goal_class": "关系/阵营变化",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0047",
+      "chapter_no": 47,
+      "title": "第47章 我是女大，我声音甜！",
+      "char_count": 2587,
+      "goal_class": "战斗/清除威胁",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0048",
+      "chapter_no": 48,
+      "title": "第48章 初入黑森林",
+      "char_count": 2491,
+      "goal_class": "战斗/清除威胁",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0049",
+      "chapter_no": 49,
+      "title": "第49章 裂口尸鬼",
+      "char_count": 2440,
+      "goal_class": "关系/阵营变化",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0050",
+      "chapter_no": 50,
+      "title": "第50章 他是不是卡BUG了？",
+      "char_count": 2618,
+      "goal_class": "关系/阵营变化",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0051",
+      "chapter_no": 51,
+      "title": "第51章 灰烬坛",
+      "char_count": 2507,
+      "goal_class": "经营/建设体系",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0052",
+      "chapter_no": 52,
+      "title": "第52章 感谢灰烬之主的仁慈！",
+      "char_count": 2555,
+      "goal_class": "关系/阵营变化",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0053",
+      "chapter_no": 53,
+      "title": "第53章 悲鸣脑树",
+      "char_count": 2540,
+      "goal_class": "战斗/清除威胁",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0054",
+      "chapter_no": 54,
+      "title": "第54章 叹息高地",
+      "char_count": 2730,
+      "goal_class": "战斗/清除威胁",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0055",
+      "chapter_no": 55,
+      "title": "第55章 凝聚灰烬坛",
+      "char_count": 2621,
+      "goal_class": "战斗/清除威胁",
+      "hook": false
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0056",
+      "chapter_no": 56,
+      "title": "第56章 论坛大清算开始了！",
+      "char_count": 2781,
+      "goal_class": "经营/建设体系",
+      "hook": false
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0057",
+      "chapter_no": 57,
+      "title": "第57章 新玩家进群",
+      "char_count": 2574,
+      "goal_class": "战斗/清除威胁",
+      "hook": false
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0058",
+      "chapter_no": 58,
+      "title": "第58章 姬珞的战术分组",
+      "char_count": 2551,
+      "goal_class": "战斗/清除威胁",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0059",
+      "chapter_no": 59,
+      "title": "第59章 我们还能撑多久？",
+      "char_count": 2673,
+      "goal_class": "战斗/清除威胁",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0060",
+      "chapter_no": 60,
+      "title": "第60章 伊莲娜修女",
+      "char_count": 2360,
+      "goal_class": "战斗/清除威胁",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0061",
+      "chapter_no": 61,
+      "title": "第61章 这是爆装备了？",
+      "char_count": 2465,
+      "goal_class": "战斗/清除威胁",
+      "hook": false
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0062",
+      "chapter_no": 62,
+      "title": "第62章 蚀羽鸦人",
+      "char_count": 2382,
+      "goal_class": "战斗/清除威胁",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0063",
+      "chapter_no": 63,
+      "title": "第63章 你们这是刚刚复活？",
+      "char_count": 2471,
+      "goal_class": "战斗/清除威胁",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0064",
+      "chapter_no": 64,
+      "title": "第64章 主动请缨的老玩家",
+      "char_count": 2498,
+      "goal_class": "战斗/清除威胁",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0065",
+      "chapter_no": 65,
+      "title": "第65章 这NPC比我们还脏！",
+      "char_count": 2521,
+      "goal_class": "关系/阵营变化",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0066",
+      "chapter_no": 66,
+      "title": "第66章 嘉豪的计划",
+      "char_count": 2584,
+      "goal_class": "战斗/清除威胁",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0067",
+      "chapter_no": 67,
+      "title": "第67章 老马，我恋爱了！",
+      "char_count": 2547,
+      "goal_class": "关系/阵营变化",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0068",
+      "chapter_no": 68,
+      "title": "第68章 难道他真是战术大师？",
+      "char_count": 2666,
+      "goal_class": "战斗/清除威胁",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0069",
+      "chapter_no": 69,
+      "title": "第69章 千万别把号还给他",
+      "char_count": 2501,
+      "goal_class": "战斗/清除威胁",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0070",
+      "chapter_no": 70,
+      "title": "第70章 我们中出了一个奸细！",
+      "char_count": 2421,
+      "goal_class": "战斗/清除威胁",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0071",
+      "chapter_no": 71,
+      "title": "第71章 圣主没有看错你们",
+      "char_count": 2590,
+      "goal_class": "战斗/清除威胁",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0072",
+      "chapter_no": 72,
+      "title": "第72章 伊莲娜被骗了",
+      "char_count": 2431,
+      "goal_class": "探索/发现规则",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0073",
+      "chapter_no": 73,
+      "title": "第73章 这家伙不会要变异了吧？",
+      "char_count": 2570,
+      "goal_class": "战斗/清除威胁",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0074",
+      "chapter_no": 74,
+      "title": "第74章 我叫玉面手雷王",
+      "char_count": 2490,
+      "goal_class": "战斗/清除威胁",
+      "hook": false
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0075",
+      "chapter_no": 75,
+      "title": "第75章 伊莲娜不懂，但她大为震撼",
+      "char_count": 2547,
+      "goal_class": "战斗/清除威胁",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0076",
+      "chapter_no": 76,
+      "title": "第76章 冲下高地！踏平雾镇！",
+      "char_count": 2633,
+      "goal_class": "战斗/清除威胁",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0077",
+      "chapter_no": 77,
+      "title": "第77章 记住老子这张脸！",
+      "char_count": 2740,
+      "goal_class": "战斗/清除威胁",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0078",
+      "chapter_no": 78,
+      "title": "第78章 谁才是被深渊污染的反派？",
+      "char_count": 2545,
+      "goal_class": "战斗/清除威胁",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0079",
+      "chapter_no": 79,
+      "title": "第79章 复苏之雨",
+      "char_count": 2584,
+      "goal_class": "战斗/清除威胁",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0080",
+      "chapter_no": 80,
+      "title": "第80章 大反攻开始！",
+      "char_count": 2658,
+      "goal_class": "关系/阵营变化",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0081",
+      "chapter_no": 81,
+      "title": "第81章 突然停止的大战",
+      "char_count": 2602,
+      "goal_class": "战斗/清除威胁",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0082",
+      "chapter_no": 82,
+      "title": "第82章 雾镇中的诡异",
+      "char_count": 2444,
+      "goal_class": "战斗/清除威胁",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0083",
+      "chapter_no": 83,
+      "title": "第83章 组队系统和公会系统",
+      "char_count": 2712,
+      "goal_class": "战斗/清除威胁",
+      "hook": false
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0084",
+      "chapter_no": 84,
+      "title": "第84章 难道他们在雾镇全军覆没了？",
+      "char_count": 2592,
+      "goal_class": "关系/阵营变化",
+      "hook": false
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0085",
+      "chapter_no": 85,
+      "title": "第85章 这游戏算是被你玩明白了",
+      "char_count": 2518,
+      "goal_class": "关系/阵营变化",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0086",
+      "chapter_no": 86,
+      "title": "第86章 这又是在召唤什么怪物？",
+      "char_count": 2765,
+      "goal_class": "战斗/清除威胁",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0087",
+      "chapter_no": 87,
+      "title": "第87章 尖啸魔像",
+      "char_count": 2694,
+      "goal_class": "关系/阵营变化",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0088",
+      "chapter_no": 88,
+      "title": "第88章 堕落祭司",
+      "char_count": 2671,
+      "goal_class": "关系/阵营变化",
+      "hook": false
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0089",
+      "chapter_no": 89,
+      "title": "第89章 这老头爆种了！",
+      "char_count": 2516,
+      "goal_class": "关系/阵营变化",
+      "hook": false
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0090",
+      "chapter_no": 90,
+      "title": "第90章 血战邪教徒祭司",
+      "char_count": 2599,
+      "goal_class": "关系/阵营变化",
+      "hook": false
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0091",
+      "chapter_no": 91,
+      "title": "第91章 腿都软了怎么撤！",
+      "char_count": 2664,
+      "goal_class": "关系/阵营变化",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0092",
+      "chapter_no": 92,
+      "title": "第92章 我能花信仰值秒它吗？",
+      "char_count": 2556,
+      "goal_class": "成长/解锁能力",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0093",
+      "chapter_no": 93,
+      "title": "第93章 神明没有抛弃我们！",
+      "char_count": 2484,
+      "goal_class": "关系/阵营变化",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0094",
+      "chapter_no": 94,
+      "title": "第94章 大运来了",
+      "char_count": 2581,
+      "goal_class": "战斗/清除威胁",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0095",
+      "chapter_no": 95,
+      "title": "第95章 你为什么来找我？",
+      "char_count": 2823,
+      "goal_class": "关系/阵营变化",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0096",
+      "chapter_no": 96,
+      "title": "第96章 哭泣牧师",
+      "char_count": 2500,
+      "goal_class": "关系/阵营变化",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0097",
+      "chapter_no": 97,
+      "title": "第97章 奖励正在结算中",
+      "char_count": 2596,
+      "goal_class": "成长/解锁能力",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0098",
+      "chapter_no": 98,
+      "title": "第98章 老乡，别这么悲观！",
+      "char_count": 2488,
+      "goal_class": "关系/阵营变化",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0099",
+      "chapter_no": 99,
+      "title": "第99章 邪神的恐惧雕像",
+      "char_count": 2694,
+      "goal_class": "关系/阵营变化",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0100",
+      "chapter_no": 100,
+      "title": "第100章 幸运大转盘",
+      "char_count": 2728,
+      "goal_class": "成长/解锁能力",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0101",
+      "chapter_no": 101,
+      "title": "第101章 新功能解锁",
+      "char_count": 2593,
+      "goal_class": "成长/解锁能力",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0102",
+      "chapter_no": 102,
+      "title": "第102章 兄弟们，准备好你们的肝吧！",
+      "char_count": 2574,
+      "goal_class": "关系/阵营变化",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0103",
+      "chapter_no": 103,
+      "title": "第103章 全新宣传片",
+      "char_count": 2505,
+      "goal_class": "战斗/清除威胁",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0104",
+      "chapter_no": 104,
+      "title": "第104章 灰烬之主期待您的降临！",
+      "char_count": 2672,
+      "goal_class": "关系/阵营变化",
+      "hook": false
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0105",
+      "chapter_no": 105,
+      "title": "第105章 小群开会",
+      "char_count": 2707,
+      "goal_class": "战斗/清除威胁",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0106",
+      "chapter_no": 106,
+      "title": "第106章 咱们的公会名叫什么？",
+      "char_count": 2538,
+      "goal_class": "关系/阵营变化",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0107",
+      "chapter_no": 107,
+      "title": "第107章 哭泣祭司伊莲娜",
+      "char_count": 2576,
+      "goal_class": "战斗/清除威胁",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0108",
+      "chapter_no": 108,
+      "title": "第108章 新玩家上线",
+      "char_count": 2509,
+      "goal_class": "关系/阵营变化",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0109",
+      "chapter_no": 109,
+      "title": "第109章 奖励公告",
+      "char_count": 2598,
+      "goal_class": "关系/阵营变化",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0110",
+      "chapter_no": 110,
+      "title": "第110章 要中了！我要中了！",
+      "char_count": 2442,
+      "goal_class": "关系/阵营变化",
+      "hook": false
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0111",
+      "chapter_no": 111,
+      "title": "第111章 全服第一个公会",
+      "char_count": 2611,
+      "goal_class": "关系/阵营变化",
+      "hook": false
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0112",
+      "chapter_no": 112,
+      "title": "第112章 这藏得也太深了吧！",
+      "char_count": 2705,
+      "goal_class": "成长/解锁能力",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0113",
+      "chapter_no": 113,
+      "title": "第113章 再开个小会！",
+      "char_count": 2508,
+      "goal_class": "战斗/清除威胁",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0114",
+      "chapter_no": 114,
+      "title": "第114章 二鬼拍门",
+      "char_count": 2494,
+      "goal_class": "战斗/清除威胁",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0115",
+      "chapter_no": 115,
+      "title": "第115章 兄弟，没路了！",
+      "char_count": 2566,
+      "goal_class": "战斗/清除威胁",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0116",
+      "chapter_no": 116,
+      "title": "第116章 把他们带回分部",
+      "char_count": 2496,
+      "goal_class": "战斗/清除威胁",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0117",
+      "chapter_no": 117,
+      "title": "第117章 那岂不是能爆友军的装备了？",
+      "char_count": 2650,
+      "goal_class": "关系/阵营变化",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0118",
+      "chapter_no": 118,
+      "title": "第118章 吞噬使徒的技能组",
+      "char_count": 2511,
+      "goal_class": "成长/解锁能力",
+      "hook": false
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0119",
+      "chapter_no": 119,
+      "title": "第119章 手里有粮，心里不慌",
+      "char_count": 2836,
+      "goal_class": "成长/解锁能力",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0120",
+      "chapter_no": 120,
+      "title": "第120章 需要抓点新NPC了",
+      "char_count": 2649,
+      "goal_class": "关系/阵营变化",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0121",
+      "chapter_no": 121,
+      "title": "第121章 迟来的援军",
+      "char_count": 2656,
+      "goal_class": "关系/阵营变化",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0122",
+      "chapter_no": 122,
+      "title": "第122章 姬珞的隐藏职业分析帖",
+      "char_count": 2467,
+      "goal_class": "战斗/清除威胁",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0123",
+      "chapter_no": 123,
+      "title": "第123章 灰烬使徒的新技能",
+      "char_count": 2360,
+      "goal_class": "成长/解锁能力",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0124",
+      "chapter_no": 124,
+      "title": "第124章 邪教徒分部",
+      "char_count": 2559,
+      "goal_class": "关系/阵营变化",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0125",
+      "chapter_no": 125,
+      "title": "第125章 深渊的潜伏者",
+      "char_count": 2374,
+      "goal_class": "经营/建设体系",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0126",
+      "chapter_no": 126,
+      "title": "第126章 投入深渊的怀抱",
+      "char_count": 2512,
+      "goal_class": "关系/阵营变化",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0127",
+      "chapter_no": 127,
+      "title": "第127章 这个世界真的没救了",
+      "char_count": 2587,
+      "goal_class": "关系/阵营变化",
+      "hook": false
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0128",
+      "chapter_no": 128,
+      "title": "第128章 隐藏职业：堕落教徒",
+      "char_count": 2573,
+      "goal_class": "经营/建设体系",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0129",
+      "chapter_no": 129,
+      "title": "第129章 果然表哥也不简单！",
+      "char_count": 2754,
+      "goal_class": "战斗/清除威胁",
+      "hook": false
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0130",
+      "chapter_no": 130,
+      "title": "第130章 废土神明档案",
+      "char_count": 2543,
+      "goal_class": "关系/阵营变化",
+      "hook": false
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0131",
+      "chapter_no": 131,
+      "title": "第131章 首测五人组的开荒行动",
+      "char_count": 2575,
+      "goal_class": "战斗/清除威胁",
+      "hook": false
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0132",
+      "chapter_no": 132,
+      "title": "第132章 Boss要跑路了！",
+      "char_count": 2501,
+      "goal_class": "战斗/清除威胁",
+      "hook": false
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0133",
+      "chapter_no": 133,
+      "title": "第133章 高玩的未雨绸缪",
+      "char_count": 2485,
+      "goal_class": "战斗/清除威胁",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0134",
+      "chapter_no": 134,
+      "title": "第134章 变异犬王",
+      "char_count": 2686,
+      "goal_class": "战斗/清除威胁",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0135",
+      "chapter_no": 135,
+      "title": "第135章 卧底露馅了？",
+      "char_count": 2594,
+      "goal_class": "战斗/清除威胁",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0136",
+      "chapter_no": 136,
+      "title": "第136章 来自雾镇的情报",
+      "char_count": 2704,
+      "goal_class": "生存/脱险",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0137",
+      "chapter_no": 137,
+      "title": "第137章 能联系上就有鬼了",
+      "char_count": 2462,
+      "goal_class": "生存/脱险",
+      "hook": false
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0138",
+      "chapter_no": 138,
+      "title": "第138章 你们是不是在撒谎",
+      "char_count": 2502,
+      "goal_class": "关系/阵营变化",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0139",
+      "chapter_no": 139,
+      "title": "第139章 大祭司发话了",
+      "char_count": 2603,
+      "goal_class": "关系/阵营变化",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0140",
+      "chapter_no": 140,
+      "title": "第140章 卧底日记第二期",
+      "char_count": 2443,
+      "goal_class": "关系/阵营变化",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0141",
+      "chapter_no": 141,
+      "title": "第141章 第四天灾的恐怖产能",
+      "char_count": 2465,
+      "goal_class": "关系/阵营变化",
+      "hook": false
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0142",
+      "chapter_no": 142,
+      "title": "第142章 也算是开了个好头",
+      "char_count": 2452,
+      "goal_class": "战斗/清除威胁",
+      "hook": false
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0143",
+      "chapter_no": 143,
+      "title": "第143章 嘉豪的宏观经济理论",
+      "char_count": 2481,
+      "goal_class": "经营/建设体系",
+      "hook": false
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0144",
+      "chapter_no": 144,
+      "title": "第144章 怪不得你是会长呢！",
+      "char_count": 2431,
+      "goal_class": "关系/阵营变化",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0145",
+      "chapter_no": 145,
+      "title": "第145章 祝福他们吧",
+      "char_count": 2743,
+      "goal_class": "战斗/清除威胁",
+      "hook": false
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0146",
+      "chapter_no": 146,
+      "title": "第146章 重建中的雾镇",
+      "char_count": 2468,
+      "goal_class": "关系/阵营变化",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0147",
+      "chapter_no": 147,
+      "title": "第147章 大祭司的方法果然管用！",
+      "char_count": 2456,
+      "goal_class": "关系/阵营变化",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0148",
+      "chapter_no": 148,
+      "title": "第148章 雾镇骑士，非亚斯",
+      "char_count": 2548,
+      "goal_class": "关系/阵营变化",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0149",
+      "chapter_no": 149,
+      "title": "第149章 这群人绝对是反派",
+      "char_count": 2623,
+      "goal_class": "关系/阵营变化",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0150",
+      "chapter_no": 150,
+      "title": "第150章 把剑收回去！",
+      "char_count": 2455,
+      "goal_class": "关系/阵营变化",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0151",
+      "chapter_no": 151,
+      "title": "第151章 凛冬城的威胁",
+      "char_count": 2541,
+      "goal_class": "经营/建设体系",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0152",
+      "chapter_no": 152,
+      "title": "第152章 主线任务已更新",
+      "char_count": 2700,
+      "goal_class": "关系/阵营变化",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0153",
+      "chapter_no": 153,
+      "title": "第153章 策划疯了！",
+      "char_count": 2547,
+      "goal_class": "战斗/清除威胁",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0154",
+      "chapter_no": 154,
+      "title": "第154章 还可以这样算？",
+      "char_count": 2707,
+      "goal_class": "战斗/清除威胁",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0155",
+      "chapter_no": 155,
+      "title": "第155章 当然，你也在名单中",
+      "char_count": 2442,
+      "goal_class": "关系/阵营变化",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0156",
+      "chapter_no": 156,
+      "title": "第156章 去凛冬城享福喽！",
+      "char_count": 2604,
+      "goal_class": "关系/阵营变化",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0157",
+      "chapter_no": 157,
+      "title": "第157章 给我打！",
+      "char_count": 2523,
+      "goal_class": "战斗/清除威胁",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0158",
+      "chapter_no": 158,
+      "title": "第158章 你们好大的胆子！",
+      "char_count": 2608,
+      "goal_class": "关系/阵营变化",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0159",
+      "chapter_no": 159,
+      "title": "第159章 请赐予我突破重围的力量吧",
+      "char_count": 2497,
+      "goal_class": "关系/阵营变化",
+      "hook": false
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0160",
+      "chapter_no": 160,
+      "title": "第160章 要是首测大佬在就好了",
+      "char_count": 2759,
+      "goal_class": "关系/阵营变化",
+      "hook": false
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0161",
+      "chapter_no": 161,
+      "title": "第161章 终于赶上了",
+      "char_count": 2500,
+      "goal_class": "战斗/清除威胁",
+      "hook": false
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0162",
+      "chapter_no": 162,
+      "title": "第162章 雾镇果然投靠了深渊！",
+      "char_count": 2602,
+      "goal_class": "战斗/清除威胁",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0163",
+      "chapter_no": 163,
+      "title": "第163章 异界版“三英战吕布”",
+      "char_count": 2499,
+      "goal_class": "战斗/清除威胁",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0164",
+      "chapter_no": 164,
+      "title": "第164章 还剩最后一个",
+      "char_count": 2547,
+      "goal_class": "关系/阵营变化",
+      "hook": false
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0165",
+      "chapter_no": 165,
+      "title": "第165章 第一会长的含金量",
+      "char_count": 2426,
+      "goal_class": "关系/阵营变化",
+      "hook": false
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0166",
+      "chapter_no": 166,
+      "title": "第166章 死腿！再给我跑快点啊！",
+      "char_count": 2563,
+      "goal_class": "战斗/清除威胁",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0167",
+      "chapter_no": 167,
+      "title": "第167章 诡异的邪教仪式",
+      "char_count": 2591,
+      "goal_class": "战斗/清除威胁",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0168",
+      "chapter_no": 168,
+      "title": "第168章 遇到熟人了",
+      "char_count": 2623,
+      "goal_class": "关系/阵营变化",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0169",
+      "chapter_no": 169,
+      "title": "第169章 队长大人！我举报！",
+      "char_count": 2589,
+      "goal_class": "战斗/清除威胁",
+      "hook": false
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0170",
+      "chapter_no": 170,
+      "title": "第170章 主线任务已完成",
+      "char_count": 2528,
+      "goal_class": "战斗/清除威胁",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0171",
+      "chapter_no": 171,
+      "title": "第171章 感谢凛冬城的馈赠",
+      "char_count": 2582,
+      "goal_class": "经营/建设体系",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0172",
+      "chapter_no": 172,
+      "title": "第172章 诡异的镇子",
+      "char_count": 2441,
+      "goal_class": "战斗/清除威胁",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0173",
+      "chapter_no": 173,
+      "title": "第173章 羽镇",
+      "char_count": 2494,
+      "goal_class": "关系/阵营变化",
+      "hook": false
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0174",
+      "chapter_no": 174,
+      "title": "第174章 你们就等着律师函吧！",
+      "char_count": 2540,
+      "goal_class": "关系/阵营变化",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0175",
+      "chapter_no": 175,
+      "title": "第175章 报告长官，我是胆小鬼",
+      "char_count": 2517,
+      "goal_class": "关系/阵营变化",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0176",
+      "chapter_no": 176,
+      "title": "第176章 传奇卧底进群",
+      "char_count": 2498,
+      "goal_class": "探索/发现规则",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0177",
+      "chapter_no": 177,
+      "title": "第177章 你刚才是不是口误了？",
+      "char_count": 2517,
+      "goal_class": "战斗/清除威胁",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0178",
+      "chapter_no": 178,
+      "title": "第178章 老姐，你怎么看？",
+      "char_count": 2462,
+      "goal_class": "战斗/清除威胁",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0179",
+      "chapter_no": 179,
+      "title": "第179章 驱虎吞狼",
+      "char_count": 2563,
+      "goal_class": "战斗/清除威胁",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0180",
+      "chapter_no": 180,
+      "title": "第180章 马喽的计划",
+      "char_count": 2505,
+      "goal_class": "战斗/清除威胁",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0181",
+      "chapter_no": 181,
+      "title": "第181章 有多诡异？",
+      "char_count": 2465,
+      "goal_class": "战斗/清除威胁",
+      "hook": false
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0182",
+      "chapter_no": 182,
+      "title": "第182章 陆子野：我来！",
+      "char_count": 2530,
+      "goal_class": "关系/阵营变化",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0183",
+      "chapter_no": 183,
+      "title": "第183章 你们说的是羽镇吧？",
+      "char_count": 2474,
+      "goal_class": "战斗/清除威胁",
+      "hook": false
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0184",
+      "chapter_no": 184,
+      "title": "第184章 这其中一定有蹊跷",
+      "char_count": 2542,
+      "goal_class": "关系/阵营变化",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0185",
+      "chapter_no": 185,
+      "title": "第185章 羽镇探索小队",
+      "char_count": 2429,
+      "goal_class": "探索/发现规则",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0186",
+      "chapter_no": 186,
+      "title": "第186章 远道而来的客人们",
+      "char_count": 2534,
+      "goal_class": "关系/阵营变化",
+      "hook": false
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0187",
+      "chapter_no": 187,
+      "title": "第187章 我的号被人盗了！",
+      "char_count": 2588,
+      "goal_class": "关系/阵营变化",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0188",
+      "chapter_no": 188,
+      "title": "第188章 猫哥，宫廷玉液酒？",
+      "char_count": 2538,
+      "goal_class": "关系/阵营变化",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0189",
+      "chapter_no": 189,
+      "title": "第189章 先把他们集火了！",
+      "char_count": 2482,
+      "goal_class": "关系/阵营变化",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0190",
+      "chapter_no": 190,
+      "title": "第190章 这怪有点弱啊？",
+      "char_count": 2459,
+      "goal_class": "战斗/清除威胁",
+      "hook": false
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0191",
+      "chapter_no": 191,
+      "title": "第191章 苍白之螨",
+      "char_count": 2638,
+      "goal_class": "战斗/清除威胁",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0192",
+      "chapter_no": 192,
+      "title": "第192章 不好，队伍里有内鬼！",
+      "char_count": 2541,
+      "goal_class": "关系/阵营变化",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0193",
+      "chapter_no": 193,
+      "title": "第193章 羽镇大逃亡",
+      "char_count": 2592,
+      "goal_class": "生存/脱险",
+      "hook": false
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0194",
+      "chapter_no": 194,
+      "title": "第194章 胜利的微笑",
+      "char_count": 2603,
+      "goal_class": "生存/脱险",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0195",
+      "chapter_no": 195,
+      "title": "第195章 邪教徒的真正目的",
+      "char_count": 2569,
+      "goal_class": "战斗/清除威胁",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0196",
+      "chapter_no": 196,
+      "title": "第196章 苍白之螨的弱点",
+      "char_count": 2601,
+      "goal_class": "关系/阵营变化",
+      "hook": false
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0197",
+      "chapter_no": 197,
+      "title": "第197章 兄弟你好烫",
+      "char_count": 2477,
+      "goal_class": "关系/阵营变化",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0198",
+      "chapter_no": 198,
+      "title": "第198章 修女姐姐是大家的",
+      "char_count": 2411,
+      "goal_class": "关系/阵营变化",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0199",
+      "chapter_no": 199,
+      "title": "第199章 姬珞去哪了？",
+      "char_count": 2435,
+      "goal_class": "战斗/清除威胁",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0200",
+      "chapter_no": 200,
+      "title": "第200章 卧底日记第三期",
+      "char_count": 2696,
+      "goal_class": "战斗/清除威胁",
+      "hook": false
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0201",
+      "chapter_no": 201,
+      "title": "第201章 隐藏职业的诱惑",
+      "char_count": 2459,
+      "goal_class": "关系/阵营变化",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0202",
+      "chapter_no": 202,
+      "title": "第202章 全息游戏的副作用这么大吗？",
+      "char_count": 2614,
+      "goal_class": "战斗/清除威胁",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0203",
+      "chapter_no": 203,
+      "title": "第203章 老路不会是变态吧？",
+      "char_count": 2573,
+      "goal_class": "战斗/清除威胁",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0204",
+      "chapter_no": 204,
+      "title": "第204章 真拿你们没办法",
+      "char_count": 2478,
+      "goal_class": "战斗/清除威胁",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0205",
+      "chapter_no": 205,
+      "title": "第205章 新地图：灰崖镇",
+      "char_count": 2629,
+      "goal_class": "战斗/清除威胁",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0206",
+      "chapter_no": 206,
+      "title": "第206章 我们是从雾镇来的",
+      "char_count": 2438,
+      "goal_class": "战斗/清除威胁",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0207",
+      "chapter_no": 207,
+      "title": "第207章 咱们刚才讲到哪了？",
+      "char_count": 2669,
+      "goal_class": "战斗/清除威胁",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0208",
+      "chapter_no": 208,
+      "title": "第208章 终将熄灭的蜡烛",
+      "char_count": 2591,
+      "goal_class": "关系/阵营变化",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0209",
+      "chapter_no": 209,
+      "title": "第209章 马喽：我真不是人啊！",
+      "char_count": 2434,
+      "goal_class": "关系/阵营变化",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0210",
+      "chapter_no": 210,
+      "title": "第210章 这就是凛冬城的底蕴吗？",
+      "char_count": 2560,
+      "goal_class": "战斗/清除威胁",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0211",
+      "chapter_no": 211,
+      "title": "第211章 凯里尔斯",
+      "char_count": 2588,
+      "goal_class": "关系/阵营变化",
+      "hook": false
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0212",
+      "chapter_no": 212,
+      "title": "第212章 大人教训得是",
+      "char_count": 2450,
+      "goal_class": "战斗/清除威胁",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0213",
+      "chapter_no": 213,
+      "title": "第213章 马喽这是要自爆了？",
+      "char_count": 2452,
+      "goal_class": "战斗/清除威胁",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0214",
+      "chapter_no": 214,
+      "title": "第214章 大人，这不符合规矩吧？",
+      "char_count": 2459,
+      "goal_class": "战斗/清除威胁",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0215",
+      "chapter_no": 215,
+      "title": "第215章 哭不出来给你们挂论坛上！",
+      "char_count": 2560,
+      "goal_class": "关系/阵营变化",
+      "hook": false
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0216",
+      "chapter_no": 216,
+      "title": "第216章 你出去干嘛？",
+      "char_count": 2415,
+      "goal_class": "战斗/清除威胁",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0217",
+      "chapter_no": 217,
+      "title": "第217章 凯里尔斯的试探",
+      "char_count": 2442,
+      "goal_class": "战斗/清除威胁",
+      "hook": false
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0218",
+      "chapter_no": 218,
+      "title": "第218章 真把自己当根葱了！",
+      "char_count": 2473,
+      "goal_class": "战斗/清除威胁",
+      "hook": false
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0219",
+      "chapter_no": 219,
+      "title": "第219章 嘉豪的紧急情报！",
+      "char_count": 2380,
+      "goal_class": "关系/阵营变化",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0220",
+      "chapter_no": 220,
+      "title": "第220章 意料之外的变数",
+      "char_count": 2577,
+      "goal_class": "战斗/清除威胁",
+      "hook": false
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0221",
+      "chapter_no": 221,
+      "title": "第221章 欧皇出列！",
+      "char_count": 2502,
+      "goal_class": "战斗/清除威胁",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0222",
+      "chapter_no": 222,
+      "title": "第222章 姬珞的最终后手",
+      "char_count": 2487,
+      "goal_class": "战斗/清除威胁",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0223",
+      "chapter_no": 223,
+      "title": "第223章 马神王一眼瞪死二阶灾厄",
+      "char_count": 2468,
+      "goal_class": "战斗/清除威胁",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0224",
+      "chapter_no": 224,
+      "title": "第224章 还好昨天的套路够阴",
+      "char_count": 2461,
+      "goal_class": "战斗/清除威胁",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0225",
+      "chapter_no": 225,
+      "title": "第225章 什么？NPC给我们发坐骑了？",
+      "char_count": 2552,
+      "goal_class": "战斗/清除威胁",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0226",
+      "chapter_no": 226,
+      "title": "第226章 黑森林分部的早会环节",
+      "char_count": 2460,
+      "goal_class": "战斗/清除威胁",
+      "hook": false
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0227",
+      "chapter_no": 227,
+      "title": "第227章 简直荒谬！",
+      "char_count": 2410,
+      "goal_class": "战斗/清除威胁",
+      "hook": false
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0228",
+      "chapter_no": 228,
+      "title": "第228章 你也配教我们做事？",
+      "char_count": 2640,
+      "goal_class": "战斗/清除威胁",
+      "hook": false
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0229",
+      "chapter_no": 229,
+      "title": "第229章 手机哥捅马蜂窝了？",
+      "char_count": 2447,
+      "goal_class": "战斗/清除威胁",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0230",
+      "chapter_no": 230,
+      "title": "第230章 抢功劳的来了",
+      "char_count": 2667,
+      "goal_class": "战斗/清除威胁",
+      "hook": false
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0231",
+      "chapter_no": 231,
+      "title": "第231章 大祭司你一定要稳重啊！",
+      "char_count": 2597,
+      "goal_class": "战斗/清除威胁",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0232",
+      "chapter_no": 232,
+      "title": "第232章 泣血岭双雄",
+      "char_count": 2716,
+      "goal_class": "关系/阵营变化",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0233",
+      "chapter_no": 233,
+      "title": "第233章 咱们出发吧！",
+      "char_count": 2548,
+      "goal_class": "战斗/清除威胁",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0234",
+      "chapter_no": 234,
+      "title": "第234章 兵临雾镇！大戏正式开幕！",
+      "char_count": 2708,
+      "goal_class": "战斗/清除威胁",
+      "hook": false
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0235",
+      "chapter_no": 235,
+      "title": "第235章 好你个狡猾的林深！",
+      "char_count": 2788,
+      "goal_class": "探索/发现规则",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0236",
+      "chapter_no": 236,
+      "title": "第236章 发现目标！",
+      "char_count": 2511,
+      "goal_class": "战斗/清除威胁",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0237",
+      "chapter_no": 237,
+      "title": "第237章 邪教徒的斥候？",
+      "char_count": 2614,
+      "goal_class": "战斗/清除威胁",
+      "hook": false
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0238",
+      "chapter_no": 238,
+      "title": "第238章 这局，我们必赢！",
+      "char_count": 2492,
+      "goal_class": "战斗/清除威胁",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0239",
+      "chapter_no": 239,
+      "title": "第239章 敌袭！",
+      "char_count": 2654,
+      "goal_class": "战斗/清除威胁",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0240",
+      "chapter_no": 240,
+      "title": "第240章 恩凯祭司的决断",
+      "char_count": 2460,
+      "goal_class": "战斗/清除威胁",
+      "hook": false
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0241",
+      "chapter_no": 241,
+      "title": "第241章 剧本崩了啊！",
+      "char_count": 2622,
+      "goal_class": "战斗/清除威胁",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0242",
+      "chapter_no": 242,
+      "title": "第242章 黑森林的兄弟干得漂亮！",
+      "char_count": 2482,
+      "goal_class": "战斗/清除威胁",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0243",
+      "chapter_no": 243,
+      "title": "第243章 祭司大人神机妙算！",
+      "char_count": 2556,
+      "goal_class": "战斗/清除威胁",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0244",
+      "chapter_no": 244,
+      "title": "第244章 恐惧使徒登场",
+      "char_count": 2523,
+      "goal_class": "战斗/清除威胁",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0245",
+      "chapter_no": 245,
+      "title": "第245章 露出破绽了吧！",
+      "char_count": 2448,
+      "goal_class": "战斗/清除威胁",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0246",
+      "chapter_no": 246,
+      "title": "第246章 史诗级武器？",
+      "char_count": 2505,
+      "goal_class": "战斗/清除威胁",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0247",
+      "chapter_no": 247,
+      "title": "第247章 下一个轮到你了",
+      "char_count": 2555,
+      "goal_class": "战斗/清除威胁",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0248",
+      "chapter_no": 248,
+      "title": "第248章 不稳定的三阶",
+      "char_count": 2570,
+      "goal_class": "战斗/清除威胁",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0249",
+      "chapter_no": 249,
+      "title": "第249章 陆子野倒了？",
+      "char_count": 2530,
+      "goal_class": "战斗/清除威胁",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0250",
+      "chapter_no": 250,
+      "title": "第250章 老姬，快出来救我！",
+      "char_count": 2510,
+      "goal_class": "战斗/清除威胁",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0251",
+      "chapter_no": 251,
+      "title": "第251章 他们不是邪教徒？",
+      "char_count": 2477,
+      "goal_class": "战斗/清除威胁",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0252",
+      "chapter_no": 252,
+      "title": "第252章 你们的废土人生，到此为止了！",
+      "char_count": 2462,
+      "goal_class": "战斗/清除威胁",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0253",
+      "chapter_no": 253,
+      "title": "第253章 再加上我呢？",
+      "char_count": 2510,
+      "goal_class": "战斗/清除威胁",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0254",
+      "chapter_no": 254,
+      "title": "第254章 凛冬城第一抗压王",
+      "char_count": 2470,
+      "goal_class": "战斗/清除威胁",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0255",
+      "chapter_no": 255,
+      "title": "第255章 要不偷偷踢他一脚？",
+      "char_count": 2456,
+      "goal_class": "战斗/清除威胁",
+      "hook": false
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0256",
+      "chapter_no": 256,
+      "title": "第256章 明白本祭司的苦心了吗？",
+      "char_count": 2568,
+      "goal_class": "战斗/清除威胁",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0257",
+      "chapter_no": 257,
+      "title": "第257章 这小子他不傻！",
+      "char_count": 2635,
+      "goal_class": "战斗/清除威胁",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0258",
+      "chapter_no": 258,
+      "title": "第258章 凯里尔斯！你这个恶魔！",
+      "char_count": 2515,
+      "goal_class": "战斗/清除威胁",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0259",
+      "chapter_no": 259,
+      "title": "第259章 那两个泣血岭的兄弟呢？",
+      "char_count": 2467,
+      "goal_class": "战斗/清除威胁",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0260",
+      "chapter_no": 260,
+      "title": "第260章 所有人！准备作战！",
+      "char_count": 2528,
+      "goal_class": "战斗/清除威胁",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0261",
+      "chapter_no": 261,
+      "title": "第261章 苦主找上门来了？",
+      "char_count": 2514,
+      "goal_class": "战斗/清除威胁",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0262",
+      "chapter_no": 262,
+      "title": "第262章 为神明战死是骑士的荣耀",
+      "char_count": 2740,
+      "goal_class": "战斗/清除威胁",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0263",
+      "chapter_no": 263,
+      "title": "第263章 队长！带他们走！",
+      "char_count": 2607,
+      "goal_class": "战斗/清除威胁",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0264",
+      "chapter_no": 264,
+      "title": "第264章 选择与后果",
+      "char_count": 2597,
+      "goal_class": "战斗/清除威胁",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0265",
+      "chapter_no": 265,
+      "title": "第265章 我们真的能走吗？",
+      "char_count": 2503,
+      "goal_class": "生存/脱险",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0266",
+      "chapter_no": 266,
+      "title": "第266章 让我们杀回去！",
+      "char_count": 2661,
+      "goal_class": "战斗/清除威胁",
+      "hook": false
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0267",
+      "chapter_no": 267,
+      "title": "第267章 所以你之前骂的也是我吧？",
+      "char_count": 2537,
+      "goal_class": "战斗/清除威胁",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0268",
+      "chapter_no": 268,
+      "title": "第268章 准备突围",
+      "char_count": 2475,
+      "goal_class": "战斗/清除威胁",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0269",
+      "chapter_no": 269,
+      "title": "第269章 以为这样就能逃掉吗？",
+      "char_count": 2549,
+      "goal_class": "战斗/清除威胁",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0270",
+      "chapter_no": 270,
+      "title": "第270章 这就是凛冬城的天才骑士？",
+      "char_count": 2642,
+      "goal_class": "战斗/清除威胁",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0271",
+      "chapter_no": 271,
+      "title": "第271章 不能再拖了！",
+      "char_count": 2510,
+      "goal_class": "战斗/清除威胁",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0272",
+      "chapter_no": 272,
+      "title": "第272章 嘉总，给我撞过去！",
+      "char_count": 2486,
+      "goal_class": "战斗/清除威胁",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0273",
+      "chapter_no": 273,
+      "title": "第273章 你们到底是谁！",
+      "char_count": 2517,
+      "goal_class": "战斗/清除威胁",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0274",
+      "chapter_no": 274,
+      "title": "第274章 难道身份暴露了？",
+      "char_count": 2657,
+      "goal_class": "关系/阵营变化",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0275",
+      "chapter_no": 275,
+      "title": "第275章 这道理，还是你们教会我的！",
+      "char_count": 2593,
+      "goal_class": "战斗/清除威胁",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0276",
+      "chapter_no": 276,
+      "title": "第276章 果然，游戏会让人心情舒畅！",
+      "char_count": 2633,
+      "goal_class": "战斗/清除威胁",
+      "hook": false
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0277",
+      "chapter_no": 277,
+      "title": "第277章 马喽去哪了？",
+      "char_count": 2462,
+      "goal_class": "战斗/清除威胁",
+      "hook": false
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0278",
+      "chapter_no": 278,
+      "title": "第278章 再临灰崖镇",
+      "char_count": 2475,
+      "goal_class": "关系/阵营变化",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0279",
+      "chapter_no": 279,
+      "title": "第279章 快去叫祭司大人",
+      "char_count": 2597,
+      "goal_class": "战斗/清除威胁",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0280",
+      "chapter_no": 280,
+      "title": "第280章 小伙子，你也是！",
+      "char_count": 2475,
+      "goal_class": "关系/阵营变化",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0281",
+      "chapter_no": 281,
+      "title": "第281章 主角",
+      "char_count": 2363,
+      "goal_class": "战斗/清除威胁",
+      "hook": false
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0282",
+      "chapter_no": 282,
+      "title": "第282章 还有一件事",
+      "char_count": 2442,
+      "goal_class": "关系/阵营变化",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0283",
+      "chapter_no": 283,
+      "title": "第283章 给我注册一个官方账号",
+      "char_count": 2563,
+      "goal_class": "经营/建设体系",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0284",
+      "chapter_no": 284,
+      "title": "第284章 泣血岭的幸存者？",
+      "char_count": 2666,
+      "goal_class": "战斗/清除威胁",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0285",
+      "chapter_no": 285,
+      "title": "第285章 大祭司的招安计划",
+      "char_count": 2484,
+      "goal_class": "战斗/清除威胁",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0286",
+      "chapter_no": 286,
+      "title": "第286章 祭司大人，让您受委屈了！",
+      "char_count": 2475,
+      "goal_class": "战斗/清除威胁",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0287",
+      "chapter_no": 287,
+      "title": "第287章 根本没有这样的邪教徒！",
+      "char_count": 2551,
+      "goal_class": "战斗/清除威胁",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0288",
+      "chapter_no": 288,
+      "title": "第288章 义父！我不明白！",
+      "char_count": 2536,
+      "goal_class": "关系/阵营变化",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0289",
+      "chapter_no": 289,
+      "title": "第289章 圣主，求您看看我！",
+      "char_count": 2587,
+      "goal_class": "生存/脱险",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0290",
+      "chapter_no": 290,
+      "title": "第290章 去大群里摇人！",
+      "char_count": 2676,
+      "goal_class": "关系/阵营变化",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0291",
+      "chapter_no": 291,
+      "title": "第291章 马喽的帖子",
+      "char_count": 2546,
+      "goal_class": "战斗/清除威胁",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0292",
+      "chapter_no": 292,
+      "title": "第292章 凛冬城主线集锦",
+      "char_count": 2538,
+      "goal_class": "战斗/清除威胁",
+      "hook": false
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0293",
+      "chapter_no": 293,
+      "title": "第293章 老子终于洗白了！",
+      "char_count": 2548,
+      "goal_class": "关系/阵营变化",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0294",
+      "chapter_no": 294,
+      "title": "第294章 狗策划！老子跟你势不两立！",
+      "char_count": 2577,
+      "goal_class": "战斗/清除威胁",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0295",
+      "chapter_no": 295,
+      "title": "第295章 可恶，我也要转职邪教徒！",
+      "char_count": 2386,
+      "goal_class": "关系/阵营变化",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0296",
+      "chapter_no": 296,
+      "title": "第296章 安静的灰崖镇",
+      "char_count": 2463,
+      "goal_class": "战斗/清除威胁",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0297",
+      "chapter_no": 297,
+      "title": "第297章 凛冬城的大人物",
+      "char_count": 2550,
+      "goal_class": "战斗/清除威胁",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0298",
+      "chapter_no": 298,
+      "title": "第298章 他是我的朋友",
+      "char_count": 2492,
+      "goal_class": "战斗/清除威胁",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0299",
+      "chapter_no": 299,
+      "title": "第299章 凯里尔斯的邀请",
+      "char_count": 2533,
+      "goal_class": "关系/阵营变化",
+      "hook": false
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0300",
+      "chapter_no": 300,
+      "title": "第300章 我的一个NPC朋友",
+      "char_count": 2551,
+      "goal_class": "关系/阵营变化",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0301",
+      "chapter_no": 301,
+      "title": "第301章 这帮邪教徒属耗子的",
+      "char_count": 2435,
+      "goal_class": "战斗/清除威胁",
+      "hook": false
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0302",
+      "chapter_no": 302,
+      "title": "第302章 可惜没有炼金炸弹",
+      "char_count": 2499,
+      "goal_class": "战斗/清除威胁",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0303",
+      "chapter_no": 303,
+      "title": "第303章 黑森林分部的至宝",
+      "char_count": 2484,
+      "goal_class": "经营/建设体系",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0304",
+      "chapter_no": 304,
+      "title": "第304章 新任祭司",
+      "char_count": 2622,
+      "goal_class": "战斗/清除威胁",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0305",
+      "chapter_no": 305,
+      "title": "第305章 诡异的地下暗道",
+      "char_count": 2580,
+      "goal_class": "探索/发现规则",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0306",
+      "chapter_no": 306,
+      "title": "第306章 神明权柄",
+      "char_count": 2511,
+      "goal_class": "经营/建设体系",
+      "hook": false
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0307",
+      "chapter_no": 307,
+      "title": "第307章 矜持！一定要矜持！",
+      "char_count": 2560,
+      "goal_class": "关系/阵营变化",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0308",
+      "chapter_no": 308,
+      "title": "第308章 芜湖！起飞喽！",
+      "char_count": 2453,
+      "goal_class": "战斗/清除威胁",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0309",
+      "chapter_no": 309,
+      "title": "第309章 祝您跑图愉快！",
+      "char_count": 2425,
+      "goal_class": "战斗/清除威胁",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0310",
+      "chapter_no": 310,
+      "title": "第310章 初入凛冬城",
+      "char_count": 2461,
+      "goal_class": "探索/发现规则",
+      "hook": false
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0311",
+      "chapter_no": 311,
+      "title": "第311章 马神王，你可以的！",
+      "char_count": 2711,
+      "goal_class": "探索/发现规则",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0312",
+      "chapter_no": 312,
+      "title": "第312章 “凛冬与契约之主”的注视！",
+      "char_count": 2720,
+      "goal_class": "经营/建设体系",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0313",
+      "chapter_no": 313,
+      "title": "第313章 凯里尔斯，你回来了！",
+      "char_count": 2491,
+      "goal_class": "探索/发现规则",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0314",
+      "chapter_no": 314,
+      "title": "第314章 你错了",
+      "char_count": 2533,
+      "goal_class": "探索/发现规则",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0315",
+      "chapter_no": 315,
+      "title": "第315章 好久不见了",
+      "char_count": 2488,
+      "goal_class": "探索/发现规则",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0316",
+      "chapter_no": 316,
+      "title": "第316章 凛冬与契约之主的惩罚",
+      "char_count": 2613,
+      "goal_class": "探索/发现规则",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0317",
+      "chapter_no": 317,
+      "title": "第317章 新功能上线",
+      "char_count": 2629,
+      "goal_class": "探索/发现规则",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0318",
+      "chapter_no": 318,
+      "title": "第318章 快点链接！",
+      "char_count": 2878,
+      "goal_class": "关系/阵营变化",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0319",
+      "chapter_no": 319,
+      "title": "第319章 龙蛋帖子",
+      "char_count": 2362,
+      "goal_class": "战斗/清除威胁",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0320",
+      "chapter_no": 320,
+      "title": "第320章 黑森林图书馆系列",
+      "char_count": 2443,
+      "goal_class": "战斗/清除威胁",
+      "hook": false
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0321",
+      "chapter_no": 321,
+      "title": "第321章 废土版的捉宠游戏",
+      "char_count": 2422,
+      "goal_class": "探索/发现规则",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0322",
+      "chapter_no": 322,
+      "title": "第322章 翡翠森林",
+      "char_count": 2474,
+      "goal_class": "探索/发现规则",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0323",
+      "chapter_no": 323,
+      "title": "第323章 梦境权柄",
+      "char_count": 2488,
+      "goal_class": "战斗/清除威胁",
+      "hook": false
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0324",
+      "chapter_no": 324,
+      "title": "第324章 听说这里有一场宴会？",
+      "char_count": 2489,
+      "goal_class": "关系/阵营变化",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0325",
+      "chapter_no": 325,
+      "title": "第325章 凯哥你别跟我客气！",
+      "char_count": 2494,
+      "goal_class": "关系/阵营变化",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0326",
+      "chapter_no": 326,
+      "title": "第326章 红衣大主教",
+      "char_count": 2560,
+      "goal_class": "探索/发现规则",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0327",
+      "chapter_no": 327,
+      "title": "第327章 神明的作战计划",
+      "char_count": 2397,
+      "goal_class": "战斗/清除威胁",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0328",
+      "chapter_no": 328,
+      "title": "第328章 神明大人在拖延时间",
+      "char_count": 2455,
+      "goal_class": "战斗/清除威胁",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0329",
+      "chapter_no": 329,
+      "title": "第329章 四测的时间规划",
+      "char_count": 2594,
+      "goal_class": "关系/阵营变化",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0330",
+      "chapter_no": 330,
+      "title": "第330章 龙蛋拯救计划",
+      "char_count": 2483,
+      "goal_class": "战斗/清除威胁",
+      "hook": false
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0331",
+      "chapter_no": 331,
+      "title": "第331章 别逗你姬弟笑了行吗？",
+      "char_count": 2407,
+      "goal_class": "战斗/清除威胁",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0332",
+      "chapter_no": 332,
+      "title": "第332章 姬璃的符文小测试",
+      "char_count": 2529,
+      "goal_class": "成长/解锁能力",
+      "hook": false
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0333",
+      "chapter_no": 333,
+      "title": "第333章 又能起飞了吗？",
+      "char_count": 2511,
+      "goal_class": "经营/建设体系",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0334",
+      "chapter_no": 334,
+      "title": "第334章 主线任务更新",
+      "char_count": 2581,
+      "goal_class": "经营/建设体系",
+      "hook": false
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0335",
+      "chapter_no": 335,
+      "title": "第335章 这就是你的人生吗？",
+      "char_count": 2457,
+      "goal_class": "战斗/清除威胁",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0336",
+      "chapter_no": 336,
+      "title": "第336章 开始行动的各大公会",
+      "char_count": 2618,
+      "goal_class": "关系/阵营变化",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0337",
+      "chapter_no": 337,
+      "title": "第337章 姬珞的新发现",
+      "char_count": 2559,
+      "goal_class": "成长/解锁能力",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0338",
+      "chapter_no": 338,
+      "title": "第338章 有难度的挑战",
+      "char_count": 2463,
+      "goal_class": "战斗/清除威胁",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0339",
+      "chapter_no": 339,
+      "title": "第339章 让笑子哥去看守龙蛋？",
+      "char_count": 2457,
+      "goal_class": "关系/阵营变化",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0340",
+      "chapter_no": 340,
+      "title": "第340章 这是正规游戏吧？",
+      "char_count": 2549,
+      "goal_class": "生存/脱险",
+      "hook": false
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0341",
+      "chapter_no": 341,
+      "title": "第341章 林深VS邪教徒大祭司",
+      "char_count": 2462,
+      "goal_class": "战斗/清除威胁",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0342",
+      "chapter_no": 342,
+      "title": "第342章 庆典快开始了",
+      "char_count": 2483,
+      "goal_class": "关系/阵营变化",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0343",
+      "chapter_no": 343,
+      "title": "第343章 能屈能伸，方为神王！",
+      "char_count": 2472,
+      "goal_class": "成长/解锁能力",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0344",
+      "chapter_no": 344,
+      "title": "第344章 庆典",
+      "char_count": 2565,
+      "goal_class": "战斗/清除威胁",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0345",
+      "chapter_no": 345,
+      "title": "第345章 交朋友是一件正式的事情",
+      "char_count": 2499,
+      "goal_class": "战斗/清除威胁",
+      "hook": false
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0346",
+      "chapter_no": 346,
+      "title": "第346章 我的荣幸，先生！",
+      "char_count": 2433,
+      "goal_class": "关系/阵营变化",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0347",
+      "chapter_no": 347,
+      "title": "第347章 去扮演一个英雄",
+      "char_count": 2522,
+      "goal_class": "战斗/清除威胁",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0348",
+      "chapter_no": 348,
+      "title": "第348章 凛冬城的区域，以后再来探索吧！",
+      "char_count": 2548,
+      "goal_class": "战斗/清除威胁",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0349",
+      "chapter_no": 349,
+      "title": "第349章 朋友",
+      "char_count": 2468,
+      "goal_class": "战斗/清除威胁",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0350",
+      "chapter_no": 350,
+      "title": "第350章 异兽的避难所",
+      "char_count": 2428,
+      "goal_class": "经营/建设体系",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0351",
+      "chapter_no": 351,
+      "title": "第351章 这不就是宠物副本吗？",
+      "char_count": 2499,
+      "goal_class": "关系/阵营变化",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0352",
+      "chapter_no": 352,
+      "title": "第352章 还好我早有预料！",
+      "char_count": 2621,
+      "goal_class": "战斗/清除威胁",
+      "hook": false
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0353",
+      "chapter_no": 353,
+      "title": "第353章 先吃独食再分享",
+      "char_count": 2401,
+      "goal_class": "战斗/清除威胁",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0354",
+      "chapter_no": 354,
+      "title": "第354章 抱歉马喽！",
+      "char_count": 2516,
+      "goal_class": "战斗/清除威胁",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0355",
+      "chapter_no": 355,
+      "title": "第355章 凛冬城的讨伐队伍",
+      "char_count": 2764,
+      "goal_class": "战斗/清除威胁",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0356",
+      "chapter_no": 356,
+      "title": "第356章 储物戒指",
+      "char_count": 2486,
+      "goal_class": "战斗/清除威胁",
+      "hook": false
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0357",
+      "chapter_no": 357,
+      "title": "第357章 咱们都是自己人！",
+      "char_count": 2642,
+      "goal_class": "关系/阵营变化",
+      "hook": false
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0358",
+      "chapter_no": 358,
+      "title": "第358章 散人联盟的二阶战力",
+      "char_count": 2431,
+      "goal_class": "战斗/清除威胁",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0359",
+      "chapter_no": 359,
+      "title": "第359章 难道大祭司要拿我开刀了？",
+      "char_count": 2748,
+      "goal_class": "战斗/清除威胁",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0360",
+      "chapter_no": 360,
+      "title": "第360章 小恩，你怎么回事？",
+      "char_count": 2575,
+      "goal_class": "生存/脱险",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0361",
+      "chapter_no": 361,
+      "title": "第361章 姜笑的秘密！",
+      "char_count": 2874,
+      "goal_class": "生存/脱险",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0362",
+      "chapter_no": 362,
+      "title": "第362章 大祭司智斗“姜笑”",
+      "char_count": 2450,
+      "goal_class": "战斗/清除威胁",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0363",
+      "chapter_no": 363,
+      "title": "第363章 我不够级别？",
+      "char_count": 2523,
+      "goal_class": "战斗/清除威胁",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0364",
+      "chapter_no": 364,
+      "title": "第364章 元素晶矿",
+      "char_count": 2476,
+      "goal_class": "战斗/清除威胁",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0365",
+      "chapter_no": 365,
+      "title": "第365章 没有灾厄信物？",
+      "char_count": 2570,
+      "goal_class": "生存/脱险",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0366",
+      "chapter_no": 366,
+      "title": "第366章 凛冬城派来的使者",
+      "char_count": 2458,
+      "goal_class": "关系/阵营变化",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0367",
+      "chapter_no": 367,
+      "title": "第367章 老马，你这右手是不是抽筋了？",
+      "char_count": 2623,
+      "goal_class": "战斗/清除威胁",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0368",
+      "chapter_no": 368,
+      "title": "第368章 这就是我等待一生的巨浪",
+      "char_count": 2580,
+      "goal_class": "关系/阵营变化",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0369",
+      "chapter_no": 369,
+      "title": "第369章 攻破邪教徒大门",
+      "char_count": 2443,
+      "goal_class": "关系/阵营变化",
+      "hook": false
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0370",
+      "chapter_no": 370,
+      "title": "第370章 大祭司急了",
+      "char_count": 2425,
+      "goal_class": "战斗/清除威胁",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0371",
+      "chapter_no": 371,
+      "title": "第371章 困兽犹斗",
+      "char_count": 2568,
+      "goal_class": "战斗/清除威胁",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0372",
+      "chapter_no": 372,
+      "title": "第372章 老东西！你嘲讽谁呢！",
+      "char_count": 2650,
+      "goal_class": "战斗/清除威胁",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0373",
+      "chapter_no": 373,
+      "title": "第373章 黑森林分部的新任神子",
+      "char_count": 2769,
+      "goal_class": "战斗/清除威胁",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0374",
+      "chapter_no": 374,
+      "title": "第374章 为了深渊的荣耀！",
+      "char_count": 2423,
+      "goal_class": "生存/脱险",
+      "hook": false
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0375",
+      "chapter_no": 375,
+      "title": "第375章 大祭司没有为难我",
+      "char_count": 2494,
+      "goal_class": "生存/脱险",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0376",
+      "chapter_no": 376,
+      "title": "第376章 邪神的寂静墓穴",
+      "char_count": 2678,
+      "goal_class": "生存/脱险",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0377",
+      "chapter_no": 377,
+      "title": "第377章 我真的太想当神子了！",
+      "char_count": 2490,
+      "goal_class": "战斗/清除威胁",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0378",
+      "chapter_no": 378,
+      "title": "第378章 做戏就要做全套",
+      "char_count": 2847,
+      "goal_class": "生存/脱险",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0379",
+      "chapter_no": 379,
+      "title": "第379章 快点过来，我们帮你晋升神子",
+      "char_count": 2584,
+      "goal_class": "生存/脱险",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0380",
+      "chapter_no": 380,
+      "title": "第380章 怎么听起来这么邪乎？",
+      "char_count": 2533,
+      "goal_class": "生存/脱险",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0381",
+      "chapter_no": 381,
+      "title": "第381章 墓穴天使",
+      "char_count": 2405,
+      "goal_class": "生存/脱险",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0382",
+      "chapter_no": 382,
+      "title": "第382章 你不是一个忠诚的邪教徒！",
+      "char_count": 2632,
+      "goal_class": "生存/脱险",
+      "hook": false
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0383",
+      "chapter_no": 383,
+      "title": "第383章 跑路了兄弟们！",
+      "char_count": 2546,
+      "goal_class": "战斗/清除威胁",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0384",
+      "chapter_no": 384,
+      "title": "第384章 这个老东西交给我吧",
+      "char_count": 2628,
+      "goal_class": "战斗/清除威胁",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0385",
+      "chapter_no": 385,
+      "title": "第385章 大祭司VS凛冬城指挥长",
+      "char_count": 2549,
+      "goal_class": "战斗/清除威胁",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0386",
+      "chapter_no": 386,
+      "title": "第386章 大祭司的眼神清澈了",
+      "char_count": 2483,
+      "goal_class": "战斗/清除威胁",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0387",
+      "chapter_no": 387,
+      "title": "第387章 怎么直接快进到冬天了？",
+      "char_count": 2525,
+      "goal_class": "战斗/清除威胁",
+      "hook": false
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0388",
+      "chapter_no": 388,
+      "title": "第388章 所有人跟我一起逃命吧！",
+      "char_count": 2633,
+      "goal_class": "战斗/清除威胁",
+      "hook": false
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0389",
+      "chapter_no": 389,
+      "title": "第389章 怎么还有往回跑的邪教徒？",
+      "char_count": 2493,
+      "goal_class": "战斗/清除威胁",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0390",
+      "chapter_no": 390,
+      "title": "第390章 难道这下面还藏着什么宝贝？",
+      "char_count": 2624,
+      "goal_class": "战斗/清除威胁",
+      "hook": false
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0391",
+      "chapter_no": 391,
+      "title": "第391章 凛冬城的走狗，你来晚了！",
+      "char_count": 2522,
+      "goal_class": "战斗/清除威胁",
+      "hook": false
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0392",
+      "chapter_no": 392,
+      "title": "第392章 诡异的战斗",
+      "char_count": 2463,
+      "goal_class": "战斗/清除威胁",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0393",
+      "chapter_no": 393,
+      "title": "第393章 姬珞的偷蛋计划",
+      "char_count": 2561,
+      "goal_class": "关系/阵营变化",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0394",
+      "chapter_no": 394,
+      "title": "第394章 去外面贪一手！",
+      "char_count": 2449,
+      "goal_class": "战斗/清除威胁",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0395",
+      "chapter_no": 395,
+      "title": "第395章 矮子，我们又见面了！",
+      "char_count": 2565,
+      "goal_class": "战斗/清除威胁",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0396",
+      "chapter_no": 396,
+      "title": "第396章 龙蛋去哪了？",
+      "char_count": 2628,
+      "goal_class": "战斗/清除威胁",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0397",
+      "chapter_no": 397,
+      "title": "第397章 我法杖呢？",
+      "char_count": 2553,
+      "goal_class": "战斗/清除威胁",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0398",
+      "chapter_no": 398,
+      "title": "第398章 天不绝我恩凯！",
+      "char_count": 2538,
+      "goal_class": "战斗/清除威胁",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0399",
+      "chapter_no": 399,
+      "title": "第399章 大祭司败了",
+      "char_count": 2454,
+      "goal_class": "生存/脱险",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0400",
+      "chapter_no": 400,
+      "title": "第400章 最后的疑惑",
+      "char_count": 2464,
+      "goal_class": "探索/发现规则",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0401",
+      "chapter_no": 401,
+      "title": "第401章 泣血岭在布局？",
+      "char_count": 2528,
+      "goal_class": "战斗/清除威胁",
+      "hook": false
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0402",
+      "chapter_no": 402,
+      "title": "第402章 现在到你将功赎罪的时候了",
+      "char_count": 2574,
+      "goal_class": "战斗/清除威胁",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0403",
+      "chapter_no": 403,
+      "title": "第403章 《恩凯的救赎》",
+      "char_count": 2484,
+      "goal_class": "生存/脱险",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0404",
+      "chapter_no": 404,
+      "title": "第404章 来吧！为了自由！",
+      "char_count": 2736,
+      "goal_class": "关系/阵营变化",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0405",
+      "chapter_no": 405,
+      "title": "第405章 狂少的战略规划",
+      "char_count": 2509,
+      "goal_class": "关系/阵营变化",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0406",
+      "chapter_no": 406,
+      "title": "第406章 那两个祭司抓到了吗？",
+      "char_count": 2463,
+      "goal_class": "战斗/清除威胁",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0407",
+      "chapter_no": 407,
+      "title": "第407章 他说的是我们黑森林分部吗？",
+      "char_count": 2588,
+      "goal_class": "战斗/清除威胁",
+      "hook": false
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0408",
+      "chapter_no": 408,
+      "title": "第408章 隐身符文！开！",
+      "char_count": 2528,
+      "goal_class": "战斗/清除威胁",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0409",
+      "chapter_no": 409,
+      "title": "第409章 宝库也出事了？",
+      "char_count": 2518,
+      "goal_class": "探索/发现规则",
+      "hook": false
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0410",
+      "chapter_no": 410,
+      "title": "第410章 隐身符文还是空间符文？",
+      "char_count": 2437,
+      "goal_class": "战斗/清除威胁",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0411",
+      "chapter_no": 411,
+      "title": "第411章 落日",
+      "char_count": 2440,
+      "goal_class": "关系/阵营变化",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0412",
+      "chapter_no": 412,
+      "title": "第412章 “慈祥”的姬璃",
+      "char_count": 2469,
+      "goal_class": "经营/建设体系",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0413",
+      "chapter_no": 413,
+      "title": "第413章 欲戴王冠，必承其重",
+      "char_count": 2586,
+      "goal_class": "战斗/清除威胁",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0414",
+      "chapter_no": 414,
+      "title": "第414章 哪位神子？",
+      "char_count": 2527,
+      "goal_class": "战斗/清除威胁",
+      "hook": false
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0415",
+      "chapter_no": 415,
+      "title": "第415章 随他们去吧",
+      "char_count": 2517,
+      "goal_class": "关系/阵营变化",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0416",
+      "chapter_no": 416,
+      "title": "第416章 雾镇NPC们的秘密会议",
+      "char_count": 2431,
+      "goal_class": "关系/阵营变化",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0417",
+      "chapter_no": 417,
+      "title": "第417章 隐藏任务",
+      "char_count": 2548,
+      "goal_class": "经营/建设体系",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0418",
+      "chapter_no": 418,
+      "title": "第418章 神明也喜欢看乐子",
+      "char_count": 2435,
+      "goal_class": "关系/阵营变化",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0419",
+      "chapter_no": 419,
+      "title": "第419章 有些鸟儿，是注定关不住的！",
+      "char_count": 2486,
+      "goal_class": "生存/脱险",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0420",
+      "chapter_no": 420,
+      "title": "第420章 泣血岭神子",
+      "char_count": 2377,
+      "goal_class": "生存/脱险",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0421",
+      "chapter_no": 421,
+      "title": "第421章 出发！泣血岭分部！",
+      "char_count": 2505,
+      "goal_class": "生存/脱险",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0422",
+      "chapter_no": 422,
+      "title": "第422章 我们回来了！",
+      "char_count": 2432,
+      "goal_class": "关系/阵营变化",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0423",
+      "chapter_no": 423,
+      "title": "第423章 两套方案",
+      "char_count": 2446,
+      "goal_class": "关系/阵营变化",
+      "hook": false
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0424",
+      "chapter_no": 424,
+      "title": "第424章 总感觉被白嫖了！",
+      "char_count": 2551,
+      "goal_class": "经营/建设体系",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0425",
+      "chapter_no": 425,
+      "title": "第425章 四测宣传片",
+      "char_count": 2502,
+      "goal_class": "关系/阵营变化",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0426",
+      "chapter_no": 426,
+      "title": "第426章 梦开始的地方",
+      "char_count": 2568,
+      "goal_class": "战斗/清除威胁",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0427",
+      "chapter_no": 427,
+      "title": "第427章 骑飞马，喝红酒！",
+      "char_count": 2460,
+      "goal_class": "战斗/清除威胁",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0428",
+      "chapter_no": 428,
+      "title": "第428章 宣传片的结尾彩蛋",
+      "char_count": 2893,
+      "goal_class": "关系/阵营变化",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0429",
+      "chapter_no": 429,
+      "title": "第429章 狂少，你是不是打错字了？",
+      "char_count": 2407,
+      "goal_class": "关系/阵营变化",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0430",
+      "chapter_no": 430,
+      "title": "第430章 邪教徒克星",
+      "char_count": 2380,
+      "goal_class": "关系/阵营变化",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0431",
+      "chapter_no": 431,
+      "title": "第431章 招聘帖",
+      "char_count": 2335,
+      "goal_class": "关系/阵营变化",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0432",
+      "chapter_no": 432,
+      "title": "第432章 原来是友军啊！",
+      "char_count": 2528,
+      "goal_class": "经营/建设体系",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0433",
+      "chapter_no": 433,
+      "title": "第433章 买游戏舱",
+      "char_count": 2527,
+      "goal_class": "关系/阵营变化",
+      "hook": false
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0434",
+      "chapter_no": 434,
+      "title": "第434章 计划泡汤了？",
+      "char_count": 2532,
+      "goal_class": "经营/建设体系",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0435",
+      "chapter_no": 435,
+      "title": "第435章 搭建了一半的营地",
+      "char_count": 2461,
+      "goal_class": "生存/脱险",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0436",
+      "chapter_no": 436,
+      "title": "第436章 本座可是黑森林分部神子！",
+      "char_count": 2450,
+      "goal_class": "战斗/清除威胁",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0437",
+      "chapter_no": 437,
+      "title": "第437章 林恩的财务隐患",
+      "char_count": 2425,
+      "goal_class": "关系/阵营变化",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0438",
+      "chapter_no": 438,
+      "title": "第438章 我可真是个大善人啊！",
+      "char_count": 2432,
+      "goal_class": "关系/阵营变化",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0439",
+      "chapter_no": 439,
+      "title": "第439章 林恩的诉求",
+      "char_count": 2431,
+      "goal_class": "成长/解锁能力",
+      "hook": false
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0440",
+      "chapter_no": 440,
+      "title": "第440章 抽成比例不是你定的吗？",
+      "char_count": 2331,
+      "goal_class": "经营/建设体系",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0441",
+      "chapter_no": 441,
+      "title": "第441章 四测更新公告发布",
+      "char_count": 2482,
+      "goal_class": "关系/阵营变化",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0442",
+      "chapter_no": 442,
+      "title": "第442章 咱们跟《古神苏醒》联动了？",
+      "char_count": 2557,
+      "goal_class": "经营/建设体系",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0443",
+      "chapter_no": 443,
+      "title": "第443章 三体人带路党",
+      "char_count": 2446,
+      "goal_class": "经营/建设体系",
+      "hook": false
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0444",
+      "chapter_no": 444,
+      "title": "第444章 黑雾起源",
+      "char_count": 2390,
+      "goal_class": "经营/建设体系",
+      "hook": false
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0445",
+      "chapter_no": 445,
+      "title": "第445章 首测五人组齐聚",
+      "char_count": 2582,
+      "goal_class": "关系/阵营变化",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0446",
+      "chapter_no": 446,
+      "title": "第446章 你听说过《古神苏醒》吗？",
+      "char_count": 2577,
+      "goal_class": "战斗/清除威胁",
+      "hook": false
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0447",
+      "chapter_no": 447,
+      "title": "第447章 这款游戏绝对不一样！",
+      "char_count": 2432,
+      "goal_class": "关系/阵营变化",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0448",
+      "chapter_no": 448,
+      "title": "第448章 四测资格发放",
+      "char_count": 2514,
+      "goal_class": "经营/建设体系",
+      "hook": false
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0449",
+      "chapter_no": 449,
+      "title": "第449章 苟富贵，勿相忘！",
+      "char_count": 2537,
+      "goal_class": "战斗/清除威胁",
+      "hook": false
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0450",
+      "chapter_no": 450,
+      "title": "第450章 古神苏醒！启动！",
+      "char_count": 2448,
+      "goal_class": "关系/阵营变化",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0451",
+      "chapter_no": 451,
+      "title": "第451章 请选择您的降临地点",
+      "char_count": 2513,
+      "goal_class": "关系/阵营变化",
+      "hook": false
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0452",
+      "chapter_no": 452,
+      "title": "第452章 这一届的新人好像更癫啊！",
+      "char_count": 2444,
+      "goal_class": "关系/阵营变化",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0453",
+      "chapter_no": 453,
+      "title": "第453章 欢迎来到这片真实的世界",
+      "char_count": 2543,
+      "goal_class": "关系/阵营变化",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0454",
+      "chapter_no": 454,
+      "title": "第454章 这哥们真混进游戏里了？",
+      "char_count": 2400,
+      "goal_class": "关系/阵营变化",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0455",
+      "chapter_no": 455,
+      "title": "第455章 流火公会",
+      "char_count": 2470,
+      "goal_class": "关系/阵营变化",
+      "hook": false
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0456",
+      "chapter_no": 456,
+      "title": "第456章 早知道他这么有钱",
+      "char_count": 2400,
+      "goal_class": "关系/阵营变化",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0457",
+      "chapter_no": 457,
+      "title": "第457章 这NPC绝对有戏！",
+      "char_count": 2509,
+      "goal_class": "关系/阵营变化",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0458",
+      "chapter_no": 458,
+      "title": "第458章 出现了！真的是隐藏任务！",
+      "char_count": 2514,
+      "goal_class": "经营/建设体系",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0459",
+      "chapter_no": 459,
+      "title": "第459章 我成游戏主角了！",
+      "char_count": 2377,
+      "goal_class": "关系/阵营变化",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0460",
+      "chapter_no": 460,
+      "title": "第460章 泣血岭神子的“下马威”？",
+      "char_count": 2485,
+      "goal_class": "关系/阵营变化",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0461",
+      "chapter_no": 461,
+      "title": "第461章 恩凯祭司的宫斗剧本",
+      "char_count": 2817,
+      "goal_class": "战斗/清除威胁",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0462",
+      "chapter_no": 462,
+      "title": "第462章 矮个子祭司：还有我的锅？",
+      "char_count": 2441,
+      "goal_class": "成长/解锁能力",
+      "hook": false
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0463",
+      "chapter_no": 463,
+      "title": "第463章 大祭司，神子大人求见！",
+      "char_count": 2521,
+      "goal_class": "生存/脱险",
+      "hook": false
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0464",
+      "chapter_no": 464,
+      "title": "第464章 对方怎么不按套路出牌？",
+      "char_count": 2628,
+      "goal_class": "生存/脱险",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0465",
+      "chapter_no": 465,
+      "title": "第465章 我怀疑你们在玩一种很新的东西！",
+      "char_count": 2457,
+      "goal_class": "战斗/清除威胁",
+      "hook": false
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0466",
+      "chapter_no": 466,
+      "title": "第466章 总部神子，瑟兰特",
+      "char_count": 2580,
+      "goal_class": "战斗/清除威胁",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0467",
+      "chapter_no": 467,
+      "title": "第467章 注定载入史册的战役",
+      "char_count": 2716,
+      "goal_class": "战斗/清除威胁",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0468",
+      "chapter_no": 468,
+      "title": "第468章 那两人也绝对不简单！",
+      "char_count": 2432,
+      "goal_class": "战斗/清除威胁",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0469",
+      "chapter_no": 469,
+      "title": "第469章 恩凯于赫墨的交锋",
+      "char_count": 2378,
+      "goal_class": "关系/阵营变化",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0470",
+      "chapter_no": 470,
+      "title": "第470章 不好的回忆",
+      "char_count": 2513,
+      "goal_class": "战斗/清除威胁",
+      "hook": false
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0471",
+      "chapter_no": 471,
+      "title": "第471章 无解的死循环",
+      "char_count": 2414,
+      "goal_class": "成长/解锁能力",
+      "hook": false
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0472",
+      "chapter_no": 472,
+      "title": "第472章 我就出去站几秒钟！",
+      "char_count": 2473,
+      "goal_class": "成长/解锁能力",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0473",
+      "chapter_no": 473,
+      "title": "第473章 姐姐好！",
+      "char_count": 2518,
+      "goal_class": "战斗/清除威胁",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0474",
+      "chapter_no": 474,
+      "title": "第474章 这游戏后劲也太大了吧！",
+      "char_count": 2520,
+      "goal_class": "经营/建设体系",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0475",
+      "chapter_no": 475,
+      "title": "第475章 炼金符文的正确用法",
+      "char_count": 2404,
+      "goal_class": "成长/解锁能力",
+      "hook": false
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0476",
+      "chapter_no": 476,
+      "title": "第476章 系统商城也升级了？",
+      "char_count": 2688,
+      "goal_class": "成长/解锁能力",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0477",
+      "chapter_no": 477,
+      "title": "第477章 这真的只是一把普通锤子",
+      "char_count": 2513,
+      "goal_class": "关系/阵营变化",
+      "hook": false
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0478",
+      "chapter_no": 478,
+      "title": "第478章 三阶灰烬大祭司",
+      "char_count": 2565,
+      "goal_class": "关系/阵营变化",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0479",
+      "chapter_no": 479,
+      "title": "第479章 吾主，您是不是给错人了？",
+      "char_count": 2482,
+      "goal_class": "关系/阵营变化",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0480",
+      "chapter_no": 480,
+      "title": "第480章 伟大的灰烬之主，请您回答我",
+      "char_count": 2289,
+      "goal_class": "战斗/清除威胁",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0481",
+      "chapter_no": 481,
+      "title": "第481章 你就从来没有让我失望过",
+      "char_count": 2493,
+      "goal_class": "经营/建设体系",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0482",
+      "chapter_no": 482,
+      "title": "第482章 神明附身",
+      "char_count": 2479,
+      "goal_class": "关系/阵营变化",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0483",
+      "chapter_no": 483,
+      "title": "第483章 以后请叫我大祭司",
+      "char_count": 2674,
+      "goal_class": "成长/解锁能力",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0484",
+      "chapter_no": 484,
+      "title": "第484章 雾镇的未来",
+      "char_count": 2560,
+      "goal_class": "关系/阵营变化",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0485",
+      "chapter_no": 485,
+      "title": "第485章 商城更新了？",
+      "char_count": 2479,
+      "goal_class": "经营/建设体系",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0486",
+      "chapter_no": 486,
+      "title": "第486章 这就是我狂少等待的巨浪！",
+      "char_count": 2798,
+      "goal_class": "关系/阵营变化",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0487",
+      "chapter_no": 487,
+      "title": "第487章 加油林恩！你一定可以的！",
+      "char_count": 2538,
+      "goal_class": "关系/阵营变化",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0488",
+      "chapter_no": 488,
+      "title": "第488章 不一样的神明",
+      "char_count": 2632,
+      "goal_class": "关系/阵营变化",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0489",
+      "chapter_no": 489,
+      "title": "第489章 借书",
+      "char_count": 2539,
+      "goal_class": "关系/阵营变化",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0490",
+      "chapter_no": 490,
+      "title": "第490章 提前下班",
+      "char_count": 2519,
+      "goal_class": "探索/发现规则",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0491",
+      "chapter_no": 491,
+      "title": "第491章 去哪个新手村？",
+      "char_count": 2407,
+      "goal_class": "探索/发现规则",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0492",
+      "chapter_no": 492,
+      "title": "第492章 大型做法现场",
+      "char_count": 2542,
+      "goal_class": "关系/阵营变化",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0493",
+      "chapter_no": 493,
+      "title": "第493章 你又当谜语人是吧？",
+      "char_count": 2518,
+      "goal_class": "关系/阵营变化",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0494",
+      "chapter_no": 494,
+      "title": "第494章 干完这一次，我就收手！",
+      "char_count": 2624,
+      "goal_class": "经营/建设体系",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0495",
+      "chapter_no": 495,
+      "title": "第495章 融入我们吧",
+      "char_count": 2614,
+      "goal_class": "关系/阵营变化",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0496",
+      "chapter_no": 496,
+      "title": "第496章 黑雾中的利剑",
+      "char_count": 2475,
+      "goal_class": "经营/建设体系",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0497",
+      "chapter_no": 497,
+      "title": "第497章 大祭司别想不开啊！",
+      "char_count": 2658,
+      "goal_class": "关系/阵营变化",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0498",
+      "chapter_no": 498,
+      "title": "第498章 无冕者",
+      "char_count": 2644,
+      "goal_class": "关系/阵营变化",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0499",
+      "chapter_no": 499,
+      "title": "第499章 无冕者的两条路",
+      "char_count": 2874,
+      "goal_class": "关系/阵营变化",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0500",
+      "chapter_no": 500,
+      "title": "第500章 去黑森林附近看看",
+      "char_count": 2611,
+      "goal_class": "关系/阵营变化",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0501",
+      "chapter_no": 501,
+      "title": "第501章 雾镇最不简单的NPC!",
+      "char_count": 2610,
+      "goal_class": "经营/建设体系",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0502",
+      "chapter_no": 502,
+      "title": "第502章 这日子什么时候是个头啊！",
+      "char_count": 2379,
+      "goal_class": "关系/阵营变化",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0503",
+      "chapter_no": 503,
+      "title": "第503章 给大祭司留些好印象",
+      "char_count": 2519,
+      "goal_class": "生存/脱险",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0504",
+      "chapter_no": 504,
+      "title": "第504章 第一个任务",
+      "char_count": 2613,
+      "goal_class": "经营/建设体系",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0505",
+      "chapter_no": 505,
+      "title": "第505章 挖洞？还挖个屁的洞！",
+      "char_count": 2426,
+      "goal_class": "经营/建设体系",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0506",
+      "chapter_no": 506,
+      "title": "第506章 卧底日记泣血岭篇",
+      "char_count": 2520,
+      "goal_class": "战斗/清除威胁",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0507",
+      "chapter_no": 507,
+      "title": "第507章 又一条情报",
+      "char_count": 2733,
+      "goal_class": "战斗/清除威胁",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0508",
+      "chapter_no": 508,
+      "title": "第508章 第一枚炼金符文",
+      "char_count": 2354,
+      "goal_class": "关系/阵营变化",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0509",
+      "chapter_no": 509,
+      "title": "第509章 要不咱们把她挖过来？",
+      "char_count": 2399,
+      "goal_class": "关系/阵营变化",
+      "hook": false
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0510",
+      "chapter_no": 510,
+      "title": "第510章 老板我成了！",
+      "char_count": 2500,
+      "goal_class": "关系/阵营变化",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0511",
+      "chapter_no": 511,
+      "title": "第511章 会不会是大祭司吓唬我们的？",
+      "char_count": 2448,
+      "goal_class": "战斗/清除威胁",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0512",
+      "chapter_no": 512,
+      "title": "第512章 我们没有退路",
+      "char_count": 2541,
+      "goal_class": "战斗/清除威胁",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0513",
+      "chapter_no": 513,
+      "title": "第513章 哪来的难民？",
+      "char_count": 2429,
+      "goal_class": "战斗/清除威胁",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0514",
+      "chapter_no": 514,
+      "title": "第514章 你们都不怕？那我也不怕！",
+      "char_count": 2522,
+      "goal_class": "战斗/清除威胁",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0515",
+      "chapter_no": 515,
+      "title": "第515章 深渊的第十一位神子",
+      "char_count": 2502,
+      "goal_class": "战斗/清除威胁",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0516",
+      "chapter_no": 516,
+      "title": "第516章 本神子的护法何在！",
+      "char_count": 2565,
+      "goal_class": "战斗/清除威胁",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0517",
+      "chapter_no": 517,
+      "title": "第517章 难道他真是总部神子？",
+      "char_count": 2474,
+      "goal_class": "战斗/清除威胁",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0518",
+      "chapter_no": 518,
+      "title": "第518章 放行？",
+      "char_count": 2458,
+      "goal_class": "经营/建设体系",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0519",
+      "chapter_no": 519,
+      "title": "第519章 任务完成",
+      "char_count": 2605,
+      "goal_class": "战斗/清除威胁",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0520",
+      "chapter_no": 520,
+      "title": "第520章 凛冬城要打仗了吗？",
+      "char_count": 2431,
+      "goal_class": "生存/脱险",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0521",
+      "chapter_no": 521,
+      "title": "第521章 教廷高层的争吵",
+      "char_count": 2536,
+      "goal_class": "生存/脱险",
+      "hook": true
+    },
+    {
+      "chapter_id": "FQ_7654593151348247614_CH_0522",
+      "chapter_no": 522,
+      "title": "第522章 来自凯尔神子的警告",
+      "char_count": 2527,
+      "goal_class": "战斗/清除威胁",
+      "hook": true
+    }
+  ],
+  "note": "章节索引保留标题和结构标签，不保存原文。"
+}
