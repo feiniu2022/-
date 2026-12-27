@@ -1,0 +1,98 @@
+{
+  "qa_type": "independent_qa",
+  "qa_version": "independent_qa_v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0326",
+  "chapter_no": 326,
+  "chapter_title": "第326章 酸楚",
+  "status": "needs_revision",
+  "training_eligible": false,
+  "original_card_untouched": true,
+  "source": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "line_range": [
+      30000,
+      30082
+    ],
+    "source_refs_boundary": {
+      "status": "verified",
+      "evidence": "章节首行=30000、末行=30082；与授权源main blob一致，范围未跨章。"
+    }
+  },
+  "compared_records": {
+    "candidate_card_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0326.json",
+    "candidate_card_baseline_commit": "82266daaec39b7c485336137d59fae60a742d790",
+    "primary_audit_path": "candidates/FQ_7501902210347830334/semantic_review/chapter_audits/FQ_7501902210347830334_CH_0326.json",
+    "primary_audit_status": "primary_source_evidence_audit",
+    "primary_audit_semantic_match": "supported_by_source_context",
+    "primary_audit_commit": "82266daaec39b7c485336137d59fae60a742d790"
+  },
+  "field_evidence": {
+    "perspective_or_decision_owner": {
+      "status": "supported",
+      "evidence": "王志涛／李修远／综合科成员"
+    },
+    "protagonist_and_action": {
+      "status": "supported",
+      "evidence": "李修远参加王志涛送行宴，维持座次和团队秩序；王志涛发表感言并先向李修远敬酒，李修远提醒他先敬庞志峰。"
+    },
+    "obstacle_or_resistance": {
+      "status": "supported",
+      "evidence": "团队成员升迁速度造成老朱、张大姐酸楚，席间各方对李修远班底和权力的复杂观察。"
+    },
+    "action_reaction": {
+      "status": "supported",
+      "evidence": "李修远参加王志涛送行宴，维持座次和团队秩序；王志涛发表感言并先向李修远敬酒，李修远提醒他先敬庞志峰。"
+    },
+    "gain_cost": {
+      "status": "supported",
+      "evidence": "王志涛完成离开前的公开致谢，团队荣誉和人情被确认；代价是老同志情绪成本和庞志峰对李修远班底的警觉。"
+    },
+    "relationship_change": {
+      "status": "supported",
+      "evidence": "庞志峰更清楚李修远已形成班底；老朱、张大姐在获得荣誉和嫉妒之间摇摆；王志涛即将离开。"
+    },
+    "information_change": {
+      "status": "supported",
+      "evidence": "席间众人看到升迁结果及班底规模；王志涛的下一步已明确，但项目执行细节仍未展开。"
+    },
+    "ending_change": {
+      "status": "supported",
+      "evidence": "王志涛开始按秩序敬酒，宴会核心情绪尚未收束；下一压力是主角讲话、团队承诺和正式离岗。"
+    },
+    "next_pressure": {
+      "status": "supported",
+      "evidence": "王志涛开始按秩序敬酒，宴会核心情绪尚未收束；下一压力是主角讲话、团队承诺和正式离岗。"
+    },
+    "character_knowledge_scope": {
+      "status": "supported",
+      "evidence": "席间可见升迁与关系；庞志峰推断李修远班底，但不知其全部布局；老同志知道自身情绪，不代表离心。"
+    },
+    "future_information_leakage": {
+      "status": "none_detected",
+      "evidence": "复核完整正文及相邻章边界；候选卡虽为泛化占位，但未把具体未发生结果写入本章。"
+    },
+    "reversal_or_out_of_order": {
+      "status": "none_detected",
+      "evidence": "章节首行=30000、末行=30082；与授权源main blob一致，范围未跨章。"
+    },
+    "source_refs_boundary": {
+      "status": "verified",
+      "evidence": "章节首行=30000、末行=30082；与授权源main blob一致，范围未跨章。"
+    }
+  },
+  "candidate_card_gaps": [
+    "首轮chapter_card主要由章名和通用模板占位，未准确记录本章主动选择/行动反应、具体阻力、收益与代价、关系和信息变化、章末状态、下一压力、角色知情边界。"
+  ],
+  "primary_audit_notes": [
+    "‘获得奖项’以名单为依据但颁奖未发生；酸楚不能直接等同叛离。"
+  ],
+  "decision": {
+    "reason": "授权源行范围与candidate source_refs一致且章节边界闭合；但首轮结构卡仍是章名驱动的泛化占位，未覆盖本次要求的完整字段，因此标记needs_revision，不修改原卡，不进入训练库。",
+    "source_conflict": false,
+    "failure": false
+  }
+}
