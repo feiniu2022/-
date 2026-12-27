@@ -1,0 +1,35 @@
+{
+  "book_id": "FQ_7670623561408597016",
+  "source_sha": "16b9dc5f2cf5116606fe3f0d7b15c1815282f27d",
+  "source_ref": "main",
+  "branch": "recovery-distill-20261227",
+  "status": "completed_with_metadata_note",
+  "processed_chapters": 280,
+  "failed_chapters": [],
+  "needs_review_chapters": [],
+  "chapter_cards": 280,
+  "arc_cards": 14,
+  "metadata_conflicts": [
+    {
+      "type": "title_alias_conflict",
+      "file_title": "放弃顶级选调，你说想要去乡镇？",
+      "text_title": "开局放弃选调？组织不允许",
+      "resolution": "保留双标题，book_id固定为FQ_7670623561408597016"
+    }
+  ],
+  "semantic_model_reviewed": 0,
+  "content_commit_sha": "f42134a5509e19255f59e99376ade503e03b56c1",
+  "generated_files": [
+    "candidates/FQ_7670623561408597016/book_manifest.json",
+    "candidates/FQ_7670623561408597016/chapter_manifest.jsonl",
+    "candidates/FQ_7670623561408597016/chapter_cards.jsonl",
+    "candidates/FQ_7670623561408597016/arc_cards.json",
+    "candidates/FQ_7670623561408597016/story_dna.json",
+    "candidates/FQ_7670623561408597016/character_states.json",
+    "candidates/FQ_7670623561408597016/timeline.json",
+    "candidates/FQ_7670623561408597016/foreshadowing.json",
+    "candidates/FQ_7670623561408597016/conflicts.json",
+    "candidates/FQ_7670623561408597016/audit_report.json"
+  ],
+  "note": "content_commit_sha points to commit containing all distillation artifacts; checkpoint is updated in a follow-up commit."
+}
