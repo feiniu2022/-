@@ -1,0 +1,37 @@
+{
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0761",
+  "physical_sequence": 761,
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "chapter_first_line": 68073,
+    "chapter_last_line": 68133,
+    "evidence_lines": [
+      68073,
+      68100,
+      68125,
+      68131
+    ]
+  },
+  "comparison": {
+    "candidate_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0761.json",
+    "candidate_commit": "09248c2d04ca62967d23967b92de1a0ca5a36271",
+    "baseline_status": "candidate_needs_model_review"
+  },
+  "observed": {
+    "perspective_or_decision_owner": "李修远、村民、苏子莹",
+    "choice_and_obstacle": "李修远处理村务并被村民围绕，苏子莹观察他像村长一样融入日常；阻力是工作身份与私人关系交错。",
+    "consequence_or_change": "村民认同增强，苏子莹对主角的基层角色理解加深。"
+  },
+  "interpretation": {
+    "certainty_boundary_or_cost": "村民称呼不是正式职务变化。",
+    "possible_writing_rule": "用生活化称呼展示主角的群众基础。"
+  },
+  "verification_scope": "本批按完整章节范围和实际标题行定位来源证据；语义判断是有来源的初审，不是逐句独立二审，也不是外部模型结论。",
+  "review_status": "primary_source_evidence_audit",
+  "independent_review": "pending",
+  "training_eligible": false,
+  "human_approved": false
+}

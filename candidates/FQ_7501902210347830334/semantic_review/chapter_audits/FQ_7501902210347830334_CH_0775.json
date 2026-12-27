@@ -1,0 +1,38 @@
+{
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0775",
+  "physical_sequence": 775,
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "chapter_first_line": 69195,
+    "chapter_last_line": 69269,
+    "evidence_lines": [
+      69197,
+      69201,
+      69229,
+      69261,
+      69265
+    ]
+  },
+  "comparison": {
+    "candidate_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0775.json",
+    "candidate_commit": "09248c2d04ca62967d23967b92de1a0ca5a36271",
+    "baseline_status": "candidate_needs_model_review"
+  },
+  "observed": {
+    "perspective_or_decision_owner": "李修远、皮楷",
+    "choice_and_obstacle": "李修远推动自愿暑期安全/学习试点，要求学校重视假期安全并避免只惠及煤林村；阻力是经费、家长和教师意愿。",
+    "consequence_or_change": "暑期项目获得可执行框架：自愿原则、多个试点、共同出资。"
+  },
+  "interpretation": {
+    "certainty_boundary_or_cost": "项目尚未开班，学生和老师是否参加未定。",
+    "possible_writing_rule": "将感情安排隐藏在普惠项目中，避免留下特殊照顾痕迹。"
+  },
+  "verification_scope": "本批按完整章节范围和实际标题行定位来源证据；语义判断是有来源的初审，不是逐句独立二审，也不是外部模型结论。",
+  "review_status": "primary_source_evidence_audit",
+  "independent_review": "pending",
+  "training_eligible": false,
+  "human_approved": false
+}

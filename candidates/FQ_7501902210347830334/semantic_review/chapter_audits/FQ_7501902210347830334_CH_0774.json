@@ -1,0 +1,38 @@
+{
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0774",
+  "physical_sequence": 774,
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "chapter_first_line": 69106,
+    "chapter_last_line": 69194,
+    "evidence_lines": [
+      69108,
+      69112,
+      69148,
+      69186,
+      69190
+    ]
+  },
+  "comparison": {
+    "candidate_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0774.json",
+    "candidate_commit": "09248c2d04ca62967d23967b92de1a0ca5a36271",
+    "baseline_status": "candidate_needs_model_review"
+  },
+  "observed": {
+    "perspective_or_decision_owner": "李修远、侯鹏、罗丹、皮楷",
+    "choice_and_obstacle": "侯鹏感觉李修远会像处理王志行一样处理罗丹，李修远安排皮楷见面并等待常委会；阻力是对手已察觉模式。",
+    "consequence_or_change": "罗丹被安排进工作链，侯鹏开始防范主角熟悉的套路。"
+  },
+  "interpretation": {
+    "certainty_boundary_or_cost": "侯鹏只是推测，常委会仍未出结果。",
+    "possible_writing_rule": "让旧成功策略成为新一轮悬念，而非直接复制。"
+  },
+  "verification_scope": "本批按完整章节范围和实际标题行定位来源证据；语义判断是有来源的初审，不是逐句独立二审，也不是外部模型结论。",
+  "review_status": "primary_source_evidence_audit",
+  "independent_review": "pending",
+  "training_eligible": false,
+  "human_approved": false
+}

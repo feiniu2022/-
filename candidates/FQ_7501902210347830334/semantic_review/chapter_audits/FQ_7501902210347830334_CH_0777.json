@@ -1,0 +1,37 @@
+{
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0777",
+  "physical_sequence": 777,
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "chapter_first_line": 69349,
+    "chapter_last_line": 69425,
+    "evidence_lines": [
+      69353,
+      69385,
+      69417,
+      69421
+    ]
+  },
+  "comparison": {
+    "candidate_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0777.json",
+    "candidate_commit": "09248c2d04ca62967d23967b92de1a0ca5a36271",
+    "baseline_status": "candidate_needs_model_review"
+  },
+  "observed": {
+    "perspective_or_decision_owner": "王启东、县常委、罗丹",
+    "choice_and_obstacle": "常委会讨论人事，王启东公开否定罗丹能力并指出其不适合党建办；阻力是组织部对张侯安排的反弹。",
+    "consequence_or_change": "罗丹副镇长候选资格被重创，张兴国逼宫计划受阻。"
+  },
+  "interpretation": {
+    "certainty_boundary_or_cost": "常委会最终人选未宣布，组织评价仍需表决。",
+    "possible_writing_rule": "让上级专业评价直接改变基层权力博弈。"
+  },
+  "verification_scope": "本批按完整章节范围和实际标题行定位来源证据；语义判断是有来源的初审，不是逐句独立二审，也不是外部模型结论。",
+  "review_status": "primary_source_evidence_audit",
+  "independent_review": "pending",
+  "training_eligible": false,
+  "human_approved": false
+}

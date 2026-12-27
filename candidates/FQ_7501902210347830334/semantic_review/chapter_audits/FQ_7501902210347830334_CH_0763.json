@@ -1,0 +1,37 @@
+{
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0763",
+  "physical_sequence": 763,
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "chapter_first_line": 68209,
+    "chapter_last_line": 68277,
+    "evidence_lines": [
+      68209,
+      68235,
+      68265,
+      68275
+    ]
+  },
+  "comparison": {
+    "candidate_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0763.json",
+    "candidate_commit": "09248c2d04ca62967d23967b92de1a0ca5a36271",
+    "baseline_status": "candidate_needs_model_review"
+  },
+  "observed": {
+    "perspective_or_decision_owner": "李修远、侯鹏、镇党委",
+    "choice_and_obstacle": "侯鹏与李修远在镇务中再起分歧，主角以常务副镇长职责介入；阻力是权力空间重叠。",
+    "consequence_or_change": "两人进入新一轮公开和隐性争执，李修远影响力继续扩大。"
+  },
+  "interpretation": {
+    "certainty_boundary_or_cost": "未形成正式决议，交锋结果待后续。",
+    "possible_writing_rule": "让权力冲突周期化，不用一次胜负结束。"
+  },
+  "verification_scope": "本批按完整章节范围和实际标题行定位来源证据；语义判断是有来源的初审，不是逐句独立二审，也不是外部模型结论。",
+  "review_status": "primary_source_evidence_audit",
+  "independent_review": "pending",
+  "training_eligible": false,
+  "human_approved": false
+}

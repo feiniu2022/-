@@ -1,0 +1,37 @@
+{
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0767",
+  "physical_sequence": 767,
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "chapter_first_line": 68511,
+    "chapter_last_line": 68611,
+    "evidence_lines": [
+      68511,
+      68550,
+      68590,
+      68609
+    ]
+  },
+  "comparison": {
+    "candidate_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0767.json",
+    "candidate_commit": "09248c2d04ca62967d23967b92de1a0ca5a36271",
+    "baseline_status": "candidate_needs_model_review"
+  },
+  "observed": {
+    "perspective_or_decision_owner": "李修远、罗丹、镇政府",
+    "choice_and_obstacle": "李修远表面客气接待罗丹，安排其进入办公室但保持上下级边界；阻力是罗丹把预期职位当现实。",
+    "consequence_or_change": "罗丹获得被接纳错觉，李修远掌握观察和后续利用空间。"
+  },
+  "interpretation": {
+    "certainty_boundary_or_cost": "接待不等于承认身份，罗丹尚未任命。",
+    "possible_writing_rule": "用礼貌接待制造对手误判，形成信息差。"
+  },
+  "verification_scope": "本批按完整章节范围和实际标题行定位来源证据；语义判断是有来源的初审，不是逐句独立二审，也不是外部模型结论。",
+  "review_status": "primary_source_evidence_audit",
+  "independent_review": "pending",
+  "training_eligible": false,
+  "human_approved": false
+}

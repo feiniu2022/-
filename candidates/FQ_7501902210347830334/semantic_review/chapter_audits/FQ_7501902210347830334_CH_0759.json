@@ -1,0 +1,38 @@
+{
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0759",
+  "physical_sequence": 759,
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "chapter_first_line": 67917,
+    "chapter_last_line": 67997,
+    "evidence_lines": [
+      67919,
+      67923,
+      67955,
+      67989,
+      67991
+    ]
+  },
+  "comparison": {
+    "candidate_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0759.json",
+    "candidate_commit": "09248c2d04ca62967d23967b92de1a0ca5a36271",
+    "baseline_status": "candidate_needs_model_review"
+  },
+  "observed": {
+    "perspective_or_decision_owner": "李修远、苏子莹",
+    "choice_and_obstacle": "李修远解释带人进步才有影响力，回村后被苏子莹追问牵手动机，因电话打断而逃避回答。",
+    "consequence_or_change": "影响力理念与感情暧昧并行，苏子莹主动追问关系。"
+  },
+  "interpretation": {
+    "certainty_boundary_or_cost": "没有回答意味着关系仍未确认。",
+    "possible_writing_rule": "让主角在事业自信与感情胆怯之间切换。"
+  },
+  "verification_scope": "本批按完整章节范围和实际标题行定位来源证据；语义判断是有来源的初审，不是逐句独立二审，也不是外部模型结论。",
+  "review_status": "primary_source_evidence_audit",
+  "independent_review": "pending",
+  "training_eligible": false,
+  "human_approved": false
+}
