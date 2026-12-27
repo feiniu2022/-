@@ -1,0 +1,178 @@
+{
+  "book_id": "FQ_7501902210347830334",
+  "base_commit": "09248c2d04ca62967d23967b92de1a0ca5a36271",
+  "source_blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+  "version": "source_evidence_audit_v1",
+  "status": "partial",
+  "stage": "semantic_primary_pass",
+  "previous_structural_total": 1764,
+  "headings_matched": 30,
+  "distinct_source_grounded_semantic_audits": 30,
+  "first": 91,
+  "last": 120,
+  "failed_in_this_batch": 0,
+  "independent_semantic_reviewed_in_this_batch": 0,
+  "human_reviewed_in_this_batch": 0,
+  "notes": [
+    "保留旧的1764章结构预解析记录。本批为针对91–120各章可定位证据的初审，不将此前1–90章折算为语义审查完成。",
+    "原卡中只由章名生成的转折和泛化选择，均需以各章初审记录辨别。现场证据、人物推测、计划结果分别记录。",
+    "仍需独立语义核验，不进入正式训练库。"
+  ],
+  "unreviewed_in_preparse_range_after_this_batch": {
+    "first": 121,
+    "last": 1764,
+    "count": 1644
+  },
+  "chapter_audits": [
+    {
+      "chapter_id": "FQ_7501902210347830334_CH_0091",
+      "chapter_no": 91,
+      "path": "candidates/FQ_7501902210347830334/semantic_review/chapter_audits/FQ_7501902210347830334_CH_0091.json"
+    },
+    {
+      "chapter_id": "FQ_7501902210347830334_CH_0092",
+      "chapter_no": 92,
+      "path": "candidates/FQ_7501902210347830334/semantic_review/chapter_audits/FQ_7501902210347830334_CH_0092.json"
+    },
+    {
+      "chapter_id": "FQ_7501902210347830334_CH_0093",
+      "chapter_no": 93,
+      "path": "candidates/FQ_7501902210347830334/semantic_review/chapter_audits/FQ_7501902210347830334_CH_0093.json"
+    },
+    {
+      "chapter_id": "FQ_7501902210347830334_CH_0094",
+      "chapter_no": 94,
+      "path": "candidates/FQ_7501902210347830334/semantic_review/chapter_audits/FQ_7501902210347830334_CH_0094.json"
+    },
+    {
+      "chapter_id": "FQ_7501902210347830334_CH_0095",
+      "chapter_no": 95,
+      "path": "candidates/FQ_7501902210347830334/semantic_review/chapter_audits/FQ_7501902210347830334_CH_0095.json"
+    },
+    {
+      "chapter_id": "FQ_7501902210347830334_CH_0096",
+      "chapter_no": 96,
+      "path": "candidates/FQ_7501902210347830334/semantic_review/chapter_audits/FQ_7501902210347830334_CH_0096.json"
+    },
+    {
+      "chapter_id": "FQ_7501902210347830334_CH_0097",
+      "chapter_no": 97,
+      "path": "candidates/FQ_7501902210347830334/semantic_review/chapter_audits/FQ_7501902210347830334_CH_0097.json"
+    },
+    {
+      "chapter_id": "FQ_7501902210347830334_CH_0098",
+      "chapter_no": 98,
+      "path": "candidates/FQ_7501902210347830334/semantic_review/chapter_audits/FQ_7501902210347830334_CH_0098.json"
+    },
+    {
+      "chapter_id": "FQ_7501902210347830334_CH_0099",
+      "chapter_no": 99,
+      "path": "candidates/FQ_7501902210347830334/semantic_review/chapter_audits/FQ_7501902210347830334_CH_0099.json"
+    },
+    {
+      "chapter_id": "FQ_7501902210347830334_CH_0100",
+      "chapter_no": 100,
+      "path": "candidates/FQ_7501902210347830334/semantic_review/chapter_audits/FQ_7501902210347830334_CH_0100.json"
+    },
+    {
+      "chapter_id": "FQ_7501902210347830334_CH_0101",
+      "chapter_no": 101,
+      "path": "candidates/FQ_7501902210347830334/semantic_review/chapter_audits/FQ_7501902210347830334_CH_0101.json"
+    },
+    {
+      "chapter_id": "FQ_7501902210347830334_CH_0102",
+      "chapter_no": 102,
+      "path": "candidates/FQ_7501902210347830334/semantic_review/chapter_audits/FQ_7501902210347830334_CH_0102.json"
+    },
+    {
+      "chapter_id": "FQ_7501902210347830334_CH_0103",
+      "chapter_no": 103,
+      "path": "candidates/FQ_7501902210347830334/semantic_review/chapter_audits/FQ_7501902210347830334_CH_0103.json"
+    },
+    {
+      "chapter_id": "FQ_7501902210347830334_CH_0104",
+      "chapter_no": 104,
+      "path": "candidates/FQ_7501902210347830334/semantic_review/chapter_audits/FQ_7501902210347830334_CH_0104.json"
+    },
+    {
+      "chapter_id": "FQ_7501902210347830334_CH_0105",
+      "chapter_no": 105,
+      "path": "candidates/FQ_7501902210347830334/semantic_review/chapter_audits/FQ_7501902210347830334_CH_0105.json"
+    },
+    {
+      "chapter_id": "FQ_7501902210347830334_CH_0106",
+      "chapter_no": 106,
+      "path": "candidates/FQ_7501902210347830334/semantic_review/chapter_audits/FQ_7501902210347830334_CH_0106.json"
+    },
+    {
+      "chapter_id": "FQ_7501902210347830334_CH_0107",
+      "chapter_no": 107,
+      "path": "candidates/FQ_7501902210347830334/semantic_review/chapter_audits/FQ_7501902210347830334_CH_0107.json"
+    },
+    {
+      "chapter_id": "FQ_7501902210347830334_CH_0108",
+      "chapter_no": 108,
+      "path": "candidates/FQ_7501902210347830334/semantic_review/chapter_audits/FQ_7501902210347830334_CH_0108.json"
+    },
+    {
+      "chapter_id": "FQ_7501902210347830334_CH_0109",
+      "chapter_no": 109,
+      "path": "candidates/FQ_7501902210347830334/semantic_review/chapter_audits/FQ_7501902210347830334_CH_0109.json"
+    },
+    {
+      "chapter_id": "FQ_7501902210347830334_CH_0110",
+      "chapter_no": 110,
+      "path": "candidates/FQ_7501902210347830334/semantic_review/chapter_audits/FQ_7501902210347830334_CH_0110.json"
+    },
+    {
+      "chapter_id": "FQ_7501902210347830334_CH_0111",
+      "chapter_no": 111,
+      "path": "candidates/FQ_7501902210347830334/semantic_review/chapter_audits/FQ_7501902210347830334_CH_0111.json"
+    },
+    {
+      "chapter_id": "FQ_7501902210347830334_CH_0112",
+      "chapter_no": 112,
+      "path": "candidates/FQ_7501902210347830334/semantic_review/chapter_audits/FQ_7501902210347830334_CH_0112.json"
+    },
+    {
+      "chapter_id": "FQ_7501902210347830334_CH_0113",
+      "chapter_no": 113,
+      "path": "candidates/FQ_7501902210347830334/semantic_review/chapter_audits/FQ_7501902210347830334_CH_0113.json"
+    },
+    {
+      "chapter_id": "FQ_7501902210347830334_CH_0114",
+      "chapter_no": 114,
+      "path": "candidates/FQ_7501902210347830334/semantic_review/chapter_audits/FQ_7501902210347830334_CH_0114.json"
+    },
+    {
+      "chapter_id": "FQ_7501902210347830334_CH_0115",
+      "chapter_no": 115,
+      "path": "candidates/FQ_7501902210347830334/semantic_review/chapter_audits/FQ_7501902210347830334_CH_0115.json"
+    },
+    {
+      "chapter_id": "FQ_7501902210347830334_CH_0116",
+      "chapter_no": 116,
+      "path": "candidates/FQ_7501902210347830334/semantic_review/chapter_audits/FQ_7501902210347830334_CH_0116.json"
+    },
+    {
+      "chapter_id": "FQ_7501902210347830334_CH_0117",
+      "chapter_no": 117,
+      "path": "candidates/FQ_7501902210347830334/semantic_review/chapter_audits/FQ_7501902210347830334_CH_0117.json"
+    },
+    {
+      "chapter_id": "FQ_7501902210347830334_CH_0118",
+      "chapter_no": 118,
+      "path": "candidates/FQ_7501902210347830334/semantic_review/chapter_audits/FQ_7501902210347830334_CH_0118.json"
+    },
+    {
+      "chapter_id": "FQ_7501902210347830334_CH_0119",
+      "chapter_no": 119,
+      "path": "candidates/FQ_7501902210347830334/semantic_review/chapter_audits/FQ_7501902210347830334_CH_0119.json"
+    },
+    {
+      "chapter_id": "FQ_7501902210347830334_CH_0120",
+      "chapter_no": 120,
+      "path": "candidates/FQ_7501902210347830334/semantic_review/chapter_audits/FQ_7501902210347830334_CH_0120.json"
+    }
+  ]
+}

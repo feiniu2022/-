@@ -1,0 +1,41 @@
+{
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0108",
+  "physical_sequence": 108,
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "chapter_first_line": 9612,
+    "chapter_last_line": 9688,
+    "evidence_lines": [
+      9624,
+      9634,
+      9644,
+      9656,
+      9662,
+      9672,
+      9682,
+      9684
+    ]
+  },
+  "comparison": {
+    "candidate_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0108.json",
+    "candidate_commit": "09248c2d04ca62967d23967b92de1a0ca5a36271",
+    "baseline_status": "candidate_needs_model_review"
+  },
+  "observed": {
+    "perspective_or_decision_owner": "李修远",
+    "choice_and_obstacle": "他没有直接查问特定领导，先让对方聊熟悉的人事和日常，话题才转到目标人物。",
+    "consequence_or_change": "得到与未来任职者有关的个人习惯线索。"
+  },
+  "interpretation": {
+    "certainty_boundary_or_cost": "酒桌上的二手消息不是已经证实的事实。",
+    "possible_writing_rule": "有价值的信息可以来自谈话动机，不必让提供者全知。"
+  },
+  "verification_scope": "全章节行范围已获取，语义判断针对所列证据行及其上下文，不是逐句独立二审。",
+  "review_status": "primary_source_evidence_audit",
+  "independent_review": "pending",
+  "training_eligible": false,
+  "human_approved": false
+}

@@ -1,0 +1,41 @@
+{
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0104",
+  "physical_sequence": 104,
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "chapter_first_line": 9254,
+    "chapter_last_line": 9340,
+    "evidence_lines": [
+      9258,
+      9286,
+      9290,
+      9296,
+      9316,
+      9322,
+      9326,
+      9336
+    ]
+  },
+  "comparison": {
+    "candidate_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0104.json",
+    "candidate_commit": "09248c2d04ca62967d23967b92de1a0ca5a36271",
+    "baseline_status": "candidate_needs_model_review"
+  },
+  "observed": {
+    "perspective_or_decision_owner": "李修远",
+    "choice_and_obstacle": "安排请人吃饭后，他在私人散步时说出长远志向；到了正式会议，座位和邀请反过来衡量当下地位。",
+    "consequence_or_change": "同僚热情邀座，随后更高位者的落座牵动注意。"
+  },
+  "interpretation": {
+    "certainty_boundary_or_cost": "说出的远景不是实际级别。",
+    "possible_writing_rule": "把个人欲望和可观测的当前地位放在不同场景。"
+  },
+  "verification_scope": "全章节行范围已获取，语义判断针对所列证据行及其上下文，不是逐句独立二审。",
+  "review_status": "primary_source_evidence_audit",
+  "independent_review": "pending",
+  "training_eligible": false,
+  "human_approved": false
+}

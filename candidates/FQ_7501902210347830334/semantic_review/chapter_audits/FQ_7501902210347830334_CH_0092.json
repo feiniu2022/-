@@ -1,0 +1,40 @@
+{
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0092",
+  "physical_sequence": 92,
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "chapter_first_line": 8200,
+    "chapter_last_line": 8294,
+    "evidence_lines": [
+      8226,
+      8234,
+      8250,
+      8256,
+      8270,
+      8272,
+      8274
+    ]
+  },
+  "comparison": {
+    "candidate_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0092.json",
+    "candidate_commit": "09248c2d04ca62967d23967b92de1a0ca5a36271",
+    "baseline_status": "candidate_needs_model_review"
+  },
+  "observed": {
+    "perspective_or_decision_owner": "李修远／父亲",
+    "choice_and_obstacle": "他回父母店里搭手，邻居对同一家人态度随他是否在场而变；回办公室又把装修成果算作集体的。",
+    "consequence_or_change": "父亲看到儿子的身份在日常生意里产生效果，同事也有了成果归属感。"
+  },
+  "interpretation": {
+    "certainty_boundary_or_cost": "炒股获利后让父母歇业是愿望，不能当现金到账。",
+    "possible_writing_rule": "用两个地点中不同人的举动，验证同一身份变化。"
+  },
+  "verification_scope": "全章节行范围已获取，语义判断针对所列证据行及其上下文，不是逐句独立二审。",
+  "review_status": "primary_source_evidence_audit",
+  "independent_review": "pending",
+  "training_eligible": false,
+  "human_approved": false
+}

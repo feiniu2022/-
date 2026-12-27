@@ -1,0 +1,41 @@
+{
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0101",
+  "physical_sequence": 101,
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "chapter_first_line": 9001,
+    "chapter_last_line": 9089,
+    "evidence_lines": [
+      9049,
+      9053,
+      9063,
+      9065,
+      9071,
+      9077,
+      9079,
+      9085
+    ]
+  },
+  "comparison": {
+    "candidate_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0101.json",
+    "candidate_commit": "09248c2d04ca62967d23967b92de1a0ca5a36271",
+    "baseline_status": "candidate_needs_model_review"
+  },
+  "observed": {
+    "perspective_or_decision_owner": "李修远",
+    "choice_and_obstacle": "领导将外单位的邀约抛回来，他承认邀约的价值，却用现单位提供的实践机会说明愿意留下。",
+    "consequence_or_change": "外部认可没有被他否认，去留问题也没有被答成贬低另一方。"
+  },
+  "interpretation": {
+    "certainty_boundary_or_cost": "谈话里的长辈式亲近不代表权力关系消失。",
+    "possible_writing_rule": "同一句选择同时回应两个利益相关者，不必靠虚构第三条出路。"
+  },
+  "verification_scope": "全章节行范围已获取，语义判断针对所列证据行及其上下文，不是逐句独立二审。",
+  "review_status": "primary_source_evidence_audit",
+  "independent_review": "pending",
+  "training_eligible": false,
+  "human_approved": false
+}

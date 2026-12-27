@@ -1,0 +1,41 @@
+{
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0106",
+  "physical_sequence": 106,
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "chapter_first_line": 9418,
+    "chapter_last_line": 9514,
+    "evidence_lines": [
+      9440,
+      9450,
+      9460,
+      9462,
+      9470,
+      9480,
+      9490,
+      9492
+    ]
+  },
+  "comparison": {
+    "candidate_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0106.json",
+    "candidate_commit": "09248c2d04ca62967d23967b92de1a0ca5a36271",
+    "baseline_status": "candidate_needs_model_review"
+  },
+  "observed": {
+    "perspective_or_decision_owner": "曲辉／黄伟／李修远",
+    "choice_and_obstacle": "会议上的公开交锋未止于口角；受挫一方拉拢下属对日常通知做文章，另一方仍按正常程序转交。",
+    "consequence_or_change": "读者先知道这不是普通文件，经办人却还不知道。"
+  },
+  "interpretation": {
+    "certainty_boundary_or_cost": "警惕或讽刺对方不等于已经识破具体陷阱。",
+    "possible_writing_rule": "将读者知道、角色不知道的风险藏进已建立的例行工作。"
+  },
+  "verification_scope": "全章节行范围已获取，语义判断针对所列证据行及其上下文，不是逐句独立二审。",
+  "review_status": "primary_source_evidence_audit",
+  "independent_review": "pending",
+  "training_eligible": false,
+  "human_approved": false
+}

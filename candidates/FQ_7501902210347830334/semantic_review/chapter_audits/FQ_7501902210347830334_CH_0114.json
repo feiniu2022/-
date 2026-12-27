@@ -1,0 +1,41 @@
+{
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0114",
+  "physical_sequence": 114,
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "chapter_first_line": 10126,
+    "chapter_last_line": 10210,
+    "evidence_lines": [
+      10158,
+      10160,
+      10164,
+      10174,
+      10178,
+      10180,
+      10184,
+      10206
+    ]
+  },
+  "comparison": {
+    "candidate_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0114.json",
+    "candidate_commit": "09248c2d04ca62967d23967b92de1a0ca5a36271",
+    "baseline_status": "candidate_needs_model_review"
+  },
+  "observed": {
+    "perspective_or_decision_owner": "曲辉／黄伟／李修远",
+    "choice_and_obstacle": "当众的指控受阻，主管转而归咎于起草人；主角追回主管的监督责任，但更高层终止了争论。",
+    "consequence_or_change": "公开胜负没有解决私下由谁承担损失。"
+  },
+  "interpretation": {
+    "certainty_boundary_or_cost": "暂时占上风不等于把对手移出岗位。",
+    "possible_writing_rule": "一次胜利跨越不同层级时，要由具体权限制止升级。"
+  },
+  "verification_scope": "全章节行范围已获取，语义判断针对所列证据行及其上下文，不是逐句独立二审。",
+  "review_status": "primary_source_evidence_audit",
+  "independent_review": "pending",
+  "training_eligible": false,
+  "human_approved": false
+}

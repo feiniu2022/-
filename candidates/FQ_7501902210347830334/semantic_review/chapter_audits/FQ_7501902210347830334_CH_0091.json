@@ -1,0 +1,39 @@
+{
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0091",
+  "physical_sequence": 91,
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "chapter_first_line": 8115,
+    "chapter_last_line": 8199,
+    "evidence_lines": [
+      8129,
+      8141,
+      8163,
+      8179,
+      8183,
+      8187
+    ]
+  },
+  "comparison": {
+    "candidate_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0091.json",
+    "candidate_commit": "09248c2d04ca62967d23967b92de1a0ca5a36271",
+    "baseline_status": "candidate_needs_model_review"
+  },
+  "observed": {
+    "perspective_or_decision_owner": "李修远",
+    "choice_and_obstacle": "搬办公室不只是搬物件。负责人把分工和座位优先权给实际出力的人，又坚持把本来不愿赴宴的老同事请来。",
+    "consequence_or_change": "从一起劳动走到同桌吃饭，资深同事在饭桌提供消息。"
+  },
+  "interpretation": {
+    "certainty_boundary_or_cost": "结交消耗休息时间；尚不能把聚餐写成已获政治支持。",
+    "possible_writing_rule": "先给人物可以拒绝的一件小事，日后公开表态才有分量。"
+  },
+  "verification_scope": "全章节行范围已获取，语义判断针对所列证据行及其上下文，不是逐句独立二审。",
+  "review_status": "primary_source_evidence_audit",
+  "independent_review": "pending",
+  "training_eligible": false,
+  "human_approved": false
+}

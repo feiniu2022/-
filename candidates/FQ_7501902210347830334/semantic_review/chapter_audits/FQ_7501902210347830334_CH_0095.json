@@ -1,0 +1,41 @@
+{
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0095",
+  "physical_sequence": 95,
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "chapter_first_line": 8471,
+    "chapter_last_line": 8549,
+    "evidence_lines": [
+      8497,
+      8505,
+      8513,
+      8529,
+      8539,
+      8541,
+      8543,
+      8545
+    ]
+  },
+  "comparison": {
+    "candidate_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0095.json",
+    "candidate_commit": "09248c2d04ca62967d23967b92de1a0ca5a36271",
+    "baseline_status": "candidate_needs_model_review"
+  },
+  "observed": {
+    "perspective_or_decision_owner": "罗毅",
+    "choice_and_obstacle": "复岗者约原班人吃饭，结果有人借故不来；唯一到场的知情人纠正了他对晋升人选的猜测。",
+    "consequence_or_change": "正式头衔恢复，人际动员力却未恢复；他发现提拔的是自己没猜中的新人。"
+  },
+  "interpretation": {
+    "certainty_boundary_or_cost": "主角不在核心餐桌上；不能把冲击写成主角本章的主动胜利。",
+    "possible_writing_rule": "同一张请客名单在权力变化前后可充当测量工具。"
+  },
+  "verification_scope": "全章节行范围已获取，语义判断针对所列证据行及其上下文，不是逐句独立二审。",
+  "review_status": "primary_source_evidence_audit",
+  "independent_review": "pending",
+  "training_eligible": false,
+  "human_approved": false
+}

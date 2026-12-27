@@ -1,0 +1,42 @@
+{
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0113",
+  "physical_sequence": 113,
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "chapter_first_line": 10037,
+    "chapter_last_line": 10125,
+    "evidence_lines": [
+      10039,
+      10059,
+      10069,
+      10079,
+      10085,
+      10093,
+      10115,
+      10119,
+      10121
+    ]
+  },
+  "comparison": {
+    "candidate_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0113.json",
+    "candidate_commit": "09248c2d04ca62967d23967b92de1a0ca5a36271",
+    "baseline_status": "candidate_needs_model_review"
+  },
+  "observed": {
+    "perspective_or_decision_owner": "李修远／曲辉",
+    "choice_and_obstacle": "会场已经重排，对方公开质疑地点。他促使争议回到在场众人看得见的文件上。",
+    "consequence_or_change": "负责人看到了与指控不一致的材料；旁人不能看到该材料如何形成。"
+  },
+  "interpretation": {
+    "certainty_boundary_or_cost": "公开展示的材料不是客观真相。",
+    "possible_writing_rule": "同一证据对知情读者和现场角色应有不同解释。"
+  },
+  "verification_scope": "全章节行范围已获取，语义判断针对所列证据行及其上下文，不是逐句独立二审。",
+  "review_status": "primary_source_evidence_audit",
+  "independent_review": "pending",
+  "training_eligible": false,
+  "human_approved": false
+}

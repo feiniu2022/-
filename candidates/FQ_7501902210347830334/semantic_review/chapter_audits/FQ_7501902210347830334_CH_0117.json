@@ -1,0 +1,42 @@
+{
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0117",
+  "physical_sequence": 117,
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "chapter_first_line": 10389,
+    "chapter_last_line": 10481,
+    "evidence_lines": [
+      10399,
+      10405,
+      10427,
+      10441,
+      10451,
+      10461,
+      10469,
+      10471,
+      10475
+    ]
+  },
+  "comparison": {
+    "candidate_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0117.json",
+    "candidate_commit": "09248c2d04ca62967d23967b92de1a0ca5a36271",
+    "baseline_status": "candidate_needs_model_review"
+  },
+  "observed": {
+    "perspective_or_decision_owner": "李修远",
+    "choice_and_obstacle": "席间涉及任命的消息并不确定，他没有停在猜测上，而是找懂行的人为自己安排训练。",
+    "consequence_or_change": "准备由零散晨练变成付费课程和约定，另试了第二项运动。"
+  },
+  "interpretation": {
+    "certainty_boundary_or_cost": "课程的费用与时间是真付出；是否有投合志趣的机会仍未知。",
+    "possible_writing_rule": "将一个尚不能控制的长期目标拆成今天能训练的技能。"
+  },
+  "verification_scope": "全章节行范围已获取，语义判断针对所列证据行及其上下文，不是逐句独立二审。",
+  "review_status": "primary_source_evidence_audit",
+  "independent_review": "pending",
+  "training_eligible": false,
+  "human_approved": false
+}
