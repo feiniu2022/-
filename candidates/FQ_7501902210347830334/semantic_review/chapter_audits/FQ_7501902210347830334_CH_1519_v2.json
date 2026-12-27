@@ -1,0 +1,56 @@
+{
+  "schema_version": "semantic_chapter_card.v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_1519",
+  "chapter_no": 1519,
+  "chapter_title": "双赢？",
+  "source_refs": [
+    {
+      "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+      "source_blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+      "start_line": 127221,
+      "end_line": 127306,
+      "read_scope": "full_nonblank_lines"
+    }
+  ],
+  "chapter_goal": "用最低成本换到可执行的补偿与资金方案，并锁定两县征地和运营分工",
+  "protagonist_desire": "先把土地补偿谈到八倍，再用分批付款替代一次性垫资",
+  "protagonist_choice": "接受林海洲将土地补偿提高到八倍，提出30%/30%/40%分批付款，并敲定五月十日前完成征地",
+  "obstacle": "西燕县不愿一次性付款且用“双方双赢”掩盖收益与成本错配",
+  "opposing_force": "配套受益主要在龙挂沟乡、成本主要由西燕县承担的县域利益冲突",
+  "actions": [
+    "拒绝王安以七倍土地、五倍安置作为最终方案，继续强调群众失地损失",
+    "接受八倍土地补偿并把付款与征地进度挂钩",
+    "确认站前广场、停车场由西燕县运营，行政管理由黄塬县承担"
+  ],
+  "reactions": [
+    "林海洲在李修远鞠躬后情绪缓和；云彦昌接受运营分工；李修远取得分批付款承诺"
+  ],
+  "turning_point": "土地补偿八倍、分批30/30/40付款、龙挂沟乡最迟五月十日完成征地成为可写入备忘录的条件",
+  "gain": "为乡里争到更高补偿和不必先行垫资的现金流安排",
+  "cost": "征地只有二十天，且西燕县可通过其他方式继续制造差别标准",
+  "relationship_changes": [
+    "李修远与林海洲暂时从对抗转为按条件办事；张兴国被拉入后续盯款任务"
+  ],
+  "information_changes": [
+    "补偿八倍；征地付款分三期；站前配套运营和行政管理分开"
+  ],
+  "character_state_changes": [
+    "李修远学会以低姿态换取实际资金和时间，不让项目因硬碰硬停摆"
+  ],
+  "foreshadowing_created": [
+    "备忘录签署后还要处理厕所位置和西燕县的非正式九倍政策"
+  ],
+  "foreshadowing_resolved": [],
+  "world_rules_used": [
+    "项目谈判中的分期付款把信用风险变成可验证的里程碑；收益与成本错配会持续制造报复性政策"
+  ],
+  "ending_change": "两县在征地补偿、付款和运营框架上达成基本一致，进入备忘录阶段",
+  "next_pressure": "签署备忘录并防范西燕县暗中给界岭乡九倍补偿",
+  "confidence": 0.86,
+  "status": "candidate_first_pass",
+  "independent_review": "pending",
+  "human_approved": false,
+  "training_eligible": false,
+  "notes": "完整非空正文首轮候选；本章正文非空行42（含标题43）；不是独立二审，不进入正式训练库。"
+}

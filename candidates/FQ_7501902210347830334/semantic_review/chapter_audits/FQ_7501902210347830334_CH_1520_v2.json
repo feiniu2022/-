@@ -1,0 +1,56 @@
+{
+  "schema_version": "semantic_chapter_card.v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_1520",
+  "chapter_no": 1520,
+  "chapter_title": "备忘录",
+  "source_refs": [
+    {
+      "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+      "source_blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+      "start_line": 127308,
+      "end_line": 127387,
+      "read_scope": "full_nonblank_lines"
+    }
+  ],
+  "chapter_goal": "把口头谈判变成两县备忘录，并识别林海洲利用非正式差别补偿拖慢龙挂沟乡征地的后手",
+  "protagonist_desire": "确认项目协议可执行，同时保留对不公平政策的应对空间",
+  "protagonist_choice": "借云彦昌出面修改厕所位置，签署两县征地备忘录，再让张兴国盯住财政拨款",
+  "obstacle": "林海洲表面接受八倍和分期付款，私下却要求对界岭乡难缠户提高到九倍",
+  "opposing_force": "西燕县通过口径差异和非正式指令制造相邻乡镇比较压力",
+  "actions": [
+    "把厕所从广场角落调整到台阶附近，强调服务旅客",
+    "推动双方签署征地、付款、时限和运营分工备忘录",
+    "请求张兴国监督西燕县资金经过黄塬县财政时不被截留"
+  ],
+  "reactions": [
+    "云彦昌支持细节修改；张兴国答应承担盯款责任；林海洲转而命令王安私下给界岭乡九倍"
+  ],
+  "turning_point": "备忘录落地后，林海洲把正式八倍与私下九倍并置，试图让龙挂沟乡征地难以推进",
+  "gain": "获得书面协议、付款节点和跨县监督人选",
+  "cost": "补偿差别会直接破坏村民对八倍方案的信任，且林海洲仍掌握执行口径",
+  "relationship_changes": [
+    "李修远与张兴国从互相利用走向项目上的明确协作；林海洲与李修远的报复性博弈升级"
+  ],
+  "information_changes": [
+    "两县协议已签；龙挂沟乡要在五月十日前完成征地；界岭乡被私下允许九倍"
+  ],
+  "character_state_changes": [
+    "李修远把小设施服务和资金监督纳入正式治理"
+  ],
+  "foreshadowing_created": [
+    "九倍消息可能传到东大地并制造拒签、比较和抢补偿"
+  ],
+  "foreshadowing_resolved": [],
+  "world_rules_used": [
+    "正式文件与领导私下指令可能并存；征地执行依赖群众对程序公平的信任"
+  ],
+  "ending_change": "协议签署完成，但林海洲用非正式九倍政策制造新的征地障碍",
+  "next_pressure": "次日与国土、财政部门协调，尽快在消息扩散前启动东大地征地",
+  "confidence": 0.86,
+  "status": "candidate_first_pass",
+  "independent_review": "pending",
+  "human_approved": false,
+  "training_eligible": false,
+  "notes": "完整非空正文首轮候选；本章正文非空行39（含标题40）；不是独立二审，不进入正式训练库。"
+}

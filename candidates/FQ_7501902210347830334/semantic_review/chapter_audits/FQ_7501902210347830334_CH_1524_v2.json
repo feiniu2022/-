@@ -1,0 +1,56 @@
+{
+  "schema_version": "semantic_chapter_card.v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_1524",
+  "chapter_no": 1524,
+  "chapter_title": "客人到了",
+  "source_refs": [
+    {
+      "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+      "source_blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+      "start_line": 127628,
+      "end_line": 127705,
+      "read_scope": "full_nonblank_lines"
+    }
+  ],
+  "chapter_goal": "在周晋到来前把五十亩征地的部门分工和财政联络落实，并控制接待边界",
+  "protagonist_desire": "先完成县级工作，再以私人身份迎接苏子莹表哥",
+  "protagonist_choice": "在谷凡蕾主持的会议上确认国土、财政和张兴国的分工，随后安排自费饭局并等候周晋",
+  "obstacle": "征地只有二十天期限，县级部门、资金和乡镇执行必须同步",
+  "opposing_force": "紧迫项目时限与公务接待、亲属关系的边界",
+  "actions": [
+    "和钱俊等部门敲定征地任务，让张兴国负责县政府联络",
+    "确认王万禾参与并让曲辉只做后勤、不进入私人会面",
+    "回家接苏子莹，到金鑫宾馆等周晋并保持自费接待"
+  ],
+  "reactions": [
+    "县里相关部门接受分工；苏子莹与李修远把曲辉支开；大堂经理通知客人已到"
+  ],
+  "turning_point": "征地协调会议提前结束，工作链条落地，周晋正式进入李修远的私人和项目视野",
+  "gain": "获得推进征地的部门机制和不借公账接待的边界",
+  "cost": "周晋的身份和诉求即将影响李修远的名声与项目判断",
+  "relationship_changes": [
+    "李修远与张兴国形成正式联络关系；李修远与苏子莹共同面对亲属"
+  ],
+  "information_changes": [
+    "国土、财政和乡政府进入快速征地；周晋已抵达县城"
+  ],
+  "character_state_changes": [
+    "李修远把公务安排和私人接待分开，主动避免利益输送观感"
+  ],
+  "foreshadowing_created": [
+    "周晋会在饭局中看到李修远的官职和恋情事实"
+  ],
+  "foreshadowing_resolved": [],
+  "world_rules_used": [
+    "工程推进依赖跨部门责任链；私人关系必须和公款、公务接待切开"
+  ],
+  "ending_change": "征地工作有明确牵头人与联络链，周晋作为客人正式到场",
+  "next_pressure": "介绍李修远与周晋，处理其对乡镇干部身份和项目的第一反应",
+  "confidence": 0.86,
+  "status": "candidate_first_pass",
+  "independent_review": "pending",
+  "human_approved": false,
+  "training_eligible": false,
+  "notes": "完整非空正文首轮候选；本章正文非空行38（含标题39）；不是独立二审，不进入正式训练库。"
+}

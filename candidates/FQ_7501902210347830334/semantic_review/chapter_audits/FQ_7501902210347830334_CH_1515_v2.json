@@ -1,0 +1,56 @@
+{
+  "schema_version": "semantic_chapter_card.v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_1515",
+  "chapter_no": 1515,
+  "chapter_title": "规划图",
+  "source_refs": [
+    {
+      "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+      "source_blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+      "start_line": 126879,
+      "end_line": 126948,
+      "read_scope": "full_nonblank_lines"
+    }
+  ],
+  "chapter_goal": "确认高铁配套规划能服务龙挂沟乡搬迁，并把界岭乡纳入合作而非对抗关系",
+  "protagonist_desire": "借高铁规划落地的确定性提前设计乡政府新区和周边商业",
+  "protagonist_choice": "认可主体、道路和物流配套，只要求把站前厕所位置作为细节在会议上提出，并向黎瑶释放合作信号",
+  "obstacle": "配套规划虽大体合意，乡政府搬迁、新区商业和两地协同仍需成熟方案",
+  "opposing_force": "林海洲对龙挂沟乡的冷处理和两乡之间长期的信息不对称",
+  "actions": [
+    "向黎瑶说明高铁建设需要两地互通，肯定她提前来通气",
+    "公开解释搬迁乡政府、靠近高铁站发展经济的规划",
+    "安排苏子莹表哥来访并带班子到东平村勘察未来政府大楼和开发区"
+  ],
+  "reactions": [
+    "黎瑶因获得认可而愿意站到李修远一边；苏子莹准备在表哥来访后让家里知道恋情；班子开始现场规划"
+  ],
+  "turning_point": "规划图大体符合龙挂沟乡发展设想，李修远把注意力从选址争夺转向新区和配套落地",
+  "gain": "确定搬迁和商业开发的方向，并建立界岭乡协调接口",
+  "cost": "具体规划、资金和家庭介绍都还没有落地，未来需要更多正式程序",
+  "relationship_changes": [
+    "李修远与黎瑶形成高铁建设中的互通关系；李修远与苏子莹进入家人知情前夜"
+  ],
+  "information_changes": [
+    "站前广场、主干道、物流仓储和乡政府新区将联动建设"
+  ],
+  "character_state_changes": [
+    "李修远把“厕所位置”也纳入服务群众的公共规划叙事"
+  ],
+  "foreshadowing_created": [
+    "次日两县会议将处理厕所细节、补偿和征地期限"
+  ],
+  "foreshadowing_resolved": [],
+  "world_rules_used": [
+    "基层规划把小设施、群众服务和大项目合法性连在一起；跨乡合作先靠信息互通建立"
+  ],
+  "ending_change": "李修远把高铁站从争夺成果转成可执行的乡政府搬迁与新区开发蓝图",
+  "next_pressure": "次日到东大地、向阳村勘察五十亩配套征地并等待县委常委会结果",
+  "confidence": 0.86,
+  "status": "candidate_first_pass",
+  "independent_review": "pending",
+  "human_approved": false,
+  "training_eligible": false,
+  "notes": "完整非空正文首轮候选；本章正文非空行34（含标题35）；不是独立二审，不进入正式训练库。"
+}

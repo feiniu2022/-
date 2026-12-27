@@ -1,0 +1,57 @@
+{
+  "schema_version": "semantic_chapter_card.v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_1511",
+  "chapter_no": 1511,
+  "chapter_title": "考虑的成熟、全面",
+  "source_refs": [
+    {
+      "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+      "source_blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+      "start_line": 126575,
+      "end_line": 126654,
+      "read_scope": "full_nonblank_lines"
+    }
+  ],
+  "chapter_goal": "在县级高铁项目博弈中稳住黄塬县的谈判位置，并为龙挂沟乡换上能执行三年规划的本地班子",
+  "protagonist_desire": "借云彦昌的信任把跨县会议和干部任用一起推进",
+  "protagonist_choice": "向云彦昌推荐王万禾，承认其旧失误但强调其本地经验、担当和执行价值",
+  "obstacle": "王万禾过去留下的坏印象和张兴国刚背刺林海洲后的站队风险",
+  "opposing_force": "高铁项目跨县协作与黄塬县内部人事整合的双重压力",
+  "actions": [
+    "确认林海洲同意次日下午在西燕县开会并让云彦昌带队",
+    "为王万禾解释旧案，把三年规划的执行责任落到本地干部身上",
+    "接受云彦昌让王万禾到场、次日上会的安排"
+  ],
+  "reactions": [
+    "云彦昌被说服并承诺给李修远兜底；张兴国接受云彦昌的暂时接纳；王万禾获得被考察的机会"
+  ],
+  "turning_point": "云彦昌明确认可王万禾并准备把任用提交组织程序，李修远得到继续放手推进的政治保证",
+  "gain": "获得跨县会议席位与干部任用支持",
+  "cost": "把王万禾的表现和龙挂沟乡三年规划的成败绑定在一起",
+  "relationship_changes": [
+    "李修远与云彦昌的信任更深；张兴国转向云彦昌并对李修远更忌惮",
+    "李修远与王万禾形成以执行换提拔的关系"
+  ],
+  "information_changes": [
+    "次日下午两县正式沟通；王万禾将接任龙挂沟乡乡长并参与建设"
+  ],
+  "character_state_changes": [
+    "李修远从单纯做项目转为同时经营执行班子和县级支持"
+  ],
+  "foreshadowing_created": [
+    "王万禾任用、两县征地与配套资金谈判将同时启动"
+  ],
+  "foreshadowing_resolved": [],
+  "world_rules_used": [
+    "体制内人事信任与基层项目执行相互绑定；跨县项目由县级权力和乡镇执行共同决定"
+  ],
+  "ending_change": "云彦昌把王万禾任用和项目执行交给李修远，李修远获得更大的行动空间",
+  "next_pressure": "王万禾上会任用并在西燕县会议上处理征地、资金和配套责任",
+  "confidence": 0.86,
+  "status": "candidate_first_pass",
+  "independent_review": "pending",
+  "human_approved": false,
+  "training_eligible": false,
+  "notes": "完整非空正文首轮候选；本章正文非空行39（含标题40）；不是独立二审，不进入正式训练库。"
+}

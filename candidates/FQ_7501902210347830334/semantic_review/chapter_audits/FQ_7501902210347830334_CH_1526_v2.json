@@ -1,0 +1,56 @@
+{
+  "schema_version": "semantic_chapter_card.v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_1526",
+  "chapter_no": 1526,
+  "chapter_title": "有点运气",
+  "source_refs": [
+    {
+      "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+      "source_blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+      "start_line": 127804,
+      "end_line": 127895,
+      "read_scope": "full_nonblank_lines"
+    }
+  ],
+  "chapter_goal": "在饭局中摸清周晋的资金、行业与高铁项目来源，避免亲属关系替代能力判断",
+  "protagonist_desire": "保持礼貌但直接追问林海洲是否已承诺配套工程",
+  "protagonist_choice": "让周晋解释从煤炭转地产和与林海洲的关系，明确问项目是否只是口头自信",
+  "obstacle": "周晋不愿承认炒股亏损和靠关系投项目，能力与自信并不匹配",
+  "opposing_force": "家族资源、行业周期和地方工程利益交织",
+  "actions": [
+    "接受周晋道歉并听其介绍煤炭、炒股亏损和地产投资打算",
+    "让苏子莹追问林海洲关系，随后直接问高铁配套是否已获承诺",
+    "从周晋的回答判断其更多靠时运和关系，暂不当面拆穿"
+  ],
+  "reactions": [
+    "周晋承认项目只差投标且仍回避细节；苏子莹警惕林海洲可能利用他；李修远保持克制"
+  ],
+  "turning_point": "李修远确认周晋将“差不多”当成项目落袋，亲属关系和工程承诺之间存在巨大落差",
+  "gain": "掌握周晋项目叙述的漏洞，为后续判断其是否会被林海洲利用提供依据",
+  "cost": "周晋若把家族关系带进地方项目，可能牵连苏家和李修远",
+  "relationship_changes": [
+    "周晋对李修远从防备转为寻求认可；李修远与苏子莹在项目风险上形成同一判断"
+  ],
+  "information_changes": [
+    "周晋准备第二天考察龙挂沟乡；高铁配套尚未正式招标"
+  ],
+  "character_state_changes": [
+    "李修远把行业周期和真实能力放在关系背景之前评估"
+  ],
+  "foreshadowing_created": [
+    "周晋可能要求李修远提供便利；苏家会因恋情和项目同时被动知情"
+  ],
+  "foreshadowing_resolved": [],
+  "world_rules_used": [
+    "关系和运气能带来机会，却不能替代项目程序、能力和风险承担"
+  ],
+  "ending_change": "李修远识别出周晋只是有行业时运和关系信心，并未拿到正式项目",
+  "next_pressure": "等待周晋来乡实地考察，同时加快正式征地以免被关系户牵着走",
+  "confidence": 0.86,
+  "status": "candidate_first_pass",
+  "independent_review": "pending",
+  "human_approved": false,
+  "training_eligible": false,
+  "notes": "完整非空正文首轮候选；本章正文非空行45（含标题46）；不是独立二审，不进入正式训练库。"
+}

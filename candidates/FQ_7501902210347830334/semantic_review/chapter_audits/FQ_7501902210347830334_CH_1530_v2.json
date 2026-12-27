@@ -1,0 +1,56 @@
+{
+  "schema_version": "semantic_chapter_card.v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_1530",
+  "chapter_no": 1530,
+  "chapter_title": "我都懂",
+  "source_refs": [
+    {
+      "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+      "source_blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+      "start_line": 128118,
+      "end_line": 128199,
+      "read_scope": "full_nonblank_lines"
+    }
+  ],
+  "chapter_goal": "在周晋到场时守住公务边界，并在补偿差异公开前加快东大地征地",
+  "protagonist_desire": "既给周晋面子又不承认亲属身份可以换来项目便利",
+  "protagonist_choice": "电话中答应周晋来现场，握手时提醒公开场合称职务，并要求黎瑶尽量控制九倍消息",
+  "obstacle": "周晋把项目视为已到手，林海洲的九倍私下政策会破坏八倍备忘录和群众信任",
+  "opposing_force": "亲属称谓、地方工程竞争和征地公平的三重冲突",
+  "actions": [
+    "用“妹夫”称呼试探周晋的真实想法，随后要求改称周总和职务以避嫌",
+    "确认东大地五十亩涉及十五户并依靠先期普查、村干部和派出所推进",
+    "听黎瑶汇报九倍补偿后要求保密并加速，准备先签字再应对差别"
+  ],
+  "reactions": [
+    "周晋自以为理解李修远的避嫌；黎瑶承认消息难以完全保密；李修远对林海洲的做法愤怒"
+  ],
+  "turning_point": "周晋到达现场之际，八倍正式方案与九倍非正式消息同时存在，征地从执行任务变成公平危机",
+  "gain": "保住公开公务身份并争取在消息扩散前完成一部分征地",
+  "cost": "九倍消息若传开，村民会拒绝八倍并逼迫两县重新谈判",
+  "relationship_changes": [
+    "李修远与周晋形成表面亲属、公开职务的双重关系；李修远与黎瑶的协调进入危机处理"
+  ],
+  "information_changes": [
+    "东大地五十亩征地、十五户农户、八倍备忘录和九倍传言同时出现"
+  ],
+  "character_state_changes": [
+    "李修远用避嫌称谓和快速签字把家族资源与公共项目隔离"
+  ],
+  "foreshadowing_created": [
+    "下一步需要在群众得知九倍前完成签约，并处理向阳村与东大地的差别补偿"
+  ],
+  "foreshadowing_resolved": [],
+  "world_rules_used": [
+    "公共决策的合法性取决于可见的同一标准；非正式差别待遇会迅速破坏执行"
+  ],
+  "ending_change": "周晋实地到场但未改变李修远的公务边界，九倍补偿把征地推入倒计时",
+  "next_pressure": "继续审阅东大地现场并推动分批付款、签字和差别补偿解释",
+  "confidence": 0.86,
+  "status": "candidate_first_pass",
+  "independent_review": "pending",
+  "human_approved": false,
+  "training_eligible": false,
+  "notes": "完整非空正文首轮候选；本章正文非空行40（含标题41）；不是独立二审，不进入正式训练库。"
+}

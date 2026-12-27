@@ -1,0 +1,56 @@
+{
+  "schema_version": "semantic_chapter_card.v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_1529",
+  "chapter_no": 1529,
+  "chapter_title": "一个天上一个地下",
+  "source_refs": [
+    {
+      "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+      "source_blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+      "start_line": 128043,
+      "end_line": 128116,
+      "read_scope": "full_nonblank_lines"
+    }
+  ],
+  "chapter_goal": "让周晋看到项目真实地理与李修远的执行位置，评估这位关系户是否会转化成压力",
+  "protagonist_desire": "周晋听到龙挂沟乡与项目有关后主动实地考察，李修远接受而不主动迎合",
+  "protagonist_choice": "从周利军的资料中确认配套全在龙挂沟乡，决定自己去现场并让秘书留在酒店",
+  "obstacle": "周晋之前连高铁站选址都不了解，却自信项目已在手；周利军可能把李修远视为可利用的熟人",
+  "opposing_force": "省城公子哥的优越感与基层项目的真实复杂度",
+  "actions": [
+    "听周利军汇报项目地理、选址争议和李修远推动高铁站的背景",
+    "说明自己与李修远见过面，决定不通知王安、直接去龙挂沟乡考察",
+    "把女秘书留在酒店，准备亲自观察项目和“未来妹夫”的地盘"
+  ],
+  "reactions": [
+    "周晋从轻视转为重视并要求实地查看；周利军意识到李修远不是普通乡干部"
+  ],
+  "turning_point": "周晋得知配套项目就在未来表妹夫辖区，关系户的项目考察转向亲自接触地方执行者",
+  "gain": "获得在现场直接判断周晋、周利军和项目意图的机会",
+  "cost": "周晋若以亲属或省城关系施压，会把征地和工程竞争带入李修远的工作现场",
+  "relationship_changes": [
+    "周晋对李修远的评价从陌生转为需要重视；李修远保持职业距离"
+  ],
+  "information_changes": [
+    "周晋下午将到东大地；配套工程仍处于招标博弈而非正式确定"
+  ],
+  "character_state_changes": [
+    "李修远的基层权力和实绩开始对关系户的认知产生反转"
+  ],
+  "foreshadowing_created": [
+    "现场会同时出现周晋、征地群众和九倍补偿争议"
+  ],
+  "foreshadowing_resolved": [],
+  "world_rules_used": [
+    "项目资料和现场权力比关系户的想象更能决定谈判；信息盲区会放大错误自信"
+  ],
+  "ending_change": "周晋从高高在上的投资人转为必须到龙挂沟乡实地看项目的来客",
+  "next_pressure": "准备在东大地接待周晋，同时处理黎瑶反馈的补偿倍数问题",
+  "confidence": 0.86,
+  "status": "candidate_first_pass",
+  "independent_review": "pending",
+  "human_approved": false,
+  "training_eligible": false,
+  "notes": "完整非空正文首轮候选；本章正文非空行36（含标题37）；不是独立二审，不进入正式训练库。"
+}

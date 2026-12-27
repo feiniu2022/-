@@ -1,0 +1,56 @@
+{
+  "schema_version": "semantic_chapter_card.v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_1512",
+  "chapter_no": 1512,
+  "chapter_title": "此一时彼一时",
+  "source_refs": [
+    {
+      "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+      "source_blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+      "start_line": 126656,
+      "end_line": 126729,
+      "read_scope": "full_nonblank_lines"
+    }
+  ],
+  "chapter_goal": "把王万禾正式纳入龙挂沟乡核心班子，并在出发前吸收张兴国的谈判意见",
+  "protagonist_desire": "让本地干部获得晋升，同时利用张兴国的示好为两县会议做准备",
+  "protagonist_choice": "让云彦昌直接确认王万禾接任乡长，随后接受张兴国饭局邀请听取会议建议",
+  "obstacle": "王万禾对晋升过度紧张，张兴国的态度突然转暖却仍有旧账",
+  "opposing_force": "领导信任形成的非正式任用链条与县内关系重新排序",
+  "actions": [
+    "在云彦昌办公室让王万禾明确知道无需再接受额外考验",
+    "接受云彦昌关于团结本地干部、攻坚克难的嘱托",
+    "答应张兴国带王万禾吃饭，准备听取西燕县会议方案"
+  ],
+  "reactions": [
+    "王万禾从忐忑转为敬畏和感激；张兴国借饭局靠近李修远；李修远用调侃保持距离"
+  ],
+  "turning_point": "云彦昌一句推荐即可让王万禾上正科，张兴国饭局成为谈判前的关系试探",
+  "gain": "王万禾获得正科乡长机会和县委支持",
+  "cost": "李修远要承担对王万禾执行力的背书，并重新处理张兴国",
+  "relationship_changes": [
+    "李修远与王万禾的上下级信任确定；张兴国主动向李修远递出缓和信号"
+  ],
+  "information_changes": [
+    "王万禾准备上任；张兴国掌握次日两县会议的两个关键议题"
+  ],
+  "character_state_changes": [
+    "王万禾把李修远视为决定自己仕途的关键人物"
+  ],
+  "foreshadowing_created": [
+    "张兴国将提出征地同步、资金先付等建议；西燕县会议即将召开"
+  ],
+  "foreshadowing_resolved": [],
+  "world_rules_used": [
+    "领导推荐、干部忠诚和项目执行形成链条；基层晋升既看能力也看信任关系"
+  ],
+  "ending_change": "王万禾从候选人变成被安排为乡长的执行核心，李修远准备带着他进入跨县谈判",
+  "next_pressure": "与张兴国饭局中确认征地时序、资金和行政边界",
+  "confidence": 0.86,
+  "status": "candidate_first_pass",
+  "independent_review": "pending",
+  "human_approved": false,
+  "training_eligible": false,
+  "notes": "完整非空正文首轮候选；本章正文非空行36（含标题37）；不是独立二审，不进入正式训练库。"
+}

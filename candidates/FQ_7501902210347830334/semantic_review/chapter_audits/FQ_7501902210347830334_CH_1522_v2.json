@@ -1,0 +1,56 @@
+{
+  "schema_version": "semantic_chapter_card.v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_1522",
+  "chapter_no": 1522,
+  "chapter_title": "乳臭未干",
+  "source_refs": [
+    {
+      "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+      "source_blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+      "start_line": 127472,
+      "end_line": 127553,
+      "read_scope": "full_nonblank_lines"
+    }
+  ],
+  "chapter_goal": "把周晋的关系背景与项目诉求分开判断，并安排次日工作和亲属见面",
+  "protagonist_desire": "既不因周晋的省城关系低头，也不在林海洲面前暴露家庭牵连",
+  "protagonist_choice": "听周晋介绍来意和开发设想，随后与张兴国离开并安排国土局、家属会面",
+  "obstacle": "周晋把配套项目当成必得之物却缺少基本信息，林海洲的接待可能造成误判",
+  "opposing_force": "关系户自信与基层项目实际程序之间的错位",
+  "actions": [
+    "观察周晋与林海洲的互动，确认其只得到接待而非项目承诺",
+    "安抚张兴国不再在林海洲面前提他，并安排次日县级征地协调",
+    "回家与苏子莹商定见表哥、准备父母知情的备用方案"
+  ],
+  "reactions": [
+    "张兴国抱怨被牵连；李修远保持嘴硬；苏子莹等待表哥并担心家庭态度"
+  ],
+  "turning_point": "李修远确认周晋只是来投标而非已经拿到工程，并把工作和家庭两条线排进次日",
+  "gain": "保留判断项目真相和应对家人反应的时间",
+  "cost": "周晋若把亲属关系带入投标会损害李修远威信，苏子莹父母的态度仍未知",
+  "relationship_changes": [
+    "李修远与苏子莹形成共同应对家庭的默契；张兴国继续被纳入项目协作"
+  ],
+  "information_changes": [
+    "次日上午县级征地会议；中午与周晋正式见面；周晋会查看项目资料"
+  ],
+  "character_state_changes": [
+    "李修远把关系户的自信视为能力风险而非政治资本"
+  ],
+  "foreshadowing_created": [
+    "周晋到来会把恋情和配套项目同时推到台面"
+  ],
+  "foreshadowing_resolved": [],
+  "world_rules_used": [
+    "关系网络并不自动转化为项目能力；官场人物会把亲属和公务边界视为风险"
+  ],
+  "ending_change": "李修远完成对周晋的初步降温判断并准备双线应对",
+  "next_pressure": "主持龙挂沟乡征地协调会议并接待周晋",
+  "confidence": 0.86,
+  "status": "candidate_first_pass",
+  "independent_review": "pending",
+  "human_approved": false,
+  "training_eligible": false,
+  "notes": "完整非空正文首轮候选；本章正文非空行40（含标题41）；不是独立二审，不进入正式训练库。"
+}

@@ -1,0 +1,56 @@
+{
+  "schema_version": "semantic_chapter_card.v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_1527",
+  "chapter_no": 1527,
+  "chapter_title": "不靠关系",
+  "source_refs": [
+    {
+      "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+      "source_blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+      "start_line": 127897,
+      "end_line": 127972,
+      "read_scope": "full_nonblank_lines"
+    }
+  ],
+  "chapter_goal": "切断周晋的亲属请求与龙挂沟乡的项目判断，避免“妹夫”关系变成工程通行证",
+  "protagonist_desire": "保持礼貌但不替周晋向苏家隐瞒，也不为其项目背书",
+  "protagonist_choice": "直接告诉苏子莹周晋请求保密来乡做项目，判断其靠家族影响力而非能力",
+  "obstacle": "周晋怕亏损和被长辈知道，苏子莹又担心他打着家里旗号牵连家人",
+  "opposing_force": "地方项目中的关系依赖与家庭声誉风险",
+  "actions": [
+    "听周晋请求不要把来西川做项目告诉家里，不承诺替他隐瞒",
+    "向苏子莹说明周晋的能力、动机和与林海洲项目关系",
+    "判断林海洲不会仅因周晋关系就把配套工程交给他"
+  ],
+  "reactions": [
+    "周晋带着尴尬离开并暗示再来；苏子莹担忧家族声誉；李修远明确不靠关系判断工程"
+  ],
+  "turning_point": "李修远把周晋从“亲属客人”重新放回普通投标人位置，拒绝让私人关系影响公务",
+  "gain": "守住自身不替关系户背书的信誉",
+  "cost": "苏子莹可能因担心家人而要求更多解释，周晋会继续向龙挂沟乡靠近",
+  "relationship_changes": [
+    "李修远与苏子莹形成坦诚但有压力的共同判断；周晋对李修远既求助又不满"
+  ],
+  "information_changes": [
+    "周晋将去龙挂沟乡实地看项目；工程最终仍需多方博弈"
+  ],
+  "character_state_changes": [
+    "李修远把“不靠关系”落实为对亲属请求也不提供便利"
+  ],
+  "foreshadowing_created": [
+    "周晋可能把项目资料和龙挂沟乡现实对照，发现自己信息不足"
+  ],
+  "foreshadowing_resolved": [],
+  "world_rules_used": [
+    "公共项目的边界要求亲属关系不能替代公开程序；切割时机越早，声誉成本越低"
+  ],
+  "ending_change": "李修远拒绝替周晋隐瞒和背书，把项目关系风险隔离在公务之外",
+  "next_pressure": "陪苏子莹分析项目，再到东大地现场推进征地",
+  "confidence": 0.86,
+  "status": "candidate_first_pass",
+  "independent_review": "pending",
+  "human_approved": false,
+  "training_eligible": false,
+  "notes": "完整非空正文首轮候选；本章正文非空行37（含标题38）；不是独立二审，不进入正式训练库。"
+}

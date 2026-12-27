@@ -1,0 +1,56 @@
+{
+  "schema_version": "semantic_chapter_card.v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_1525",
+  "chapter_no": 1525,
+  "chapter_title": "谁看不起谁啊？",
+  "source_refs": [
+    {
+      "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+      "source_blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+      "start_line": 127707,
+      "end_line": 127802,
+      "read_scope": "full_nonblank_lines"
+    }
+  ],
+  "chapter_goal": "完成李修远与周晋的正式介绍，并让周晋意识到自己对亲戚圈层的误判",
+  "protagonist_desire": "借苏子莹的公开站队抬高李修远的家庭位置",
+  "protagonist_choice": "让苏子莹直接称李修远为男朋友并暗示父母、梁副书记已知情认可",
+  "obstacle": "周晋此前把李修远当普通乡镇干部，突然发现自己家被排除在恋情信息之外",
+  "opposing_force": "亲属圈层的地位比较和经商家庭的被边缘感",
+  "actions": [
+    "在饭局开场明确李修远身份，观察周晋从倨傲到震惊的反转",
+    "让苏子莹强调父母与小姨夫已知情，反击周晋的“乡下干部”偏见",
+    "不急于解释细节，把周晋的错愕留在饭桌上"
+  ],
+  "reactions": [
+    "周晋从轻视转为震惊和委屈，意识到自己一家可能被亲戚圈排除"
+  ],
+  "turning_point": "周晋发现苏子莹恋情早已被其他长辈知道，身份优越感转为被看不起的错觉",
+  "gain": "李修远获得暂时的家庭话语权和尊重",
+  "cost": "苏子莹的夸大说法为之后解释留下隐患，且项目关系可能被混入亲属情绪",
+  "relationship_changes": [
+    "苏子莹公开站在李修远一边；周晋对李修远的态度被迫降温"
+  ],
+  "information_changes": [
+    "周晋将重新评估李修远的背景与家族位置；饭局仍需继续"
+  ],
+  "character_state_changes": [
+    "李修远利用信息差维护尊严，但没有确认苏家长辈真的认可"
+  ],
+  "foreshadowing_created": [
+    "周晋会在饭局中透露生意、项目和林海洲关系"
+  ],
+  "foreshadowing_resolved": [],
+  "world_rules_used": [
+    "亲属圈层的信息不对称可以改变身份评价，但夸大认可会制造后续反噬"
+  ],
+  "ending_change": "周晋的“谁看不起谁”立场反转，李修远暂时摆脱乡镇干部标签",
+  "next_pressure": "继续饭局并判断周晋究竟有多少项目能力和真实关系",
+  "confidence": 0.86,
+  "status": "candidate_first_pass",
+  "independent_review": "pending",
+  "human_approved": false,
+  "training_eligible": false,
+  "notes": "完整非空正文首轮候选；本章正文非空行47（含标题48）；不是独立二审，不进入正式训练库。"
+}

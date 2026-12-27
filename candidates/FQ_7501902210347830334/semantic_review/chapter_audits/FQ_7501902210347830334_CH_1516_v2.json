@@ -1,0 +1,56 @@
+{
+  "schema_version": "semantic_chapter_card.v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_1516",
+  "chapter_no": 1516,
+  "chapter_title": "五十亩",
+  "source_refs": [
+    {
+      "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+      "source_blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+      "start_line": 126950,
+      "end_line": 127027,
+      "read_scope": "full_nonblank_lines"
+    }
+  ],
+  "chapter_goal": "把五十亩配套征地和搬迁商业开发转成可执行的空间、班子与责任安排",
+  "protagonist_desire": "确定高铁站周边由龙挂沟乡承接发展，并用人事任用保证执行",
+  "protagonist_choice": "带王万禾等人勘察东大地和向阳村，规划新区，并在接到常委会结果后公开宣布任用",
+  "obstacle": "五十亩配套面积紧凑、开发资金和开发商尚未确定，班子成员的利益预期不同",
+  "opposing_force": "西燕县压缩配套成本却把征地和发展责任留给龙挂沟乡",
+  "actions": [
+    "估算主干道、停车场、站前广场等五十亩征地并设计乡政府、商业街和住宅配套",
+    "争取商业用地转化收益反哺乡里产业，不让县里扣留",
+    "宣布王万禾、梁丽、李爱萍的新职务并以能上能下约束执行"
+  ],
+  "reactions": [
+    "王万禾和梁丽兴奋表态；王志行从嫉妒转为后悔并重新选择服从；班子接受高压责任承诺"
+  ],
+  "turning_point": "县委常委会通过三年规划和新乡政府计划，王万禾提名乡长、梁丽任专职副书记、李爱萍进党委班子",
+  "gain": "取得能执行规划的班子和新区开发的空间思路",
+  "cost": "提拔意味着李修远要对干部表现负责，规划也抬高了群众和县里的期待",
+  "relationship_changes": [
+    "李修远与王万禾从推荐关系进入考核绑定；王志行暂时放下嫉妒保留向上机会"
+  ],
+  "information_changes": [
+    "常委会已通过三年规划、新乡政府；五十亩征地和商业开发需要县乡分工"
+  ],
+  "character_state_changes": [
+    "李修远把空间规划和人事调整作为同一套发展工程推进"
+  ],
+  "foreshadowing_created": [
+    "下午组织部宣布任命；西燕县两县会议即将开始"
+  ],
+  "foreshadowing_resolved": [],
+  "world_rules_used": [
+    "基层建设需要空间、资金和班子同时到位；提拔既是激励也是可撤换的绩效承诺"
+  ],
+  "ending_change": "龙挂沟乡获得三年规划、新政府和关键人事支持，正式进入高铁建设执行阶段",
+  "next_pressure": "赶赴西燕县开会，处理征地补偿、资金与配套运营",
+  "confidence": 0.86,
+  "status": "candidate_first_pass",
+  "independent_review": "pending",
+  "human_approved": false,
+  "training_eligible": false,
+  "notes": "完整非空正文首轮候选；本章正文非空行38（含标题39）；不是独立二审，不进入正式训练库。"
+}

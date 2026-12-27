@@ -1,0 +1,56 @@
+{
+  "schema_version": "semantic_chapter_card.v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_1518",
+  "chapter_no": 1518,
+  "chapter_title": "高高的",
+  "source_refs": [
+    {
+      "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+      "source_blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+      "start_line": 127138,
+      "end_line": 127219,
+      "read_scope": "full_nonblank_lines"
+    }
+  ],
+  "chapter_goal": "在正式会议上把龙挂沟乡村民的征地收益和公开谈判地位抬高",
+  "protagonist_desire": "以法规和革命老区资源倾斜为依据争取高补偿",
+  "protagonist_choice": "先让云彦昌一行落座，再直接追问土地补偿、安置补助应取高倍还是低倍",
+  "obstacle": "林海洲坚持最低标准且要求先征地后付款",
+  "opposing_force": "西燕县不愿为龙挂沟乡配套工程和征地承担更多成本",
+  "actions": [
+    "说明土地、安置、青苗和附着物四类补偿的实际分配",
+    "以龙挂沟乡贫困和省级资源倾斜为由要求九倍、五倍最高标准",
+    "把个人争执转换为村民失地后的现实利益问题"
+  ],
+  "reactions": [
+    "林海洲被迫承认可以适当照顾，但对最高标准强烈抵触；王安准备压低方案"
+  ],
+  "turning_point": "李修远把“照顾革命老区”说成最高九倍、五倍，逼出对方必须讨价还价",
+  "gain": "把村民利益和龙挂沟乡贫困公开摆上议程，获得继续谈判的筹码",
+  "cost": "与林海洲的个人冲突进一步公开化，补偿标准尚未落定",
+  "relationship_changes": [
+    "李修远在村民和云彦昌面前强化为乡里争利的形象；林海洲把他视为项目成本的直接来源"
+  ],
+  "information_changes": [
+    "西燕县初步只愿土地六倍、安置四倍；最高标准成为新的锚点"
+  ],
+  "character_state_changes": [
+    "李修远将法律区间和政治道德叙事结合使用"
+  ],
+  "foreshadowing_created": [
+    "下一章要在七、八、九倍之间敲定标准并解决垫资"
+  ],
+  "foreshadowing_resolved": [],
+  "world_rules_used": [
+    "征地补偿在法定区间内仍由县域财政和谈判权决定；公开的道德叙事会抬高拒绝成本"
+  ],
+  "ending_change": "林海洲从最低标准被迫进入可适当提高的谈判区间",
+  "next_pressure": "继续争取土地八倍以上、分批付款和明确征地期限",
+  "confidence": 0.86,
+  "status": "candidate_first_pass",
+  "independent_review": "pending",
+  "human_approved": false,
+  "training_eligible": false,
+  "notes": "完整非空正文首轮候选；本章正文非空行40（含标题41）；不是独立二审，不进入正式训练库。"
+}

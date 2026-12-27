@@ -1,0 +1,56 @@
+{
+  "schema_version": "semantic_chapter_card.v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_1523",
+  "chapter_no": 1523,
+  "chapter_title": "备用方案",
+  "source_refs": [
+    {
+      "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+      "source_blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+      "start_line": 127555,
+      "end_line": 127626,
+      "read_scope": "full_nonblank_lines"
+    }
+  ],
+  "chapter_goal": "在周晋来访前安排龙挂沟乡征地推进和恋情公开的多套应对路径",
+  "protagonist_desire": "以政绩、长辈支持和感情稳定性降低苏子莹父母反对的可能",
+  "protagonist_choice": "与苏子莹讨论见家人、项目和工作节奏，预设若遭反对时的省城汇报与调动方案",
+  "obstacle": "双方家庭层级差距大，父母可能因李修远的乡镇职务和背景不足而反对",
+  "opposing_force": "婚恋关系中的家庭门槛与仕途晋升的不确定性",
+  "actions": [
+    "安排次日上午与县政府、国土局沟通，保证周晋来访不挤占项目推进",
+    "承认自己紧张但强调龙挂沟乡建设可形成政绩筹码",
+    "设计包括请黄老支持、争取市级调动在内的备用路线"
+  ],
+  "reactions": [
+    "苏子莹愿意公开关系并相信父母相对开明；李修远将担心转成可执行预案"
+  ],
+  "turning_point": "李修远决定不把希望押在单一家庭态度上，而用项目成绩和既有长辈关系形成缓冲",
+  "gain": "获得处理婚恋阻力的多套路线，次日工作也已排期",
+  "cost": "过度依赖关系或提前求助可能暴露恋情并引发反效果",
+  "relationship_changes": [
+    "李修远与苏子莹共同承担公开关系的风险；黄老、云彦昌成为潜在支持节点"
+  ],
+  "information_changes": [
+    "周三见面可能让苏家和其他亲戚同时知情；次日上午要先完成征地协调"
+  ],
+  "character_state_changes": [
+    "李修远表现出把感情危机按项目风险进行预案管理的习惯"
+  ],
+  "foreshadowing_created": [
+    "周晋午间到达；县政府会议将决定征地推进节奏"
+  ],
+  "foreshadowing_resolved": [],
+  "world_rules_used": [
+    "人物会把私人关系和仕途绩效放在同一张风险表上；基层政绩可成为婚恋谈判的现实筹码"
+  ],
+  "ending_change": "李修远从担心见家长转为准备多套可回退方案",
+  "next_pressure": "主持县政府征地会议后迎接周晋，防止两条线互相冲撞",
+  "confidence": 0.86,
+  "status": "candidate_first_pass",
+  "independent_review": "pending",
+  "human_approved": false,
+  "training_eligible": false,
+  "notes": "完整非空正文首轮候选；本章正文非空行35（含标题36）；不是独立二审，不进入正式训练库。"
+}

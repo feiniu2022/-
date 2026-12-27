@@ -1,0 +1,56 @@
+{
+  "schema_version": "semantic_chapter_card.v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_1517",
+  "chapter_no": 1517,
+  "chapter_title": "这话怎么听着这么耳熟？",
+  "source_refs": [
+    {
+      "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+      "source_blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+      "start_line": 127029,
+      "end_line": 127136,
+      "read_scope": "full_nonblank_lines"
+    }
+  ],
+  "chapter_goal": "在敌意最强的西燕县政府落座，确保龙挂沟乡在高铁征地会议上有正式发言权",
+  "protagonist_desire": "让云彦昌带队、让张兴国承担站队后果，同时把自己放进谈判现场",
+  "protagonist_choice": "安排王万禾负责任命后赶往西燕县，和张兴国汇合后故意带他下车面对林海洲",
+  "obstacle": "林海洲公开迁怒张兴国，张兴国可能因背叛而失去市级保护",
+  "opposing_force": "西燕县县长林海洲的权威和高铁项目的地域利益",
+  "actions": [
+    "在县政府门口与张兴国互相等候，决定等云彦昌一起进入",
+    "用王安县长的邀请作挡箭牌，面对林海洲的讽刺不退让",
+    "把张兴国拉出车门，让林海洲不能只针对自己"
+  ],
+  "reactions": [
+    "张兴国汗流浃背、无法解释；林海洲将“有苦衷”追问到张兴国身上；云彦昌到场化解僵局"
+  ],
+  "turning_point": "云彦昌车到并以轻松的“叙旧”打断冲突，黄塬县一行进入会议室",
+  "gain": "拿到会议席位，且让林海洲在公开场合无法把张兴国单独处理",
+  "cost": "张兴国对李修远的怨气加深，林海洲与龙挂沟乡的敌意公开化",
+  "relationship_changes": [
+    "李修远与张兴国形成被迫共同进场；云彦昌继续承担保护伞角色"
+  ],
+  "information_changes": [
+    "会议正式讨论五十亩征地、补偿倍数和资金到位方式"
+  ],
+  "character_state_changes": [
+    "李修远把不利的迎面冲突转成谈判现场的曝光优势"
+  ],
+  "foreshadowing_created": [
+    "补偿标准和先付款问题将成为下一场正面拉扯"
+  ],
+  "foreshadowing_resolved": [],
+  "world_rules_used": [
+    "县域权力场中，谁能进入会议室本身就是项目分配的一部分；公开场合的礼貌不能消除利益冲突"
+  ],
+  "ending_change": "黄塬县一行成功进入西燕县会议，林海洲只能在正式议题上回应",
+  "next_pressure": "提出补偿标准、付款方式和征地时限要求",
+  "confidence": 0.86,
+  "status": "candidate_first_pass",
+  "independent_review": "pending",
+  "human_approved": false,
+  "training_eligible": false,
+  "notes": "完整非空正文首轮候选；本章正文非空行53（含标题54）；不是独立二审，不进入正式训练库。"
+}

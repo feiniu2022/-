@@ -1,0 +1,56 @@
+{
+  "schema_version": "semantic_chapter_card.v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_1514",
+  "chapter_no": 1514,
+  "chapter_title": "他不会这么干的",
+  "source_refs": [
+    {
+      "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+      "source_blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+      "start_line": 126804,
+      "end_line": 126877,
+      "read_scope": "full_nonblank_lines"
+    }
+  ],
+  "chapter_goal": "利用提前拿到的西燕县公告和规划图保持信息优势，不让林海洲把征地节奏变成行政控制",
+  "protagonist_desire": "判断林海洲的底线并确保龙挂沟乡按自己的准备推进",
+  "protagonist_choice": "拒绝拖延公开征地文件，直接研究西燕县规划并给李爱萍布置组织工作",
+  "obstacle": "西燕县提前公开征地范围可能制造村民反弹，且存在把东大地划入西燕县的传闻",
+  "opposing_force": "林海洲借高铁项目和省里背景施压、争夺行政和舆论主动权",
+  "actions": [
+    "听张兴国提醒并暗示自己了解林海洲的省级背景",
+    "批准界岭乡正常发布公告，不给林海洲制造“黄塬县不配合”的口实",
+    "查看完整规划图并要求李爱萍在组织工作上向自己汇报"
+  ],
+  "reactions": [
+    "李爱萍主动表忠心；黎瑶拿文件请示是否延后；李修远从文件中发现新的行动窗口"
+  ],
+  "turning_point": "李修远没有被公开公告逼退，反而提前看到站前规划并决定把节奏掌握在自己手里",
+  "gain": "获得规划图和征地范围的先手信息，保住乡内执行主动权",
+  "cost": "公开文件会把村民预期提前推高，后续谈判和征地更容易被比较",
+  "relationship_changes": [
+    "李修远对林海洲的判断更有把握；黎瑶开始把李修远当成高铁建设中的实际协调对象"
+  ],
+  "information_changes": [
+    "西燕县公告包含龙挂沟乡征地范围；乡组织人事和搬迁规划进入执行期"
+  ],
+  "character_state_changes": [
+    "李修远把跨乡合作从请求变为实际管理和信息互通"
+  ],
+  "foreshadowing_created": [
+    "高铁规划图、乡政府搬迁和两地征地将进入县级会议"
+  ],
+  "foreshadowing_resolved": [],
+  "world_rules_used": [
+    "基层项目的行政边界和信息时差可转化为谈判优势；公开公告并不等于执行准备完成"
+  ],
+  "ending_change": "李修远拿到规划图并决定不拖公告，提前为次日谈判和搬迁布局",
+  "next_pressure": "审阅规划图、和黎瑶沟通配套细节并准备西燕县会议",
+  "confidence": 0.86,
+  "status": "candidate_first_pass",
+  "independent_review": "pending",
+  "human_approved": false,
+  "training_eligible": false,
+  "notes": "完整非空正文首轮候选；本章正文非空行36（含标题37）；不是独立二审，不进入正式训练库。"
+}

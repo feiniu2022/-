@@ -1,0 +1,56 @@
+{
+  "schema_version": "semantic_chapter_card.v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_1528",
+  "chapter_no": 1528,
+  "chapter_title": "带偏了",
+  "source_refs": [
+    {
+      "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+      "source_blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+      "start_line": 127974,
+      "end_line": 128041,
+      "read_scope": "full_nonblank_lines"
+    }
+  ],
+  "chapter_goal": "安抚苏子莹并在九倍补偿消息扩散前启动东大地征地",
+  "protagonist_desire": "用项目程序解释周晋不会因关系自动拿到工程，同时坚持现场证据和群众工作",
+  "protagonist_choice": "向苏子莹说明配套工程要经历多方博弈，随后赶赴东大地查看十五户征地准备",
+  "obstacle": "周晋被苏子莹的说法带偏而不向家里汇报，西燕县却准备给界岭乡难缠户九倍补偿",
+  "opposing_force": "家庭误导与征地公平之间的双重信息失真",
+  "actions": [
+    "解释周晋说的“差不多”不等于中标，且长辈未正式出面就不会自动生效",
+    "确认东大地五十亩涉及十五户，依靠提前普查和派出所震慑避免抢栽抢种",
+    "要求黎瑶尽量保密九倍补偿消息并加快征地"
+  ],
+  "reactions": [
+    "苏子莹因程序分析彻底放心；村干部和派出所形成执行合力；黎瑶报告补偿差别"
+  ],
+  "turning_point": "李修远刚把周晋的关系风险压下，便发现林海洲用九倍补偿差别制造新的现场阻力",
+  "gain": "在正式公告前保住东大地证据和征地先手",
+  "cost": "消息一旦传到东大地，八倍方案会被村民与向阳村比较，可能导致拒签",
+  "relationship_changes": [
+    "李修远与苏子莹在项目判断上统一；李修远与黎瑶、村干部、派出所形成征地执行链"
+  ],
+  "information_changes": [
+    "东大地十五户纳入五十亩征地；正式公告尚未完全下发；九倍传言将扩散"
+  ],
+  "character_state_changes": [
+    "李修远把群众工作、普查证据和治安压力组合成征地技术"
+  ],
+  "foreshadowing_created": [
+    "补偿倍数差异将直接冲击签字率和征地期限"
+  ],
+  "foreshadowing_resolved": [],
+  "world_rules_used": [
+    "征地谈判不只在会议室进行，事先普查和现场组织决定群众是否接受方案"
+  ],
+  "ending_change": "东大地征地准备完成但补偿公平问题浮出水面，李修远必须抢在消息扩散前推进",
+  "next_pressure": "接待周晋实地考察，同时与黎瑶确认征地口径和补偿消息",
+  "confidence": 0.86,
+  "status": "candidate_first_pass",
+  "independent_review": "pending",
+  "human_approved": false,
+  "training_eligible": false,
+  "notes": "完整非空正文首轮候选；本章正文非空行33（含标题34）；不是独立二审，不进入正式训练库。"
+}

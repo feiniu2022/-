@@ -1,0 +1,56 @@
+{
+  "schema_version": "semantic_chapter_card.v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_1521",
+  "chapter_no": 1521,
+  "chapter_title": "公子哥",
+  "source_refs": [
+    {
+      "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+      "source_blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+      "start_line": 127389,
+      "end_line": 127470,
+      "read_scope": "full_nonblank_lines"
+    }
+  ],
+  "chapter_goal": "评估省城关系户周晋对高铁配套工程的竞争威胁，并观察林海洲的真实资源分配",
+  "protagonist_desire": "在不暴露自己与周晋亲属关系的情况下判断项目归属",
+  "protagonist_choice": "与张兴国吃饭时遭遇林海洲和周晋，保持克制并观察周晋的态度与背景",
+  "obstacle": "周晋靠省委关系进入项目谈判，且完全无视乡镇干部；林海洲可能借项目讨好来客",
+  "opposing_force": "省城关系、地方工程利益和县域权力的交叉交易",
+  "actions": [
+    "观察林海洲带王安迎接周晋，并听出政法委滕书记已为其打招呼",
+    "在饭店被林海洲讽刺时不失礼但继续拿张兴国开玩笑",
+    "确认周晋把龙挂沟乡视为无足轻重的乡镇，不主动攀附"
+  ],
+  "reactions": [
+    "周晋倨傲离场；林海洲优先送省城客人；张兴国对李修远被牵连感到幽怨"
+  ],
+  "turning_point": "省城关系户的出现把配套项目从县际谈判带入更高层级的关系博弈",
+  "gain": "提前看见可能的工程竞争者并识别其轻视乡镇的态度",
+  "cost": "周晋未必理解项目地理和程序，若亲属身份曝光会把李修远卷入",
+  "relationship_changes": [
+    "林海洲对李修远的敌意不减；李修远与张兴国的饭局关系继续被动加深"
+  ],
+  "information_changes": [
+    "周晋想要西燕县高铁站配套工程；林海洲只确认接待，未承诺授标"
+  ],
+  "character_state_changes": [
+    "李修远保持官场表面客气，避免把私人亲属关系变成公事筹码"
+  ],
+  "foreshadowing_created": [
+    "周晋可能实地考察龙挂沟乡，苏子莹的家庭关系即将公开"
+  ],
+  "foreshadowing_resolved": [],
+  "world_rules_used": [
+    "工程项目的正式程序和非正式关系同时存在；关系户越傲慢越可能暴露其信息盲区"
+  ],
+  "ending_change": "李修远识别出周晋是潜在竞争者而非可靠合作方",
+  "next_pressure": "第二天与周晋、苏子莹见面，防止项目和恋情同时失控",
+  "confidence": 0.86,
+  "status": "candidate_first_pass",
+  "independent_review": "pending",
+  "human_approved": false,
+  "training_eligible": false,
+  "notes": "完整非空正文首轮候选；本章正文非空行40（含标题41）；不是独立二审，不进入正式训练库。"
+}
