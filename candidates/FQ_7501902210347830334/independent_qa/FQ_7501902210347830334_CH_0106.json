@@ -1,0 +1,78 @@
+{
+  "qa_type": "independent_qa",
+  "qa_version": "independent_qa_v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0106",
+  "chapter_no": 106,
+  "chapter_title": "第106章 心不狠站不稳",
+  "status": "needs_revision",
+  "training_eligible": false,
+  "original_card_untouched": true,
+  "source": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "line_range": [
+      9418,
+      9514
+    ],
+    "source_refs_boundary": {
+      "status": "verified",
+      "evidence": "章节首行=9418、末行=9514；与授权源blob一致，范围未跨章。"
+    }
+  },
+  "compared_records": {
+    "candidate_card_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0106.json",
+    "candidate_card_baseline_commit": "09248c2d04ca62967d23967b92de1a0ca5a36271",
+    "primary_audit_path": "candidates/FQ_7501902210347830334/semantic_review/chapter_audits/FQ_7501902210347830334_CH_0106.json",
+    "primary_audit_status": "primary_source_evidence_audit",
+    "primary_audit_semantic_match": "supported_by_source_context"
+  },
+  "field_evidence": {
+    "protagonist_and_action": {
+      "status": "supported",
+      "evidence": "庞志峰认可李修远提问并宣布取消代理、正式任命；曲辉指使黄伟篡改会议通知，李修远按常规将文件交给王志涛发送，未识破陷阱。"
+    },
+    "obstacle_or_resistance": {
+      "status": "supported",
+      "evidence": "曲辉无法公开压制后转向隐蔽文书攻击；关键阻力是恶意篡改与角色信息不对称。"
+    },
+    "gain_cost": {
+      "status": "supported",
+      "evidence": "收益是正式任命公开宣布；代价是错误通知进入流程，李修远承担潜在事故风险且尚未知情。"
+    },
+    "relationship_change": {
+      "status": "supported",
+      "evidence": "曲辉/黄伟形成反派同盟；李修远与王志涛保持工作信任；庞志峰暂时认可李修远。"
+    },
+    "information_change": {
+      "status": "supported",
+      "evidence": "读者知道通知被换，李修远只知道自己已按流程转交，不能把识破写入主角。"
+    },
+    "ending_change": {
+      "status": "supported",
+      "evidence": "错误地点通知已被王志涛发出，周五常务会议风险埋下。"
+    },
+    "next_pressure": {
+      "status": "supported",
+      "evidence": "王志涛发现地点不符，李修远进入限时补救。"
+    },
+    "character_knowledge_scope": {
+      "status": "supported",
+      "evidence": "明确读者知道、曲辉黄伟知道；李修远和王志涛此时不知道具体篡改者/陷阱。"
+    },
+    "future_information_leakage": {
+      "status": "none_detected",
+      "evidence": "未把后续结果当成本章已发生事实；需保留叙事读者与角色知情差异。"
+    }
+  },
+  "candidate_card_gaps": [
+    "结构卡完全遗漏正式任命、篡改通知、读者/主角知识分层，是最高优先级修订。"
+  ],
+  "decision": {
+    "reason": "首轮审计的核心观察与授权源相符，但原结构卡仍是章名驱动的泛化占位，且未完整提供本次要求的关系、信息、章末、下一压力及知情范围字段；因此不能标记verified或进入训练库。",
+    "source_conflict": false,
+    "failure": false
+  }
+}

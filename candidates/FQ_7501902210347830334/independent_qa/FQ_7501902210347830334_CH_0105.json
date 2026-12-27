@@ -1,0 +1,78 @@
+{
+  "qa_type": "independent_qa",
+  "qa_version": "independent_qa_v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0105",
+  "chapter_no": 105,
+  "chapter_title": "第105章 耽误时间",
+  "status": "needs_revision",
+  "training_eligible": false,
+  "original_card_untouched": true,
+  "source": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "line_range": [
+      9341,
+      9417
+    ],
+    "source_refs_boundary": {
+      "status": "verified",
+      "evidence": "章节首行=9341、末行=9417；与授权源blob一致，范围未跨章。"
+    }
+  },
+  "compared_records": {
+    "candidate_card_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0105.json",
+    "candidate_card_baseline_commit": "09248c2d04ca62967d23967b92de1a0ca5a36271",
+    "primary_audit_path": "candidates/FQ_7501902210347830334/semantic_review/chapter_audits/FQ_7501902210347830334_CH_0105.json",
+    "primary_audit_status": "primary_source_evidence_audit",
+    "primary_audit_semantic_match": "supported_by_source_context"
+  },
+  "field_evidence": {
+    "protagonist_and_action": {
+      "status": "supported",
+      "evidence": "面对曲辉讥讽，他把招商企业落地服务拆成企业规模、手续代办、土地和部门协调等责任边界，要求曲辉给出可执行答案。"
+    },
+    "obstacle_or_resistance": {
+      "status": "supported",
+      "evidence": "任务定义不清且曲辉试图压制提问；会议责任会因口头承诺而落到具体人。"
+    },
+    "gain_cost": {
+      "status": "supported",
+      "evidence": "收益是暴露曲辉无法回答、为后续请示保留责任边界；代价是公开锋芒与对曲辉的敌对升级，任务本身尚未定稿。"
+    },
+    "relationship_change": {
+      "status": "supported",
+      "evidence": "李修远与曲辉公开对立加深，旁听者看到李修远的能力；庞志峰暂时不让冲突升级。"
+    },
+    "information_change": {
+      "status": "supported",
+      "evidence": "李修远确认任务存在多个未决接口；曲辉没有提供答案，庞志峰表示另行请示。"
+    },
+    "ending_change": {
+      "status": "supported",
+      "evidence": "问题链将曲辉逼到无法回答，工作边界仍待领导明确。"
+    },
+    "next_pressure": {
+      "status": "supported",
+      "evidence": "曲辉/黄伟会以文书流程进行反击，李修远将面对会议事故。"
+    },
+    "character_knowledge_scope": {
+      "status": "supported",
+      "evidence": "李修远知道任务未定与曲辉态度，不知道随后会伪造通知。"
+    },
+    "future_information_leakage": {
+      "status": "none_detected",
+      "evidence": "未把后续结果当成本章已发生事实；需保留叙事读者与角色知情差异。"
+    }
+  },
+  "candidate_card_gaps": [
+    "结构卡未记录具体拆解问题、责任边界和‘未决’状态。"
+  ],
+  "decision": {
+    "reason": "首轮审计的核心观察与授权源相符，但原结构卡仍是章名驱动的泛化占位，且未完整提供本次要求的关系、信息、章末、下一压力及知情范围字段；因此不能标记verified或进入训练库。",
+    "source_conflict": false,
+    "failure": false
+  }
+}

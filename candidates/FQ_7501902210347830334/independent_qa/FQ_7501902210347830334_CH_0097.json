@@ -1,0 +1,78 @@
+{
+  "qa_type": "independent_qa",
+  "qa_version": "independent_qa_v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0097",
+  "chapter_no": 97,
+  "chapter_title": "第97章 太熟悉了",
+  "status": "needs_revision",
+  "training_eligible": false,
+  "original_card_untouched": true,
+  "source": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "line_range": [
+      8641,
+      8729
+    ],
+    "source_refs_boundary": {
+      "status": "verified",
+      "evidence": "章节首行=8641、末行=8729；与授权源blob一致，范围未跨章。"
+    }
+  },
+  "compared_records": {
+    "candidate_card_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0097.json",
+    "candidate_card_baseline_commit": "09248c2d04ca62967d23967b92de1a0ca5a36271",
+    "primary_audit_path": "candidates/FQ_7501902210347830334/semantic_review/chapter_audits/FQ_7501902210347830334_CH_0097.json",
+    "primary_audit_status": "primary_source_evidence_audit",
+    "primary_audit_semantic_match": "supported_by_source_context"
+  },
+  "field_evidence": {
+    "protagonist_and_action": {
+      "status": "supported",
+      "evidence": "李修远先到报摊寻找省报未果，随后照常上班；沈庆丰在县委办收到报纸并阅读署名，先一步识别作者。"
+    },
+    "obstacle_or_resistance": {
+      "status": "supported",
+      "evidence": "报纸跨地域投递造成时间差；李修远没有拿到实物，沈庆丰却先看到文章并掌握调人主动权。"
+    },
+    "gain_cost": {
+      "status": "supported",
+      "evidence": "收益是文章进入县委办关键读者视野；代价/限制是李修远尚未亲手验证报纸，也不等于已获调任。"
+    },
+    "relationship_change": {
+      "status": "supported",
+      "evidence": "沈庆丰对李修远产生主动关注，李修远尚未与其建立关系。"
+    },
+    "information_change": {
+      "status": "supported",
+      "evidence": "沈庆丰知道‘黄塬县政府办—李修远’及文章质量；李修远不知道沈庆丰已经读到。"
+    },
+    "ending_change": {
+      "status": "supported",
+      "evidence": "以沈庆丰认出署名收束，外部关注刚发生，未发生调动。"
+    },
+    "next_pressure": {
+      "status": "supported",
+      "evidence": "沈庆丰会带报纸去政府办要人。"
+    },
+    "character_knowledge_scope": {
+      "status": "supported",
+      "evidence": "主角只知报纸暂未到报摊；县委办阅读与评估属于读者/沈庆丰视角，不能泄漏给李修远。"
+    },
+    "future_information_leakage": {
+      "status": "none_detected",
+      "evidence": "未把后续结果当成本章已发生事实；需保留叙事读者与角色知情差异。"
+    }
+  },
+  "candidate_card_gaps": [
+    "结构卡只写泛化压力，缺少投递时间差与读者先于作者获知的视角边界。"
+  ],
+  "decision": {
+    "reason": "首轮审计的核心观察与授权源相符，但原结构卡仍是章名驱动的泛化占位，且未完整提供本次要求的关系、信息、章末、下一压力及知情范围字段；因此不能标记verified或进入训练库。",
+    "source_conflict": false,
+    "failure": false
+  }
+}

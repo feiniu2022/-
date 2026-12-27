@@ -1,0 +1,78 @@
+{
+  "qa_type": "independent_qa",
+  "qa_version": "independent_qa_v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0102",
+  "chapter_no": 102,
+  "chapter_title": "第102章 乘风而起",
+  "status": "needs_revision",
+  "training_eligible": false,
+  "original_card_untouched": true,
+  "source": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "line_range": [
+      9090,
+      9176
+    ],
+    "source_refs_boundary": {
+      "status": "verified",
+      "evidence": "章节首行=9090、末行=9176；与授权源blob一致，范围未跨章。"
+    }
+  },
+  "compared_records": {
+    "candidate_card_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0102.json",
+    "candidate_card_baseline_commit": "09248c2d04ca62967d23967b92de1a0ca5a36271",
+    "primary_audit_path": "candidates/FQ_7501902210347830334/semantic_review/chapter_audits/FQ_7501902210347830334_CH_0102.json",
+    "primary_audit_status": "primary_source_evidence_audit",
+    "primary_audit_semantic_match": "supported_by_source_context"
+  },
+  "field_evidence": {
+    "protagonist_and_action": {
+      "status": "supported",
+      "evidence": "接受谷凡蕾的支持渠道后，他与吴依依短暂交流；随后在庞志峰处接受茶叶并索要一份省报留念，得到取消‘代理’的口头承诺。"
+    },
+    "obstacle_or_resistance": {
+      "status": "supported",
+      "evidence": "既要承接高层欣赏又要处理原直属领导态度转变；承诺和礼物可能是关系修补，不是制度文件。"
+    },
+    "gain_cost": {
+      "status": "supported",
+      "evidence": "收益是县领导求助渠道、茶叶/报纸实物和正式副科长口头承诺；代价是更高可见度与后续兑现压力。"
+    },
+    "relationship_change": {
+      "status": "supported",
+      "evidence": "谷凡蕾与李修远形成可求助关系；庞志峰由防压转修补；吴依依产生危机感。"
+    },
+    "information_change": {
+      "status": "supported",
+      "evidence": "新增正式任命将在下次会议宣布的口头信息；程序尚未发生。"
+    },
+    "ending_change": {
+      "status": "supported",
+      "evidence": "以庞志峰送报纸并承诺取消代理收束，正式通知仍待后续会议。"
+    },
+    "next_pressure": {
+      "status": "supported",
+      "evidence": "正式任命会议、科内竞争和新县长线。"
+    },
+    "character_knowledge_scope": {
+      "status": "supported",
+      "evidence": "李修远知道领导承诺和实物礼遇；不知道承诺是否一定兑现。"
+    },
+    "future_information_leakage": {
+      "status": "none_detected",
+      "evidence": "未把后续结果当成本章已发生事实；需保留叙事读者与角色知情差异。"
+    }
+  },
+  "candidate_card_gaps": [
+    "结构卡没有区分‘口头承诺/实物’与正式任命，漏掉关系修补的可见证据。"
+  ],
+  "decision": {
+    "reason": "首轮审计的核心观察与授权源相符，但原结构卡仍是章名驱动的泛化占位，且未完整提供本次要求的关系、信息、章末、下一压力及知情范围字段；因此不能标记verified或进入训练库。",
+    "source_conflict": false,
+    "failure": false
+  }
+}

@@ -1,0 +1,78 @@
+{
+  "qa_type": "independent_qa",
+  "qa_version": "independent_qa_v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0098",
+  "chapter_no": 98,
+  "chapter_title": "第98章 要人",
+  "status": "needs_revision",
+  "training_eligible": false,
+  "original_card_untouched": true,
+  "source": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "line_range": [
+      8730,
+      8816
+    ],
+    "source_refs_boundary": {
+      "status": "verified",
+      "evidence": "章节首行=8730、末行=8816；与授权源blob一致，范围未跨章。"
+    }
+  },
+  "compared_records": {
+    "candidate_card_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0098.json",
+    "candidate_card_baseline_commit": "09248c2d04ca62967d23967b92de1a0ca5a36271",
+    "primary_audit_path": "candidates/FQ_7501902210347830334/semantic_review/chapter_audits/FQ_7501902210347830334_CH_0098.json",
+    "primary_audit_status": "primary_source_evidence_audit",
+    "primary_audit_semantic_match": "supported_by_source_context"
+  },
+  "field_evidence": {
+    "protagonist_and_action": {
+      "status": "supported",
+      "evidence": "沈庆丰拿报纸到庞志峰处，直接提出把李修远调入县委办；庞志峰以职务和岗位空缺为由保留决定。"
+    },
+    "obstacle_or_resistance": {
+      "status": "supported",
+      "evidence": "调动涉及副科长‘一个萝卜一个坑’和双方权力关系；庞志峰未直接放人。"
+    },
+    "gain_cost": {
+      "status": "supported",
+      "evidence": "收益是李修远获得真实调动邀约与高层关注；代价是调动存在岗位/组织程序成本，结果未定。"
+    },
+    "relationship_change": {
+      "status": "supported",
+      "evidence": "沈庆丰主动争取李修远；庞志峰对人才价值重新评估；罗毅旁听后更关注其背景。"
+    },
+    "information_change": {
+      "status": "supported",
+      "evidence": "庞志峰和罗毅首次在场获知文章与县委办要人；李修远尚未得知邀约。"
+    },
+    "ending_change": {
+      "status": "supported",
+      "evidence": "调动请求被提出但未落地，谈判转入组织安排问题。"
+    },
+    "next_pressure": {
+      "status": "supported",
+      "evidence": "原单位会评估留人，县领导可能介入并约谈李修远。"
+    },
+    "character_knowledge_scope": {
+      "status": "supported",
+      "evidence": "李修远在本章没有在场，不知道沈庆丰、庞志峰、罗毅的谈判内容。"
+    },
+    "future_information_leakage": {
+      "status": "none_detected",
+      "evidence": "未把后续结果当成本章已发生事实；需保留叙事读者与角色知情差异。"
+    }
+  },
+  "candidate_card_gaps": [
+    "结构卡错误地暗示李修远在本章作选择，缺少‘缺席/他人行动’与调动未定边界。"
+  ],
+  "decision": {
+    "reason": "首轮审计的核心观察与授权源相符，但原结构卡仍是章名驱动的泛化占位，且未完整提供本次要求的关系、信息、章末、下一压力及知情范围字段；因此不能标记verified或进入训练库。",
+    "source_conflict": false,
+    "failure": false
+  }
+}

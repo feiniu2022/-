@@ -1,0 +1,83 @@
+{
+  "qa_type": "independent_qa_summary",
+  "qa_version": "independent_qa_v1",
+  "book_id": "FQ_7501902210347830334",
+  "range": [
+    91,
+    110
+  ],
+  "chapters_expected": 20,
+  "chapters_reviewed": 20,
+  "branch": "distill-book02-20261228",
+  "qa_base_commit": "89de78e428d0a52dc1465ed5550f01782a6861ba",
+  "source": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a"
+  },
+  "compared_audit_batch": "candidates/FQ_7501902210347830334/semantic_review/batch_0091_0120.json",
+  "status_counts": {
+    "verified": 0,
+    "needs_revision": 20,
+    "source_conflict": 0,
+    "failed": 0
+  },
+  "source_refs_verified": 20,
+  "semantic_audits_supported": 20,
+  "training_eligible": false,
+  "original_cards_modified": false,
+  "failed_chapters": [],
+  "source_conflict_chapters": [],
+  "needs_revision_chapters": [
+    91,
+    92,
+    93,
+    94,
+    95,
+    96,
+    97,
+    98,
+    99,
+    100,
+    101,
+    102,
+    103,
+    104,
+    105,
+    106,
+    107,
+    108,
+    109,
+    110
+  ],
+  "notes": [
+    "20个章节的source_refs行范围均能从授权源blob精确读取，未发现越章或路径冲突。",
+    "首轮chapter_audits的主要观察均与源上下文相符；本轮没有把它们判为source_conflict。",
+    "之所以全部needs_revision，是因为原chapter_cards仍为章名/通用模板占位，且首轮审计未覆盖全部要求字段，尤其是关系变化、信息变化、章末变化、下一压力与角色知情范围。",
+    "CH95–99为他人视角主导或主角缺席，CH106/109含读者已知而主角未知的文书陷阱；QA保留了这些边界，未将未来信息泄漏给李修远。",
+    "本目录仅供独立核验，不进入正式训练库；原卡与首轮audit未修改。"
+  ],
+  "files": [
+    "candidates/FQ_7501902210347830334/independent_qa/FQ_7501902210347830334_CH_0091.json",
+    "candidates/FQ_7501902210347830334/independent_qa/FQ_7501902210347830334_CH_0092.json",
+    "candidates/FQ_7501902210347830334/independent_qa/FQ_7501902210347830334_CH_0093.json",
+    "candidates/FQ_7501902210347830334/independent_qa/FQ_7501902210347830334_CH_0094.json",
+    "candidates/FQ_7501902210347830334/independent_qa/FQ_7501902210347830334_CH_0095.json",
+    "candidates/FQ_7501902210347830334/independent_qa/FQ_7501902210347830334_CH_0096.json",
+    "candidates/FQ_7501902210347830334/independent_qa/FQ_7501902210347830334_CH_0097.json",
+    "candidates/FQ_7501902210347830334/independent_qa/FQ_7501902210347830334_CH_0098.json",
+    "candidates/FQ_7501902210347830334/independent_qa/FQ_7501902210347830334_CH_0099.json",
+    "candidates/FQ_7501902210347830334/independent_qa/FQ_7501902210347830334_CH_0100.json",
+    "candidates/FQ_7501902210347830334/independent_qa/FQ_7501902210347830334_CH_0101.json",
+    "candidates/FQ_7501902210347830334/independent_qa/FQ_7501902210347830334_CH_0102.json",
+    "candidates/FQ_7501902210347830334/independent_qa/FQ_7501902210347830334_CH_0103.json",
+    "candidates/FQ_7501902210347830334/independent_qa/FQ_7501902210347830334_CH_0104.json",
+    "candidates/FQ_7501902210347830334/independent_qa/FQ_7501902210347830334_CH_0105.json",
+    "candidates/FQ_7501902210347830334/independent_qa/FQ_7501902210347830334_CH_0106.json",
+    "candidates/FQ_7501902210347830334/independent_qa/FQ_7501902210347830334_CH_0107.json",
+    "candidates/FQ_7501902210347830334/independent_qa/FQ_7501902210347830334_CH_0108.json",
+    "candidates/FQ_7501902210347830334/independent_qa/FQ_7501902210347830334_CH_0109.json",
+    "candidates/FQ_7501902210347830334/independent_qa/FQ_7501902210347830334_CH_0110.json"
+  ]
+}

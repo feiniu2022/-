@@ -1,0 +1,78 @@
+{
+  "qa_type": "independent_qa",
+  "qa_version": "independent_qa_v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0092",
+  "chapter_no": 92,
+  "chapter_title": "第92章 变化",
+  "status": "needs_revision",
+  "training_eligible": false,
+  "original_card_untouched": true,
+  "source": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "line_range": [
+      8200,
+      8294
+    ],
+    "source_refs_boundary": {
+      "status": "verified",
+      "evidence": "章节首行=8200、末行=8294；与授权源blob一致，范围未跨章。"
+    }
+  },
+  "compared_records": {
+    "candidate_card_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0092.json",
+    "candidate_card_baseline_commit": "09248c2d04ca62967d23967b92de1a0ca5a36271",
+    "primary_audit_path": "candidates/FQ_7501902210347830334/semantic_review/chapter_audits/FQ_7501902210347830334_CH_0092.json",
+    "primary_audit_status": "primary_source_evidence_audit",
+    "primary_audit_semantic_match": "supported_by_source_context"
+  },
+  "field_evidence": {
+    "protagonist_and_action": {
+      "status": "supported",
+      "evidence": "李修远周末主动到父母面馆帮忙；回到单位后承接同事对新办公室的反馈。"
+    },
+    "obstacle_or_resistance": {
+      "status": "supported",
+      "evidence": "面馆忙碌与父母劳累是现实阻力；办公室改造后的接纳度出现差异，黄伟、张大姐进门时明显疏离。"
+    },
+    "gain_cost": {
+      "status": "supported",
+      "evidence": "收益是父亲直观看见身份带来的客流服务变化、办公室士气提升；代价是休息和劳动时间，父母退休计划仍以未来股票盈利为条件。"
+    },
+    "relationship_change": {
+      "status": "supported",
+      "evidence": "父子对身份影响的理解加深；多数同事对新办公室产生归属感，黄伟/张大姐与集体的疏离被显出。"
+    },
+    "information_change": {
+      "status": "supported",
+      "evidence": "李修远获得‘身份改变日常对待方式’的经验；没有兑现父母马上退休的未来结果。"
+    },
+    "ending_change": {
+      "status": "supported",
+      "evidence": "周一新办公室正式呈现并被同事惊讶接受，状态变化落在办公室氛围而非仕途晋升。"
+    },
+    "next_pressure": {
+      "status": "supported",
+      "evidence": "办公室日常权力分配与晨会汇报将继续承压。"
+    },
+    "character_knowledge_scope": {
+      "status": "supported",
+      "evidence": "李修远知道面馆顾客和同事的即时反应；不知道后续仕途结果，父母退休只是计划。"
+    },
+    "future_information_leakage": {
+      "status": "none_detected",
+      "evidence": "未把后续结果当成本章已发生事实；需保留叙事读者与角色知情差异。"
+    }
+  },
+  "candidate_card_gaps": [
+    "结构卡未记录面馆场景、身份效果及未来计划的条件性。"
+  ],
+  "decision": {
+    "reason": "首轮审计的核心观察与授权源相符，但原结构卡仍是章名驱动的泛化占位，且未完整提供本次要求的关系、信息、章末、下一压力及知情范围字段；因此不能标记verified或进入训练库。",
+    "source_conflict": false,
+    "failure": false
+  }
+}

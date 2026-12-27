@@ -1,0 +1,78 @@
+{
+  "qa_type": "independent_qa",
+  "qa_version": "independent_qa_v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0101",
+  "chapter_no": 101,
+  "chapter_title": "第101章 画龙点睛",
+  "status": "needs_revision",
+  "training_eligible": false,
+  "original_card_untouched": true,
+  "source": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "line_range": [
+      9001,
+      9089
+    ],
+    "source_refs_boundary": {
+      "status": "verified",
+      "evidence": "章节首行=9001、末行=9089；与授权源blob一致，范围未跨章。"
+    }
+  },
+  "compared_records": {
+    "candidate_card_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0101.json",
+    "candidate_card_baseline_commit": "09248c2d04ca62967d23967b92de1a0ca5a36271",
+    "primary_audit_path": "candidates/FQ_7501902210347830334/semantic_review/chapter_audits/FQ_7501902210347830334_CH_0101.json",
+    "primary_audit_status": "primary_source_evidence_audit",
+    "primary_audit_semantic_match": "supported_by_source_context"
+  },
+  "field_evidence": {
+    "protagonist_and_action": {
+      "status": "supported",
+      "evidence": "他在谷凡蕾追问文章来源、县委办要人时，承认外部邀约价值但表示愿扎根县政府办、做务实工作，避免贬低县委办。"
+    },
+    "obstacle_or_resistance": {
+      "status": "supported",
+      "evidence": "去留问题是领导测试；需同时回应县政府的留人利益和县委办的吸引力。"
+    },
+    "gain_cost": {
+      "status": "supported",
+      "evidence": "收益是谷凡蕾明确给出未来发展承诺/支持；代价是承诺仍非正式任命，李修远将承担留任后的绩效期待。"
+    },
+    "relationship_change": {
+      "status": "supported",
+      "evidence": "李修远与谷凡蕾关系明显升温；吴依依感到潜在替代压力。"
+    },
+    "information_change": {
+      "status": "supported",
+      "evidence": "李修远确认县委办确有调人意向；谷凡蕾掌握他的留任意愿，未来支持是承诺而非事实。"
+    },
+    "ending_change": {
+      "status": "supported",
+      "evidence": "谷凡蕾承诺在县政府办发展不差于县委办，谈话结束后主角离开。"
+    },
+    "next_pressure": {
+      "status": "supported",
+      "evidence": "李修远要在现单位兑现表现并等待职务正式落地。"
+    },
+    "character_knowledge_scope": {
+      "status": "supported",
+      "evidence": "李修远知道邀约与自己的回应；不知道承诺能否兑现或正式程序何时完成。"
+    },
+    "future_information_leakage": {
+      "status": "none_detected",
+      "evidence": "未把后续结果当成本章已发生事实；需保留叙事读者与角色知情差异。"
+    }
+  },
+  "candidate_card_gaps": [
+    "结构卡未记录拒绝调动的策略性回应、承诺的非正式性质。"
+  ],
+  "decision": {
+    "reason": "首轮审计的核心观察与授权源相符，但原结构卡仍是章名驱动的泛化占位，且未完整提供本次要求的关系、信息、章末、下一压力及知情范围字段；因此不能标记verified或进入训练库。",
+    "source_conflict": false,
+    "failure": false
+  }
+}

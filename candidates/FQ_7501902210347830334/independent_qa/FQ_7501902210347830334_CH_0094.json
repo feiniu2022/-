@@ -1,0 +1,78 @@
+{
+  "qa_type": "independent_qa",
+  "qa_version": "independent_qa_v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0094",
+  "chapter_no": 94,
+  "chapter_title": "第94章 风起于青萍之末",
+  "status": "needs_revision",
+  "training_eligible": false,
+  "original_card_untouched": true,
+  "source": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "line_range": [
+      8380,
+      8470
+    ],
+    "source_refs_boundary": {
+      "status": "verified",
+      "evidence": "章节首行=8380、末行=8470；与授权源blob一致，范围未跨章。"
+    }
+  },
+  "compared_records": {
+    "candidate_card_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0094.json",
+    "candidate_card_baseline_commit": "09248c2d04ca62967d23967b92de1a0ca5a36271",
+    "primary_audit_path": "candidates/FQ_7501902210347830334/semantic_review/chapter_audits/FQ_7501902210347830334_CH_0094.json",
+    "primary_audit_status": "primary_source_evidence_audit",
+    "primary_audit_semantic_match": "supported_by_source_context"
+  },
+  "field_evidence": {
+    "protagonist_and_action": {
+      "status": "supported",
+      "evidence": "李修远在曲辉退让后没有追逐罗副主任，继续等待省报稿件确认；郭立军来电确认文章排入次日省日报二版。"
+    },
+    "obstacle_or_resistance": {
+      "status": "supported",
+      "evidence": "曲辉面临科内多数表态压力并调整期限；李修远仍受新县长/秘书竞争和刊稿排期不确定性牵制。"
+    },
+    "gain_cost": {
+      "status": "supported",
+      "evidence": "收益是工作期限暂时松动、稿件排期确认；代价是排期尚未等于报纸到手或职位兑现，李修远继续承受等待焦虑。"
+    },
+    "relationship_change": {
+      "status": "supported",
+      "evidence": "曲辉对李修远的压制短暂后退但敌意未消；李修远与郭立军的投稿关系被兑现。"
+    },
+    "information_change": {
+      "status": "supported",
+      "evidence": "新增‘次日省日报二版’这一确定安排；新县长人选与秘书位置仍未确定。"
+    },
+    "ending_change": {
+      "status": "supported",
+      "evidence": "以电话确认文章次日刊登收束，成功尚未完成最终验证。"
+    },
+    "next_pressure": {
+      "status": "supported",
+      "evidence": "报纸到手后将带来县委/县政府高层关注与新的竞争压力。"
+    },
+    "character_knowledge_scope": {
+      "status": "supported",
+      "evidence": "李修远知道稿件排期；不知道报纸实际投递及上级读者反应。"
+    },
+    "future_information_leakage": {
+      "status": "none_detected",
+      "evidence": "未把后续结果当成本章已发生事实；需保留叙事读者与角色知情差异。"
+    }
+  },
+  "candidate_card_gaps": [
+    "结构卡未区分科内小胜与报纸排期的条件性，也漏写曲辉退让。"
+  ],
+  "decision": {
+    "reason": "首轮审计的核心观察与授权源相符，但原结构卡仍是章名驱动的泛化占位，且未完整提供本次要求的关系、信息、章末、下一压力及知情范围字段；因此不能标记verified或进入训练库。",
+    "source_conflict": false,
+    "failure": false
+  }
+}

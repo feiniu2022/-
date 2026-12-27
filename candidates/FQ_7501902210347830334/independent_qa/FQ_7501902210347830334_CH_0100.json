@@ -1,0 +1,78 @@
+{
+  "qa_type": "independent_qa",
+  "qa_version": "independent_qa_v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0100",
+  "chapter_no": 100,
+  "chapter_title": "第100章 面试第一的含金量",
+  "status": "needs_revision",
+  "training_eligible": false,
+  "original_card_untouched": true,
+  "source": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "line_range": [
+      8896,
+      9000
+    ],
+    "source_refs_boundary": {
+      "status": "verified",
+      "evidence": "章节首行=8896、末行=9000；与授权源blob一致，范围未跨章。"
+    }
+  },
+  "compared_records": {
+    "candidate_card_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0100.json",
+    "candidate_card_baseline_commit": "09248c2d04ca62967d23967b92de1a0ca5a36271",
+    "primary_audit_path": "candidates/FQ_7501902210347830334/semantic_review/chapter_audits/FQ_7501902210347830334_CH_0100.json",
+    "primary_audit_status": "primary_source_evidence_audit",
+    "primary_audit_semantic_match": "supported_by_source_context"
+  },
+  "field_evidence": {
+    "protagonist_and_action": {
+      "status": "supported",
+      "evidence": "李修远应吴依依召见，在谷副县长面前用具体数据和工作方法回答入职感受，保持谦逊并接受进一步谈话。"
+    },
+    "obstacle_or_resistance": {
+      "status": "supported",
+      "evidence": "被常务副县长临时考察、需要在高层面前证明能力与分寸；吴依依对召见原因也不确定。"
+    },
+    "gain_cost": {
+      "status": "supported",
+      "evidence": "收益是谷凡蕾具体认可并愿意继续关注；代价是曝光与高层期待上升，认可不是正式任命。"
+    },
+    "relationship_change": {
+      "status": "supported",
+      "evidence": "谷凡蕾对李修远好感提升；吴依依感到压力/危机；李修远与两人关系升温但不等于平级。"
+    },
+    "information_change": {
+      "status": "supported",
+      "evidence": "李修远可推测召见与文章有关但未被明说；谷凡蕾/吴依依获得他的工作表现信息。"
+    },
+    "ending_change": {
+      "status": "supported",
+      "evidence": "谈话以谷凡蕾欣赏和后续询问铺垫，评价已发生但发展承诺尚未落地。"
+    },
+    "next_pressure": {
+      "status": "supported",
+      "evidence": "谷凡蕾将测试其文章来源、去留与忠诚。"
+    },
+    "character_knowledge_scope": {
+      "status": "supported",
+      "evidence": "李修远有‘大概是文章’的推测，不能当成确定内部消息。"
+    },
+    "future_information_leakage": {
+      "status": "none_detected",
+      "evidence": "未把后续结果当成本章已发生事实；需保留叙事读者与角色知情差异。"
+    }
+  },
+  "candidate_card_gaps": [
+    "结构卡将具体面谈压缩成泛化‘工作/关系变化’，漏掉数据化回答与高层评价边界。"
+  ],
+  "decision": {
+    "reason": "首轮审计的核心观察与授权源相符，但原结构卡仍是章名驱动的泛化占位，且未完整提供本次要求的关系、信息、章末、下一压力及知情范围字段；因此不能标记verified或进入训练库。",
+    "source_conflict": false,
+    "failure": false
+  }
+}

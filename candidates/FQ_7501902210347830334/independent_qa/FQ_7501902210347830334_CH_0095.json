@@ -1,0 +1,78 @@
+{
+  "qa_type": "independent_qa",
+  "qa_version": "independent_qa_v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0095",
+  "chapter_no": 95,
+  "chapter_title": "第95章 你说是谁？",
+  "status": "needs_revision",
+  "training_eligible": false,
+  "original_card_untouched": true,
+  "source": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "line_range": [
+      8471,
+      8549
+    ],
+    "source_refs_boundary": {
+      "status": "verified",
+      "evidence": "章节首行=8471、末行=8549；与授权源blob一致，范围未跨章。"
+    }
+  },
+  "compared_records": {
+    "candidate_card_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0095.json",
+    "candidate_card_baseline_commit": "09248c2d04ca62967d23967b92de1a0ca5a36271",
+    "primary_audit_path": "candidates/FQ_7501902210347830334/semantic_review/chapter_audits/FQ_7501902210347830334_CH_0095.json",
+    "primary_audit_status": "primary_source_evidence_audit",
+    "primary_audit_semantic_match": "supported_by_source_context"
+  },
+  "field_evidence": {
+    "protagonist_and_action": {
+      "status": "supported",
+      "evidence": "李修远接到稿件确认后与关系人致谢，并在楼梯口礼貌称呼回归的罗毅，没有追问或刺激对方；核心行动随后转到罗毅约人吃饭。"
+    },
+    "obstacle_or_resistance": {
+      "status": "supported",
+      "evidence": "罗毅回归后原班心腹不来，权力网络松动；李修远面对其状态变化需保持分寸。"
+    },
+    "gain_cost": {
+      "status": "supported",
+      "evidence": "李修远的收益是省报二版确认；本章没有把罗毅饭局冲击写成李修远主动胜利。罗毅承受人脉流失与未知晋升人选的代价。"
+    },
+    "relationship_change": {
+      "status": "supported",
+      "evidence": "李修远与罗毅维持表面礼貌；罗毅对李修远重新产生试探兴趣。"
+    },
+    "information_change": {
+      "status": "supported",
+      "evidence": "读者/罗毅得知李修远已被提拔副科长；李修远在本章并不知道罗毅饭局中的具体盘问。"
+    },
+    "ending_change": {
+      "status": "supported",
+      "evidence": "罗毅得知‘李修远’是晋升人选并产生疑问，主线转入调查其背景。"
+    },
+    "next_pressure": {
+      "status": "supported",
+      "evidence": "罗毅会继续打听、试探李修远，权力关系将重组。"
+    },
+    "character_knowledge_scope": {
+      "status": "supported",
+      "evidence": "必须区分叙事读者知道的罗毅饭局与李修远只知相遇和文章的范围，不能把罗毅疑问灌给李修远。"
+    },
+    "future_information_leakage": {
+      "status": "none_detected",
+      "evidence": "未把后续结果当成本章已发生事实；需保留叙事读者与角色知情差异。"
+    }
+  },
+  "candidate_card_gaps": [
+    "结构卡把主角泛化为主动决策者，未标注本章核心视角是罗毅且主角知情受限。"
+  ],
+  "decision": {
+    "reason": "首轮审计的核心观察与授权源相符，但原结构卡仍是章名驱动的泛化占位，且未完整提供本次要求的关系、信息、章末、下一压力及知情范围字段；因此不能标记verified或进入训练库。",
+    "source_conflict": false,
+    "failure": false
+  }
+}

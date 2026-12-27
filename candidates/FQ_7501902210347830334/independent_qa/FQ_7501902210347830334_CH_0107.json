@@ -1,0 +1,78 @@
+{
+  "qa_type": "independent_qa",
+  "qa_version": "independent_qa_v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0107",
+  "chapter_no": 107,
+  "chapter_title": "第107章 选错行了",
+  "status": "needs_revision",
+  "training_eligible": false,
+  "original_card_untouched": true,
+  "source": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "line_range": [
+      9515,
+      9611
+    ],
+    "source_refs_boundary": {
+      "status": "verified",
+      "evidence": "章节首行=9515、末行=9611；与授权源blob一致，范围未跨章。"
+    }
+  },
+  "compared_records": {
+    "candidate_card_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0107.json",
+    "candidate_card_baseline_commit": "09248c2d04ca62967d23967b92de1a0ca5a36271",
+    "primary_audit_path": "candidates/FQ_7501902210347830334/semantic_review/chapter_audits/FQ_7501902210347830334_CH_0107.json",
+    "primary_audit_status": "primary_source_evidence_audit",
+    "primary_audit_semantic_match": "supported_by_source_context"
+  },
+  "field_evidence": {
+    "protagonist_and_action": {
+      "status": "supported",
+      "evidence": "他让老朱提前去安排市里饭局并口头掩护其早退；确认王志涛已发会议通知后赴市里与老朱的市委编办朋友马凌云会面并建立关系。"
+    },
+    "obstacle_or_resistance": {
+      "status": "supported",
+      "evidence": "既要处理早退和单位掩护，又要在陌生饭局中建立信任；通知‘已发’不等于内容已核实。"
+    },
+    "gain_cost": {
+      "status": "supported",
+      "evidence": "收益是获得市委联系人、用省报文章作为自我介绍的信用；代价是请客支出、时间与信息暴露，且未检查通知细节。"
+    },
+    "relationship_change": {
+      "status": "supported",
+      "evidence": "李修远—老朱信任增强；与马凌云建立初步熟人关系；王志涛只是执行通知。"
+    },
+    "information_change": {
+      "status": "supported",
+      "evidence": "马凌云听说省报文章并愿意交往；李修远尚未取得云彦昌具体喜好。"
+    },
+    "ending_change": {
+      "status": "supported",
+      "evidence": "饭局刚开始，目标信息尚未给出。"
+    },
+    "next_pressure": {
+      "status": "supported",
+      "evidence": "通过酒桌谈话间接获取云彦昌信息。"
+    },
+    "character_knowledge_scope": {
+      "status": "supported",
+      "evidence": "李修远知道通知已发、但不知道是否被改；知道马凌云是市委编办联系人。"
+    },
+    "future_information_leakage": {
+      "status": "none_detected",
+      "evidence": "未把后续结果当成本章已发生事实；需保留叙事读者与角色知情差异。"
+    }
+  },
+  "candidate_card_gaps": [
+    "结构卡泛化，需补‘通知已发但未核验’这一关键伏笔和关系/成本。"
+  ],
+  "decision": {
+    "reason": "首轮审计的核心观察与授权源相符，但原结构卡仍是章名驱动的泛化占位，且未完整提供本次要求的关系、信息、章末、下一压力及知情范围字段；因此不能标记verified或进入训练库。",
+    "source_conflict": false,
+    "failure": false
+  }
+}

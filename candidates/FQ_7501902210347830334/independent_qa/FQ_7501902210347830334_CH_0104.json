@@ -1,0 +1,78 @@
+{
+  "qa_type": "independent_qa",
+  "qa_version": "independent_qa_v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0104",
+  "chapter_no": 104,
+  "chapter_title": "第104章 野心",
+  "status": "needs_revision",
+  "training_eligible": false,
+  "original_card_untouched": true,
+  "source": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "line_range": [
+      9254,
+      9340
+    ],
+    "source_refs_boundary": {
+      "status": "verified",
+      "evidence": "章节首行=9254、末行=9340；与授权源blob一致，范围未跨章。"
+    }
+  },
+  "compared_records": {
+    "candidate_card_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0104.json",
+    "candidate_card_baseline_commit": "09248c2d04ca62967d23967b92de1a0ca5a36271",
+    "primary_audit_path": "candidates/FQ_7501902210347830334/semantic_review/chapter_audits/FQ_7501902210347830334_CH_0104.json",
+    "primary_audit_status": "primary_source_evidence_audit",
+    "primary_audit_semantic_match": "supported_by_source_context"
+  },
+  "field_evidence": {
+    "protagonist_and_action": {
+      "status": "supported",
+      "evidence": "与老朱约好去市里吃饭、向吴依依透露想升到副处/正处的长期野心；按会议通知参加政府办干部会议并接受同僚邀请入座。"
+    },
+    "obstacle_or_resistance": {
+      "status": "supported",
+      "evidence": "职位等级和会议座次带来公开评价；罗毅回归后坐二号位，使庞志峰/赵慧兰阵营紧张。"
+    },
+    "gain_cost": {
+      "status": "supported",
+      "evidence": "收益是人脉安排、同僚热情和第一次进入高层干部会；代价是志向暴露、公开座次冲突带来政治观察。"
+    },
+    "relationship_change": {
+      "status": "supported",
+      "evidence": "同僚对李修远的态度因省报升温；李修远与吴依依的暧昧/信任加深；罗毅与现管理层出现座次张力。"
+    },
+    "information_change": {
+      "status": "supported",
+      "evidence": "李修远知道会议通知和自己在干部会的席位待遇；不知后续任务或反制。"
+    },
+    "ending_change": {
+      "status": "supported",
+      "evidence": "罗毅坐二号位置，会议气氛转微妙，正式议程尚未展开。"
+    },
+    "next_pressure": {
+      "status": "supported",
+      "evidence": "会议任务分配与曲辉再次冲突。"
+    },
+    "character_knowledge_scope": {
+      "status": "supported",
+      "evidence": "李修远只知道座次表面变化，不应被赋予他人对座次的完整动机。"
+    },
+    "future_information_leakage": {
+      "status": "none_detected",
+      "evidence": "未把后续结果当成本章已发生事实；需保留叙事读者与角色知情差异。"
+    }
+  },
+  "candidate_card_gaps": [
+    "结构卡未记录私人志向、会议座次和多方关系变化。"
+  ],
+  "decision": {
+    "reason": "首轮审计的核心观察与授权源相符，但原结构卡仍是章名驱动的泛化占位，且未完整提供本次要求的关系、信息、章末、下一压力及知情范围字段；因此不能标记verified或进入训练库。",
+    "source_conflict": false,
+    "failure": false
+  }
+}

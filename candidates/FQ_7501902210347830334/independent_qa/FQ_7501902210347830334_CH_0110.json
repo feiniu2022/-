@@ -1,0 +1,78 @@
+{
+  "qa_type": "independent_qa",
+  "qa_version": "independent_qa_v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0110",
+  "chapter_no": 110,
+  "chapter_title": "第110章 出事了",
+  "status": "needs_revision",
+  "training_eligible": false,
+  "original_card_untouched": true,
+  "source": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "line_range": [
+      9766,
+      9856
+    ],
+    "source_refs_boundary": {
+      "status": "verified",
+      "evidence": "章节首行=9766、末行=9856；与授权源blob一致，范围未跨章。"
+    }
+  },
+  "compared_records": {
+    "candidate_card_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0110.json",
+    "candidate_card_baseline_commit": "09248c2d04ca62967d23967b92de1a0ca5a36271",
+    "primary_audit_path": "candidates/FQ_7501902210347830334/semantic_review/chapter_audits/FQ_7501902210347830334_CH_0110.json",
+    "primary_audit_status": "primary_source_evidence_audit",
+    "primary_audit_semantic_match": "supported_by_source_context"
+  },
+  "field_evidence": {
+    "protagonist_and_action": {
+      "status": "supported",
+      "evidence": "王志涛发现纸面地点与已发通知不一致并求援；李修远立即挂断电话再回拨厘清事实，赶往县政府处理会议危机。"
+    },
+    "obstacle_or_resistance": {
+      "status": "supported",
+      "evidence": "常务会议地点错误、会议室容量不足且距离开会仅约一小时半，形成硬时间与人数压力。"
+    },
+    "gain_cost": {
+      "status": "supported",
+      "evidence": "收益是及时发现并提前拥有补救窗口；代价是李修远放弃早餐、支付高额打车费并承担高层会议失误风险。"
+    },
+    "relationship_change": {
+      "status": "supported",
+      "evidence": "王志涛把危机交给李修远，显示信任；李修远承担临时指挥/补救责任。"
+    },
+    "information_change": {
+      "status": "supported",
+      "evidence": "李修远知道二楼原安排被发成三楼，但仍不知道谁篡改文件。"
+    },
+    "ending_change": {
+      "status": "supported",
+      "evidence": "事故已确认但尚未解决，会议还有倒计时，章末没有补救结果。"
+    },
+    "next_pressure": {
+      "status": "supported",
+      "evidence": "改会场、通知参会者并追查文书篡改。"
+    },
+    "character_knowledge_scope": {
+      "status": "supported",
+      "evidence": "李修远掌握地点冲突与时间窗口，不知道曲辉/黄伟具体责任；该未知边界必须保留。"
+    },
+    "future_information_leakage": {
+      "status": "none_detected",
+      "evidence": "未把后续结果当成本章已发生事实；需保留叙事读者与角色知情差异。"
+    }
+  },
+  "candidate_card_gaps": [
+    "结构卡泛化，漏掉地点/容量/倒计时、主角快速响应及未知责任人。"
+  ],
+  "decision": {
+    "reason": "首轮审计的核心观察与授权源相符，但原结构卡仍是章名驱动的泛化占位，且未完整提供本次要求的关系、信息、章末、下一压力及知情范围字段；因此不能标记verified或进入训练库。",
+    "source_conflict": false,
+    "failure": false
+  }
+}

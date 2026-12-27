@@ -1,0 +1,78 @@
+{
+  "qa_type": "independent_qa",
+  "qa_version": "independent_qa_v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0103",
+  "chapter_no": 103,
+  "chapter_title": "第103章 准备工作",
+  "status": "needs_revision",
+  "training_eligible": false,
+  "original_card_untouched": true,
+  "source": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "line_range": [
+      9177,
+      9253
+    ],
+    "source_refs_boundary": {
+      "status": "verified",
+      "evidence": "章节首行=9177、末行=9253；与授权源blob一致，范围未跨章。"
+    }
+  },
+  "compared_records": {
+    "candidate_card_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0103.json",
+    "candidate_card_baseline_commit": "09248c2d04ca62967d23967b92de1a0ca5a36271",
+    "primary_audit_path": "candidates/FQ_7501902210347830334/semantic_review/chapter_audits/FQ_7501902210347830334_CH_0103.json",
+    "primary_audit_status": "primary_source_evidence_audit",
+    "primary_audit_semantic_match": "supported_by_source_context"
+  },
+  "field_evidence": {
+    "protagonist_and_action": {
+      "status": "supported",
+      "evidence": "李修远查询云彦昌资料、组织庆祝并请老朱联系市委朋友；曲辉/黄伟则利用会议通知策划暗中陷阱。"
+    },
+    "obstacle_or_resistance": {
+      "status": "supported",
+      "evidence": "主角需要在新县长到任前补齐信息，人脉有限；曲辉敌意升级并准备利用文书流程反击。"
+    },
+    "gain_cost": {
+      "status": "supported",
+      "evidence": "收益是获得市委引荐入口、团队支持与目标领导线索；代价是刻意排除黄伟/张大姐造成阵营化，且未察觉陷阱。"
+    },
+    "relationship_change": {
+      "status": "supported",
+      "evidence": "多数同事与李修远更近；曲辉和黄伟转入主动敌对；张大姐被排除。"
+    },
+    "information_change": {
+      "status": "supported",
+      "evidence": "李修远知道新县长候选云彦昌及‘喜好调查’需求，但不知道曲辉/黄伟已动手。"
+    },
+    "ending_change": {
+      "status": "supported",
+      "evidence": "饭局联系与错误会议通知两条线同时启动，未发生事故。"
+    },
+    "next_pressure": {
+      "status": "supported",
+      "evidence": "市委饭局获取信息，虚假会议通知将造成限时危机。"
+    },
+    "character_knowledge_scope": {
+      "status": "supported",
+      "evidence": "主角知道自己在查云彦昌，但不知道有人替换通知；读者可知反派计划。"
+    },
+    "future_information_leakage": {
+      "status": "none_detected",
+      "evidence": "未把后续结果当成本章已发生事实；需保留叙事读者与角色知情差异。"
+    }
+  },
+  "candidate_card_gaps": [
+    "结构卡完全泛化，必须补上主动调查、阵营化成本、反派计划及主角不知情边界。"
+  ],
+  "decision": {
+    "reason": "首轮审计的核心观察与授权源相符，但原结构卡仍是章名驱动的泛化占位，且未完整提供本次要求的关系、信息、章末、下一压力及知情范围字段；因此不能标记verified或进入训练库。",
+    "source_conflict": false,
+    "failure": false
+  }
+}
