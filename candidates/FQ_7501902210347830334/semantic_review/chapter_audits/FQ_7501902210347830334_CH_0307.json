@@ -1,0 +1,40 @@
+{
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0307",
+  "physical_sequence": 307,
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "chapter_first_line": 28135,
+    "chapter_last_line": 28249,
+    "evidence_lines": [
+      28147,
+      28157,
+      28167,
+      28177,
+      28187,
+      28207,
+      28217
+    ]
+  },
+  "comparison": {
+    "candidate_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0307.json",
+    "candidate_commit": "82266daaec39b7c485336137d59fae60a742d790",
+    "baseline_status": "candidate_needs_model_review"
+  },
+  "observed": {
+    "perspective_or_decision_owner": "李修远／王志涛",
+    "choice_and_obstacle": "主角提醒王志涛中心镇涉纪委案，王志涛承认不知道并担心自己被利用；主角决定仍赴约。",
+    "consequence_or_change": "友谊和政治风险正面碰撞，主角选择承担一次见面成本。"
+  },
+  "interpretation": {
+    "certainty_boundary_or_cost": "赴约不代表答应调动，案情范围未定。",
+    "possible_writing_rule": "让主角为朋友冒险，但保留行动边界。"
+  },
+  "verification_scope": "本批按完整章节范围定位证据点；语义判断是有来源的初审，不是逐句独立二审。",
+  "review_status": "primary_source_evidence_audit",
+  "independent_review": "pending",
+  "training_eligible": false,
+  "human_approved": false
+}

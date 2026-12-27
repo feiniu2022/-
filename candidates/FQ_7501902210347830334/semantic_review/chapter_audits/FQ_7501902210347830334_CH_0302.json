@@ -1,0 +1,41 @@
+{
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0302",
+  "physical_sequence": 302,
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "chapter_first_line": 27686,
+    "chapter_last_line": 27780,
+    "evidence_lines": [
+      27698,
+      27708,
+      27718,
+      27728,
+      27738,
+      27748,
+      27758,
+      27768
+    ]
+  },
+  "comparison": {
+    "candidate_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0302.json",
+    "candidate_commit": "82266daaec39b7c485336137d59fae60a742d790",
+    "baseline_status": "candidate_needs_model_review"
+  },
+  "observed": {
+    "perspective_or_decision_owner": "李修远／吴依依／中心镇干部",
+    "choice_and_obstacle": "主角与吴依依商量名单，中心镇书记镇长来检讨项目；他接受检讨但不让他们直接见县长。",
+    "consequence_or_change": "项目失误与评奖线同时推进，主角开始掌握对外入口。"
+  },
+  "interpretation": {
+    "certainty_boundary_or_cost": "检讨不等于责任终结，候选名单仍未定。",
+    "possible_writing_rule": "同一章让人物处理荣誉和失败两种反馈。"
+  },
+  "verification_scope": "本批按完整章节范围定位证据点；语义判断是有来源的初审，不是逐句独立二审。",
+  "review_status": "primary_source_evidence_audit",
+  "independent_review": "pending",
+  "training_eligible": false,
+  "human_approved": false
+}

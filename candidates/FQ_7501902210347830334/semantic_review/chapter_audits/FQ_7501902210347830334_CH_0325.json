@@ -1,0 +1,40 @@
+{
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0325",
+  "physical_sequence": 325,
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "chapter_first_line": 29905,
+    "chapter_last_line": 29999,
+    "evidence_lines": [
+      29917,
+      29927,
+      29937,
+      29957,
+      29967,
+      29977,
+      29987
+    ]
+  },
+  "comparison": {
+    "candidate_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0325.json",
+    "candidate_commit": "82266daaec39b7c485336137d59fae60a742d790",
+    "baseline_status": "candidate_needs_model_review"
+  },
+  "observed": {
+    "perspective_or_decision_owner": "李修远／王志涛／同事",
+    "choice_and_obstacle": "家人对相亲继续追问，主角感到疲惫；单位同事准备为王志涛送行和评优，给予其心理安慰。",
+    "consequence_or_change": "个人情感压力和团队荣誉并置，主角仍在承担组织情绪。"
+  },
+  "interpretation": {
+    "certainty_boundary_or_cost": "名单未正式公布，安慰不等于结果。",
+    "possible_writing_rule": "让人物的成功伴随疲惫和责任。"
+  },
+  "verification_scope": "本批按完整章节范围定位证据点；语义判断是有来源的初审，不是逐句独立二审。",
+  "review_status": "primary_source_evidence_audit",
+  "independent_review": "pending",
+  "training_eligible": false,
+  "human_approved": false
+}

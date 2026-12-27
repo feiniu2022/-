@@ -1,0 +1,41 @@
+{
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0329",
+  "physical_sequence": 329,
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "chapter_first_line": 30273,
+    "chapter_last_line": 30367,
+    "evidence_lines": [
+      30285,
+      30295,
+      30305,
+      30315,
+      30325,
+      30335,
+      30345,
+      30355
+    ]
+  },
+  "comparison": {
+    "candidate_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0329.json",
+    "candidate_commit": "82266daaec39b7c485336137d59fae60a742d790",
+    "baseline_status": "candidate_needs_model_review"
+  },
+  "observed": {
+    "perspective_or_decision_owner": "李修远／张俊材／朱威",
+    "choice_and_obstacle": "主角通知工商局调研，给张俊材承担更多工作的机会，改变朱威独占局长竞争的格局。",
+    "consequence_or_change": "一次通知成为选人信号，竞争双方的心理预期变化。"
+  },
+  "interpretation": {
+    "certainty_boundary_or_cost": "承担工作不等于接班，朱威仍有优势。",
+    "possible_writing_rule": "用工作机会而非口头提拔制造竞争。"
+  },
+  "verification_scope": "本批按完整章节范围定位证据点；语义判断是有来源的初审，不是逐句独立二审。",
+  "review_status": "primary_source_evidence_audit",
+  "independent_review": "pending",
+  "training_eligible": false,
+  "human_approved": false
+}

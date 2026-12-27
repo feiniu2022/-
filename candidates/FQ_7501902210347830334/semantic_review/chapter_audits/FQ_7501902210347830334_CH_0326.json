@@ -1,0 +1,41 @@
+{
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0326",
+  "physical_sequence": 326,
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "chapter_first_line": 30000,
+    "chapter_last_line": 30082,
+    "evidence_lines": [
+      30012,
+      30022,
+      30032,
+      30042,
+      30052,
+      30062,
+      30072,
+      30078
+    ]
+  },
+  "comparison": {
+    "candidate_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0326.json",
+    "candidate_commit": "82266daaec39b7c485336137d59fae60a742d790",
+    "baseline_status": "candidate_needs_model_review"
+  },
+  "observed": {
+    "perspective_or_decision_owner": "王志涛／李修远／吴依依",
+    "choice_and_obstacle": "评优名单上报，王志涛有望获奖；旧同事因升迁差距感到酸楚，主角承认这是一种成长代价。",
+    "consequence_or_change": "团队成员开始分化，主角的提拔策略产生情绪成本。"
+  },
+  "interpretation": {
+    "certainty_boundary_or_cost": "评优仍待批准，酸楚不等于离心。",
+    "possible_writing_rule": "在集体胜利中保留嫉妒和复杂心情。"
+  },
+  "verification_scope": "本批按完整章节范围定位证据点；语义判断是有来源的初审，不是逐句独立二审。",
+  "review_status": "primary_source_evidence_audit",
+  "independent_review": "pending",
+  "training_eligible": false,
+  "human_approved": false
+}

@@ -1,0 +1,41 @@
+{
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0304",
+  "physical_sequence": 304,
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "chapter_first_line": 27874,
+    "chapter_last_line": 27962,
+    "evidence_lines": [
+      27886,
+      27896,
+      27906,
+      27916,
+      27926,
+      27936,
+      27946,
+      27956
+    ]
+  },
+  "comparison": {
+    "candidate_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0304.json",
+    "candidate_commit": "82266daaec39b7c485336137d59fae60a742d790",
+    "baseline_status": "candidate_needs_model_review"
+  },
+  "observed": {
+    "perspective_or_decision_owner": "张兴国／王志涛",
+    "choice_and_obstacle": "张兴国提出党政办副主任，王志涛心动但家人提醒乡镇机会和风险；他必须作真实选择。",
+    "consequence_or_change": "调动从一句承诺变成职业路径比较。"
+  },
+  "interpretation": {
+    "certainty_boundary_or_cost": "职位承诺未正式落地，中心镇有纪委风险。",
+    "possible_writing_rule": "让人物选择同时有上升诱惑和不可逆成本。"
+  },
+  "verification_scope": "本批按完整章节范围定位证据点；语义判断是有来源的初审，不是逐句独立二审。",
+  "review_status": "primary_source_evidence_audit",
+  "independent_review": "pending",
+  "training_eligible": false,
+  "human_approved": false
+}

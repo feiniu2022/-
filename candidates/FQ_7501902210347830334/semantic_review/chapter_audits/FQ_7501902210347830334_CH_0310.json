@@ -1,0 +1,41 @@
+{
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0310",
+  "physical_sequence": 310,
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "chapter_first_line": 28450,
+    "chapter_last_line": 28540,
+    "evidence_lines": [
+      28462,
+      28472,
+      28482,
+      28492,
+      28502,
+      28512,
+      28522,
+      28532
+    ]
+  },
+  "comparison": {
+    "candidate_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0310.json",
+    "candidate_commit": "82266daaec39b7c485336137d59fae60a742d790",
+    "baseline_status": "candidate_needs_model_review"
+  },
+  "observed": {
+    "perspective_or_decision_owner": "张兴国／李修远／王志涛",
+    "choice_and_obstacle": "张兴国请求主角替他向县长解释，主角把纪委和项目责任摆在桌面，最后让其把经发办主任职位作为实际条件。",
+    "consequence_or_change": "谈判完成阶段性落地，王志涛获得更高岗位可能。"
+  },
+  "interpretation": {
+    "certainty_boundary_or_cost": "任命尚需流程，张兴国仍可能反悔。",
+    "possible_writing_rule": "把“朋友帮忙”转为有条件的组织承诺。"
+  },
+  "verification_scope": "本批按完整章节范围定位证据点；语义判断是有来源的初审，不是逐句独立二审。",
+  "review_status": "primary_source_evidence_audit",
+  "independent_review": "pending",
+  "training_eligible": false,
+  "human_approved": false
+}

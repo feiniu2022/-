@@ -1,0 +1,40 @@
+{
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0308",
+  "physical_sequence": 308,
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "chapter_first_line": 28250,
+    "chapter_last_line": 28342,
+    "evidence_lines": [
+      28262,
+      28272,
+      28282,
+      28292,
+      28302,
+      28322,
+      28332
+    ]
+  },
+  "comparison": {
+    "candidate_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0308.json",
+    "candidate_commit": "82266daaec39b7c485336137d59fae60a742d790",
+    "baseline_status": "candidate_needs_model_review"
+  },
+  "observed": {
+    "perspective_or_decision_owner": "李修远／张兴国／王志涛",
+    "choice_and_obstacle": "饭局上张兴国解释自己未涉案并提出副主任，主角指出项目责任和利益交换，迫使他提高价码。",
+    "consequence_or_change": "职业安排从副主任谈到经发办主任，张兴国被迫正面面对规则。"
+  },
+  "interpretation": {
+    "certainty_boundary_or_cost": "职位仍是口头条件，张兴国清白未核实。",
+    "possible_writing_rule": "谈判中让价码随风险透明度变化。"
+  },
+  "verification_scope": "本批按完整章节范围定位证据点；语义判断是有来源的初审，不是逐句独立二审。",
+  "review_status": "primary_source_evidence_audit",
+  "independent_review": "pending",
+  "training_eligible": false,
+  "human_approved": false
+}

@@ -1,0 +1,41 @@
+{
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0322",
+  "physical_sequence": 322,
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "chapter_first_line": 29624,
+    "chapter_last_line": 29720,
+    "evidence_lines": [
+      29636,
+      29646,
+      29656,
+      29666,
+      29676,
+      29686,
+      29696,
+      29706
+    ]
+  },
+  "comparison": {
+    "candidate_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0322.json",
+    "candidate_commit": "82266daaec39b7c485336137d59fae60a742d790",
+    "baseline_status": "candidate_needs_model_review"
+  },
+  "observed": {
+    "perspective_or_decision_owner": "李修远／家人／王怡",
+    "choice_and_obstacle": "家人安排相亲，主角答应给面子；王怡也被母亲逼着赴约。",
+    "consequence_or_change": "工作强势人物被拉进私人相亲线，双方都带着被动。"
+  },
+  "interpretation": {
+    "certainty_boundary_or_cost": "见面未发生，不能预判关系。",
+    "possible_writing_rule": "用家庭压力打开轻松副线。"
+  },
+  "verification_scope": "本批按完整章节范围定位证据点；语义判断是有来源的初审，不是逐句独立二审。",
+  "review_status": "primary_source_evidence_audit",
+  "independent_review": "pending",
+  "training_eligible": false,
+  "human_approved": false
+}
