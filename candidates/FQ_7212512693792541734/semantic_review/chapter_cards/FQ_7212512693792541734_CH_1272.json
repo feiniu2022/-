@@ -1,0 +1,36 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_1272",
+  "chapter_no": 1272,
+  "chapter_key": "chapter_1272",
+  "title": "最好的结局",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 98426,
+    "end_line": 98504
+  },
+  "version": "book06.semantic.v2",
+  "visibility": "author_visible",
+  "confidence": "moderate_pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "李静收拾残局并反思秦峰处境，朋友关系提供支撑，县域治理话题回到桌面。",
+  "protagonist_goal": "处理“最好的结局”对应的关系、责任或组织安排",
+  "protagonist_choice": "在情绪代价中维持工作与关系边界",
+  "obstacle": "李静收拾残局并反思秦峰处境",
+  "causal_chain": [
+    "李静收拾残局并反思秦峰处境",
+    "在情绪代价中维持工作与关系边界",
+    "县域治理话题回到桌面"
+  ],
+  "ending_change": "县域治理话题回到桌面",
+  "cost_or_constraint": "本章选择带来家庭、职业或情绪代价，需以后续证据核验",
+  "next_pressure": "下一章继续处理本章暴露的关系后果或组织变化",
+  "generalizable_rule_candidate": "让人物在关系压力和公共责任之间做出有代价的选择",
+  "not_for_training": true
+}

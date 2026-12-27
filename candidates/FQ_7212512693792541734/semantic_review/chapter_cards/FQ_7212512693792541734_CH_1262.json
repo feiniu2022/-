@@ -1,0 +1,36 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_1262",
+  "chapter_no": 1262,
+  "chapter_key": "chapter_1262",
+  "title": "周茜怀孕了",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 97636,
+    "end_line": 97716
+  },
+  "version": "book06.semantic.v2",
+  "visibility": "author_visible",
+  "confidence": "moderate_pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "周茜承认怀孕，秦峰和洪月婚礼面临延期，周家要求解释孩子父亲。",
+  "protagonist_goal": "处理“周茜怀孕了”对应的关系、责任或组织安排",
+  "protagonist_choice": "正面处理家庭真相并保留选择空间",
+  "obstacle": "周茜承认怀孕",
+  "causal_chain": [
+    "周茜承认怀孕",
+    "正面处理家庭真相并保留选择空间",
+    "周家要求解释孩子父亲"
+  ],
+  "ending_change": "周家要求解释孩子父亲",
+  "cost_or_constraint": "本章选择带来家庭、职业或情绪代价，需以后续证据核验",
+  "next_pressure": "下一章继续处理本章暴露的关系后果或组织变化",
+  "generalizable_rule_candidate": "让人物在关系压力和公共责任之间做出有代价的选择",
+  "not_for_training": true
+}
