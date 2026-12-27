@@ -1,0 +1,51 @@
+{
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0934",
+  "physical_sequence": 934,
+  "chapter_title": "不亏",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "chapter_first_line": 82484,
+    "chapter_last_line": 82552,
+    "evidence_lines": [
+      82486,
+      82518,
+      82538
+    ]
+  },
+  "source_refs": [
+    {
+      "repository": "feiniu2022/fanqie-novel-fulltext",
+      "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+      "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+      "chapter_first_line": 82484,
+      "chapter_last_line": 82552,
+      "evidence_lines": [
+        82486,
+        82518,
+        82538
+      ]
+    }
+  ],
+  "observed": {
+    "perspective_or_decision_owner": "李修远、苏子莹",
+    "choice_and_obstacle": "李修远把外在犹豫解释为策略，并承诺在父母反对时继续面对困难",
+    "consequence_or_change": "承诺从情绪表态转为关系条件：双方必须共同坚持"
+  },
+  "interpretation": {
+    "certainty_boundary_or_cost": "承诺不是结果，后续行动才能验证其可信度",
+    "possible_writing_rule": "让冲突测试承诺的可执行性，而不是只靠甜蜜对话"
+  },
+  "comparison": {
+    "structural_candidate_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0934.json",
+    "structural_baseline_commit": "09248c2d04ca62967d23967b92de1a0ca5a36271",
+    "comparison_note": "本记录是对结构卡的来源证据补充与因果审计，不替代结构卡，也不把推断当作原文事实。"
+  },
+  "review_status": "primary_source_evidence_audit",
+  "independent_review": "pending",
+  "training_eligible": false,
+  "human_approved": false,
+  "verification_scope": "本章按实际标题边界做来源证据初审；语义判断是有来源的初审，不是逐句独立二审，也不是外部模型结论。"
+}

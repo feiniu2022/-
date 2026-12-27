@@ -1,0 +1,51 @@
+{
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0945",
+  "physical_sequence": 945,
+  "chapter_title": "室友",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "chapter_first_line": 83357,
+    "chapter_last_line": 83441,
+    "evidence_lines": [
+      83359,
+      83391,
+      83409
+    ]
+  },
+  "source_refs": [
+    {
+      "repository": "feiniu2022/fanqie-novel-fulltext",
+      "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+      "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+      "chapter_first_line": 83357,
+      "chapter_last_line": 83441,
+      "evidence_lines": [
+        83359,
+        83391,
+        83409
+      ]
+    }
+  ],
+  "observed": {
+    "perspective_or_decision_owner": "周峰、李修远、张兴国",
+    "choice_and_obstacle": "周峰发现室友李修远正是项目主持者并安排饭局，李修远把后续工作交给同事",
+    "consequence_or_change": "私人关系突然连接到正式项目，但主角仍维持公开流程"
+  },
+  "interpretation": {
+    "certainty_boundary_or_cost": "周峰尚不知道李修远完整职位影响，饭局不等于偏袒",
+    "possible_writing_rule": "让身份偶合先造成期待，再用职责委托限制捷径"
+  },
+  "comparison": {
+    "structural_candidate_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0945.json",
+    "structural_baseline_commit": "09248c2d04ca62967d23967b92de1a0ca5a36271",
+    "comparison_note": "本记录是对结构卡的来源证据补充与因果审计，不替代结构卡，也不把推断当作原文事实。"
+  },
+  "review_status": "primary_source_evidence_audit",
+  "independent_review": "pending",
+  "training_eligible": false,
+  "human_approved": false,
+  "verification_scope": "本章按实际标题边界做来源证据初审；语义判断是有来源的初审，不是逐句独立二审，也不是外部模型结论。"
+}

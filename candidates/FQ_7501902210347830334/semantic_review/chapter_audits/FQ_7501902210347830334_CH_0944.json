@@ -1,0 +1,51 @@
+{
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0944",
+  "physical_sequence": 944,
+  "chapter_title": "画饼",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "chapter_first_line": 83282,
+    "chapter_last_line": 83356,
+    "evidence_lines": [
+      83294,
+      83320,
+      83342
+    ]
+  },
+  "source_refs": [
+    {
+      "repository": "feiniu2022/fanqie-novel-fulltext",
+      "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+      "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+      "chapter_first_line": 83282,
+      "chapter_last_line": 83356,
+      "evidence_lines": [
+        83294,
+        83320,
+        83342
+      ]
+    }
+  ],
+  "observed": {
+    "perspective_or_decision_owner": "赵副总、周峰、两家企业",
+    "choice_and_obstacle": "企业以关系销售与技术方案竞争，赵副总用项目承诺激励周峰",
+    "consequence_or_change": "周峰获得更高期待但也背负兑现压力，室友关系成为潜在线索"
+  },
+  "interpretation": {
+    "certainty_boundary_or_cost": "职位承诺带有条件且未兑现，不能当作确定晋升",
+    "possible_writing_rule": "以两个方案的差异呈现竞争，再用条件承诺制造个人 stakes"
+  },
+  "comparison": {
+    "structural_candidate_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0944.json",
+    "structural_baseline_commit": "09248c2d04ca62967d23967b92de1a0ca5a36271",
+    "comparison_note": "本记录是对结构卡的来源证据补充与因果审计，不替代结构卡，也不把推断当作原文事实。"
+  },
+  "review_status": "primary_source_evidence_audit",
+  "independent_review": "pending",
+  "training_eligible": false,
+  "human_approved": false,
+  "verification_scope": "本章按实际标题边界做来源证据初审；语义判断是有来源的初审，不是逐句独立二审，也不是外部模型结论。"
+}

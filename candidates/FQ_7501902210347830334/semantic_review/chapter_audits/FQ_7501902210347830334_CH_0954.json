@@ -1,0 +1,51 @@
+{
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0954",
+  "physical_sequence": 954,
+  "chapter_title": "打啊！",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "chapter_first_line": 84104,
+    "chapter_last_line": 84186,
+    "evidence_lines": [
+      84124,
+      84155,
+      84180
+    ]
+  },
+  "source_refs": [
+    {
+      "repository": "feiniu2022/fanqie-novel-fulltext",
+      "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+      "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+      "chapter_first_line": 84104,
+      "chapter_last_line": 84186,
+      "evidence_lines": [
+        84124,
+        84155,
+        84180
+      ]
+    }
+  ],
+  "observed": {
+    "perspective_or_decision_owner": "李欣、李修远、王家庄工作组",
+    "choice_and_obstacle": "现场纠纷中李欣质问李修远并威胁投诉，李修远展示制度性回应后决定不再追击",
+    "consequence_or_change": "权力不对称公开化，主角选择停止报复而非扩大冲突"
+  },
+  "interpretation": {
+    "certainty_boundary_or_cost": "此章含有威慑场面，不能把它当现实处置建议；双方情绪和指控仍需区分",
+    "possible_writing_rule": "让人物在占优势时做出克制选择，避免把压制误写成爽点"
+  },
+  "comparison": {
+    "structural_candidate_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0954.json",
+    "structural_baseline_commit": "09248c2d04ca62967d23967b92de1a0ca5a36271",
+    "comparison_note": "本记录是对结构卡的来源证据补充与因果审计，不替代结构卡，也不把推断当作原文事实。"
+  },
+  "review_status": "primary_source_evidence_audit",
+  "independent_review": "pending",
+  "training_eligible": false,
+  "human_approved": false,
+  "verification_scope": "本章按实际标题边界做来源证据初审；语义判断是有来源的初审，不是逐句独立二审，也不是外部模型结论。"
+}

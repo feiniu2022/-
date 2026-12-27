@@ -1,0 +1,51 @@
+{
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0949",
+  "physical_sequence": 949,
+  "chapter_title": "姓张好啊",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "chapter_first_line": 83685,
+    "chapter_last_line": 83759,
+    "evidence_lines": [
+      83693,
+      83725,
+      83747
+    ]
+  },
+  "source_refs": [
+    {
+      "repository": "feiniu2022/fanqie-novel-fulltext",
+      "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+      "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+      "chapter_first_line": 83685,
+      "chapter_last_line": 83759,
+      "evidence_lines": [
+        83693,
+        83725,
+        83747
+      ]
+    }
+  ],
+  "observed": {
+    "perspective_or_decision_owner": "李修远、张副总、谢雨",
+    "choice_and_obstacle": "李修远弱化自身权限并说明朋友关系，张副总继续寻找更高层连接",
+    "consequence_or_change": "权力想象和真实权限出现落差，企业方转向另一条关系线"
+  },
+  "interpretation": {
+    "certainty_boundary_or_cost": "自我陈述和企业判断都可能不完整，不能当成客观权力图",
+    "possible_writing_rule": "用权限错觉制造项目赌注，并让角色尝试寻找替代路径"
+  },
+  "comparison": {
+    "structural_candidate_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0949.json",
+    "structural_baseline_commit": "09248c2d04ca62967d23967b92de1a0ca5a36271",
+    "comparison_note": "本记录是对结构卡的来源证据补充与因果审计，不替代结构卡，也不把推断当作原文事实。"
+  },
+  "review_status": "primary_source_evidence_audit",
+  "independent_review": "pending",
+  "training_eligible": false,
+  "human_approved": false,
+  "verification_scope": "本章按实际标题边界做来源证据初审；语义判断是有来源的初审，不是逐句独立二审，也不是外部模型结论。"
+}

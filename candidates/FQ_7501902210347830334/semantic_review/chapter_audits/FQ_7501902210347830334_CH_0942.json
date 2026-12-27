@@ -1,0 +1,51 @@
+{
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0942",
+  "physical_sequence": 942,
+  "chapter_title": "完全变了",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "chapter_first_line": 83136,
+    "chapter_last_line": 83210,
+    "evidence_lines": [
+      83166,
+      83194,
+      83206
+    ]
+  },
+  "source_refs": [
+    {
+      "repository": "feiniu2022/fanqie-novel-fulltext",
+      "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+      "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+      "chapter_first_line": 83136,
+      "chapter_last_line": 83210,
+      "evidence_lines": [
+        83166,
+        83194,
+        83206
+      ]
+    }
+  ],
+  "observed": {
+    "perspective_or_decision_owner": "李欣、李修远、工作组",
+    "choice_and_obstacle": "李欣听到同事议论并怀疑调动是报复；现场纠纷则以测量与补偿方案推进",
+    "consequence_or_change": "传闻与实际工作形成反差，主角方法开始被具体结果承载"
+  },
+  "interpretation": {
+    "certainty_boundary_or_cost": "传闻、怀疑和报复动机都未被外部证实",
+    "possible_writing_rule": "用未经证实的流言对照可观察的程序结果，维持悬念"
+  },
+  "comparison": {
+    "structural_candidate_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0942.json",
+    "structural_baseline_commit": "09248c2d04ca62967d23967b92de1a0ca5a36271",
+    "comparison_note": "本记录是对结构卡的来源证据补充与因果审计，不替代结构卡，也不把推断当作原文事实。"
+  },
+  "review_status": "primary_source_evidence_audit",
+  "independent_review": "pending",
+  "training_eligible": false,
+  "human_approved": false,
+  "verification_scope": "本章按实际标题边界做来源证据初审；语义判断是有来源的初审，不是逐句独立二审，也不是外部模型结论。"
+}

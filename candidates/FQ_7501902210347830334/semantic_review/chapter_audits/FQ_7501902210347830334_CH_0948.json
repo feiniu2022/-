@@ -1,0 +1,51 @@
+{
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0948",
+  "physical_sequence": 948,
+  "chapter_title": "你和我来",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "chapter_first_line": 83598,
+    "chapter_last_line": 83684,
+    "evidence_lines": [
+      83600,
+      83652,
+      83672
+    ]
+  },
+  "source_refs": [
+    {
+      "repository": "feiniu2022/fanqie-novel-fulltext",
+      "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+      "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+      "chapter_first_line": 83598,
+      "chapter_last_line": 83684,
+      "evidence_lines": [
+        83600,
+        83652,
+        83672
+      ]
+    }
+  ],
+  "observed": {
+    "perspective_or_decision_owner": "周峰、赵副总、李修远",
+    "choice_and_obstacle": "周峰向赵副总透露室友关系；李修远带队查看现场并私下说明旧交边界",
+    "consequence_or_change": "企业方把偶合当作机会，李修远则主动降温期待"
+  },
+  "interpretation": {
+    "certainty_boundary_or_cost": "旧交确认不等于官方承诺，赵副总的判断带有投机",
+    "possible_writing_rule": "让同一信息在不同角色眼中产生相反价值"
+  },
+  "comparison": {
+    "structural_candidate_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0948.json",
+    "structural_baseline_commit": "09248c2d04ca62967d23967b92de1a0ca5a36271",
+    "comparison_note": "本记录是对结构卡的来源证据补充与因果审计，不替代结构卡，也不把推断当作原文事实。"
+  },
+  "review_status": "primary_source_evidence_audit",
+  "independent_review": "pending",
+  "training_eligible": false,
+  "human_approved": false,
+  "verification_scope": "本章按实际标题边界做来源证据初审；语义判断是有来源的初审，不是逐句独立二审，也不是外部模型结论。"
+}

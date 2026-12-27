@@ -1,0 +1,51 @@
+{
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0959",
+  "physical_sequence": 959,
+  "chapter_title": "想要什么？",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "chapter_first_line": 84487,
+    "chapter_last_line": 84575,
+    "evidence_lines": [
+      84527,
+      84551,
+      84571
+    ]
+  },
+  "source_refs": [
+    {
+      "repository": "feiniu2022/fanqie-novel-fulltext",
+      "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+      "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+      "chapter_first_line": 84487,
+      "chapter_last_line": 84575,
+      "evidence_lines": [
+        84527,
+        84551,
+        84571
+      ]
+    }
+  ],
+  "observed": {
+    "perspective_or_decision_owner": "赵副总、李修远",
+    "choice_and_obstacle": "赵副总直接探问需求，李修远将目标表述为项目业绩与示范价值而非个人财物",
+    "consequence_or_change": "双方价值函数正面碰撞：企业寻求私人交换，主角强调公共绩效"
+  },
+  "interpretation": {
+    "certainty_boundary_or_cost": "人物动机是角色陈述并可能不完整，不能替作者做道德判决",
+    "possible_writing_rule": "让反派的“交换问题”逼主角公开选择价值目标"
+  },
+  "comparison": {
+    "structural_candidate_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0959.json",
+    "structural_baseline_commit": "09248c2d04ca62967d23967b92de1a0ca5a36271",
+    "comparison_note": "本记录是对结构卡的来源证据补充与因果审计，不替代结构卡，也不把推断当作原文事实。"
+  },
+  "review_status": "primary_source_evidence_audit",
+  "independent_review": "pending",
+  "training_eligible": false,
+  "human_approved": false,
+  "verification_scope": "本章按实际标题边界做来源证据初审；语义判断是有来源的初审，不是逐句独立二审，也不是外部模型结论。"
+}

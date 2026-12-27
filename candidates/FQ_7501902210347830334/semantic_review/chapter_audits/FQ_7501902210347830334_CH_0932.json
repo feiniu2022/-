@@ -1,0 +1,51 @@
+{
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0932",
+  "physical_sequence": 932,
+  "chapter_title": "自信而强烈",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "chapter_first_line": 82322,
+    "chapter_last_line": 82404,
+    "evidence_lines": [
+      82324,
+      82336,
+      82368
+    ]
+  },
+  "source_refs": [
+    {
+      "repository": "feiniu2022/fanqie-novel-fulltext",
+      "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+      "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+      "chapter_first_line": 82322,
+      "chapter_last_line": 82404,
+      "evidence_lines": [
+        82324,
+        82336,
+        82368
+      ]
+    }
+  ],
+  "observed": {
+    "perspective_or_decision_owner": "苏子莹、李修远",
+    "choice_and_obstacle": "双方明确确认亲密关系，并安排更正式的家庭往来",
+    "consequence_or_change": "关系进入更高亲密度，家庭接触成为下一步压力"
+  },
+  "interpretation": {
+    "certainty_boundary_or_cost": "亲密升级与家人是否接受是两条线，不能合并为已获认可",
+    "possible_writing_rule": "在承诺升级后立刻安排外部见证，让私人选择产生社会后果"
+  },
+  "comparison": {
+    "structural_candidate_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0932.json",
+    "structural_baseline_commit": "09248c2d04ca62967d23967b92de1a0ca5a36271",
+    "comparison_note": "本记录是对结构卡的来源证据补充与因果审计，不替代结构卡，也不把推断当作原文事实。"
+  },
+  "review_status": "primary_source_evidence_audit",
+  "independent_review": "pending",
+  "training_eligible": false,
+  "human_approved": false,
+  "verification_scope": "本章按实际标题边界做来源证据初审；语义判断是有来源的初审，不是逐句独立二审，也不是外部模型结论。"
+}

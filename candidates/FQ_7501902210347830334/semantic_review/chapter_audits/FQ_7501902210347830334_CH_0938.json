@@ -1,0 +1,51 @@
+{
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0938",
+  "physical_sequence": 938,
+  "chapter_title": "平台",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "chapter_first_line": 82788,
+    "chapter_last_line": 82870,
+    "evidence_lines": [
+      82790,
+      82808,
+      82846
+    ]
+  },
+  "source_refs": [
+    {
+      "repository": "feiniu2022/fanqie-novel-fulltext",
+      "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+      "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+      "chapter_first_line": 82788,
+      "chapter_last_line": 82870,
+      "evidence_lines": [
+        82790,
+        82808,
+        82846
+      ]
+    }
+  ],
+  "observed": {
+    "perspective_or_decision_owner": "李修远、苏子莹、钱俊",
+    "choice_and_obstacle": "李修远拒绝不合规的私人饭局，同时在平台与乡村纠纷上寻求协作",
+    "consequence_or_change": "个人边界、职业晋升与治理工作同时推进，关系和制度交叉"
+  },
+  "interpretation": {
+    "certainty_boundary_or_cost": "礼物与私人宴请的叙述不能直接证明腐败结论，角色判断需保留",
+    "possible_writing_rule": "把平台资源写成机会与风险并存，而不是万能助力"
+  },
+  "comparison": {
+    "structural_candidate_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0938.json",
+    "structural_baseline_commit": "09248c2d04ca62967d23967b92de1a0ca5a36271",
+    "comparison_note": "本记录是对结构卡的来源证据补充与因果审计，不替代结构卡，也不把推断当作原文事实。"
+  },
+  "review_status": "primary_source_evidence_audit",
+  "independent_review": "pending",
+  "training_eligible": false,
+  "human_approved": false,
+  "verification_scope": "本章按实际标题边界做来源证据初审；语义判断是有来源的初审，不是逐句独立二审，也不是外部模型结论。"
+}
