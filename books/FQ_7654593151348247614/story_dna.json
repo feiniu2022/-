@@ -1,0 +1,299 @@
+{
+  "book_id": "FQ_7654593151348247614",
+  "title": "人在诡异，靠第四天灾登顶至高",
+  "author": "我时糕手",
+  "category": "西方奇幻",
+  "tags": null,
+  "source_ref": {
+    "path": "/workspace/scratch/2706a3afab05/fulltext_first6/FQ_7654593151348247614.txt",
+    "sha256": "2740bea4830cc050ffb53f5fe425c772bc27e494e203bcdf56577a8a3e55714a",
+    "license_ref": "fanqie-novel-fulltext/LICENSE.md"
+  },
+  "source_metadata": {
+    "listed_status": null,
+    "listed_rating": null,
+    "listed_chars": null,
+    "listed_chapters": null,
+    "listed_reading": null,
+    "parsed_chapters": 522,
+    "parsed_chars": 1328089
+  },
+  "reader_promise": {
+    "abstract": "以濒危伪神为核心，通过召唤异界玩家建立信仰与生存优势；玩家的非典型行为持续制造反差和升级。",
+    "status": "abstracted_from_metadata_and_structure",
+    "confidence": 0.72
+  },
+  "core_loop": [
+    "信仰/资源压力出现",
+    "主角设计或利用规则",
+    "玩家/本地阵营采取行动",
+    "诡异威胁或组织阻力升级",
+    "获得资源/能力/信息",
+    "留下新的外部压力"
+  ],
+  "protagonist_initial_state": "被困于濒危神格/有限资源和外部威胁中的弱势核心角色（结构化概括）",
+  "escalation_path": [
+    "生存倒计时",
+    "玩家机制建立",
+    "局部威胁清除",
+    "信仰与资源增长",
+    "阵营/组织关注",
+    "更大范围的诡异与世界冲突"
+  ],
+  "dominant_goal_classes": [
+    [
+      "战斗/清除威胁",
+      261
+    ],
+    [
+      "关系/阵营变化",
+      154
+    ],
+    [
+      "经营/建设体系",
+      38
+    ],
+    [
+      "生存/脱险",
+      29
+    ],
+    [
+      "成长/解锁能力",
+      21
+    ],
+    [
+      "探索/发现规则",
+      19
+    ]
+  ],
+  "dominant_obstacles": [
+    [
+      "资源/时间压力",
+      415
+    ],
+    [
+      "外部威胁",
+      365
+    ],
+    [
+      "组织/阵营阻力",
+      180
+    ],
+    [
+      "规则/认知障碍",
+      159
+    ],
+    [
+      "人物关系阻力",
+      82
+    ]
+  ],
+  "structural_stats": {
+    "chapters": 522,
+    "arcs": 18,
+    "gain_signal_chapters": 377,
+    "cost_signal_chapters": 345,
+    "hook_signal_chapters": 413,
+    "avg_chapter_chars": 2543.2
+  },
+  "information_control_rules": [
+    "正文阶段只注入当前章节和当前阶段已公开信息",
+    "未来章节结局、主角最终能力和未公开身份必须单独存储并按可见性过滤",
+    "所有自动抽取事实标记 heuristic_unverified，人工确认后才进入正典"
+  ],
+  "generalizable_patterns": [
+    "弱势核心+倒计时开局",
+    "异界玩家/旁观者行为制造反差",
+    "资源/信仰作为阶段性可见回报",
+    "每章通过新规则、新行动或新威胁改变局面",
+    "章末以警告/任务/新来袭/异常信息制造继续阅读动机"
+  ],
+  "quality_boundary": {
+    "raw_text_saved": false,
+    "semantic_model_used": false,
+    "requires_human_review": true,
+    "note": "阶段摘要基于章节标题和结构信号的人工规划式抽象，需后续语义模型或人工复核；不保存原文。"
+  },
+  "arc_summaries": [
+    {
+      "arc_id": "FQ_7654593151348247614_ARC_001",
+      "chapter_range": [
+        1,
+        30
+      ],
+      "abstract": "濒危伪神在外部诡异威胁和信仰倒计时下召唤玩家；玩家将恐怖环境游戏化，完成首轮生存、资源获取与信仰增长。",
+      "state_transition": "从孤立濒危到拥有可反复调用的玩家行动机制",
+      "status": "heuristic_unverified"
+    },
+    {
+      "arc_id": "FQ_7654593151348247614_ARC_002",
+      "chapter_range": [
+        31,
+        60
+      ],
+      "abstract": "玩家与本地城镇/契约体系接触，凛冬城及村落怪异带来新的地域冲突；团队开始承受持续防守压力。",
+      "state_transition": "从单一教堂安全区扩展到城镇级生存与契约关系",
+      "status": "heuristic_unverified"
+    },
+    {
+      "arc_id": "FQ_7654593151348247614_ARC_003",
+      "chapter_range": [
+        61,
+        90
+      ],
+      "abstract": "玩家掌握复活、装备和环境互动等玩法，探索更深区域并与邪教祭司交战；本地角色与玩家的强弱认知被反复颠倒。",
+      "state_transition": "从新手试错转向可组织的战斗和首个区域Boss冲突",
+      "status": "heuristic_unverified"
+    },
+    {
+      "arc_id": "FQ_7654593151348247614_ARC_004",
+      "chapter_range": [
+        91,
+        120
+      ],
+      "abstract": "主角在信仰资源、使徒能力和NPC招募之间做取舍；外部威胁迫使他把玩家机制转成更稳定的资源循环。",
+      "state_transition": "从临时应急转向信仰/资源/角色网络建设",
+      "status": "heuristic_unverified"
+    },
+    {
+      "arc_id": "FQ_7654593151348247614_ARC_005",
+      "chapter_range": [
+        121,
+        150
+      ],
+      "abstract": "援军、邪教分部与雾镇骑士引入多阵营关系；玩家的行动被更高层势力观察，主角需要在隐藏身份和争取合作间平衡。",
+      "state_transition": "从局部事件进入阵营对抗与身份风险",
+      "status": "heuristic_unverified"
+    },
+    {
+      "arc_id": "FQ_7654593151348247614_ARC_006",
+      "chapter_range": [
+        151,
+        180
+      ],
+      "abstract": "凛冬城威胁升级，主线任务更新，玩家把规则、任务和阵营矛盾转化为策略；驱虎吞狼式选择扩大冲突范围。",
+      "state_transition": "从被动防守转为主动操盘主线冲突",
+      "status": "heuristic_unverified"
+    },
+    {
+      "arc_id": "FQ_7654593151348247614_ARC_007",
+      "chapter_range": [
+        181,
+        210
+      ],
+      "abstract": "羽镇探索队深入异常区域，危险、线索和牺牲压力同步上升；凛冬城展示更大规模的底蕴与防御能力。",
+      "state_transition": "从单点任务转为区域探索和城市级后果",
+      "status": "heuristic_unverified"
+    },
+    {
+      "arc_id": "FQ_7654593151348247614_ARC_008",
+      "chapter_range": [
+        211,
+        240
+      ],
+      "abstract": "凯里尔斯及规则冲突推动玩家与本地权力碰撞；敌袭迫使各方作出决断，团队开始用胜负预期组织行动。",
+      "state_transition": "从探索线转为明确的敌我对抗与战时决策",
+      "status": "heuristic_unverified"
+    },
+    {
+      "arc_id": "FQ_7654593151348247614_ARC_009",
+      "chapter_range": [
+        241,
+        270
+      ],
+      "abstract": "原有计划被打乱，恐惧使徒登场，敌我双方通过破绽、突围和临场反应不断改写局势。",
+      "state_transition": "从可控任务进入高压战役和认知反转",
+      "status": "heuristic_unverified"
+    },
+    {
+      "arc_id": "FQ_7654593151348247614_ARC_010",
+      "chapter_range": [
+        271,
+        300
+      ],
+      "abstract": "身份暴露疑云与教会冲突上升；NPC友谊、邀请和私人关系成为阵营选择的一部分。",
+      "state_transition": "从纯战斗收益扩展到关系、信任与身份价值",
+      "status": "heuristic_unverified"
+    },
+    {
+      "arc_id": "FQ_7654593151348247614_ARC_011",
+      "chapter_range": [
+        301,
+        330
+      ],
+      "abstract": "邪教分部、地下暗道和新任祭司带来纵深调查；玩家规划四测与龙蛋行动，世界规则继续被系统化。",
+      "state_transition": "从一次性战役转向地下网络与长期扩张",
+      "status": "heuristic_unverified"
+    },
+    {
+      "arc_id": "FQ_7654593151348247614_ARC_012",
+      "chapter_range": [
+        331,
+        360
+      ],
+      "abstract": "符文测试、飞行能力和主线更新带来能力扩展；人物私人状态和大祭司压力并行推进。",
+      "state_transition": "从单纯数值成长转向能力、关系和组织压力并行",
+      "status": "heuristic_unverified"
+    },
+    {
+      "arc_id": "FQ_7654593151348247614_ARC_013",
+      "chapter_range": [
+        361,
+        390
+      ],
+      "abstract": "秘密、晶矿与灾厄信物线索交叉，调查逐渐转为资源与生存危机；群体在追击中选择逃亡和反向利用混乱。",
+      "state_transition": "从能力探索转为资源争夺与灾厄调查",
+      "status": "heuristic_unverified"
+    },
+    {
+      "arc_id": "FQ_7654593151348247614_ARC_014",
+      "chapter_range": [
+        391,
+        420
+      ],
+      "abstract": "凛冬城势力、偷蛋计划和泣血岭神子将冲突抬升到更高阵营；玩家在冒险与收益之间追求更大赌注。",
+      "state_transition": "从地方阵营升级到高阶势力和稀缺目标",
+      "status": "heuristic_unverified"
+    },
+    {
+      "arc_id": "FQ_7654593151348247614_ARC_015",
+      "chapter_range": [
+        421,
+        450
+      ],
+      "abstract": "泣血岭行动完成阶段转换，团队回归并策划下一次测试；宣传、资格和系统启动把玩家机制扩大到新群体。",
+      "state_transition": "从小规模团队转向平台化扩张",
+      "status": "heuristic_unverified"
+    },
+    {
+      "arc_id": "FQ_7654593151348247614_ARC_016",
+      "chapter_range": [
+        451,
+        480
+      ],
+      "abstract": "新玩家降临并带来更癫狂的行动方式，公会与三阶大祭司出现；本地世界开始承受大规模玩家社会的影响。",
+      "state_transition": "从有限玩家试验转为多群体、组织化玩家生态",
+      "status": "heuristic_unverified"
+    },
+    {
+      "arc_id": "FQ_7654593151348247614_ARC_017",
+      "chapter_range": [
+        481,
+        510
+      ],
+      "abstract": "神明附身、雾镇未来、商城更新和炼金符文把神力、城市治理与商业系统连接起来；角色开始建立可持续机构。",
+      "state_transition": "从冒险循环转向制度化经营与高阶能力",
+      "status": "heuristic_unverified"
+    },
+    {
+      "arc_id": "FQ_7654593151348247614_ARC_018",
+      "chapter_range": [
+        511,
+        522
+      ],
+      "abstract": "难民、战争和深渊神子形成新危机，教廷高层争吵与警告留下下一阶段主线压力。",
+      "state_transition": "从扩张成功转向战争前夜与多神阵营危机",
+      "status": "heuristic_unverified"
+    }
+  ]
+}
