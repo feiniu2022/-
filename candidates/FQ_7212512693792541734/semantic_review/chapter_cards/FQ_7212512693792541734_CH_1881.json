@@ -1,0 +1,36 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_1881",
+  "chapter_no": 1881,
+  "chapter_key": "chapter_1881",
+  "title": "文旅局廖立军",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 143141,
+    "end_line": 143215
+  },
+  "version": "book06.semantic.v2",
+  "visibility": "author_visible",
+  "confidence": "limited_pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "文旅局提交的资金分配方案偏向另一县，主角要求说明依据",
+  "protagonist_goal": "对照市委扶贫战略审查分配，而不接受只看申报规模",
+  "protagonist_choice": "追问决策依据和文件约束，迫使方案可审计",
+  "obstacle": "部门用业务口径掩盖政策倾向",
+  "causal_chain": [
+    "部门用业务口径掩盖政策倾向",
+    "追问决策依据和文件约束，迫使方案可审计",
+    "扶贫战略与文旅部门执行出现公开裂缝"
+  ],
+  "ending_change": "扶贫战略与文旅部门执行出现公开裂缝",
+  "cost_or_constraint": "本批按代表段落抽样，仅记录可由抽样支持的结构约束；完整语义仍待独立核验。",
+  "next_pressure": "当部门偏离主线时，让冲突落到标准和数据，而非情绪",
+  "generalizable_rule_candidate": "当部门偏离主线时，让冲突落到标准和数据，而非情绪",
+  "not_for_training": true
+}

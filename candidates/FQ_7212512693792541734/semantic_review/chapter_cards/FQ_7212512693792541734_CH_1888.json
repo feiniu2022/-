@@ -1,0 +1,36 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_1888",
+  "chapter_no": 1888,
+  "chapter_key": "chapter_1888",
+  "title": "突来的噩耗",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 143628,
+    "end_line": 143732
+  },
+  "version": "book06.semantic.v2",
+  "visibility": "author_visible",
+  "confidence": "limited_pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "主角赶到殡仪馆询问死因，在悲痛中寻找可确认的信息",
+  "protagonist_goal": "要求获得可信的官方说明，同时承担家属支持责任",
+  "protagonist_choice": "不轻易猜测，先尊重事实和家属状态",
+  "obstacle": "死亡原因来自劳累和突发疾病的初步通报，细节未明",
+  "causal_chain": [
+    "死亡原因来自劳累和突发疾病的初步通报，细节未明",
+    "不轻易猜测，先尊重事实和家属状态",
+    "主角进入哀悼与责任交接，后续可能出现死因和政治影响"
+  ],
+  "ending_change": "主角进入哀悼与责任交接，后续可能出现死因和政治影响",
+  "cost_or_constraint": "本批按代表段落抽样，仅记录可由抽样支持的结构约束；完整语义仍待独立核验。",
+  "next_pressure": "面对重大噩耗，先建立事实边界再推进悬疑或阴谋",
+  "generalizable_rule_candidate": "面对重大噩耗，先建立事实边界再推进悬疑或阴谋",
+  "not_for_training": true
+}

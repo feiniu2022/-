@@ -1,0 +1,36 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_1861",
+  "chapter_no": 1861,
+  "chapter_key": "chapter_1861",
+  "title": "我有信心",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 141575,
+    "end_line": 141641
+  },
+  "version": "book06.semantic.v2",
+  "visibility": "author_visible",
+  "confidence": "limited_pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "省长批示让主角分管全市扶贫，市长试探其真实立场",
+  "protagonist_goal": "接受分工并以合作姿态回应，避免初到市政府就公开对抗",
+  "protagonist_choice": "把权力来源和工作态度分开处理，先建立可工作关系",
+  "obstacle": "新职责来源于省级意见，市长怀疑主角主动争取",
+  "causal_chain": [
+    "新职责来源于省级意见，市长怀疑主角主动争取",
+    "把权力来源和工作态度分开处理，先建立可工作关系",
+    "市长态度暂时缓和，主角获得进入新系统的通道"
+  ],
+  "ending_change": "市长态度暂时缓和，主角获得进入新系统的通道",
+  "cost_or_constraint": "本批按代表段落抽样，仅记录可由抽样支持的结构约束；完整语义仍待独立核验。",
+  "next_pressure": "面对权力授予先表现可合作，再在职责范围内保留监督空间",
+  "generalizable_rule_candidate": "面对权力授予先表现可合作，再在职责范围内保留监督空间",
+  "not_for_training": true
+}

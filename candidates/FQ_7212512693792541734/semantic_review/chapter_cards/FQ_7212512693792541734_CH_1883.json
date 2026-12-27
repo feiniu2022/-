@@ -1,0 +1,36 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_1883",
+  "chapter_no": 1883,
+  "chapter_key": "chapter_1883",
+  "title": "分配方案",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 143279,
+    "end_line": 143347
+  },
+  "version": "book06.semantic.v2",
+  "visibility": "author_visible",
+  "confidence": "limited_pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "市政府会议把方案责任反推给主角，其他人回避明确立场",
+  "protagonist_goal": "拒绝为未参与制定的方案背书，并转向更高层沟通",
+  "protagonist_choice": "要求明确谁制定、谁审核、谁负责",
+  "obstacle": "责任被模糊化，部门和班子都不愿承担后果",
+  "causal_chain": [
+    "责任被模糊化，部门和班子都不愿承担后果",
+    "要求明确谁制定、谁审核、谁负责",
+    "主角获得与市长直接交涉的理由，但短期无法改变方案"
+  ],
+  "ending_change": "主角获得与市长直接交涉的理由，但短期无法改变方案",
+  "cost_or_constraint": "本批按代表段落抽样，仅记录可由抽样支持的结构约束；完整语义仍待独立核验。",
+  "next_pressure": "责任追究的戏剧性来自记录和归属，而不是口头争吵",
+  "generalizable_rule_candidate": "责任追究的戏剧性来自记录和归属，而不是口头争吵",
+  "not_for_training": true
+}

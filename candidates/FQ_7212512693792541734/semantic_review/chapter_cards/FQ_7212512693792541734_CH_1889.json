@@ -1,0 +1,36 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_1889",
+  "chapter_no": 1889,
+  "chapter_key": "chapter_1889",
+  "title": "父亲",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 143733,
+    "end_line": 143867
+  },
+  "version": "book06.semantic.v2",
+  "visibility": "author_visible",
+  "confidence": "limited_pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "遗体告别中家属陷入崩溃，主角在礼仪和照护之间承担支点",
+  "protagonist_goal": "陪伴家属完成告别，并承诺照顾其女儿",
+  "protagonist_choice": "用稳定行动承接关系承诺，不替代家属情感",
+  "obstacle": "悲痛使家庭无法自主处理现实事务",
+  "causal_chain": [
+    "悲痛使家庭无法自主处理现实事务",
+    "用稳定行动承接关系承诺，不替代家属情感",
+    "丧亲改变主角与旧领导家庭的责任纽带"
+  ],
+  "ending_change": "丧亲改变主角与旧领导家庭的责任纽带",
+  "cost_or_constraint": "本批按代表段落抽样，仅记录可由抽样支持的结构约束；完整语义仍待独立核验。",
+  "next_pressure": "情感承诺应落到持续照护责任，而非一句煽情表白",
+  "generalizable_rule_candidate": "情感承诺应落到持续照护责任，而非一句煽情表白",
+  "not_for_training": true
+}

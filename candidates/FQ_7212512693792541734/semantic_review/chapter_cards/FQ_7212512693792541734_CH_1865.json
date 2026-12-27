@@ -1,0 +1,36 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_1865",
+  "chapter_no": 1865,
+  "chapter_key": "chapter_1865",
+  "title": "没钱的县委书记",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 141871,
+    "end_line": 141949
+  },
+  "version": "book06.semantic.v2",
+  "visibility": "author_visible",
+  "confidence": "limited_pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "收入和家庭支出不匹配，主角依靠旧关系管理私人财务",
+  "protagonist_goal": "维持照护责任，并对资金来源保持可说明性",
+  "protagonist_choice": "在有限收入下安排开支，避免把经济困难写成无因获利",
+  "obstacle": "抚养、医疗、保姆和工作开销同时增加",
+  "causal_chain": [
+    "抚养、医疗、保姆和工作开销同时增加",
+    "在有限收入下安排开支，避免把经济困难写成无因获利",
+    "个人负担成为治理之外的现实压力，影响后续选择"
+  ],
+  "ending_change": "个人负担成为治理之外的现实压力，影响后续选择",
+  "cost_or_constraint": "本批按代表段落抽样，仅记录可由抽样支持的结构约束；完整语义仍待独立核验。",
+  "next_pressure": "让公共人物承担日常成本，可以增强人物可信度",
+  "generalizable_rule_candidate": "让公共人物承担日常成本，可以增强人物可信度",
+  "not_for_training": true
+}

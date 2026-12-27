@@ -1,0 +1,36 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_1887",
+  "chapter_no": 1887,
+  "chapter_key": "chapter_1887",
+  "title": "时机未到",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 143561,
+    "end_line": 143627
+  },
+  "version": "book06.semantic.v2",
+  "visibility": "author_visible",
+  "confidence": "limited_pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "主角接到前任关系人的噩耗，工作行程被私人悲痛打断",
+  "protagonist_goal": "立即取消公务安排并赶赴现场确认情况",
+  "protagonist_choice": "让情绪和行动先于职场计算，追查事实从确认身份开始",
+  "obstacle": "亲近的前辈突然离世，信息却不完整",
+  "causal_chain": [
+    "亲近的前辈突然离世，信息却不完整",
+    "让情绪和行动先于职场计算，追查事实从确认身份开始",
+    "市级权力线暂停，家庭与旧关系线进入丧亲阶段"
+  ],
+  "ending_change": "市级权力线暂停，家庭与旧关系线进入丧亲阶段",
+  "cost_or_constraint": "本批按代表段落抽样，仅记录可由抽样支持的结构约束；完整语义仍待独立核验。",
+  "next_pressure": "重大情绪事件要改变行程和决策，不可只做背景悲伤",
+  "generalizable_rule_candidate": "重大情绪事件要改变行程和决策，不可只做背景悲伤",
+  "not_for_training": true
+}

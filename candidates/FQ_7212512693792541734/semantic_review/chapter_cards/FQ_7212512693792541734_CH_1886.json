@@ -1,0 +1,36 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_1886",
+  "chapter_no": 1886,
+  "chapter_key": "chapter_1886",
+  "title": "对刘小平妥协",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 143488,
+    "end_line": 143560
+  },
+  "version": "book06.semantic.v2",
+  "visibility": "author_visible",
+  "confidence": "limited_pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "书记明确主角的职责是监督实施而非决定全部方向，并询问另一干部人选",
+  "protagonist_goal": "从争夺战略主导转向考察执行者和人事质量",
+  "protagonist_choice": "把人事判断当作下一步执行能力的杠杆",
+  "obstacle": "主角想改变整体分配，但授权范围有限",
+  "causal_chain": [
+    "主角想改变整体分配，但授权范围有限",
+    "把人事判断当作下一步执行能力的杠杆",
+    "权力冲突暂时降温，人事考察线被开启"
+  ],
+  "ending_change": "权力冲突暂时降温，人事考察线被开启",
+  "cost_or_constraint": "本批按代表段落抽样，仅记录可由抽样支持的结构约束；完整语义仍待独立核验。",
+  "next_pressure": "给主角有限权力时，用监督和选人形成有效行动空间",
+  "generalizable_rule_candidate": "给主角有限权力时，用监督和选人形成有效行动空间",
+  "not_for_training": true
+}

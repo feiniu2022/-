@@ -1,0 +1,36 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_1864",
+  "chapter_no": 1864,
+  "chapter_key": "chapter_1864",
+  "title": "众矢之的",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 141800,
+    "end_line": 141870
+  },
+  "version": "book06.semantic.v2",
+  "visibility": "author_visible",
+  "confidence": "limited_pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "主角被安排分管多个资金和民生部门，权力扩大也使他成为众矢之的",
+  "protagonist_goal": "准备承担跨部门协调和监督职责",
+  "protagonist_choice": "把个人收益转化为公共责任，并接受关系审视",
+  "obstacle": "资源密集部门容易引发派系争夺",
+  "causal_chain": [
+    "资源密集部门容易引发派系争夺",
+    "把个人收益转化为公共责任，并接受关系审视",
+    "新岗位带来曝光、预算和问责三重压力"
+  ],
+  "ending_change": "新岗位带来曝光、预算和问责三重压力",
+  "cost_or_constraint": "本批按代表段落抽样，仅记录可由抽样支持的结构约束；完整语义仍待独立核验。",
+  "next_pressure": "权力升级必须伴随可见风险，避免只写职位带来的便利",
+  "generalizable_rule_candidate": "权力升级必须伴随可见风险，避免只写职位带来的便利",
+  "not_for_training": true
+}

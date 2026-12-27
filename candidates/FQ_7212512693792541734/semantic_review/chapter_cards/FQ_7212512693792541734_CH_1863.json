@@ -1,0 +1,36 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_1863",
+  "chapter_no": 1863,
+  "chapter_key": "chapter_1863",
+  "title": "市政府常务会",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 141719,
+    "end_line": 141799
+  },
+  "version": "book06.semantic.v2",
+  "visibility": "author_visible",
+  "confidence": "limited_pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "市政府常务会正式公布省级分工，把扶贫列为主角的核心职责",
+  "protagonist_goal": "在公开会议中接受新的权责组合",
+  "protagonist_choice": "把省级指示转化成可执行的部门协同",
+  "obstacle": "部门负责人和既有分工需要适应外部授权",
+  "causal_chain": [
+    "部门负责人和既有分工需要适应外部授权",
+    "把省级指示转化成可执行的部门协同",
+    "主角的正式职能被公开确认，后续部门反应成为压力"
+  ],
+  "ending_change": "主角的正式职能被公开确认，后续部门反应成为压力",
+  "cost_or_constraint": "本批按代表段落抽样，仅记录可由抽样支持的结构约束；完整语义仍待独立核验。",
+  "next_pressure": "关键设定应在集体场景中公开，形成多方可见的约束",
+  "generalizable_rule_candidate": "关键设定应在集体场景中公开，形成多方可见的约束",
+  "not_for_training": true
+}

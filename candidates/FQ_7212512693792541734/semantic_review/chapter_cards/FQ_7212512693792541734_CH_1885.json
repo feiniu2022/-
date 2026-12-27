@@ -1,0 +1,36 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_1885",
+  "chapter_no": 1885,
+  "chapter_key": "chapter_1885",
+  "title": "陪谢志国散步",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 143415,
+    "end_line": 143487
+  },
+  "version": "book06.semantic.v2",
+  "visibility": "author_visible",
+  "confidence": "limited_pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "市委书记与主角散步，指出交通条件改善后主观因素成为主要障碍",
+  "protagonist_goal": "接受先稳住大局的现实，准备在具体执行上寻找突破",
+  "protagonist_choice": "把注意力从总体方向转向落实监督",
+  "obstacle": "理想战略与班子妥协之间存在时间差",
+  "causal_chain": [
+    "理想战略与班子妥协之间存在时间差",
+    "把注意力从总体方向转向落实监督",
+    "主角认识到不能马上改变资源方向，只能加强执行过程"
+  ],
+  "ending_change": "主角认识到不能马上改变资源方向，只能加强执行过程",
+  "cost_or_constraint": "本批按代表段落抽样，仅记录可由抽样支持的结构约束；完整语义仍待独立核验。",
+  "next_pressure": "阶段性妥协不等于失败，关键是保留可执行的控制点",
+  "generalizable_rule_candidate": "阶段性妥协不等于失败，关键是保留可执行的控制点",
+  "not_for_training": true
+}
