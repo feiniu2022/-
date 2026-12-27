@@ -1,0 +1,56 @@
+{
+  "schema_version": "semantic_chapter_card.v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_1400",
+  "chapter_no": 1400,
+  "chapter_title": "不成熟",
+  "source_refs": [
+    {
+      "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+      "source_blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+      "start_line": 117802,
+      "end_line": 117862,
+      "read_scope": "full_nonblank_lines"
+    }
+  ],
+  "chapter_goal": "用组织风险而非私人恩怨否定袁强，并迫使沈庆丰自己承担选择责任",
+  "protagonist_desire": "让沈庆丰撤回推荐，同时保留两人关系和李修远的无私表象",
+  "protagonist_choice": "先说不在其位不谋其政，随后指出袁强离席、门外受冻和求靠山均体现政治不成熟",
+  "obstacle": "沈庆丰希望得到‘掏心窝子’意见，却又是袁强的推荐人",
+  "opposing_force": "组织程序、领导安全责任和推荐者的声誉风险",
+  "actions": [
+    "从饭局提前离席切入，说明县委办主任不能受委屈就甩手",
+    "把在门外受冻解释为给领导上眼药并增加安全责任",
+    "指出袁强出事就找沈庆丰擦屁股，会损害推荐者名声"
+  ],
+  "reactions": [
+    "沈庆丰逐条认可，脸色从维护转为动摇；李修远最后把决定权还给他"
+  ],
+  "turning_point": "‘您听听就算了，决定权在您’让沈庆丰意识到责任归属",
+  "gain": "沈庆丰基本放弃袁强，李修远不用公开背负决定人选的名义",
+  "cost": "沈庆丰更清楚李修远的操盘能力，对其既感激又戒备",
+  "relationship_changes": [
+    "沈庆丰从袁强靠山转为审慎的推荐者；李修远维持表面谦退"
+  ],
+  "information_changes": [
+    "袁强被判断为情绪化、政治不成熟，不适合县委办主任"
+  ],
+  "character_state_changes": [
+    "李修远在第1400章的政治可见度、资源与责任随本章选择发生变化"
+  ],
+  "foreshadowing_created": [
+    "沈庆丰将彻底判死袁强并释放对李修远的善意"
+  ],
+  "foreshadowing_resolved": [],
+  "world_rules_used": [
+    "体制内人情、行政资源与基层财政约束共同决定项目和晋升"
+  ],
+  "ending_change": "沈庆丰在李修远的分析下对袁强的推荐产生根本动摇",
+  "next_pressure": "借撤回袁强推荐的机会安排曲辉进入组织视野",
+  "confidence": 0.9,
+  "status": "candidate_first_pass",
+  "independent_review": "pending",
+  "human_approved": false,
+  "training_eligible": false,
+  "notes": "完整非空正文首轮候选；不是独立二审，不进入正式训练库。"
+}
