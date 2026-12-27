@@ -1,0 +1,57 @@
+{
+  "schema_version": "semantic_chapter_card.v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_1075",
+  "chapter_no": 1075,
+  "chapter_title": "走远了",
+  "source_refs": [
+    {
+      "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+      "source_blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+      "start_line": 92845,
+      "end_line": 92923,
+      "read_scope": "full_nonblank_lines"
+    }
+  ],
+  "chapter_goal": "参加市级调研总结会并保持省级领导调研带来的政治势能",
+  "protagonist_desire": "不缺席后续环节并让市县领导继续看见自己的价值",
+  "protagonist_choice": "跟随云彦昌进入市级会议和总结现场",
+  "obstacle": "级别差距明显，秘书和县级干部只能外围参加",
+  "opposing_force": "市县领导层级秩序和对梅林村成果的重新评价",
+  "actions": [
+    "进入市政府办公楼参加总结会",
+    "接受谷凡蕾、王启东等领导的肯定",
+    "在会议室等待梁泽群讲话"
+  ],
+  "reactions": [
+    "县市领导主动打招呼并预判其晋升",
+    "吴依依远望其融入领导群体而产生复杂情绪"
+  ],
+  "turning_point": "梁泽群进入会议室，市级总结会正式开始",
+  "gain": "从县内知名变成市级领导圈可见的年轻干部",
+  "cost": "外界对其快速晋升的预期和羡慕嫉妒增加",
+  "relationship_changes": [
+    "李修远与市县领导的关系整体升温"
+  ],
+  "information_changes": [
+    "市级领导已将李修远视为梅林村成绩的代表"
+  ],
+  "character_state_changes": [
+    "李修远的政治可见度、资源和责任随本章推进而变化"
+  ],
+  "foreshadowing_created": [
+    "在总结和晚宴中接受更直接的领导评价"
+  ],
+  "foreshadowing_resolved": [],
+  "world_rules_used": [
+    "体制内礼序、宣传、任职年限与人情关系规则"
+  ],
+  "ending_change": "梁泽群进入会议室，市级总结会正式开始",
+  "next_pressure": "在总结和晚宴中接受更直接的领导评价",
+  "confidence": 0.9,
+  "status": "candidate_first_pass",
+  "independent_review": "pending",
+  "human_approved": false,
+  "training_eligible": false,
+  "notes": "完整非空正文首轮候选；不是独立二审，不进入正式训练库。"
+}
