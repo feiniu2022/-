@@ -1,0 +1,17 @@
+{
+  "verified_recovery": {
+    "fullbook_zip": "fullbook_round1_completed_candidates.zip",
+    "fullbook_zip_library_id": "libfile_fde3_f-00a2cd534de08191ad91686302d49486_3aea9b0297e48191964bdc0817d0acff",
+    "books": [
+      {"book_id":"FQ_7212512693792541734","title":"宦海官途","chapter_cards":3632,"arc_cards":91},
+      {"book_id":"FQ_7259957689197792297","title":"开局停职？我转投纪委调查组","chapter_cards":3387,"arc_cards":85},
+      {"book_id":"FQ_7654593151348247614","title":"人在诡异，靠第四天灾登顶至高","chapter_cards":522,"arc_cards":18}
+    ],
+    "total_books":3,
+    "total_chapter_cards":7541,
+    "total_arc_cards":194
+  },
+  "metadata_only": {"file":"metadata_audit_first6.zip","books":6},
+  "inventory_only": {"file":"distillation_inventory_200.zip","total_books":200,"processed_chapters":0},
+  "unverified": {"previously_reported_total":75,"currently_file_verified":25,"note":"The original persistent workspace is unavailable. The 75-book claim cannot be revalidated; only the three-book ZIP is directly recoverable from Library in this pass."}
+}
