@@ -1,0 +1,36 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_1124",
+  "chapter_no": 1124,
+  "chapter_key": "chapter_1124",
+  "title": "我没死",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 88668,
+    "end_line": 88752
+  },
+  "version": "book06.semantic.v2",
+  "visibility": "author_visible",
+  "confidence": "moderate_pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "从枪击现场恢复并确认证据安全。先确认手机、证据和救援来源；秦峰成为高等级保护对象。",
+  "protagonist_goal": "从枪击现场恢复并确认证据安全",
+  "protagonist_choice": "先确认手机、证据和救援来源",
+  "obstacle": "枪手倒下、警方赶到，秦峰重伤未死",
+  "causal_chain": [
+    "枪手倒下、警方赶到，秦峰重伤未死",
+    "先确认手机、证据和救援来源",
+    "秦峰成为高等级保护对象"
+  ],
+  "ending_change": "秦峰成为高等级保护对象",
+  "cost_or_constraint": "生死事件改变主角排序",
+  "next_pressure": "账本和范霞是否仍安全",
+  "generalizable_rule_candidate": "死里逃生后先确认事实和安全",
+  "not_for_training": true
+}

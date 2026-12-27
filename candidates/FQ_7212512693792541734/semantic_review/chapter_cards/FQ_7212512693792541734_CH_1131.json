@@ -1,0 +1,36 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_1131",
+  "chapter_no": 1131,
+  "chapter_key": "chapter_1131",
+  "title": "终于想通了",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 89169,
+    "end_line": 89231
+  },
+  "version": "book06.semantic.v2",
+  "visibility": "author_visible",
+  "confidence": "moderate_pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "让秦峰承认不能再用生命证明职责。接受警告，承认工作生活不能搏命；秦峰开始重视长期安全。",
+  "protagonist_goal": "让秦峰承认不能再用生命证明职责",
+  "protagonist_choice": "接受警告，承认工作生活不能搏命",
+  "obstacle": "胡佳芸责备他多次死里逃生，洪月也受惊",
+  "causal_chain": [
+    "胡佳芸责备他多次死里逃生，洪月也受惊",
+    "接受警告，承认工作生活不能搏命",
+    "秦峰开始重视长期安全"
+  ],
+  "ending_change": "秦峰开始重视长期安全",
+  "cost_or_constraint": "亲近者承担了他的代价",
+  "next_pressure": "他能否真的改变行动边界",
+  "generalizable_rule_candidate": "成长要体现在选择而非口头",
+  "not_for_training": true
+}

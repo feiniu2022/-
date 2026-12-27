@@ -1,0 +1,36 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_1122",
+  "chapter_no": 1122,
+  "chapter_key": "chapter_1122",
+  "title": "四名歹徒",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 88502,
+    "end_line": 88574
+  },
+  "version": "book06.semantic.v2",
+  "visibility": "author_visible",
+  "confidence": "moderate_pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "在公共场所保护账本并等待救援窗口。拖延并让账本与自身位置分离；秦峰被枪口控制，风险急升。",
+  "protagonist_goal": "在公共场所保护账本并等待救援窗口",
+  "protagonist_choice": "拖延并让账本与自身位置分离",
+  "obstacle": "持枪者追到加油站索要账本",
+  "causal_chain": [
+    "持枪者追到加油站索要账本",
+    "拖延并让账本与自身位置分离",
+    "秦峰被枪口控制，风险急升"
+  ],
+  "ending_change": "秦峰被枪口控制，风险急升",
+  "cost_or_constraint": "普通人被迫进入暴力危机",
+  "next_pressure": "对方找不到账本会否灭口",
+  "generalizable_rule_candidate": "只记录求生选择，不提供对抗方法",
+  "not_for_training": true
+}

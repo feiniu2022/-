@@ -1,0 +1,36 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_1115",
+  "chapter_no": 1115,
+  "chapter_key": "chapter_1115",
+  "title": "你没资格",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 88047,
+    "end_line": 88115
+  },
+  "version": "book06.semantic.v2",
+  "visibility": "author_visible",
+  "confidence": "moderate_pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "在陆文杰挑衅时划清周茜关系边界。拒绝第三方代言，指出周茜本人意愿才算数；关系争执被拉回当事人选择。",
+  "protagonist_goal": "在陆文杰挑衅时划清周茜关系边界",
+  "protagonist_choice": "拒绝第三方代言，指出周茜本人意愿才算数",
+  "obstacle": "陆文杰自称未婚夫并命令秦峰退出",
+  "causal_chain": [
+    "陆文杰自称未婚夫并命令秦峰退出",
+    "拒绝第三方代言，指出周茜本人意愿才算数",
+    "关系争执被拉回当事人选择"
+  ],
+  "ending_change": "关系争执被拉回当事人选择",
+  "cost_or_constraint": "关系定义不能被外人垄断",
+  "next_pressure": "陆文杰会否转为商业报复",
+  "generalizable_rule_candidate": "强势宣称不能制造合法关系",
+  "not_for_training": true
+}

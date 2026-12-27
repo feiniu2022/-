@@ -1,0 +1,36 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_1116",
+  "chapter_no": 1116,
+  "chapter_key": "chapter_1116",
+  "title": "你最好不要惹我",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 88116,
+    "end_line": 88178
+  },
+  "version": "book06.semantic.v2",
+  "visibility": "author_visible",
+  "confidence": "moderate_pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "识别陆文杰威胁背后的资源真假。不被激怒，指出其长期扯旗借势；陆文杰暴露依赖关系网而非自身实力。",
+  "protagonist_goal": "识别陆文杰威胁背后的资源真假",
+  "protagonist_choice": "不被激怒，指出其长期扯旗借势",
+  "obstacle": "他借周家旗号威胁秦峰",
+  "causal_chain": [
+    "他借周家旗号威胁秦峰",
+    "不被激怒，指出其长期扯旗借势",
+    "陆文杰暴露依赖关系网而非自身实力"
+  ],
+  "ending_change": "陆文杰暴露依赖关系网而非自身实力",
+  "cost_or_constraint": "虚张声势会在事实前露空",
+  "next_pressure": "他会不会把威胁付诸行动",
+  "generalizable_rule_candidate": "先识别资源来源，再决定回应",
+  "not_for_training": true
+}

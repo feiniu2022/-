@@ -1,0 +1,36 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_1135",
+  "chapter_no": 1135,
+  "chapter_key": "chapter_1135",
+  "title": "可以出院了",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 89437,
+    "end_line": 89513
+  },
+  "version": "book06.semantic.v2",
+  "visibility": "author_visible",
+  "confidence": "moderate_pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "等待专案推进并争取恢复自由。接受继续观察，听取林兴志调查；获得出院希望，内鬼线索推进。",
+  "protagonist_goal": "等待专案推进并争取恢复自由",
+  "protagonist_choice": "接受继续观察，听取林兴志调查",
+  "obstacle": "案件未收束，林兴志还要说明内鬼线索",
+  "causal_chain": [
+    "案件未收束，林兴志还要说明内鬼线索",
+    "接受继续观察，听取林兴志调查",
+    "获得出院希望，内鬼线索推进"
+  ],
+  "ending_change": "获得出院希望，内鬼线索推进",
+  "cost_or_constraint": "病床上仍影响主线",
+  "next_pressure": "公安内部谁泄露行动",
+  "generalizable_rule_candidate": "恢复期也可同步调查",
+  "not_for_training": true
+}

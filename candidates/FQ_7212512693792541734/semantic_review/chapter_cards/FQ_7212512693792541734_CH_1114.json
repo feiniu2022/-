@@ -1,0 +1,36 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_1114",
+  "chapter_no": 1114,
+  "chapter_key": "chapter_1114",
+  "title": "我希望你幸福",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 87974,
+    "end_line": 88046
+  },
+  "version": "book06.semantic.v2",
+  "visibility": "author_visible",
+  "confidence": "moderate_pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "理解周茜上市计划和两人关系边界。接受祝福和告别，不把旧关系拖回暧昧；周茜把关系收束成祝福，秦峰带着遗憾离开。",
+  "protagonist_goal": "理解周茜上市计划和两人关系边界",
+  "protagonist_choice": "接受祝福和告别，不把旧关系拖回暧昧",
+  "obstacle": "周茜靠多项目融资上市，又祝秦峰与洪月结婚",
+  "causal_chain": [
+    "周茜靠多项目融资上市，又祝秦峰与洪月结婚",
+    "接受祝福和告别，不把旧关系拖回暧昧",
+    "周茜把关系收束成祝福，秦峰带着遗憾离开"
+  ],
+  "ending_change": "周茜把关系收束成祝福，秦峰带着遗憾离开",
+  "cost_or_constraint": "商业和情感同时进入不可逆阶段",
+  "next_pressure": "上市和婚姻会否让两人彻底分路",
+  "generalizable_rule_candidate": "告别要说清，避免暧昧延续",
+  "not_for_training": true
+}

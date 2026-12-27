@@ -1,0 +1,36 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_1117",
+  "chapter_no": 1117,
+  "chapter_key": "chapter_1117",
+  "title": "你得帮我这个忙",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 88179,
+    "end_line": 88235
+  },
+  "version": "book06.semantic.v2",
+  "visibility": "author_visible",
+  "confidence": "moderate_pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "为白泉大桥寻找接手企业。核对成本和工程现状，不承诺凭面子解决；项目被具体化为企业接手任务。",
+  "protagonist_goal": "为白泉大桥寻找接手企业",
+  "protagonist_choice": "核对成本和工程现状，不承诺凭面子解决",
+  "obstacle": "桥梁质量和资金缺口巨大，县里无力重建",
+  "causal_chain": [
+    "桥梁质量和资金缺口巨大，县里无力重建",
+    "核对成本和工程现状，不承诺凭面子解决",
+    "项目被具体化为企业接手任务"
+  ],
+  "ending_change": "项目被具体化为企业接手任务",
+  "cost_or_constraint": "民生压力不能替代商业可行性",
+  "next_pressure": "谁会在风险不明时接盘",
+  "generalizable_rule_candidate": "公共工程求助要把成本责任说清",
+  "not_for_training": true
+}
