@@ -1,0 +1,37 @@
+{
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0496",
+  "physical_sequence": 496,
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "chapter_first_line": 45708,
+    "chapter_last_line": 45798,
+    "evidence_lines": [
+      45718,
+      45738,
+      45758,
+      45794
+    ]
+  },
+  "comparison": {
+    "candidate_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0496.json",
+    "candidate_commit": "09248c2d04ca62967d23967b92de1a0ca5a36271",
+    "baseline_status": "candidate_needs_model_review"
+  },
+  "observed": {
+    "perspective_or_decision_owner": "李修远／邵志行／侯鹏／张兴国",
+    "choice_and_obstacle": "邵志行答应周一拨三十万元，李修远以财政关系促成侯鹏资源诉求；张兴国在另一桌判断卢振海大概率只是临时支持。",
+    "consequence_or_change": "中心镇获得短期资金缓冲，侯鹏对李修远满意；张兴国仍未找到打破联盟的方法。"
+  },
+  "interpretation": {
+    "certainty_boundary_or_cost": "三十万元是邵志行的口头承诺，尚未入账；张兴国对卢振海的判断是推测。",
+    "possible_writing_rule": "让政治合作带来可核验的短期资源收益，同时保留承诺兑现风险。"
+  },
+  "verification_scope": "本批按完整章节范围定位来源证据；语义判断是有来源的初审，不是逐句独立二审。",
+  "review_status": "primary_source_evidence_audit",
+  "independent_review": "pending",
+  "training_eligible": false,
+  "human_approved": false
+}
