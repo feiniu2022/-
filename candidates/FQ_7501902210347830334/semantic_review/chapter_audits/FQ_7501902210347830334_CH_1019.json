@@ -1,0 +1,51 @@
+{
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_1019",
+  "physical_sequence": 1019,
+  "chapter_title": "态度不好？",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "chapter_first_line": 88877,
+    "chapter_last_line": 88955,
+    "evidence_lines": [
+      88877,
+      88903,
+      88935
+    ]
+  },
+  "source_refs": [
+    {
+      "repository": "feiniu2022/fanqie-novel-fulltext",
+      "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+      "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+      "chapter_first_line": 88877,
+      "chapter_last_line": 88955,
+      "evidence_lines": [
+        88877,
+        88903,
+        88935
+      ]
+    }
+  ],
+  "observed": {
+    "perspective_or_decision_owner": "李修远、刘清和、林海洲",
+    "choice_and_obstacle": "媒体方要求基层提供搬运和后勤，李修远拒绝无边界服务并明确旧账；林海洲被迫调和",
+    "consequence_or_change": "主角短暂夺回现场主动权，但媒体关系和上级态度更紧张"
+  },
+  "interpretation": {
+    "certainty_boundary_or_cost": "冲突含有强硬对话，不应当作现实对抗模板；后续报道效果未知",
+    "possible_writing_rule": "让被忽视者用一次可见拒绝恢复边界，同时制造更大舆论风险"
+  },
+  "comparison": {
+    "structural_candidate_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_1019.json",
+    "structural_baseline_commit": "09248c2d04ca62967d23967b92de1a0ca5a36271",
+    "comparison_note": "来源证据补充与因果初审，非替代结构卡。"
+  },
+  "review_status": "primary_source_evidence_audit",
+  "independent_review": "pending",
+  "training_eligible": false,
+  "human_approved": false,
+  "verification_scope": "逐章完整非空正文已读取，本批无空正文章；不是抽样替代，不含独立二审、人工审核或外部模型结论。"
+}

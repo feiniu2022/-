@@ -1,0 +1,51 @@
+{
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_1013",
+  "physical_sequence": 1013,
+  "chapter_title": "信号不好",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "chapter_first_line": 88443,
+    "chapter_last_line": 88531,
+    "evidence_lines": [
+      88443,
+      88476,
+      88524
+    ]
+  },
+  "source_refs": [
+    {
+      "repository": "feiniu2022/fanqie-novel-fulltext",
+      "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+      "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+      "chapter_first_line": 88443,
+      "chapter_last_line": 88531,
+      "evidence_lines": [
+        88443,
+        88476,
+        88524
+      ]
+    }
+  ],
+  "observed": {
+    "perspective_or_decision_owner": "李修远、张兴国、林海洲",
+    "choice_and_obstacle": "李修远向张兴国释放有限让步并争取时间，同时拒绝为宣传让出全部成果；林海洲得知施工后亲自上山",
+    "consequence_or_change": "局部联盟暂时稳定，林海洲从远程命令转向现场施压"
+  },
+  "interpretation": {
+    "certainty_boundary_or_cost": "关于宣传与上级支持的判断属叙事解释；不得提供现实规避检查方法",
+    "possible_writing_rule": "让冲突从桌面谈判切换到现场对质，提升可见性"
+  },
+  "comparison": {
+    "structural_candidate_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_1013.json",
+    "structural_baseline_commit": "09248c2d04ca62967d23967b92de1a0ca5a36271",
+    "comparison_note": "来源证据补充与因果初审，非替代结构卡。"
+  },
+  "review_status": "primary_source_evidence_audit",
+  "independent_review": "pending",
+  "training_eligible": false,
+  "human_approved": false,
+  "verification_scope": "逐章完整非空正文已读取，本批无空正文章；不是抽样替代，不含独立二审、人工审核或外部模型结论。"
+}

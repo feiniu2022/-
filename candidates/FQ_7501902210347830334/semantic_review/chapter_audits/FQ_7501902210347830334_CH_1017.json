@@ -1,0 +1,51 @@
+{
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_1017",
+  "physical_sequence": 1017,
+  "chapter_title": "灵活",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "chapter_first_line": 88735,
+    "chapter_last_line": 88801,
+    "evidence_lines": [
+      88735,
+      88758,
+      88784
+    ]
+  },
+  "source_refs": [
+    {
+      "repository": "feiniu2022/fanqie-novel-fulltext",
+      "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+      "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+      "chapter_first_line": 88735,
+      "chapter_last_line": 88801,
+      "evidence_lines": [
+        88735,
+        88758,
+        88784
+      ]
+    }
+  ],
+  "observed": {
+    "perspective_or_decision_owner": "林海洲、庞志峰、张兴国",
+    "choice_and_obstacle": "林海洲为方案缺乏亮点重新解释目标，接受中规中矩安排；乡镇同时准备接待与送别",
+    "consequence_or_change": "上级标准随局势调整，基层开始为领导到场准备多重预案"
+  },
+  "interpretation": {
+    "certainty_boundary_or_cost": "“灵活”是角色讽刺性评价，不是合规判断；仪式是否成功待验证",
+    "possible_writing_rule": "把标准变化写成权力性格，并以基层执行补充现实感"
+  },
+  "comparison": {
+    "structural_candidate_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_1017.json",
+    "structural_baseline_commit": "09248c2d04ca62967d23967b92de1a0ca5a36271",
+    "comparison_note": "来源证据补充与因果初审，非替代结构卡。"
+  },
+  "review_status": "primary_source_evidence_audit",
+  "independent_review": "pending",
+  "training_eligible": false,
+  "human_approved": false,
+  "verification_scope": "逐章完整非空正文已读取，本批无空正文章；不是抽样替代，不含独立二审、人工审核或外部模型结论。"
+}

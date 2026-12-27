@@ -1,0 +1,51 @@
+{
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_1022",
+  "physical_sequence": 1022,
+  "chapter_title": "镜头",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "chapter_first_line": 89092,
+    "chapter_last_line": 89156,
+    "evidence_lines": [
+      89092,
+      89118,
+      89145
+    ]
+  },
+  "source_refs": [
+    {
+      "repository": "feiniu2022/fanqie-novel-fulltext",
+      "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+      "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+      "chapter_first_line": 89092,
+      "chapter_last_line": 89156,
+      "evidence_lines": [
+        89092,
+        89118,
+        89145
+      ]
+    }
+  ],
+  "observed": {
+    "perspective_or_decision_owner": "林海洲、李修远、村民代表、市领导",
+    "choice_and_obstacle": "竣工仪式上林海洲主讲，村民与项目人员提供实际成果；市领导参观工程现场",
+    "consequence_or_change": "政治展示和真实建设被放在同一画面，项目价值获得外部观察"
+  },
+  "interpretation": {
+    "certainty_boundary_or_cost": "领导评价是叙事呈现，不能代替真实工程审计",
+    "possible_writing_rule": "把口头政绩与可见现场并置，让成果承担自证压力"
+  },
+  "comparison": {
+    "structural_candidate_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_1022.json",
+    "structural_baseline_commit": "09248c2d04ca62967d23967b92de1a0ca5a36271",
+    "comparison_note": "来源证据补充与因果初审，非替代结构卡。"
+  },
+  "review_status": "primary_source_evidence_audit",
+  "independent_review": "pending",
+  "training_eligible": false,
+  "human_approved": false,
+  "verification_scope": "逐章完整非空正文已读取，本批无空正文章；不是抽样替代，不含独立二审、人工审核或外部模型结论。"
+}

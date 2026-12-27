@@ -1,0 +1,51 @@
+{
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_1020",
+  "physical_sequence": 1020,
+  "chapter_title": "一丘之貉",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "chapter_first_line": 88956,
+    "chapter_last_line": 89028,
+    "evidence_lines": [
+      88956,
+      88983,
+      89013
+    ]
+  },
+  "source_refs": [
+    {
+      "repository": "feiniu2022/fanqie-novel-fulltext",
+      "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+      "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+      "chapter_first_line": 88956,
+      "chapter_last_line": 89028,
+      "evidence_lines": [
+        88956,
+        88983,
+        89013
+      ]
+    }
+  ],
+  "observed": {
+    "perspective_or_decision_owner": "李修远、林海洲、县市领导",
+    "choice_and_obstacle": "林海洲不愿公开责罚李修远，现场活动进入领导接待准备；李修远把早前不公视作需要回应的旧账",
+    "consequence_or_change": "双方表面仍合作，内里形成互相牵制，市级领导到场提高 stakes"
+  },
+  "interpretation": {
+    "certainty_boundary_or_cost": "角色把握与报复判断是叙事视角，不提供现实报复建议",
+    "possible_writing_rule": "让关系冲突在重大活动前保持表面合作、实质紧张"
+  },
+  "comparison": {
+    "structural_candidate_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_1020.json",
+    "structural_baseline_commit": "09248c2d04ca62967d23967b92de1a0ca5a36271",
+    "comparison_note": "来源证据补充与因果初审，非替代结构卡。"
+  },
+  "review_status": "primary_source_evidence_audit",
+  "independent_review": "pending",
+  "training_eligible": false,
+  "human_approved": false,
+  "verification_scope": "逐章完整非空正文已读取，本批无空正文章；不是抽样替代，不含独立二审、人工审核或外部模型结论。"
+}

@@ -1,0 +1,51 @@
+{
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_1023",
+  "physical_sequence": 1023,
+  "chapter_title": "陪衬",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "chapter_first_line": 89157,
+    "chapter_last_line": 89247,
+    "evidence_lines": [
+      89157,
+      89192,
+      89225
+    ]
+  },
+  "source_refs": [
+    {
+      "repository": "feiniu2022/fanqie-novel-fulltext",
+      "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+      "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+      "chapter_first_line": 89157,
+      "chapter_last_line": 89247,
+      "evidence_lines": [
+        89157,
+        89192,
+        89225
+      ]
+    }
+  ],
+  "observed": {
+    "perspective_or_decision_owner": "市领导、云彦昌、李修远、张兴国",
+    "choice_and_obstacle": "市领导肯定项目理念，李修远被旧上级点名进入核心互动；张兴国意识到主角被关注",
+    "consequence_or_change": "主角的实际贡献终于在公开场合获得关系性确认，但仍非正式功劳归属"
+  },
+  "interpretation": {
+    "certainty_boundary_or_cost": "肯定与正式任用无关，张兴国的嫉妒是人物反应",
+    "possible_writing_rule": "让长期幕后劳动在公共场合短暂显影，却不立即解决归属问题"
+  },
+  "comparison": {
+    "structural_candidate_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_1023.json",
+    "structural_baseline_commit": "09248c2d04ca62967d23967b92de1a0ca5a36271",
+    "comparison_note": "来源证据补充与因果初审，非替代结构卡。"
+  },
+  "review_status": "primary_source_evidence_audit",
+  "independent_review": "pending",
+  "training_eligible": false,
+  "human_approved": false,
+  "verification_scope": "逐章完整非空正文已读取，本批无空正文章；不是抽样替代，不含独立二审、人工审核或外部模型结论。"
+}

@@ -1,0 +1,51 @@
+{
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_1026",
+  "physical_sequence": 1026,
+  "chapter_title": "一点私心",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "chapter_first_line": 89398,
+    "chapter_last_line": 89472,
+    "evidence_lines": [
+      89398,
+      89428,
+      89456
+    ]
+  },
+  "source_refs": [
+    {
+      "repository": "feiniu2022/fanqie-novel-fulltext",
+      "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+      "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+      "chapter_first_line": 89398,
+      "chapter_last_line": 89472,
+      "evidence_lines": [
+        89398,
+        89428,
+        89456
+      ]
+    }
+  ],
+  "observed": {
+    "perspective_or_decision_owner": "李修远、云彦昌、镇班底",
+    "choice_and_obstacle": "庆功宴让主角回到自己的主场，公开感谢基层团队并安排关系亲近者表达支持",
+    "consequence_or_change": "外部仪式的失衡在内部庆功中被修复，主角重新获得群体掌控感"
+  },
+  "interpretation": {
+    "certainty_boundary_or_cost": "饭局表态可能受场面影响，不等于长期忠诚；不要鼓励酒桌强迫",
+    "possible_writing_rule": "用内外两场宴席的反差修复主角情绪，同时暴露其对认可的需求"
+  },
+  "comparison": {
+    "structural_candidate_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_1026.json",
+    "structural_baseline_commit": "09248c2d04ca62967d23967b92de1a0ca5a36271",
+    "comparison_note": "来源证据补充与因果初审，非替代结构卡。"
+  },
+  "review_status": "primary_source_evidence_audit",
+  "independent_review": "pending",
+  "training_eligible": false,
+  "human_approved": false,
+  "verification_scope": "逐章完整非空正文已读取，本批无空正文章；不是抽样替代，不含独立二审、人工审核或外部模型结论。"
+}

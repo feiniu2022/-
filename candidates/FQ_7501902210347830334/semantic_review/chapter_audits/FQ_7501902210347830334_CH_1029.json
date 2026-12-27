@@ -1,0 +1,51 @@
+{
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_1029",
+  "physical_sequence": 1029,
+  "chapter_title": "热情到不踏实",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "chapter_first_line": 89623,
+    "chapter_last_line": 89705,
+    "evidence_lines": [
+      89623,
+      89659,
+      89687
+    ]
+  },
+  "source_refs": [
+    {
+      "repository": "feiniu2022/fanqie-novel-fulltext",
+      "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+      "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+      "chapter_first_line": 89623,
+      "chapter_last_line": 89705,
+      "evidence_lines": [
+        89623,
+        89659,
+        89687
+      ]
+    }
+  ],
+  "observed": {
+    "perspective_or_decision_owner": "李修远、黄伟、王志涛、康宇轩、郭立军",
+    "choice_and_obstacle": "主角用夸张规格展示团队职位和接待能力，观察同学对其变化的震惊",
+    "consequence_or_change": "同学获得主角已进入权力网络的直观证据，宣传请求更难被拒绝"
+  },
+  "interpretation": {
+    "certainty_boundary_or_cost": "团队职位和接待礼仪是情节展示，不代表现实权力关系；不要把炫耀当有效说服",
+    "possible_writing_rule": "用可见的群体行为替代主角自夸，展示其成长的外部后果"
+  },
+  "comparison": {
+    "structural_candidate_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_1029.json",
+    "structural_baseline_commit": "09248c2d04ca62967d23967b92de1a0ca5a36271",
+    "comparison_note": "来源证据补充与因果初审，非替代结构卡。"
+  },
+  "review_status": "primary_source_evidence_audit",
+  "independent_review": "pending",
+  "training_eligible": false,
+  "human_approved": false,
+  "verification_scope": "逐章完整非空正文已读取，本批无空正文章；不是抽样替代，不含独立二审、人工审核或外部模型结论。"
+}

@@ -1,0 +1,51 @@
+{
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_1015",
+  "physical_sequence": 1015,
+  "chapter_title": "妥协",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "chapter_first_line": 88599,
+    "chapter_last_line": 88665,
+    "evidence_lines": [
+      88603,
+      88625,
+      88650
+    ]
+  },
+  "source_refs": [
+    {
+      "repository": "feiniu2022/fanqie-novel-fulltext",
+      "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+      "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+      "chapter_first_line": 88599,
+      "chapter_last_line": 88665,
+      "evidence_lines": [
+        88603,
+        88625,
+        88650
+      ]
+    }
+  ],
+  "observed": {
+    "perspective_or_decision_owner": "林海洲、张兴国、李修远",
+    "choice_and_obstacle": "张兴国解释项目历史，林海洲因上级关系顾虑暂不直接调整班子；主角把竣工方案交给张兴东直送县政府",
+    "consequence_or_change": "表面妥协伴随权力保留，竣工准备脱离主角直接审稿"
+  },
+  "interpretation": {
+    "certainty_boundary_or_cost": "林海洲的政治顾虑与主角安排是叙事内心推断，不是现实制度结论",
+    "possible_writing_rule": "让退一步同时改变信息流和控制权，留下后续误读"
+  },
+  "comparison": {
+    "structural_candidate_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_1015.json",
+    "structural_baseline_commit": "09248c2d04ca62967d23967b92de1a0ca5a36271",
+    "comparison_note": "来源证据补充与因果初审，非替代结构卡。"
+  },
+  "review_status": "primary_source_evidence_audit",
+  "independent_review": "pending",
+  "training_eligible": false,
+  "human_approved": false,
+  "verification_scope": "逐章完整非空正文已读取，本批无空正文章；不是抽样替代，不含独立二审、人工审核或外部模型结论。"
+}
