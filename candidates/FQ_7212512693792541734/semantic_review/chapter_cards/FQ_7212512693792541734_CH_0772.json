@@ -1,0 +1,35 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_0772",
+  "chapter_no": 772,
+  "chapter_key": "chapter_772",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 64454,
+    "end_line": 64520
+  },
+  "version": "book06.semantic.v2",
+  "visibility": "author_visible",
+  "confidence": "moderate_pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "明确对方要自己作出什么承诺。席后直接询问对方真实所求。得知仅仅公开往来就可能给对方带来声势，互惠尚是对方主张。",
+  "protagonist_goal": "明确对方要自己作出什么承诺",
+  "protagonist_choice": "席后直接询问对方真实所求",
+  "obstacle": "私人招待与商业利益缠在一起",
+  "causal_chain": [
+    "私人招待与商业利益缠在一起",
+    "席后直接询问对方真实所求",
+    "得知仅仅公开往来就可能给对方带来声势，互惠尚是对方主张"
+  ],
+  "ending_change": "得知仅仅公开往来就可能给对方带来声势，互惠尚是对方主张",
+  "cost_or_constraint": "个人名望可能被他人借用",
+  "next_pressure": "实物礼物出现，边界从言辞变为行动",
+  "generalizable_rule_candidate": "交易的收益可能来自旁观者理解，而非任务已经完成",
+  "not_for_training": true
+}

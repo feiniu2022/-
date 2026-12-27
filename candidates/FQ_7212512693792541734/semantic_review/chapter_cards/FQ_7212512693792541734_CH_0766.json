@@ -1,0 +1,35 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_0766",
+  "chapter_no": 766,
+  "chapter_key": "chapter_766",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 64022,
+    "end_line": 64110
+  },
+  "version": "book06.semantic.v2",
+  "visibility": "author_visible",
+  "confidence": "moderate_pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "避开临行前集中的人情往来。退回厚信封、提前悄悄出发，办理入职和临时住宿。躲掉旧地送行，却未获得新住处的隐私。",
+  "protagonist_goal": "避开临行前集中的人情往来",
+  "protagonist_choice": "退回厚信封、提前悄悄出发，办理入职和临时住宿",
+  "obstacle": "告别地点和时间已广为人知",
+  "causal_chain": [
+    "告别地点和时间已广为人知",
+    "退回厚信封、提前悄悄出发，办理入职和临时住宿",
+    "躲掉旧地送行，却未获得新住处的隐私"
+  ],
+  "ending_change": "躲掉旧地送行，却未获得新住处的隐私",
+  "cost_or_constraint": "搬迁仍换不来私人空间",
+  "next_pressure": "陌生县的代表已直接上门",
+  "generalizable_rule_candidate": "改变地点不等于旧压力消失，让它换种方式出现",
+  "not_for_training": true
+}

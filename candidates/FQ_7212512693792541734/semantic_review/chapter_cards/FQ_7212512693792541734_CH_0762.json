@@ -1,0 +1,35 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_0762",
+  "chapter_no": 762,
+  "chapter_key": "chapter_762",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 63732,
+    "end_line": 63806
+  },
+  "version": "book06.semantic.v2",
+  "visibility": "author_visible",
+  "confidence": "moderate_pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "如何处理交往礼物并向旧师长告别。收下礼品与卡，带部分礼物主动拜访未打来贺电的长者。明白沉默也可能是克制，不等于忘记旧情。",
+  "protagonist_goal": "如何处理交往礼物并向旧师长告别",
+  "protagonist_choice": "收下礼品与卡，带部分礼物主动拜访未打来贺电的长者",
+  "obstacle": "拒绝与接受各有关系代价，而非可靠的合规结论",
+  "causal_chain": [
+    "拒绝与接受各有关系代价，而非可靠的合规结论",
+    "收下礼品与卡，带部分礼物主动拜访未打来贺电的长者",
+    "明白沉默也可能是克制，不等于忘记旧情"
+  ],
+  "ending_change": "明白沉默也可能是克制，不等于忘记旧情",
+  "cost_or_constraint": "接受自己原先迟疑的礼物",
+  "next_pressure": "转向另一个需要当面告别的人",
+  "generalizable_rule_candidate": "让相同行为在两段关系中意味相反；人物辩解不是作者认定",
+  "not_for_training": true
+}

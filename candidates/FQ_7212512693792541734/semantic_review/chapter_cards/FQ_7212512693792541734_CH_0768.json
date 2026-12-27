@@ -1,0 +1,35 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_0768",
+  "chapter_no": 768,
+  "chapter_key": "chapter_768",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 64184,
+    "end_line": 64252
+  },
+  "version": "book06.semantic.v2",
+  "visibility": "author_visible",
+  "confidence": "moderate_pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "打听前任的切身经验。在私下更正其认知，要求保密，明确求教。从应酬转为交接经验；对任职惯例得到与先前不同的说法。",
+  "protagonist_goal": "打听前任的切身经验",
+  "protagonist_choice": "在私下更正其认知，要求保密，明确求教",
+  "obstacle": "前任知道主角曾是领导亲属却不知道婚姻变化",
+  "causal_chain": [
+    "前任知道主角曾是领导亲属却不知道婚姻变化",
+    "在私下更正其认知，要求保密，明确求教",
+    "从应酬转为交接经验；对任职惯例得到与先前不同的说法"
+  ],
+  "ending_change": "从应酬转为交接经验；对任职惯例得到与先前不同的说法",
+  "cost_or_constraint": "向前任披露一项私人事实",
+  "next_pressure": "为何对新人破格安排",
+  "generalizable_rule_candidate": "先交换必要事实，再让对话有资格触及隐情",
+  "not_for_training": true
+}

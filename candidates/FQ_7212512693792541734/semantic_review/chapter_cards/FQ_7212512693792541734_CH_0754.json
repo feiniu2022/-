@@ -1,0 +1,35 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_0754",
+  "chapter_no": 754,
+  "chapter_key": "chapter_754",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 63162,
+    "end_line": 63228
+  },
+  "version": "book06.semantic.v2",
+  "visibility": "author_visible",
+  "confidence": "moderate_pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "理解没有决定权的岗位为何受重视。暂不接受旧上司的饭邀，转向熟手请教。意识到影响信息传递本身就有分量。",
+  "protagonist_goal": "理解没有决定权的岗位为何受重视",
+  "protagonist_choice": "暂不接受旧上司的饭邀，转向熟手请教",
+  "obstacle": "过去对自己淡漠的人突然示好",
+  "causal_chain": [
+    "过去对自己淡漠的人突然示好",
+    "暂不接受旧上司的饭邀，转向熟手请教",
+    "意识到影响信息传递本身就有分量"
+  ],
+  "ending_change": "意识到影响信息传递本身就有分量",
+  "cost_or_constraint": "旧关系在调任后变得功利",
+  "next_pressure": "究竟怎样履行职务而不滥用影响力",
+  "generalizable_rule_candidate": "先出现关系异常，再交给有经验的人解释",
+  "not_for_training": true
+}

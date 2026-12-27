@@ -1,0 +1,35 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_0780",
+  "chapter_no": 780,
+  "chapter_key": "chapter_780",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 64994,
+    "end_line": 65056
+  },
+  "version": "book06.semantic.v2",
+  "visibility": "author_visible",
+  "confidence": "moderate_pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "在不泄露行程的前提下完成第一天工作。不直接确认目的地，选出急件随领导带走，坦言仍需适应。首日得到肯定；目的地仍只是推断，新的提醒含义也不明。",
+  "protagonist_goal": "在不泄露行程的前提下完成第一天工作",
+  "protagonist_choice": "不直接确认目的地，选出急件随领导带走，坦言仍需适应",
+  "obstacle": "多位负责人求证，时间紧、文件又未批完",
+  "causal_chain": [
+    "多位负责人求证，时间紧、文件又未批完",
+    "不直接确认目的地，选出急件随领导带走，坦言仍需适应",
+    "首日得到肯定；目的地仍只是推断，新的提醒含义也不明"
+  ],
+  "ending_change": "首日得到肯定；目的地仍只是推断，新的提醒含义也不明",
+  "cost_or_constraint": "下班不等于工作结束",
+  "next_pressure": "领导为何突然强调网络信息",
+  "generalizable_rule_candidate": "让主角获得有限认可，同时留下一个需主动理解的要求",
+  "not_for_training": true
+}

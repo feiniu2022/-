@@ -1,0 +1,35 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_0776",
+  "chapter_no": 776,
+  "chapter_key": "chapter_776",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 64704,
+    "end_line": 64784
+  },
+  "version": "book06.semantic.v2",
+  "visibility": "author_visible",
+  "confidence": "moderate_pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "准确传递同一位领导的两项任务。传达须留出时间的要求，不转述另行交办的调查。取得一项不向秘书长汇报的任务；目的地未宣布。",
+  "protagonist_goal": "准确传递同一位领导的两项任务",
+  "protagonist_choice": "传达须留出时间的要求，不转述另行交办的调查",
+  "obstacle": "公开安排视察与私下了解情况拥有不同知情范围",
+  "causal_chain": [
+    "公开安排视察与私下了解情况拥有不同知情范围",
+    "传达须留出时间的要求，不转述另行交办的调查",
+    "取得一项不向秘书长汇报的任务；目的地未宣布"
+  ],
+  "ending_change": "取得一项不向秘书长汇报的任务；目的地未宣布",
+  "cost_or_constraint": "既要协调行程又需保护私下委托",
+  "next_pressure": "怎样判断领导意图而不越过信息边界",
+  "generalizable_rule_candidate": "给并行任务设置不同收件人，让保密成为具体行动",
+  "not_for_training": true
+}

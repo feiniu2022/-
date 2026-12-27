@@ -1,0 +1,35 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_0752",
+  "chapter_no": 752,
+  "chapter_key": "chapter_752",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 63022,
+    "end_line": 63092
+  },
+  "version": "book06.semantic.v2",
+  "visibility": "author_visible",
+  "confidence": "moderate_pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "判断服务性岗位是否值得接受。听取任用理由，反思自身处理问题的方法。从勉强接受转为愿意学习；亲近不意味着今后有特殊照顾。",
+  "protagonist_goal": "判断服务性岗位是否值得接受",
+  "protagonist_choice": "听取任用理由，反思自身处理问题的方法",
+  "obstacle": "自我认同仍来自基层实干",
+  "causal_chain": [
+    "自我认同仍来自基层实干",
+    "听取任用理由，反思自身处理问题的方法",
+    "从勉强接受转为愿意学习；亲近不意味着今后有特殊照顾"
+  ],
+  "ending_change": "从勉强接受转为愿意学习；亲近不意味着今后有特殊照顾",
+  "cost_or_constraint": "须接受今后只论工作而非亲疏的边界",
+  "next_pressure": "能否在工作中保持公私界限",
+  "generalizable_rule_candidate": "让同一项短板在另一人的需求里显出价值",
+  "not_for_training": true
+}

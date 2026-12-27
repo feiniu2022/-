@@ -1,0 +1,35 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_0751",
+  "chapter_no": 751,
+  "chapter_key": "chapter_751",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 62943,
+    "end_line": 63021
+  },
+  "version": "book06.semantic.v2",
+  "visibility": "author_visible",
+  "confidence": "moderate_pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "辨明调任是否可以选择。先问是否征求本人意愿，再接受安排、旁听工作谈话。拟任职务和报到日期明确；尚未完成任命程序。",
+  "protagonist_goal": "辨明调任是否可以选择",
+  "protagonist_choice": "先问是否征求本人意愿，再接受安排、旁听工作谈话",
+  "obstacle": "没有机关经验，又面对上级的点名",
+  "causal_chain": [
+    "没有机关经验，又面对上级的点名",
+    "先问是否征求本人意愿，再接受安排、旁听工作谈话",
+    "拟任职务和报到日期明确；尚未完成任命程序"
+  ],
+  "ending_change": "拟任职务和报到日期明确；尚未完成任命程序",
+  "cost_or_constraint": "尚未正式任命，须先适应机关工作",
+  "next_pressure": "直接领导单独询问真实态度",
+  "generalizable_rule_candidate": "把服从安排和认同安排拆成两个叙事节点",
+  "not_for_training": true
+}

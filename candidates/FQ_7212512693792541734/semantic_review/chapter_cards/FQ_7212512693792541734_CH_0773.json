@@ -1,0 +1,35 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_0773",
+  "chapter_no": 773,
+  "chapter_key": "chapter_773",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 64521,
+    "end_line": 64585
+  },
+  "version": "book06.semantic.v2",
+  "visibility": "author_visible",
+  "confidence": "moderate_pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "在连续的招待中设定接受界限。起初推拒物品，对各县现金坚持不收，仍赴已约饭局。礼物大量累积，主角开始考虑搬离；没有证据证明物品因此合规。",
+  "protagonist_goal": "在连续的招待中设定接受界限",
+  "protagonist_choice": "起初推拒物品，对各县现金坚持不收，仍赴已约饭局",
+  "obstacle": "送礼者以日常需要作解释，住处又不断被打扰",
+  "causal_chain": [
+    "送礼者以日常需要作解释，住处又不断被打扰",
+    "起初推拒物品，对各县现金坚持不收，仍赴已约饭局",
+    "礼物大量累积，主角开始考虑搬离；没有证据证明物品因此合规"
+  ],
+  "ending_change": "礼物大量累积，主角开始考虑搬离；没有证据证明物品因此合规",
+  "cost_or_constraint": "休息被打断、住处失去隐私",
+  "next_pressure": "应酬已影响身体和判断",
+  "generalizable_rule_candidate": "累积成本比重复描写每份礼物更能表现变化",
+  "not_for_training": true
+}

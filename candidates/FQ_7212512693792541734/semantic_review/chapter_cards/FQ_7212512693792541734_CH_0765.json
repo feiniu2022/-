@@ -1,0 +1,35 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_0765",
+  "chapter_no": 765,
+  "chapter_key": "chapter_765",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 63965,
+    "end_line": 64021
+  },
+  "version": "book06.semantic.v2",
+  "visibility": "author_visible",
+  "confidence": "moderate_pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "不让他人借自己影响原单位人事。以已离开旧岗为由不表态，继续完成交接。对手没换到回应；拟议人事并未在本章兑现。",
+  "protagonist_goal": "不让他人借自己影响原单位人事",
+  "protagonist_choice": "以已离开旧岗为由不表态，继续完成交接",
+  "obstacle": "曾伤害他的旧对手把旧同事的可能提拔当示好",
+  "causal_chain": [
+    "曾伤害他的旧对手把旧同事的可能提拔当示好",
+    "以已离开旧岗为由不表态，继续完成交接",
+    "对手没换到回应；拟议人事并未在本章兑现"
+  ],
+  "ending_change": "对手没换到回应；拟议人事并未在本章兑现",
+  "cost_or_constraint": "拒绝可能给旧同事带来职位好处的交易",
+  "next_pressure": "送行后还有深夜访客",
+  "generalizable_rule_candidate": "反击可表现为拒绝交换而非当场压倒对手",
+  "not_for_training": true
+}

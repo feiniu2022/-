@@ -1,0 +1,35 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_0757",
+  "chapter_no": 757,
+  "chapter_key": "chapter_757",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 63363,
+    "end_line": 63447
+  },
+  "version": "book06.semantic.v2",
+  "visibility": "author_visible",
+  "confidence": "moderate_pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "应付调任带来的联络与正式会面。保持联络，到场只报姓名，进门后维持场面。原先阻拦的人转而领路；县领导表达希望以后照应当地。",
+  "protagonist_goal": "应付调任带来的联络与正式会面",
+  "protagonist_choice": "保持联络，到场只报姓名，进门后维持场面",
+  "obstacle": "来电不停又不能关机，门口秘书并未认出他",
+  "causal_chain": [
+    "来电不停又不能关机，门口秘书并未认出他",
+    "保持联络，到场只报姓名，进门后维持场面",
+    "原先阻拦的人转而领路；县领导表达希望以后照应当地"
+  ],
+  "ending_change": "原先阻拦的人转而领路；县领导表达希望以后照应当地",
+  "cost_or_constraint": "私人通讯的安静受到挤压",
+  "next_pressure": "礼貌承诺是否变成具体的人情负担",
+  "generalizable_rule_candidate": "让一个不认识主角的人给出前后两种待遇",
+  "not_for_training": true
+}
