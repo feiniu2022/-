@@ -15,21 +15,22 @@
       "61-90",
       "91-120",
       "121-150",
-      "151-180"
+      "151-180",
+      "181-210"
     ],
-    "total_reviewed": 180
+    "total_reviewed": 210
   },
   "review": {
-    "semantic_cards_written": 180,
+    "semantic_cards_written": 210,
     "semantic_review_status": "completed",
     "reviewer": "subagent semantic review pass",
     "model_identity": "not_asserted",
     "independent_second_model_review": "pending",
     "raw_text_copied": false,
-    "model_review_status": "completed_first180"
+    "model_review_status": "completed_first210"
   },
   "audit": {
-    "structural_cards_with_semantic_audit": 180,
+    "structural_cards_with_semantic_audit": 210,
     "structural_fidelity": "low_to_medium",
     "common_defects": [
       "generic template beats",
@@ -63,18 +64,26 @@
       "151-160亮化工程腐败、砸窗报复与截留修路款",
       "161-166老人被打、群体围堵与谈判安全",
       "169-176纪委调查、伪造证据和程序权利",
-      "177-180酒后关系、挖机破坏与暴力冲突"
+      "177-180酒后关系、挖机破坏与暴力冲突",
+      "181-185阻工、警务不作为、苦肉计与群体安全",
+      "186-190医院造势、围堵派出所与县委问责",
+      "191-193县级调查、碧山班子调整与责任追究",
+      "194-195家庭强权、职业威胁与关系切割",
+      "196-201代理权力、人事重组、反特权与招商合规",
+      "202-203敬老院安全、岗位人情边界与投资陷阱",
+      "204-208伪造嫖娼/受贿案、证据链、纪委程序与反向调查",
+      "209-210回归后的工程期限、政治保密与暧昧权力边界"
     ]
   },
   "coverage": {
-    "reviewed": 180,
+    "reviewed": 210,
     "failed": 0,
-    "remaining_chapters": 3452
+    "remaining_chapters": 3422
   },
-  "status": "partial_semantic_review_first180_completed",
+  "status": "partial_semantic_review_first210_completed",
   "next_step": "Continue semantic review in bounded batches and run independent second-model or human quality check before marking book semantic_complete.",
-  "updated_at": "2026-12-27T16:48:06.786Z",
-  "model_review_status": "completed_first30",
+  "updated_at": "2026-12-27T17:10:00.000Z",
+  "model_review_status": "completed_first210",
   "batches": [
     {
       "batch": "31-60",
@@ -160,6 +169,27 @@
         "161-166老人被打、群体围堵与谈判安全",
         "169-176纪委调查、伪造证据和程序权利",
         "177-180酒后关系、挖机破坏与暴力冲突"
+      ],
+      "status": "completed_needs_independent_second_pass"
+    },
+    {
+      "batch": "181-210",
+      "reviewed": 30,
+      "failed": 0,
+      "model_review_status": "completed",
+      "model_identity": "not_asserted",
+      "independent_review": "pending",
+      "structural_cards_reused": true,
+      "semantic_cards_regenerated": false,
+      "high_priority_flags": [
+        "181-185阻工、警务不作为、苦肉计与群体安全",
+        "186-190医院造势、围堵派出所与县委问责",
+        "191-193县级调查、碧山班子调整与责任追究",
+        "194-195家庭强权、职业威胁与关系切割",
+        "196-201代理权力、人事重组、反特权与招商合规",
+        "202-203敬老院安全、岗位人情边界与投资陷阱",
+        "204-208伪造嫖娼/受贿案、证据链、纪委程序与反向调查",
+        "209-210回归后的工程期限、政治保密与暧昧权力边界"
       ],
       "status": "completed_needs_independent_second_pass"
     }
