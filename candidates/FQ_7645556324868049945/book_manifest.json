@@ -1,0 +1,37 @@
+{
+  "schema_version": "book_manifest.v1",
+  "book_id": "FQ_7645556324868049945",
+  "title": "穿书反派，把阴湿女主养成病娇了",
+  "author": "二次元的猫",
+  "genre": "都市日常",
+  "source_repository": "feiniu2022/fanqie-novel-fulltext",
+  "source_ref": {
+    "path": "fulltext/read_urban_daily_都市日常/07_穿书反派，把阴湿女主养成病娇了_7645556324868049945.txt",
+    "ref": "main",
+    "blob_sha": "55ff33f1770bdabaa2d2eb546428e0de4b9931f5"
+  },
+  "physical_chapter_count": 317,
+  "processed_chapters": 317,
+  "failed_chapters": [],
+  "needs_model_review_chapters": 317,
+  "declared_number_max": 312,
+  "declared_number_missing_within_max": [
+    212,
+    213,
+    235,
+    242,
+    243,
+    244,
+    245,
+    246,
+    258,
+    273,
+    274
+  ],
+  "declared_number_duplicate_groups": 16,
+  "numbering_extra_physical_chapters": 16,
+  "merged_arcs": 16,
+  "status": "completed_with_metadata_note",
+  "distillation_method": "structural_preparse_v1",
+  "privacy_note": "仅存抽象结构与计数，不复制正文。"
+}
