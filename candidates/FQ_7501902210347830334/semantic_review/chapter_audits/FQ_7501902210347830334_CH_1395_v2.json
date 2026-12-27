@@ -1,0 +1,56 @@
+{
+  "schema_version": "semantic_chapter_card.v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_1395",
+  "chapter_no": 1395,
+  "chapter_title": "格外的冷",
+  "source_refs": [
+    {
+      "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+      "source_blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+      "start_line": 117411,
+      "end_line": 117495,
+      "read_scope": "full_nonblank_lines"
+    }
+  ],
+  "chapter_goal": "完成袁强的政治性收尾并把云彦昌的责任风险隔离出去",
+  "protagonist_desire": "让袁强失去县委办主任机会，同时保持云彦昌对自己而非袁强的关心",
+  "protagonist_choice": "继续以安全和责任为由补刀，答应把袁强安全送到家并在众人面前拒绝额外外套",
+  "obstacle": "袁强已用受冻换取同情，云彦昌可能因人情松动",
+  "opposing_force": "领导责任、除夕夜舆论和袁强的苦情策略",
+  "actions": [
+    "把袁强冻在门外解释为给领导上眼药",
+    "接受云彦昌让自己护送袁强回家的安排",
+    "在车上维持表面关切，内心决定不留后患"
+  ],
+  "reactions": [
+    "云彦昌只催袁强上车却关心李修远受冻；袁强畏惧不敢直视李修远"
+  ],
+  "turning_point": "云彦昌把袁强交由李修远送回并认定其给自己添麻烦",
+  "gain": "袁强在核心圈层彻底失去信任，李修远获得处理残局的授权",
+  "cost": "敌对关系固定，李修远需承担后续政治清算和人情余波",
+  "relationship_changes": [
+    "云彦昌与李修远的亲信关系强化；袁强转为畏惧和被动"
+  ],
+  "information_changes": [
+    "袁强不适合作县委办主任；李修远准备借机会让其直接上不去"
+  ],
+  "character_state_changes": [
+    "李修远在第1395章的政治可见度、资源与责任随本章选择发生变化"
+  ],
+  "foreshadowing_created": [
+    "袁强回家后会求沈庆丰补救；李修远回家参加团圆饭"
+  ],
+  "foreshadowing_resolved": [],
+  "world_rules_used": [
+    "体制内人情、行政资源与基层财政约束共同决定项目和晋升"
+  ],
+  "ending_change": "袁强被连拖带拽送上车，李修远决定不让他再有翻身机会",
+  "next_pressure": "回家补年夜饭并处理袁强可能向沈庆丰求救",
+  "confidence": 0.9,
+  "status": "candidate_first_pass",
+  "independent_review": "pending",
+  "human_approved": false,
+  "training_eligible": false,
+  "notes": "完整非空正文首轮候选；不是独立二审，不进入正式训练库。"
+}
