@@ -1,0 +1,78 @@
+{
+  "qa_type": "independent_qa",
+  "qa_version": "independent_qa_v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0179",
+  "chapter_no": 179,
+  "chapter_title": "第179章 煤林村",
+  "status": "needs_revision",
+  "training_eligible": false,
+  "original_card_untouched": true,
+  "source": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "line_range": [
+      16189,
+      16277
+    ],
+    "source_refs_boundary": {
+      "status": "verified",
+      "evidence": "章节首行=16189、末行=16277；与授权源blob一致，范围未跨章。"
+    }
+  },
+  "compared_records": {
+    "candidate_card_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0179.json",
+    "candidate_card_baseline_commit": "c51828cbda6b5513272b48309f87f7b7203b8911",
+    "primary_audit_path": "candidates/FQ_7501902210347830334/semantic_review/chapter_audits/FQ_7501902210347830334_CH_0179.json",
+    "primary_audit_status": "primary_source_evidence_audit",
+    "primary_audit_semantic_match": "supported_by_source_context"
+  },
+  "field_evidence": {
+    "protagonist_and_action": {
+      "status": "supported",
+      "evidence": "云彦昌与李修远再次到煤林村实地查看人口、煤矿、黑石河谷、沉陷区和污染，拒绝中心镇午饭返县。"
+    },
+    "obstacle_or_resistance": {
+      "status": "supported",
+      "evidence": "污染、河床淤积、深井截流、人口流失和村内宗族/矿农矛盾叠加，中心镇干部缺少解决办法。"
+    },
+    "gain_cost": {
+      "status": "supported",
+      "evidence": "抽象的煤炭治理获得具体现场证据，云彦昌对项目难度有了直接感受。 代价：问题没有立即解决，县长情绪沉重；张兴国担心被追责，要求李修远解释。"
+    },
+    "relationship_change": {
+      "status": "supported",
+      "evidence": "中心镇书记转向请求李修远传话，李修远与云彦昌形成共同掌握现场信息的关系。"
+    },
+    "information_change": {
+      "status": "supported",
+      "evidence": "村干部知道本地污染和人口情况，李修远/云彦昌知道实地所见；未决定项目方案。"
+    },
+    "ending_change": {
+      "status": "supported",
+      "evidence": "调研结束后云彦昌沉默返县并拒绝午饭，煤林村资料被李修远带回。"
+    },
+    "next_pressure": {
+      "status": "supported",
+      "evidence": "需整理数据、评估水利方案并处理办公室等候的朱威。"
+    },
+    "character_knowledge_scope": {
+      "status": "supported",
+      "evidence": "不把实地问题写成已解决，也不把张兴国的担忧写成已被免职。"
+    },
+    "future_information_leakage": {
+      "status": "none_detected",
+      "evidence": "没有把下一章及更后续任命、调查结论、项目成败或人物最终态度提前写入本章事实。"
+    }
+  },
+  "candidate_card_gaps": [
+    "首轮chapter_card主要由章名和通用模板占位，未准确记录本章主动选择、具体阻力、收益/代价、关系与信息变化、章末状态、下一压力及角色知情边界。"
+  ],
+  "decision": {
+    "reason": "授权源行范围、首轮primary audit与本次独立语义复核一致；但原结构卡仍是章名驱动的泛化占位，未覆盖本次要求的完整字段，因此标记needs_revision，不修改原卡，不进入训练库。",
+    "source_conflict": false,
+    "failure": false
+  }
+}
