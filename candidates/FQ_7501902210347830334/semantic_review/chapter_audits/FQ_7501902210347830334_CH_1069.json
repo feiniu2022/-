@@ -1,0 +1,54 @@
+{
+  "schema_version": "semantic_chapter_card.v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_1069",
+  "chapter_no": 1069,
+  "chapter_title": "经验",
+  "source_refs": [
+    {
+      "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+      "source_blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+      "start_line": 92421,
+      "end_line": 92485,
+      "read_scope": "full_nonblank_lines"
+    }
+  ],
+  "chapter_goal": "回答项目经验并守政治分寸",
+  "protagonist_desire": "回答项目经验并守政治分寸",
+  "protagonist_choice": "先感谢组织，再提出贴近需求、避免乱拆、村民参与",
+  "obstacle": "本章现场任务与政治/时间压力",
+  "opposing_force": "会议、上级核验、级别差距或现场突发风险",
+  "actions": [
+    "领导从平淡转为追问方法"
+  ],
+  "reactions": [
+    "相关领导、同僚或协作者对主角行动作出反应"
+  ],
+  "turning_point": "领导从平淡转为追问方法",
+  "gain": "得到展示治理思路机会",
+  "cost": "官话削弱部分真实感",
+  "relationship_changes": [
+    "主角与相关领导或协作者的关系按本章行动发生变化"
+  ],
+  "information_changes": [
+    "本章任务、领导态度或项目状态出现新信息"
+  ],
+  "character_state_changes": [
+    "主角的可见度、责任或风险状态发生变化"
+  ],
+  "foreshadowing_created": [
+    "领导将追问缺陷"
+  ],
+  "foreshadowing_resolved": [],
+  "world_rules_used": [
+    "体制内的公开礼序、责任边界与项目核验规则"
+  ],
+  "ending_change": "得到展示治理思路机会",
+  "next_pressure": "领导将追问缺陷",
+  "confidence": 0.88,
+  "status": "candidate_first_pass",
+  "independent_review": "pending",
+  "human_approved": false,
+  "training_eligible": false,
+  "notes": "完整非空正文首轮候选；不是独立二审，不进入正式训练库。"
+}
