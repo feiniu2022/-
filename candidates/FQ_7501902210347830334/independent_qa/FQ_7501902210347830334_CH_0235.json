@@ -1,0 +1,94 @@
+{
+  "qa_type": "independent_qa",
+  "qa_version": "independent_qa_v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0235",
+  "chapter_no": 235,
+  "chapter_title": "第235章 关门",
+  "status": "needs_revision",
+  "training_eligible": false,
+  "original_card_untouched": true,
+  "source": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "line_range": [
+      21327,
+      21415
+    ],
+    "source_refs_boundary": {
+      "status": "verified",
+      "evidence": "章节首行=21327、末行=21415；与授权源main blob一致，范围未跨章。"
+    }
+  },
+  "compared_records": {
+    "candidate_card_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0235.json",
+    "candidate_card_baseline_commit": "4a017220cfe563210b02d9dc5f2a29fb6d451",
+    "primary_audit_path": "candidates/FQ_7501902210347830334/semantic_review/chapter_audits/FQ_7501902210347830334_CH_0235.json",
+    "primary_audit_status": "primary_source_evidence_audit",
+    "primary_audit_semantic_match": "supported_by_source_context"
+  },
+  "field_evidence": {
+    "perspective_or_decision_owner": {
+      "status": "supported",
+      "evidence": "李修远私下争取吴依依支持增设领导班子，吴依依拥有是否参与及向谷凡蕾、赵慧兰传递的选择权。"
+    },
+    "protagonist_and_action": {
+      "status": "supported",
+      "evidence": "李修远关门后向吴依依说明方案，明确她能影响常务副县长与赵慧兰；他询问意见而没有替她承诺。"
+    },
+    "obstacle_or_resistance": {
+      "status": "supported",
+      "evidence": "办公室关系避嫌与政治风险并存，吴依依尚未决定是否加入，庞志峰仍可能回单位反制。"
+    },
+    "action_reaction": {
+      "status": "supported",
+      "evidence": "吴依依先以公事态度进入，听完后没有马上答应，表示要思考；李修远等待她的答复。"
+    },
+    "gain_cost": {
+      "status": "supported",
+      "evidence": "获得争取关键盟友的机会并让吴依依看到真实布局；代价是暴露自己的政治目标并承担暧昧关系被误读的风险。"
+    },
+    "relationship_change": {
+      "status": "supported",
+      "evidence": "两人的私下信任和政治协作开始增强，但吴依依仍保持独立判断，没有被一句邀请收服。"
+    },
+    "information_change": {
+      "status": "supported",
+      "evidence": "吴依依知道李修远推动增设班子及需要赵慧兰支持；李修远只知道她有影响力，不知道她最终是否站队。"
+    },
+    "ending_change": {
+      "status": "supported",
+      "evidence": "章末吴依依面对‘你觉得这个事情怎么样’，方案停在等待她评估的状态。"
+    },
+    "next_pressure": {
+      "status": "supported",
+      "evidence": "下一章吴依依要向母亲/自己判断风险并给出是否尝试的答复。"
+    },
+    "character_knowledge_scope": {
+      "status": "supported",
+      "evidence": "李修远知道自己的方案和吴依依的潜在渠道；吴依依知道方案但不知李修远已安排探病传播；庞志峰对此尚不知情。"
+    },
+    "future_information_leakage": {
+      "status": "none_detected",
+      "evidence": "复核完整章节与相邻边界后，未发现把未发生的后续结果写成本章事实。"
+    },
+    "reversal_or_out_of_order": {
+      "status": "none_detected",
+      "evidence": "章节首尾行与primary audit一致，未发现倒置、越章或跨章拼接。"
+    },
+    "source_refs_boundary": {
+      "status": "verified",
+      "evidence": "21327-21415与primary audit同范围，章节边界闭合。"
+    }
+  },
+  "candidate_card_gaps": [
+    "首轮chapter_card主要由章名和通用模板占位，未准确记录本章主动选择/行动反应、具体阻力、收益与代价、关系和信息变化、章末状态、下一压力、角色知情边界。"
+  ],
+  "decision": {
+    "reason": "授权源行范围与primary audit一致，逐章阅读正文支持事件方向；但原结构卡仍是章名驱动的泛化占位，未覆盖本次要求的完整字段，因此标记needs_revision，不修改原卡，不进入训练库。",
+    "source_conflict": false,
+    "failure": false
+  }
+}

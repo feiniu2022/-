@@ -1,0 +1,94 @@
+{
+  "qa_type": "independent_qa",
+  "qa_version": "independent_qa_v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0237",
+  "chapter_no": 237,
+  "chapter_title": "第237章 住院",
+  "status": "needs_revision",
+  "training_eligible": false,
+  "original_card_untouched": true,
+  "source": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "line_range": [
+      21499,
+      21591
+    ],
+    "source_refs_boundary": {
+      "status": "verified",
+      "evidence": "章节首行=21499、末行=21591；与授权源main blob一致，范围未跨章。"
+    }
+  },
+  "compared_records": {
+    "candidate_card_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0237.json",
+    "candidate_card_baseline_commit": "4a017220cfe563210b05b02d9dc5f2a29fb6d451",
+    "primary_audit_path": "candidates/FQ_7501902210347830334/semantic_review/chapter_audits/FQ_7501902210347830334_CH_0237.json",
+    "primary_audit_status": "primary_source_evidence_audit",
+    "primary_audit_semantic_match": "supported_by_source_context"
+  },
+  "field_evidence": {
+    "perspective_or_decision_owner": {
+      "status": "supported",
+      "evidence": "庞志峰决定从家中转入医院，李修远负责把探望行动组织成可见声势；云彦昌、谷凡蕾分别做授权和派人决定。"
+    },
+    "protagonist_and_action": {
+      "status": "supported",
+      "evidence": "李修远先向云彦昌请假，再让李博阳在下班前带队提前出发，以大规模探望给庞志峰‘上眼药’；谷凡蕾随后让吴依依代表她去看望。"
+    },
+    "obstacle_or_resistance": {
+      "status": "supported",
+      "evidence": "庞志峰想隐瞒病情并维持权力形象，李修远需在不明说的情况下让消息扩散；过早出发也可能引起领导不适。"
+    },
+    "action_reaction": {
+      "status": "supported",
+      "evidence": "庞志峰接到众多电话后判断在家说不清，立刻办住院；云彦昌允许李修远探望，谷凡蕾把吴依依加入队伍。"
+    },
+    "gain_cost": {
+      "status": "supported",
+      "evidence": "获得庞志峰正式住院、短期缺席的操作窗口；代价是行动声势过大，可能让领导和庞志峰都察觉操控。"
+    },
+    "relationship_change": {
+      "status": "supported",
+      "evidence": "李修远与李博阳形成执行默契；庞志峰转入防守，吴依依开始被纳入公开行动。"
+    },
+    "information_change": {
+      "status": "supported",
+      "evidence": "庞志峰知道消息已传开但不知道幕后链条；李修远知道住院已发生并掌握探望规模，云彦昌仅知道正常探望。"
+    },
+    "ending_change": {
+      "status": "supported",
+      "evidence": "章末谷凡蕾要求吴依依去看望，队伍尚未进入病房，权力表演即将公开化。"
+    },
+    "next_pressure": {
+      "status": "supported",
+      "evidence": "下一章吴依依观察这场集体行动，李修远要在病房逼庞志峰表态。"
+    },
+    "character_knowledge_scope": {
+      "status": "supported",
+      "evidence": "李修远知道自己刻意卡下班点组织队伍；普通科员只知道看望主任；庞志峰只知道电话和探望，不知整体算计。"
+    },
+    "future_information_leakage": {
+      "status": "none_detected",
+      "evidence": "复核完整章节与相邻边界后，未发现把未发生的后续结果写成本章事实。"
+    },
+    "reversal_or_out_of_order": {
+      "status": "none_detected",
+      "evidence": "章节首尾行与primary audit一致，未发现倒置、越章或跨章拼接。"
+    },
+    "source_refs_boundary": {
+      "status": "verified",
+      "evidence": "21499-21591与primary audit同范围，章节边界闭合。"
+    }
+  },
+  "candidate_card_gaps": [
+    "首轮chapter_card主要由章名和通用模板占位，未准确记录本章主动选择/行动反应、具体阻力、收益与代价、关系和信息变化、章末状态、下一压力、角色知情边界。"
+  ],
+  "decision": {
+    "reason": "授权源行范围与primary audit一致，逐章阅读正文支持事件方向；但原结构卡仍是章名驱动的泛化占位，未覆盖本次要求的完整字段，因此标记needs_revision，不修改原卡，不进入训练库。",
+    "source_conflict": false,
+    "failure": false
+  }
+}

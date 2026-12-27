@@ -1,0 +1,94 @@
+{
+  "qa_type": "independent_qa",
+  "qa_version": "independent_qa_v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0234",
+  "chapter_no": 234,
+  "chapter_title": "第234章 算计",
+  "status": "needs_revision",
+  "training_eligible": false,
+  "original_card_untouched": true,
+  "source": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "line_range": [
+      21246,
+      21326
+    ],
+    "source_refs_boundary": {
+      "status": "verified",
+      "evidence": "章节首行=21246、末行=21326；与授权源main blob一致，范围未跨章。"
+    }
+  },
+  "compared_records": {
+    "candidate_card_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0234.json",
+    "candidate_card_baseline_commit": "4a017220cfe563210b05b02d9dc5f2a29fb6d451",
+    "primary_audit_path": "candidates/FQ_7501902210347830334/semantic_review/chapter_audits/FQ_7501902210347830334_CH_0234.json",
+    "primary_audit_status": "primary_source_evidence_audit",
+    "primary_audit_semantic_match": "supported_by_source_context"
+  },
+  "field_evidence": {
+    "perspective_or_decision_owner": {
+      "status": "supported",
+      "evidence": "李修远设计增加政府办领导班子成员的路径，罗毅负责把方案落成。"
+    },
+    "protagonist_and_action": {
+      "status": "supported",
+      "evidence": "李修远把庞志峰过劳解释为领导力量不足，提出增加到五至七名成员，并要求罗毅先做七人方案、等待庞志峰离开单位后再提交。"
+    },
+    "obstacle_or_resistance": {
+      "status": "supported",
+      "evidence": "庞志峰可能随时回单位，方案过早提交会触发反击；罗毅缺少独立策划能力且需承担执行责任。"
+    },
+    "action_reaction": {
+      "status": "supported",
+      "evidence": "罗毅听懂权力收益后咬牙答应，承诺先拟方案给李修远过目；李修远透露会通过集体探病逼出医院场景，但没有把结果写成已发生。"
+    },
+    "gain_cost": {
+      "status": "supported",
+      "evidence": "获得一个可由罗毅出面推进的组织方案和时间窗口；代价是操纵病情传播、暴露政治算计并把罗毅置于风险中。"
+    },
+    "relationship_change": {
+      "status": "supported",
+      "evidence": "李修远成为罗毅的策略提供者，罗毅成为执行者；罗毅对李修远既依赖又产生畏惧。"
+    },
+    "information_change": {
+      "status": "supported",
+      "evidence": "李修远知道预期探病会迫使庞志峰住院；罗毅只听到这个推演，不知道李修远是否已具体安排。"
+    },
+    "ending_change": {
+      "status": "supported",
+      "evidence": "章末罗毅带着‘增加七人、充分考虑各方意见’的任务离开，尚未形成正式文件。"
+    },
+    "next_pressure": {
+      "status": "supported",
+      "evidence": "下一章需联络吴依依等关键支持者，并等待庞志峰是否真的住院。"
+    },
+    "character_knowledge_scope": {
+      "status": "supported",
+      "evidence": "李修远掌握方案和时机判断；罗毅知道增加领导班子的方向与自己的任务，但不知全部幕后传播链；庞志峰尚不知道方案。"
+    },
+    "future_information_leakage": {
+      "status": "none_detected",
+      "evidence": "复核完整章节与相邻边界后，未发现把未发生的后续结果写成本章事实。"
+    },
+    "reversal_or_out_of_order": {
+      "status": "none_detected",
+      "evidence": "章节首尾行与primary audit一致，未发现倒置、越章或跨章拼接。"
+    },
+    "source_refs_boundary": {
+      "status": "verified",
+      "evidence": "21246-21326与primary audit同范围，章节边界闭合。"
+    }
+  },
+  "candidate_card_gaps": [
+    "首轮chapter_card主要由章名和通用模板占位，未准确记录本章主动选择/行动反应、具体阻力、收益与代价、关系和信息变化、章末状态、下一压力、角色知情边界。"
+  ],
+  "decision": {
+    "reason": "授权源行范围与primary audit一致，逐章阅读正文支持事件方向；但原结构卡仍是章名驱动的泛化占位，未覆盖本次要求的完整字段，因此标记needs_revision，不修改原卡，不进入训练库。",
+    "source_conflict": false,
+    "failure": false
+  }
+}

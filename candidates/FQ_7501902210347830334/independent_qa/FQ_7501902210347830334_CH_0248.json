@@ -1,0 +1,94 @@
+{
+  "qa_type": "independent_qa",
+  "qa_version": "independent_qa_v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0248",
+  "chapter_no": 248,
+  "chapter_title": "第248章 未来的路",
+  "status": "needs_revision",
+  "training_eligible": false,
+  "original_card_untouched": true,
+  "source": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "line_range": [
+      22560,
+      22648
+    ],
+    "source_refs_boundary": {
+      "status": "verified",
+      "evidence": "章节首行=22560、末行=22648；与授权源main blob一致，范围未跨章。"
+    }
+  },
+  "compared_records": {
+    "candidate_card_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0248.json",
+    "candidate_card_baseline_commit": "47c1726fb04b50f578791e911a2cb190b0b411aa",
+    "primary_audit_path": "candidates/FQ_7501902210347830334/semantic_review/chapter_audits/FQ_7501902210347830334_CH_0248.json",
+    "primary_audit_status": "primary_source_evidence_audit",
+    "primary_audit_semantic_match": "supported_by_source_context"
+  },
+  "field_evidence": {
+    "perspective_or_decision_owner": {
+      "status": "supported",
+      "evidence": "李修远单独处理杨少妇被刘福生纳入委员会的困境，并继续落实新农项目成员。"
+    },
+    "protagonist_and_action": {
+      "status": "supported",
+      "evidence": "李修远明确说名额不是自己安排，提出杨少妇可打报告退出；她犹豫后离开，李修远转而逐一电话通知各局副职，定下下周一第一次会议。"
+    },
+    "obstacle_or_resistance": {
+      "status": "supported",
+      "evidence": "杨少妇担心拒绝后遭刘福生报复或被调离；项目还需协调财政、信访、水利、建设、农业、纪委、审计等多单位。"
+    },
+    "action_reaction": {
+      "status": "supported",
+      "evidence": "杨少妇没有立即退出，李修远据其反应推断刘福生仍在纠缠；各局副职接受通知，委员会人员基本确定。"
+    },
+    "gain_cost": {
+      "status": "supported",
+      "evidence": "获得跨部门执行网络和下周一开会的明确节点；代价是项目引入刘福生的个人纠葛，李修远需继续兜底。"
+    },
+    "relationship_change": {
+      "status": "supported",
+      "evidence": "李修远向杨少妇提供选择和保护，双方形成不公开的信任；各部门副职开始把李修远当项目联系人。"
+    },
+    "information_change": {
+      "status": "supported",
+      "evidence": "李修远掌握各小组成员确认情况；杨少妇只知道可退出但未决定；刘福生并不知道李修远已识破其意图。"
+    },
+    "ending_change": {
+      "status": "supported",
+      "evidence": "章末委员会成员和会议通知基本敲定，李修远修改次日县级表彰发言稿。"
+    },
+    "next_pressure": {
+      "status": "supported",
+      "evidence": "下一章庞志峰会试图与李修远和解，随后企业奖励及金鑫煤矿复产问题会引入新的利益方。"
+    },
+    "character_knowledge_scope": {
+      "status": "supported",
+      "evidence": "李修远知道成员电话确认和杨少妇处境；杨少妇不知道后续项目方案；各局副职只知道被通知参加会议。"
+    },
+    "future_information_leakage": {
+      "status": "none_detected",
+      "evidence": "复核完整章节与相邻边界后，未发现把未发生的后续结果写成本章事实。"
+    },
+    "reversal_or_out_of_order": {
+      "status": "none_detected",
+      "evidence": "章节首尾行与primary audit一致，未发现倒置、越章或跨章拼接。"
+    },
+    "source_refs_boundary": {
+      "status": "verified",
+      "evidence": "22560-22648与primary audit同范围，章节边界闭合。"
+    }
+  },
+  "candidate_card_gaps": [
+    "首轮chapter_card主要由章名和通用模板占位，未准确记录本章主动选择/行动反应、具体阻力、收益与代价、关系和信息变化、章末状态、下一压力、角色知情边界。"
+  ],
+  "decision": {
+    "reason": "授权源行范围与primary audit一致，逐章阅读正文支持事件方向；但原结构卡仍是章名驱动的泛化占位，未覆盖本次要求的完整字段，因此标记needs_revision，不修改原卡，不进入训练库。",
+    "source_conflict": false,
+    "failure": false
+  }
+}

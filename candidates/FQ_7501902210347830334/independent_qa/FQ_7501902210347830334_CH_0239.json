@@ -1,0 +1,94 @@
+{
+  "qa_type": "independent_qa",
+  "qa_version": "independent_qa_v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0239",
+  "chapter_no": 239,
+  "chapter_title": "第239章 两头堵，两头死！",
+  "status": "needs_revision",
+  "training_eligible": false,
+  "original_card_untouched": true,
+  "source": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "line_range": [
+      21685,
+      21797
+    ],
+    "source_refs_boundary": {
+      "status": "verified",
+      "evidence": "章节首行=21685、末行=21797；与授权源main blob一致，范围未跨章。"
+    }
+  },
+  "compared_records": {
+    "candidate_card_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0239.json",
+    "candidate_card_baseline_commit": "4a017220cfe563210b05b02d9dc5f2a29fb6d451",
+    "primary_audit_path": "candidates/FQ_7501902210347830334/semantic_review/chapter_audits/FQ_7501902210347830334_CH_0239.json",
+    "primary_audit_status": "primary_source_evidence_audit",
+    "primary_audit_semantic_match": "supported_by_source_context"
+  },
+  "field_evidence": {
+    "perspective_or_decision_owner": {
+      "status": "supported",
+      "evidence": "李修远利用庞志峰的运动表态向云彦昌施压，同时罗毅完成七人增设方案并把李修远列入名单。"
+    },
+    "protagonist_and_action": {
+      "status": "supported",
+      "evidence": "李修远先让庞志峰承认不再运动，再向云彦昌强调‘虚不受补、过度运动’，促使云彦昌决定探望；他随后对罗毅的方案装作不合适，要求先征求吴依依、赵慧兰意见。"
+    },
+    "obstacle_or_resistance": {
+      "status": "supported",
+      "evidence": "云彦昌可能把病情归咎于陪同运动，罗毅方案也可能因人情和权限被否；李修远需要保持建议者而非主谋表面。"
+    },
+    "action_reaction": {
+      "status": "supported",
+      "evidence": "云彦昌决定晚上亲自去医院；罗毅拿出含李修远、吴依依及其他人选的方案，并接受先去沟通的安排。"
+    },
+    "gain_cost": {
+      "status": "supported",
+      "evidence": "获得云彦昌对庞志峰的负面解释和正式方案的人员布局；代价是操控领导情绪、让罗毅承担冲锋风险。"
+    },
+    "relationship_change": {
+      "status": "supported",
+      "evidence": "云彦昌对庞志峰产生不满，罗毅更被李修远牵引；李修远与吴依依、赵慧兰的潜在联盟被推进。"
+    },
+    "information_change": {
+      "status": "supported",
+      "evidence": "李修远知道庞志峰已被迫放弃运动、方案名单已形成；罗毅不知道李修远的双线布局，云彦昌不知道方案由李修远幕后推动。"
+    },
+    "ending_change": {
+      "status": "supported",
+      "evidence": "章末云彦昌将探望庞志峰，罗毅带方案去寻求吴依依和赵慧兰意见，未形成批准。"
+    },
+    "next_pressure": {
+      "status": "supported",
+      "evidence": "下一章要争取赵慧兰签字并应对云彦昌对李修远年轻资历的质疑。"
+    },
+    "character_knowledge_scope": {
+      "status": "supported",
+      "evidence": "李修远知道自己在两端施压；罗毅只知道方案推进顺利一部分；庞志峰知道病房表态，不知云彦昌将如何解读。"
+    },
+    "future_information_leakage": {
+      "status": "none_detected",
+      "evidence": "复核完整章节与相邻边界后，未发现把未发生的后续结果写成本章事实。"
+    },
+    "reversal_or_out_of_order": {
+      "status": "none_detected",
+      "evidence": "章节首尾行与primary audit一致，未发现倒置、越章或跨章拼接。"
+    },
+    "source_refs_boundary": {
+      "status": "verified",
+      "evidence": "21685-21797与primary audit同范围，章节边界闭合。"
+    }
+  },
+  "candidate_card_gaps": [
+    "首轮chapter_card主要由章名和通用模板占位，未准确记录本章主动选择/行动反应、具体阻力、收益与代价、关系和信息变化、章末状态、下一压力、角色知情边界。"
+  ],
+  "decision": {
+    "reason": "授权源行范围与primary audit一致，逐章阅读正文支持事件方向；但原结构卡仍是章名驱动的泛化占位，未覆盖本次要求的完整字段，因此标记needs_revision，不修改原卡，不进入训练库。",
+    "source_conflict": false,
+    "failure": false
+  }
+}

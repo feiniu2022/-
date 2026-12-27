@@ -1,0 +1,94 @@
+{
+  "qa_type": "independent_qa",
+  "qa_version": "independent_qa_v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0243",
+  "chapter_no": 243,
+  "chapter_title": "第243章 提前转正",
+  "status": "needs_revision",
+  "training_eligible": false,
+  "original_card_untouched": true,
+  "source": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "line_range": [
+      22091,
+      22173
+    ],
+    "source_refs_boundary": {
+      "status": "verified",
+      "evidence": "章节首行=22091、末行=22173；与授权源main blob一致，范围未跨章。"
+    }
+  },
+  "compared_records": {
+    "candidate_card_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0243.json",
+    "candidate_card_baseline_commit": "47c1726fb04b50f578791e911a2cb190b0b411aa",
+    "primary_audit_path": "candidates/FQ_7501902210347830334/semantic_review/chapter_audits/FQ_7501902210347830334_CH_0243.json",
+    "primary_audit_status": "primary_source_evidence_audit",
+    "primary_audit_semantic_match": "supported_by_source_context"
+  },
+  "field_evidence": {
+    "perspective_or_decision_owner": {
+      "status": "supported",
+      "evidence": "李修远在市级总结表彰会承担公开发言，云彦昌决定把提前转正与班子方案连接。"
+    },
+    "protagonist_and_action": {
+      "status": "supported",
+      "evidence": "李修远按稿介绍三位一体救援方案，克制不突出个人；会后接受云彦昌递来的组织部提前转正批复，并口头表现出担心当班子成员耽误秘书工作的谦逊。"
+    },
+    "obstacle_or_resistance": {
+      "status": "supported",
+      "evidence": "公开面对市级领导时紧张，且县政府办班子方案此前仍缺正式资格；县内程序还需与副县长沟通。"
+    },
+    "action_reaction": {
+      "status": "supported",
+      "evidence": "市委书记点名学习其创新精神，组织部批复提前转正；云彦昌据此表示会推动班子方案，李修远表现出适度推辞。"
+    },
+    "gain_cost": {
+      "status": "supported",
+      "evidence": "获得提前转正和市委层面的公开背书，班子成员资格障碍被削弱；代价是曝光度上升、后续任用期待增大。"
+    },
+    "relationship_change": {
+      "status": "supported",
+      "evidence": "云彦昌对李修远的培养更明确，李修远通过谦逊巩固忠诚形象；救援队得到公开认可。"
+    },
+    "information_change": {
+      "status": "supported",
+      "evidence": "李修远知道提前转正已获批，知道班子方案将进入县级会议，但职位尚未正式落地。"
+    },
+    "ending_change": {
+      "status": "supported",
+      "evidence": "章末云彦昌说明会与古副县长沟通并开办公会，李修远仍在表演‘是否合适’。"
+    },
+    "next_pressure": {
+      "status": "supported",
+      "evidence": "下一章县长召集副县长定案，庞志峰将从医院得知班子扩张。"
+    },
+    "character_knowledge_scope": {
+      "status": "supported",
+      "evidence": "李修远知道批复和推动计划；市委书记只表达表彰层面的认可；县内副县长尚未完成最终表决。"
+    },
+    "future_information_leakage": {
+      "status": "none_detected",
+      "evidence": "复核完整章节与相邻边界后，未发现把未发生的后续结果写成本章事实。"
+    },
+    "reversal_or_out_of_order": {
+      "status": "none_detected",
+      "evidence": "章节首尾行与primary audit一致，未发现倒置、越章或跨章拼接。"
+    },
+    "source_refs_boundary": {
+      "status": "verified",
+      "evidence": "22091-22173与primary audit同范围，章节边界闭合。"
+    }
+  },
+  "candidate_card_gaps": [
+    "首轮chapter_card主要由章名和通用模板占位，未准确记录本章主动选择/行动反应、具体阻力、收益与代价、关系和信息变化、章末状态、下一压力、角色知情边界。"
+  ],
+  "decision": {
+    "reason": "授权源行范围与primary audit一致，逐章阅读正文支持事件方向；但原结构卡仍是章名驱动的泛化占位，未覆盖本次要求的完整字段，因此标记needs_revision，不修改原卡，不进入训练库。",
+    "source_conflict": false,
+    "failure": false
+  }
+}

@@ -1,0 +1,94 @@
+{
+  "qa_type": "independent_qa",
+  "qa_version": "independent_qa_v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0238",
+  "chapter_no": 238,
+  "chapter_title": "第238章 天生不爱笑",
+  "status": "needs_revision",
+  "training_eligible": false,
+  "original_card_untouched": true,
+  "source": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "line_range": [
+      21592,
+      21684
+    ],
+    "source_refs_boundary": {
+      "status": "verified",
+      "evidence": "章节首行=21592、末行=21684；与授权源main blob一致，范围未跨章。"
+    }
+  },
+  "compared_records": {
+    "candidate_card_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0238.json",
+    "candidate_card_baseline_commit": "4a017220cfe563210b05b02d9dc5f2a29fb6d451",
+    "primary_audit_path": "candidates/FQ_7501902210347830334/semantic_review/chapter_audits/FQ_7501902210347830334_CH_0238.json",
+    "primary_audit_status": "primary_source_evidence_audit",
+    "primary_audit_semantic_match": "supported_by_source_context"
+  },
+  "field_evidence": {
+    "perspective_or_decision_owner": {
+      "status": "supported",
+      "evidence": "李修远操控探病场面，庞志峰在病床上维护形象，吴依依首次识别到集体行动背后的组织者。"
+    },
+    "protagonist_and_action": {
+      "status": "supported",
+      "evidence": "李修远带队进入病房，安排果篮红包并趁人多时称希望庞志峰康复后继续跑步、打羽毛球，迫使其当众承认不能再运动。"
+    },
+    "obstacle_or_resistance": {
+      "status": "supported",
+      "evidence": "庞志峰试图让医生证明自己只是短暂劳累且可工作；吴依依面对嘈杂队伍和谷凡蕾皱眉，开始怀疑有人操盘。"
+    },
+    "action_reaction": {
+      "status": "supported",
+      "evidence": "医生为庞志峰背书，但李修远的运动邀请让庞志峰改口说年纪大不适合剧烈活动；吴依依从李修远眼神和现场秩序看出政治动作。"
+    },
+    "gain_cost": {
+      "status": "supported",
+      "evidence": "获得庞志峰公开承认不能运动这一可被上层解读的信息；代价是让吴依依看见自己的算计，也增加庞志峰警惕。"
+    },
+    "relationship_change": {
+      "status": "supported",
+      "evidence": "吴依依由旁观转为识局者，对李修远既惊讶又重新评估；庞志峰与李修远的对抗公开化但仍维持礼貌。"
+    },
+    "information_change": {
+      "status": "supported",
+      "evidence": "李修远知道庞志峰已在众人面前承认运动限制；庞志峰不知道李修远下一步会如何利用，吴依依只知有人操控，不知全部目的。"
+    },
+    "ending_change": {
+      "status": "supported",
+      "evidence": "章末庞志峰被迫说出不能再跑步/打球，病房成为可引用的公开记录。"
+    },
+    "next_pressure": {
+      "status": "supported",
+      "evidence": "下一章李修远要把‘运动致病’转给云彦昌听，庞志峰将同时面对身体和政治两头压力。"
+    },
+    "character_knowledge_scope": {
+      "status": "supported",
+      "evidence": "病房众人听到庞志峰的表态；吴依依推断背后有手但不掌握方案；李修远知道陷阱已落地。"
+    },
+    "future_information_leakage": {
+      "status": "none_detected",
+      "evidence": "复核完整章节与相邻边界后，未发现把未发生的后续结果写成本章事实。"
+    },
+    "reversal_or_out_of_order": {
+      "status": "none_detected",
+      "evidence": "章节首尾行与primary audit一致，未发现倒置、越章或跨章拼接。"
+    },
+    "source_refs_boundary": {
+      "status": "verified",
+      "evidence": "21592-21684与primary audit同范围，章节边界闭合。"
+    }
+  },
+  "candidate_card_gaps": [
+    "首轮chapter_card主要由章名和通用模板占位，未准确记录本章主动选择/行动反应、具体阻力、收益与代价、关系和信息变化、章末状态、下一压力、角色知情边界。"
+  ],
+  "decision": {
+    "reason": "授权源行范围与primary audit一致，逐章阅读正文支持事件方向；但原结构卡仍是章名驱动的泛化占位，未覆盖本次要求的完整字段，因此标记needs_revision，不修改原卡，不进入训练库。",
+    "source_conflict": false,
+    "failure": false
+  }
+}

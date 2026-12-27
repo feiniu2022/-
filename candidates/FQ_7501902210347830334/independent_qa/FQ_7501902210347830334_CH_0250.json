@@ -1,0 +1,94 @@
+{
+  "qa_type": "independent_qa",
+  "qa_version": "independent_qa_v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0250",
+  "chapter_no": 250,
+  "chapter_title": "第250章 人精",
+  "status": "needs_revision",
+  "training_eligible": false,
+  "original_card_untouched": true,
+  "source": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "line_range": [
+      22740,
+      22816
+    ],
+    "source_refs_boundary": {
+      "status": "verified",
+      "evidence": "章节首行=22740、末行=22816；与授权源main blob一致，范围未跨章。"
+    }
+  },
+  "compared_records": {
+    "candidate_card_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0250.json",
+    "candidate_card_baseline_commit": "47c1726fb04b50f578791e911a2cb190b0b411aa",
+    "primary_audit_path": "candidates/FQ_7501902210347830334/semantic_review/chapter_audits/FQ_7501902210347830334_CH_0250.json",
+    "primary_audit_status": "primary_source_evidence_audit",
+    "primary_audit_semantic_match": "supported_by_source_context"
+  },
+  "field_evidence": {
+    "perspective_or_decision_owner": {
+      "status": "supported",
+      "evidence": "云彦昌评估关停金鑫煤矿的工人安置，李修远提供秘书层面的风险提醒；教育局与学校人员处理入学人情。"
+    },
+    "protagonist_and_action": {
+      "status": "supported",
+      "evidence": "李修远提醒关停可能引发私下闹事，陪云彦昌梳理金鑫煤矿历史、正式工与临时工规模；送走云彦昌后接受周局司机接送，参加教育局与实验小学感谢饭局。"
+    },
+    "obstacle_or_resistance": {
+      "status": "supported",
+      "evidence": "煤矿关停易而工人安置难，三百五十名登记职工外还有更多临时工；矿村新农项目尚需立项和协调，多方利益未定。"
+    },
+    "action_reaction": {
+      "status": "supported",
+      "evidence": "云彦昌提出正式工由金塬煤矿安排、临时工可由新农建设吸收部分；教育局和校长以礼貌与饭局回报入学人情。"
+    },
+    "gain_cost": {
+      "status": "supported",
+      "evidence": "获得关停决策的人员安置框架和下周一委员会会议节点；代价是背负后续跨部门协调，金鑫矿工安置仍无落实结果。"
+    },
+    "relationship_change": {
+      "status": "supported",
+      "evidence": "云彦昌继续把李修远当可靠参谋；教育局周局、实验小学与李修远形成礼节性人情联系。"
+    },
+    "information_change": {
+      "status": "supported",
+      "evidence": "李修远知道矿工结构、项目时间表和教育系统人情对象；他不知道正式安置能否兑现，也不知道矿企将如何反应。"
+    },
+    "ending_change": {
+      "status": "supported",
+      "evidence": "章末李修远进入教育局饭局，煤矿关停和新农项目均停在待执行阶段，没有提前写成已完成。"
+    },
+    "next_pressure": {
+      "status": "supported",
+      "evidence": "下一压力是金鑫煤矿关停谈判、工人安置和下周一委员会首次会议。"
+    },
+    "character_knowledge_scope": {
+      "status": "supported",
+      "evidence": "云彦昌掌握关停和安置设想；李修远知道具体人数与执行难点；工人和金塬矿业尚未被告知最终安置方案。"
+    },
+    "future_information_leakage": {
+      "status": "none_detected",
+      "evidence": "复核完整章节与相邻边界后，未发现把未发生的后续结果写成本章事实。"
+    },
+    "reversal_or_out_of_order": {
+      "status": "none_detected",
+      "evidence": "章节首尾行与primary audit一致，未发现倒置、越章或跨章拼接。"
+    },
+    "source_refs_boundary": {
+      "status": "verified",
+      "evidence": "22740-22816与primary audit同范围，章节边界闭合。"
+    }
+  },
+  "candidate_card_gaps": [
+    "首轮chapter_card主要由章名和通用模板占位，未准确记录本章主动选择/行动反应、具体阻力、收益与代价、关系和信息变化、章末状态、下一压力、角色知情边界。"
+  ],
+  "decision": {
+    "reason": "授权源行范围与primary audit一致，逐章阅读正文支持事件方向；但原结构卡仍是章名驱动的泛化占位，未覆盖本次要求的完整字段，因此标记needs_revision，不修改原卡，不进入训练库。",
+    "source_conflict": false,
+    "failure": false
+  }
+}

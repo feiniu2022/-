@@ -1,0 +1,94 @@
+{
+  "qa_type": "independent_qa",
+  "qa_version": "independent_qa_v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0246",
+  "chapter_no": 246,
+  "chapter_title": "第246章 换个人",
+  "status": "needs_revision",
+  "training_eligible": false,
+  "original_card_untouched": true,
+  "source": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "line_range": [
+      22358,
+      22464
+    ],
+    "source_refs_boundary": {
+      "status": "verified",
+      "evidence": "章节首行=22358、末行=22464；与授权源main blob一致，范围未跨章。"
+    }
+  },
+  "compared_records": {
+    "candidate_card_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0246.json",
+    "candidate_card_baseline_commit": "47c1726fb04b50f578791e911a2cb190b0b411aa",
+    "primary_audit_path": "candidates/FQ_7501902210347830334/semantic_review/chapter_audits/FQ_7501902210347830334_CH_0246.json",
+    "primary_audit_status": "primary_source_evidence_audit",
+    "primary_audit_semantic_match": "supported_by_source_context"
+  },
+  "field_evidence": {
+    "perspective_or_decision_owner": {
+      "status": "supported",
+      "evidence": "李修远负责填写新农委员会执行组成员，刘福生提出换人并利用副县长身份施压。"
+    },
+    "protagonist_and_action": {
+      "status": "supported",
+      "evidence": "李修远先填李博阳、王志涛、黄伟，随后向刘福生呈名单；面对刘福生坚持加入杨敏敏（文中称杨少妇），他划掉王志涛改写杨少妇，并口头表示再向云彦昌汇报。"
+    },
+    "obstacle_or_resistance": {
+      "status": "supported",
+      "evidence": "刘福生虽无项目主导权却有副县长身份，李修远不能为一个名单名额与其硬扛；杨少妇与刘福生关系纠葛增加风险。"
+    },
+    "action_reaction": {
+      "status": "supported",
+      "evidence": "刘福生以‘和云县汇报’施压，李修远以退一步换取整体名单落地，接受替换并保留警告。"
+    },
+    "gain_cost": {
+      "status": "supported",
+      "evidence": "委员会名单得以推进；代价是失去自己挑选的王志涛名额、引入刘福生影响与杨少妇潜在骚扰问题。"
+    },
+    "relationship_change": {
+      "status": "supported",
+      "evidence": "刘福生测试并获得一次名额让步，李修远对其更加警惕；杨少妇进入李修远的风险管理范围。"
+    },
+    "information_change": {
+      "status": "supported",
+      "evidence": "李修远怀疑刘福生借名单纠缠杨少妇但尚未证实；刘福生知道自己能通过职位施压，杨少妇尚未看到最终名单。"
+    },
+    "ending_change": {
+      "status": "supported",
+      "evidence": "章末名单从王志涛改为杨少妇，李修远承诺向云彦昌汇报但实际上难以升级为正式冲突。"
+    },
+    "next_pressure": {
+      "status": "supported",
+      "evidence": "下一章要通知三名执行组成员并处理杨少妇看到刘福生名字后的反应。"
+    },
+    "character_knowledge_scope": {
+      "status": "supported",
+      "evidence": "刘福生知道自己的请求被接受；李修远知道动机未证实；杨少妇和王志涛尚未知道被替换/加入结果。"
+    },
+    "future_information_leakage": {
+      "status": "none_detected",
+      "evidence": "复核完整章节与相邻边界后，未发现把未发生的后续结果写成本章事实。"
+    },
+    "reversal_or_out_of_order": {
+      "status": "none_detected",
+      "evidence": "章节首尾行与primary audit一致，未发现倒置、越章或跨章拼接。"
+    },
+    "source_refs_boundary": {
+      "status": "verified",
+      "evidence": "22358-22464与primary audit同范围，章节边界闭合。"
+    }
+  },
+  "candidate_card_gaps": [
+    "首轮chapter_card主要由章名和通用模板占位，未准确记录本章主动选择/行动反应、具体阻力、收益与代价、关系和信息变化、章末状态、下一压力、角色知情边界。"
+  ],
+  "decision": {
+    "reason": "授权源行范围与primary audit一致，逐章阅读正文支持事件方向；但原结构卡仍是章名驱动的泛化占位，未覆盖本次要求的完整字段，因此标记needs_revision，不修改原卡，不进入训练库。",
+    "source_conflict": false,
+    "failure": false
+  }
+}

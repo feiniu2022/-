@@ -1,0 +1,94 @@
+{
+  "qa_type": "independent_qa",
+  "qa_version": "independent_qa_v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0249",
+  "chapter_no": 249,
+  "chapter_title": "第249章 捐款",
+  "status": "needs_revision",
+  "training_eligible": false,
+  "original_card_untouched": true,
+  "source": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "line_range": [
+      22649,
+      22739
+    ],
+    "source_refs_boundary": {
+      "status": "verified",
+      "evidence": "章节首行=22649、末行=22739；与授权源main blob一致，范围未跨章。"
+    }
+  },
+  "compared_records": {
+    "candidate_card_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0249.json",
+    "candidate_card_baseline_commit": "47c1726fb04b50f578791e911a2cb190b0b411aa",
+    "primary_audit_path": "candidates/FQ_7501902210347830334/semantic_review/chapter_audits/FQ_7501902210347830334_CH_0249.json",
+    "primary_audit_status": "primary_source_evidence_audit",
+    "primary_audit_semantic_match": "supported_by_source_context"
+  },
+  "field_evidence": {
+    "perspective_or_decision_owner": {
+      "status": "supported",
+      "evidence": "李修远在县级煤矿事故表彰会上处理企业奖金，云彦昌决定是否关停金鑫煤矿并向李修远征询。"
+    },
+    "protagonist_and_action": {
+      "status": "supported",
+      "evidence": "李修远表面接受庞志峰的和解，在表彰会上拒收金塬矿业两万元并当场捐给救援队；面对云彦昌，他提示关停金鑫煤矿需防止闹事。"
+    },
+    "obstacle_or_resistance": {
+      "status": "supported",
+      "evidence": "企业奖金带来廉洁与舆论风险，金鑫煤矿复产诉求涉及企业、工人和县内利益，关停会触发稳定压力。"
+    },
+    "action_reaction": {
+      "status": "supported",
+      "evidence": "俞宏宇对捐款表示满意；云彦昌决定关停金鑫煤矿并与张景辉、丁耀阳博弈，李修远给出谨慎意见。"
+    },
+    "gain_cost": {
+      "status": "supported",
+      "evidence": "获得廉洁形象和云彦昌进一步信任，并确认关停方向；代价是放弃两万元且被卷入矿企/工人安置的政治风险。"
+    },
+    "relationship_change": {
+      "status": "supported",
+      "evidence": "李修远与庞志峰暂时口头和解但矛盾未消；云彦昌把矿山决策纳入与李修远的共同讨论。"
+    },
+    "information_change": {
+      "status": "supported",
+      "evidence": "李修远知道奖金来源、企业复产诉求与县长关停意图；尚不知道工人安置和后续稳定是否能解决。"
+    },
+    "ending_change": {
+      "status": "supported",
+      "evidence": "章末云彦昌已决定关停，李修远提醒可能有人闹事，方案未进入执行。"
+    },
+    "next_pressure": {
+      "status": "supported",
+      "evidence": "下一章要核算矿工数量、安排正式工和临时工，并准备下周一新农项目会议。"
+    },
+    "character_knowledge_scope": {
+      "status": "supported",
+      "evidence": "李修远和云彦昌知道关停方向；企业和张景辉知道复产诉求被拒的风险；工人尚不知道安置方案。"
+    },
+    "future_information_leakage": {
+      "status": "none_detected",
+      "evidence": "复核完整章节与相邻边界后，未发现把未发生的后续结果写成本章事实。"
+    },
+    "reversal_or_out_of_order": {
+      "status": "none_detected",
+      "evidence": "章节首尾行与primary audit一致，未发现倒置、越章或跨章拼接。"
+    },
+    "source_refs_boundary": {
+      "status": "verified",
+      "evidence": "22649-22739与primary audit同范围，章节边界闭合。"
+    }
+  },
+  "candidate_card_gaps": [
+    "首轮chapter_card主要由章名和通用模板占位，未准确记录本章主动选择/行动反应、具体阻力、收益与代价、关系和信息变化、章末状态、下一压力、角色知情边界。"
+  ],
+  "decision": {
+    "reason": "授权源行范围与primary audit一致，逐章阅读正文支持事件方向；但原结构卡仍是章名驱动的泛化占位，未覆盖本次要求的完整字段，因此标记needs_revision，不修改原卡，不进入训练库。",
+    "source_conflict": false,
+    "failure": false
+  }
+}

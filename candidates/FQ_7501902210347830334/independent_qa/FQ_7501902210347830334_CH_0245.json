@@ -1,0 +1,94 @@
+{
+  "qa_type": "independent_qa",
+  "qa_version": "independent_qa_v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0245",
+  "chapter_no": 245,
+  "chapter_title": "第245章 名单",
+  "status": "needs_revision",
+  "training_eligible": false,
+  "original_card_untouched": true,
+  "source": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "line_range": [
+      22269,
+      22357
+    ],
+    "source_refs_boundary": {
+      "status": "verified",
+      "evidence": "章节首行=22269、末行=22357；与授权源main blob一致，范围未跨章。"
+    }
+  },
+  "compared_records": {
+    "candidate_card_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0245.json",
+    "candidate_card_baseline_commit": "47c1726fb04b50f578791e911a2cb190b0b411aa",
+    "primary_audit_path": "candidates/FQ_7501902210347830334/semantic_review/chapter_audits/FQ_7501902210347830334_CH_0245.json",
+    "primary_audit_status": "primary_source_evidence_audit",
+    "primary_audit_semantic_match": "supported_by_source_context"
+  },
+  "field_evidence": {
+    "perspective_or_decision_owner": {
+      "status": "supported",
+      "evidence": "庞志峰回到单位后试图修复与云彦昌的关系，李修远获得挑选新农建设指导委员会政府办成员的权限。"
+    },
+    "protagonist_and_action": {
+      "status": "supported",
+      "evidence": "李修远不坐下而以‘重要工作’刺激庞志峰；随后在云彦昌处确认庞志峰顺从并接受新农指导委员会名单，负责挑选综合科三人、一个副主任和自己。"
+    },
+    "obstacle_or_resistance": {
+      "status": "supported",
+      "evidence": "庞志峰表面支持却可能反扑，李修远需在新班子成立后处理其影响；名单人选与政府办权力交叉。"
+    },
+    "action_reaction": {
+      "status": "supported",
+      "evidence": "庞志峰向云彦昌销假并表示支持方案，云彦昌态度缓和后把委员会名单交给李修远；李修远接受任务而不再过度推辞。"
+    },
+    "gain_cost": {
+      "status": "supported",
+      "evidence": "获得实际选人和项目联络权，项目从架构进入人员落地；代价是被庞志峰盯上并需承担人选后果。"
+    },
+    "relationship_change": {
+      "status": "supported",
+      "evidence": "庞志峰与云彦昌暂时恢复表面合作；李修远掌握政府办项目名额分配权，成为潜在派系中心。"
+    },
+    "information_change": {
+      "status": "supported",
+      "evidence": "李修远知道委员会三组框架和云彦昌的授权；庞志峰知道班子扩张但不知李修远将选哪些项目成员。"
+    },
+    "ending_change": {
+      "status": "supported",
+      "evidence": "章末李修远拿到名单，政府办三人和副主任人选尚未填定。"
+    },
+    "next_pressure": {
+      "status": "supported",
+      "evidence": "下一章刘福生会对政府办综合科名单提出换人要求，李修远需守住选择权。"
+    },
+    "character_knowledge_scope": {
+      "status": "supported",
+      "evidence": "云彦昌知道自己授权李修远选人；李修远知道授权边界；庞志峰只知道项目和权力变动，不知具体名额安排。"
+    },
+    "future_information_leakage": {
+      "status": "none_detected",
+      "evidence": "复核完整章节与相邻边界后，未发现把未发生的后续结果写成本章事实。"
+    },
+    "reversal_or_out_of_order": {
+      "status": "none_detected",
+      "evidence": "章节首尾行与primary audit一致，未发现倒置、越章或跨章拼接。"
+    },
+    "source_refs_boundary": {
+      "status": "verified",
+      "evidence": "22269-22357与primary audit同范围，章节边界闭合。"
+    }
+  },
+  "candidate_card_gaps": [
+    "首轮chapter_card主要由章名和通用模板占位，未准确记录本章主动选择/行动反应、具体阻力、收益与代价、关系和信息变化、章末状态、下一压力、角色知情边界。"
+  ],
+  "decision": {
+    "reason": "授权源行范围与primary audit一致，逐章阅读正文支持事件方向；但原结构卡仍是章名驱动的泛化占位，未覆盖本次要求的完整字段，因此标记needs_revision，不修改原卡，不进入训练库。",
+    "source_conflict": false,
+    "failure": false
+  }
+}
