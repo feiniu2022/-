@@ -14,11 +14,11 @@
   "extra_chapter_like_sections": 67,
   "source_coverage": 1,
   "status": "completed_with_metadata_note",
-  "semantic_status": "candidate_1_750_with_failure",
-  "next_action": "semantic review sequence 751-977; repair sequence223 source gap",
+  "semantic_status": "candidate_1_780_with_failure",
+  "next_action": "semantic review sequence 781-977; repair sequence223 source gap",
   "source_blob_sha": "59a79317c8915975cebf2ab32b670b4b6b1e5018",
   "note": "Physical sequence 1..977 preserved. No chapter content invented for missing numbers.",
-  "updated_at": "2026-12-27T17:22:30.458Z",
+  "updated_at": "2026-12-27T17:23:45.127Z",
   "semantic_review": {
     "status": "candidate_with_failure",
     "reviewed_ranges": [
@@ -46,13 +46,14 @@
       "631-660",
       "661-690",
       "691-720",
-      "721-750"
+      "721-750",
+      "751-780"
     ],
-    "processed_count": 750,
-    "verified_count": 749,
+    "processed_count": 780,
+    "verified_count": 779,
     "failed_count": 1,
-    "last_reviewed_sequence": 750,
-    "next_unreviewed_sequence": 751,
+    "last_reviewed_sequence": 780,
+    "next_unreviewed_sequence": 781,
     "batch_files": [
       "semantic_review/semantic_review_001_030.jsonl",
       "semantic_review/semantic_review_031_060.jsonl",
@@ -78,7 +79,8 @@
       "semantic_review/semantic_review_631_660.jsonl",
       "semantic_review/semantic_review_661_690.jsonl",
       "semantic_review/semantic_review_691_720.jsonl",
-      "semantic_review/semantic_review_721_750.jsonl"
+      "semantic_review/semantic_review_721_750.jsonl",
+      "semantic_review/semantic_review_751_780.jsonl"
     ],
     "risk_flag_counts": {
       "embedded_end_note": 1,
@@ -139,7 +141,7 @@
       "social_ethics": 2,
       "medical_privacy": 5,
       "stigma": 1,
-      "medical_misinformation": 188,
+      "medical_misinformation": 218,
       "entrepreneurship_exposition": 1,
       "sexual_content": 1,
       "comic_relief": 3,
@@ -179,7 +181,7 @@
       "grief_support": 2,
       "prenatal_high_stakes": 1,
       "causal_attribution": 6,
-      "pseudoscience": 198,
+      "pseudoscience": 228,
       "eugenics_risk": 1,
       "autonomy": 2,
       "religious_medical_boundary": 1,
