@@ -1,0 +1,78 @@
+{
+  "qa_type": "independent_qa",
+  "qa_version": "independent_qa_v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0172",
+  "chapter_no": 172,
+  "chapter_title": "第172章 讲话稿",
+  "status": "needs_revision",
+  "training_eligible": false,
+  "original_card_untouched": true,
+  "source": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "line_range": [
+      15582,
+      15674
+    ],
+    "source_refs_boundary": {
+      "status": "verified",
+      "evidence": "章节首行=15582、末行=15674；与授权源blob一致，范围未跨章。"
+    }
+  },
+  "compared_records": {
+    "candidate_card_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0172.json",
+    "candidate_card_baseline_commit": "c51828cbda6b5513272b48309f87f7b7203b8911",
+    "primary_audit_path": "candidates/FQ_7501902210347830334/semantic_review/chapter_audits/FQ_7501902210347830334_CH_0172.json",
+    "primary_audit_status": "primary_source_evidence_audit",
+    "primary_audit_semantic_match": "supported_by_source_context"
+  },
+  "field_evidence": {
+    "protagonist_and_action": {
+      "status": "supported",
+      "evidence": "李修远重新组织云彦昌的讲话稿，把煤炭治理与三农改革放进同一框架，完成后主动敲门提交。"
+    },
+    "obstacle_or_resistance": {
+      "status": "supported",
+      "evidence": "原稿对煤炭措辞严厉，而本地利益复杂；改轻了等于没改，改重又可能越权。"
+    },
+    "gain_cost": {
+      "status": "supported",
+      "evidence": "把个人基层经验转成可供领导审阅的书面方案，获得一次真实的专业试验机会。 代价：大幅改稿可能触怒云彦昌并损耗信任，提交时只能等待领导判断。"
+    },
+    "relationship_change": {
+      "status": "supported",
+      "evidence": "李修远与云彦昌由执行关系进入共同打磨施政表达的关系。"
+    },
+    "information_change": {
+      "status": "supported",
+      "evidence": "李修远知道本地利益结构，云彦昌尚不知道改稿内容是否可用，其他人未参与。"
+    },
+    "ending_change": {
+      "status": "supported",
+      "evidence": "改稿已交到云彦昌桌上，领导反应尚未揭晓。"
+    },
+    "next_pressure": {
+      "status": "supported",
+      "evidence": "等待云彦昌阅读并决定保留、修改或否定方案。"
+    },
+    "character_knowledge_scope": {
+      "status": "supported",
+      "evidence": "不把书面建议提前写成政策决定，也不把主角的认识当作全体干部共识。"
+    },
+    "future_information_leakage": {
+      "status": "none_detected",
+      "evidence": "没有把下一章及更后续任命、调查结论、项目成败或人物最终态度提前写入本章事实。"
+    }
+  },
+  "candidate_card_gaps": [
+    "首轮chapter_card主要由章名和通用模板占位，未准确记录本章主动选择、具体阻力、收益/代价、关系与信息变化、章末状态、下一压力及角色知情边界。"
+  ],
+  "decision": {
+    "reason": "授权源行范围、首轮primary audit与本次独立语义复核一致；但原结构卡仍是章名驱动的泛化占位，未覆盖本次要求的完整字段，因此标记needs_revision，不修改原卡，不进入训练库。",
+    "source_conflict": false,
+    "failure": false
+  }
+}
