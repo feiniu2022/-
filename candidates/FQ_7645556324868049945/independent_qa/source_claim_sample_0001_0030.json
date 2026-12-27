@@ -1,0 +1,475 @@
+{
+  "schema": "writingos.independent_claim_sample.v1",
+  "book_id": "FQ_7645556324868049945",
+  "source": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "path": "fulltext/read_urban_daily_都市日常/07_穿书反派，把阴湿女主养成病娇了_7645556324868049945.txt",
+    "blob_sha": "55ff33f1770bdabaa2d2eb546428e0de4b9931f5",
+    "line_range": [
+      27,
+      6042
+    ],
+    "numbering": "physical_seq",
+    "line_convention": "1-based inclusive"
+  },
+  "candidate": {
+    "repository": "feiniu2022/-",
+    "branch": "semantic-review-book07-20261228",
+    "commit": "4215d41b450f0586b87f0a1371f0e044b306e6f5",
+    "path": "candidates/FQ_7645556324868049945/semantic_review/chunk_0001_0030.jsonl",
+    "blob_sha": "a224df1a990b42bd4c91a1a0ac95515d0d5e8de2"
+  },
+  "scope": {
+    "reviewed_primary_claim_samples": 30,
+    "total_book_chapters": 317,
+    "fully_verified_chapter_cards": 0,
+    "full_book_verified": false,
+    "counts": {
+      "supported": 24,
+      "revise": 4,
+      "clarify": 2
+    },
+    "count_unit": "one finding per chapter; not every field validated",
+    "cross_chapter_evidence": [
+      {
+        "seq": 2,
+        "next_seq": 4,
+        "lines": [
+          736,
+          744
+        ],
+        "relation": "确认入住晚于委托"
+      },
+      {
+        "seq": 24,
+        "next_seq": 25,
+        "lines": [
+          4971,
+          4977,
+          4987
+        ],
+        "relation": "具体物品请求晚一章"
+      }
+    ]
+  },
+  "method": "按候选章节定位原始行号，核对每章一项或多项可定位陈述，针对风险字段做邻章对照。此项是独立的证据抽查，不是逐字段验证或真人终审；不修改前序卡、不发布至训练库。",
+  "findings": [
+    {
+      "book_id": "FQ_7645556324868049945",
+      "physical_seq": 1,
+      "candidate_id": "FQ_7645556324868049945_CH_0001",
+      "header_matched": true,
+      "anchors_1based": [
+        77,
+        79,
+        159
+      ],
+      "primary_claim_verdict": "supported",
+      "abstract_finding": "当场停止原先的伤害行为，并试图补救。"
+    },
+    {
+      "book_id": "FQ_7645556324868049945",
+      "physical_seq": 2,
+      "candidate_id": "FQ_7645556324868049945_CH_0002",
+      "header_matched": true,
+      "anchors_1based": [
+        218,
+        220,
+        222
+      ],
+      "primary_claim_verdict": "revise",
+      "abstract_finding": "租房尚是附条件的委托；本章能证明提出安排，不能证明已成交。成为邻居的可观察结果到物理第4章出现。"
+    },
+    {
+      "book_id": "FQ_7645556324868049945",
+      "physical_seq": 3,
+      "candidate_id": "FQ_7645556324868049945_CH_0003",
+      "header_matched": true,
+      "anchors_1based": [
+        517,
+        525,
+        615,
+        617
+      ],
+      "primary_claim_verdict": "supported",
+      "abstract_finding": "课堂低血糖与进食后缓解连得上；身体干预不等于已获得对方信任。"
+    },
+    {
+      "book_id": "FQ_7645556324868049945",
+      "physical_seq": 4,
+      "candidate_id": "FQ_7645556324868049945_CH_0004",
+      "header_matched": true,
+      "anchors_1based": [
+        690,
+        694,
+        706
+      ],
+      "primary_claim_verdict": "supported",
+      "abstract_finding": "当事人索回车辆钥匙；其动机与是否真正改变全部依附关系应分开。"
+    },
+    {
+      "book_id": "FQ_7645556324868049945",
+      "physical_seq": 5,
+      "candidate_id": "FQ_7645556324868049945_CH_0005",
+      "header_matched": true,
+      "anchors_1based": [
+        829,
+        833,
+        837,
+        913
+      ],
+      "primary_claim_verdict": "supported",
+      "abstract_finding": "由病房一方确认垫付线索，受助者承诺还钱；不自动推断情感承诺。"
+    },
+    {
+      "book_id": "FQ_7645556324868049945",
+      "physical_seq": 6,
+      "candidate_id": "FQ_7645556324868049945_CH_0006",
+      "header_matched": true,
+      "anchors_1based": [
+        1130,
+        1132,
+        1140
+      ],
+      "primary_claim_verdict": "clarify",
+      "abstract_finding": "治疗的患者是长辈，年轻角色陪护并承担还款意图。建议把容易读成女主本人受治的概括拆开。"
+    },
+    {
+      "book_id": "FQ_7645556324868049945",
+      "physical_seq": 7,
+      "candidate_id": "FQ_7645556324868049945_CH_0007",
+      "header_matched": true,
+      "anchors_1based": [
+        1235,
+        1245,
+        1263
+      ],
+      "primary_claim_verdict": "supported",
+      "abstract_finding": "表明改善关系的意图，并获知家人想见他。"
+    },
+    {
+      "book_id": "FQ_7645556324868049945",
+      "physical_seq": 8,
+      "candidate_id": "FQ_7645556324868049945_CH_0008",
+      "header_matched": true,
+      "anchors_1based": [
+        1532,
+        1658
+      ],
+      "primary_claim_verdict": "supported",
+      "abstract_finding": "公开接触后女方要求松手；拒绝不应归并为两人已共同认同的新关系。"
+    },
+    {
+      "book_id": "FQ_7645556324868049945",
+      "physical_seq": 9,
+      "candidate_id": "FQ_7645556324868049945_CH_0009",
+      "header_matched": true,
+      "anchors_1based": [
+        1843,
+        1853,
+        1869,
+        1909,
+        1915
+      ],
+      "primary_claim_verdict": "supported",
+      "abstract_finding": "两件乐器与章后心情记录共同支撑关系变化的证据。"
+    },
+    {
+      "book_id": "FQ_7645556324868049945",
+      "physical_seq": 10,
+      "candidate_id": "FQ_7645556324868049945_CH_0010",
+      "header_matched": true,
+      "anchors_1based": [
+        2120,
+        2154,
+        2158
+      ],
+      "primary_claim_verdict": "supported",
+      "abstract_finding": "原先预期的时序被打乱，主角转向比较可动用资源。"
+    },
+    {
+      "book_id": "FQ_7645556324868049945",
+      "physical_seq": 11,
+      "candidate_id": "FQ_7645556324868049945_CH_0011",
+      "header_matched": true,
+      "anchors_1based": [
+        2243,
+        2275,
+        2303,
+        2321
+      ],
+      "primary_claim_verdict": "revise",
+      "abstract_finding": "现卡抓住了探病与道歉，却漏掉后半章已赴公司索取项目资金；下章拿到钱不是无前因的新事件。"
+    },
+    {
+      "book_id": "FQ_7645556324868049945",
+      "physical_seq": 12,
+      "candidate_id": "FQ_7645556324868049945_CH_0012",
+      "header_matched": true,
+      "anchors_1based": [
+        2348,
+        2352,
+        2356,
+        2358
+      ],
+      "primary_claim_verdict": "clarify",
+      "abstract_finding": "当章证据是拿到资金并设想借项目削弱竞争对手，不是产品已上线或试运营。不要把取得先手机会写作技术实现完成。"
+    },
+    {
+      "book_id": "FQ_7645556324868049945",
+      "physical_seq": 13,
+      "candidate_id": "FQ_7645556324868049945_CH_0013",
+      "header_matched": true,
+      "anchors_1based": [
+        2587,
+        2589,
+        2609,
+        2621,
+        2635,
+        2637,
+        2727,
+        2733
+      ],
+      "primary_claim_verdict": "revise",
+      "abstract_finding": "有两次不同的空间提议：先拒绝让对方进自己的房间，后在以联系长辈施压下去了对方住处。不能把后来的护理定位在女方房内。疼痛缓解，同时仍有矛盾感受；这不是自由同意，也不能断言她毫无正向感受。保留原先边界风险。"
+    },
+    {
+      "book_id": "FQ_7645556324868049945",
+      "physical_seq": 14,
+      "candidate_id": "FQ_7645556324868049945_CH_0014",
+      "header_matched": true,
+      "anchors_1based": [
+        2758,
+        2802,
+        2810,
+        2814
+      ],
+      "primary_claim_verdict": "supported",
+      "abstract_finding": "处理伤处和劝停兼职都发生；干预不应自动进入长期信任台账。"
+    },
+    {
+      "book_id": "FQ_7645556324868049945",
+      "physical_seq": 15,
+      "candidate_id": "FQ_7645556324868049945_CH_0015",
+      "header_matched": true,
+      "anchors_1based": [
+        2955,
+        2957,
+        3039,
+        3151
+      ],
+      "primary_claim_verdict": "supported",
+      "abstract_finding": "转账与拐杖分别属于两个行动线；即将发生的危机此刻不是已解决案件。"
+    },
+    {
+      "book_id": "FQ_7645556324868049945",
+      "physical_seq": 16,
+      "candidate_id": "FQ_7645556324868049945_CH_0016",
+      "header_matched": true,
+      "anchors_1based": [
+        3186,
+        3222,
+        3272,
+        3304,
+        3332
+      ],
+      "primary_claim_verdict": "supported",
+      "abstract_finding": "预期危险促成事先联系及现场配合，警察开始取证。"
+    },
+    {
+      "book_id": "FQ_7645556324868049945",
+      "physical_seq": 17,
+      "candidate_id": "FQ_7645556324868049945_CH_0017",
+      "header_matched": true,
+      "anchors_1based": [
+        3359,
+        3377,
+        3393
+      ],
+      "primary_claim_verdict": "supported",
+      "abstract_finding": "临时遇险后救人者负伤，属于可见的干预代价。"
+    },
+    {
+      "book_id": "FQ_7645556324868049945",
+      "physical_seq": 18,
+      "candidate_id": "FQ_7645556324868049945_CH_0018",
+      "header_matched": true,
+      "anchors_1based": [
+        3694,
+        3698,
+        3700,
+        3704
+      ],
+      "primary_claim_verdict": "supported",
+      "abstract_finding": "家庭场景中由孩子参与说明受伤经过，两名成人与孩子同场。"
+    },
+    {
+      "book_id": "FQ_7645556324868049945",
+      "physical_seq": 19,
+      "candidate_id": "FQ_7645556324868049945_CH_0019",
+      "header_matched": true,
+      "anchors_1based": [
+        3763,
+        3767,
+        3895,
+        3901
+      ],
+      "primary_claim_verdict": "supported",
+      "abstract_finding": "备餐与提出学习乐器是可见互动，家庭身份本身仍是解释。"
+    },
+    {
+      "book_id": "FQ_7645556324868049945",
+      "physical_seq": 20,
+      "candidate_id": "FQ_7645556324868049945_CH_0020",
+      "header_matched": true,
+      "anchors_1based": [
+        4126,
+        4132,
+        4134
+      ],
+      "primary_claim_verdict": "supported",
+      "abstract_finding": "当章出现当事人自述功劳的采访，勿与后章视频公开纠偏混为一事。"
+    },
+    {
+      "book_id": "FQ_7645556324868049945",
+      "physical_seq": 21,
+      "candidate_id": "FQ_7645556324868049945_CH_0021",
+      "header_matched": true,
+      "anchors_1based": [
+        4217,
+        4285,
+        4287,
+        4321
+      ],
+      "primary_claim_verdict": "supported",
+      "abstract_finding": "校方公开给出表彰，生活费焦虑则属于另一角色线。"
+    },
+    {
+      "book_id": "FQ_7645556324868049945",
+      "physical_seq": 22,
+      "candidate_id": "FQ_7645556324868049945_CH_0022",
+      "header_matched": true,
+      "anchors_1based": [
+        4394,
+        4404,
+        4414,
+        4438
+      ],
+      "primary_claim_verdict": "supported",
+      "abstract_finding": "行车记录材料进入公开证据链，修正前面的舆论版本。"
+    },
+    {
+      "book_id": "FQ_7645556324868049945",
+      "physical_seq": 23,
+      "candidate_id": "FQ_7645556324868049945_CH_0023",
+      "header_matched": true,
+      "anchors_1based": [
+        4553,
+        4561,
+        4599,
+        4629
+      ],
+      "primary_claim_verdict": "supported",
+      "abstract_finding": "软件事务与晚会任务是两条并列线；同章出现并非彼此直接导致。"
+    },
+    {
+      "book_id": "FQ_7645556324868049945",
+      "physical_seq": 24,
+      "candidate_id": "FQ_7645556324868049945_CH_0024",
+      "header_matched": true,
+      "anchors_1based": [
+        4802,
+        4828,
+        4850,
+        4918
+      ],
+      "primary_claim_verdict": "revise",
+      "abstract_finding": "约定排练与回家均可见，但章末停在家人私下谈话之前。明确向母亲索取化妆品在第25章出现，把具体请求从本章移出。"
+    },
+    {
+      "book_id": "FQ_7645556324868049945",
+      "physical_seq": 25,
+      "candidate_id": "FQ_7645556324868049945_CH_0025",
+      "header_matched": true,
+      "anchors_1based": [
+        4971,
+        4977,
+        4987,
+        5071
+      ],
+      "primary_claim_verdict": "supported",
+      "abstract_finding": "询问所需物品并提出化妆用途与后续奶茶店转换都落在本章。"
+    },
+    {
+      "book_id": "FQ_7645556324868049945",
+      "physical_seq": 26,
+      "candidate_id": "FQ_7645556324868049945_CH_0026",
+      "header_matched": true,
+      "anchors_1based": [
+        5142,
+        5146
+      ],
+      "primary_claim_verdict": "supported",
+      "abstract_finding": "项目庆祝邀约确有发生；邀约不等于尚未抵达的聚会结果。"
+    },
+    {
+      "book_id": "FQ_7645556324868049945",
+      "physical_seq": 27,
+      "candidate_id": "FQ_7645556324868049945_CH_0027",
+      "header_matched": true,
+      "anchors_1based": [
+        5397,
+        5399,
+        5403,
+        5409
+      ],
+      "primary_claim_verdict": "supported",
+      "abstract_finding": "交通选择与看到对方汽车后的情绪落差在同场出现。"
+    },
+    {
+      "book_id": "FQ_7645556324868049945",
+      "physical_seq": 28,
+      "candidate_id": "FQ_7645556324868049945_CH_0028",
+      "header_matched": true,
+      "anchors_1based": [
+        5476,
+        5514,
+        5564,
+        5576
+      ],
+      "primary_claim_verdict": "supported",
+      "abstract_finding": "到达排练地点后先试唱并讨论歌曲，关系评价须与这些行动分栏。"
+    },
+    {
+      "book_id": "FQ_7645556324868049945",
+      "physical_seq": 29,
+      "candidate_id": "FQ_7645556324868049945_CH_0029",
+      "header_matched": true,
+      "anchors_1based": [
+        5833,
+        5851,
+        5859,
+        5865
+      ],
+      "primary_claim_verdict": "supported",
+      "abstract_finding": "当事人在另一场聚会感受对方醉后失礼，并在两条场景线交会处质问离场者。"
+    },
+    {
+      "book_id": "FQ_7645556324868049945",
+      "physical_seq": 30,
+      "candidate_id": "FQ_7645556324868049945_CH_0030",
+      "header_matched": true,
+      "anchors_1based": [
+        5942,
+        5944,
+        5950,
+        6008,
+        6012
+      ],
+      "primary_claim_verdict": "supported",
+      "abstract_finding": "还钱与收到化妆品是独立交易，另有长辈观察近期情绪的情节。"
+    }
+  ],
+  "status": "candidate_needs_revision",
+  "training_eligible": false
+}
