@@ -1,0 +1,94 @@
+{
+  "qa_type": "independent_qa",
+  "qa_version": "independent_qa_v1",
+  "book_id": "FQ_7501902210347830334",
+  "status": "needs_revision",
+  "training_eligible": false,
+  "original_card_untouched": true,
+  "source": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "line_range": [
+      19149,
+      19235
+    ],
+    "source_refs_boundary": {
+      "status": "verified",
+      "evidence": "章节首行=19149、末行=19235；与授权源main blob一致，范围未跨章。"
+    }
+  },
+  "compared_records": {
+    "candidate_card_baseline_commit": "42b8a76885731f10ad14dc4461bc70c0fc8d5957",
+    "primary_audit_status": "primary_source_evidence_audit",
+    "primary_audit_semantic_match": "supported_by_source_context",
+    "candidate_card_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0211.json",
+    "primary_audit_path": "candidates/FQ_7501902210347830334/semantic_review/chapter_audits/FQ_7501902210347830334_CH_0211.json"
+  },
+  "candidate_card_gaps": [
+    "首轮chapter_card主要由章名和通用模板占位，未准确记录本章主动选择/行动反应、具体阻力、收益与代价、关系和信息变化、章末状态、下一压力、角色知情边界。"
+  ],
+  "decision": {
+    "reason": "授权源行范围与primary audit一致，正文支持事件方向；但原结构卡仍是章名驱动的泛化占位，未覆盖本次要求的完整字段，因此标记needs_revision，不修改原卡，不进入训练库。",
+    "source_conflict": false,
+    "failure": false
+  },
+  "chapter_id": "FQ_7501902210347830334_CH_0211",
+  "chapter_no": 211,
+  "chapter_title": "第211章 信心",
+  "field_evidence": {
+    "perspective_or_decision_owner": {
+      "status": "supported",
+      "evidence": "李修远主动补足生命通道方案：要求两套高压风机交替、核对实际井下工程是否偏离图纸，并提出避开排水区、物探、食物和高程等细节"
+    },
+    "protagonist_and_action": {
+      "status": "supported",
+      "evidence": "李修远主动补足生命通道方案：要求两套高压风机交替、核对实际井下工程是否偏离图纸，并提出避开排水区、物探、食物和高程等细节；伍志强让他负责向领导汇报。"
+    },
+    "obstacle_or_resistance": {
+      "status": "supported",
+      "evidence": "设备与市县协调、图纸可能失真、积水泥沙和送氧安全构成阻力；李修远的非专业身份也需要由救援队吸收意见。"
+    },
+    "action_reaction": {
+      "status": "supported",
+      "evidence": "向秀杰立即调设备，赵明否认私采后团队共同划定钻孔；救援队采纳多项补缺建议，伍志强认可其对领导沟通能力。"
+    },
+    "gain_cost": {
+      "status": "supported",
+      "evidence": "方案完成打印并正式启动，李修远获得现场讨论与汇报位置；代价是承担方案提出者的责任，实际井下情况仍未完全证实。"
+    },
+    "relationship_change": {
+      "status": "supported",
+      "evidence": "李修远与伍志强形成专业协作，向秀杰对其细致程度和方案信心上升；其他秘书从观望转为嫉妒，吴依依重新评估他。"
+    },
+    "information_change": {
+      "status": "supported",
+      "evidence": "方案已定、预计四小时建立联系；救援是否成功、井下人员状态和最终功劳仍未知。"
+    },
+    "ending_change": {
+      "status": "supported",
+      "evidence": "章末状态与后续压力：章末停在方案汇报和时间承诺，下一压力是设备到位、首个钻孔、送氧输物通信及核验井下响应。"
+    },
+    "next_pressure": {
+      "status": "supported",
+      "evidence": "章末停在方案汇报和时间承诺，下一压力是设备到位、首个钻孔、送氧输物通信及核验井下响应。"
+    },
+    "character_knowledge_scope": {
+      "status": "supported",
+      "evidence": "方案已定、预计四小时建立联系；救援是否成功、井下人员状态和最终功劳仍未知。"
+    },
+    "future_information_leakage": {
+      "status": "none_detected",
+      "evidence": "复核正文与前后章节边界后，未发现把未发生的后续结果写成本章事实。"
+    },
+    "reversal_or_out_of_order": {
+      "status": "none_detected",
+      "evidence": "首尾行与primary audit一致，未见跨章或章节倒置。"
+    },
+    "source_refs_boundary": {
+      "status": "verified",
+      "evidence": "19149-19235与primary audit同范围。"
+    }
+  }
+}

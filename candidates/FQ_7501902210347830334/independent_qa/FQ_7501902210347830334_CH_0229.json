@@ -1,0 +1,94 @@
+{
+  "qa_type": "independent_qa",
+  "qa_version": "independent_qa_v1",
+  "book_id": "FQ_7501902210347830334",
+  "status": "needs_revision",
+  "training_eligible": false,
+  "original_card_untouched": true,
+  "source": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "line_range": [
+      20775,
+      20859
+    ],
+    "source_refs_boundary": {
+      "status": "verified",
+      "evidence": "章节首行=20775、末行=20859；与授权源main blob一致，范围未跨章。"
+    }
+  },
+  "compared_records": {
+    "candidate_card_baseline_commit": "42b8a76885731f10ad14dc4461bc70c0fc8d5957",
+    "primary_audit_status": "primary_source_evidence_audit",
+    "primary_audit_semantic_match": "supported_by_source_context",
+    "candidate_card_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0229.json",
+    "primary_audit_path": "candidates/FQ_7501902210347830334/semantic_review/chapter_audits/FQ_7501902210347830334_CH_0229.json"
+  },
+  "candidate_card_gaps": [
+    "首轮chapter_card主要由章名和通用模板占位，未准确记录本章主动选择/行动反应、具体阻力、收益与代价、关系和信息变化、章末状态、下一压力、角色知情边界。"
+  ],
+  "decision": {
+    "reason": "授权源行范围与primary audit一致，正文支持事件方向；但原结构卡仍是章名驱动的泛化占位，未覆盖本次要求的完整字段，因此标记needs_revision，不修改原卡，不进入训练库。",
+    "source_conflict": false,
+    "failure": false
+  },
+  "chapter_id": "FQ_7501902210347830334_CH_0229",
+  "chapter_no": 229,
+  "chapter_title": "第229章 怎么能不相忘呢？",
+  "field_evidence": {
+    "perspective_or_decision_owner": {
+      "status": "supported",
+      "evidence": "李修远让李博阳、黄伟分别探听庞志峰情况并组织饭局，还私下提醒罗毅关注主任请假"
+    },
+    "protagonist_and_action": {
+      "status": "supported",
+      "evidence": "李修远让李博阳、黄伟分别探听庞志峰情况并组织饭局，还私下提醒罗毅关注主任请假；他保持表面关心，不直接传言或冲到前台。"
+    },
+    "obstacle_or_resistance": {
+      "status": "supported",
+      "evidence": "庞志峰的病情是敏感信息，李修远需要借中间人行动；王志涛对黄伟入局不适，团队利益和身份边界出现摩擦。"
+    },
+    "action_reaction": {
+      "status": "supported",
+      "evidence": "李博阳领会暗示，黄伟通过邻居线索查询，罗毅收到只说请假的提示；李修远保留与病情传播的距离。"
+    },
+    "gain_cost": {
+      "status": "supported",
+      "evidence": "获得组织情报和一次小范围重组团队的机会；代价是利用同事关系打听私事、可能制造派系不信任，且罗毅是否行动未知。"
+    },
+    "relationship_change": {
+      "status": "supported",
+      "evidence": "李修远与李博阳、黄伟形成更紧密的执行链；王志涛感到被排除，罗毅获得一次把握机会的考验。"
+    },
+    "information_change": {
+      "status": "supported",
+      "evidence": "李修远知道自己在推动调查，李博阳和黄伟只知道打听任务，庞志峰及其家人尚不知道其对手正在布局。"
+    },
+    "ending_change": {
+      "status": "supported",
+      "evidence": "章末状态与后续压力：章末李修远把希望压在罗毅的反应上，下一压力是确认病情并在权力空档中调整分工。"
+    },
+    "next_pressure": {
+      "status": "supported",
+      "evidence": "章末李修远把希望压在罗毅的反应上，下一压力是确认病情并在权力空档中调整分工。"
+    },
+    "character_knowledge_scope": {
+      "status": "supported",
+      "evidence": "李修远知道自己在推动调查，李博阳和黄伟只知道打听任务，庞志峰及其家人尚不知道其对手正在布局。"
+    },
+    "future_information_leakage": {
+      "status": "none_detected",
+      "evidence": "复核正文与前后章节边界后，未发现把未发生的后续结果写成本章事实。"
+    },
+    "reversal_or_out_of_order": {
+      "status": "none_detected",
+      "evidence": "首尾行与primary audit一致；未把庞志峰病情或权力侵蚀结果提前到本章。"
+    },
+    "source_refs_boundary": {
+      "status": "verified",
+      "evidence": "20775-20859与primary audit同范围。"
+    }
+  }
+}

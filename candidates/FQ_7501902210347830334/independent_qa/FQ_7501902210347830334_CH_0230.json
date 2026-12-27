@@ -1,0 +1,94 @@
+{
+  "qa_type": "independent_qa",
+  "qa_version": "independent_qa_v1",
+  "book_id": "FQ_7501902210347830334",
+  "status": "needs_revision",
+  "training_eligible": false,
+  "original_card_untouched": true,
+  "source": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "line_range": [
+      20860,
+      20950
+    ],
+    "source_refs_boundary": {
+      "status": "verified",
+      "evidence": "章节首行=20860、末行=20950；与授权源main blob一致，范围未跨章。"
+    }
+  },
+  "compared_records": {
+    "candidate_card_baseline_commit": "42b8a76885731f10ad14dc4461bc70c0fc8d5957",
+    "primary_audit_status": "primary_source_evidence_audit",
+    "primary_audit_semantic_match": "supported_by_source_context",
+    "candidate_card_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0230.json",
+    "primary_audit_path": "candidates/FQ_7501902210347830334/semantic_review/chapter_audits/FQ_7501902210347830334_CH_0230.json"
+  },
+  "candidate_card_gaps": [
+    "首轮chapter_card主要由章名和通用模板占位，未准确记录本章主动选择/行动反应、具体阻力、收益与代价、关系和信息变化、章末状态、下一压力、角色知情边界。"
+  ],
+  "decision": {
+    "reason": "授权源行范围与primary audit一致，正文支持事件方向；但原结构卡仍是章名驱动的泛化占位，未覆盖本次要求的完整字段，因此标记needs_revision，不修改原卡，不进入训练库。",
+    "source_conflict": false,
+    "failure": false
+  },
+  "chapter_id": "FQ_7501902210347830334_CH_0230",
+  "chapter_no": 230,
+  "chapter_title": "第230章 累倒了",
+  "field_evidence": {
+    "perspective_or_decision_owner": {
+      "status": "supported",
+      "evidence": "李修远赴饭局听取庞志峰过劳晕倒住院的消息，表面要求探望、实则让李博阳和黄伟用‘关心领导’口径扩散"
+    },
+    "protagonist_and_action": {
+      "status": "supported",
+      "evidence": "李修远赴饭局听取庞志峰过劳晕倒住院的消息，表面要求探望、实则让李博阳和黄伟用‘关心领导’口径扩散；他计划在短暂空窗期削弱庞志峰手中部分权力。"
+    },
+    "obstacle_or_resistance": {
+      "status": "supported",
+      "evidence": "庞志峰想隐瞒病情、担心住院期间失去权力；李修远不能亲自造谣，只能借中间人传话，权力争夺与隐私伤害构成阻力。"
+    },
+    "action_reaction": {
+      "status": "supported",
+      "evidence": "李博阳从医院朋友处确认过劳晕倒，黄伟解释邻居线索；两人领会李修远暗示，庞志峰妻子送客后也听到消息快速扩散。"
+    },
+    "gain_cost": {
+      "status": "supported",
+      "evidence": "获得真实缺席原因和可利用的组织空档；代价是操纵闲谈、伤害对手隐私并制造派系压力，且仍未真正拿走其权力。"
+    },
+    "relationship_change": {
+      "status": "supported",
+      "evidence": "李修远、李博阳、黄伟形成默契，王志涛因直白评论被制止；庞志峰转入防守并要求妻子对外隐瞒。"
+    },
+    "information_change": {
+      "status": "supported",
+      "evidence": "李修远知道病情与自己的布局，李博阳/黄伟知道部分传播口径，王志涛只知道表面病情；庞志峰知道有人来探望和消息已泄露，不知全部推动者。"
+    },
+    "ending_change": {
+      "status": "supported",
+      "evidence": "章末状态与后续压力：章末庞志峰在家要求继续隐瞒，下一压力是李修远推动分工调整、测试罗毅反应并面对传播的反作用。"
+    },
+    "next_pressure": {
+      "status": "supported",
+      "evidence": "章末庞志峰在家要求继续隐瞒，下一压力是李修远推动分工调整、测试罗毅反应并面对传播的反作用。"
+    },
+    "character_knowledge_scope": {
+      "status": "supported",
+      "evidence": "李修远知道病情与自己的布局，李博阳/黄伟知道部分传播口径，王志涛只知道表面病情；庞志峰知道有人来探望和消息已泄露，不知全部推动者。"
+    },
+    "future_information_leakage": {
+      "status": "none_detected",
+      "evidence": "复核正文与前后章节边界后，未发现把未发生的后续结果写成本章事实。"
+    },
+    "reversal_or_out_of_order": {
+      "status": "none_detected",
+      "evidence": "首尾行与primary audit一致；只写已获病情和布局意图，未把后续夺权或庞志峰复出写成既定结果。"
+    },
+    "source_refs_boundary": {
+      "status": "verified",
+      "evidence": "20860-20950与primary audit同范围。"
+    }
+  }
+}

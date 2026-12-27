@@ -1,0 +1,94 @@
+{
+  "qa_type": "independent_qa",
+  "qa_version": "independent_qa_v1",
+  "book_id": "FQ_7501902210347830334",
+  "status": "needs_revision",
+  "training_eligible": false,
+  "original_card_untouched": true,
+  "source": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "line_range": [
+      19323,
+      19403
+    ],
+    "source_refs_boundary": {
+      "status": "verified",
+      "evidence": "章节首行=19323、末行=19403；与授权源main blob一致，范围未跨章。"
+    }
+  },
+  "compared_records": {
+    "candidate_card_baseline_commit": "42b8a76885731f10ad14dc4461bc70c0fc8d5957",
+    "primary_audit_status": "primary_source_evidence_audit",
+    "primary_audit_semantic_match": "supported_by_source_context",
+    "candidate_card_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0213.json",
+    "primary_audit_path": "candidates/FQ_7501902210347830334/semantic_review/chapter_audits/FQ_7501902210347830334_CH_0213.json"
+  },
+  "candidate_card_gaps": [
+    "首轮chapter_card主要由章名和通用模板占位，未准确记录本章主动选择/行动反应、具体阻力、收益与代价、关系和信息变化、章末状态、下一压力、角色知情边界。"
+  ],
+  "decision": {
+    "reason": "授权源行范围与primary audit一致，正文支持事件方向；但原结构卡仍是章名驱动的泛化占位，未覆盖本次要求的完整字段，因此标记needs_revision，不修改原卡，不进入训练库。",
+    "source_conflict": false,
+    "failure": false
+  },
+  "chapter_id": "FQ_7501902210347830334_CH_0213",
+  "chapter_no": 213,
+  "chapter_title": "第213章 收获巨大",
+  "field_evidence": {
+    "perspective_or_decision_owner": {
+      "status": "supported",
+      "evidence": "李修远不贪功，返回一线并与伍志强分工"
+    },
+    "protagonist_and_action": {
+      "status": "supported",
+      "evidence": "李修远不贪功，返回一线并与伍志强分工；二、三、四个钻孔持续调整，三点分别无回应、联系五人需药品、联系两人，随后雨起，他让伍志强去查透水点、自己继续联系剩余两人。"
+    },
+    "obstacle_or_resistance": {
+      "status": "supported",
+      "evidence": "疲劳、未知钻孔偏差、药品受限和凌晨降雨增加塌方及二次透水风险；十二人中仍有两人未知。"
+    },
+    "action_reaction": {
+      "status": "supported",
+      "evidence": "领导把救援成果视为成绩，李修远获得信任和保护；三处生命通道联系十人，细雨迫使现场重新分工。"
+    },
+    "gain_cost": {
+      "status": "supported",
+      "evidence": "获得十名被困者的联系和物资支持、县市领导认可；代价是三十多个小时疲劳、承担现场决策、两名矿工和透水点仍未解决。"
+    },
+    "relationship_change": {
+      "status": "supported",
+      "evidence": "与向秀杰、云彦昌等领导的信任加深，伍志强继续把他当共同指挥；庞志峰和其他秘书转为嫉妒，吴依依更心疼。"
+    },
+    "information_change": {
+      "status": "supported",
+      "evidence": "李修远及救援队知道十人已联系、两人未联系且雨势可能加大；未知道最后两人的伤情或最终救援结果。"
+    },
+    "ending_change": {
+      "status": "supported",
+      "evidence": "章末状态与后续压力：章末由伍志强查透水点、李修远守现场联系剩余两人；下一压力是降雨下的安全、剩余两人和设备稳定。"
+    },
+    "next_pressure": {
+      "status": "supported",
+      "evidence": "章末由伍志强查透水点、李修远守现场联系剩余两人；下一压力是降雨下的安全、剩余两人和设备稳定。"
+    },
+    "character_knowledge_scope": {
+      "status": "supported",
+      "evidence": "李修远及救援队知道十人已联系、两人未联系且雨势可能加大；未知道最后两人的伤情或最终救援结果。"
+    },
+    "future_information_leakage": {
+      "status": "none_detected",
+      "evidence": "复核正文与前后章节边界后，未发现把未发生的后续结果写成本章事实。"
+    },
+    "reversal_or_out_of_order": {
+      "status": "none_detected",
+      "evidence": "首尾行与primary audit一致，十人联系与降雨分工均落在本章。"
+    },
+    "source_refs_boundary": {
+      "status": "verified",
+      "evidence": "19323-19403与primary audit同范围。"
+    }
+  }
+}

@@ -1,0 +1,94 @@
+{
+  "qa_type": "independent_qa",
+  "qa_version": "independent_qa_v1",
+  "book_id": "FQ_7501902210347830334",
+  "status": "needs_revision",
+  "training_eligible": false,
+  "original_card_untouched": true,
+  "source": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "line_range": [
+      19600,
+      19694
+    ],
+    "source_refs_boundary": {
+      "status": "verified",
+      "evidence": "章节首行=19600、末行=19694；与授权源main blob一致，范围未跨章。"
+    }
+  },
+  "compared_records": {
+    "candidate_card_baseline_commit": "42b8a76885731f10ad14dc4461bc70c0fc8d5957",
+    "primary_audit_status": "primary_source_evidence_audit",
+    "primary_audit_semantic_match": "supported_by_source_context",
+    "candidate_card_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0216.json",
+    "primary_audit_path": "candidates/FQ_7501902210347830334/semantic_review/chapter_audits/FQ_7501902210347830334_CH_0216.json"
+  },
+  "candidate_card_gaps": [
+    "首轮chapter_card主要由章名和通用模板占位，未准确记录本章主动选择/行动反应、具体阻力、收益与代价、关系和信息变化、章末状态、下一压力、角色知情边界。"
+  ],
+  "decision": {
+    "reason": "授权源行范围与primary audit一致，正文支持事件方向；但原结构卡仍是章名驱动的泛化占位，未覆盖本次要求的完整字段，因此标记needs_revision，不修改原卡，不进入训练库。",
+    "source_conflict": false,
+    "failure": false
+  },
+  "chapter_id": "FQ_7501902210347830334_CH_0216",
+  "chapter_no": 216,
+  "chapter_title": "第216章 阶段性的胜利！",
+  "field_evidence": {
+    "perspective_or_decision_owner": {
+      "status": "supported",
+      "evidence": "李修远确认最后两人回应后，在现场宣布十二人全部联系且暂无生命危险，并主动要求队伍不要懈怠、继续争分夺秒"
+    },
+    "protagonist_and_action": {
+      "status": "supported",
+      "evidence": "李修远确认最后两人回应后，在现场宣布十二人全部联系且暂无生命危险，并主动要求队伍不要懈怠、继续争分夺秒；随后向赶到现场的领导报告三位一体通道已全部建立。"
+    },
+    "obstacle_or_resistance": {
+      "status": "supported",
+      "evidence": "全部联系不等于井下已安全救出，二人有伤、降雨可能重来且排水封堵仍未完成；疲劳队伍需要重新获得希望。"
+    },
+    "action_reaction": {
+      "status": "supported",
+      "evidence": "救援队因其动员恢复士气；向秀杰、云彦昌、张景辉等领导到现场确认进展并把它视为阶段性胜利，伍志强称其有领导能力。"
+    },
+    "gain_cost": {
+      "status": "supported",
+      "evidence": "获得十二人均可通信的阶段性成果、领导公开认可和后续资源；代价是仍要负责具体救援，伤员状态和出井时间未定。"
+    },
+    "relationship_change": {
+      "status": "supported",
+      "evidence": "李修远与救援队的信任达到高点，与市县领导的政治信用进一步增加；伍志强公开把他当共同领导。"
+    },
+    "information_change": {
+      "status": "supported",
+      "evidence": "现场知道十二人联系和暂时无生命危险，仍不知道最终伤情处理、排水完成与救援时间。"
+    },
+    "ending_change": {
+      "status": "supported",
+      "evidence": "章末状态与后续压力：章末停在‘阶段性胜利’而非大获全胜；下一压力是封堵透水点、排干积水并进入井下救出十二人。"
+    },
+    "next_pressure": {
+      "status": "supported",
+      "evidence": "章末停在‘阶段性胜利’而非大获全胜；下一压力是封堵透水点、排干积水并进入井下救出十二人。"
+    },
+    "character_knowledge_scope": {
+      "status": "supported",
+      "evidence": "现场知道十二人联系和暂时无生命危险，仍不知道最终伤情处理、排水完成与救援时间。"
+    },
+    "future_information_leakage": {
+      "status": "none_detected",
+      "evidence": "复核正文与前后章节边界后，未发现把未发生的后续结果写成本章事实。"
+    },
+    "reversal_or_out_of_order": {
+      "status": "none_detected",
+      "evidence": "首尾行与primary audit一致，未把后续成功救援提前当作本章结果。"
+    },
+    "source_refs_boundary": {
+      "status": "verified",
+      "evidence": "19600-19694与primary audit同范围。"
+    }
+  }
+}

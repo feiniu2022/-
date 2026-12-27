@@ -1,0 +1,94 @@
+{
+  "qa_type": "independent_qa",
+  "qa_version": "independent_qa_v1",
+  "book_id": "FQ_7501902210347830334",
+  "status": "needs_revision",
+  "training_eligible": false,
+  "original_card_untouched": true,
+  "source": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "line_range": [
+      20229,
+      20323
+    ],
+    "source_refs_boundary": {
+      "status": "verified",
+      "evidence": "章节首行=20229、末行=20323；与授权源main blob一致，范围未跨章。"
+    }
+  },
+  "compared_records": {
+    "candidate_card_baseline_commit": "42b8a76885731f10ad14dc4461bc70c0fc8d5957",
+    "primary_audit_status": "primary_source_evidence_audit",
+    "primary_audit_semantic_match": "supported_by_source_context",
+    "candidate_card_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0223.json",
+    "primary_audit_path": "candidates/FQ_7501902210347830334/semantic_review/chapter_audits/FQ_7501902210347830334_CH_0223.json"
+  },
+  "candidate_card_gaps": [
+    "首轮chapter_card主要由章名和通用模板占位，未准确记录本章主动选择/行动反应、具体阻力、收益与代价、关系和信息变化、章末状态、下一压力、角色知情边界。"
+  ],
+  "decision": {
+    "reason": "授权源行范围与primary audit一致，正文支持事件方向；但原结构卡仍是章名驱动的泛化占位，未覆盖本次要求的完整字段，因此标记needs_revision，不修改原卡，不进入训练库。",
+    "source_conflict": false,
+    "failure": false
+  },
+  "chapter_id": "FQ_7501902210347830334_CH_0223",
+  "chapter_no": 223,
+  "chapter_title": "第223章 一句话的事",
+  "field_evidence": {
+    "perspective_or_decision_owner": {
+      "status": "supported",
+      "evidence": "李修远先保留三分口径，随后为让姐姐安心，直接致电教育局周局长询问实验小学名额"
+    },
+    "protagonist_and_action": {
+      "status": "supported",
+      "evidence": "李修远先保留三分口径，随后为让姐姐安心，直接致电教育局周局长询问实验小学名额；得到校长电话和安排路径，但仍让姐姐后续联系确认。"
+    },
+    "obstacle_or_resistance": {
+      "status": "supported",
+      "evidence": "普通家庭受报名时间、户籍和名额限制，主角要在饭点求人且不能把未办成的事说满；关系便利与制度程序形成张力。"
+    },
+    "action_reaction": {
+      "status": "supported",
+      "evidence": "周局长接听并答应向校长打招呼，李修远承诺后续请客；家人第一次直观看到权力关系的作用。"
+    },
+    "gain_cost": {
+      "status": "supported",
+      "evidence": "获得入学办理的强支持和具体联系人；代价是消耗关系、人情并暴露体制权力对家人的冲击，实际入学尚未完成。"
+    },
+    "relationship_change": {
+      "status": "supported",
+      "evidence": "李修远与周局长建立可用人情交换，姐姐姐夫对他的身份认知改变；孩子本人只关心饭菜，并不知道安排。"
+    },
+    "information_change": {
+      "status": "supported",
+      "evidence": "李修远、周局长知道电话约定，家人拿到校长号码；未写成已经报名、已经入学或绝对无变数。"
+    },
+    "ending_change": {
+      "status": "supported",
+      "evidence": "章末状态与后续压力：章末停在电话约定后的震动，下一压力是联系校长、补办报名并验证学校接受。"
+    },
+    "next_pressure": {
+      "status": "supported",
+      "evidence": "章末停在电话约定后的震动，下一压力是联系校长、补办报名并验证学校接受。"
+    },
+    "character_knowledge_scope": {
+      "status": "supported",
+      "evidence": "李修远、周局长知道电话约定，家人拿到校长号码；未写成已经报名、已经入学或绝对无变数。"
+    },
+    "future_information_leakage": {
+      "status": "none_detected",
+      "evidence": "复核正文与前后章节边界后，未发现把未发生的后续结果写成本章事实。"
+    },
+    "reversal_or_out_of_order": {
+      "status": "none_detected",
+      "evidence": "首尾行与primary audit一致；未把学校最终录取倒置到本章。"
+    },
+    "source_refs_boundary": {
+      "status": "verified",
+      "evidence": "20229-20323与primary audit同范围。"
+    }
+  }
+}

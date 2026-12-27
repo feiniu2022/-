@@ -1,0 +1,297 @@
+{
+  "qa_type": "independent_qa_summary",
+  "qa_version": "independent_qa_v1",
+  "book_id": "FQ_7501902210347830334",
+  "range": {
+    "chapter_start": 211,
+    "chapter_end": 230,
+    "count": 20
+  },
+  "candidate_card_baseline_commit": "42b8a76885731f10ad14dc4461bc70c0fc8d5957",
+  "source": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a"
+  },
+  "primary_audit": {
+    "status": "verified_present",
+    "path_pattern": "candidates/FQ_7501902210347830334/semantic_review/chapter_audits/FQ_7501902210347830334_CH_####.json",
+    "candidate_audit_commit": "4a017220cfe563210b05b02d9dc5f2a29fb6d451"
+  },
+  "counts": {
+    "verified": 0,
+    "needs_revision": 20,
+    "source_conflict": 0,
+    "failed": 0,
+    "training_eligible": 0,
+    "original_cards_modified": 0
+  },
+  "decisions": [
+    "20章逐章source_refs与primary audit行范围一致；未发现源冲突、解析失败、倒置或越章。",
+    "首轮卡均为章名驱动的通用占位，无法承载主动选择、行动反应、阻力、收益/代价、关系/信息变化、章末变化、下一压力和知情范围，故全部needs_revision。",
+    "本批仅新增独立QA，不改原卡、不进入训练库；未来信息泄漏复核均未检出，未将后续结局前置。"
+  ],
+  "chapters": [
+    {
+      "chapter_no": 211,
+      "chapter_id": "FQ_7501902210347830334_CH_0211",
+      "chapter_title": "第211章 信心",
+      "status": "needs_revision",
+      "source_line_range": [
+        19149,
+        19235
+      ],
+      "source_conflict": false,
+      "future_information_leakage": "none_detected",
+      "reversal_or_out_of_order": "none_detected"
+    },
+    {
+      "chapter_no": 212,
+      "chapter_id": "FQ_7501902210347830334_CH_0212",
+      "chapter_title": "第212章 危机和机遇",
+      "status": "needs_revision",
+      "source_line_range": [
+        19236,
+        19322
+      ],
+      "source_conflict": false,
+      "future_information_leakage": "none_detected",
+      "reversal_or_out_of_order": "none_detected"
+    },
+    {
+      "chapter_no": 213,
+      "chapter_id": "FQ_7501902210347830334_CH_0213",
+      "chapter_title": "第213章 收获巨大",
+      "status": "needs_revision",
+      "source_line_range": [
+        19323,
+        19403
+      ],
+      "source_conflict": false,
+      "future_information_leakage": "none_detected",
+      "reversal_or_out_of_order": "none_detected"
+    },
+    {
+      "chapter_no": 214,
+      "chapter_id": "FQ_7501902210347830334_CH_0214",
+      "chapter_title": "第214章 大雨",
+      "status": "needs_revision",
+      "source_line_range": [
+        19404,
+        19502
+      ],
+      "source_conflict": false,
+      "future_information_leakage": "none_detected",
+      "reversal_or_out_of_order": "none_detected"
+    },
+    {
+      "chapter_no": 215,
+      "chapter_id": "FQ_7501902210347830334_CH_0215",
+      "chapter_title": "第215章 最后两人",
+      "status": "needs_revision",
+      "source_line_range": [
+        19503,
+        19599
+      ],
+      "source_conflict": false,
+      "future_information_leakage": "none_detected",
+      "reversal_or_out_of_order": "none_detected"
+    },
+    {
+      "chapter_no": 216,
+      "chapter_id": "FQ_7501902210347830334_CH_0216",
+      "chapter_title": "第216章 阶段性的胜利！",
+      "status": "needs_revision",
+      "source_line_range": [
+        19600,
+        19694
+      ],
+      "source_conflict": false,
+      "future_information_leakage": "none_detected",
+      "reversal_or_out_of_order": "none_detected"
+    },
+    {
+      "chapter_no": 217,
+      "chapter_id": "FQ_7501902210347830334_CH_0217",
+      "chapter_title": "第217章 救援成功",
+      "status": "needs_revision",
+      "source_line_range": [
+        19695,
+        19783
+      ],
+      "source_conflict": false,
+      "future_information_leakage": "none_detected",
+      "reversal_or_out_of_order": "none_detected"
+    },
+    {
+      "chapter_no": 218,
+      "chapter_id": "FQ_7501902210347830334_CH_0218",
+      "chapter_title": "第218章 两次握手",
+      "status": "needs_revision",
+      "source_line_range": [
+        19784,
+        19878
+      ],
+      "source_conflict": false,
+      "future_information_leakage": "none_detected",
+      "reversal_or_out_of_order": "none_detected"
+    },
+    {
+      "chapter_no": 219,
+      "chapter_id": "FQ_7501902210347830334_CH_0219",
+      "chapter_title": "第219章 休息",
+      "status": "needs_revision",
+      "source_line_range": [
+        19879,
+        19965
+      ],
+      "source_conflict": false,
+      "future_information_leakage": "none_detected",
+      "reversal_or_out_of_order": "none_detected"
+    },
+    {
+      "chapter_no": 220,
+      "chapter_id": "FQ_7501902210347830334_CH_0220",
+      "chapter_title": "第220章 发酵",
+      "status": "needs_revision",
+      "source_line_range": [
+        19966,
+        20062
+      ],
+      "source_conflict": false,
+      "future_information_leakage": "none_detected",
+      "reversal_or_out_of_order": "none_detected"
+    },
+    {
+      "chapter_no": 221,
+      "chapter_id": "FQ_7501902210347830334_CH_0221",
+      "chapter_title": "第221章 选择",
+      "status": "needs_revision",
+      "source_line_range": [
+        20063,
+        20147
+      ],
+      "source_conflict": false,
+      "future_information_leakage": "none_detected",
+      "reversal_or_out_of_order": "none_detected"
+    },
+    {
+      "chapter_no": 222,
+      "chapter_id": "FQ_7501902210347830334_CH_0222",
+      "chapter_title": "第222章 我来签字",
+      "status": "needs_revision",
+      "source_line_range": [
+        20148,
+        20228
+      ],
+      "source_conflict": false,
+      "future_information_leakage": "none_detected",
+      "reversal_or_out_of_order": "none_detected"
+    },
+    {
+      "chapter_no": 223,
+      "chapter_id": "FQ_7501902210347830334_CH_0223",
+      "chapter_title": "第223章 一句话的事",
+      "status": "needs_revision",
+      "source_line_range": [
+        20229,
+        20323
+      ],
+      "source_conflict": false,
+      "future_information_leakage": "none_detected",
+      "reversal_or_out_of_order": "none_detected"
+    },
+    {
+      "chapter_no": 224,
+      "chapter_id": "FQ_7501902210347830334_CH_0224",
+      "chapter_title": "第224章 锻炼起来",
+      "status": "needs_revision",
+      "source_line_range": [
+        20324,
+        20420
+      ],
+      "source_conflict": false,
+      "future_information_leakage": "none_detected",
+      "reversal_or_out_of_order": "none_detected"
+    },
+    {
+      "chapter_no": 225,
+      "chapter_id": "FQ_7501902210347830334_CH_0225",
+      "chapter_title": "第225章 座位在台上",
+      "status": "needs_revision",
+      "source_line_range": [
+        20421,
+        20515
+      ],
+      "source_conflict": false,
+      "future_information_leakage": "none_detected",
+      "reversal_or_out_of_order": "none_detected"
+    },
+    {
+      "chapter_no": 226,
+      "chapter_id": "FQ_7501902210347830334_CH_0226",
+      "chapter_title": "第226章 一个开始",
+      "status": "needs_revision",
+      "source_line_range": [
+        20516,
+        20598
+      ],
+      "source_conflict": false,
+      "future_information_leakage": "none_detected",
+      "reversal_or_out_of_order": "none_detected"
+    },
+    {
+      "chapter_no": 227,
+      "chapter_id": "FQ_7501902210347830334_CH_0227",
+      "chapter_title": "第227章 殷殷嘱托、切切期望的回应！",
+      "status": "needs_revision",
+      "source_line_range": [
+        20599,
+        20689
+      ],
+      "source_conflict": false,
+      "future_information_leakage": "none_detected",
+      "reversal_or_out_of_order": "none_detected"
+    },
+    {
+      "chapter_no": 228,
+      "chapter_id": "FQ_7501902210347830334_CH_0228",
+      "chapter_title": "第228章 人呢？",
+      "status": "needs_revision",
+      "source_line_range": [
+        20690,
+        20774
+      ],
+      "source_conflict": false,
+      "future_information_leakage": "none_detected",
+      "reversal_or_out_of_order": "none_detected"
+    },
+    {
+      "chapter_no": 229,
+      "chapter_id": "FQ_7501902210347830334_CH_0229",
+      "chapter_title": "第229章 怎么能不相忘呢？",
+      "status": "needs_revision",
+      "source_line_range": [
+        20775,
+        20859
+      ],
+      "source_conflict": false,
+      "future_information_leakage": "none_detected",
+      "reversal_or_out_of_order": "none_detected"
+    },
+    {
+      "chapter_no": 230,
+      "chapter_id": "FQ_7501902210347830334_CH_0230",
+      "chapter_title": "第230章 累倒了",
+      "status": "needs_revision",
+      "source_line_range": [
+        20860,
+        20950
+      ],
+      "source_conflict": false,
+      "future_information_leakage": "none_detected",
+      "reversal_or_out_of_order": "none_detected"
+    }
+  ]
+}

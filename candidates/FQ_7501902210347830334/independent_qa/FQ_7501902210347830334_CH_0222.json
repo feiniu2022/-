@@ -1,0 +1,94 @@
+{
+  "qa_type": "independent_qa",
+  "qa_version": "independent_qa_v1",
+  "book_id": "FQ_7501902210347830334",
+  "status": "needs_revision",
+  "training_eligible": false,
+  "original_card_untouched": true,
+  "source": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "line_range": [
+      20148,
+      20228
+    ],
+    "source_refs_boundary": {
+      "status": "verified",
+      "evidence": "章节首行=20148、末行=20228；与授权源main blob一致，范围未跨章。"
+    }
+  },
+  "compared_records": {
+    "candidate_card_baseline_commit": "42b8a76885731f10ad14dc4461bc70c0fc8d5957",
+    "primary_audit_status": "primary_source_evidence_audit",
+    "primary_audit_semantic_match": "supported_by_source_context",
+    "candidate_card_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0222.json",
+    "primary_audit_path": "candidates/FQ_7501902210347830334/semantic_review/chapter_audits/FQ_7501902210347830334_CH_0222.json"
+  },
+  "candidate_card_gaps": [
+    "首轮chapter_card主要由章名和通用模板占位，未准确记录本章主动选择/行动反应、具体阻力、收益与代价、关系和信息变化、章末状态、下一压力、角色知情边界。"
+  ],
+  "decision": {
+    "reason": "授权源行范围与primary audit一致，正文支持事件方向；但原结构卡仍是章名驱动的泛化占位，未覆盖本次要求的完整字段，因此标记needs_revision，不修改原卡，不进入训练库。",
+    "source_conflict": false,
+    "failure": false
+  },
+  "chapter_id": "FQ_7501902210347830334_CH_0222",
+  "chapter_no": 222,
+  "chapter_title": "第222章 我来签字",
+  "field_evidence": {
+    "perspective_or_decision_owner": {
+      "status": "supported",
+      "evidence": "采访稿形成后，李修远参加俞宏宇、云彦昌的审稿场景"
+    },
+    "protagonist_and_action": {
+      "status": "supported",
+      "evidence": "采访稿形成后，李修远参加俞宏宇、云彦昌的审稿场景；俞书记决定把抢险贡献认定和提前转正报送并由自己签字。晚间面对姐姐求助，他先听取入学困难并承诺考虑。"
+    },
+    "obstacle_or_resistance": {
+      "status": "supported",
+      "evidence": "组织流程仍需报送，家庭入学请求是新议题；李修远不能把签字后的流程当成已经生效。"
+    },
+    "action_reaction": {
+      "status": "supported",
+      "evidence": "俞宏宇明确表示会签字并申报，姐姐说明房产、户籍、居住证明和报名名额问题；李修远没有马上许诺结果。"
+    },
+    "gain_cost": {
+      "status": "supported",
+      "evidence": "获得县委书记背书和提前转正的高概率路径；代价是必须处理家庭求助并承担动用关系的边界风险。"
+    },
+    "relationship_change": {
+      "status": "supported",
+      "evidence": "李修远与俞宏宇的制度关系增强；与姐姐、姐夫从未开口的求助进入直接协商，家人仍不确定能否办成。"
+    },
+    "information_change": {
+      "status": "supported",
+      "evidence": "俞、云知道采访稿和签字意向；姐姐家知道李修远可能有资源但不知道教育局答复。"
+    },
+    "ending_change": {
+      "status": "supported",
+      "evidence": "章末状态与后续压力：章末姐姐和姐夫开口求助孩子入学，下一压力是李修远决定是否以及如何联系教育局。"
+    },
+    "next_pressure": {
+      "status": "supported",
+      "evidence": "章末姐姐和姐夫开口求助孩子入学，下一压力是李修远决定是否以及如何联系教育局。"
+    },
+    "character_knowledge_scope": {
+      "status": "supported",
+      "evidence": "俞、云知道采访稿和签字意向；姐姐家知道李修远可能有资源但不知道教育局答复。"
+    },
+    "future_information_leakage": {
+      "status": "none_detected",
+      "evidence": "复核正文与前后章节边界后，未发现把未发生的后续结果写成本章事实。"
+    },
+    "reversal_or_out_of_order": {
+      "status": "none_detected",
+      "evidence": "首尾行与primary audit一致；‘我来签字’是俞书记的承诺，不是已完成的任命文件。"
+    },
+    "source_refs_boundary": {
+      "status": "verified",
+      "evidence": "20148-20228与primary audit同范围。"
+    }
+  }
+}

@@ -1,0 +1,94 @@
+{
+  "qa_type": "independent_qa",
+  "qa_version": "independent_qa_v1",
+  "book_id": "FQ_7501902210347830334",
+  "status": "needs_revision",
+  "training_eligible": false,
+  "original_card_untouched": true,
+  "source": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "line_range": [
+      20690,
+      20774
+    ],
+    "source_refs_boundary": {
+      "status": "verified",
+      "evidence": "章节首行=20690、末行=20774；与授权源main blob一致，范围未跨章。"
+    }
+  },
+  "compared_records": {
+    "candidate_card_baseline_commit": "42b8a76885731f10ad14dc4461bc70c0fc8d5957",
+    "primary_audit_status": "primary_source_evidence_audit",
+    "primary_audit_semantic_match": "supported_by_source_context",
+    "candidate_card_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0228.json",
+    "primary_audit_path": "candidates/FQ_7501902210347830334/semantic_review/chapter_audits/FQ_7501902210347830334_CH_0228.json"
+  },
+  "candidate_card_gaps": [
+    "首轮chapter_card主要由章名和通用模板占位，未准确记录本章主动选择/行动反应、具体阻力、收益与代价、关系和信息变化、章末状态、下一压力、角色知情边界。"
+  ],
+  "decision": {
+    "reason": "授权源行范围与primary audit一致，正文支持事件方向；但原结构卡仍是章名驱动的泛化占位，未覆盖本次要求的完整字段，因此标记needs_revision，不修改原卡，不进入训练库。",
+    "source_conflict": false,
+    "failure": false
+  },
+  "chapter_id": "FQ_7501902210347830334_CH_0228",
+  "chapter_no": 228,
+  "chapter_title": "第228章 人呢？",
+  "field_evidence": {
+    "perspective_or_decision_owner": {
+      "status": "supported",
+      "evidence": "李修远参加合影和考试后回单位报到，听云彦昌告知省煤科院技术认定已完成、表彰和提前转正临近"
+    },
+    "protagonist_and_action": {
+      "status": "supported",
+      "evidence": "李修远参加合影和考试后回单位报到，听云彦昌告知省煤科院技术认定已完成、表彰和提前转正临近；他提出借矿难机会关停金鑫煤矿以服务新农示范村，并在庞志峰缺席时让李博阳打听情况。"
+    },
+    "obstacle_or_resistance": {
+      "status": "supported",
+      "evidence": "新农示范村牵涉污染、部门和人事；矿井关停尚是建议，庞志峰缺席原因未知，不能把认证后表彰当已兑现。"
+    },
+    "action_reaction": {
+      "status": "supported",
+      "evidence": "云彦昌认可关停思路但说要和张副县长商量；李博阳接受探听任务，庞志峰是否生病或权力真空尚待核实。"
+    },
+    "gain_cost": {
+      "status": "supported",
+      "evidence": "获得技术认定已完成的领导口信和项目方向，打开对庞志峰缺席的情报入口；代价是关停会影响利益，主动探听可能暴露政治意图。"
+    },
+    "relationship_change": {
+      "status": "supported",
+      "evidence": "李修远与云彦昌把救援成果连接到新农项目；李博阳更明确站到其身边，庞志峰缺席让组织平衡暂时悬置。"
+    },
+    "information_change": {
+      "status": "supported",
+      "evidence": "李修远知道技术认定消息和关停设想；李博阳只知道要了解庞志峰情况，庞志峰的病情与态度仍未知。"
+    },
+    "ending_change": {
+      "status": "supported",
+      "evidence": "章末状态与后续压力：章末李修远要求打听领导家事，下一压力是获取庞志峰缺席原因并决定是否利用空档。"
+    },
+    "next_pressure": {
+      "status": "supported",
+      "evidence": "章末李修远要求打听领导家事，下一压力是获取庞志峰缺席原因并决定是否利用空档。"
+    },
+    "character_knowledge_scope": {
+      "status": "supported",
+      "evidence": "李修远知道技术认定消息和关停设想；李博阳只知道要了解庞志峰情况，庞志峰的病情与态度仍未知。"
+    },
+    "future_information_leakage": {
+      "status": "none_detected",
+      "evidence": "复核正文与前后章节边界后，未发现把未发生的后续结果写成本章事实。"
+    },
+    "reversal_or_out_of_order": {
+      "status": "none_detected",
+      "evidence": "首尾行与primary audit一致；认证完成是本章领导口信，未把表彰或转正文件提前当成事实。"
+    },
+    "source_refs_boundary": {
+      "status": "verified",
+      "evidence": "20690-20774与primary audit同范围。"
+    }
+  }
+}

@@ -1,0 +1,94 @@
+{
+  "qa_type": "independent_qa",
+  "qa_version": "independent_qa_v1",
+  "book_id": "FQ_7501902210347830334",
+  "status": "needs_revision",
+  "training_eligible": false,
+  "original_card_untouched": true,
+  "source": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "line_range": [
+      19966,
+      20062
+    ],
+    "source_refs_boundary": {
+      "status": "verified",
+      "evidence": "章节首行=19966、末行=20062；与授权源main blob一致，范围未跨章。"
+    }
+  },
+  "compared_records": {
+    "candidate_card_baseline_commit": "42b8a76885731f10ad14dc4461bc70c0fc8d5957",
+    "primary_audit_status": "primary_source_evidence_audit",
+    "primary_audit_semantic_match": "supported_by_source_context",
+    "candidate_card_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0220.json",
+    "primary_audit_path": "candidates/FQ_7501902210347830334/semantic_review/chapter_audits/FQ_7501902210347830334_CH_0220.json"
+  },
+  "candidate_card_gaps": [
+    "首轮chapter_card主要由章名和通用模板占位，未准确记录本章主动选择/行动反应、具体阻力、收益与代价、关系和信息变化、章末状态、下一压力、角色知情边界。"
+  ],
+  "decision": {
+    "reason": "授权源行范围与primary audit一致，正文支持事件方向；但原结构卡仍是章名驱动的泛化占位，未覆盖本次要求的完整字段，因此标记needs_revision，不修改原卡，不进入训练库。",
+    "source_conflict": false,
+    "failure": false
+  },
+  "chapter_id": "FQ_7501902210347830334_CH_0220",
+  "chapter_no": 220,
+  "chapter_title": "第220章 发酵",
+  "field_evidence": {
+    "perspective_or_decision_owner": {
+      "status": "supported",
+      "evidence": "李修远周末到单位与伍志强、安监局及综合科整理救援报告"
+    },
+    "protagonist_and_action": {
+      "status": "supported",
+      "evidence": "李修远周末到单位与伍志强、安监局及综合科整理救援报告；在庞志峰示弱时保持礼貌并掌握材料中心，接到云彦昌电话后准备省日报记者接待。"
+    },
+    "obstacle_or_resistance": {
+      "status": "supported",
+      "evidence": "全国首例方案的技术认证、媒体采访和政治归功尚未完成；对手态度变化和公众关注增加带来审查压力。"
+    },
+    "action_reaction": {
+      "status": "supported",
+      "evidence": "苗安承诺负责县市省安监流程及省煤科院认证，云彦昌告知省日报专访和省煤科院启动；李修远加速收尾材料并等待县长。"
+    },
+    "gain_cost": {
+      "status": "supported",
+      "evidence": "获得正式报告、技术认证和媒体关注的机会，庞志峰被迫协作；代价是公开审查、接待和材料时限，技术认证仍待结果。"
+    },
+    "relationship_change": {
+      "status": "supported",
+      "evidence": "庞志峰从压制转为低姿态协助，李修远与伍志强及安监系统形成协同；云彦昌继续把媒体任务交给他。"
+    },
+    "information_change": {
+      "status": "supported",
+      "evidence": "团队知道报告进入认证和宣传流程，李修远知道记者将来；认证是否通过、报道如何刊出尚未知。"
+    },
+    "ending_change": {
+      "status": "supported",
+      "evidence": "章末状态与后续压力：章末云彦昌让李修远进办公室，下一压力是领导决策、记者接待和技术认证。"
+    },
+    "next_pressure": {
+      "status": "supported",
+      "evidence": "章末云彦昌让李修远进办公室，下一压力是领导决策、记者接待和技术认证。"
+    },
+    "character_knowledge_scope": {
+      "status": "supported",
+      "evidence": "团队知道报告进入认证和宣传流程，李修远知道记者将来；认证是否通过、报道如何刊出尚未知。"
+    },
+    "future_information_leakage": {
+      "status": "none_detected",
+      "evidence": "复核正文与前后章节边界后，未发现把未发生的后续结果写成本章事实。"
+    },
+    "reversal_or_out_of_order": {
+      "status": "none_detected",
+      "evidence": "首尾行与primary audit一致；未把认证通过或报道成稿提前。"
+    },
+    "source_refs_boundary": {
+      "status": "verified",
+      "evidence": "19966-20062与primary audit同范围。"
+    }
+  }
+}

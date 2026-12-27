@@ -1,0 +1,94 @@
+{
+  "qa_type": "independent_qa",
+  "qa_version": "independent_qa_v1",
+  "book_id": "FQ_7501902210347830334",
+  "status": "needs_revision",
+  "training_eligible": false,
+  "original_card_untouched": true,
+  "source": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "line_range": [
+      19695,
+      19783
+    ],
+    "source_refs_boundary": {
+      "status": "verified",
+      "evidence": "章节首行=19695、末行=19783；与授权源main blob一致，范围未跨章。"
+    }
+  },
+  "compared_records": {
+    "candidate_card_baseline_commit": "42b8a76885731f10ad14dc4461bc70c0fc8d5957",
+    "primary_audit_status": "primary_source_evidence_audit",
+    "primary_audit_semantic_match": "supported_by_source_context",
+    "candidate_card_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0217.json",
+    "primary_audit_path": "candidates/FQ_7501902210347830334/semantic_review/chapter_audits/FQ_7501902210347830334_CH_0217.json"
+  },
+  "candidate_card_gaps": [
+    "首轮chapter_card主要由章名和通用模板占位，未准确记录本章主动选择/行动反应、具体阻力、收益与代价、关系和信息变化、章末状态、下一压力、角色知情边界。"
+  ],
+  "decision": {
+    "reason": "授权源行范围与primary audit一致，正文支持事件方向；但原结构卡仍是章名驱动的泛化占位，未覆盖本次要求的完整字段，因此标记needs_revision，不修改原卡，不进入训练库。",
+    "source_conflict": false,
+    "failure": false
+  },
+  "chapter_id": "FQ_7501902210347830334_CH_0217",
+  "chapter_no": 217,
+  "chapter_title": "第217章 救援成功",
+  "field_evidence": {
+    "perspective_or_decision_owner": {
+      "status": "supported",
+      "evidence": "李修远参与从封堵、排水到下井搜救的全过程"
+    },
+    "protagonist_and_action": {
+      "status": "supported",
+      "evidence": "李修远参与从封堵、排水到下井搜救的全过程；十二人全部救出后，他在采访和庆功宴上淡化个人功劳，强调领导决策和各方支持，并接受总结救援过程的任务。"
+    },
+    "obstacle_or_resistance": {
+      "status": "supported",
+      "evidence": "救出人员有胳膊、腿、头部伤和发烧，且救援成果要经媒体、家属和领导公开处理；个人荣誉与体制分寸存在张力。"
+    },
+    "action_reaction": {
+      "status": "supported",
+      "evidence": "三名先被救、积水排干后救出九人；向秀杰宣布三位一体生命通道为全国首例并要求总结表彰，李修远被邀请坐主桌。"
+    },
+    "gain_cost": {
+      "status": "supported",
+      "evidence": "获得十二人无生命危险的成功救援、公共认可和总结表彰入口；代价是伤员仍需治疗、身体极度疲惫、成果进入宣传和政治分配。"
+    },
+    "relationship_change": {
+      "status": "supported",
+      "evidence": "领导与李修远关系显著上升，家属从激动转为感谢；他与伍志强共同被认可，但主角开始承担媒体和报告义务。"
+    },
+    "information_change": {
+      "status": "supported",
+      "evidence": "本章知道十二人获救及后续总结要求；未提前写出省煤科院认证、提前转正或具体表彰结果。"
+    },
+    "ending_change": {
+      "status": "supported",
+      "evidence": "章末状态与后续压力：章末向秀杰离开前特意寻找李修远，下一压力是向市长交办总结、媒体曝光与领导关系延续。"
+    },
+    "next_pressure": {
+      "status": "supported",
+      "evidence": "章末向秀杰离开前特意寻找李修远，下一压力是向市长交办总结、媒体曝光与领导关系延续。"
+    },
+    "character_knowledge_scope": {
+      "status": "supported",
+      "evidence": "本章知道十二人获救及后续总结要求；未提前写出省煤科院认证、提前转正或具体表彰结果。"
+    },
+    "future_information_leakage": {
+      "status": "none_detected",
+      "evidence": "复核正文与前后章节边界后，未发现把未发生的后续结果写成本章事实。"
+    },
+    "reversal_or_out_of_order": {
+      "status": "none_detected",
+      "evidence": "首尾行与primary audit一致，救援成功、采访和总结任务均在本章内完成。"
+    },
+    "source_refs_boundary": {
+      "status": "verified",
+      "evidence": "19695-19783与primary audit同范围。"
+    }
+  }
+}

@@ -1,0 +1,94 @@
+{
+  "qa_type": "independent_qa",
+  "qa_version": "independent_qa_v1",
+  "book_id": "FQ_7501902210347830334",
+  "status": "needs_revision",
+  "training_eligible": false,
+  "original_card_untouched": true,
+  "source": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "line_range": [
+      19503,
+      19599
+    ],
+    "source_refs_boundary": {
+      "status": "verified",
+      "evidence": "章节首行=19503、末行=19599；与授权源main blob一致，范围未跨章。"
+    }
+  },
+  "compared_records": {
+    "candidate_card_baseline_commit": "42b8a76885731f10ad14dc4461bc70c0fc8d5957",
+    "primary_audit_status": "primary_source_evidence_audit",
+    "primary_audit_semantic_match": "supported_by_source_context",
+    "candidate_card_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0215.json",
+    "primary_audit_path": "candidates/FQ_7501902210347830334/semantic_review/chapter_audits/FQ_7501902210347830334_CH_0215.json"
+  },
+  "candidate_card_gaps": [
+    "首轮chapter_card主要由章名和通用模板占位，未准确记录本章主动选择/行动反应、具体阻力、收益与代价、关系和信息变化、章末状态、下一压力、角色知情边界。"
+  ],
+  "decision": {
+    "reason": "授权源行范围与primary audit一致，正文支持事件方向；但原结构卡仍是章名驱动的泛化占位，未覆盖本次要求的完整字段，因此标记needs_revision，不修改原卡，不进入训练库。",
+    "source_conflict": false,
+    "failure": false
+  },
+  "chapter_id": "FQ_7501902210347830334_CH_0215",
+  "chapter_no": 215,
+  "chapter_title": "第215章 最后两人",
+  "field_evidence": {
+    "perspective_or_decision_owner": {
+      "status": "supported",
+      "evidence": "李修远连续处理线路、排水、塌方和供氧故障"
+    },
+    "protagonist_and_action": {
+      "status": "supported",
+      "evidence": "李修远连续处理线路、排水、塌方和供氧故障；雨势导致电力不足时，他选择停止钻孔、优先封堵地表保住已联系的十人，雨小后用防滑底座和激光矫正恢复钻探，下午打通最后采空区并坚持监听。"
+    },
+    "obstacle_or_resistance": {
+      "status": "supported",
+      "evidence": "暴雨造成泥沙堵塞、线路中断、岩层软化、低能见度和钻孔偏移；继续搜两人会危及十人的既有生命通道。"
+    },
+    "action_reaction": {
+      "status": "supported",
+      "evidence": "伍志强支持停止钻孔的艰难决定；雨停后设备恢复，最后一个孔迟迟无回应，等待近半小时才听到回声。"
+    },
+    "gain_cost": {
+      "status": "supported",
+      "evidence": "保住十个已建立通道并最终听到最后两人的回应；代价是暂时放弃两人、承担道德和指挥压力，李修远身体湿透且连续不休。"
+    },
+    "relationship_change": {
+      "status": "supported",
+      "evidence": "李修远和伍志强在关键取舍上形成一致指挥；吴依依送饭并关心其安全，救援队仍服从其现场判断。"
+    },
+    "information_change": {
+      "status": "supported",
+      "evidence": "本章结束只证明最后两人有响应，不提前写出伤情、人数确认或全部联系结论。"
+    },
+    "ending_change": {
+      "status": "supported",
+      "evidence": "章末状态与后续压力：章末以监听组听到回应收束；下一压力是复核最后两人的安全状态并宣布是否全部建立生命通道。"
+    },
+    "next_pressure": {
+      "status": "supported",
+      "evidence": "章末以监听组听到回应收束；下一压力是复核最后两人的安全状态并宣布是否全部建立生命通道。"
+    },
+    "character_knowledge_scope": {
+      "status": "supported",
+      "evidence": "本章结束只证明最后两人有响应，不提前写出伤情、人数确认或全部联系结论。"
+    },
+    "future_information_leakage": {
+      "status": "none_detected",
+      "evidence": "复核正文与前后章节边界后，未发现把未发生的后续结果写成本章事实。"
+    },
+    "reversal_or_out_of_order": {
+      "status": "none_detected",
+      "evidence": "首尾行与primary audit一致；最后回应停在本章，未把第216章的伤情确认提前。"
+    },
+    "source_refs_boundary": {
+      "status": "verified",
+      "evidence": "19503-19599与primary audit同范围。"
+    }
+  }
+}

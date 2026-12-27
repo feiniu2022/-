@@ -1,0 +1,94 @@
+{
+  "qa_type": "independent_qa",
+  "qa_version": "independent_qa_v1",
+  "book_id": "FQ_7501902210347830334",
+  "status": "needs_revision",
+  "training_eligible": false,
+  "original_card_untouched": true,
+  "source": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "line_range": [
+      19236,
+      19322
+    ],
+    "source_refs_boundary": {
+      "status": "verified",
+      "evidence": "章节首行=19236、末行=19322；与授权源main blob一致，范围未跨章。"
+    }
+  },
+  "compared_records": {
+    "candidate_card_baseline_commit": "42b8a76885731f10ad14dc4461bc70c0fc8d5957",
+    "primary_audit_status": "primary_source_evidence_audit",
+    "primary_audit_semantic_match": "supported_by_source_context",
+    "candidate_card_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0212.json",
+    "primary_audit_path": "candidates/FQ_7501902210347830334/semantic_review/chapter_audits/FQ_7501902210347830334_CH_0212.json"
+  },
+  "candidate_card_gaps": [
+    "首轮chapter_card主要由章名和通用模板占位，未准确记录本章主动选择/行动反应、具体阻力、收益与代价、关系和信息变化、章末状态、下一压力、角色知情边界。"
+  ],
+  "decision": {
+    "reason": "授权源行范围与primary audit一致，正文支持事件方向；但原结构卡仍是章名驱动的泛化占位，未覆盖本次要求的完整字段，因此标记needs_revision，不修改原卡，不进入训练库。",
+    "source_conflict": false,
+    "failure": false
+  },
+  "chapter_id": "FQ_7501902210347830334_CH_0212",
+  "chapter_no": 212,
+  "chapter_title": "第212章 危机和机遇",
+  "field_evidence": {
+    "perspective_or_decision_owner": {
+      "status": "supported",
+      "evidence": "李修远加入救援队现场协调，先等待监听反馈，发现迟迟无回应后准备调整钻孔"
+    },
+    "protagonist_and_action": {
+      "status": "supported",
+      "evidence": "李修远加入救援队现场协调，先等待监听反馈，发现迟迟无回应后准备调整钻孔；收到一声敲击后要求再次投放物资，以一声和五声确认三人安全，再回指挥部报告。"
+    },
+    "obstacle_or_resistance": {
+      "status": "supported",
+      "evidence": "首次钻孔无回声、时间逼近二十四小时且设备与通讯受限；方案初步成功仍不等于全部人员获救。"
+    },
+    "action_reaction": {
+      "status": "supported",
+      "evidence": "第一次敲击被解释为安全待援，复核后确认三人均安全；伍志强和领导据此支持继续推进，向秀杰承诺请功。"
+    },
+    "gain_cost": {
+      "status": "supported",
+      "evidence": "建立首个生命通道并确认三名矿工安全，方案从设想变成可重复方法；代价是主角继续承受现场协调和结果责任，其他九人仍未知。"
+    },
+    "relationship_change": {
+      "status": "supported",
+      "evidence": "伍志强由共同承压转为信任其判断；向秀杰看到可复制的救援成绩；张景辉主要关心政治后果，信息层级不同。"
+    },
+    "information_change": {
+      "status": "supported",
+      "evidence": "救援队和李修远知道首个三人点已确认，领导知道该点安全；没有把其他九人的结果当成事实。"
+    },
+    "ending_change": {
+      "status": "supported",
+      "evidence": "章末状态与后续压力：章末明确危机可能转为机遇，但只确认一个点；下一压力是继续钻孔、联系其余被困者并承担新方案成败。"
+    },
+    "next_pressure": {
+      "status": "supported",
+      "evidence": "章末明确危机可能转为机遇，但只确认一个点；下一压力是继续钻孔、联系其余被困者并承担新方案成败。"
+    },
+    "character_knowledge_scope": {
+      "status": "supported",
+      "evidence": "救援队和李修远知道首个三人点已确认，领导知道该点安全；没有把其他九人的结果当成事实。"
+    },
+    "future_information_leakage": {
+      "status": "none_detected",
+      "evidence": "复核正文与前后章节边界后，未发现把未发生的后续结果写成本章事实。"
+    },
+    "reversal_or_out_of_order": {
+      "status": "none_detected",
+      "evidence": "首尾行与primary audit一致，响应确认没有被提前移到下一章。"
+    },
+    "source_refs_boundary": {
+      "status": "verified",
+      "evidence": "19236-19322与primary audit同范围。"
+    }
+  }
+}

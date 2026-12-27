@@ -1,0 +1,94 @@
+{
+  "qa_type": "independent_qa",
+  "qa_version": "independent_qa_v1",
+  "book_id": "FQ_7501902210347830334",
+  "status": "needs_revision",
+  "training_eligible": false,
+  "original_card_untouched": true,
+  "source": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "line_range": [
+      19784,
+      19878
+    ],
+    "source_refs_boundary": {
+      "status": "verified",
+      "evidence": "章节首行=19784、末行=19878；与授权源main blob一致，范围未跨章。"
+    }
+  },
+  "compared_records": {
+    "candidate_card_baseline_commit": "42b8a76885731f10ad14dc4461bc70c0fc8d5957",
+    "primary_audit_status": "primary_source_evidence_audit",
+    "primary_audit_semantic_match": "supported_by_source_context",
+    "candidate_card_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0218.json",
+    "primary_audit_path": "candidates/FQ_7501902210347830334/semantic_review/chapter_audits/FQ_7501902210347830334_CH_0218.json"
+  },
+  "candidate_card_gaps": [
+    "首轮chapter_card主要由章名和通用模板占位，未准确记录本章主动选择/行动反应、具体阻力、收益与代价、关系和信息变化、章末状态、下一压力、角色知情边界。"
+  ],
+  "decision": {
+    "reason": "授权源行范围与primary audit一致，正文支持事件方向；但原结构卡仍是章名驱动的泛化占位，未覆盖本次要求的完整字段，因此标记needs_revision，不修改原卡，不进入训练库。",
+    "source_conflict": false,
+    "failure": false
+  },
+  "chapter_id": "FQ_7501902210347830334_CH_0218",
+  "chapter_no": 218,
+  "chapter_title": "第218章 两次握手",
+  "field_evidence": {
+    "perspective_or_decision_owner": {
+      "status": "supported",
+      "evidence": "李修远接受向秀杰关于总结材料的交办并保证完成"
+    },
+    "protagonist_and_action": {
+      "status": "supported",
+      "evidence": "李修远接受向秀杰关于总结材料的交办并保证完成；向市长主动握手后，俞宏宇又握手，他随后听从云彦昌安排回家休息。"
+    },
+    "obstacle_or_resistance": {
+      "status": "supported",
+      "evidence": "任务明确但报告尚未形成，连续救援造成严重疲劳；市县领导示好也带来更高期待。"
+    },
+    "action_reaction": {
+      "status": "supported",
+      "evidence": "向秀杰要求重点总结三位一体方案并约定总结表彰会再见，俞宏宇以握手表达认可；云彦昌要求休息后再与伍志强整理材料。"
+    },
+    "gain_cost": {
+      "status": "supported",
+      "evidence": "获得市领导和县委书记的公开信任、关系资本和休息安排；代价是必须完成正式总结，且家中另有待解决的入学问题。"
+    },
+    "relationship_change": {
+      "status": "supported",
+      "evidence": "李修远与向秀杰、俞宏宇的关系由工作接触升级为直接认可；云彦昌把他视为未来臂膀，家人开始看到其疲惫和风险。"
+    },
+    "information_change": {
+      "status": "supported",
+      "evidence": "领导知道要写总结，李修远知道握手的政治含义；家人只知他参与救援且平安，不知后续认证与转正。"
+    },
+    "ending_change": {
+      "status": "supported",
+      "evidence": "章末状态与后续压力：章末引出姐姐夫妇为孩子入学发愁，下一压力是恢复体力、完成总结并处理家庭求助。"
+    },
+    "next_pressure": {
+      "status": "supported",
+      "evidence": "章末引出姐姐夫妇为孩子入学发愁，下一压力是恢复体力、完成总结并处理家庭求助。"
+    },
+    "character_knowledge_scope": {
+      "status": "supported",
+      "evidence": "领导知道要写总结，李修远知道握手的政治含义；家人只知他参与救援且平安，不知后续认证与转正。"
+    },
+    "future_information_leakage": {
+      "status": "none_detected",
+      "evidence": "复核正文与前后章节边界后，未发现把未发生的后续结果写成本章事实。"
+    },
+    "reversal_or_out_of_order": {
+      "status": "none_detected",
+      "evidence": "首尾行与primary audit一致，未把家庭请求的解决提前。"
+    },
+    "source_refs_boundary": {
+      "status": "verified",
+      "evidence": "19784-19878与primary audit同范围。"
+    }
+  }
+}

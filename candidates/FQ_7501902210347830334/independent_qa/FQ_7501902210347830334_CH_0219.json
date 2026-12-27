@@ -1,0 +1,94 @@
+{
+  "qa_type": "independent_qa",
+  "qa_version": "independent_qa_v1",
+  "book_id": "FQ_7501902210347830334",
+  "status": "needs_revision",
+  "training_eligible": false,
+  "original_card_untouched": true,
+  "source": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "line_range": [
+      19879,
+      19965
+    ],
+    "source_refs_boundary": {
+      "status": "verified",
+      "evidence": "章节首行=19879、末行=19965；与授权源main blob一致，范围未跨章。"
+    }
+  },
+  "compared_records": {
+    "candidate_card_baseline_commit": "42b8a76885731f10ad14dc4461bc70c0fc8d5957",
+    "primary_audit_status": "primary_source_evidence_audit",
+    "primary_audit_semantic_match": "supported_by_source_context",
+    "candidate_card_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0219.json",
+    "primary_audit_path": "candidates/FQ_7501902210347830334/semantic_review/chapter_audits/FQ_7501902210347830334_CH_0219.json"
+  },
+  "candidate_card_gaps": [
+    "首轮chapter_card主要由章名和通用模板占位，未准确记录本章主动选择/行动反应、具体阻力、收益与代价、关系和信息变化、章末状态、下一压力、角色知情边界。"
+  ],
+  "decision": {
+    "reason": "授权源行范围与primary audit一致，正文支持事件方向；但原结构卡仍是章名驱动的泛化占位，未覆盖本次要求的完整字段，因此标记needs_revision，不修改原卡，不进入训练库。",
+    "source_conflict": false,
+    "failure": false
+  },
+  "chapter_id": "FQ_7501902210347830334_CH_0219",
+  "chapter_no": 219,
+  "chapter_title": "第219章 休息",
+  "field_evidence": {
+    "perspective_or_decision_owner": {
+      "status": "supported",
+      "evidence": "李修远回家后只简述救援已完便洗澡睡觉"
+    },
+    "protagonist_and_action": {
+      "status": "supported",
+      "evidence": "李修远回家后只简述救援已完便洗澡睡觉；恢复后先吃饭，再开始在家整理生命通道救援过程，写到一半又疲惫休息，第二天晨练并接伍志强电话约定总结。"
+    },
+    "obstacle_or_resistance": {
+      "status": "supported",
+      "evidence": "家庭面临孩子入学程序和名额问题，主角体力透支；救援材料需要在恢复与工作之间安排。"
+    },
+    "action_reaction": {
+      "status": "supported",
+      "evidence": "李修远选择报喜不报忧、不立即介入姐姐的入学难题，优先恢复并启动报告；伍志强来电把他拉回正式总结流程。"
+    },
+    "gain_cost": {
+      "status": "supported",
+      "evidence": "获得充分休息和报告草稿起点；代价是家人仍未解决入学、主角对救援风险只报喜不报忧，材料尚未完成。"
+    },
+    "relationship_change": {
+      "status": "supported",
+      "evidence": "家人从担心转为确认其一线参与和安全；与伍志强保持总结协作，云彦昌因疲劳尚未露面。"
+    },
+    "information_change": {
+      "status": "supported",
+      "evidence": "本章可见李修远写报告，叙事还提到方案的制度影响；当前行动上仅约定与伍志强总结，未把认证结果当已完成任务。"
+    },
+    "ending_change": {
+      "status": "supported",
+      "evidence": "章末状态与后续压力：章末伍志强来电约定当天总结，下一压力是进入单位整理材料并面对媒体/技术认证。"
+    },
+    "next_pressure": {
+      "status": "supported",
+      "evidence": "章末伍志强来电约定当天总结，下一压力是进入单位整理材料并面对媒体/技术认证。"
+    },
+    "character_knowledge_scope": {
+      "status": "supported",
+      "evidence": "本章可见李修远写报告，叙事还提到方案的制度影响；当前行动上仅约定与伍志强总结，未把认证结果当已完成任务。"
+    },
+    "future_information_leakage": {
+      "status": "none_detected",
+      "evidence": "复核正文与前后章节边界后，未发现把未发生的后续结果写成本章事实。"
+    },
+    "reversal_or_out_of_order": {
+      "status": "none_detected",
+      "evidence": "首尾行与primary audit一致；制度影响属于叙事说明，未被写成已完成的当前认证。"
+    },
+    "source_refs_boundary": {
+      "status": "verified",
+      "evidence": "19879-19965与primary audit同范围。"
+    }
+  }
+}
