@@ -1,0 +1,22 @@
+{
+  "book_id": "FQ_7670623561408597016",
+  "source_sha": "16b9dc5f2cf5116606fe3f0d7b15c1815282f27d",
+  "verified_at": "2026-12-27",
+  "method": "independent second-pass structural verifier over source headings/body lengths and uploaded chapter_cards.jsonl",
+  "checks": {
+    "row_count": true,
+    "ids_contiguous": true,
+    "titles_match": true,
+    "body_present": true,
+    "abstract_only": true,
+    "copied_source_ngrams": false,
+    "char_count_recorded": true,
+    "category_derivation_consistent": true
+  },
+  "failure_count": 0,
+  "failures": [],
+  "rows_verified": 280,
+  "semantic_model_reviewed": 0,
+  "result": "pass_structural_with_metadata_note",
+  "note": "通过结构一致性与抽象性检查，不等价于人工文学质量评审或真实外部模型判定。"
+}
