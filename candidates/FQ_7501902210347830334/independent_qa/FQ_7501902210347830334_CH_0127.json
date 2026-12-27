@@ -1,0 +1,78 @@
+{
+  "qa_type": "independent_qa",
+  "qa_version": "independent_qa_v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0127",
+  "chapter_no": 127,
+  "chapter_title": "第127章 大新闻",
+  "status": "needs_revision",
+  "training_eligible": false,
+  "original_card_untouched": true,
+  "source": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "line_range": [
+      11271,
+      11353
+    ],
+    "source_refs_boundary": {
+      "status": "verified",
+      "evidence": "章节首行=11271、末行=11353；与授权源blob一致，范围未跨章。"
+    }
+  },
+  "compared_records": {
+    "candidate_card_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0127.json",
+    "candidate_card_baseline_commit": "bc3b692bb4a1b221a3020962d04e61da2d58e2bc",
+    "primary_audit_path": "candidates/FQ_7501902210347830334/semantic_review/chapter_audits/FQ_7501902210347830334_CH_0127.json",
+    "primary_audit_status": "primary_source_evidence_audit",
+    "primary_audit_semantic_match": "supported_by_source_context"
+  },
+  "field_evidence": {
+    "protagonist_and_action": {
+      "status": "supported",
+      "evidence": "李修远／云彦昌／王志涛：李修远在坚持日常锻炼后获得云彦昌注意，同时交付煤矿整改资料；得知彭明杰被召见后让王志涛继续观察。"
+    },
+    "obstacle_or_resistance": {
+      "status": "supported",
+      "evidence": "主角缺少显赫学历关系，且只能从外部动静推测秘书筛选。"
+    },
+    "gain_cost": {
+      "status": "supported",
+      "evidence": "收益：此前训练行为兑现为县长对他的初步注意，资料工作也完成；竞争出现即时动态。 代价：被领导注意也提高了暴露风险，等待消息造成焦虑并引起曲辉的敌意。"
+    },
+    "relationship_change": {
+      "status": "supported",
+      "evidence": "云彦昌与李修远从陌生擦肩转为有印象的观察关系；王志涛成为信息回传者。"
+    },
+    "information_change": {
+      "status": "supported",
+      "evidence": "云彦昌只知道见过一个坚持跑步的年轻人，不知道其求职意图；李修远知道自己被观察的可能，不知彭明杰面谈结果。"
+    },
+    "ending_change": {
+      "status": "supported",
+      "evidence": "彭明杰进县长办公室成为待核实消息，秘书人选仍未定。"
+    },
+    "next_pressure": {
+      "status": "supported",
+      "evidence": "核对面谈对象和顺序，并等待自己的机会。"
+    },
+    "character_knowledge_scope": {
+      "status": "supported",
+      "evidence": "领导的‘欣赏’与秘书选定必须分开；王志涛传回的是观察到的动静。"
+    },
+    "future_information_leakage": {
+      "status": "none_detected",
+      "evidence": "没有把云彦昌的内部评价或选择结果提前交给李修远。"
+    }
+  },
+  "candidate_card_gaps": [
+    "首轮chapter_card主要由章名和通用模板占位，未准确记录本章主动选择、具体阻力、收益/代价、关系与信息变化、章末状态、下一压力及角色知情边界。"
+  ],
+  "decision": {
+    "reason": "授权源行范围与首轮primary audit均可支持本章事件，但原结构卡仍是章名驱动的泛化占位，未覆盖本次要求的完整字段；因此标记needs_revision，不修改原卡，不进入训练库。",
+    "source_conflict": false,
+    "failure": false
+  }
+}

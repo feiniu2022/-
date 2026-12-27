@@ -1,0 +1,78 @@
+{
+  "qa_type": "independent_qa",
+  "qa_version": "independent_qa_v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0119",
+  "chapter_no": 119,
+  "chapter_title": "第119章 公示",
+  "status": "needs_revision",
+  "training_eligible": false,
+  "original_card_untouched": true,
+  "source": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "line_range": [
+      10567,
+      10665
+    ],
+    "source_refs_boundary": {
+      "status": "verified",
+      "evidence": "章节首行=10567、末行=10665；与授权源blob一致，范围未跨章。"
+    }
+  },
+  "compared_records": {
+    "candidate_card_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0119.json",
+    "candidate_card_baseline_commit": "09248c2d04ca62967d23967b92de1a0ca5a36271",
+    "primary_audit_path": "candidates/FQ_7501902210347830334/semantic_review/chapter_audits/FQ_7501902210347830334_CH_0119.json",
+    "primary_audit_status": "primary_source_evidence_audit",
+    "primary_audit_semantic_match": "supported_by_source_context"
+  },
+  "field_evidence": {
+    "protagonist_and_action": {
+      "status": "supported",
+      "evidence": "李修远与办公室同事：同事围绕谷凡蕾能否扶正进行猜测，李修远保持保守并隐藏自己为新县长准备的真实目的。"
+    },
+    "obstacle_or_resistance": {
+      "status": "supported",
+      "evidence": "市里常委会议尚未落地，领导表情和小道消息都不可靠。"
+    },
+    "gain_cost": {
+      "status": "supported",
+      "evidence": "收益：获得云彦昌拟任代县长的正式公示及公示期限。 代价：谷凡蕾落选改变吴依依等人的前途预期，秘书竞争进入新阶段。"
+    },
+    "relationship_change": {
+      "status": "supported",
+      "evidence": "同事形成围绕任命的临时共同观察，李修远仍与他们保持信息距离。"
+    },
+    "information_change": {
+      "status": "supported",
+      "evidence": "公示确认人选和时间表，但秘书人选、到任日仍未确定。"
+    },
+    "ending_change": {
+      "status": "supported",
+      "evidence": "云彦昌的任命信息公开，办公室开始倒计时，秘书选择仍开放。"
+    },
+    "next_pressure": {
+      "status": "supported",
+      "evidence": "新县长到任、考察人选并争取接触。"
+    },
+    "character_knowledge_scope": {
+      "status": "supported",
+      "evidence": "李修远知道自己的准备已在进行；同事只知道他和其他人一样等待公示。"
+    },
+    "future_information_leakage": {
+      "status": "none_detected",
+      "evidence": "没有把‘云彦昌会注意李修远’或秘书结果提前泄露。"
+    }
+  },
+  "candidate_card_gaps": [
+    "首轮chapter_card主要由章名和通用模板占位，未准确记录本章主动选择、具体阻力、收益/代价、关系与信息变化、章末状态、下一压力及角色知情边界。"
+  ],
+  "decision": {
+    "reason": "授权源行范围与首轮primary audit均可支持本章事件，但原结构卡仍是章名驱动的泛化占位，未覆盖本次要求的完整字段；因此标记needs_revision，不修改原卡，不进入训练库。",
+    "source_conflict": false,
+    "failure": false
+  }
+}

@@ -1,0 +1,78 @@
+{
+  "qa_type": "independent_qa",
+  "qa_version": "independent_qa_v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0124",
+  "chapter_no": 124,
+  "chapter_title": "第124章 上任",
+  "status": "needs_revision",
+  "training_eligible": false,
+  "original_card_untouched": true,
+  "source": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "line_range": [
+      10994,
+      11082
+    ],
+    "source_refs_boundary": {
+      "status": "verified",
+      "evidence": "章节首行=10994、末行=11082；与授权源blob一致，范围未跨章。"
+    }
+  },
+  "compared_records": {
+    "candidate_card_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0124.json",
+    "candidate_card_baseline_commit": "bc3b692bb4a1b221a3020962d04e61da2d58e2bc",
+    "primary_audit_path": "candidates/FQ_7501902210347830334/semantic_review/chapter_audits/FQ_7501902210347830334_CH_0124.json",
+    "primary_audit_status": "primary_source_evidence_audit",
+    "primary_audit_semantic_match": "supported_by_source_context"
+  },
+  "field_evidence": {
+    "protagonist_and_action": {
+      "status": "supported",
+      "evidence": "云彦昌：到任后他先熟悉县情和工作安排，决定沿用原车，暂缓司机与秘书人选，先观察工作。"
+    },
+    "obstacle_or_resistance": {
+      "status": "supported",
+      "evidence": "新县情况复杂、资料和日常事务密集，身边人选关系到长期信任。"
+    },
+    "gain_cost": {
+      "status": "supported",
+      "evidence": "收益：县长身份正式落地，秘书和司机岗位继续开放，李修远等人仍有机会。 代价：云彦昌暂时承担亲自处理行程的负担，无法立即分担事务。"
+    },
+    "relationship_change": {
+      "status": "supported",
+      "evidence": "云彦昌与庞志峰建立上下级汇报关系，但未对候选人作承诺。"
+    },
+    "information_change": {
+      "status": "supported",
+      "evidence": "云彦昌了解办公室和县情安排，办公室只知道他暂不定人选。"
+    },
+    "ending_change": {
+      "status": "supported",
+      "evidence": "上任第一天结束于‘先熟悉再选人’，筛选尚未真正完成。"
+    },
+    "next_pressure": {
+      "status": "supported",
+      "evidence": "通过面谈和日常观察评估秘书候选人。"
+    },
+    "character_knowledge_scope": {
+      "status": "supported",
+      "evidence": "李修远只知道新县长到任和岗位未定，不知道云彦昌的内在偏好。"
+    },
+    "future_information_leakage": {
+      "status": "none_detected",
+      "evidence": "没有把后续对李修远的个人识别提前放入本章。"
+    }
+  },
+  "candidate_card_gaps": [
+    "首轮chapter_card主要由章名和通用模板占位，未准确记录本章主动选择、具体阻力、收益/代价、关系与信息变化、章末状态、下一压力及角色知情边界。"
+  ],
+  "decision": {
+    "reason": "授权源行范围与首轮primary audit均可支持本章事件，但原结构卡仍是章名驱动的泛化占位，未覆盖本次要求的完整字段；因此标记needs_revision，不修改原卡，不进入训练库。",
+    "source_conflict": false,
+    "failure": false
+  }
+}

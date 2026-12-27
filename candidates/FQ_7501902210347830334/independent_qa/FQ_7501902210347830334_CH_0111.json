@@ -1,0 +1,78 @@
+{
+  "qa_type": "independent_qa",
+  "qa_version": "independent_qa_v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0111",
+  "chapter_no": 111,
+  "chapter_title": "第111章 找回来",
+  "status": "needs_revision",
+  "training_eligible": false,
+  "original_card_untouched": true,
+  "source": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "line_range": [
+      9857,
+      9951
+    ],
+    "source_refs_boundary": {
+      "status": "verified",
+      "evidence": "章节首行=9857、末行=9951；与授权源blob一致，范围未跨章。"
+    }
+  },
+  "compared_records": {
+    "candidate_card_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0111.json",
+    "candidate_card_baseline_commit": "09248c2d04ca62967d23967b92de1a0ca5a36271",
+    "primary_audit_path": "candidates/FQ_7501902210347830334/semantic_review/chapter_audits/FQ_7501902210347830334_CH_0111.json",
+    "primary_audit_status": "primary_source_evidence_audit",
+    "primary_audit_semantic_match": "supported_by_source_context"
+  },
+  "field_evidence": {
+    "protagonist_and_action": {
+      "status": "supported",
+      "evidence": "李修远：他先考虑把经办人推出去，随后因连带责任和对支持者的信用顾虑改变判断，转而寻找能维持会议的补救办法。"
+    },
+    "obstacle_or_resistance": {
+      "status": "supported",
+      "evidence": "会议通知地点出现冲突，开会临近且责任归属不明；现成文件无法证明哪一份是真实版本。"
+    },
+    "gain_cost": {
+      "status": "supported",
+      "evidence": "收益：识别到文件存在可疑变动并形成补救方向。 代价：开始考虑伪造或替换材料，承担纪律、诚信与牵连风险。"
+    },
+    "relationship_change": {
+      "status": "supported",
+      "evidence": "李修远与王志涛由上下游同事转为共同处理危机；王志涛依赖其判断。"
+    },
+    "information_change": {
+      "status": "supported",
+      "evidence": "李修远知道王志涛手里的地点与其记忆不符，但尚未知道谁改动了文件。"
+    },
+    "ending_change": {
+      "status": "supported",
+      "evidence": "本章只推进到提出‘找回’原地点文件并转向制作替代材料，尚未盖章或解决会议。"
+    },
+    "next_pressure": {
+      "status": "supported",
+      "evidence": "取得合法可用的会场方案并面对即将到来的核查。"
+    },
+    "character_knowledge_scope": {
+      "status": "supported",
+      "evidence": "李修远掌握事故、时间窗口和王志涛说法；曲辉、黄伟的具体责任仍未知。"
+    },
+    "future_information_leakage": {
+      "status": "none_detected",
+      "evidence": "未把后续盖章、公开对质或责任落地写成本章已发生事实。"
+    }
+  },
+  "candidate_card_gaps": [
+    "首轮chapter_card主要由章名和通用模板占位，未准确记录本章主动选择、具体阻力、收益/代价、关系与信息变化、章末状态、下一压力及角色知情边界。"
+  ],
+  "decision": {
+    "reason": "授权源行范围与首轮primary audit均可支持本章事件，但原结构卡仍是章名驱动的泛化占位，未覆盖本次要求的完整字段；因此标记needs_revision，不修改原卡，不进入训练库。",
+    "source_conflict": false,
+    "failure": false
+  }
+}

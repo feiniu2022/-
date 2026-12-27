@@ -1,0 +1,78 @@
+{
+  "qa_type": "independent_qa",
+  "qa_version": "independent_qa_v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0113",
+  "chapter_no": 113,
+  "chapter_title": "第113章 正戏来了",
+  "status": "needs_revision",
+  "training_eligible": false,
+  "original_card_untouched": true,
+  "source": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "line_range": [
+      10037,
+      10125
+    ],
+    "source_refs_boundary": {
+      "status": "verified",
+      "evidence": "章节首行=10037、末行=10125；与授权源blob一致，范围未跨章。"
+    }
+  },
+  "compared_records": {
+    "candidate_card_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0113.json",
+    "candidate_card_baseline_commit": "09248c2d04ca62967d23967b92de1a0ca5a36271",
+    "primary_audit_path": "candidates/FQ_7501902210347830334/semantic_review/chapter_audits/FQ_7501902210347830334_CH_0113.json",
+    "primary_audit_status": "primary_source_evidence_audit",
+    "primary_audit_semantic_match": "supported_by_source_context"
+  },
+  "field_evidence": {
+    "protagonist_and_action": {
+      "status": "supported",
+      "evidence": "李修远／曲辉：李修远把争议引回到现场文件和会议布置上，借文件内容反问曲辉；曲辉公开推进对其失误的指控。"
+    },
+    "obstacle_or_resistance": {
+      "status": "supported",
+      "evidence": "曲辉、黄伟试图用地点错误追责，主任和同事同时在场，时间与权威压力叠加。"
+    },
+    "gain_cost": {
+      "status": "supported",
+      "evidence": "收益：现场文件暂时支持李修远的说法，并让曲辉的指控出现反差。 代价：伪造文件被公开使用，李修远承担被发现和失信的持续风险。"
+    },
+    "relationship_change": {
+      "status": "supported",
+      "evidence": "李修远与曲辉的冲突公开化；王志涛继续按李修远安排行动。"
+    },
+    "information_change": {
+      "status": "supported",
+      "evidence": "李修远从曲辉和黄伟的表情、言辞推断二人可能设局，但他人只看到文件冲突和争执。"
+    },
+    "ending_change": {
+      "status": "supported",
+      "evidence": "庞志峰拿到写有三楼的通知，责任仍未正式定案，会议保障尚需继续。"
+    },
+    "next_pressure": {
+      "status": "supported",
+      "evidence": "解释文件矛盾、确保会议进行并承受内部追责。"
+    },
+    "character_knowledge_scope": {
+      "status": "supported",
+      "evidence": "李修远知道文件的真实形成过程；庞志峰等人不知道这一点，读者可辨认表面证据与幕后行为差异。"
+    },
+    "future_information_leakage": {
+      "status": "none_detected",
+      "evidence": "没有把李修远伪造文件的事实扩散给不知情角色。"
+    }
+  },
+  "candidate_card_gaps": [
+    "首轮chapter_card主要由章名和通用模板占位，未准确记录本章主动选择、具体阻力、收益/代价、关系与信息变化、章末状态、下一压力及角色知情边界。"
+  ],
+  "decision": {
+    "reason": "授权源行范围与首轮primary audit均可支持本章事件，但原结构卡仍是章名驱动的泛化占位，未覆盖本次要求的完整字段；因此标记needs_revision，不修改原卡，不进入训练库。",
+    "source_conflict": false,
+    "failure": false
+  }
+}

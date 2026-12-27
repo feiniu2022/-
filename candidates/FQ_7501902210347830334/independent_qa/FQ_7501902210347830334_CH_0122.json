@@ -1,0 +1,78 @@
+{
+  "qa_type": "independent_qa",
+  "qa_version": "independent_qa_v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0122",
+  "chapter_no": 122,
+  "chapter_title": "第122章 金彭握大印",
+  "status": "needs_revision",
+  "training_eligible": false,
+  "original_card_untouched": true,
+  "source": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "line_range": [
+      10818,
+      10916
+    ],
+    "source_refs_boundary": {
+      "status": "verified",
+      "evidence": "章节首行=10818、末行=10916；与授权源blob一致，范围未跨章。"
+    }
+  },
+  "compared_records": {
+    "candidate_card_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0122.json",
+    "candidate_card_baseline_commit": "bc3b692bb4a1b221a3020962d04e61da2d58e2bc",
+    "primary_audit_path": "candidates/FQ_7501902210347830334/semantic_review/chapter_audits/FQ_7501902210347830334_CH_0122.json",
+    "primary_audit_status": "primary_source_evidence_audit",
+    "primary_audit_semantic_match": "supported_by_source_context"
+  },
+  "field_evidence": {
+    "protagonist_and_action": {
+      "status": "supported",
+      "evidence": "李修远：他在同事抽烟时借办公室已有传言引出与彭明杰、金启文相关的顺口溜，并继续改写使其更易传播。"
+    },
+    "obstacle_or_resistance": {
+      "status": "supported",
+      "evidence": "两名热门候选人的名望和先发优势压缩了其他人的机会。"
+    },
+    "gain_cost": {
+      "status": "supported",
+      "evidence": "收益：传闻从小圈子扩展为办公室公共话题，热门候选人的确定感被削弱。 代价：李修远制造和放大未经证实的说法，承担伦理与被追溯风险。"
+    },
+    "relationship_change": {
+      "status": "supported",
+      "evidence": "李修远利用王志涛、李博阳及旁边同事的反应推动话题，群体关系被舆论重新排列。"
+    },
+    "information_change": {
+      "status": "supported",
+      "evidence": "李修远知道传言并非事实且有意放大；普通同事只接触到流传内容，不知道源头。"
+    },
+    "ending_change": {
+      "status": "supported",
+      "evidence": "顺口溜在七十二小时内达到传播高峰，但候选人仍未被正式淘汰。"
+    },
+    "next_pressure": {
+      "status": "supported",
+      "evidence": "传言反噬、正式会议提醒及新县长到任将检验其影响。"
+    },
+    "character_knowledge_scope": {
+      "status": "supported",
+      "evidence": "未来云彦昌如何解读传言尚未知；不能把传播后果写成主角已控制。"
+    },
+    "future_information_leakage": {
+      "status": "none_detected",
+      "evidence": "没有预先断定云彦昌会因此拒绝某候选人。"
+    }
+  },
+  "candidate_card_gaps": [
+    "首轮chapter_card主要由章名和通用模板占位，未准确记录本章主动选择、具体阻力、收益/代价、关系与信息变化、章末状态、下一压力及角色知情边界。"
+  ],
+  "decision": {
+    "reason": "授权源行范围与首轮primary audit均可支持本章事件，但原结构卡仍是章名驱动的泛化占位，未覆盖本次要求的完整字段；因此标记needs_revision，不修改原卡，不进入训练库。",
+    "source_conflict": false,
+    "failure": false
+  }
+}

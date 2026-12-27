@@ -1,0 +1,78 @@
+{
+  "qa_type": "independent_qa",
+  "qa_version": "independent_qa_v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0125",
+  "chapter_no": 125,
+  "chapter_title": "第125章 农业",
+  "status": "needs_revision",
+  "training_eligible": false,
+  "original_card_untouched": true,
+  "source": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "line_range": [
+      11083,
+      11171
+    ],
+    "source_refs_boundary": {
+      "status": "verified",
+      "evidence": "章节首行=11083、末行=11171；与授权源blob一致，范围未跨章。"
+    }
+  },
+  "compared_records": {
+    "candidate_card_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0125.json",
+    "candidate_card_baseline_commit": "bc3b692bb4a1b221a3020962d04e61da2d58e2bc",
+    "primary_audit_path": "candidates/FQ_7501902210347830334/semantic_review/chapter_audits/FQ_7501902210347830334_CH_0125.json",
+    "primary_audit_status": "primary_source_evidence_audit",
+    "primary_audit_semantic_match": "supported_by_source_context"
+  },
+  "field_evidence": {
+    "protagonist_and_action": {
+      "status": "supported",
+      "evidence": "云彦昌／沈庆丰：云彦昌从煤炭支柱难调整的判断出发，向农业农村寻找可行施政切口；沈庆丰介绍县情及政府办热门人选。"
+    },
+    "obstacle_or_resistance": {
+      "status": "supported",
+      "evidence": "资源型县的产业利益难以直接改变，县委办提供的信息偏公开且有限。"
+    },
+    "gain_cost": {
+      "status": "supported",
+      "evidence": "收益：云彦昌形成农业农村方向的工作关注，并获知彭明杰、金启文的履历与关系背景。 代价：政策切口仍只是判断，无法立即转化为方案；推荐信息带有办公室政治色彩。"
+    },
+    "relationship_change": {
+      "status": "supported",
+      "evidence": "云彦昌与沈庆丰保持表面同学情、实际上下级关系，互信仍受权力差异限制。"
+    },
+    "information_change": {
+      "status": "supported",
+      "evidence": "云彦昌首次从县委办主任处听到政府办秘书竞争和两名热门候选人；李修远等人不知此谈话。"
+    },
+    "ending_change": {
+      "status": "supported",
+      "evidence": "工作切入点和候选人信息已提出，但秘书人选未定。"
+    },
+    "next_pressure": {
+      "status": "supported",
+      "evidence": "比较候选人的实际能力、性格与政治适配度。"
+    },
+    "character_knowledge_scope": {
+      "status": "supported",
+      "evidence": "读者知道云彦昌的农业判断与用人谨慎；热门候选人不知道自己已被私下介绍。"
+    },
+    "future_information_leakage": {
+      "status": "none_detected",
+      "evidence": "没有把沈庆丰的私下介绍直接传给候选人。"
+    }
+  },
+  "candidate_card_gaps": [
+    "首轮chapter_card主要由章名和通用模板占位，未准确记录本章主动选择、具体阻力、收益/代价、关系与信息变化、章末状态、下一压力及角色知情边界。"
+  ],
+  "decision": {
+    "reason": "授权源行范围与首轮primary audit均可支持本章事件，但原结构卡仍是章名驱动的泛化占位，未覆盖本次要求的完整字段；因此标记needs_revision，不修改原卡，不进入训练库。",
+    "source_conflict": false,
+    "failure": false
+  }
+}

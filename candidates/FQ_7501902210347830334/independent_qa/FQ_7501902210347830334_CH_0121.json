@@ -1,0 +1,78 @@
+{
+  "qa_type": "independent_qa",
+  "qa_version": "independent_qa_v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0121",
+  "chapter_no": 121,
+  "chapter_title": "第121章 高端的猎人往往以猎物的姿态出现",
+  "status": "needs_revision",
+  "training_eligible": false,
+  "original_card_untouched": true,
+  "source": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "line_range": [
+      10751,
+      10817
+    ],
+    "source_refs_boundary": {
+      "status": "verified",
+      "evidence": "章节首行=10751、末行=10817；与授权源blob一致，范围未跨章。"
+    }
+  },
+  "compared_records": {
+    "candidate_card_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0121.json",
+    "candidate_card_baseline_commit": "bc3b692bb4a1b221a3020962d04e61da2d58e2bc",
+    "primary_audit_path": "candidates/FQ_7501902210347830334/semantic_review/chapter_audits/FQ_7501902210347830334_CH_0121.json",
+    "primary_audit_status": "primary_source_evidence_audit",
+    "primary_audit_semantic_match": "supported_by_source_context"
+  },
+  "field_evidence": {
+    "protagonist_and_action": {
+      "status": "supported",
+      "evidence": "李修远：他识别出提前到黄塬锻炼的云彦昌，却选择按自己的节奏继续跑步，不制造摔倒等刻意事件，等待自然被注意。"
+    },
+    "obstacle_or_resistance": {
+      "status": "supported",
+      "evidence": "自身履历劣势以及正处级领导对刻意接近的警惕。"
+    },
+    "gain_cost": {
+      "status": "supported",
+      "evidence": "收益：获得持续相遇的现实机会，确认了接触路径。 代价：放弃即时搭话和表演式露脸，继续投入时间并承担机会不确定性。"
+    },
+    "relationship_change": {
+      "status": "supported",
+      "evidence": "李修远与云彦昌只有跑道上的陌生人关系，尚未建立交谈或互信。"
+    },
+    "information_change": {
+      "status": "supported",
+      "evidence": "李修远已确认对方身份；云彦昌尚未确认李修远姓名或求职动机。"
+    },
+    "ending_change": {
+      "status": "supported",
+      "evidence": "主角决定让重复出现的日常行为代替直接推销，接触仍未转化为机会。"
+    },
+    "next_pressure": {
+      "status": "supported",
+      "evidence": "保持运动并等待对方主动注意或后续正式接触。"
+    },
+    "character_knowledge_scope": {
+      "status": "supported",
+      "evidence": "不得把‘高端猎人’比喻当成客观成功，主角只是提出策略。"
+    },
+    "future_information_leakage": {
+      "status": "none_detected",
+      "evidence": "未将后续云彦昌的欣赏、识别或面谈提前写入本章事实。"
+    }
+  },
+  "candidate_card_gaps": [
+    "首轮chapter_card主要由章名和通用模板占位，未准确记录本章主动选择、具体阻力、收益/代价、关系与信息变化、章末状态、下一压力及角色知情边界。"
+  ],
+  "decision": {
+    "reason": "授权源行范围与首轮primary audit均可支持本章事件，但原结构卡仍是章名驱动的泛化占位，未覆盖本次要求的完整字段；因此标记needs_revision，不修改原卡，不进入训练库。",
+    "source_conflict": false,
+    "failure": false
+  }
+}

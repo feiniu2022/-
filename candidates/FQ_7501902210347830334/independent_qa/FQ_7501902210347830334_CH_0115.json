@@ -1,0 +1,78 @@
+{
+  "qa_type": "independent_qa",
+  "qa_version": "independent_qa_v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0115",
+  "chapter_no": 115,
+  "chapter_title": "第115章 背锅",
+  "status": "needs_revision",
+  "training_eligible": false,
+  "original_card_untouched": true,
+  "source": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "line_range": [
+      10211,
+      10289
+    ],
+    "source_refs_boundary": {
+      "status": "verified",
+      "evidence": "章节首行=10211、末行=10289；与授权源blob一致，范围未跨章。"
+    }
+  },
+  "compared_records": {
+    "candidate_card_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0115.json",
+    "candidate_card_baseline_commit": "09248c2d04ca62967d23967b92de1a0ca5a36271",
+    "primary_audit_path": "candidates/FQ_7501902210347830334/semantic_review/chapter_audits/FQ_7501902210347830334_CH_0115.json",
+    "primary_audit_status": "primary_source_evidence_audit",
+    "primary_audit_semantic_match": "supported_by_source_context"
+  },
+  "field_evidence": {
+    "protagonist_and_action": {
+      "status": "supported",
+      "evidence": "黄伟：在曲辉以调回承诺施压后，黄伟衡量拉上司下水的收益，选择独自背下责任。"
+    },
+    "obstacle_or_resistance": {
+      "status": "supported",
+      "evidence": "会议已正常进行但内部追责风险仍在，黄伟面对处分、调动和上司弃保。"
+    },
+    "gain_cost": {
+      "status": "supported",
+      "evidence": "收益：会议表面收束，曲辉暂时保住位置，黄伟获得一份口头承诺。 代价：黄伟承担调离或处分风险，且承诺没有正式保障。"
+    },
+    "relationship_change": {
+      "status": "supported",
+      "evidence": "曲辉操纵黄伟承担损失，二人关系从合作转为不对等的牺牲。"
+    },
+    "information_change": {
+      "status": "supported",
+      "evidence": "黄伟与曲辉知道偷换文件的内幕；李修远及普通同事只看到事后气氛和可能的处理。"
+    },
+    "ending_change": {
+      "status": "supported",
+      "evidence": "黄伟接受背责方案，办公室其他人开始观察，尚无正式处分或调令。"
+    },
+    "next_pressure": {
+      "status": "supported",
+      "evidence": "处理黄伟去留、办公室权力变化与事故余波。"
+    },
+    "character_knowledge_scope": {
+      "status": "supported",
+      "evidence": "本章以黄伟视角推进，不能把曲辉的私下交易当作李修远已知事实。"
+    },
+    "future_information_leakage": {
+      "status": "none_detected",
+      "evidence": "对主角和同事保持了曲辉—黄伟私下谈判的知情隔离。"
+    }
+  },
+  "candidate_card_gaps": [
+    "首轮chapter_card主要由章名和通用模板占位，未准确记录本章主动选择、具体阻力、收益/代价、关系与信息变化、章末状态、下一压力及角色知情边界。"
+  ],
+  "decision": {
+    "reason": "授权源行范围与首轮primary audit均可支持本章事件，但原结构卡仍是章名驱动的泛化占位，未覆盖本次要求的完整字段；因此标记needs_revision，不修改原卡，不进入训练库。",
+    "source_conflict": false,
+    "failure": false
+  }
+}

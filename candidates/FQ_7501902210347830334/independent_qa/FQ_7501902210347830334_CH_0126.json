@@ -1,0 +1,78 @@
+{
+  "qa_type": "independent_qa",
+  "qa_version": "independent_qa_v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0126",
+  "chapter_no": 126,
+  "chapter_title": "第126章 爱运动",
+  "status": "needs_revision",
+  "training_eligible": false,
+  "original_card_untouched": true,
+  "source": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "line_range": [
+      11172,
+      11270
+    ],
+    "source_refs_boundary": {
+      "status": "verified",
+      "evidence": "章节首行=11172、末行=11270；与授权源blob一致，范围未跨章。"
+    }
+  },
+  "compared_records": {
+    "candidate_card_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0126.json",
+    "candidate_card_baseline_commit": "bc3b692bb4a1b221a3020962d04e61da2d58e2bc",
+    "primary_audit_path": "candidates/FQ_7501902210347830334/semantic_review/chapter_audits/FQ_7501902210347830334_CH_0126.json",
+    "primary_audit_status": "primary_source_evidence_audit",
+    "primary_audit_semantic_match": "supported_by_source_context"
+  },
+  "field_evidence": {
+    "protagonist_and_action": {
+      "status": "supported",
+      "evidence": "云彦昌／李修远／吴依依：云彦昌听到顺口溜后提高对热门候选人张扬风险的警惕；李修远与吴依依吃宵夜，承认自己想争取但保持低调。"
+    },
+    "obstacle_or_resistance": {
+      "status": "supported",
+      "evidence": "用人者需要在流言和真实能力间区分，李修远还要隐藏传言源头和个人目标。"
+    },
+    "gain_cost": {
+      "status": "supported",
+      "evidence": "收益：云彦昌将传言纳入候选人判断；李修远与吴依依的关系和信息试探加深。 代价：热门候选人的名声受负面印象影响，李修远承担被吴依依猜中源头的风险。"
+    },
+    "relationship_change": {
+      "status": "supported",
+      "evidence": "吴依依对李修远的动机产生试探性怀疑；李修远以口号式否认维持边界。"
+    },
+    "information_change": {
+      "status": "supported",
+      "evidence": "云彦昌只知道传言及其印象，不知道李修远是否制造；李修远知道自己真实意图，吴依依只掌握怀疑。"
+    },
+    "ending_change": {
+      "status": "supported",
+      "evidence": "秘书筛选从传闻转向实际面谈，李修远尚未得到直接机会。"
+    },
+    "next_pressure": {
+      "status": "supported",
+      "evidence": "新县长面谈热门候选人并继续扩展名单。"
+    },
+    "character_knowledge_scope": {
+      "status": "supported",
+      "evidence": "不要把吴依依的玩笑当证实，也不要把云彦昌的负面印象当最终决定。"
+    },
+    "future_information_leakage": {
+      "status": "none_detected",
+      "evidence": "未把传言源头或秘书结果提前写成公开事实。"
+    }
+  },
+  "candidate_card_gaps": [
+    "首轮chapter_card主要由章名和通用模板占位，未准确记录本章主动选择、具体阻力、收益/代价、关系与信息变化、章末状态、下一压力及角色知情边界。"
+  ],
+  "decision": {
+    "reason": "授权源行范围与首轮primary audit均可支持本章事件，但原结构卡仍是章名驱动的泛化占位，未覆盖本次要求的完整字段；因此标记needs_revision，不修改原卡，不进入训练库。",
+    "source_conflict": false,
+    "failure": false
+  }
+}

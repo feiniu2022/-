@@ -1,0 +1,78 @@
+{
+  "qa_type": "independent_qa",
+  "qa_version": "independent_qa_v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0112",
+  "chapter_no": 112,
+  "chapter_title": "第112章 烂在肚子里",
+  "status": "needs_revision",
+  "training_eligible": false,
+  "original_card_untouched": true,
+  "source": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "line_range": [
+      9952,
+      10036
+    ],
+    "source_refs_boundary": {
+      "status": "verified",
+      "evidence": "章节首行=9952、末行=10036；与授权源blob一致，范围未跨章。"
+    }
+  },
+  "compared_records": {
+    "candidate_card_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0112.json",
+    "candidate_card_baseline_commit": "09248c2d04ca62967d23967b92de1a0ca5a36271",
+    "primary_audit_path": "candidates/FQ_7501902210347830334/semantic_review/chapter_audits/FQ_7501902210347830334_CH_0112.json",
+    "primary_audit_status": "primary_source_evidence_audit",
+    "primary_audit_semantic_match": "supported_by_source_context"
+  },
+  "field_evidence": {
+    "protagonist_and_action": {
+      "status": "supported",
+      "evidence": "李修远／王志涛：两人共同隐瞒文件处理过程并完成一份对外统一的通知，随后准备调整会场以保障会议。"
+    },
+    "obstacle_or_resistance": {
+      "status": "supported",
+      "evidence": "时间只剩很短，公章和文件处理牵涉未经授权的风险，且会议容量仍需解决。"
+    },
+    "gain_cost": {
+      "status": "supported",
+      "evidence": "收益：获得可用于维持会议的表面文件并争取到会场布置时间。 代价：伪造、销毁和统一口径把两人绑定在同一秘密与潜在责任上。"
+    },
+    "relationship_change": {
+      "status": "supported",
+      "evidence": "王志涛从受惊的经办人变成与李修远共同承担后果的同盟。"
+    },
+    "information_change": {
+      "status": "supported",
+      "evidence": "李修远和王志涛都知道文件已被人为处理；其他同事不知道这一点。"
+    },
+    "ending_change": {
+      "status": "supported",
+      "evidence": "通知版本已统一、旧件被隐藏，二人转入搬桌布置会场，结果尚未接受外部检验。"
+    },
+    "next_pressure": {
+      "status": "supported",
+      "evidence": "在同事和领导到场后维持说法并应对地点核验。"
+    },
+    "character_knowledge_scope": {
+      "status": "supported",
+      "evidence": "角色知情严格分层：李修远、王志涛知道秘密；其他办公室人员只看到正常通知。"
+    },
+    "future_information_leakage": {
+      "status": "none_detected",
+      "evidence": "后续曲辉、黄伟的动机没有提前当作两人已知事实。"
+    }
+  },
+  "candidate_card_gaps": [
+    "首轮chapter_card主要由章名和通用模板占位，未准确记录本章主动选择、具体阻力、收益/代价、关系与信息变化、章末状态、下一压力及角色知情边界。"
+  ],
+  "decision": {
+    "reason": "授权源行范围与首轮primary audit均可支持本章事件，但原结构卡仍是章名驱动的泛化占位，未覆盖本次要求的完整字段；因此标记needs_revision，不修改原卡，不进入训练库。",
+    "source_conflict": false,
+    "failure": false
+  }
+}

@@ -1,0 +1,78 @@
+{
+  "qa_type": "independent_qa",
+  "qa_version": "independent_qa_v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0129",
+  "chapter_no": 129,
+  "chapter_title": "第129章 阻我前途，不共戴天",
+  "status": "needs_revision",
+  "training_eligible": false,
+  "original_card_untouched": true,
+  "source": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "line_range": [
+      11445,
+      11537
+    ],
+    "source_refs_boundary": {
+      "status": "verified",
+      "evidence": "章节首行=11445、末行=11537；与授权源blob一致，范围未跨章。"
+    }
+  },
+  "compared_records": {
+    "candidate_card_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0129.json",
+    "candidate_card_baseline_commit": "bc3b692bb4a1b221a3020962d04e61da2d58e2bc",
+    "primary_audit_path": "candidates/FQ_7501902210347830334/semantic_review/chapter_audits/FQ_7501902210347830334_CH_0129.json",
+    "primary_audit_status": "primary_source_evidence_audit",
+    "primary_audit_semantic_match": "supported_by_source_context"
+  },
+  "field_evidence": {
+    "protagonist_and_action": {
+      "status": "supported",
+      "evidence": "庞志峰／云彦昌／李修远：庞志峰试图在候选名单中遗漏李修远以维护自身控制；云彦昌发现缺人并要求补上，李修远立即赴约。"
+    },
+    "obstacle_or_resistance": {
+      "status": "supported",
+      "evidence": "中间人筛选和既有权力关系可能截断主角入口。"
+    },
+    "gain_cost": {
+      "status": "supported",
+      "evidence": "收益：李修远获得与新县长面谈的正式机会。 代价：与庞志峰的信任进一步恶化，且机会来自上级纠偏而非主任支持。"
+    },
+    "relationship_change": {
+      "status": "supported",
+      "evidence": "庞志峰对李修远的防备公开暴露；云彦昌表现出不按资历排队的用人原则。"
+    },
+    "information_change": {
+      "status": "supported",
+      "evidence": "李修远知道自己差点被漏掉，但不知道云彦昌早先为何记得他；读者知道晨练和文章是县长注意来源。"
+    },
+    "ending_change": {
+      "status": "supported",
+      "evidence": "李修远在云彦昌办公室门口敲门，真正面谈尚未开始。"
+    },
+    "next_pressure": {
+      "status": "supported",
+      "evidence": "回答县长的第一轮问题并证明与既有印象相符。"
+    },
+    "character_knowledge_scope": {
+      "status": "supported",
+      "evidence": "不能把云彦昌想见李修远的全部动机传给李修远，也不能把面谈结果提前判定。"
+    },
+    "future_information_leakage": {
+      "status": "none_detected",
+      "evidence": "章末停在敲门，没有写成已获秘书职位。"
+    }
+  },
+  "candidate_card_gaps": [
+    "首轮chapter_card主要由章名和通用模板占位，未准确记录本章主动选择、具体阻力、收益/代价、关系与信息变化、章末状态、下一压力及角色知情边界。"
+  ],
+  "decision": {
+    "reason": "授权源行范围与首轮primary audit均可支持本章事件，但原结构卡仍是章名驱动的泛化占位，未覆盖本次要求的完整字段；因此标记needs_revision，不修改原卡，不进入训练库。",
+    "source_conflict": false,
+    "failure": false
+  }
+}
