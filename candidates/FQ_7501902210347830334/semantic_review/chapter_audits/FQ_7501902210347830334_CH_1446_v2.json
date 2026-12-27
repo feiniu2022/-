@@ -1,0 +1,56 @@
+{
+  "schema_version": "semantic_chapter_card.v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_1446",
+  "chapter_no": 1446,
+  "chapter_title": "走个流程",
+  "source_refs": [
+    {
+      "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+      "source_blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+      "start_line": 121318,
+      "end_line": 121396,
+      "read_scope": "full_nonblank_lines"
+    }
+  ],
+  "chapter_goal": "安全抵达省城并确认城东之外的备选会按程序完成勘察",
+  "protagonist_desire": "保障老人行程，同时观察专家对城东的初步态度",
+  "protagonist_choice": "带医护团队提前住宿，接到黄天阔电话后安排清淡饮食，并从酒局获知城东初判",
+  "obstacle": "长途接送有健康风险，专家还未给最终实验结论",
+  "opposing_force": "老人安全、技术程序和林海洲政绩诉求",
+  "actions": [
+    "带医护团队提前住宿，接到黄天阔电话后安排清淡饮食，并从酒局获知城东初判",
+    "核对本章涉及的人员、手续或现场变化",
+    "依据本章结果安排下一步"
+  ],
+  "reactions": [
+    "李修远即将见到周光华；林海洲与考察队进入程序关系"
+  ],
+  "turning_point": "专家认为城东初步无问题，其余备选仍需按程序走完",
+  "gain": "向阳村获得被正式比较的机会，城东领先但未定案",
+  "cost": "样本和铁路意见尚未最终确定",
+  "relationship_changes": [
+    "李修远即将见到周光华；林海洲与考察队进入程序关系"
+  ],
+  "information_changes": [
+    "城东初判安全，界岭等三个备选需走流程"
+  ],
+  "character_state_changes": [
+    "名单策略成功进入技术比较阶段"
+  ],
+  "foreshadowing_created": [
+    "迎接老人并让其在路上看到交通困境"
+  ],
+  "foreshadowing_resolved": [],
+  "world_rules_used": [
+    "体制内人情、行政资源与基层财政约束共同决定项目和晋升"
+  ],
+  "ending_change": "向阳村获得被正式比较的机会，城东领先但未定案",
+  "next_pressure": "迎接老人并让其在路上看到交通困境",
+  "confidence": 0.9,
+  "status": "candidate_first_pass",
+  "independent_review": "pending",
+  "human_approved": false,
+  "training_eligible": false,
+  "notes": "完整非空正文首轮候选；不是独立二审，不进入正式训练库。"
+}

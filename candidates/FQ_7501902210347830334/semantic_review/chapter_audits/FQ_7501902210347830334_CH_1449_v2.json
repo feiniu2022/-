@@ -1,0 +1,56 @@
+{
+  "schema_version": "semantic_chapter_card.v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_1449",
+  "chapter_no": 1449,
+  "chapter_title": "回乡",
+  "source_refs": [
+    {
+      "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+      "source_blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+      "start_line": 121589,
+      "end_line": 121657,
+      "read_scope": "full_nonblank_lines"
+    }
+  ],
+  "chapter_goal": "让二老安全休整并在进乡前亲见向阳村区位和交通现实",
+  "protagonist_desire": "借路线让老人自然回忆向阳村与龙挂沟联系，不急于直接求助",
+  "protagonist_choice": "在西燕县休息，第二天走东平村路线，介绍绕行交通、向阳村和县域交融",
+  "obstacle": "老人承受长途有限，直接说高铁目标会显得功利",
+  "opposing_force": "长途安全、历史记忆和跨县边界",
+  "actions": [
+    "在西燕县休息，第二天走东平村路线，介绍绕行交通、向阳村和县域交融",
+    "核对本章涉及的人员、手续或现场变化",
+    "依据本章结果安排下一步"
+  ],
+  "reactions": [
+    "李修远与黄胜利保持信任沟通；二老对向阳村产生兴趣"
+  ],
+  "turning_point": "周光华主动说出向阳村，坑洼、煤车和绕行让交通困境可见",
+  "gain": "向阳村作为通往龙挂沟近路被老人重新确认",
+  "cost": "需稳妥行程且老人是否支持仍未确定",
+  "relationship_changes": [
+    "李修远与黄胜利保持信任沟通；二老对向阳村产生兴趣"
+  ],
+  "information_changes": [
+    "西燕到龙挂沟可走界岭但道路差，东平路线绕行且危险"
+  ],
+  "character_state_changes": [
+    "李修远让地理和身体体验替代直接游说"
+  ],
+  "foreshadowing_created": [
+    "查看东平村新路并等待老人主动提出支持"
+  ],
+  "foreshadowing_resolved": [],
+  "world_rules_used": [
+    "体制内人情、行政资源与基层财政约束共同决定项目和晋升"
+  ],
+  "ending_change": "向阳村作为通往龙挂沟近路被老人重新确认",
+  "next_pressure": "查看东平村新路并等待老人主动提出支持",
+  "confidence": 0.9,
+  "status": "candidate_first_pass",
+  "independent_review": "pending",
+  "human_approved": false,
+  "training_eligible": false,
+  "notes": "完整非空正文首轮候选；不是独立二审，不进入正式训练库。"
+}

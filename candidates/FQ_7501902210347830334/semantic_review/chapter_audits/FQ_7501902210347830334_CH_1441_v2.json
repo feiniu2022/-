@@ -1,0 +1,56 @@
+{
+  "schema_version": "semantic_chapter_card.v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_1441",
+  "chapter_no": 1441,
+  "chapter_title": "鲜明对比",
+  "source_refs": [
+    {
+      "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+      "source_blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+      "start_line": 120967,
+      "end_line": 121023,
+      "read_scope": "full_nonblank_lines"
+    }
+  ],
+  "chapter_goal": "用整洁遗址和保留的贫困村貌向老兵展示诚意与困难",
+  "protagonist_desire": "既让遗址庄重，又不把全村突击包装成富裕样板",
+  "protagonist_choice": "翻修纪念亭、铺石子路、种常青侧柏，同时保留村内土路并严查卫生",
+  "obstacle": "准备期短、村庄基础差，卫生容易反弹",
+  "opposing_force": "接待形象要求与财政时间限制",
+  "actions": [
+    "翻修纪念亭、铺石子路、种常青侧柏，同时保留村内土路并严查卫生",
+    "核对本章涉及的人员、手续或现场变化",
+    "依据本章结果安排下一步"
+  ],
+  "reactions": [
+    "李修远掌握接待话语权；魏保国成为执行者"
+  ],
+  "turning_point": "遗址焕新与村内土路形成刻意但真实的鲜明对比",
+  "gain": "获得庄重参观路线和展示乡镇困难的背景",
+  "cost": "突击整治可能被看穿，接待压力集中在李修远",
+  "relationship_changes": [
+    "李修远掌握接待话语权；魏保国成为执行者"
+  ],
+  "information_changes": [
+    "老人将看到遗址庄重与村庄现实"
+  ],
+  "character_state_changes": [
+    "李修远把形象工程设计成历史准备而非临时作秀"
+  ],
+  "foreshadowing_created": [
+    "让老人实地形成对发展困境的判断"
+  ],
+  "foreshadowing_resolved": [],
+  "world_rules_used": [
+    "体制内人情、行政资源与基层财政约束共同决定项目和晋升"
+  ],
+  "ending_change": "获得庄重参观路线和展示乡镇困难的背景",
+  "next_pressure": "让老人实地形成对发展困境的判断",
+  "confidence": 0.9,
+  "status": "candidate_first_pass",
+  "independent_review": "pending",
+  "human_approved": false,
+  "training_eligible": false,
+  "notes": "完整非空正文首轮候选；不是独立二审，不进入正式训练库。"
+}

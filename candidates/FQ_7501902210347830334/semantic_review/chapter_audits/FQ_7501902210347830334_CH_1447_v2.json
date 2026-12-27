@@ -1,0 +1,56 @@
+{
+  "schema_version": "semantic_chapter_card.v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_1447",
+  "chapter_no": 1447,
+  "chapter_title": "关怀备至",
+  "source_refs": [
+    {
+      "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+      "source_blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+      "start_line": 121397,
+      "end_line": 121523,
+      "read_scope": "full_nonblank_lines"
+    }
+  ],
+  "chapter_goal": "以细致接送建立周光华信任并把黄老好感转成支持",
+  "protagonist_desire": "让老人未进乡前就认可李修远的可靠和尊重",
+  "protagonist_choice": "提前一晚抵达，在小区门口等候，携医护设备接人并主动拎行李",
+  "obstacle": "老人年事高，等待和长途容易消耗耐心",
+  "opposing_force": "接待安全、时间管理和第一印象",
+  "actions": [
+    "提前一晚抵达，在小区门口等候，携医护设备接人并主动拎行李",
+    "核对本章涉及的人员、手续或现场变化",
+    "依据本章结果安排下一步"
+  ],
+  "reactions": [
+    "李修远与周光华从陌生变信任；黄天阔支持升级"
+  ],
+  "turning_point": "周光华连续惊讶并认可周到，黄天阔再次提出未来安排李修远进省城",
+  "gain": "获得周光华直接信任和二老明确职业支持",
+  "cost": "接待成本和外部关系责任增加",
+  "relationship_changes": [
+    "李修远与周光华从陌生变信任；黄天阔支持升级"
+  ],
+  "information_changes": [
+    "二老准备返乡，医护车队随行"
+  ],
+  "character_state_changes": [
+    "礼仪、照护和政治沟通转化为影响力"
+  ],
+  "foreshadowing_created": [
+    "让老人看见东平村道路和乡镇困境"
+  ],
+  "foreshadowing_resolved": [],
+  "world_rules_used": [
+    "体制内人情、行政资源与基层财政约束共同决定项目和晋升"
+  ],
+  "ending_change": "获得周光华直接信任和二老明确职业支持",
+  "next_pressure": "让老人看见东平村道路和乡镇困境",
+  "confidence": 0.9,
+  "status": "candidate_first_pass",
+  "independent_review": "pending",
+  "human_approved": false,
+  "training_eligible": false,
+  "notes": "完整非空正文首轮候选；不是独立二审，不进入正式训练库。"
+}

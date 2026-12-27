@@ -1,0 +1,56 @@
+{
+  "schema_version": "semantic_chapter_card.v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_1432",
+  "chapter_no": 1432,
+  "chapter_title": "怎么把向阳村塞到名单里",
+  "source_refs": [
+    {
+      "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+      "source_blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+      "start_line": 120252,
+      "end_line": 120338,
+      "read_scope": "full_nonblank_lines"
+    }
+  ],
+  "chapter_goal": "在红色教育不受干扰的同时赶在周一前把向阳村纳入高铁勘察备选",
+  "protagonist_desire": "保住老兵到访后借外部关系争取站址的窗口",
+  "protagonist_choice": "留在乡里盯活动，从黎瑶处确认名单期限和西燕县东站方案，寻找补救办法",
+  "obstacle": "林海洲三天锁定城东首选并周一上报，向阳村尚未入名单且李修远难以求见",
+  "opposing_force": "林海洲的东站政绩计划、跨县审批和时间窗口",
+  "actions": [
+    "留在乡里盯活动，从黎瑶处确认名单期限和西燕县东站方案，寻找补救办法",
+    "核对本章涉及的人员、手续或现场变化",
+    "依据本章结果安排下一步"
+  ],
+  "reactions": [
+    "李修远与黎瑶合作由道路延伸到站址争取"
+  ],
+  "turning_point": "李修远确认周一上报是硬截止点，原先自上而下的方案已来不及",
+  "gain": "识别名单缺口，保留经界岭乡和林海洲补入的行动空间",
+  "cost": "必须隐瞒老兵关系和真实意图并同时完成乡镇筹备",
+  "relationship_changes": [
+    "李修远与黎瑶合作由道路延伸到站址争取"
+  ],
+  "information_changes": [
+    "城东是首选且有备选点；专家名单周一上报"
+  ],
+  "character_state_changes": [
+    "李修远把县内人事关注转向高铁站区位窗口"
+  ],
+  "foreshadowing_created": [
+    "设计扩大名单或延缓程序的隐蔽方案"
+  ],
+  "foreshadowing_resolved": [],
+  "world_rules_used": [
+    "体制内人情、行政资源与基层财政约束共同决定项目和晋升"
+  ],
+  "ending_change": "识别名单缺口，保留经界岭乡和林海洲补入的行动空间",
+  "next_pressure": "设计扩大名单或延缓程序的隐蔽方案",
+  "confidence": 0.9,
+  "status": "candidate_first_pass",
+  "independent_review": "pending",
+  "human_approved": false,
+  "training_eligible": false,
+  "notes": "完整非空正文首轮候选；不是独立二审，不进入正式训练库。"
+}

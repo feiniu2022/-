@@ -1,0 +1,56 @@
+{
+  "schema_version": "semantic_chapter_card.v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_1433",
+  "chapter_no": 1433,
+  "chapter_title": "双管齐下",
+  "source_refs": [
+    {
+      "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+      "source_blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+      "start_line": 120339,
+      "end_line": 120417,
+      "read_scope": "full_nonblank_lines"
+    }
+  ],
+  "chapter_goal": "在名单上报前制造时间余量并增加向阳村进入备选的机会",
+  "protagonist_desire": "不直接求林海洲，利用地块疑云和界岭乡关系打开入口",
+  "protagonist_choice": "让曲辉从政府和社会两条渠道散布城东采空区传闻，并约黎瑶私下沟通",
+  "obstacle": "上报紧迫且真实地块没有可直接否决的问题",
+  "opposing_force": "林海洲的既定计划、审批谨慎和两县壁垒",
+  "actions": [
+    "让曲辉从政府和社会两条渠道散布城东采空区传闻，并约黎瑶私下沟通",
+    "核对本章涉及的人员、手续或现场变化",
+    "依据本章结果安排下一步"
+  ],
+  "reactions": [
+    "曲辉成为隐蔽执行者；黎瑶成为跨县合作方"
+  ],
+  "turning_point": "决定把延迟上报与增加名单组合成双轨策略",
+  "gain": "获得影响林海洲判断的舆论杠杆并为动员黎瑶铺垫",
+  "cost": "谣言可能反噬工程信誉，过度延误会错失窗口",
+  "relationship_changes": [
+    "曲辉成为隐蔽执行者；黎瑶成为跨县合作方"
+  ],
+  "information_changes": [
+    "城东旧采矿传闻将传到林海洲耳中"
+  ],
+  "character_state_changes": [
+    "李修远把个人敌对关系转化为政治杠杆"
+  ],
+  "foreshadowing_created": [
+    "利用黎瑶的投靠需求推动其停工并求名单"
+  ],
+  "foreshadowing_resolved": [],
+  "world_rules_used": [
+    "体制内人情、行政资源与基层财政约束共同决定项目和晋升"
+  ],
+  "ending_change": "获得影响林海洲判断的舆论杠杆并为动员黎瑶铺垫",
+  "next_pressure": "利用黎瑶的投靠需求推动其停工并求名单",
+  "confidence": 0.9,
+  "status": "candidate_first_pass",
+  "independent_review": "pending",
+  "human_approved": false,
+  "training_eligible": false,
+  "notes": "完整非空正文首轮候选；不是独立二审，不进入正式训练库。"
+}

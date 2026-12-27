@@ -1,0 +1,56 @@
+{
+  "schema_version": "semantic_chapter_card.v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_1436",
+  "chapter_no": 1436,
+  "chapter_title": "考虑一下",
+  "source_refs": [
+    {
+      "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+      "source_blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+      "start_line": 120580,
+      "end_line": 120648,
+      "read_scope": "full_nonblank_lines"
+    }
+  ],
+  "chapter_goal": "把界岭乡加入高铁备选的请求递到林海洲面前并保留答应空间",
+  "protagonist_desire": "趁林海洲因停工高兴时提出申请，避免暴露向阳村真实目标",
+  "protagonist_choice": "顺着跨县利益话题提出界岭乡仅作陪跑，并承诺以后及时请示",
+  "obstacle": "界岭乡条件弱，林海洲要顾及项目严肃性",
+  "opposing_force": "林海洲的项目权威和报复心理",
+  "actions": [
+    "顺着跨县利益话题提出界岭乡仅作陪跑，并承诺以后及时请示",
+    "核对本章涉及的人员、手续或现场变化",
+    "依据本章结果安排下一步"
+  ],
+  "reactions": [
+    "林海洲把黎瑶视为懂事投靠者；合作进入待决"
+  ],
+  "turning_point": "林海洲承诺次日下午前答复，黎瑶获得一线机会",
+  "gain": "停工表忠转化为正式名单请求",
+  "cost": "黎瑶等待答复且李修远不能直接控制结果",
+  "relationship_changes": [
+    "林海洲把黎瑶视为懂事投靠者；合作进入待决"
+  ],
+  "information_changes": [
+    "界岭乡可能作为陪跑点，答复期限明确"
+  ],
+  "character_state_changes": [
+    "李修远的代理策略迫使林海洲权衡报复与程序"
+  ],
+  "foreshadowing_created": [
+    "判断是否需要向林海洲本人加压"
+  ],
+  "foreshadowing_resolved": [],
+  "world_rules_used": [
+    "体制内人情、行政资源与基层财政约束共同决定项目和晋升"
+  ],
+  "ending_change": "停工表忠转化为正式名单请求",
+  "next_pressure": "判断是否需要向林海洲本人加压",
+  "confidence": 0.9,
+  "status": "candidate_first_pass",
+  "independent_review": "pending",
+  "human_approved": false,
+  "training_eligible": false,
+  "notes": "完整非空正文首轮候选；不是独立二审，不进入正式训练库。"
+}

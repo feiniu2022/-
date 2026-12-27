@@ -1,0 +1,56 @@
+{
+  "schema_version": "semantic_chapter_card.v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_1439",
+  "chapter_no": 1439,
+  "chapter_title": "你干什么了？",
+  "source_refs": [
+    {
+      "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+      "source_blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+      "start_line": 120835,
+      "end_line": 120905,
+      "read_scope": "full_nonblank_lines"
+    }
+  ],
+  "chapter_goal": "名单落地后维持隐蔽并让城东传言迫使林海洲公开承担",
+  "protagonist_desire": "让黎瑶落实名单，同时保留曲辉传言作为牵制",
+  "protagonist_choice": "确认界岭乡获准后不撤回曲辉，观察传言如何触发林海洲紧急会议",
+  "obstacle": "林海洲会怀疑操纵且公开会议可能把责任压给专业部门",
+  "opposing_force": "林海洲政绩执念、媒体压力和地质风险",
+  "actions": [
+    "确认界岭乡获准后不撤回曲辉，观察传言如何触发林海洲紧急会议",
+    "核对本章涉及的人员、手续或现场变化",
+    "依据本章结果安排下一步"
+  ],
+  "reactions": [
+    "黎瑶更信任李修远；林海洲把东站当个人政绩"
+  ],
+  "turning_point": "林海洲在媒体前绑定城东与东站并逼部门表态",
+  "gain": "界岭乡有名单资格，林海洲被迫公开承担城东选择",
+  "cost": "传言可能伤害部门和工程信誉，李修远承担政治风险",
+  "relationship_changes": [
+    "黎瑶更信任李修远；林海洲把东站当个人政绩"
+  ],
+  "information_changes": [
+    "城东旧采矿传闻进入决策现场；专家勘察和媒体被引入"
+  ],
+  "character_state_changes": [
+    "李修远把报复欲和舆论风险绑定为公开承诺"
+  ],
+  "foreshadowing_created": [
+    "利用公开承诺推动名单尽快上报"
+  ],
+  "foreshadowing_resolved": [],
+  "world_rules_used": [
+    "体制内人情、行政资源与基层财政约束共同决定项目和晋升"
+  ],
+  "ending_change": "界岭乡有名单资格，林海洲被迫公开承担城东选择",
+  "next_pressure": "利用公开承诺推动名单尽快上报",
+  "confidence": 0.9,
+  "status": "candidate_first_pass",
+  "independent_review": "pending",
+  "human_approved": false,
+  "training_eligible": false,
+  "notes": "完整非空正文首轮候选；不是独立二审，不进入正式训练库。"
+}

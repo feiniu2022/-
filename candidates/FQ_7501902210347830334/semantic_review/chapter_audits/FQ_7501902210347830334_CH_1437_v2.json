@@ -1,0 +1,56 @@
+{
+  "schema_version": "semantic_chapter_card.v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_1437",
+  "chapter_no": 1437,
+  "chapter_title": "加把火",
+  "source_refs": [
+    {
+      "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+      "source_blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+      "start_line": 120649,
+      "end_line": 120727,
+      "read_scope": "full_nonblank_lines"
+    }
+  ],
+  "chapter_goal": "在林海洲犹豫时用亲自上门制造冲突推动其答应",
+  "protagonist_desire": "让对手的报复心理继续点燃而不暴露真实目标",
+  "protagonist_choice": "确认黎瑶未出卖自己后，亲赴县政府强硬追问道路停工",
+  "obstacle": "黎瑶可能两面下注，林海洲识破后会提高防备",
+  "opposing_force": "林海洲报复欲、黎瑶安全和名单截止期",
+  "actions": [
+    "确认黎瑶未出卖自己后，亲赴县政府强硬追问道路停工",
+    "核对本章涉及的人员、手续或现场变化",
+    "依据本章结果安排下一步"
+  ],
+  "reactions": [
+    "李修远与黎瑶维持秘密策略；王超成为林海洲耳目"
+  ],
+  "turning_point": "李修远决定把自己的出现当作给林海洲加压的火种",
+  "gain": "获得迫使林海洲表态的机会",
+  "cost": "亲自上门可能被识破并引来反向报复",
+  "relationship_changes": [
+    "李修远与黎瑶维持秘密策略；王超成为林海洲耳目"
+  ],
+  "information_changes": [
+    "界岭乡请求仍未定案，李修远即将与林海洲正面碰撞"
+  ],
+  "character_state_changes": [
+    "李修远主动把冲突当作推动对手决策的工具"
+  ],
+  "foreshadowing_created": [
+    "承受林海洲接见时的权力羞辱并观察反应"
+  ],
+  "foreshadowing_resolved": [],
+  "world_rules_used": [
+    "体制内人情、行政资源与基层财政约束共同决定项目和晋升"
+  ],
+  "ending_change": "获得迫使林海洲表态的机会",
+  "next_pressure": "承受林海洲接见时的权力羞辱并观察反应",
+  "confidence": 0.9,
+  "status": "candidate_first_pass",
+  "independent_review": "pending",
+  "human_approved": false,
+  "training_eligible": false,
+  "notes": "完整非空正文首轮候选；不是独立二审，不进入正式训练库。"
+}

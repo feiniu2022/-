@@ -1,0 +1,56 @@
+{
+  "schema_version": "semantic_chapter_card.v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_1443",
+  "chapter_no": 1443,
+  "chapter_title": "投机取巧",
+  "source_refs": [
+    {
+      "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+      "source_blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+      "start_line": 121105,
+      "end_line": 121175,
+      "read_scope": "full_nonblank_lines"
+    }
+  ],
+  "chapter_goal": "在省级考察队到达时维护城东首选并争取审批支持",
+  "protagonist_desire": "让发改与铁路关键人员先接受城东优势，借关系稳定发改沟通",
+  "protagonist_choice": "高调迎接考察队、现场汇报城东资料并私下请妻子协调郑处长",
+  "obstacle": "铁路对上次失误不满，城东仍需技术勘测",
+  "opposing_force": "林海洲政绩焦虑、铁路强势和地块风险",
+  "actions": [
+    "高调迎接考察队、现场汇报城东资料并私下请妻子协调郑处长",
+    "核对本章涉及的人员、手续或现场变化",
+    "依据本章结果安排下一步"
+  ],
+  "reactions": [
+    "林海洲与唐丽、郑逸飞形成支持链；铁路保持独立"
+  ],
+  "turning_point": "城东正式开始省级实地勘测，林海洲的关系运作与技术结论同时受检验",
+  "gain": "城东获得首轮现场检查，发改沟通暂时顺利",
+  "cost": "关系运作会留下偏袒痕迹，技术不通过则政绩受损",
+  "relationship_changes": [
+    "林海洲与唐丽、郑逸飞形成支持链；铁路保持独立"
+  ],
+  "information_changes": [
+    "城东历史用途和初步资料提交，专家开始取样"
+  ],
+  "character_state_changes": [
+    "林海洲进入关系和技术双重押注"
+  ],
+  "foreshadowing_created": [
+    "等待城东初判并勘测其他备选"
+  ],
+  "foreshadowing_resolved": [],
+  "world_rules_used": [
+    "体制内人情、行政资源与基层财政约束共同决定项目和晋升"
+  ],
+  "ending_change": "城东获得首轮现场检查，发改沟通暂时顺利",
+  "next_pressure": "等待城东初判并勘测其他备选",
+  "confidence": 0.9,
+  "status": "candidate_first_pass",
+  "independent_review": "pending",
+  "human_approved": false,
+  "training_eligible": false,
+  "notes": "完整非空正文首轮候选；不是独立二审，不进入正式训练库。"
+}

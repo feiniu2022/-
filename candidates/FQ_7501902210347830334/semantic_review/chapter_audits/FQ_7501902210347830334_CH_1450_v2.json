@@ -1,0 +1,56 @@
+{
+  "schema_version": "semantic_chapter_card.v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_1450",
+  "chapter_no": 1450,
+  "chapter_title": "勉强答应",
+  "source_refs": [
+    {
+      "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+      "source_blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+      "start_line": 121658,
+      "end_line": 121722,
+      "read_scope": "full_nonblank_lines"
+    }
+  ],
+  "chapter_goal": "在二老看到交通困境后展示自力更生，使其主动支持发展",
+  "protagonist_desire": "让老人理解历史条件变化并相信龙挂沟能把山水转成优势",
+  "protagonist_choice": "带二老查看东平村在建路，解释通车收益，并以一代人的使命和旅游开发回应低落",
+  "obstacle": "老人感慨大山由保护变桎梏，李修远还不能直接要求动用关系",
+  "opposing_force": "交通桎梏、发展信心和求助分寸",
+  "actions": [
+    "带二老查看东平村在建路，解释通车收益，并以一代人的使命和旅游开发回应低落",
+    "核对本章涉及的人员、手续或现场变化",
+    "依据本章结果安排下一步"
+  ],
+  "reactions": [
+    "李修远与二老建立可求助信任；黄胜利背景仍在"
+  ],
+  "turning_point": "二老被自力更生和精神传承打动，主动说有事尽管开口",
+  "gain": "二老在入乡前主动承诺支持，形成可直接求助的信任",
+  "cost": "后续必须兑现发展承诺，不能让帮助只服务站址",
+  "relationship_changes": [
+    "李修远与二老建立可求助信任；黄胜利背景仍在"
+  ],
+  "information_changes": [
+    "东平村道路预计七月通车；二老愿为龙挂沟发展贡献力量"
+  ],
+  "character_state_changes": [
+    "交通体验、红色精神和高铁诉求汇成公共发展逻辑"
+  ],
+  "foreshadowing_created": [
+    "进入黄土沟和红色教育现场，进一步确定支持方式"
+  ],
+  "foreshadowing_resolved": [],
+  "world_rules_used": [
+    "体制内人情、行政资源与基层财政约束共同决定项目和晋升"
+  ],
+  "ending_change": "二老在入乡前主动承诺支持，形成可直接求助的信任",
+  "next_pressure": "进入黄土沟和红色教育现场，进一步确定支持方式",
+  "confidence": 0.9,
+  "status": "candidate_first_pass",
+  "independent_review": "pending",
+  "human_approved": false,
+  "training_eligible": false,
+  "notes": "完整非空正文首轮候选；不是独立二审，不进入正式训练库。"
+}

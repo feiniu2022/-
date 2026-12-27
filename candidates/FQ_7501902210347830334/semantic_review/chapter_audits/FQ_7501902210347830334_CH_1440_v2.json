@@ -1,0 +1,56 @@
+{
+  "schema_version": "semantic_chapter_card.v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_1440",
+  "chapter_no": 1440,
+  "chapter_title": "力排众议",
+  "source_refs": [
+    {
+      "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+      "source_blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+      "start_line": 120906,
+      "end_line": 120966,
+      "read_scope": "full_nonblank_lines"
+    }
+  ],
+  "chapter_goal": "让林海洲把东站绑定为个人政绩并尽快上报名单",
+  "protagonist_desire": "把高调宣传变成既定承诺，给向阳村后续比较留下反差空间",
+  "protagonist_choice": "接受黎瑶报告名单已上报，安抚她不因林海洲发火而放弃争取",
+  "obstacle": "专家未最终勘察，林海洲已把城东说成确定方案",
+  "opposing_force": "林海洲升迁焦虑、媒体形象和工期压力",
+  "actions": [
+    "接受黎瑶报告名单已上报，安抚她不因林海洲发火而放弃争取",
+    "核对本章涉及的人员、手续或现场变化",
+    "依据本章结果安排下一步"
+  ],
+  "reactions": [
+    "黎瑶依赖增强；林海洲和媒体共同塑造东站叙事"
+  ],
+  "turning_point": "名单正式上报，城东和界岭等点进入专家勘察",
+  "gain": "向阳村获得程序入口，争取窗口转为技术比较",
+  "cost": "若站址翻盘，林海洲的宣传会变成政治成本",
+  "relationship_changes": [
+    "黎瑶依赖增强；林海洲和媒体共同塑造东站叙事"
+  ],
+  "information_changes": [
+    "名单已报省，专家下周勘察，李修远将接老兵"
+  ],
+  "character_state_changes": [
+    "隐蔽计划进入正式程序阶段"
+  ],
+  "foreshadowing_created": [
+    "等待勘察并准备老兵返乡"
+  ],
+  "foreshadowing_resolved": [],
+  "world_rules_used": [
+    "体制内人情、行政资源与基层财政约束共同决定项目和晋升"
+  ],
+  "ending_change": "向阳村获得程序入口，争取窗口转为技术比较",
+  "next_pressure": "等待勘察并准备老兵返乡",
+  "confidence": 0.9,
+  "status": "candidate_first_pass",
+  "independent_review": "pending",
+  "human_approved": false,
+  "training_eligible": false,
+  "notes": "完整非空正文首轮候选；不是独立二审，不进入正式训练库。"
+}

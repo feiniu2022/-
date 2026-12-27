@@ -1,0 +1,56 @@
+{
+  "schema_version": "semantic_chapter_card.v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_1445",
+  "chapter_no": 1445,
+  "chapter_title": "无奈",
+  "source_refs": [
+    {
+      "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+      "source_blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+      "start_line": 121249,
+      "end_line": 121317,
+      "read_scope": "full_nonblank_lines"
+    }
+  ],
+  "chapter_goal": "出发前守住接待安全和乡镇基本盘，并把停工转化为旅游思路",
+  "protagonist_desire": "减少离乡两天的治安和工程风险，构建高铁后的替代发展路线",
+  "protagonist_choice": "安排派出所保护苏子莹、交代乡内分工，向企业隐瞒策略并检查桃花莲花等资源",
+  "obstacle": "道路停工造成追问，离乡后需有人负责",
+  "opposing_force": "林海洲卡路、治安和基层执行压力",
+  "actions": [
+    "安排派出所保护苏子莹、交代乡内分工，向企业隐瞒策略并检查桃花莲花等资源",
+    "核对本章涉及的人员、手续或现场变化",
+    "依据本章结果安排下一步"
+  ],
+  "reactions": [
+    "赵军获激励积极安保；王永华接受暂缓；梁永国表面顺从"
+  ],
+  "turning_point": "在道路受阻时明确以自然景观和休闲乡镇作为发展支点",
+  "gain": "形成西川市后花园和乡村旅游的早期定位",
+  "cost": "设想缺资金和共识，离乡期间无法直接控制对手",
+  "relationship_changes": [
+    "赵军获激励积极安保；王永华接受暂缓；梁永国表面顺从"
+  ],
+  "information_changes": [
+    "桃花村、莲花池和观光开发成为潜在线索"
+  ],
+  "character_state_changes": [
+    "李修远把高铁争取与旅游叙事连接"
+  ],
+  "foreshadowing_created": [
+    "前往省城接老人，等待专家程序推进"
+  ],
+  "foreshadowing_resolved": [],
+  "world_rules_used": [
+    "体制内人情、行政资源与基层财政约束共同决定项目和晋升"
+  ],
+  "ending_change": "形成西川市后花园和乡村旅游的早期定位",
+  "next_pressure": "前往省城接老人，等待专家程序推进",
+  "confidence": 0.9,
+  "status": "candidate_first_pass",
+  "independent_review": "pending",
+  "human_approved": false,
+  "training_eligible": false,
+  "notes": "完整非空正文首轮候选；不是独立二审，不进入正式训练库。"
+}

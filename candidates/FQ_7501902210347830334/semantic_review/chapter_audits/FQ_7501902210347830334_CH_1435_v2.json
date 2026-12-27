@@ -1,0 +1,56 @@
+{
+  "schema_version": "semantic_chapter_card.v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_1435",
+  "chapter_no": 1435,
+  "chapter_title": "关系不好也能办事",
+  "source_refs": [
+    {
+      "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+      "source_blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+      "start_line": 120491,
+      "end_line": 120579,
+      "read_scope": "full_nonblank_lines"
+    }
+  ],
+  "chapter_goal": "用停工让黎瑶取得林海洲信任并推动界岭乡入高铁备选",
+  "protagonist_desire": "让敌对关系成为黎瑶的政治资源，同时不让企业误判工程终结",
+  "protagonist_choice": "接到王永华电话后装作意外，观察黎瑶以手续问题向林海洲请示",
+  "obstacle": "黎瑶要承担停工后果，林海洲要避免留下直接卡黄塬县项目的痕迹",
+  "opposing_force": "林海洲敌意、跨县手续和黎瑶投靠需求",
+  "actions": [
+    "接到王永华电话后装作意外，观察黎瑶以手续问题向林海洲请示",
+    "核对本章涉及的人员、手续或现场变化",
+    "依据本章结果安排下一步"
+  ],
+  "reactions": [
+    "黎瑶与林海洲建立初步信任；王永华被排除在真实策略外"
+  ],
+  "turning_point": "林海洲认可停工并暗示道路未必有必要，黎瑶获进一步求名单机会",
+  "gain": "黎瑶取得县长信任，名单请求获得入口",
+  "cost": "道路停摆，李修远承受企业和乡干部追问",
+  "relationship_changes": [
+    "黎瑶与林海洲建立初步信任；王永华被排除在真实策略外"
+  ],
+  "information_changes": [
+    "林海洲以手续不全为原则口径，允许停工整改"
+  ],
+  "character_state_changes": [
+    "李修远验证了关系不好也能借利益办事"
+  ],
+  "foreshadowing_created": [
+    "让黎瑶在饭局上提出界岭乡入名单"
+  ],
+  "foreshadowing_resolved": [],
+  "world_rules_used": [
+    "体制内人情、行政资源与基层财政约束共同决定项目和晋升"
+  ],
+  "ending_change": "黎瑶取得县长信任，名单请求获得入口",
+  "next_pressure": "让黎瑶在饭局上提出界岭乡入名单",
+  "confidence": 0.9,
+  "status": "candidate_first_pass",
+  "independent_review": "pending",
+  "human_approved": false,
+  "training_eligible": false,
+  "notes": "完整非空正文首轮候选；不是独立二审，不进入正式训练库。"
+}
