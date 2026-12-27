@@ -1,0 +1,56 @@
+{
+  "schema_version": "semantic_chapter_card.v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_1602",
+  "chapter_no": 1602,
+  "chapter_title": "第1602章 请不来",
+  "source_refs": [
+    {
+      "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+      "source_blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+      "start_line": 134038,
+      "end_line": 134117,
+      "read_scope": "full_nonblank_lines"
+    }
+  ],
+  "chapter_goal": "确定动工仪式的市级出席并维持云家往来",
+  "protagonist_desire": "接受罗副书记缺席的现实，按新阵容完成准备",
+  "protagonist_choice": "按向秀杰副市长出席准备；安排王万禾和曲辉筹备；端午带苏子莹走访云家",
+  "obstacle": "罗副书记拒绝、时间只剩两天且是假期",
+  "opposing_force": "罗副书记拒绝、时间只剩两天且是假期",
+  "actions": [
+    "接听云彦昌电话；按新名单准备仪式；安排物资；走访云家"
+  ],
+  "reactions": [
+    "云彦昌说明罗副书记没时间并确定向秀杰"
+  ],
+  "turning_point": "向秀杰确定参加，李修远获得可用的市级出席方案",
+  "gain": "动工仪式规格稳定，云家关系继续维护",
+  "cost": "罗副书记缺席提示市级关系变化",
+  "relationship_changes": [
+    "李修远继续把云彦昌视为贵人"
+  ],
+  "information_changes": [
+    "向秀杰副市长将出席，罗副书记缺席"
+  ],
+  "character_state_changes": [
+    "李修远接受阵容变化并保持礼节"
+  ],
+  "foreshadowing_created": [
+    "云彦昌与罗清明关系"
+  ],
+  "foreshadowing_resolved": [
+    "市领导人选确定"
+  ],
+  "world_rules_used": [
+    "基层项目、教育政策与关系网络相互牵制，公开表态不等于正式程序"
+  ],
+  "ending_change": "李修远带苏子莹到云家过节，等待进一步了解压力",
+  "next_pressure": "观察云彦昌疲态并弄清罗清明态度",
+  "confidence": 0.86,
+  "status": "candidate_first_pass",
+  "independent_review": "pending",
+  "human_approved": false,
+  "training_eligible": false,
+  "notes": "完整非空正文首轮候选；全部非空正文逐章读取，不是抽样；不是独立二审，不进入正式训练库。非空正文行39，含标题非空总行数40。"
+}

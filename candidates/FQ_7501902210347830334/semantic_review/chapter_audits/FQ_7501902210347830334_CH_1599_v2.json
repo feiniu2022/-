@@ -1,0 +1,56 @@
+{
+  "schema_version": "semantic_chapter_card.v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_1599",
+  "chapter_no": 1599,
+  "chapter_title": "第1599章 想快也快不起来",
+  "source_refs": [
+    {
+      "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+      "source_blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+      "start_line": 133783,
+      "end_line": 133855,
+      "read_scope": "full_nonblank_lines"
+    }
+  ],
+  "chapter_goal": "汇报防汛、邀请领导并打通公交路线",
+  "protagonist_desire": "让动工获得县市支持并解决乡民出行",
+  "protagonist_choice": "委派王万禾跟进土地和公交；向云彦昌汇报逐村防汛；请求公交改线加车",
+  "obstacle": "雨天路险、土地手续未完、公交改线会减少沿线客流",
+  "opposing_force": "雨天路险、土地手续未完、公交改线会减少沿线客流",
+  "actions": [
+    "安排王万禾；向多位县领导发邀请；向公交经理请求改线"
+  ],
+  "reactions": [
+    "云彦昌认可防汛，公交经理主动承诺六趟车和六辆新车"
+  ],
+  "turning_point": "云彦昌答应邀请市领导并允许先动工，公交经理主动加车改线",
+  "gain": "项目获得县委支持，交通配套出现实质进展",
+  "cost": "市领导人选和土地手续仍待后续确认",
+  "relationship_changes": [
+    "王万禾承担防汛与土地协调，李修远与云彦昌更信任"
+  ],
+  "information_changes": [
+    "乡里已有值班制度，项目证件尚未齐全"
+  ],
+  "character_state_changes": [
+    "李修远把防汛汇报和项目请示绑定"
+  ],
+  "foreshadowing_created": [
+    "罗副书记是否出席"
+  ],
+  "foreshadowing_resolved": [
+    "公交路线和县委支持"
+  ],
+  "world_rules_used": [
+    "基层项目、教育政策与关系网络相互牵制，公开表态不等于正式程序"
+  ],
+  "ending_change": "公交经理答应七月一日改线并增加车辆",
+  "next_pressure": "确认市领导人选并准备动工仪式",
+  "confidence": 0.86,
+  "status": "candidate_first_pass",
+  "independent_review": "pending",
+  "human_approved": false,
+  "training_eligible": false,
+  "notes": "完整非空正文首轮候选；全部非空正文逐章读取，不是抽样；不是独立二审，不进入正式训练库。非空正文行36，含标题非空总行数37。"
+}

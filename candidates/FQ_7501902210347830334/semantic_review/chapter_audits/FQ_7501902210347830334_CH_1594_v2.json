@@ -1,0 +1,56 @@
+{
+  "schema_version": "semantic_chapter_card.v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_1594",
+  "chapter_no": 1594,
+  "chapter_title": "第1594章 滋润",
+  "source_refs": [
+    {
+      "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+      "source_blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+      "start_line": 133364,
+      "end_line": 133440,
+      "read_scope": "full_nonblank_lines"
+    }
+  ],
+  "chapter_goal": "在降雨中推进项目并亲自核查各村风险",
+  "protagonist_desire": "防止灾情、照顾特殊家庭并让施工质量有人负责",
+  "protagonist_choice": "带程峰和民兵逐村查看；要求安置孤寡老人、照顾因病致贫家庭；让周利军盯住工程",
+  "obstacle": "土窑洞和倒塌院墙在雨中暴露风险，周晋却离开乡里",
+  "opposing_force": "土窑洞和倒塌院墙在雨中暴露风险，周晋却离开乡里",
+  "actions": [
+    "带民兵巡村；安排孤寡老人；要求村主任落实低保；检查漏雨房屋"
+  ],
+  "reactions": [
+    "村干部答应处置，董跃发现教育局气氛异常"
+  ],
+  "turning_point": "防汛从纸面排查转为逐户查看，董跃同时进入教育局",
+  "gain": "特殊家庭获得处置安排，各村风险被实地掌握",
+  "cost": "暴雨和教育局冲突仍在升级",
+  "relationship_changes": [
+    "李修远与基层干部的直接监督加深"
+  ],
+  "information_changes": [
+    "梁家村存在倒塌院墙和漏雨偏房"
+  ],
+  "character_state_changes": [
+    "李修远把安全排查落实到特殊家庭"
+  ],
+  "foreshadowing_created": [
+    "教育局将召见董跃"
+  ],
+  "foreshadowing_resolved": [
+    "逐村检查启动"
+  ],
+  "world_rules_used": [
+    "基层项目、教育政策与关系网络相互牵制，公开表态不等于正式程序"
+  ],
+  "ending_change": "李修远巡村时，董跃在教育局受到冷眼",
+  "next_pressure": "跟进张茂林对董跃的处置",
+  "confidence": 0.86,
+  "status": "candidate_first_pass",
+  "independent_review": "pending",
+  "human_approved": false,
+  "training_eligible": false,
+  "notes": "完整非空正文首轮候选；全部非空正文逐章读取，不是抽样；不是独立二审，不进入正式训练库。非空正文行37，含标题非空总行数38。"
+}

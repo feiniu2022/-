@@ -1,0 +1,56 @@
+{
+  "schema_version": "semantic_chapter_card.v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_1608",
+  "chapter_no": 1608,
+  "chapter_title": "第1608章 咱们才是一家人",
+  "source_refs": [
+    {
+      "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+      "source_blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+      "start_line": 134530,
+      "end_line": 134610,
+      "read_scope": "full_nonblank_lines"
+    }
+  ],
+  "chapter_goal": "让周晋主动接受专户并锁定资金使用规则",
+  "protagonist_desire": "防止挪用资金，同时维持表哥妹夫的亲近关系",
+  "protagonist_choice": "说明专户逐笔留痕；让周晋向两位合伙人施压；以书记和大股东身份促成三人同意",
+  "obstacle": "周晋自利、合伙人疑虑以及李修远的双重权力",
+  "opposing_force": "周晋自利、合伙人疑虑以及李修远的双重权力",
+  "actions": [
+    "解释专户逐笔对应合同票据；安抚两位合伙人；承诺催办"
+  ],
+  "reactions": [
+    "周晋主动感谢，陈广大和王永华同意"
+  ],
+  "turning_point": "三方同意专户，王永华负责找银行，周晋回头签字",
+  "gain": "资金监管方案变成执行任务",
+  "cost": "银行选择成为新的人情和利益节点",
+  "relationship_changes": [
+    "周晋更加依赖李修远，合伙人意识到其深不可测"
+  ],
+  "information_changes": [
+    "专户需要三人一致签字，王永华负责开户"
+  ],
+  "character_state_changes": [
+    "李修远把限制包装成保护并获得感激"
+  ],
+  "foreshadowing_created": [
+    "哪家银行承接专户"
+  ],
+  "foreshadowing_resolved": [
+    "三方同意设立专户"
+  ],
+  "world_rules_used": [
+    "基层项目、教育政策与关系网络相互牵制，公开表态不等于正式程序"
+  ],
+  "ending_change": "周晋称咱们是一家人，两位合伙人感叹李修远手段高",
+  "next_pressure": "选择银行并在动工仪式前处理开户",
+  "confidence": 0.86,
+  "status": "candidate_first_pass",
+  "independent_review": "pending",
+  "human_approved": false,
+  "training_eligible": false,
+  "notes": "完整非空正文首轮候选；全部非空正文逐章读取，不是抽样；不是独立二审，不进入正式训练库。非空正文行40，含标题非空总行数41。"
+}

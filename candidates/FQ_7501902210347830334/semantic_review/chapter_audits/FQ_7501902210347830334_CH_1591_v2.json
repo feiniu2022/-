@@ -1,0 +1,56 @@
+{
+  "schema_version": "semantic_chapter_card.v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_1591",
+  "chapter_no": 1591,
+  "chapter_title": "第1591章 承受的起一些争议",
+  "source_refs": [
+    {
+      "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+      "source_blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+      "start_line": 133115,
+      "end_line": 133191,
+      "read_scope": "full_nonblank_lines"
+    }
+  ],
+  "chapter_goal": "稳住教育政策和乡里秩序并应对持续降雨",
+  "protagonist_desire": "压住张茂林、保护苏子莹，同时让防汛工作有序展开",
+  "protagonist_choice": "相信刘福生会处理张茂林；提醒苏子莹避开教育局冲突；要求干部报告天气并准备下村",
+  "obstacle": "张茂林受辱后的报复、教育局利益受损和山区连续降雨",
+  "opposing_force": "张茂林受辱后的报复、教育局利益受损和山区连续降雨",
+  "actions": [
+    "安抚黄伟；提醒苏子莹；询问气象和隐患；在会议上回应民主传言"
+  ],
+  "reactions": [
+    "苏子莹认可争取升学机会，干部执行防汛安排"
+  ],
+  "turning_point": "把饭局后的政治后果转成苏子莹保护、防汛部署和舆论回应",
+  "gain": "乡里开始进入防汛准备，教育政策暂有关系出口",
+  "cost": "正式降分文件未到，张茂林敌意仍在",
+  "relationship_changes": [
+    "苏子莹与李修远共享教育价值，干部继续服从"
+  ],
+  "information_changes": [
+    "刘福生会压住张茂林；雨势和土窑洞带来风险"
+  ],
+  "character_state_changes": [
+    "李修远将私人冲突转为公共部署"
+  ],
+  "foreshadowing_created": [
+    "现场防汛和降分政策仍待收口"
+  ],
+  "foreshadowing_resolved": [
+    "李修远把争议转为行动"
+  ],
+  "world_rules_used": [
+    "基层项目、教育政策与关系网络相互牵制，公开表态不等于正式程序"
+  ],
+  "ending_change": "会议回应一言堂传言并准备逐村检查",
+  "next_pressure": "逐村核查隐患并跟进降分文件",
+  "confidence": 0.86,
+  "status": "candidate_first_pass",
+  "independent_review": "pending",
+  "human_approved": false,
+  "training_eligible": false,
+  "notes": "完整非空正文首轮候选；全部非空正文逐章读取，不是抽样；不是独立二审，不进入正式训练库。非空正文行38，含标题非空总行数39。"
+}

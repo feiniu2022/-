@@ -1,0 +1,56 @@
+{
+  "schema_version": "semantic_chapter_card.v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_1601",
+  "chapter_no": 1601,
+  "chapter_title": "第1601章 明白心意",
+  "source_refs": [
+    {
+      "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+      "source_blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+      "start_line": 133947,
+      "end_line": 134034,
+      "read_scope": "full_nonblank_lines"
+    }
+  ],
+  "chapter_goal": "锁定公交路线班次并维持与云彦昌的情感联盟",
+  "protagonist_desire": "把东平村通车安排落实，并继续获得云彦昌支持",
+  "protagonist_choice": "感谢杜经理并确认七月一日改线加车；陪云彦昌吃饭；深夜赶回乡里陪苏子莹",
+  "obstacle": "公交公司可能因利益受损拒绝，李修远还需往返县乡",
+  "opposing_force": "公交公司可能因利益受损拒绝，李修远还需往返县乡",
+  "actions": [
+    "确认公交变更；邀请杜经理参加仪式；陪云彦昌吃饭；回乡陪苏子莹"
+  ],
+  "reactions": [
+    "杜经理转为有求必应，云彦昌和苏子莹感受到李修远的关心"
+  ],
+  "turning_point": "杜经理主动承诺六趟车和六辆新车，云彦昌接受李修远关心",
+  "gain": "交通配套从请求变成明确班次和车辆",
+  "cost": "公交承诺仍需通知和执行",
+  "relationship_changes": [
+    "李修远与公交经理、云彦昌的关系更近"
+  ],
+  "information_changes": [
+    "公交将在七月一日改线并增加两趟车"
+  ],
+  "character_state_changes": [
+    "李修远同时经营公共资源和私人感情"
+  ],
+  "foreshadowing_created": [
+    "动工仪式的市级出席"
+  ],
+  "foreshadowing_resolved": [
+    "公交路线落地"
+  ],
+  "world_rules_used": [
+    "基层项目、教育政策与关系网络相互牵制，公开表态不等于正式程序"
+  ],
+  "ending_change": "李修远酒后连夜回乡，苏子莹确认他的陪伴心意",
+  "next_pressure": "准备端午动工仪式并等待市领导消息",
+  "confidence": 0.86,
+  "status": "candidate_first_pass",
+  "independent_review": "pending",
+  "human_approved": false,
+  "training_eligible": false,
+  "notes": "完整非空正文首轮候选；全部非空正文逐章读取，不是抽样；不是独立二审，不进入正式训练库。非空正文行43，含标题非空总行数44。"
+}

@@ -1,0 +1,56 @@
+{
+  "schema_version": "semantic_chapter_card.v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_1606",
+  "chapter_no": 1606,
+  "chapter_title": "第1606章 专用账户",
+  "source_refs": [
+    {
+      "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+      "source_blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+      "start_line": 134358,
+      "end_line": 134444,
+      "read_scope": "full_nonblank_lines"
+    }
+  ],
+  "chapter_goal": "在投资人缺席时锁住项目专项资金",
+  "protagonist_desire": "防止煤炭行情逆转或周晋变卦导致三千五百万被抽走",
+  "protagonist_choice": "提出银行专用账户，要求周晋、陈广大、王永华一致签字；先取得两位本地合伙人同意",
+  "obstacle": "周晋是大股东并控制财务，企业资金不受政府直接监管",
+  "opposing_force": "周晋是大股东并控制财务，企业资金不受政府直接监管",
+  "actions": [
+    "说明合同不能防止烂尾；提出专户和一致签字；取得两人同意"
+  ],
+  "reactions": [
+    "王永华和陈广大认为专户能保护项目但担心周晋"
+  ],
+  "turning_point": "陈广大和王永华同意三人监管账户，退出路径被收紧",
+  "gain": "资金安全从合同约束升级为内部制度",
+  "cost": "周晋是否接受仍待饭局验证",
+  "relationship_changes": [
+    "本地合伙人转为制度共同维护者"
+  ],
+  "information_changes": [
+    "煤炭行情将下行，周晋可能未来惦记项目资金"
+  ],
+  "character_state_changes": [
+    "李修远提前为投资人撤资设置制度锁"
+  ],
+  "foreshadowing_created": [
+    "周晋对专户的反应"
+  ],
+  "foreshadowing_resolved": [
+    "两位合伙人先行同意"
+  ],
+  "world_rules_used": [
+    "基层项目、教育政策与关系网络相互牵制，公开表态不等于正式程序"
+  ],
+  "ending_change": "王永华负责找银行，李修远准备说服周晋",
+  "next_pressure": "在晚宴上把专户说成对周晋的保护",
+  "confidence": 0.86,
+  "status": "candidate_first_pass",
+  "independent_review": "pending",
+  "human_approved": false,
+  "training_eligible": false,
+  "notes": "完整非空正文首轮候选；全部非空正文逐章读取，不是抽样；不是独立二审，不进入正式训练库。非空正文行43，含标题非空总行数44。"
+}

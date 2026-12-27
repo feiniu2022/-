@@ -1,0 +1,56 @@
+{
+  "schema_version": "semantic_chapter_card.v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_1596",
+  "chapter_no": 1596,
+  "chapter_title": "第1596章 你生气了，为什么还要办事？",
+  "source_refs": [
+    {
+      "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+      "source_blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+      "start_line": 133540,
+      "end_line": 133626,
+      "read_scope": "full_nonblank_lines"
+    }
+  ],
+  "chapter_goal": "解释张茂林服从的原因并把董跃的恐惧转为依附",
+  "protagonist_desire": "让董跃理解政治压力并回乡寻求保护",
+  "protagonist_choice": "从邢伟涛处打听饭局经过，得知李修远让多名领导当众压服张茂林",
+  "obstacle": "张茂林和教育局利益群体会把怒气落到董跃身上",
+  "opposing_force": "张茂林和教育局利益群体会把怒气落到董跃身上",
+  "actions": [
+    "询问教育局同事；通过邢伟涛了解鸿门宴；准备回乡"
+  ],
+  "reactions": [
+    "邢伟涛敬佩李修远，董跃决定依靠李修远"
+  ],
+  "turning_point": "董跃明白张茂林是因恐惧而办事，决定回乡向李修远汇报",
+  "gain": "李修远的政治手段和董跃的风险被解释清楚",
+  "cost": "董跃更害怕成为牺牲品",
+  "relationship_changes": [
+    "董跃从敬畏转向依赖"
+  ],
+  "information_changes": [
+    "饭局有多名副处级干部压服张茂林"
+  ],
+  "character_state_changes": [
+    "董跃重新判断领导关系和自己的位置"
+  ],
+  "foreshadowing_created": [
+    "董跃需要李修远的保证"
+  ],
+  "foreshadowing_resolved": [
+    "张茂林服从原因被揭示"
+  ],
+  "world_rules_used": [
+    "基层项目、教育政策与关系网络相互牵制，公开表态不等于正式程序"
+  ],
+  "ending_change": "董跃带着文件回乡，正好遇到巡村的李修远",
+  "next_pressure": "让李修远安抚董跃并继续防汛",
+  "confidence": 0.86,
+  "status": "candidate_first_pass",
+  "independent_review": "pending",
+  "human_approved": false,
+  "training_eligible": false,
+  "notes": "完整非空正文首轮候选；全部非空正文逐章读取，不是抽样；不是独立二审，不进入正式训练库。非空正文行43，含标题非空总行数44。"
+}

@@ -1,0 +1,56 @@
+{
+  "schema_version": "semantic_chapter_card.v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_1595",
+  "chapter_no": 1595,
+  "chapter_title": "第1595章 满意了吗？",
+  "source_refs": [
+    {
+      "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+      "source_blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+      "start_line": 133443,
+      "end_line": 133537,
+      "read_scope": "full_nonblank_lines"
+    }
+  ],
+  "chapter_goal": "迫使张茂林正式落实龙挂沟乡降分政策",
+  "protagonist_desire": "拿到对学生有利且可执行的文件并让张茂林承担签字责任",
+  "protagonist_choice": "承受教育局冷嘲后直面张茂林；接过已签字盖章的降分文件",
+  "obstacle": "张茂林把饭局羞辱和择校利益损失迁怒到董跃",
+  "opposing_force": "张茂林把饭局羞辱和择校利益损失迁怒到董跃",
+  "actions": [
+    "进入教育局；面对张茂林辱骂；领取文件"
+  ],
+  "reactions": [
+    "张茂林拍桌发火却签字盖章"
+  ],
+  "turning_point": "张茂林在恐惧和压力下签字盖章，降分五十分并限制择校",
+  "gain": "降分政策从谈判变成正式文件",
+  "cost": "董跃成为教育局发泄和迁怒对象",
+  "relationship_changes": [
+    "董跃对教育局失去安全感，张茂林更恨龙挂沟乡"
+  ],
+  "information_changes": [
+    "文件规定降分五十分并限制择校分数、人数、收费"
+  ],
+  "character_state_changes": [
+    "李修远的关系压力通过董跃转化为正式政策"
+  ],
+  "foreshadowing_created": [
+    "张茂林会否继续报复"
+  ],
+  "foreshadowing_resolved": [
+    "降分文件签发"
+  ],
+  "world_rules_used": [
+    "基层项目、教育政策与关系网络相互牵制，公开表态不等于正式程序"
+  ],
+  "ending_change": "董跃拿到文件，但张茂林的敌意公开化",
+  "next_pressure": "弄清张茂林为何办事并向李修远汇报",
+  "confidence": 0.86,
+  "status": "candidate_first_pass",
+  "independent_review": "pending",
+  "human_approved": false,
+  "training_eligible": false,
+  "notes": "完整非空正文首轮候选；全部非空正文逐章读取，不是抽样；不是独立二审，不进入正式训练库。非空正文行46，含标题非空总行数47。"
+}

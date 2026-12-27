@@ -1,0 +1,56 @@
+{
+  "schema_version": "semantic_chapter_card.v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_1603",
+  "chapter_no": 1603,
+  "chapter_title": "第1603章 疲态",
+  "source_refs": [
+    {
+      "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+      "source_blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+      "start_line": 134121,
+      "end_line": 134190,
+      "read_scope": "full_nonblank_lines"
+    }
+  ],
+  "chapter_goal": "判断云彦昌受到的市级压力并保护其政治信心",
+  "protagonist_desire": "确认罗副书记拒绝原因并让云彦昌继续支持项目",
+  "protagonist_choice": "观察疲态并劝其不要消沉；追问罗清明与向秀杰；说明黄胜利和黄老爷子关系",
+  "obstacle": "云彦昌因拒绝煤矿请求与罗清明产生裂痕",
+  "opposing_force": "云彦昌因拒绝煤矿请求与罗清明产生裂痕",
+  "actions": [
+    "观察云彦昌；鼓励其保持信心；追问罗清明；解释黄家关系"
+  ],
+  "reactions": [
+    "云彦昌承认罗清明因煤矿资质拒绝，向秀杰主动给李修远面子"
+  ],
+  "turning_point": "弄清罗清明拒绝根因，也让云彦昌知道向秀杰愿意支持项目",
+  "gain": "掌握市级关系变化并稳住云彦昌",
+  "cost": "罗清明与云彦昌的裂痕可能影响站队",
+  "relationship_changes": [
+    "李修远与云彦昌形成更深政治互信"
+  ],
+  "information_changes": [
+    "罗清明因不合资质煤矿请求被拒而敲打云彦昌"
+  ],
+  "character_state_changes": [
+    "李修远开始主动管理上级情绪与站队风险"
+  ],
+  "foreshadowing_created": [
+    "云彦昌会如何安排李修远的仕途"
+  ],
+  "foreshadowing_resolved": [
+    "市级支持来源明确"
+  ],
+  "world_rules_used": [
+    "基层项目、教育政策与关系网络相互牵制，公开表态不等于正式程序"
+  ],
+  "ending_change": "向秀杰支持来源被解释为李修远个人关系",
+  "next_pressure": "听取云彦昌对李修远未来路径的安排",
+  "confidence": 0.86,
+  "status": "candidate_first_pass",
+  "independent_review": "pending",
+  "human_approved": false,
+  "training_eligible": false,
+  "notes": "完整非空正文首轮候选；全部非空正文逐章读取，不是抽样；不是独立二审，不进入正式训练库。非空正文行34，含标题非空总行数35。"
+}

@@ -1,0 +1,56 @@
+{
+  "schema_version": "semantic_chapter_card.v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_1597",
+  "chapter_no": 1597,
+  "chapter_title": "第1597章 深受感染",
+  "source_refs": [
+    {
+      "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+      "source_blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+      "start_line": 133631,
+      "end_line": 133699,
+      "read_scope": "full_nonblank_lines"
+    }
+  ],
+  "chapter_goal": "以防汛行动和保护下属完成组织感染",
+  "protagonist_desire": "让村级值守到位并使董跃放下抱怨继续跟随",
+  "protagonist_choice": "要求各村二十四小时值班；把猎豹车交给救援队；听董跃汇报并承诺替他扛住张茂林",
+  "obstacle": "雨势、乡村救援能力有限和董跃的仕途恐惧",
+  "opposing_force": "雨势、乡村救援能力有限和董跃的仕途恐惧",
+  "actions": [
+    "安排村级值班；让出专车；安慰董跃"
+  ],
+  "reactions": [
+    "程峰感动，董跃放弃索要保证的打算"
+  ],
+  "turning_point": "董跃亲眼看到李修远冒雨巡村、让出专车，转而真心认可",
+  "gain": "防汛值守启动，董跃的忠诚明显增强",
+  "cost": "张茂林的怒气只是暂时被压住",
+  "relationship_changes": [
+    "董跃和程峰更依附李修远"
+  ],
+  "information_changes": [
+    "李修远逐村巡查并把专车交给救援队"
+  ],
+  "character_state_changes": [
+    "李修远用行动而非口号获得信任"
+  ],
+  "foreshadowing_created": [
+    "后续雨势和张茂林报复"
+  ],
+  "foreshadowing_resolved": [
+    "董跃的态度转变"
+  ],
+  "world_rules_used": [
+    "基层项目、教育政策与关系网络相互牵制，公开表态不等于正式程序"
+  ],
+  "ending_change": "董跃被李修远行动感染，开始接受其领导",
+  "next_pressure": "确认降分文件并向云彦昌汇报防汛",
+  "confidence": 0.86,
+  "status": "candidate_first_pass",
+  "independent_review": "pending",
+  "human_approved": false,
+  "training_eligible": false,
+  "notes": "完整非空正文首轮候选；全部非空正文逐章读取，不是抽样；不是独立二审，不进入正式训练库。非空正文行34，含标题非空总行数35。"
+}

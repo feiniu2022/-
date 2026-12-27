@@ -1,0 +1,56 @@
+{
+  "schema_version": "semantic_chapter_card.v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_1610",
+  "chapter_no": 1610,
+  "chapter_title": "第1610章 中立",
+  "source_refs": [
+    {
+      "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+      "source_blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+      "start_line": 134700,
+      "end_line": 134768,
+      "read_scope": "full_nonblank_lines"
+    }
+  ],
+  "chapter_goal": "在县长竞争和投资人失礼中保持中立并接住市级支持",
+  "protagonist_desire": "避免卷入王启东与谷凡蕾的竞争，同时完成领导接待",
+  "protagonist_choice": "不在两位县领导竞争中站队；替迟到的周晋解释；主动迎接向秀杰并介绍项目",
+  "obstacle": "县长竞争白热化，周晋迟到失礼，市领导站台会改变现场权重",
+  "opposing_force": "县长竞争白热化，周晋迟到失礼，市领导站台会改变现场权重",
+  "actions": [
+    "保持中立；为周晋补充省城背景；站第三梯队迎接向秀杰；介绍规划"
+  ],
+  "reactions": [
+    "向秀杰点名李修远并公开表扬其救援和建设经历"
+  ],
+  "turning_point": "向秀杰当众肯定李修远并表示西川市需要这样的年轻干部",
+  "gain": "李修远获得市级领导的个人背书",
+  "cost": "周晋的态度仍可能损害项目观感，市级背书增加县内关注",
+  "relationship_changes": [
+    "李修远避免两边得罪并获得向秀杰人情"
+  ],
+  "information_changes": [
+    "王启东和谷凡蕾竞争县长，向秀杰主动给李修远面子"
+  ],
+  "character_state_changes": [
+    "李修远把县内中立和市级站台同时拿到"
+  ],
+  "foreshadowing_created": [
+    "仪式讲话和项目正式启动"
+  ],
+  "foreshadowing_resolved": [
+    "向秀杰公开背书"
+  ],
+  "world_rules_used": [
+    "基层项目、教育政策与关系网络相互牵制，公开表态不等于正式程序"
+  ],
+  "ending_change": "领导们就座，动工仪式即将开始",
+  "next_pressure": "安排多位领导讲话并正式启动南北街项目",
+  "confidence": 0.86,
+  "status": "candidate_first_pass",
+  "independent_review": "pending",
+  "human_approved": false,
+  "training_eligible": false,
+  "notes": "完整非空正文首轮候选；全部非空正文逐章读取，不是抽样；不是独立二审，不进入正式训练库。非空正文行34，含标题非空总行数35。"
+}

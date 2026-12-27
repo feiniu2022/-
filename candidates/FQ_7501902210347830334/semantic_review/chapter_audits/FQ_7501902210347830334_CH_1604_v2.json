@@ -1,0 +1,56 @@
+{
+  "schema_version": "semantic_chapter_card.v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_1604",
+  "chapter_no": 1604,
+  "chapter_title": "第1604章 为了你，我愿意去",
+  "source_refs": [
+    {
+      "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+      "source_blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+      "start_line": 134194,
+      "end_line": 134277,
+      "read_scope": "full_nonblank_lines"
+    }
+  ],
+  "chapter_goal": "获得明确晋升路径并为省城路线保留位置",
+  "protagonist_desire": "不损害云彦昌期待，又为与苏子莹去省城保留选择",
+  "protagonist_choice": "含蓄解释向秀杰支持；接受县委办主任入常委规划；向苏子莹表态愿为她去省城",
+  "obstacle": "县内晋升路线与苏家安排可能冲突，李修远需隐藏职位诉求",
+  "opposing_force": "县内晋升路线与苏家安排可能冲突，李修远需隐藏职位诉求",
+  "actions": [
+    "选择性说明省城关系；接受晋升安排；向苏子莹表达愿意为她去"
+  ],
+  "reactions": [
+    "云彦昌承诺县委办主任入常委，苏子莹认可省城发展"
+  ],
+  "turning_point": "云彦昌透露五年晋升路径，苏子莹同意省城路线",
+  "gain": "职业选择从单一路径变成县内和省城两条",
+  "cost": "未来调动要同时满足领导、家庭和个人利益",
+  "relationship_changes": [
+    "李修远与云彦昌保持感恩，和苏子莹婚姻预期更明确"
+  ],
+  "information_changes": [
+    "云彦昌规划从正科到副处常委的五年路径"
+  ],
+  "character_state_changes": [
+    "李修远用感情表达隐藏自己的职位诉求"
+  ],
+  "foreshadowing_created": [
+    "家庭聚会和项目动工筹备"
+  ],
+  "foreshadowing_resolved": [
+    "未来职业路线出现两种选择"
+  ],
+  "world_rules_used": [
+    "基层项目、教育政策与关系网络相互牵制，公开表态不等于正式程序"
+  ],
+  "ending_change": "李修远和苏子莹接受去省城的可能",
+  "next_pressure": "端午家庭聚会并检查动工现场",
+  "confidence": 0.86,
+  "status": "candidate_first_pass",
+  "independent_review": "pending",
+  "human_approved": false,
+  "training_eligible": false,
+  "notes": "完整非空正文首轮候选；全部非空正文逐章读取，不是抽样；不是独立二审，不进入正式训练库。非空正文行41，含标题非空总行数42。"
+}

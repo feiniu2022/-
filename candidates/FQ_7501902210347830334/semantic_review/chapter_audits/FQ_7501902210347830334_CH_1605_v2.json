@@ -1,0 +1,56 @@
+{
+  "schema_version": "semantic_chapter_card.v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_1605",
+  "chapter_no": 1605,
+  "chapter_title": "第1605章 端午节",
+  "source_refs": [
+    {
+      "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+      "source_blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+      "start_line": 134281,
+      "end_line": 134353,
+      "read_scope": "full_nonblank_lines"
+    }
+  ],
+  "chapter_goal": "用家庭相聚和现场检查连接个人责任与项目启动",
+  "protagonist_desire": "陪家人过节并确认南北街仪式和施工安排",
+  "protagonist_choice": "短暂参加家庭聚会；下午回乡检查工地和仪式；把项目责任交给陈广大、王永华",
+  "obstacle": "假期时间有限，多个工地同时施工，周晋缺席现场",
+  "opposing_force": "假期时间有限，多个工地同时施工，周晋缺席现场",
+  "actions": [
+    "参加端午家庭聚会；查看围挡、机械和条幅；要求两位合伙人担责"
+  ],
+  "reactions": [
+    "陈广大和王永华承诺推进，现场形成三个工地联动"
+  ],
+  "turning_point": "现场具备启动条件，李修远明确本地合伙人承担施工责任",
+  "gain": "家庭支持和项目准备同时得到确认",
+  "cost": "周晋缺席使项目管理依赖本地合伙人",
+  "relationship_changes": [
+    "两位合伙人获得更多信任，家人把李修远视为支柱"
+  ],
+  "information_changes": [
+    "动工现场已完成三通一平和基本布置"
+  ],
+  "character_state_changes": [
+    "李修远在家庭和公共工程之间快速切换"
+  ],
+  "foreshadowing_created": [
+    "周晋是否到场及资金安排"
+  ],
+  "foreshadowing_resolved": [
+    "动工仪式现场准备完成"
+  ],
+  "world_rules_used": [
+    "基层项目、教育政策与关系网络相互牵制，公开表态不等于正式程序"
+  ],
+  "ending_change": "李修远巡视完工地，等待周晋到来",
+  "next_pressure": "处理周晋缺席和项目资金监管",
+  "confidence": 0.86,
+  "status": "candidate_first_pass",
+  "independent_review": "pending",
+  "human_approved": false,
+  "training_eligible": false,
+  "notes": "完整非空正文首轮候选；全部非空正文逐章读取，不是抽样；不是独立二审，不进入正式训练库。非空正文行36，含标题非空总行数37。"
+}

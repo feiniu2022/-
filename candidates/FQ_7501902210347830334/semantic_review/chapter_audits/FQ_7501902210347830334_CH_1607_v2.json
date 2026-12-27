@@ -1,0 +1,56 @@
+{
+  "schema_version": "semantic_chapter_card.v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_1607",
+  "chapter_no": 1607,
+  "chapter_title": "第1607章 我倒是有个建议",
+  "source_refs": [
+    {
+      "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+      "source_blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+      "start_line": 134449,
+      "end_line": 134525,
+      "read_scope": "full_nonblank_lines"
+    }
+  ],
+  "chapter_goal": "以周晋的自负为突破口引出资金监管方案",
+  "protagonist_desire": "让周晋接受专户而不触发对限制和权力的反弹",
+  "protagonist_choice": "吹捧周晋煤炭生意；提醒大股东长期缺席有风险；在周晋求方案时提出专户建议",
+  "obstacle": "周晋不愿长期驻场且对本地合伙人并不完全信任",
+  "opposing_force": "周晋不愿长期驻场且对本地合伙人并不完全信任",
+  "actions": [
+    "称赞煤炭行情；提醒大股东缺席；提出建议"
+  ],
+  "reactions": [
+    "周晋主动求方案，陈广大和王永华保持谨慎"
+  ],
+  "turning_point": "周晋被捧得放松并主动要求李修远给出办法",
+  "gain": "专户提议进入可谈判状态",
+  "cost": "周晋仍未明确接受三人签字",
+  "relationship_changes": [
+    "周晋更信任李修远，本地合伙人担心被限制"
+  ],
+  "information_changes": [
+    "周晋一心留在省城主持煤炭生意"
+  ],
+  "character_state_changes": [
+    "李修远先满足周晋自尊再推进制度"
+  ],
+  "foreshadowing_created": [
+    "周晋会否接受专户"
+  ],
+  "foreshadowing_resolved": [
+    "资金监管建议被提出"
+  ],
+  "world_rules_used": [
+    "基层项目、教育政策与关系网络相互牵制，公开表态不等于正式程序"
+  ],
+  "ending_change": "周晋等待李修远解释专户细节",
+  "next_pressure": "把专户包装成保护并促成三方同意",
+  "confidence": 0.86,
+  "status": "candidate_first_pass",
+  "independent_review": "pending",
+  "human_approved": false,
+  "training_eligible": false,
+  "notes": "完整非空正文首轮候选；全部非空正文逐章读取，不是抽样；不是独立二审，不进入正式训练库。非空正文行38，含标题非空总行数39。"
+}

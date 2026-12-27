@@ -1,0 +1,56 @@
+{
+  "schema_version": "semantic_chapter_card.v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_1598",
+  "chapter_no": 1598,
+  "chapter_title": "第1598章 不是为了自己",
+  "source_refs": [
+    {
+      "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+      "source_blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+      "start_line": 133704,
+      "end_line": 133778,
+      "read_scope": "full_nonblank_lines"
+    }
+  ],
+  "chapter_goal": "确认降分政策并把为人民服务叙事植入下属和苏子莹",
+  "protagonist_desire": "巩固基层支持并让上级看见自己的自我牺牲",
+  "protagonist_choice": "安抚董跃并承认其受委屈；接受赞颂；拒绝苏子莹的车，选择开面包车去汇报",
+  "obstacle": "个人晋升动机与服务叙事存在矛盾",
+  "opposing_force": "个人晋升动机与服务叙事存在矛盾",
+  "actions": [
+    "将文件交给董跃；承诺保护；向苏子莹解释降分；选择旧车"
+  ],
+  "reactions": [
+    "董跃和程峰把晋升解释为服务人民"
+  ],
+  "turning_point": "降分政策确认，董跃被收服，面包车成为上级可见的自我牺牲",
+  "gain": "下属忠诚和个人政治形象同时增强",
+  "cost": "李修远需要继续经营云彦昌和苏子莹的期待",
+  "relationship_changes": [
+    "董跃从受牵连者变成追随者，苏子莹更相信他"
+  ],
+  "information_changes": [
+    "降分文件已落地，猎豹车已给救援队"
+  ],
+  "character_state_changes": [
+    "李修远把个人晋升重新定义为公共利益"
+  ],
+  "foreshadowing_created": [
+    "上级是否认可防汛和让车"
+  ],
+  "foreshadowing_resolved": [
+    "降分政策和下属安抚"
+  ],
+  "world_rules_used": [
+    "基层项目、教育政策与关系网络相互牵制，公开表态不等于正式程序"
+  ],
+  "ending_change": "李修远开旧面包车前往县里汇报",
+  "next_pressure": "向云彦昌汇报防汛并邀请领导",
+  "confidence": 0.86,
+  "status": "candidate_first_pass",
+  "independent_review": "pending",
+  "human_approved": false,
+  "training_eligible": false,
+  "notes": "完整非空正文首轮候选；全部非空正文逐章读取，不是抽样；不是独立二审，不进入正式训练库。非空正文行37，含标题非空总行数38。"
+}
