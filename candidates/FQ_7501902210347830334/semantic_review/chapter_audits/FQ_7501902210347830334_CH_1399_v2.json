@@ -1,0 +1,56 @@
+{
+  "schema_version": "semantic_chapter_card.v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_1399",
+  "chapter_no": 1399,
+  "chapter_title": "冤枉啊",
+  "source_refs": [
+    {
+      "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+      "source_blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+      "start_line": 117731,
+      "end_line": 117801,
+      "read_scope": "full_nonblank_lines"
+    }
+  ],
+  "chapter_goal": "在不直接承认冲突的情况下让沈庆丰主动放弃袁强",
+  "protagonist_desire": "避免和沈庆丰关系破裂，同时把袁强问题定义成其个人不成熟",
+  "protagonist_choice": "先装作不知袁强得罪自己，再顺势听沈庆丰介绍袁强并准备谈人选",
+  "obstacle": "沈庆丰以组织部长身份试探并需要一个体面台阶",
+  "opposing_force": "推荐责任、领导面子和李修远与袁强的隐性冲突",
+  "actions": [
+    "提前到饭店迎接沈庆丰并用礼数修复关系",
+    "对袁强哭诉采取夸张的惊讶和无辜姿态",
+    "等待沈庆丰直接问县委办主任人选"
+  ],
+  "reactions": [
+    "沈庆丰被李修远的‘冤枉’说法卡住，只能继续摊牌"
+  ],
+  "turning_point": "沈庆丰明确承认自己推荐袁强并问李修远看法",
+  "gain": "拿到影响人选的正式发言位置而不显得主动争权",
+  "cost": "必须在沈庆丰面前给出真实判断，不能再完全置身事外",
+  "relationship_changes": [
+    "沈庆丰继续把李修远当成可协商的核心人物；袁强被置于审议桌上"
+  ],
+  "information_changes": [
+    "云彦昌咨询过沈庆丰，县委办主任人选仍未最终确定"
+  ],
+  "character_state_changes": [
+    "李修远在第1399章的政治可见度、资源与责任随本章选择发生变化"
+  ],
+  "foreshadowing_created": [
+    "李修远将从袁强的政治成熟度和责任意识切入否定他"
+  ],
+  "foreshadowing_resolved": [],
+  "world_rules_used": [
+    "体制内人情、行政资源与基层财政约束共同决定项目和晋升"
+  ],
+  "ending_change": "沈庆丰摊牌询问袁强是否合适，谈判进入实质阶段",
+  "next_pressure": "把袁强的失控行为转成组织任用风险",
+  "confidence": 0.9,
+  "status": "candidate_first_pass",
+  "independent_review": "pending",
+  "human_approved": false,
+  "training_eligible": false,
+  "notes": "完整非空正文首轮候选；不是独立二审，不进入正式训练库。"
+}
