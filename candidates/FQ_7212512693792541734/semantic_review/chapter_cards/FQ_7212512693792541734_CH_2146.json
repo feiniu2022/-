@@ -1,0 +1,54 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_2146",
+  "chapter_no": 2146,
+  "chapter_key": "chapter_2146",
+  "title": "张盈盈的威胁",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 167602,
+    "end_line": 167706
+  },
+  "version": "book06.semantic.v2.full_coverage",
+  "visibility": "author_visible",
+  "confidence": "pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "春节社交疲劳后，张盈盈要求见面，隐秘关系的拖延模式被推到临界点。",
+  "protagonist_goal": "处理隐秘关系的即时压力",
+  "protagonist_choice": "面对情绪而不再长期回避",
+  "obstacle": "隐秘关系与公开家庭冲突",
+  "causal_chain": [
+    "隐秘关系与公开家庭冲突",
+    "面对情绪而不再长期回避",
+    "拖延模式失效"
+  ],
+  "ending_change": "拖延模式失效",
+  "cost_or_constraint": "本批完整读取正文首轮；抽象卡不复制原文，仍待独立二审。",
+  "next_pressure": "后续情节需验证本章选择的关系和治理后果。",
+  "generalizable_rule_candidate": "隐秘关系危机来自未回应期待",
+  "coverage_method": "full_source_chapter_read_first_pass",
+  "source_read_coverage": 1,
+  "source_lines_read": 105,
+  "source_chars_read": 2320,
+  "source_blocks": [
+    {
+      "start_line": 167602,
+      "end_line": 167706,
+      "status": "read_and_analyzed_first_pass"
+    }
+  ],
+  "evidence_refs": [
+    {
+      "start_line": 167602,
+      "end_line": 167706,
+      "abstract_evidence": "完整章节正文已读取；本卡依据章节全段的状态变化、选择和结果抽象。"
+    }
+  ],
+  "not_for_training": true
+}

@@ -1,0 +1,54 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_2143",
+  "chapter_no": 2143,
+  "chapter_key": "chapter_2143",
+  "title": "你去住酒店",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 167325,
+    "end_line": 167431
+  },
+  "version": "book06.semantic.v2.full_coverage",
+  "visibility": "author_visible",
+  "confidence": "pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "洪月要求主角维持普通朋友边界，主角确认她可自理后离开。",
+  "protagonist_goal": "重订关系和留宿边界",
+  "protagonist_choice": "接受边界并按时离开",
+  "obstacle": "旧婚姻和愧疚会被误读",
+  "causal_chain": [
+    "旧婚姻和愧疚会被误读",
+    "接受边界并按时离开",
+    "洪月主体性恢复"
+  ],
+  "ending_change": "洪月主体性恢复",
+  "cost_or_constraint": "本批完整读取正文首轮；抽象卡不复制原文，仍待独立二审。",
+  "next_pressure": "后续情节需验证本章选择的关系和治理后果。",
+  "generalizable_rule_candidate": "被照护者应能提出边界",
+  "coverage_method": "full_source_chapter_read_first_pass",
+  "source_read_coverage": 1,
+  "source_lines_read": 107,
+  "source_chars_read": 2445,
+  "source_blocks": [
+    {
+      "start_line": 167325,
+      "end_line": 167431,
+      "status": "read_and_analyzed_first_pass"
+    }
+  ],
+  "evidence_refs": [
+    {
+      "start_line": 167325,
+      "end_line": 167431,
+      "abstract_evidence": "完整章节正文已读取；本卡依据章节全段的状态变化、选择和结果抽象。"
+    }
+  ],
+  "not_for_training": true
+}

@@ -1,0 +1,54 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_2145",
+  "chapter_no": 2145,
+  "chapter_key": "chapter_2145",
+  "title": "幸福的感觉",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 167507,
+    "end_line": 167601
+  },
+  "version": "book06.semantic.v2.full_coverage",
+  "visibility": "author_visible",
+  "confidence": "pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "春节家庭团聚与商业拜年并行，主角拒绝以新职务保证企业进入西泉。",
+  "protagonist_goal": "保持家庭生活并评估投资风险",
+  "protagonist_choice": "拒绝以职位为投资保障",
+  "obstacle": "私人引荐与公共投资相混",
+  "causal_chain": [
+    "私人引荐与公共投资相混",
+    "拒绝以职位为投资保障",
+    "商业扩张被延后"
+  ],
+  "ending_change": "商业扩张被延后",
+  "cost_or_constraint": "本批完整读取正文首轮；抽象卡不复制原文，仍待独立二审。",
+  "next_pressure": "后续情节需验证本章选择的关系和治理后果。",
+  "generalizable_rule_candidate": "投资条件与私人关系分离",
+  "coverage_method": "full_source_chapter_read_first_pass",
+  "source_read_coverage": 1,
+  "source_lines_read": 95,
+  "source_chars_read": 2283,
+  "source_blocks": [
+    {
+      "start_line": 167507,
+      "end_line": 167601,
+      "status": "read_and_analyzed_first_pass"
+    }
+  ],
+  "evidence_refs": [
+    {
+      "start_line": 167507,
+      "end_line": 167601,
+      "abstract_evidence": "完整章节正文已读取；本卡依据章节全段的状态变化、选择和结果抽象。"
+    }
+  ],
+  "not_for_training": true
+}
