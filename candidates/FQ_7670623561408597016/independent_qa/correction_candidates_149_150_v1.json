@@ -1,0 +1,140 @@
+{
+  "book_id": "FQ_7670623561408597016",
+  "branch": "semantic-review-book04-20261228",
+  "status": "correction_candidate_needs_review",
+  "candidate_type": "source_anchored_chapter_correction",
+  "chapters": [
+    {
+      "chapter_no": 149,
+      "chapter_key": "ch_0149",
+      "source": {
+        "line_ranges": [
+          [
+            26238,
+            26416
+          ]
+        ],
+        "line_convention": "1-based inclusive physical lines"
+      },
+      "changes": [
+        {
+          "field": "chapter_function",
+          "prior": "私人礼物与公共薪酬",
+          "proposed": "私人礼物与年底工作压力"
+        },
+        {
+          "field": "trigger",
+          "prior": "苏垚杉送手表，主角接受工作和私人情感的交错信号",
+          "proposed": "苏垚杉在圣诞节送手表并与主角出行，主角同时面对年底会议、预算和工作压力"
+        },
+        {
+          "field": "protagonist_choice",
+          "prior": "保持克制，区分私人礼物与公共项目支出",
+          "proposed": "主角先询问手表价格与来源并犹豫是否收下，随后接受私人礼物并参与节日晚间活动；本章没有公共项目支出边界判断"
+        },
+        {
+          "field": "resistance",
+          "prior": "高薪、礼物和干部廉洁边界容易被混同",
+          "proposed": "礼物价值不明、主角担心无对应回礼，以及年底会议和预算工作繁重"
+        },
+        {
+          "field": "immediate_result",
+          "prior": "主角个人关系线升温，企业改革资金线继续承压",
+          "proposed": "私人关系互动推进，主角次日继续处理单位会议、预算和年度计划"
+        },
+        {
+          "field": "next_pressure",
+          "prior": "阳谋与地产利益",
+          "proposed": "年度预算/新绿洲计划的推进，以及私人关系与工作节奏的延续"
+        },
+        {
+          "field": "agency",
+          "prior": "主动",
+          "proposed": "主动（询问礼物、安排照顾和参与出行）；不添加公共支出判断"
+        },
+        {
+          "field": "information_control.intentionally_unresolved",
+          "prior": "私人礼物是否影响干部公正或被外界解读为利益交换",
+          "proposed": "两人关系如何继续，以及年底计划和预算压力如何处理"
+        }
+      ]
+    },
+    {
+      "chapter_no": 150,
+      "chapter_key": "ch_0150",
+      "source": {
+        "line_ranges": [
+          [
+            26421,
+            26521
+          ],
+          [
+            26563,
+            26600
+          ]
+        ],
+        "line_convention": "1-based inclusive physical lines"
+      },
+      "changes": [
+        {
+          "field": "chapter_function",
+          "prior": "阳谋与土地价值",
+          "proposed": "私人关系收束、年度预算与新绿洲计划预期"
+        },
+        {
+          "field": "trigger",
+          "prior": "主角发现地产商会主动配合政府故事以维护自身资产价值",
+          "proposed": "元旦后主角处理预算与会议，向导师了解省级领导对大学城和新绿洲计划的态度"
+        },
+        {
+          "field": "protagonist_choice",
+          "prior": "选择利用市场利益一致性推动项目，但需承受透明度风险",
+          "proposed": "本章未观察到主角主动利用地产商；他听取反馈并形成判断，认为利益相关者可能继续放大城市叙事"
+        },
+        {
+          "field": "resistance",
+          "prior": "政府宣传、地产获利和公共信息真实度冲突",
+          "proposed": "预算反复拉扯、上级对新绿洲计划信心不足，以及政府叙事与市场利益相互放大的透明度风险"
+        },
+        {
+          "field": "immediate_result",
+          "prior": "城市转型形成政府与市场共同放大预期的策略",
+          "proposed": "大学城获得省级较多支持但新绿洲计划遭多数省级领导观望；主角判断地产利益可能促使市场继续讲述城市故事"
+        },
+        {
+          "field": "next_pressure",
+          "prior": "下一阶段项目与舆论监督",
+          "proposed": "新绿洲计划的真实性、预算执行和市场/公共利益边界"
+        }
+      ]
+    }
+  ],
+  "input_artifacts": {
+    "semantic_batch": {
+      "path": "candidates/FQ_7670623561408597016/semantic_review_batch_121_150.json",
+      "blob": "409758d7fe2d21881256e326d5d015a39778543a"
+    },
+    "independent_qa": {
+      "path": "candidates/FQ_7670623561408597016/independent_qa/semantic_checks_121_150_v1.json",
+      "blob": "1e6f0f49750d6b9b97851d30424138afc168143a"
+    }
+  },
+  "source": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "path": "fulltext/read_urban_daily_都市日常/04_放弃顶级选调，你说想要去乡镇？_7670623561408597016.txt",
+    "ref": "main",
+    "blob": "16b9dc5f2cf5116606fe3f0d7b15c1815282f27d",
+    "line_convention": "1-based inclusive physical lines"
+  },
+  "method": [
+    "Correct only the two independent-QA findings for chapters 149 and 150.",
+    "Separate observable private interaction, budget work and market narration from unsupported public-spending or protagonist-agency claims.",
+    "No original prose copied; old semantic batch and QA remain untouched; no training promotion."
+  ],
+  "stats": {
+    "candidate_chapters": 2,
+    "field_proposals": 15,
+    "whole_chapters_accepted": 0,
+    "training_promotions": 0
+  }
+}
