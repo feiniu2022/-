@@ -1,0 +1,37 @@
+{
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0594",
+  "physical_sequence": 594,
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "chapter_first_line": 53728,
+    "chapter_last_line": 53818,
+    "evidence_lines": [
+      53738,
+      53758,
+      53778,
+      53814
+    ]
+  },
+  "comparison": {
+    "candidate_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0594.json",
+    "candidate_commit": "09248c2d04ca62967d23967b92de1a0ca5a36271",
+    "baseline_status": "candidate_needs_model_review"
+  },
+  "observed": {
+    "perspective_or_decision_owner": "苏子莹／李修远／吴依依",
+    "choice_and_obstacle": "苏子莹因李修远急于撇清而反问，李修远以玩笑化解；吴依依来到同一餐厅，认出李修远停放的车。",
+    "consequence_or_change": "两人短暂暧昧后，旧关系进入同一空间，准备带来意外冲突。"
+  },
+  "interpretation": {
+    "certainty_boundary_or_cost": "吴依依只看到车，尚未与李修远会面；苏子莹的反问不是表白。",
+    "possible_writing_rule": "用偶遇这一外部变量打断本来受控的感情推进。"
+  },
+  "verification_scope": "本批按完整章节范围定位来源证据；语义判断是有来源的初审，不是逐句独立二审。",
+  "review_status": "primary_source_evidence_audit",
+  "independent_review": "pending",
+  "training_eligible": false,
+  "human_approved": false
+}
