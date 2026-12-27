@@ -1,0 +1,63 @@
+{
+  "schema_version": "semantic_review.report.v1",
+  "book_id": "FQ_7645556324868049945",
+  "review_scope": {
+    "physical_start": 271,
+    "physical_end": 300,
+    "requested_chapters": 30,
+    "covered_chapters": 30,
+    "source_ref": "main",
+    "source_blob_sha": "55ff33f1770bdabaa2d2eb546428e0de4b9931f5"
+  },
+  "status": "completed_with_revision_notes",
+  "method": "chapter-level semantic contract audit by reading source ranges and preparse cards; abstract-only output",
+  "counts": {
+    "covered": 30,
+    "failed": 0,
+    "needs_revision": 0,
+    "pass_with_notes": 30,
+    "severity_counts": {
+      "critical": 0,
+      "high": 5,
+      "medium": 14,
+      "low": 11
+    }
+  },
+  "global_findings": [
+    {
+      "severity": "high",
+      "code": "contract_and_choice",
+      "chapters": [
+        296,
+        300
+      ],
+      "finding": "婚礼/事业合同和违约情节需要明确条款、同意与责任。 "
+    },
+    {
+      "severity": "high",
+      "code": "external_competition",
+      "chapters": [
+        280,
+        281,
+        286
+      ],
+      "finding": "对峙、合作和竞争应补证据、谈判与非暴力后果。 "
+    },
+    {
+      "severity": "medium",
+      "code": "privacy_and_class",
+      "chapters": [
+        271,
+        275,
+        278
+      ],
+      "finding": "视频通话、照片、家族阶层和公众关注应补隐私边界。 "
+    }
+  ],
+  "strengths": [
+    "271至280章把通话、家庭和商业竞争连续推进。",
+    "281至290章通过对峙、合作和个人生活让关系与事业并行。",
+    "291至300章将重逢、婚礼准备和合同压力连接到结局阶段。"
+  ],
+  "next_action": "优先处理296/300合同责任，再补280/281/286竞争程序与271/275隐私边界。"
+}
