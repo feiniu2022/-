@@ -1,0 +1,158 @@
+{
+  "book_id": "FQ_7670623561408597016",
+  "branch": "semantic-review-book04-20261228",
+  "qa_type": "independent_verification_of_correction_candidates",
+  "status": "verified_candidate_level_only",
+  "source": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "path": "fulltext/read_urban_daily_都市日常/04_放弃顶级选调，你说想要去乡镇？_7670623561408597016.txt",
+    "ref": "main",
+    "blob": "16b9dc5f2cf5116606fe3f0d7b15c1815282f27d",
+    "line_convention": "1-based inclusive physical lines"
+  },
+  "input": {
+    "path": "candidates/FQ_7670623561408597016/independent_qa/correction_candidates_061_090_v1.json",
+    "blob": "98f1771a5371c1992f33c43ca189996f81691e02",
+    "commit": "39c4c2f0c4292b3b67aad5e061b62eb4508be038"
+  },
+  "method": [
+    "Rechecked all 5 correction records and every proposed field against cited source ranges.",
+    "Negative-agency and non-observation statements remain limited to the cited chapter scope.",
+    "No original prose copied; no formal card or training memory modified."
+  ],
+  "coverage": {
+    "chapters": [
+      61,
+      73,
+      80,
+      86,
+      89
+    ],
+    "chapter_records_checked": 5,
+    "field_proposals_checked": 27,
+    "range_errors": []
+  },
+  "counts": {
+    "candidates_checked": 5,
+    "candidates_supported": 5,
+    "candidates_unsupported": 0,
+    "field_proposals_checked": 27,
+    "field_proposals_supported": 27,
+    "field_proposals_unsupported": 0,
+    "whole_chapters_accepted": 0,
+    "training_promotions": 0
+  },
+  "findings": [
+    {
+      "chapter": 61,
+      "source_verdict": "insufficient",
+      "verdict": "supported_as_source_anchored_candidate",
+      "checked_fields": [
+        "chapter_function",
+        "trigger",
+        "protagonist_choice",
+        "immediate_result",
+        "next_pressure",
+        "agency"
+      ],
+      "field_count": 6,
+      "evidence_line_ranges": [
+        [
+          11088,
+          11112
+        ],
+        [
+          11138,
+          11148
+        ]
+      ],
+      "scope_note": "剪彩、分工讲解、机会评价均可见；修订准确排除未发生的主角数据讲解。"
+    },
+    {
+      "chapter": 73,
+      "source_verdict": "revise",
+      "verdict": "supported_as_source_anchored_candidate",
+      "checked_fields": [
+        "chapter_function",
+        "trigger",
+        "protagonist_choice",
+        "immediate_result",
+        "next_pressure"
+      ],
+      "field_count": 5,
+      "evidence_line_ranges": [
+        [
+          13300,
+          13474
+        ]
+      ],
+      "scope_note": "水样采集、谨慎化验、取水/采矿许可讨论均有据；宴请只记录为勘察结束后的私人交流。"
+    },
+    {
+      "chapter": 80,
+      "source_verdict": "revise",
+      "verdict": "supported_as_source_anchored_candidate",
+      "checked_fields": [
+        "chapter_function",
+        "trigger",
+        "protagonist_choice",
+        "immediate_result",
+        "next_pressure"
+      ],
+      "field_count": 5,
+      "evidence_line_ranges": [
+        [
+          14681,
+          14892
+        ]
+      ],
+      "scope_note": "门禁、假期出行、驻京安排和关系互动有据；修订删除无法直接证明的心理状态。"
+    },
+    {
+      "chapter": 86,
+      "source_verdict": "insufficient",
+      "verdict": "supported_as_source_anchored_candidate",
+      "checked_fields": [
+        "chapter_function",
+        "trigger",
+        "protagonist_choice",
+        "agency",
+        "immediate_result",
+        "next_pressure"
+      ],
+      "field_count": 6,
+      "evidence_line_ranges": [
+        [
+          15899,
+          15921
+        ],
+        [
+          15989,
+          16089
+        ]
+      ],
+      "scope_note": "组织推动县长助理程序，主角表示意外/担心过快；未添加不存在的制度要求。"
+    },
+    {
+      "chapter": 89,
+      "source_verdict": "insufficient",
+      "verdict": "supported_as_source_anchored_candidate",
+      "checked_fields": [
+        "chapter_function",
+        "trigger",
+        "protagonist_choice",
+        "immediate_result",
+        "next_pressure"
+      ],
+      "field_count": 5,
+      "evidence_line_ranges": [
+        [
+          16322,
+          16430
+        ]
+      ],
+      "scope_note": "市场与企业留存讨论、各方晋升/项目盘算有据；未把这些盘算虚构成主角防范行动。"
+    }
+  ],
+  "decision": "All 5 correction records and 27 field-level proposals are source-supported as candidate corrections; 0 unsupported. They remain un-applied and unpromoted."
+}
