@@ -1,0 +1,56 @@
+{
+  "schema_version": "semantic_chapter_card.v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_1404",
+  "chapter_no": 1404,
+  "chapter_title": "把本职工作干好，我就满意了",
+  "source_refs": [
+    {
+      "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+      "source_blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+      "start_line": 118090,
+      "end_line": 118172,
+      "read_scope": "full_nonblank_lines"
+    }
+  ],
+  "chapter_goal": "在张兴国升任副县长后保持表面尊重并评估其对龙挂沟乡的潜在威胁",
+  "protagonist_desire": "不让老领导借新职位轻易压制自己，同时把梅林新村成绩和旧情摆在台面上",
+  "protagonist_choice": "得知任命后主动打电话恭喜张兴国，口头极度谦逊却暗中提醒其不要忘记旧项目贡献",
+  "obstacle": "张兴国由林海洲推动，未来可能带着县政府力量为难李修远",
+  "opposing_force": "新县政府权力格局、旧怨和上下级面子",
+  "actions": [
+    "先致电方启明表示祝贺并约庆祝",
+    "对张兴国使用‘老领导’和中心镇大喜事的恭维",
+    "在被讽刺后仍口头承诺好好工作，维持表面关系"
+  ],
+  "reactions": [
+    "张兴国被其态度转变震住并反过来敲打；李修远暗中恼怒但不失礼"
+  ],
+  "turning_point": "张兴国说‘把本职工作干好’并拒绝见面，暴露新权力关系下的敌意",
+  "gain": "维持了公开礼数并确认张兴国将成为潜在对手",
+  "cost": "忍下侮辱，无法依靠老上下级情分化解林海洲的影响",
+  "relationship_changes": [
+    "李修远与张兴国由老领导旧部转为表面客气的竞争关系"
+  ],
+  "information_changes": [
+    "张兴国正式成为副县长候选人；方启明为高配副县长，分工影响较小"
+  ],
+  "character_state_changes": [
+    "李修远在第1404章的政治可见度、资源与责任随本章选择发生变化"
+  ],
+  "foreshadowing_created": [
+    "张兴国上任后可能到龙挂沟乡调研并寻找问题"
+  ],
+  "foreshadowing_resolved": [],
+  "world_rules_used": [
+    "体制内人情、行政资源与基层财政约束共同决定项目和晋升"
+  ],
+  "ending_change": "张兴国在电话中讽刺李修远，双方关系转冷但仍保持表面礼数",
+  "next_pressure": "迎接任命落地并观察县内班子与中心镇岗位变化",
+  "confidence": 0.9,
+  "status": "candidate_first_pass",
+  "independent_review": "pending",
+  "human_approved": false,
+  "training_eligible": false,
+  "notes": "完整非空正文首轮候选；不是独立二审，不进入正式训练库。"
+}
