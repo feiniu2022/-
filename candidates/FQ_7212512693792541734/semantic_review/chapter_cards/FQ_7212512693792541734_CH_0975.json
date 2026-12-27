@@ -1,0 +1,36 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_0975",
+  "chapter_no": 975,
+  "chapter_key": "chapter_975",
+  "title": "不会再来打扰你",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 78477,
+    "end_line": 78567
+  },
+  "version": "book06.semantic.v2",
+  "visibility": "author_visible",
+  "confidence": "moderate_pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "完成舆论任务委托后，切断与谢思敏的反复牵扯。与张盈盈约定事后互相履约，随后尊重谢思敏的拒绝并承诺不再打扰；舆论行动进入执行等待期，谢思敏暂时退出秦峰的情感生活。",
+  "protagonist_goal": "完成舆论任务委托后，切断与谢思敏的反复牵扯",
+  "protagonist_choice": "与张盈盈约定事后互相履约，随后尊重谢思敏的拒绝并承诺不再打扰",
+  "obstacle": "张盈盈要求事成后兑现承诺，谢思敏又明确表示不想继续接受无望的关系",
+  "causal_chain": [
+    "张盈盈要求事成后兑现承诺，谢思敏又明确表示不想继续接受无望的关系",
+    "与张盈盈约定事后互相履约，随后尊重谢思敏的拒绝并承诺不再打扰",
+    "舆论行动进入执行等待期，谢思敏暂时退出秦峰的情感生活"
+  ],
+  "ending_change": "舆论行动进入执行等待期，谢思敏暂时退出秦峰的情感生活",
+  "cost_or_constraint": "同一章让政治委托和情感告别同时落地，形成双重不可逆选择",
+  "next_pressure": "张盈盈的行动是否能在指定时间制造足够影响",
+  "generalizable_rule_candidate": "承诺必须具体到对象和后果，拒绝也应被视为有效边界",
+  "not_for_training": true
+}

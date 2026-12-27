@@ -1,0 +1,36 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_0983",
+  "chapter_no": 983,
+  "chapter_key": "chapter_983",
+  "title": "犯了大忌",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 79071,
+    "end_line": 79143
+  },
+  "version": "book06.semantic.v2",
+  "visibility": "author_visible",
+  "confidence": "moderate_pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "纠正秦峰在家宴中越级推销安宁酒的行为。接受批评，承认身份和权限决定能做什么，停止继续游说；秦峰意识到好意也可能变成越权，安宁酒不再靠省委关系直接解决。",
+  "protagonist_goal": "纠正秦峰在家宴中越级推销安宁酒的行为",
+  "protagonist_choice": "接受批评，承认身份和权限决定能做什么，停止继续游说",
+  "obstacle": "胡佳芸指出越级请托会让周启明猜忌，也会令胡书记难做",
+  "causal_chain": [
+    "胡佳芸指出越级请托会让周启明猜忌，也会令胡书记难做",
+    "接受批评，承认身份和权限决定能做什么，停止继续游说",
+    "秦峰意识到好意也可能变成越权，安宁酒不再靠省委关系直接解决"
+  ],
+  "ending_change": "秦峰意识到好意也可能变成越权，安宁酒不再靠省委关系直接解决",
+  "cost_or_constraint": "善意行动若跨越权限边界，可能转化为对支持者的伤害",
+  "next_pressure": "如何在不越级的情况下帮助安宁酒厂找到市场",
+  "generalizable_rule_candidate": "把越级行为的政治成本写清，帮助角色修正行为而非只获得便利",
+  "not_for_training": true
+}

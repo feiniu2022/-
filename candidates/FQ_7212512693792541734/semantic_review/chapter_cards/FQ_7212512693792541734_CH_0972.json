@@ -1,0 +1,36 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_0972",
+  "chapter_no": 972,
+  "chapter_key": "chapter_972",
+  "title": "你们一直有联系？",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 78212,
+    "end_line": 78294
+  },
+  "version": "book06.semantic.v2",
+  "visibility": "author_visible",
+  "confidence": "moderate_pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "维持洪月与胡佳芸之间的关系，同时推动安宁酒销量。接受胡佳芸的饭局安排，向各县区分派有限销量并以周启明知情作保障；洪月和胡佳芸形成独立支持网络，安宁酒获得一批行政订单但公私边界变薄。",
+  "protagonist_goal": "维持洪月与胡佳芸之间的关系，同时推动安宁酒销量",
+  "protagonist_choice": "接受胡佳芸的饭局安排，向各县区分派有限销量并以周启明知情作保障",
+  "obstacle": "秦峰发现两人早已私下联系，刘青峰又以农户堵门为由催一千箱",
+  "causal_chain": [
+    "秦峰发现两人早已私下联系，刘青峰又以农户堵门为由催一千箱",
+    "接受胡佳芸的饭局安排，向各县区分派有限销量并以周启明知情作保障",
+    "洪月和胡佳芸形成独立支持网络，安宁酒获得一批行政订单但公私边界变薄"
+  ],
+  "ending_change": "洪月和胡佳芸形成独立支持网络，安宁酒获得一批行政订单但公私边界变薄",
+  "cost_or_constraint": "私人信任网络会同时产生帮助与合规压力",
+  "next_pressure": "销量任务涉及金额和领导名义，后续如何证明没有个人获利",
+  "generalizable_rule_candidate": "帮助国企盘活要说明公益目的，不能把强势关系变成隐性摊派",
+  "not_for_training": true
+}

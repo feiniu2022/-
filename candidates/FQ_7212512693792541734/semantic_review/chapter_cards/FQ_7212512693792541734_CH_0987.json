@@ -1,0 +1,36 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_0987",
+  "chapter_no": 987,
+  "chapter_key": "chapter_987",
+  "title": "黑恶势力",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 79323,
+    "end_line": 79365
+  },
+  "version": "book06.semantic.v2",
+  "visibility": "author_visible",
+  "confidence": "moderate_pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "在舆情危机下确定是否存在更高层次的组织性力量。要求公安局长明确报告调查情况，不接受对黑恶线索一无所知；警方承认黄龙县存在正在暗查的势力，事件从治安纠纷升级为系统风险。",
+  "protagonist_goal": "在舆情危机下确定是否存在更高层次的组织性力量",
+  "protagonist_choice": "要求公安局长明确报告调查情况，不接受对黑恶线索一无所知",
+  "obstacle": "视频中的暴力和警方处置异常，市公安局可能掌握更深线索",
+  "causal_chain": [
+    "视频中的暴力和警方处置异常，市公安局可能掌握更深线索",
+    "要求公安局长明确报告调查情况，不接受对黑恶线索一无所知",
+    "警方承认黄龙县存在正在暗查的势力，事件从治安纠纷升级为系统风险"
+  ],
+  "ending_change": "警方承认黄龙县存在正在暗查的势力，事件从治安纠纷升级为系统风险",
+  "cost_or_constraint": "危机处理先确认事实层级，避免把组织性问题降格成个人冲突",
+  "next_pressure": "既有暗查能否及时转为公开行动",
+  "generalizable_rule_candidate": "当现场证据指向组织性风险时，先核实现有调查，再决定行动规模",
+  "not_for_training": true
+}

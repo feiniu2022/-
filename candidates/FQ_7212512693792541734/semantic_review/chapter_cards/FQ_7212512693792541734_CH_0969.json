@@ -1,0 +1,36 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_0969",
+  "chapter_no": 969,
+  "chapter_key": "chapter_969",
+  "title": "猜谜语",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 77965,
+    "end_line": 78047
+  },
+  "version": "book06.semantic.v2",
+  "visibility": "author_visible",
+  "confidence": "moderate_pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "在第一轮督察结束后接受新的联络员任务。接受第二轮明察暗访安排，记录“黄龙山、影响力、时机”等模糊提示；督察组不解散，秦峰被留在指挥部并被交付一项不能明说的任务。",
+  "protagonist_goal": "在第一轮督察结束后接受新的联络员任务",
+  "protagonist_choice": "接受第二轮明察暗访安排，记录“黄龙山、影响力、时机”等模糊提示",
+  "obstacle": "秦峰想回市委，周启明却要求继续巡察并暗示黄龙山舆论任务",
+  "causal_chain": [
+    "秦峰想回市委，周启明却要求继续巡察并暗示黄龙山舆论任务",
+    "接受第二轮明察暗访安排，记录“黄龙山、影响力、时机”等模糊提示",
+    "督察组不解散，秦峰被留在指挥部并被交付一项不能明说的任务"
+  ],
+  "ending_change": "督察组不解散，秦峰被留在指挥部并被交付一项不能明说的任务",
+  "cost_or_constraint": "提示不完整会迫使角色利用前因后果自行补足行动方案",
+  "next_pressure": "如何把暗示转成可执行且不暴露来源的行动",
+  "generalizable_rule_candidate": "上级只给目标和时机时，执行者必须从既有布局中反推任务",
+  "not_for_training": true
+}

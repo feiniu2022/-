@@ -1,0 +1,36 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_0970",
+  "chapter_no": 970,
+  "chapter_key": "chapter_970",
+  "title": "该怎么办？",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 78048,
+    "end_line": 78110
+  },
+  "version": "book06.semantic.v2",
+  "visibility": "author_visible",
+  "confidence": "moderate_pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "解读周启明要借什么力量推动黄龙山问题浮出水面。从清江“借势”经验推导需要外部舆论，并决定联系张盈盈；秦峰把政治布局转译成媒体行动需求，但执行风险随之上升。",
+  "protagonist_goal": "解读周启明要借什么力量推动黄龙山问题浮出水面",
+  "protagonist_choice": "从清江“借势”经验推导需要外部舆论，并决定联系张盈盈",
+  "obstacle": "周启明和胡佳芸不能明说，秦峰只掌握黄龙山和网络影响力几个关键词",
+  "causal_chain": [
+    "周启明和胡佳芸不能明说，秦峰只掌握黄龙山和网络影响力几个关键词",
+    "从清江“借势”经验推导需要外部舆论，并决定联系张盈盈",
+    "秦峰把政治布局转译成媒体行动需求，但执行风险随之上升"
+  ],
+  "ending_change": "秦峰把政治布局转译成媒体行动需求，但执行风险随之上升",
+  "cost_or_constraint": "顺势而为的战略需要一个可见、可控且可否认的舆论入口",
+  "next_pressure": "怎样找到能制造影响又不把自己卷进去的执行者",
+  "generalizable_rule_candidate": "先理解上级为何不直接出手，再选择能形成压力的外部杠杆",
+  "not_for_training": true
+}

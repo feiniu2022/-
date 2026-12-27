@@ -1,0 +1,36 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_0989",
+  "chapter_no": 989,
+  "chapter_key": "chapter_989",
+  "title": "雷霆手段",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 79411,
+    "end_line": 79455
+  },
+  "version": "book06.semantic.v2",
+  "visibility": "author_visible",
+  "confidence": "moderate_pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "让省级领导把舆情危机转化为直接治理行动。支持省级定调并准备暂停相关干部、部署扫黑行动；省级领导明确强硬处置，黄龙县公安局长等责任人被纳入组织审查。",
+  "protagonist_goal": "让省级领导把舆情危机转化为直接治理行动",
+  "protagonist_choice": "支持省级定调并准备暂停相关干部、部署扫黑行动",
+  "obstacle": "如果继续交由黄龙县处理，可能打草惊蛇、责任上移且舆论扩散",
+  "causal_chain": [
+    "如果继续交由黄龙县处理，可能打草惊蛇、责任上移且舆论扩散",
+    "支持省级定调并准备暂停相关干部、部署扫黑行动",
+    "省级领导明确强硬处置，黄龙县公安局长等责任人被纳入组织审查"
+  ],
+  "ending_change": "省级领导明确强硬处置，黄龙县公安局长等责任人被纳入组织审查",
+  "cost_or_constraint": "上级介入会把地方拖延转换成不可回避的组织责任",
+  "next_pressure": "演习警力如何在保密和快速行动之间平衡",
+  "generalizable_rule_candidate": "高风险危机需要同时控制责任链、行动速度和公开舆论",
+  "not_for_training": true
+}

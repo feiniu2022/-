@@ -1,0 +1,145 @@
+{
+  "schema_version": "batch_review_report.v2",
+  "book_id": "FQ_7212512693792541734",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 77479,
+    "end_line": 79508
+  },
+  "chapter_range": [
+    961,
+    990
+  ],
+  "candidate_cards": 30,
+  "failed_this_batch": 0,
+  "independently_verified_this_batch": 0,
+  "human_verified_this_batch": 0,
+  "training_eligible": false,
+  "raw_text_copied": false,
+  "retains_unique_expression": false,
+  "coverage_basis": "Read complete source line intervals for 961–990 and generated differentiated abstract candidates. No independent second-pass or human approval.",
+  "prior_file_inventory": {
+    "files": 32,
+    "unique_chapter_ids": 960,
+    "coverage": [
+      1,
+      960
+    ],
+    "test": "Ordered IDs and file existence only; no duplicate IDs found."
+  },
+  "source_discrepancies": [
+    {
+      "chapters": [
+        961,
+        962,
+        973,
+        974,
+        975,
+        976
+      ],
+      "record": "私人关系、情感边界和家庭互动包含角色视角判断，候选卡仅保留结构，不作现实关系或伦理结论。"
+    },
+    {
+      "chapters": [
+        963,
+        964,
+        965,
+        966,
+        967,
+        968,
+        972
+      ],
+      "record": "安宁酒厂的经营数据、农户压力和行政采购按剧情可见事实记录，未推断现实商业成效。"
+    },
+    {
+      "chapters": [
+        969,
+        970,
+        971,
+        978,
+        979,
+        980,
+        981,
+        982,
+        983
+      ],
+      "record": "上级提示、家宴关系和越级风险涉及政治叙事推断，区分文本判断与外部事实。"
+    },
+    {
+      "chapters": [
+        984,
+        985,
+        986,
+        987,
+        988,
+        989,
+        990
+      ],
+      "record": "黄龙山视频、黑恶线索与演习转实战属于小说中的组织行动链，未作现实事件认定。"
+    }
+  ],
+  "sensitive_content_review_notes": [
+    {
+      "chapters": [
+        962,
+        974,
+        975
+      ],
+      "note": "亲密关系和性内容只抽象为关系边界，不复述露骨描写，也不提供操控或隐瞒建议。"
+    },
+    {
+      "chapters": [
+        972,
+        980,
+        981
+      ],
+      "note": "行政采购、领导名义和家宴推介仅记录为剧情中的合规风险，不提供利益输送或越级请托方法。"
+    },
+    {
+      "chapters": [
+        985,
+        986,
+        987,
+        989,
+        990
+      ],
+      "note": "暴力、黑恶势力和行动部署只作为叙事冲突摘要，不提供实施、规避或执法对抗指导。"
+    }
+  ],
+  "new_cards": [
+    "candidates/FQ_7212512693792541734/semantic_review/chapter_cards/FQ_7212512693792541734_CH_0961.json",
+    "candidates/FQ_7212512693792541734/semantic_review/chapter_cards/FQ_7212512693792541734_CH_0962.json",
+    "candidates/FQ_7212512693792541734/semantic_review/chapter_cards/FQ_7212512693792541734_CH_0963.json",
+    "candidates/FQ_7212512693792541734/semantic_review/chapter_cards/FQ_7212512693792541734_CH_0964.json",
+    "candidates/FQ_7212512693792541734/semantic_review/chapter_cards/FQ_7212512693792541734_CH_0965.json",
+    "candidates/FQ_7212512693792541734/semantic_review/chapter_cards/FQ_7212512693792541734_CH_0966.json",
+    "candidates/FQ_7212512693792541734/semantic_review/chapter_cards/FQ_7212512693792541734_CH_0967.json",
+    "candidates/FQ_7212512693792541734/semantic_review/chapter_cards/FQ_7212512693792541734_CH_0968.json",
+    "candidates/FQ_7212512693792541734/semantic_review/chapter_cards/FQ_7212512693792541734_CH_0969.json",
+    "candidates/FQ_7212512693792541734/semantic_review/chapter_cards/FQ_7212512693792541734_CH_0970.json",
+    "candidates/FQ_7212512693792541734/semantic_review/chapter_cards/FQ_7212512693792541734_CH_0971.json",
+    "candidates/FQ_7212512693792541734/semantic_review/chapter_cards/FQ_7212512693792541734_CH_0972.json",
+    "candidates/FQ_7212512693792541734/semantic_review/chapter_cards/FQ_7212512693792541734_CH_0973.json",
+    "candidates/FQ_7212512693792541734/semantic_review/chapter_cards/FQ_7212512693792541734_CH_0974.json",
+    "candidates/FQ_7212512693792541734/semantic_review/chapter_cards/FQ_7212512693792541734_CH_0975.json",
+    "candidates/FQ_7212512693792541734/semantic_review/chapter_cards/FQ_7212512693792541734_CH_0976.json",
+    "candidates/FQ_7212512693792541734/semantic_review/chapter_cards/FQ_7212512693792541734_CH_0977.json",
+    "candidates/FQ_7212512693792541734/semantic_review/chapter_cards/FQ_7212512693792541734_CH_0978.json",
+    "candidates/FQ_7212512693792541734/semantic_review/chapter_cards/FQ_7212512693792541734_CH_0979.json",
+    "candidates/FQ_7212512693792541734/semantic_review/chapter_cards/FQ_7212512693792541734_CH_0980.json",
+    "candidates/FQ_7212512693792541734/semantic_review/chapter_cards/FQ_7212512693792541734_CH_0981.json",
+    "candidates/FQ_7212512693792541734/semantic_review/chapter_cards/FQ_7212512693792541734_CH_0982.json",
+    "candidates/FQ_7212512693792541734/semantic_review/chapter_cards/FQ_7212512693792541734_CH_0983.json",
+    "candidates/FQ_7212512693792541734/semantic_review/chapter_cards/FQ_7212512693792541734_CH_0984.json",
+    "candidates/FQ_7212512693792541734/semantic_review/chapter_cards/FQ_7212512693792541734_CH_0985.json",
+    "candidates/FQ_7212512693792541734/semantic_review/chapter_cards/FQ_7212512693792541734_CH_0986.json",
+    "candidates/FQ_7212512693792541734/semantic_review/chapter_cards/FQ_7212512693792541734_CH_0987.json",
+    "candidates/FQ_7212512693792541734/semantic_review/chapter_cards/FQ_7212512693792541734_CH_0988.json",
+    "candidates/FQ_7212512693792541734/semantic_review/chapter_cards/FQ_7212512693792541734_CH_0989.json",
+    "candidates/FQ_7212512693792541734/semantic_review/chapter_cards/FQ_7212512693792541734_CH_0990.json"
+  ],
+  "next_unreviewed": 991
+}

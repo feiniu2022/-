@@ -1,0 +1,36 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_0979",
+  "chapter_no": 979,
+  "chapter_key": "chapter_979",
+  "title": "省委胡书记",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 78811,
+    "end_line": 78889
+  },
+  "version": "book06.semantic.v2",
+  "visibility": "author_visible",
+  "confidence": "moderate_pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "在省级领导到场时保持角色分寸并观察上级关注点。以晚餐中的基层经验讨论回应上级，并观察胡书记对治理的判断；胡书记认可基层经验，秦峰获得不依靠职务包装的谈话空间。",
+  "protagonist_goal": "在省级领导到场时保持角色分寸并观察上级关注点",
+  "protagonist_choice": "以晚餐中的基层经验讨论回应上级，并观察胡书记对治理的判断",
+  "obstacle": "秦峰在胡佳芸家遇见省委领导，身份与私交不能混为一谈",
+  "causal_chain": [
+    "秦峰在胡佳芸家遇见省委领导，身份与私交不能混为一谈",
+    "以晚餐中的基层经验讨论回应上级，并观察胡书记对治理的判断",
+    "胡书记认可基层经验，秦峰获得不依靠职务包装的谈话空间"
+  ],
+  "ending_change": "胡书记认可基层经验，秦峰获得不依靠职务包装的谈话空间",
+  "cost_or_constraint": "上级人物的平和交流会让基层经验成为政治资源",
+  "next_pressure": "省级关注是否会改变演习和黄龙山问题的处理尺度",
+  "generalizable_rule_candidate": "与更高层交流时用基层事实而非关系投机建立可信度",
+  "not_for_training": true
+}

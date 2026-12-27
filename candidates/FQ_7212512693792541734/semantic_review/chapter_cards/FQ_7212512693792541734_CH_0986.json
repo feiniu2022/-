@@ -1,0 +1,36 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_0986",
+  "chapter_no": 986,
+  "chapter_key": "chapter_986",
+  "title": "哪个环节出了问题？",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 79274,
+    "end_line": 79322
+  },
+  "version": "book06.semantic.v2",
+  "visibility": "author_visible",
+  "confidence": "moderate_pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "确认黄龙山视频是真实事件还是流量造假。围绕停车收费、强制消费和治安执法追问整改链条；事件被确定为真实治理失灵，而非单纯网络炒作。",
+  "protagonist_goal": "确认黄龙山视频是真实事件还是流量造假",
+  "protagonist_choice": "围绕停车收费、强制消费和治安执法追问整改链条",
+  "obstacle": "技术检测确认视频连贯真实，地方此前的整治答复与现实冲突",
+  "causal_chain": [
+    "技术检测确认视频连贯真实，地方此前的整治答复与现实冲突",
+    "围绕停车收费、强制消费和治安执法追问整改链条",
+    "事件被确定为真实治理失灵，而非单纯网络炒作"
+  ],
+  "ending_change": "事件被确定为真实治理失灵，而非单纯网络炒作",
+  "cost_or_constraint": "治理复查不能只看书面整改，要检查问题是否真正消失",
+  "next_pressure": "市委需要追溯谁在检查中遮蔽了问题",
+  "generalizable_rule_candidate": "重复出现的负面报告要与现场证据交叉验证",
+  "not_for_training": true
+}

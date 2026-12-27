@@ -1,0 +1,36 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_0973",
+  "chapter_no": 973,
+  "chapter_key": "chapter_973",
+  "title": "在一起五年了",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 78295,
+    "end_line": 78375
+  },
+  "version": "book06.semantic.v2",
+  "visibility": "author_visible",
+  "confidence": "moderate_pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "向刘青峰传达市级判断并处理胡佳芸撮合洪月的家庭场面。先向刘青峰转述周启明的原则，再在饭局中回避婚姻承诺；刘青峰接受市级支持边界，秦峰与洪月的关系被家人式场景重新定义。",
+  "protagonist_goal": "向刘青峰传达市级判断并处理胡佳芸撮合洪月的家庭场面",
+  "protagonist_choice": "先向刘青峰转述周启明的原则，再在饭局中回避婚姻承诺",
+  "obstacle": "刘青峰需要明确企业方向，胡佳芸则有意把秦峰和洪月推向更近关系",
+  "causal_chain": [
+    "刘青峰需要明确企业方向，胡佳芸则有意把秦峰和洪月推向更近关系",
+    "先向刘青峰转述周启明的原则，再在饭局中回避婚姻承诺",
+    "刘青峰接受市级支持边界，秦峰与洪月的关系被家人式场景重新定义"
+  ],
+  "ending_change": "刘青峰接受市级支持边界，秦峰与洪月的关系被家人式场景重新定义",
+  "cost_or_constraint": "角色在事业和亲密关系中都被要求给出承诺",
+  "next_pressure": "产业任务和感情关系都在要求秦峰表态",
+  "generalizable_rule_candidate": "把政策意见和私人情感分开回应，不用一场饭局解决两类问题",
+  "not_for_training": true
+}

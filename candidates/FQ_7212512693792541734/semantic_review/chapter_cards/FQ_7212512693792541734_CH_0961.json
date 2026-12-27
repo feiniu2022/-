@@ -1,0 +1,36 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_0961",
+  "chapter_no": 961,
+  "chapter_key": "chapter_961",
+  "title": "少不了打交道",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 77479,
+    "end_line": 77555
+  },
+  "version": "book06.semantic.v2",
+  "visibility": "author_visible",
+  "confidence": "moderate_pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "稳住清江新形成的地方同盟，同时处理私人关系突然逼近。参加林远的晚餐并观察其人脉，不立刻回应张盈盈的酒店召唤；林远公开把秦峰纳入自己的支持圈，张盈盈的定位和房号把私人压力带到工作现场。",
+  "protagonist_goal": "稳住清江新形成的地方同盟，同时处理私人关系突然逼近",
+  "protagonist_choice": "参加林远的晚餐并观察其人脉，不立刻回应张盈盈的酒店召唤",
+  "obstacle": "林远带着心腹摆出结盟姿态，张盈盈又把私人邀约推进到清江",
+  "causal_chain": [
+    "林远带着心腹摆出结盟姿态，张盈盈又把私人邀约推进到清江",
+    "参加林远的晚餐并观察其人脉，不立刻回应张盈盈的酒店召唤",
+    "林远公开把秦峰纳入自己的支持圈，张盈盈的定位和房号把私人压力带到工作现场"
+  ],
+  "ending_change": "林远公开把秦峰纳入自己的支持圈，张盈盈的定位和房号把私人压力带到工作现场",
+  "cost_or_constraint": "人情往来和私密关系同时加压，主角不得不面对两条线的冲突",
+  "next_pressure": "第二天如何在督察转场与私人关系之间保持边界",
+  "generalizable_rule_candidate": "地方盟友要靠公开行动确认，私人关系则要设置可执行的边界",
+  "not_for_training": true
+}

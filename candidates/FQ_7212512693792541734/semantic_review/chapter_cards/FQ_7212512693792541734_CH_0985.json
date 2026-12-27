@@ -1,0 +1,36 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_0985",
+  "chapter_no": 985,
+  "chapter_key": "chapter_985",
+  "title": "网上的视频",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 79215,
+    "end_line": 79273
+  },
+  "version": "book06.semantic.v2",
+  "visibility": "author_visible",
+  "confidence": "moderate_pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "把网红爆料带来的现场事实提交给常委会判断。听取完整视频事实并参加临时会议，不抢先替地方定性；市委不得不同时处理视频真实性、治安责任和公众观感。",
+  "protagonist_goal": "把网红爆料带来的现场事实提交给常委会判断",
+  "protagonist_choice": "听取完整视频事实并参加临时会议，不抢先替地方定性",
+  "obstacle": "视频显示主播在黄龙山被重复收费、殴打、强行和解，警方还扣押拍摄设备",
+  "causal_chain": [
+    "视频显示主播在黄龙山被重复收费、殴打、强行和解，警方还扣押拍摄设备",
+    "听取完整视频事实并参加临时会议，不抢先替地方定性",
+    "市委不得不同时处理视频真实性、治安责任和公众观感"
+  ],
+  "ending_change": "市委不得不同时处理视频真实性、治安责任和公众观感",
+  "cost_or_constraint": "公开影像会迫使治理者把口号和现场责任逐项对照",
+  "next_pressure": "若视频属实，去年整治为何没有触及根源",
+  "generalizable_rule_candidate": "面对舆论先还原可验证事件，再决定危机定性",
+  "not_for_training": true
+}

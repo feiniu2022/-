@@ -1,0 +1,36 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_0964",
+  "chapter_no": 964,
+  "chapter_key": "chapter_964",
+  "title": "安宁酒厂",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 77664,
+    "end_line": 77722
+  },
+  "version": "book06.semantic.v2",
+  "visibility": "author_visible",
+  "confidence": "moderate_pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "通过实地走访判断安宁县国企项目是否值得支持。跟随刘青峰查看酒厂、听取其由来并接受项目式接待；秦峰看到酒厂具备地方产业叙事，却也发现其经营问题被接待氛围遮住。",
+  "protagonist_goal": "通过实地走访判断安宁县国企项目是否值得支持",
+  "protagonist_choice": "跟随刘青峰查看酒厂、听取其由来并接受项目式接待",
+  "obstacle": "刘青峰把酒厂当作脱贫和就业支点，但企业经营与政治目标缠在一起",
+  "causal_chain": [
+    "刘青峰把酒厂当作脱贫和就业支点，但企业经营与政治目标缠在一起",
+    "跟随刘青峰查看酒厂、听取其由来并接受项目式接待",
+    "秦峰看到酒厂具备地方产业叙事，却也发现其经营问题被接待氛围遮住"
+  ],
+  "ending_change": "秦峰看到酒厂具备地方产业叙事，却也发现其经营问题被接待氛围遮住",
+  "cost_or_constraint": "公共项目的政治意义必须经过市场结果检验",
+  "next_pressure": "酒厂真正的困难是产品、销售还是行政管理",
+  "generalizable_rule_candidate": "评价地方产业不能只看领导热情，要同时看产品和经营闭环",
+  "not_for_training": true
+}

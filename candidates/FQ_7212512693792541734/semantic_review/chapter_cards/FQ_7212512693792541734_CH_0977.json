@@ -1,0 +1,36 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_0977",
+  "chapter_no": 977,
+  "chapter_key": "chapter_977",
+  "title": "最近辛苦吗？",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 78653,
+    "end_line": 78735
+  },
+  "version": "book06.semantic.v2",
+  "visibility": "author_visible",
+  "confidence": "moderate_pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "在演习启动前确认各方人员与指挥位置。提前到指挥部观察各方到场并以联络员身份迎接周启明；演习进入临界状态，省级领导即将到场，秦峰重新回到核心现场。",
+  "protagonist_goal": "在演习启动前确认各方人员与指挥位置",
+  "protagonist_choice": "提前到指挥部观察各方到场并以联络员身份迎接周启明",
+  "obstacle": "林兴志把前途押在演习上，秦峰身份既重要又不在正式负责人序列",
+  "causal_chain": [
+    "林兴志把前途押在演习上，秦峰身份既重要又不在正式负责人序列",
+    "提前到指挥部观察各方到场并以联络员身份迎接周启明",
+    "演习进入临界状态，省级领导即将到场，秦峰重新回到核心现场"
+  ],
+  "ending_change": "演习进入临界状态，省级领导即将到场，秦峰重新回到核心现场",
+  "cost_or_constraint": "关键事件的前置场景要先把权力位置和责任压力摆清",
+  "next_pressure": "周启明低声交代的“辛苦”究竟隐藏什么任务",
+  "generalizable_rule_candidate": "大型行动开始前先确认人、位和责任链，避免联络员失去作用",
+  "not_for_training": true
+}

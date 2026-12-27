@@ -1,0 +1,36 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_0965",
+  "chapter_no": 965,
+  "chapter_key": "chapter_965",
+  "title": "酒厂遇到了问题",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 77723,
+    "end_line": 77777
+  },
+  "version": "book06.semantic.v2",
+  "visibility": "author_visible",
+  "confidence": "moderate_pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "确认安宁酒厂为何拖累农户和县财政。拒绝把自己当成买家，追问销量、库存和农户收购之间的因果；酒厂滞销导致农户高粱卖不出去，产业扶贫承诺开始反噬地方。",
+  "protagonist_goal": "确认安宁酒厂为何拖累农户和县财政",
+  "protagonist_choice": "拒绝把自己当成买家，追问销量、库存和农户收购之间的因果",
+  "obstacle": "刘青峰要求秦峰解决一千箱销量，酒厂库存和高粱收购协议同时失衡",
+  "causal_chain": [
+    "刘青峰要求秦峰解决一千箱销量，酒厂库存和高粱收购协议同时失衡",
+    "拒绝把自己当成买家，追问销量、库存和农户收购之间的因果",
+    "酒厂滞销导致农户高粱卖不出去，产业扶贫承诺开始反噬地方"
+  ],
+  "ending_change": "酒厂滞销导致农户高粱卖不出去，产业扶贫承诺开始反噬地方",
+  "cost_or_constraint": "产业项目的风险会沿供应链从企业传给农户和政府",
+  "next_pressure": "农户会不会因欠款和滞销再次上门施压",
+  "generalizable_rule_candidate": "先找到经营链条中的断点，再讨论政治支持或销量任务",
+  "not_for_training": true
+}

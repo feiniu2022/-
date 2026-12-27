@@ -1,0 +1,36 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_0981",
+  "chapter_no": 981,
+  "chapter_key": "chapter_981",
+  "title": "这杯酒我敬你",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 78959,
+    "end_line": 79015
+  },
+  "version": "book06.semantic.v2",
+  "visibility": "author_visible",
+  "confidence": "moderate_pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "维持家宴亲近感并感谢胡书记对胡佳芸的家庭支持。尊重对方品鉴并接受感谢性敬酒，避免把酒变成权力交易；胡书记认可米酒并以救命之恩回敬秦峰，家宴关系短暂升温。",
+  "protagonist_goal": "维持家宴亲近感并感谢胡书记对胡佳芸的家庭支持",
+  "protagonist_choice": "尊重对方品鉴并接受感谢性敬酒，避免把酒变成权力交易",
+  "obstacle": "秦峰在上级面前下意识使用官场礼仪，胡书记又愿意以家人方式回应",
+  "causal_chain": [
+    "秦峰在上级面前下意识使用官场礼仪，胡书记又愿意以家人方式回应",
+    "尊重对方品鉴并接受感谢性敬酒，避免把酒变成权力交易",
+    "胡书记认可米酒并以救命之恩回敬秦峰，家宴关系短暂升温"
+  ],
+  "ending_change": "胡书记认可米酒并以救命之恩回敬秦峰，家宴关系短暂升温",
+  "cost_or_constraint": "关系越亲近，越需要区分感谢、礼节与利益",
+  "next_pressure": "私人感激可能被秦峰的职业习惯重新包装",
+  "generalizable_rule_candidate": "在私人场合适度放下官场仪式，接受真实情感而非交换",
+  "not_for_training": true
+}

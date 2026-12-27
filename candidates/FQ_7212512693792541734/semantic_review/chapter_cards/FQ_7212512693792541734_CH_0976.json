@@ -1,0 +1,36 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_0976",
+  "chapter_no": 976,
+  "chapter_key": "chapter_976",
+  "title": "难得的清闲",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 78568,
+    "end_line": 78652
+  },
+  "version": "book06.semantic.v2",
+  "visibility": "author_visible",
+  "confidence": "moderate_pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "在演习前恢复日常秩序并确认督察组阶段性收尾。回到准时上下班和洪月生活，结束督察组工作并参加朋友乔迁；秦峰获得短暂安静，但李静带来的旧关系问题提醒他过去未完全结束。",
+  "protagonist_goal": "在演习前恢复日常秩序并确认督察组阶段性收尾",
+  "protagonist_choice": "回到准时上下班和洪月生活，结束督察组工作并参加朋友乔迁",
+  "obstacle": "督察结束后权力位置悬空，旧关系冷热变化，秦峰缺少明确工作",
+  "causal_chain": [
+    "督察结束后权力位置悬空，旧关系冷热变化，秦峰缺少明确工作",
+    "回到准时上下班和洪月生活，结束督察组工作并参加朋友乔迁",
+    "秦峰获得短暂安静，但李静带来的旧关系问题提醒他过去未完全结束"
+  ],
+  "ending_change": "秦峰获得短暂安静，但李静带来的旧关系问题提醒他过去未完全结束",
+  "cost_or_constraint": "事业暂歇不是结局，而是下一次政治行动前的低压窗口",
+  "next_pressure": "演习开始前的清闲会不会突然被新任务打断",
+  "generalizable_rule_candidate": "阶段转换时让角色体验闲置和关系余波，能衔接下一轮高压",
+  "not_for_training": true
+}

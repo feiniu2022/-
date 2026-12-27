@@ -1,0 +1,36 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_0988",
+  "chapter_no": 988,
+  "chapter_key": "chapter_988",
+  "title": "危言耸听",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 79366,
+    "end_line": 79410
+  },
+  "version": "book06.semantic.v2",
+  "visibility": "author_visible",
+  "confidence": "moderate_pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "阻止市委再次把黄龙山问题推回县里自行处理。坚持把连续报道和视频放在同一证据链中，要求市委正视重复信号；黄龙县自我整改的可信度被否定，市委必须承担直接处置责任。",
+  "protagonist_goal": "阻止市委再次把黄龙山问题推回县里自行处理",
+  "protagonist_choice": "坚持把连续报道和视频放在同一证据链中，要求市委正视重复信号",
+  "obstacle": "常委有人认为黑恶势力说法夸大，担心网络流量和干部被泼脏水",
+  "causal_chain": [
+    "常委有人认为黑恶势力说法夸大，担心网络流量和干部被泼脏水",
+    "坚持把连续报道和视频放在同一证据链中，要求市委正视重复信号",
+    "黄龙县自我整改的可信度被否定，市委必须承担直接处置责任"
+  ],
+  "ending_change": "黄龙县自我整改的可信度被否定，市委必须承担直接处置责任",
+  "cost_or_constraint": "否认单个事件不能解释重复出现的同类事实",
+  "next_pressure": "马宏宇等地方力量会不会以稳定为由拖延",
+  "generalizable_rule_candidate": "当同类问题反复出现时，数量本身也是风险证据",
+  "not_for_training": true
+}

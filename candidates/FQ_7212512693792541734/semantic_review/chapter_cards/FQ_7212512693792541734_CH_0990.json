@@ -1,0 +1,36 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_0990",
+  "chapter_no": 990,
+  "chapter_key": "chapter_990",
+  "title": "演习转实战",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 79456,
+    "end_line": 79508
+  },
+  "version": "book06.semantic.v2",
+  "visibility": "author_visible",
+  "confidence": "moderate_pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "在演习尚未结束时把警力转成黄龙山实战行动。提出立即利用演习部署就地转为扫黑行动，并安排宣传应对；演习性质改变，公安系统进入真实收网和舆情处置流程。",
+  "protagonist_goal": "在演习尚未结束时把警力转成黄龙山实战行动",
+  "protagonist_choice": "提出立即利用演习部署就地转为扫黑行动，并安排宣传应对",
+  "obstacle": "等待演习结束会给涉黑人员转移时间，临时调度又可能泄密",
+  "causal_chain": [
+    "等待演习结束会给涉黑人员转移时间，临时调度又可能泄密",
+    "提出立即利用演习部署就地转为扫黑行动，并安排宣传应对",
+    "演习性质改变，公安系统进入真实收网和舆情处置流程"
+  ],
+  "ending_change": "演习性质改变，公安系统进入真实收网和舆情处置流程",
+  "cost_or_constraint": "当演练暴露真实风险时，最有效的转折是把原有资源重新定向",
+  "next_pressure": "行动规模、消息发布与责任审查如何同时推进",
+  "generalizable_rule_candidate": "利用既有组织和时间窗口，把危机响应嵌入正在运行的系统",
+  "not_for_training": true
+}

@@ -1,0 +1,36 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_0971",
+  "chapter_no": 971,
+  "chapter_key": "chapter_971",
+  "title": "你到北京来",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 78111,
+    "end_line": 78211
+  },
+  "version": "book06.semantic.v2",
+  "visibility": "author_visible",
+  "confidence": "moderate_pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "在不暴露市委意图的情况下找到有影响力的执行资源。主动联系张盈盈，只说明需要影响力并接受当面沟通；张盈盈答应利用网红圈资源，秦峰同时完成督察分组和洪月晚餐安排。",
+  "protagonist_goal": "在不暴露市委意图的情况下找到有影响力的执行资源",
+  "protagonist_choice": "主动联系张盈盈，只说明需要影响力并接受当面沟通",
+  "obstacle": "秦峰需要网红制造关注，却不能用电视台或公开身份直接安排",
+  "causal_chain": [
+    "秦峰需要网红制造关注，却不能用电视台或公开身份直接安排",
+    "主动联系张盈盈，只说明需要影响力并接受当面沟通",
+    "张盈盈答应利用网红圈资源，秦峰同时完成督察分组和洪月晚餐安排"
+  ],
+  "ending_change": "张盈盈答应利用网红圈资源，秦峰同时完成督察分组和洪月晚餐安排",
+  "cost_or_constraint": "外部传播资源能放大行动，也会放大关系与保密风险",
+  "next_pressure": "私人关系会不会成为执行舆论任务的代价",
+  "generalizable_rule_candidate": "复杂任务应交给熟悉圈层的人，但先把权限和责任边界说清",
+  "not_for_training": true
+}
