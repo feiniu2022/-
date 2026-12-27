@@ -1,0 +1,59 @@
+{
+  "schema_version": "semantic_chapter_card.v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_1084",
+  "chapter_no": 1084,
+  "chapter_title": "任职时限",
+  "source_refs": [
+    {
+      "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+      "source_blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+      "start_line": 93504,
+      "end_line": 93566,
+      "read_scope": "full_nonblank_lines"
+    }
+  ],
+  "chapter_goal": "在饭局中试探李修远晋升正科的可能性",
+  "protagonist_desire": "留在中心镇并争取镇长位置",
+  "protagonist_choice": "以感恩和继续做事的姿态暗示希望留在中心镇",
+  "obstacle": "副科任职未满两年，连续破格提拔需要责任与依据",
+  "opposing_force": "任职年限硬约束、省委表扬和破格提拔程序",
+  "actions": [
+    "先感谢云彦昌培养",
+    "委婉表达想继续在中心镇做事",
+    "听取云彦昌说明最迟年底、可能提前的安排"
+  ],
+  "reactions": [
+    "张素梅当面建议提拔导致尴尬",
+    "云彦昌认可其表现但不把话说死",
+    "李博阳理解其升迁机会"
+  ],
+  "turning_point": "饭局后李修远准备为杨姐争取县委办岗位",
+  "gain": "确认晋升基本确定，时间窗口和程序风险清晰",
+  "cost": "不能立即兑现，需等待或再次破格并承担政治责任",
+  "relationship_changes": [
+    "李修远与云彦昌的信任巩固，但对晋升仍保持克制"
+  ],
+  "information_changes": [
+    "副科任职满两年是关键节点",
+    "中心镇镇长空缺可能成为落点"
+  ],
+  "character_state_changes": [
+    "李修远的政治可见度、资源和责任随本章推进而变化"
+  ],
+  "foreshadowing_created": [
+    "借新声望处理盟友安置与县内人事关系"
+  ],
+  "foreshadowing_resolved": [],
+  "world_rules_used": [
+    "体制内礼序、宣传、任职年限与人情关系规则"
+  ],
+  "ending_change": "饭局后李修远准备为杨姐争取县委办岗位",
+  "next_pressure": "借新声望处理盟友安置与县内人事关系",
+  "confidence": 0.9,
+  "status": "candidate_first_pass",
+  "independent_review": "pending",
+  "human_approved": false,
+  "training_eligible": false,
+  "notes": "完整非空正文首轮候选；不是独立二审，不进入正式训练库。"
+}
