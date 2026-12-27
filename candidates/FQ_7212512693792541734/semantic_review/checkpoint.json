@@ -1,17 +1,17 @@
 {
   "schema_version": "semantic_review_checkpoint.v1",
   "book_id": "FQ_7212512693792541734",
-  "scope": "first1920",
-  "last_reviewed_chapter": 1920,
-  "reviewed_chapters": 1920,
+  "scope": "first1950",
+  "last_reviewed_chapter": 1950,
+  "reviewed_chapters": 1950,
   "failed_chapters": 0,
-  "semantic_cards_path": "candidates/FQ_7212512693792541734/semantic_review/chapters1891_1920_semantic_cards.jsonl",
+  "semantic_cards_path": "candidates/FQ_7212512693792541734/semantic_review/chapters1921_1950_semantic_cards.jsonl",
   "report_path": "semantic_review/quality_audit.json",
-  "semantic_review_status": "candidate_reviewed_first1920",
+  "semantic_review_status": "candidate_reviewed_first1950",
   "model_identity": "not_asserted",
   "independent_review": "pending",
   "book_status": "partial_semantic_review",
-  "updated_at": "2026-12-28T00:30:00.000Z",
+  "updated_at": "2026-12-28T00:45:00.000Z",
   "model_review_status": "first_pass_only",
   "semantic_cards_paths": [
     "semantic_review/first30_semantic_cards.jsonl",
@@ -77,10 +77,11 @@
     "candidates/FQ_7212512693792541734/semantic_review/chapters1801_1830_semantic_cards.jsonl",
     "candidates/FQ_7212512693792541734/semantic_review/chapters1831_1860_semantic_cards.jsonl",
     "candidates/FQ_7212512693792541734/semantic_review/chapters1861_1890_semantic_cards.jsonl",
-    "candidates/FQ_7212512693792541734/semantic_review/chapters1891_1920_semantic_cards.jsonl"
+    "candidates/FQ_7212512693792541734/semantic_review/chapters1891_1920_semantic_cards.jsonl",
+    "candidates/FQ_7212512693792541734/semantic_review/chapters1921_1950_semantic_cards.jsonl"
   ],
-  "latest_batch": "1891-1920",
-  "latest_batch_path": "candidates/FQ_7212512693792541734/semantic_review/chapters1891_1920_semantic_cards.jsonl",
+  "latest_batch": "1921-1950",
+  "latest_batch_path": "candidates/FQ_7212512693792541734/semantic_review/chapters1921_1950_semantic_cards.jsonl",
   "latest_batch_model_review_status": "candidate",
-  "remaining": 1712
+  "remaining": 1682
 }

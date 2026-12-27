@@ -1,0 +1,36 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_1944",
+  "chapter_no": 1944,
+  "chapter_key": "chapter_1944",
+  "title": "陪我买衣服",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 148830,
+    "end_line": 148950
+  },
+  "version": "book06.semantic.v2",
+  "visibility": "author_visible",
+  "confidence": "limited_pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "上级说明棚户区危机可能是对其改革路线的反击，主角请求参与",
+  "protagonist_goal": "愿意提供支持但接受被劝退到自己分管领域",
+  "protagonist_choice": "让主角把支持表达为可控的分工，而非冲动出头",
+  "obstacle": "危机牵涉更高层关系，贸然介入可能连累主角",
+  "causal_chain": [
+    "危机牵涉更高层关系，贸然介入可能连累主角",
+    "让主角把支持表达为可控的分工，而非冲动出头",
+    "改革阵营面临更大风险，主角的旅游与扶贫线被重新定位"
+  ],
+  "ending_change": "改革阵营面临更大风险，主角的旅游与扶贫线被重新定位",
+  "cost_or_constraint": "本批按代表段落抽样，仅记录可由抽样支持的结构约束；完整语义仍待独立核验。",
+  "next_pressure": "保护主线人物的一种方式是让其知道不能做什么",
+  "generalizable_rule_candidate": "保护主线人物的一种方式是让其知道不能做什么",
+  "not_for_training": true
+}

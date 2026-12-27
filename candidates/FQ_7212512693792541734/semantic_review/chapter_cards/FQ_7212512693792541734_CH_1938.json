@@ -1,0 +1,36 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_1938",
+  "chapter_no": 1938,
+  "chapter_key": "chapter_1938",
+  "title": "整顿文旅局",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 148300,
+    "end_line": 148390
+  },
+  "version": "book06.semantic.v2",
+  "visibility": "author_visible",
+  "confidence": "limited_pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "主角受邀登上企业家的私人船只，发现饭局带有明显的项目请托",
+  "protagonist_goal": "听取对方诉求但坚持整体规划和公开标准",
+  "protagonist_choice": "要求按照整体规划参与，并证明开发能力",
+  "obstacle": "企业家想拿走最优质地块，地方关系为其提供便利",
+  "causal_chain": [
+    "企业家想拿走最优质地块，地方关系为其提供便利",
+    "要求按照整体规划参与，并证明开发能力",
+    "请托被转化为规则谈判，双方关系进入更谨慎的合作阶段"
+  ],
+  "ending_change": "请托被转化为规则谈判，双方关系进入更谨慎的合作阶段",
+  "cost_or_constraint": "本批按代表段落抽样，仅记录可由抽样支持的结构约束；完整语义仍待独立核验。",
+  "next_pressure": "面对豪华社交场景，人物底线应通过项目标准落地",
+  "generalizable_rule_candidate": "面对豪华社交场景，人物底线应通过项目标准落地",
+  "not_for_training": true
+}

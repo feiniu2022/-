@@ -1,0 +1,36 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_1940",
+  "chapter_no": 1940,
+  "chapter_key": "chapter_1940",
+  "title": "联络感情",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 148478,
+    "end_line": 148556
+  },
+  "version": "book06.semantic.v2",
+  "visibility": "author_visible",
+  "confidence": "limited_pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "主角宴请上级旧友，过程中听到棚户区改造发生死亡和舆论危机",
+  "protagonist_goal": "把商业社交转为风险信息交换，并追问责任链",
+  "protagonist_choice": "先确认事件性质，再评估政治影响",
+  "obstacle": "拆迁冲突、媒体曝光和上级关系共同扩大风险",
+  "causal_chain": [
+    "拆迁冲突、媒体曝光和上级关系共同扩大风险",
+    "先确认事件性质，再评估政治影响",
+    "市级治理线出现重大民生危机，文旅整顿不再是唯一重点"
+  ],
+  "ending_change": "市级治理线出现重大民生危机，文旅整顿不再是唯一重点",
+  "cost_or_constraint": "本批按代表段落抽样，仅记录可由抽样支持的结构约束；完整语义仍待独立核验。",
+  "next_pressure": "重大公共事件要改变主角的优先级和资源分配",
+  "generalizable_rule_candidate": "重大公共事件要改变主角的优先级和资源分配",
+  "not_for_training": true
+}

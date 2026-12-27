@@ -1,0 +1,36 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_1921",
+  "chapter_no": 1921,
+  "chapter_key": "chapter_1921",
+  "title": "横插一脚",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 146813,
+    "end_line": 146897
+  },
+  "version": "book06.semantic.v2",
+  "visibility": "author_visible",
+  "confidence": "limited_pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "人事讨论中班子成员继续争执，主角用主持权截断对抗并促成候选达成一致",
+  "protagonist_goal": "维持会议可运行，同时选择一个不明显偏向派系的候选人",
+  "protagonist_choice": "把争论转成岗位适配和集体表决",
+  "obstacle": "职位推荐背后有派系利益，公开争执会损伤班子",
+  "causal_chain": [
+    "职位推荐背后有派系利益，公开争执会损伤班子",
+    "把争论转成岗位适配和集体表决",
+    "人事名单被定下但不满被压在表面，下一轮关系压力保留"
+  ],
+  "ending_change": "人事名单被定下但不满被压在表面，下一轮关系压力保留",
+  "cost_or_constraint": "本批按代表段落抽样，仅记录可由抽样支持的结构约束；完整语义仍待独立核验。",
+  "next_pressure": "主持权的价值是控制冲突节奏，而不是替所有人做决定",
+  "generalizable_rule_candidate": "主持权的价值是控制冲突节奏，而不是替所有人做决定",
+  "not_for_training": true
+}

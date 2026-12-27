@@ -1,0 +1,36 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_1934",
+  "chapter_no": 1934,
+  "chapter_key": "chapter_1934",
+  "title": "刘小平输了",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 147972,
+    "end_line": 148068
+  },
+  "version": "book06.semantic.v2",
+  "visibility": "author_visible",
+  "confidence": "limited_pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "主角返回西泉，得知市长与市委书记在周末交锋后接受文旅局整顿",
+  "protagonist_goal": "不追问权力过程，只抓住新的授权结果",
+  "protagonist_choice": "以结果为行动前提，迅速进入部门整顿",
+  "obstacle": "上级博弈已经改变主角的组织空间",
+  "causal_chain": [
+    "上级博弈已经改变主角的组织空间",
+    "以结果为行动前提，迅速进入部门整顿",
+    "文旅局的控制权向主角靠拢，行政秩序需要重建"
+  ],
+  "ending_change": "文旅局的控制权向主角靠拢，行政秩序需要重建",
+  "cost_or_constraint": "本批按代表段落抽样，仅记录可由抽样支持的结构约束；完整语义仍待独立核验。",
+  "next_pressure": "人物不必掌握全部幕后信息，但要能利用已确认结果",
+  "generalizable_rule_candidate": "人物不必掌握全部幕后信息，但要能利用已确认结果",
+  "not_for_training": true
+}
