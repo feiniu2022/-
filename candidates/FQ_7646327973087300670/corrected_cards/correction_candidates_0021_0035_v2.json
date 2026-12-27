@@ -1,0 +1,214 @@
+{
+  "format": "book_scoped_semantic_correction_candidates_v2",
+  "book_id": "FQ_7646327973087300670",
+  "source_completion": "serial_snapshot",
+  "scope": {
+    "chapters": [
+      21,
+      35
+    ],
+    "correction_candidates": 2,
+    "original_candidates_overwritten": 0,
+    "independent_qa_basis": "9098acb42438dcfa9a3cec564627e8403764ee19",
+    "training_eligible": false
+  },
+  "method": "tighten information visibility and motivation claims from independent QA; preserve originals",
+  "limitations": [
+    "本文件是纠偏候选，不覆盖第21章旧卡或第35章原候选。",
+    "尚未完成纠偏候选的再次独立核验，未进入训练库。"
+  ],
+  "records": [
+    {
+      "book_id": "FQ_7646327973087300670",
+      "chapter_id": "FQ_7646327973087300670_CH_0021",
+      "chapter_no": 21,
+      "chapter_title": "坐不住了",
+      "source_refs": [
+        {
+          "repository": "feiniu2022/fanqie-novel-fulltext",
+          "path": "fulltext/read_urban_daily_都市日常/01_公安局长之扫黑风暴_7646327973087300670.txt",
+          "blob_sha": "c45a71e46dbcfff232a982d3c4ac9e68f0df0418",
+          "lines_inclusive": [
+            1766,
+            1848
+          ]
+        }
+      ],
+      "prior_card_path": "candidates/FQ_7646327973087300670/chapter_cards/FQ_7646327973087300670_CH_0021.json",
+      "prior_card_commit": "2259b83e06b6f1a85aa7adc28043513487564c14",
+      "chapter_goal": "展示高兰案引发的灭证命令如何压到王大龙身上，并让他在清理证据与保护亲属之间作出取舍。",
+      "protagonist_desire": "王大龙希望在马国良的压力下清除与高兰案有关的人和物证，同时保住自己的集团和弟弟阿虎。",
+      "protagonist_choice": "王大龙接受清理阿狗等相关人员、让阿虎外逃的安排，却拒绝立即刺杀林英，先因她的省级任命和军转背景保持克制。",
+      "obstacle": "马国良要求清理全部人证物证，孙平可能供出关系；王大龙又无法轻易牺牲亲弟弟，且林英背后有省级和军方背景。",
+      "opposing_force": "马国良的灭证压力、孙平的潜在供述和林英的政治背景。",
+      "actions": [
+        "马国良向王大龙强调高兰事件已造成全县危机，要求清理相关人和物证。",
+        "王大龙确认孙平可能供出涉案人员，接受让其永远闭嘴的暗示。",
+        "他让阿虎安排阿狗离开，并要求阿虎本人外出躲避、切断联系。",
+        "阿虎提出直接处理林英，王大龙与手下讨论后因林英背景暂不行动。",
+        "王大龙向手下说明林英兼任多个职务、来自省级安排且有特种部队背景。"
+      ],
+      "reactions": [
+        "王大龙意识到高兰案的政治后果，态度从自信转为紧张。",
+        "阿虎对被要求外逃和不动林英感到震惊。",
+        "赵九等人听到林英背景后明显恐惧。"
+      ],
+      "turning_point": "林英的省级任命和军转背景让王大龙暂缓直接攻击，但他同时加快对其他证据和相关人员的清理。",
+      "gain": "王大龙一方明确暴露出清理高兰案人证物证的内部链条，且确认林英不宜直接招惹；这些是读者和后续调查可利用的线索，不是林英本章已获得的信息。",
+      "cost": "王大龙被迫安排阿狗离开、要求阿虎外逃并切断联系，组织内部稳定和兄弟关系受到损失；清理行为也增加暴露风险。",
+      "relationship_changes": [
+        "马国良对王大龙从合作转为施压和威胁。",
+        "王大龙与阿虎的兄弟关系受到灭证命令冲击。",
+        "王大龙对林英形成预防性戒备，双方本章没有直接交锋。"
+      ],
+      "information_changes": [
+        "王大龙知道林英是省级安排的公安局长兼代理县长兼县委副书记。",
+        "王大龙和手下知道林英是军转大校、特种部队出身。",
+        "孙平被视为可能供出关系的关键人员。"
+      ],
+      "character_state_changes": [
+        "王大龙从嚣张转为谨慎，并开始执行内部清理。",
+        "阿虎从主动提议攻击转为被要求外逃。"
+      ],
+      "foreshadowing_created": [
+        "孙平是否会被转移或灭口。",
+        "阿虎外逃后是否仍会介入。",
+        "王大龙是否会绕开马国良对林英动手。"
+      ],
+      "foreshadowing_resolved": [],
+      "world_rules_used": [
+        "当地方利益网络面对省级介入时，会优先清理证据和中间人，并区分可牺牲对象与不可轻动的目标。"
+      ],
+      "ending_change": "王大龙一方暂不直接动林英，却开始清理与高兰案有关的人和物证。",
+      "next_pressure": "林英需要在旧势力清理证据前找到孙平和其他知情人。",
+      "unresolved_questions": [
+        "孙平被关在哪里",
+        "阿虎和阿狗会如何处理",
+        "马国良是否会继续逼迫王大龙"
+      ],
+      "confidence": 0.94,
+      "status": "candidate_correction_v2_pending_review",
+      "visibility": "author_visible",
+      "evidence_map": {
+        "pressure": [
+          1768,
+          1792
+        ],
+        "cleanup": [
+          1794,
+          1806
+        ],
+        "lin_background": [
+          1808,
+          1844
+        ]
+      },
+      "claim_limits": [
+        "本章没有林英办公室监听或段飞反侦察；这些情节在第22章。",
+        "本章只写出清理意图和安排，未呈现孙平、阿狗或阿虎处理结果。",
+        "林英背景由王大龙一侧获知，不等于林英已知道他们的计划。",
+        "王大龙与林英没有直接交互，关系只能写为王大龙一侧的预防性判断。"
+      ]
+    },
+    {
+      "format": "book_scoped_semantic_chapter_candidate_v1",
+      "book_id": "FQ_7646327973087300670",
+      "chapter_id": "FQ_7646327973087300670_CH_0035",
+      "chapter_no": 35,
+      "chapter_title": "突袭",
+      "source_refs": [
+        {
+          "repository": "feiniu2022/fanqie-novel-fulltext",
+          "path": "fulltext/read_urban_daily_都市日常/01_公安局长之扫黑风暴_7646327973087300670.txt",
+          "blob_sha": "c45a71e46dbcfff232a982d3c4ac9e68f0df0418",
+          "lines_inclusive": [
+            2860,
+            2958
+          ]
+        }
+      ],
+      "prior_card_path": "candidates/FQ_7646327973087300670/chapter_cards/FQ_7646327973087300670_CH_0035.json",
+      "prior_card_status": "structural_placeholder_needs_model_review",
+      "semantic_status": "candidate_correction_v2_pending_review",
+      "visibility": "author_visible",
+      "chapter_goal": "林英以聚餐为掩护，收拢并控制扫黄队伍，切断通风报信后对不了情KTV实施突然临检，获取现场证据。",
+      "protagonist_desire": "林英希望在不提前泄露行动的情况下控制队员、补齐执法设备并突袭可疑娱乐场所。",
+      "protagonist_choice": "林英把突袭伪装成聚餐，收走队员手机并让徐庞补送执法设备，随后带队直接进入不了情KTV临检。",
+      "obstacle": "扫黄队内部可能有人与目标场所有联系，队伍没有提前携带执法设备；老梁已逃离原路线，地方势力正在组织寻找他。",
+      "opposing_force": "与不了情KTV及高兰案相关的地方利益网络，以及扫黄队内部可能存在的通风报信者。",
+      "actions": [
+        "老梁拒绝吴向前继续谈论当晚情况，因害怕而中途下车，改走偏僻路线。",
+        "黎书文发现老梁失联，向上级报告并组织人员在白云市寻找他。",
+        "林英准时到扫黄大队，以聚餐为名带走十六名队员。",
+        "她要求所有人交出手机，避免行动信息外泄，并让徐庞送来执法设备。",
+        "林英带队到不了情KTV，说明任务是突然临检，并率先进入。"
+      ],
+      "reactions": [
+        "老梁因被提醒不要谈论当晚而更加恐惧，放弃继续取钱或按原路线行动。",
+        "黎书文担心老梁被警方找到，迅速扩大搜索。",
+        "周越和部分队员因发现真实目的而紧张，周越担心KTV内部情况暴露。",
+        "队员拿到设备后被迫从聚餐状态转入执法行动，表面服从。",
+        "KTV保安看到警察后脸色变化，试图阻止喊叫但被控制。"
+      ],
+      "turning_point": "聚餐伪装在收缴手机和补发执法设备后转为真正的突袭，林英夺回了行动节奏并切断内部提前通报的机会。",
+      "gain": "林英获得一次未提前泄露的现场临检机会，目标场所和内部人员在尚未完全准备时被当场控制。",
+      "cost": "林英需要承担欺骗队员和强行夺取手机带来的内部不信任；老梁仍在逃，旧势力已开始大范围搜寻。",
+      "relationship_changes": [
+        "林英与扫黄队成员形成一次以突袭行动为基础的临时服从关系。",
+        "[观察性推断]林英注意到周越及部分队员的紧张，但本章未确认他们与目标场所的勾连。",
+        "黎书文与上级及搜索人员之间的压力加剧。"
+      ],
+      "information_changes": [
+        "[读者可见]黎书文在追捕逃离的老梁，旧势力正在寻找可能的目击者。",
+        "[林英已知]林英知道扫黄队伍需要保密、目标KTV需要临检，以及队员可能存在泄密风险。",
+        "[林英未知]林英尚不知道老梁的逃亡、目击内容或旧势力搜寻行动。"
+      ],
+      "character_state_changes": [
+        "林英从公开接管转为主动使用信息差和反侦察手段。",
+        "老梁从收钱犹豫转为逃亡和躲避。",
+        "黎书文从事后善后转为直接组织追捕。"
+      ],
+      "foreshadowing_created": [
+        "老梁能否避开搜索并被警方找到。",
+        "周越及扫黄队内部是否有人与KTV勾连。",
+        "不了情KTV临检将牵出哪些人员和物证。"
+      ],
+      "foreshadowing_resolved": [],
+      "world_rules_used": [
+        "在地方保护网络中，行动保密和切断通信是突袭能否成功的前提。",
+        "现场临检需要执法设备和人员服从，但突然行动可以先于完整流程启动。"
+      ],
+      "ending_change": "林英带队进入不了情KTV，临检已经开始；目标内部尚未完成通报，现场结果留待下一章。",
+      "next_pressure": "林英必须控制KTV现场、处理内部可能的抵抗，并追查老梁的下落和周越等人的真实立场。",
+      "unresolved_questions": [
+        "老梁是否能避开搜索并被警方找到",
+        "周越是否已与KTV或地方势力串通",
+        "KTV内的非法活动与高兰案之间是否存在直接关系"
+      ],
+      "confidence": 0.9,
+      "evidence_map": {
+        "witness_parallel": [
+          2860,
+          2901
+        ],
+        "operation_setup": [
+          2902,
+          2946
+        ],
+        "raid": [
+          2947,
+          2958
+        ]
+      },
+      "claim_limits": [
+        "林英本章没有得知老梁的逃亡或目击信息，老梁线属于并行的读者可见线。",
+        "源文支持临检目标和现场线索，但本章尚未给出KTV最终查获结果。",
+        "周越的紧张只能作为观察性怀疑，不能写成已确认勾连。",
+        "老梁看到的具体内容仍未在本章完整披露。"
+      ],
+      "extraction_method": "source_grounded_semantic_candidate_v1",
+      "training_eligible": false,
+      "status": "candidate_correction_v2_pending_review"
+    }
+  ]
+}
