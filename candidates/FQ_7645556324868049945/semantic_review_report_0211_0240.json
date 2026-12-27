@@ -1,0 +1,74 @@
+{
+  "schema_version": "semantic_review.report.v1",
+  "book_id": "FQ_7645556324868049945",
+  "review_scope": {
+    "physical_start": 211,
+    "physical_end": 240,
+    "requested_chapters": 30,
+    "covered_chapters": 30,
+    "source_ref": "main",
+    "source_blob_sha": "55ff33f1770bdabaa2d2eb546428e0de4b9931f5"
+  },
+  "status": "completed_with_revision_notes",
+  "method": "chapter-level semantic contract audit by reading source ranges and preparse cards; abstract-only output",
+  "counts": {
+    "covered": 30,
+    "failed": 0,
+    "needs_revision": 1,
+    "pass_with_notes": 29,
+    "severity_counts": {
+      "critical": 1,
+      "high": 4,
+      "medium": 22,
+      "low": 3
+    }
+  },
+  "global_findings": [
+    {
+      "severity": "critical",
+      "code": "hostage_crisis",
+      "chapters": [
+        240
+      ],
+      "finding": "叶凡控制女主并使用爆炸装置威胁，必须补报警、拆弹/司法程序、受害者保护，不能只靠主角单挑解决。 "
+    },
+    {
+      "severity": "high",
+      "code": "violence_and_evidence",
+      "chapters": [
+        224,
+        225,
+        237,
+        239
+      ],
+      "finding": "家庭暴力、群体威胁和李家宴会冲突需要安全、证据与法律后果。 "
+    },
+    {
+      "severity": "high",
+      "code": "physical_control",
+      "chapters": [
+        219
+      ],
+      "finding": "力量差异下的打闹和控制需改为明确停止与同意。 "
+    },
+    {
+      "severity": "medium",
+      "code": "business_and_regulatory_ethics",
+      "chapters": [
+        211,
+        212,
+        216,
+        221,
+        233,
+        234
+      ],
+      "finding": "资产竞价、股权交易和监管信息套利应补合法性和商业审查。 "
+    }
+  ],
+  "strengths": [
+    "211至221章将产业园竞争、股权合作和家庭冲突串联起来。",
+    "222至230章给玲雅原生家庭和关系边界更多现实压力。",
+    "231至240章把李家报复升级到绑架危机，主线危险性明确。"
+  ],
+  "next_action": "优先重写240章人质危机；随后处理224/225/237/239暴力程序、219身体控制和211/221/233商业合规。"
+}
