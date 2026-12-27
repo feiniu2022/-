@@ -1,0 +1,37 @@
+{
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0576",
+  "physical_sequence": 576,
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "chapter_first_line": 52224,
+    "chapter_last_line": 52310,
+    "evidence_lines": [
+      52234,
+      52254,
+      52274,
+      52306
+    ]
+  },
+  "comparison": {
+    "candidate_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0576.json",
+    "candidate_commit": "09248c2d04ca62967d23967b92de1a0ca5a36271",
+    "baseline_status": "candidate_needs_model_review"
+  },
+  "observed": {
+    "perspective_or_decision_owner": "李修远／拆迁小组／周建中",
+    "choice_and_obstacle": "三组连续数日无签约，李修远先安抚工作人员，随后严厉拒绝周建中提出对周永祥单独赔偿，并要求周建中立即签合同。",
+    "consequence_or_change": "周建中被迫成为第一位带头的村级候选签约人；零成交局面出现突破可能。"
+  },
+  "interpretation": {
+    "certainty_boundary_or_cost": "周建中本章只是明确答应，实际签约在下一章；主角的撤销完整方案威胁并未执行。",
+    "possible_writing_rule": "把宏大工程目标落到一个必须作决定的人身上，制造突破型章节结尾。"
+  },
+  "verification_scope": "本批按完整章节范围定位来源证据；语义判断是有来源的初审，不是逐句独立二审。",
+  "review_status": "primary_source_evidence_audit",
+  "independent_review": "pending",
+  "training_eligible": false,
+  "human_approved": false
+}
