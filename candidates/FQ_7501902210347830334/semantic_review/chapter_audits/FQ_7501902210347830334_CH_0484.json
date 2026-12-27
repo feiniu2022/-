@@ -1,0 +1,37 @@
+{
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0484",
+  "physical_sequence": 484,
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "chapter_first_line": 44674,
+    "chapter_last_line": 44778,
+    "evidence_lines": [
+      44684,
+      44704,
+      44724,
+      44774
+    ]
+  },
+  "comparison": {
+    "candidate_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0484.json",
+    "candidate_commit": "09248c2d04ca62967d23967b92de1a0ca5a36271",
+    "baseline_status": "candidate_needs_model_review"
+  },
+  "observed": {
+    "perspective_or_decision_owner": "卢振海／卢婷／王志涛",
+    "choice_and_obstacle": "卢振海确认王志涛是正股级且背后有李修远支持，意识到女儿相亲对象并非单纯的普通青年；他选择暂不把政治判断告诉女儿。",
+    "consequence_or_change": "卢振海对李修远阵营的态度从旁观转为审慎评估，王志涛的个人形象被重新解释为“背后有人”。"
+  },
+  "interpretation": {
+    "certainty_boundary_or_cost": "卢振海是否支持李修远尚未表态；父亲隐瞒判断使信息差留在家庭内部。",
+    "possible_writing_rule": "用角色掌握的幕后信息改变同一人物的意义，而不立即给出表决结果。"
+  },
+  "verification_scope": "本批按完整章节范围定位来源证据；语义判断是有来源的初审，不是逐句独立二审。",
+  "review_status": "primary_source_evidence_audit",
+  "independent_review": "pending",
+  "training_eligible": false,
+  "human_approved": false
+}
