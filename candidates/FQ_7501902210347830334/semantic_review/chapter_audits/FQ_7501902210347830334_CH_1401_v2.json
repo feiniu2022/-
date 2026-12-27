@@ -1,0 +1,56 @@
+{
+  "schema_version": "semantic_chapter_card.v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_1401",
+  "chapter_no": 1401,
+  "chapter_title": "险些酿成错误",
+  "source_refs": [
+    {
+      "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+      "source_blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+      "start_line": 117863,
+      "end_line": 117941,
+      "read_scope": "full_nonblank_lines"
+    }
+  ],
+  "chapter_goal": "把沈庆丰撤回袁强推荐转化为曲辉的组织机会并修复两人关系",
+  "protagonist_desire": "让沈庆丰承担选人责任，同时把曲辉送入其视野作为可靠替代",
+  "protagonist_choice": "接受沈庆丰承认险些犯错，立即打电话召曲辉赴宴并公开安排后续见面",
+  "obstacle": "曲辉临时离席会打扰家宴，沈庆丰还不能把提拔承诺说死",
+  "opposing_force": "组织部程序、推荐责任与人情关系的边界",
+  "actions": [
+    "用谦退话术把决定归还沈庆丰",
+    "借干部安排话题邀请曲辉到饭局敬酒汇报",
+    "约曲辉参加次日综合科旧同事聚餐，公开接纳他"
+  ],
+  "reactions": [
+    "沈庆丰承认被蒙蔽并释放善意；曲辉迅速赶来且表现稳妥"
+  ],
+  "turning_point": "曲辉被临时叫到组织部长饭局，获得明确的组织观察信号",
+  "gain": "曲辉获得副科考察前的关键背书，李修远与沈庆丰关系更稳",
+  "cost": "李修远需继续为曲辉的表现和提拔承担人情责任",
+  "relationship_changes": [
+    "沈庆丰与李修远恢复互信；曲辉从下属转为李修远公开扶持的干部"
+  ],
+  "information_changes": [
+    "组织部准备考察干部；曲辉进入乡党委班子的可能性陡升"
+  ],
+  "character_state_changes": [
+    "李修远在第1401章的政治可见度、资源与责任随本章选择发生变化"
+  ],
+  "foreshadowing_created": [
+    "曲辉和陆平野的正式考察、人事调整将在年后展开"
+  ],
+  "foreshadowing_resolved": [],
+  "world_rules_used": [
+    "体制内人情、行政资源与基层财政约束共同决定项目和晋升"
+  ],
+  "ending_change": "曲辉在沈庆丰饭局中完成亮相，组织信号已传达",
+  "next_pressure": "观察县里人事调整并在家庭关系与仕途之间安排时间",
+  "confidence": 0.9,
+  "status": "candidate_first_pass",
+  "independent_review": "pending",
+  "human_approved": false,
+  "training_eligible": false,
+  "notes": "完整非空正文首轮候选；不是独立二审，不进入正式训练库。"
+}
