@@ -1,0 +1,1344 @@
+{
+  "batch_id": "semantic-review-181-210",
+  "book_id": "FQ_7670623561408597016",
+  "source_sha": "16b9dc5f2cf5116606fe3f0d7b15c1815282f27d",
+  "source_ref": "main",
+  "scope": {
+    "chapter_start": 181,
+    "chapter_end": 210,
+    "chapter_count": 30
+  },
+  "standard": {
+    "checks": [
+      "前后因果链",
+      "主角主动选择",
+      "阻力与代价",
+      "章末状态变化",
+      "信息隔离",
+      "追读钩子",
+      "与既有章节卡一致",
+      "补贴/执法/调查/干部任用程序边界"
+    ],
+    "output_policy": "只存抽象结构，不复制正文、独特对白或长段落",
+    "semantic_model_reviewed": false,
+    "note": "这是结构化语义审计，不冒称外部模型或人工编辑终审。"
+  },
+  "chapters": [
+    {
+      "book_id": "FQ_7670623561408597016",
+      "chapter_no": 181,
+      "chapter_key": "ch_0181",
+      "title": "岂有此理",
+      "card_ref": {
+        "file": "candidates/FQ_7670623561408597016/chapter_cards.jsonl",
+        "line": 181,
+        "card_sha": "c03851b9e2d96328556501629687a7090d8ef9bd"
+      },
+      "semantic_review": {
+        "chapter_function": "组织陷阱与骗补",
+        "prior_state": "干部考察中发现科技园骗补线索，组织把复杂任务交给主角",
+        "trigger": "上级确认骗补并要求市级领导处理，而非简单提拔",
+        "protagonist_choice": "主角接受把候选考察和补贴调查同时推进",
+        "resistance": "产业发展、干部任用和财政损失互相牵连",
+        "immediate_result": "骗补从个人违规升级为城市发展阶段的腐败风险",
+        "next_pressure": "市级会议与责任认定",
+        "agency": "主动",
+        "information_control": {
+          "reader_can_confirm": [
+            "主角当前目标与本章主要阻力",
+            "本章行动造成的直接变化"
+          ],
+          "protagonist_advantage": "主角拥有调查经验、组织身份、产业资源或岗位判断中的至少一项主动资源",
+          "intentionally_unresolved": "如何在不让发展项目停摆的情况下追责骗补"
+        },
+        "reader_pull": {
+          "hook": "如何在不让发展项目停摆的情况下追责骗补",
+          "score": 4,
+          "reason": "章末保留可验证的调查、人身安全、任用或新岗位压力，推动后续行动"
+        },
+        "quality_flags": [
+          "本批复核未保存正文原句，仅保留抽象因果结构",
+          "本章状态与前序章节存在可追踪连接",
+          "未发现需要单独阻断的结构性问题"
+        ],
+        "confidence": "高",
+        "followup": null,
+        "review_status": "reviewed"
+      }
+    },
+    {
+      "book_id": "FQ_7670623561408597016",
+      "chapter_no": 182,
+      "chapter_key": "ch_0182",
+      "title": "你是幸运的",
+      "card_ref": {
+        "file": "candidates/FQ_7670623561408597016/chapter_cards.jsonl",
+        "line": 182,
+        "card_sha": "c03851b9e2d96328556501629687a7090d8ef9bd"
+      },
+      "semantic_review": {
+        "chapter_function": "晋升并非必然",
+        "prior_state": "骗补线索暴露发展期的腐败压力，干部期待晋升",
+        "trigger": "组织提醒不是所有做得好的人都能上升",
+        "protagonist_choice": "主角接受组织晋升有限、基层有人扎根的现实",
+        "resistance": "个人能力、金字塔层级和组织资源不对称",
+        "immediate_result": "主角对提拔与责任有更成熟的预期",
+        "next_pressure": "家电下乡政策线",
+        "agency": "主动",
+        "information_control": {
+          "reader_can_confirm": [
+            "主角当前目标与本章主要阻力",
+            "本章行动造成的直接变化"
+          ],
+          "protagonist_advantage": "主角拥有调查经验、组织身份、产业资源或岗位判断中的至少一项主动资源",
+          "intentionally_unresolved": "主角能否把个人成绩转成公共政策而非个人晋升"
+        },
+        "reader_pull": {
+          "hook": "主角能否把个人成绩转成公共政策而非个人晋升",
+          "score": 4,
+          "reason": "章末保留可验证的调查、人身安全、任用或新岗位压力，推动后续行动"
+        },
+        "quality_flags": [
+          "本批复核未保存正文原句，仅保留抽象因果结构",
+          "本章状态与前序章节存在可追踪连接",
+          "未发现需要单独阻断的结构性问题"
+        ],
+        "confidence": "高",
+        "followup": null,
+        "review_status": "reviewed"
+      }
+    },
+    {
+      "book_id": "FQ_7670623561408597016",
+      "chapter_no": 183,
+      "chapter_key": "ch_0183",
+      "title": "家电下乡",
+      "card_ref": {
+        "file": "candidates/FQ_7670623561408597016/chapter_cards.jsonl",
+        "line": 183,
+        "card_sha": "c03851b9e2d96328556501629687a7090d8ef9bd"
+      },
+      "semantic_review": {
+        "chapter_function": "家电下乡与普惠责任",
+        "prior_state": "星海手机产业盈利，但国家下乡政策可能被企业利用",
+        "trigger": "组织希望主角关注家电下乡，而企业担心低端产品损害品牌",
+        "protagonist_choice": "主角把产业能力与普惠政策连接，要求产品服务农村用户",
+        "resistance": "企业利润、品牌定位和低收入群体需求冲突",
+        "immediate_result": "家电下乡成为新的产业和民生审计线",
+        "next_pressure": "低端产品与补贴价格",
+        "agency": "主动",
+        "information_control": {
+          "reader_can_confirm": [
+            "主角当前目标与本章主要阻力",
+            "本章行动造成的直接变化"
+          ],
+          "protagonist_advantage": "主角拥有调查经验、组织身份、产业资源或岗位判断中的至少一项主动资源",
+          "intentionally_unresolved": "企业能否在不损害质量的情况下履行公共责任"
+        },
+        "reader_pull": {
+          "hook": "企业能否在不损害质量的情况下履行公共责任",
+          "score": 4,
+          "reason": "章末保留可验证的调查、人身安全、任用或新岗位压力，推动后续行动"
+        },
+        "quality_flags": [
+          "本批复核未保存正文原句，仅保留抽象因果结构",
+          "本章状态与前序章节存在可追踪连接",
+          "未发现需要单独阻断的结构性问题"
+        ],
+        "confidence": "高",
+        "followup": null,
+        "review_status": "reviewed"
+      }
+    },
+    {
+      "book_id": "FQ_7670623561408597016",
+      "chapter_no": 184,
+      "chapter_key": "ch_0184",
+      "title": "家电下乡2",
+      "card_ref": {
+        "file": "candidates/FQ_7670623561408597016/chapter_cards.jsonl",
+        "line": 184,
+        "card_sha": "c03851b9e2d96328556501629687a7090d8ef9bd"
+      },
+      "semantic_review": {
+        "chapter_function": "低端产品的价值",
+        "prior_state": "企业拒绝低端机型，担心品牌和利润",
+        "trigger": "主角评估低价产品、技术更新和农村市场真实需求",
+        "protagonist_choice": "要求企业不能把低端等同于低质，并寻找可持续方案",
+        "resistance": "研发资源、市场利润和政策目标不一致",
+        "immediate_result": "政策项目从口号变为产品设计与渠道问题",
+        "next_pressure": "卖场调查",
+        "agency": "主动",
+        "information_control": {
+          "reader_can_confirm": [
+            "主角当前目标与本章主要阻力",
+            "本章行动造成的直接变化"
+          ],
+          "protagonist_advantage": "主角拥有调查经验、组织身份、产业资源或岗位判断中的至少一项主动资源",
+          "intentionally_unresolved": "补贴是否让消费者真正买到物有所值的产品"
+        },
+        "reader_pull": {
+          "hook": "补贴是否让消费者真正买到物有所值的产品",
+          "score": 4,
+          "reason": "章末保留可验证的调查、人身安全、任用或新岗位压力，推动后续行动"
+        },
+        "quality_flags": [
+          "本批复核未保存正文原句，仅保留抽象因果结构",
+          "本章状态与前序章节存在可追踪连接",
+          "未发现需要单独阻断的结构性问题"
+        ],
+        "confidence": "高",
+        "followup": null,
+        "review_status": "reviewed"
+      }
+    },
+    {
+      "book_id": "FQ_7670623561408597016",
+      "chapter_no": 185,
+      "chapter_key": "ch_0185",
+      "title": "家电下乡3",
+      "card_ref": {
+        "file": "candidates/FQ_7670623561408597016/chapter_cards.jsonl",
+        "line": 185,
+        "card_sha": "c03851b9e2d96328556501629687a7090d8ef9bd"
+      },
+      "semantic_review": {
+        "chapter_function": "政策变味疑云",
+        "prior_state": "主角在卖场发现陌生品牌和国补折扣存在异常",
+        "trigger": "企业和导师讨论可能的虚高定价、杂牌和报复风险",
+        "protagonist_choice": "决定先调查事实，不把政策问题直接定性",
+        "resistance": "消费补贴、销售渠道和地方保护关系复杂",
+        "immediate_result": "主角确认家电下乡可能存在系统性漏洞",
+        "next_pressure": "扩大调查与上报",
+        "agency": "主动",
+        "information_control": {
+          "reader_can_confirm": [
+            "主角当前目标与本章主要阻力",
+            "本章行动造成的直接变化"
+          ],
+          "protagonist_advantage": "主角拥有调查经验、组织身份、产业资源或岗位判断中的至少一项主动资源",
+          "intentionally_unresolved": "掌握多少证据后才适合公开指控"
+        },
+        "reader_pull": {
+          "hook": "掌握多少证据后才适合公开指控",
+          "score": 4,
+          "reason": "章末保留可验证的调查、人身安全、任用或新岗位压力，推动后续行动"
+        },
+        "quality_flags": [
+          "本批复核未保存正文原句，仅保留抽象因果结构",
+          "本章状态与前序章节存在可追踪连接",
+          "需复核价格样本、政策规则和调查权限"
+        ],
+        "confidence": "高",
+        "followup": "需复核价格样本、政策规则和调查权限",
+        "review_status": "reviewed_with_followup"
+      }
+    },
+    {
+      "book_id": "FQ_7670623561408597016",
+      "chapter_no": 186,
+      "chapter_key": "ch_0186",
+      "title": "家电下乡4",
+      "card_ref": {
+        "file": "candidates/FQ_7670623561408597016/chapter_cards.jsonl",
+        "line": 186,
+        "card_sha": "c03851b9e2d96328556501629687a7090d8ef9bd"
+      },
+      "semantic_review": {
+        "chapter_function": "补贴欺诈线索扩大",
+        "prior_state": "走访发现部分产品借国补名义坑害消费者",
+        "trigger": "主角将观察到的质量、能耗和价格问题整理为线索",
+        "protagonist_choice": "向组织报告并要求从手机扩展到其他家电",
+        "resistance": "地方招商、补贴考核和消费权益相互冲突",
+        "immediate_result": "线索从企业品牌问题升级为公共补贴监管问题",
+        "next_pressure": "休假与组织处置",
+        "agency": "主动",
+        "information_control": {
+          "reader_can_confirm": [
+            "主角当前目标与本章主要阻力",
+            "本章行动造成的直接变化"
+          ],
+          "protagonist_advantage": "主角拥有调查经验、组织身份、产业资源或岗位判断中的至少一项主动资源",
+          "intentionally_unresolved": "调查是否会被解释为干扰地方经济和企业经营"
+        },
+        "reader_pull": {
+          "hook": "调查是否会被解释为干扰地方经济和企业经营",
+          "score": 4,
+          "reason": "章末保留可验证的调查、人身安全、任用或新岗位压力，推动后续行动"
+        },
+        "quality_flags": [
+          "本批复核未保存正文原句，仅保留抽象因果结构",
+          "本章状态与前序章节存在可追踪连接",
+          "未发现需要单独阻断的结构性问题"
+        ],
+        "confidence": "高",
+        "followup": null,
+        "review_status": "reviewed"
+      }
+    },
+    {
+      "book_id": "FQ_7670623561408597016",
+      "chapter_no": 187,
+      "chapter_key": "ch_0187",
+      "title": "家电下乡5",
+      "card_ref": {
+        "file": "candidates/FQ_7670623561408597016/chapter_cards.jsonl",
+        "line": 187,
+        "card_sha": "c03851b9e2d96328556501629687a7090d8ef9bd"
+      },
+      "semantic_review": {
+        "chapter_function": "暂离与转交",
+        "prior_state": "补贴线索触及更高层，组织劝主角休假并把材料交给对口处室",
+        "trigger": "主角不争辩，接受暂时离开一线的安排",
+        "protagonist_choice": "把政策问题转交正式农业农村部门，保留个人判断",
+        "resistance": "主角可能被边缘化，企业和地方关系会反弹",
+        "immediate_result": "调查进入正式组织链条，主角暂时退到支持位置",
+        "next_pressure": "联合调查组",
+        "agency": "主动",
+        "information_control": {
+          "reader_can_confirm": [
+            "主角当前目标与本章主要阻力",
+            "本章行动造成的直接变化"
+          ],
+          "protagonist_advantage": "主角拥有调查经验、组织身份、产业资源或岗位判断中的至少一项主动资源",
+          "intentionally_unresolved": "离开现场能否保护调查，还是让线索被稀释"
+        },
+        "reader_pull": {
+          "hook": "离开现场能否保护调查，还是让线索被稀释",
+          "score": 3,
+          "reason": "章末保留可验证的调查、人身安全、任用或新岗位压力，推动后续行动"
+        },
+        "quality_flags": [
+          "本批复核未保存正文原句，仅保留抽象因果结构",
+          "本章状态与前序章节存在可追踪连接",
+          "未发现需要单独阻断的结构性问题"
+        ],
+        "confidence": "中",
+        "followup": null,
+        "review_status": "reviewed"
+      }
+    },
+    {
+      "book_id": "FQ_7670623561408597016",
+      "chapter_no": 188,
+      "chapter_key": "ch_0188",
+      "title": "家电下乡6",
+      "card_ref": {
+        "file": "candidates/FQ_7670623561408597016/chapter_cards.jsonl",
+        "line": 188,
+        "card_sha": "c03851b9e2d96328556501629687a7090d8ef9bd"
+      },
+      "semantic_review": {
+        "chapter_function": "联合调查组启动",
+        "prior_state": "上级决定由纪委、市场监管等部门组成联合调查组",
+        "trigger": "主角被邀请加入，兼具发现者和参与者身份",
+        "protagonist_choice": "接受调查任务并保护韩方企业免受报复",
+        "resistance": "多部门权限、证据标准和政治压力同时存在",
+        "immediate_result": "家电下乡调查升级为跨部门行动",
+        "next_pressure": "企业被带走/派出所事件",
+        "agency": "主动",
+        "information_control": {
+          "reader_can_confirm": [
+            "主角当前目标与本章主要阻力",
+            "本章行动造成的直接变化"
+          ],
+          "protagonist_advantage": "主角拥有调查经验、组织身份、产业资源或岗位判断中的至少一项主动资源",
+          "intentionally_unresolved": "调查组能否保持独立并保护线索来源"
+        },
+        "reader_pull": {
+          "hook": "调查组能否保持独立并保护线索来源",
+          "score": 4,
+          "reason": "章末保留可验证的调查、人身安全、任用或新岗位压力，推动后续行动"
+        },
+        "quality_flags": [
+          "本批复核未保存正文原句，仅保留抽象因果结构",
+          "本章状态与前序章节存在可追踪连接",
+          "未发现需要单独阻断的结构性问题"
+        ],
+        "confidence": "高",
+        "followup": null,
+        "review_status": "reviewed"
+      }
+    },
+    {
+      "book_id": "FQ_7670623561408597016",
+      "chapter_no": 189,
+      "chapter_key": "ch_0189",
+      "title": "联合调查组",
+      "card_ref": {
+        "file": "candidates/FQ_7670623561408597016/chapter_cards.jsonl",
+        "line": 189,
+        "card_sha": "c03851b9e2d96328556501629687a7090d8ef9bd"
+      },
+      "semantic_review": {
+        "chapter_function": "调查者与利益冲突",
+        "prior_state": "主角作为线索发现者加入联合组，担心韩方企业被做掉",
+        "trigger": "调查组强调尽快查清幕后问题",
+        "protagonist_choice": "要求调查围绕证据和政策责任，而非简单整顿企业",
+        "resistance": "企业利益、调查纪律和地方招商政绩冲突",
+        "immediate_result": "联合组建立调查目标，主角的关系被纳入风险管理",
+        "next_pressure": "韩方遭遇警方带走",
+        "agency": "主动",
+        "information_control": {
+          "reader_can_confirm": [
+            "主角当前目标与本章主要阻力",
+            "本章行动造成的直接变化"
+          ],
+          "protagonist_advantage": "主角拥有调查经验、组织身份、产业资源或岗位判断中的至少一项主动资源",
+          "intentionally_unresolved": "发现者的私人关系会否影响调查公正"
+        },
+        "reader_pull": {
+          "hook": "发现者的私人关系会否影响调查公正",
+          "score": 4,
+          "reason": "章末保留可验证的调查、人身安全、任用或新岗位压力，推动后续行动"
+        },
+        "quality_flags": [
+          "本批复核未保存正文原句，仅保留抽象因果结构",
+          "本章状态与前序章节存在可追踪连接",
+          "未发现需要单独阻断的结构性问题"
+        ],
+        "confidence": "高",
+        "followup": null,
+        "review_status": "reviewed"
+      }
+    },
+    {
+      "book_id": "FQ_7670623561408597016",
+      "chapter_no": 190,
+      "chapter_key": "ch_0190",
+      "title": "联合调查组2",
+      "card_ref": {
+        "file": "candidates/FQ_7670623561408597016/chapter_cards.jsonl",
+        "line": 190,
+        "card_sha": "c03851b9e2d96328556501629687a7090d8ef9bd"
+      },
+      "semantic_review": {
+        "chapter_function": "突发拘押",
+        "prior_state": "调查期间韩方突然被派出所带走",
+        "trigger": "吴倩倩电话求助，说明企业和调查线可能被人为干扰",
+        "protagonist_choice": "主角保持冷静，迅速联系市级领导与公安系统",
+        "resistance": "派出所可能越权、暴力或替人办事，信息不完整",
+        "immediate_result": "调查线遭遇直接人身和企业风险",
+        "next_pressure": "韩方伤情与警方解释",
+        "agency": "主动",
+        "information_control": {
+          "reader_can_confirm": [
+            "主角当前目标与本章主要阻力",
+            "本章行动造成的直接变化"
+          ],
+          "protagonist_advantage": "主角拥有调查经验、组织身份、产业资源或岗位判断中的至少一项主动资源",
+          "intentionally_unresolved": "拘押是正常执法还是对调查的报复"
+        },
+        "reader_pull": {
+          "hook": "拘押是正常执法还是对调查的报复",
+          "score": 4,
+          "reason": "章末保留可验证的调查、人身安全、任用或新岗位压力，推动后续行动"
+        },
+        "quality_flags": [
+          "本批复核未保存正文原句，仅保留抽象因果结构",
+          "本章状态与前序章节存在可追踪连接",
+          "需核对传唤手续、拘押时长和伤情证据"
+        ],
+        "confidence": "高",
+        "followup": "需核对传唤手续、拘押时长和伤情证据",
+        "review_status": "reviewed_with_followup"
+      }
+    },
+    {
+      "book_id": "FQ_7670623561408597016",
+      "chapter_no": 191,
+      "chapter_key": "ch_0191",
+      "title": "联合调查组3",
+      "card_ref": {
+        "file": "candidates/FQ_7670623561408597016/chapter_cards.jsonl",
+        "line": 191,
+        "card_sha": "c03851b9e2d96328556501629687a7090d8ef9bd"
+      },
+      "semantic_review": {
+        "chapter_function": "求助与指挥链",
+        "prior_state": "韩方被带走，主角需要通过市长/公安局长打通地方指挥链",
+        "trigger": "上级电话无法立刻触达基层所长",
+        "protagonist_choice": "主角不自行冲突，先启动正式领导链和救援",
+        "resistance": "地方公安层级失灵、时效紧迫",
+        "immediate_result": "市级领导开始介入，韩方位置被锁定",
+        "next_pressure": "警车到场与现场交接",
+        "agency": "主动",
+        "information_control": {
+          "reader_can_confirm": [
+            "主角当前目标与本章主要阻力",
+            "本章行动造成的直接变化"
+          ],
+          "protagonist_advantage": "主角拥有调查经验、组织身份、产业资源或岗位判断中的至少一项主动资源",
+          "intentionally_unresolved": "谁在阻断正常指挥链"
+        },
+        "reader_pull": {
+          "hook": "谁在阻断正常指挥链",
+          "score": 4,
+          "reason": "章末保留可验证的调查、人身安全、任用或新岗位压力，推动后续行动"
+        },
+        "quality_flags": [
+          "本批复核未保存正文原句，仅保留抽象因果结构",
+          "本章状态与前序章节存在可追踪连接",
+          "未发现需要单独阻断的结构性问题"
+        ],
+        "confidence": "高",
+        "followup": null,
+        "review_status": "reviewed"
+      }
+    },
+    {
+      "book_id": "FQ_7670623561408597016",
+      "chapter_no": 192,
+      "chapter_key": "ch_0192",
+      "title": "联合调查组4",
+      "card_ref": {
+        "file": "candidates/FQ_7670623561408597016/chapter_cards.jsonl",
+        "line": 192,
+        "card_sha": "c03851b9e2d96328556501629687a7090d8ef9bd"
+      },
+      "semantic_review": {
+        "chapter_function": "伤情与执法失控",
+        "prior_state": "市级警车赶到，韩方带伤被带回",
+        "trigger": "主角和市领导看到伤情，执法解释无法掩盖结果",
+        "protagonist_choice": "要求先救治、固定伤情并追查责任",
+        "resistance": "基层派出所暴力、公安系统护短和企业安全相互交织",
+        "immediate_result": "事件从企业纠纷升级为执法责任危机",
+        "next_pressure": "局长问责与调查组安全",
+        "agency": "主动",
+        "information_control": {
+          "reader_can_confirm": [
+            "主角当前目标与本章主要阻力",
+            "本章行动造成的直接变化"
+          ],
+          "protagonist_advantage": "主角拥有调查经验、组织身份、产业资源或岗位判断中的至少一项主动资源",
+          "intentionally_unresolved": "地方执法能否接受独立追查"
+        },
+        "reader_pull": {
+          "hook": "地方执法能否接受独立追查",
+          "score": 4,
+          "reason": "章末保留可验证的调查、人身安全、任用或新岗位压力，推动后续行动"
+        },
+        "quality_flags": [
+          "本批复核未保存正文原句，仅保留抽象因果结构",
+          "本章状态与前序章节存在可追踪连接",
+          "未发现需要单独阻断的结构性问题"
+        ],
+        "confidence": "高",
+        "followup": null,
+        "review_status": "reviewed"
+      }
+    },
+    {
+      "book_id": "FQ_7670623561408597016",
+      "chapter_no": 193,
+      "chapter_key": "ch_0193",
+      "title": "联合调查组5",
+      "card_ref": {
+        "file": "candidates/FQ_7670623561408597016/chapter_cards.jsonl",
+        "line": 193,
+        "card_sha": "c03851b9e2d96328556501629687a7090d8ef9bd"
+      },
+      "semantic_review": {
+        "chapter_function": "公安内部问责",
+        "prior_state": "市领导对公安局长发怒，发现企业可能被打秋风",
+        "trigger": "主角坚持把执法行为与企业利益保护分开核查",
+        "protagonist_choice": "要求禁止执法部门骚扰企业并追究违规人员",
+        "resistance": "基层执法惯性、地方收入和公安责任混杂",
+        "immediate_result": "市级领导承认内部监管失效，调查扩大",
+        "next_pressure": "纪委与省级力量",
+        "agency": "主动",
+        "information_control": {
+          "reader_can_confirm": [
+            "主角当前目标与本章主要阻力",
+            "本章行动造成的直接变化"
+          ],
+          "protagonist_advantage": "主角拥有调查经验、组织身份、产业资源或岗位判断中的至少一项主动资源",
+          "intentionally_unresolved": "是否存在更高层保护伞"
+        },
+        "reader_pull": {
+          "hook": "是否存在更高层保护伞",
+          "score": 4,
+          "reason": "章末保留可验证的调查、人身安全、任用或新岗位压力，推动后续行动"
+        },
+        "quality_flags": [
+          "本批复核未保存正文原句，仅保留抽象因果结构",
+          "本章状态与前序章节存在可追踪连接",
+          "未发现需要单独阻断的结构性问题"
+        ],
+        "confidence": "高",
+        "followup": null,
+        "review_status": "reviewed"
+      }
+    },
+    {
+      "book_id": "FQ_7670623561408597016",
+      "chapter_no": 194,
+      "chapter_key": "ch_0194",
+      "title": "联合调查组6",
+      "card_ref": {
+        "file": "candidates/FQ_7670623561408597016/chapter_cards.jsonl",
+        "line": 194,
+        "card_sha": "c03851b9e2d96328556501629687a7090d8ef9bd"
+      },
+      "semantic_review": {
+        "chapter_function": "人身安全与调查独立",
+        "prior_state": "市领导希望主角劝韩方不要撤资，联合组担心调查成员安全",
+        "trigger": "主角承受企业留存、人员保护和调查独立三重压力",
+        "protagonist_choice": "要求调查继续，同时提醒成员注意安全",
+        "resistance": "地方水深、关系网可能使用暴力或威胁",
+        "immediate_result": "调查从政策腐败转为安全保卫与政治斗争",
+        "next_pressure": "省纪委/省公安介入",
+        "agency": "主动",
+        "information_control": {
+          "reader_can_confirm": [
+            "主角当前目标与本章主要阻力",
+            "本章行动造成的直接变化"
+          ],
+          "protagonist_advantage": "主角拥有调查经验、组织身份、产业资源或岗位判断中的至少一项主动资源",
+          "intentionally_unresolved": "调查组能否在威胁下保持证据和人员安全"
+        },
+        "reader_pull": {
+          "hook": "调查组能否在威胁下保持证据和人员安全",
+          "score": 4,
+          "reason": "章末保留可验证的调查、人身安全、任用或新岗位压力，推动后续行动"
+        },
+        "quality_flags": [
+          "本批复核未保存正文原句，仅保留抽象因果结构",
+          "本章状态与前序章节存在可追踪连接",
+          "未发现需要单独阻断的结构性问题"
+        ],
+        "confidence": "高",
+        "followup": null,
+        "review_status": "reviewed"
+      }
+    },
+    {
+      "book_id": "FQ_7670623561408597016",
+      "chapter_no": 195,
+      "chapter_key": "ch_0195",
+      "title": "联合调查组7",
+      "card_ref": {
+        "file": "candidates/FQ_7670623561408597016/chapter_cards.jsonl",
+        "line": 195,
+        "card_sha": "c03851b9e2d96328556501629687a7090d8ef9bd"
+      },
+      "semantic_review": {
+        "chapter_function": "地方叙事与真相",
+        "prior_state": "有人把韩方受伤解释为私人矛盾，试图缩小案件",
+        "trigger": "主角不愿替城市治安辩护，也不接受简单结案",
+        "protagonist_choice": "坚持把事实交给独立调查而非维护地方体面",
+        "resistance": "城市形象、地方利益和受害者权益冲突",
+        "immediate_result": "主角明确站在证据和责任一边",
+        "next_pressure": "高层会议与关系网",
+        "agency": "主动",
+        "information_control": {
+          "reader_can_confirm": [
+            "主角当前目标与本章主要阻力",
+            "本章行动造成的直接变化"
+          ],
+          "protagonist_advantage": "主角拥有调查经验、组织身份、产业资源或岗位判断中的至少一项主动资源",
+          "intentionally_unresolved": "“个人纠纷”是否是掩盖组织问题的说法"
+        },
+        "reader_pull": {
+          "hook": "“个人纠纷”是否是掩盖组织问题的说法",
+          "score": 4,
+          "reason": "章末保留可验证的调查、人身安全、任用或新岗位压力，推动后续行动"
+        },
+        "quality_flags": [
+          "本批复核未保存正文原句，仅保留抽象因果结构",
+          "本章状态与前序章节存在可追踪连接",
+          "未发现需要单独阻断的结构性问题"
+        ],
+        "confidence": "高",
+        "followup": null,
+        "review_status": "reviewed"
+      }
+    },
+    {
+      "book_id": "FQ_7670623561408597016",
+      "chapter_no": 196,
+      "chapter_key": "ch_0196",
+      "title": "联合调查组8",
+      "card_ref": {
+        "file": "candidates/FQ_7670623561408597016/chapter_cards.jsonl",
+        "line": 196,
+        "card_sha": "c03851b9e2d96328556501629687a7090d8ef9bd"
+      },
+      "semantic_review": {
+        "chapter_function": "保护伞疑云",
+        "prior_state": "市委书记判断案件不只是打人纠纷",
+        "trigger": "调查出现地方干部、企业和家电政策保护关系",
+        "protagonist_choice": "主角配合更高层级调查，并隐藏线索来源",
+        "resistance": "高层关系、证据泄露和调查节奏互相影响",
+        "immediate_result": "案件进入保护伞和政策腐败深水区",
+        "next_pressure": "省级纪委/公安行动",
+        "agency": "主动",
+        "information_control": {
+          "reader_can_confirm": [
+            "主角当前目标与本章主要阻力",
+            "本章行动造成的直接变化"
+          ],
+          "protagonist_advantage": "主角拥有调查经验、组织身份、产业资源或岗位判断中的至少一项主动资源",
+          "intentionally_unresolved": "谁在为家电下乡利益链提供保护"
+        },
+        "reader_pull": {
+          "hook": "谁在为家电下乡利益链提供保护",
+          "score": 4,
+          "reason": "章末保留可验证的调查、人身安全、任用或新岗位压力，推动后续行动"
+        },
+        "quality_flags": [
+          "本批复核未保存正文原句，仅保留抽象因果结构",
+          "本章状态与前序章节存在可追踪连接",
+          "未发现需要单独阻断的结构性问题"
+        ],
+        "confidence": "高",
+        "followup": null,
+        "review_status": "reviewed"
+      }
+    },
+    {
+      "book_id": "FQ_7670623561408597016",
+      "chapter_no": 197,
+      "chapter_key": "ch_0197",
+      "title": "联合调查组9",
+      "card_ref": {
+        "file": "candidates/FQ_7670623561408597016/chapter_cards.jsonl",
+        "line": 197,
+        "card_sha": "c03851b9e2d96328556501629687a7090d8ef9bd"
+      },
+      "semantic_review": {
+        "chapter_function": "省级联动",
+        "prior_state": "韩方在医院被保护，省纪委和公安厅长到场部署",
+        "trigger": "省级领导要求查明主角身边关系并加速政策调查",
+        "protagonist_choice": "主角接受保护和调查任务，不让私人关系破坏程序",
+        "resistance": "省级调查需要判断主角身份和可信度，信息隔离加剧",
+        "immediate_result": "调查获得更高层级授权，行动范围扩大",
+        "next_pressure": "线索指向省政府但未锁定领导",
+        "agency": "主动",
+        "information_control": {
+          "reader_can_confirm": [
+            "主角当前目标与本章主要阻力",
+            "本章行动造成的直接变化"
+          ],
+          "protagonist_advantage": "主角拥有调查经验、组织身份、产业资源或岗位判断中的至少一项主动资源",
+          "intentionally_unresolved": "省级联动能否穿透地方关系链"
+        },
+        "reader_pull": {
+          "hook": "省级联动能否穿透地方关系链",
+          "score": 4,
+          "reason": "章末保留可验证的调查、人身安全、任用或新岗位压力，推动后续行动"
+        },
+        "quality_flags": [
+          "本批复核未保存正文原句，仅保留抽象因果结构",
+          "本章状态与前序章节存在可追踪连接",
+          "未发现需要单独阻断的结构性问题"
+        ],
+        "confidence": "高",
+        "followup": null,
+        "review_status": "reviewed"
+      }
+    },
+    {
+      "book_id": "FQ_7670623561408597016",
+      "chapter_no": 198,
+      "chapter_key": "ch_0198",
+      "title": "联合调查组10",
+      "card_ref": {
+        "file": "candidates/FQ_7670623561408597016/chapter_cards.jsonl",
+        "line": 198,
+        "card_sha": "c03851b9e2d96328556501629687a7090d8ef9bd"
+      },
+      "semantic_review": {
+        "chapter_function": "副省级排除与深层线索",
+        "prior_state": "联合组调查一周，副省级领导暂未发现直接参与",
+        "trigger": "主角面对线索不完整和保护链隐蔽",
+        "protagonist_choice": "接受排除结论，但继续查找中层和基层利益节点",
+        "resistance": "没有最高层直接涉案不等于系统无问题",
+        "immediate_result": "案件从“谁是大人物”转向“机制如何运作”",
+        "next_pressure": "候选人家世与调查尾声",
+        "agency": "主动",
+        "information_control": {
+          "reader_can_confirm": [
+            "主角当前目标与本章主要阻力",
+            "本章行动造成的直接变化"
+          ],
+          "protagonist_advantage": "主角拥有调查经验、组织身份、产业资源或岗位判断中的至少一项主动资源",
+          "intentionally_unresolved": "责任是否会被牺牲在最底层，主谋继续隐藏"
+        },
+        "reader_pull": {
+          "hook": "责任是否会被牺牲在最底层，主谋继续隐藏",
+          "score": 4,
+          "reason": "章末保留可验证的调查、人身安全、任用或新岗位压力，推动后续行动"
+        },
+        "quality_flags": [
+          "本批复核未保存正文原句，仅保留抽象因果结构",
+          "本章状态与前序章节存在可追踪连接",
+          "未发现需要单独阻断的结构性问题"
+        ],
+        "confidence": "高",
+        "followup": null,
+        "review_status": "reviewed"
+      }
+    },
+    {
+      "book_id": "FQ_7670623561408597016",
+      "chapter_no": 199,
+      "chapter_key": "ch_0199",
+      "title": "联合调查组11",
+      "card_ref": {
+        "file": "candidates/FQ_7670623561408597016/chapter_cards.jsonl",
+        "line": 199,
+        "card_sha": "c03851b9e2d96328556501629687a7090d8ef9bd"
+      },
+      "semantic_review": {
+        "chapter_function": "干部家世与考察公正",
+        "prior_state": "调查接近收束，主角与候选人吕乐天谈及其家庭背景",
+        "trigger": "主角确认此前家世传闻可能是误导",
+        "protagonist_choice": "根据实际能力和行为评价，而不是根据二代标签",
+        "resistance": "匿名信息、家世传闻和干部升迁互相干扰",
+        "immediate_result": "候选考察从背景判断回到个人事实",
+        "next_pressure": "返回机关与关系确认",
+        "agency": "主动",
+        "information_control": {
+          "reader_can_confirm": [
+            "主角当前目标与本章主要阻力",
+            "本章行动造成的直接变化"
+          ],
+          "protagonist_advantage": "主角拥有调查经验、组织身份、产业资源或岗位判断中的至少一项主动资源",
+          "intentionally_unresolved": "主角能否把程序公正延伸到自己身边人"
+        },
+        "reader_pull": {
+          "hook": "主角能否把程序公正延伸到自己身边人",
+          "score": 4,
+          "reason": "章末保留可验证的调查、人身安全、任用或新岗位压力，推动后续行动"
+        },
+        "quality_flags": [
+          "本批复核未保存正文原句，仅保留抽象因果结构",
+          "本章状态与前序章节存在可追踪连接",
+          "未发现需要单独阻断的结构性问题"
+        ],
+        "confidence": "高",
+        "followup": null,
+        "review_status": "reviewed"
+      }
+    },
+    {
+      "book_id": "FQ_7670623561408597016",
+      "chapter_no": 200,
+      "chapter_key": "ch_0200",
+      "title": "联合调查组完",
+      "card_ref": {
+        "file": "candidates/FQ_7670623561408597016/chapter_cards.jsonl",
+        "line": 200,
+        "card_sha": "c03851b9e2d96328556501629687a7090d8ef9bd"
+      },
+      "semantic_review": {
+        "chapter_function": "调查结束与私人选择",
+        "prior_state": "联合调查阶段完成，主角准备回到组织岗位并处理个人终身大事",
+        "trigger": "老师追问其感情选择，工作与私生活再次交汇",
+        "protagonist_choice": "不把感情对象公开化，先完成组织交接",
+        "resistance": "调查疲惫、私人关系和职业转折叠加",
+        "immediate_result": "主角从深水调查回到个人生活，但对下一岗位仍不确定",
+        "next_pressure": "正式任命与返回",
+        "agency": "主动",
+        "information_control": {
+          "reader_can_confirm": [
+            "主角当前目标与本章主要阻力",
+            "本章行动造成的直接变化"
+          ],
+          "protagonist_advantage": "主角拥有调查经验、组织身份、产业资源或岗位判断中的至少一项主动资源",
+          "intentionally_unresolved": "经历公共危机后，主角会选择怎样的私人生活"
+        },
+        "reader_pull": {
+          "hook": "经历公共危机后，主角会选择怎样的私人生活",
+          "score": 3,
+          "reason": "章末保留可验证的调查、人身安全、任用或新岗位压力，推动后续行动"
+        },
+        "quality_flags": [
+          "本批复核未保存正文原句，仅保留抽象因果结构",
+          "本章状态与前序章节存在可追踪连接",
+          "未发现需要单独阻断的结构性问题"
+        ],
+        "confidence": "中",
+        "followup": null,
+        "review_status": "reviewed"
+      }
+    },
+    {
+      "book_id": "FQ_7670623561408597016",
+      "chapter_no": 201,
+      "chapter_key": "ch_0201",
+      "title": "返回",
+      "card_ref": {
+        "file": "candidates/FQ_7670623561408597016/chapter_cards.jsonl",
+        "line": 201,
+        "card_sha": "c03851b9e2d96328556501629687a7090d8ef9bd"
+      },
+      "semantic_review": {
+        "chapter_function": "返回原单位",
+        "prior_state": "调查结束，主角带着成果与风险回到国办",
+        "trigger": "老师和组织同事询问调查经历，局内准备新办公室",
+        "protagonist_choice": "接受返回，不把地方功劳变成特权要求",
+        "resistance": "回到机关后行政权力下降，旧同事关系需要重建",
+        "immediate_result": "主角回归部委日常并等待正式任命",
+        "next_pressure": "副处任命与新任务",
+        "agency": "主动",
+        "information_control": {
+          "reader_can_confirm": [
+            "主角当前目标与本章主要阻力",
+            "本章行动造成的直接变化"
+          ],
+          "protagonist_advantage": "主角拥有调查经验、组织身份、产业资源或岗位判断中的至少一项主动资源",
+          "intentionally_unresolved": "基层治理经验能否在部委层级转为具体影响"
+        },
+        "reader_pull": {
+          "hook": "基层治理经验能否在部委层级转为具体影响",
+          "score": 4,
+          "reason": "章末保留可验证的调查、人身安全、任用或新岗位压力，推动后续行动"
+        },
+        "quality_flags": [
+          "本批复核未保存正文原句，仅保留抽象因果结构",
+          "本章状态与前序章节存在可追踪连接",
+          "未发现需要单独阻断的结构性问题"
+        ],
+        "confidence": "高",
+        "followup": null,
+        "review_status": "reviewed"
+      }
+    },
+    {
+      "book_id": "FQ_7670623561408597016",
+      "chapter_no": 202,
+      "chapter_key": "ch_0202",
+      "title": "确认关系",
+      "card_ref": {
+        "file": "candidates/FQ_7670623561408597016/chapter_cards.jsonl",
+        "line": 202,
+        "card_sha": "c03851b9e2d96328556501629687a7090d8ef9bd"
+      },
+      "semantic_review": {
+        "chapter_function": "任命与新召见",
+        "prior_state": "主角正式被任命为秘书四处副处长",
+        "trigger": "刚进入新办公室就被领导召见并要求带去年报告",
+        "protagonist_choice": "接受职位和任务，回到机关材料/协调模式",
+        "resistance": "任命不等于稳定，新的领导期待马上到来",
+        "immediate_result": "主角获得级别提升但仍需证明机关能力",
+        "next_pressure": "报告审阅与伤情责任",
+        "agency": "主动",
+        "information_control": {
+          "reader_can_confirm": [
+            "主角当前目标与本章主要阻力",
+            "本章行动造成的直接变化"
+          ],
+          "protagonist_advantage": "主角拥有调查经验、组织身份、产业资源或岗位判断中的至少一项主动资源",
+          "intentionally_unresolved": "组织是否会把地方风险转为主角个人责任"
+        },
+        "reader_pull": {
+          "hook": "组织是否会把地方风险转为主角个人责任",
+          "score": 4,
+          "reason": "章末保留可验证的调查、人身安全、任用或新岗位压力，推动后续行动"
+        },
+        "quality_flags": [
+          "本批复核未保存正文原句，仅保留抽象因果结构",
+          "本章状态与前序章节存在可追踪连接",
+          "未发现需要单独阻断的结构性问题"
+        ],
+        "confidence": "高",
+        "followup": null,
+        "review_status": "reviewed"
+      }
+    },
+    {
+      "book_id": "FQ_7670623561408597016",
+      "chapter_no": 203,
+      "chapter_key": "ch_0203",
+      "title": "从古至今都是个难题",
+      "card_ref": {
+        "file": "candidates/FQ_7670623561408597016/chapter_cards.jsonl",
+        "line": 203,
+        "card_sha": "c03851b9e2d96328556501629687a7090d8ef9bd"
+      },
+      "semantic_review": {
+        "chapter_function": "责任与后遗症",
+        "prior_state": "韩方伤情和地方执法问题仍牵动主角",
+        "trigger": "主角担心韩方留下后遗症，愿意承担一定责任",
+        "protagonist_choice": "把人身安全和后续赔偿/治疗放在工作前",
+        "resistance": "私人责任、组织责任和调查责任边界不清",
+        "immediate_result": "主角重新面对自己介入地方带来的代价",
+        "next_pressure": "居安思危与新调令",
+        "agency": "主动",
+        "information_control": {
+          "reader_can_confirm": [
+            "主角当前目标与本章主要阻力",
+            "本章行动造成的直接变化"
+          ],
+          "protagonist_advantage": "主角拥有调查经验、组织身份、产业资源或岗位判断中的至少一项主动资源",
+          "intentionally_unresolved": "个人负责是否会掩盖制度责任"
+        },
+        "reader_pull": {
+          "hook": "个人负责是否会掩盖制度责任",
+          "score": 3,
+          "reason": "章末保留可验证的调查、人身安全、任用或新岗位压力，推动后续行动"
+        },
+        "quality_flags": [
+          "本批复核未保存正文原句，仅保留抽象因果结构",
+          "本章状态与前序章节存在可追踪连接",
+          "需复核伤情赔偿/责任的制度依据"
+        ],
+        "confidence": "中",
+        "followup": "需复核伤情赔偿/责任的制度依据",
+        "review_status": "reviewed_with_followup"
+      }
+    },
+    {
+      "book_id": "FQ_7670623561408597016",
+      "chapter_no": 204,
+      "chapter_key": "ch_0204",
+      "title": "居安思危",
+      "card_ref": {
+        "file": "candidates/FQ_7670623561408597016/chapter_cards.jsonl",
+        "line": 204,
+        "card_sha": "c03851b9e2d96328556501629687a7090d8ef9bd"
+      },
+      "semantic_review": {
+        "chapter_function": "居安思危",
+        "prior_state": "韩方为主角准备食物和春联，关系暂时缓和",
+        "trigger": "主角承认地方干部胆大妄为超出预期",
+        "protagonist_choice": "保持对地方风险的警惕，同时处理私人支持",
+        "resistance": "个人信任与职业风险并存",
+        "immediate_result": "主角在年节短暂休息后接受新的危险任务",
+        "next_pressure": "乌市调令",
+        "agency": "主动",
+        "information_control": {
+          "reader_can_confirm": [
+            "主角当前目标与本章主要阻力",
+            "本章行动造成的直接变化"
+          ],
+          "protagonist_advantage": "主角拥有调查经验、组织身份、产业资源或岗位判断中的至少一项主动资源",
+          "intentionally_unresolved": "经历调查后是否会改变主角的冒险边界"
+        },
+        "reader_pull": {
+          "hook": "经历调查后是否会改变主角的冒险边界",
+          "score": 3,
+          "reason": "章末保留可验证的调查、人身安全、任用或新岗位压力，推动后续行动"
+        },
+        "quality_flags": [
+          "本批复核未保存正文原句，仅保留抽象因果结构",
+          "本章状态与前序章节存在可追踪连接",
+          "未发现需要单独阻断的结构性问题"
+        ],
+        "confidence": "中",
+        "followup": null,
+        "review_status": "reviewed"
+      }
+    },
+    {
+      "book_id": "FQ_7670623561408597016",
+      "chapter_no": 205,
+      "chapter_key": "ch_0205",
+      "title": "乌市",
+      "card_ref": {
+        "file": "candidates/FQ_7670623561408597016/chapter_cards.jsonl",
+        "line": 205,
+        "card_sha": "c03851b9e2d96328556501629687a7090d8ef9bd"
+      },
+      "semantic_review": {
+        "chapter_function": "特殊任务与出发",
+        "prior_state": "组织告知新任务困难且可能危险",
+        "trigger": "主角和苏垚杉完成送行，按特殊通道登机",
+        "protagonist_choice": "接受新调令并把危险任务视为组织责任",
+        "resistance": "任务信息有限、地区陌生、离开私人支持圈",
+        "immediate_result": "主角被送往更偏远地区，阶段转折完成",
+        "next_pressure": "抵达乌市/巩县",
+        "agency": "主动",
+        "information_control": {
+          "reader_can_confirm": [
+            "主角当前目标与本章主要阻力",
+            "本章行动造成的直接变化"
+          ],
+          "protagonist_advantage": "主角拥有调查经验、组织身份、产业资源或岗位判断中的至少一项主动资源",
+          "intentionally_unresolved": "新岗位是镀金安排还是地方硬任务"
+        },
+        "reader_pull": {
+          "hook": "新岗位是镀金安排还是地方硬任务",
+          "score": 4,
+          "reason": "章末保留可验证的调查、人身安全、任用或新岗位压力，推动后续行动"
+        },
+        "quality_flags": [
+          "本批复核未保存正文原句，仅保留抽象因果结构",
+          "本章状态与前序章节存在可追踪连接",
+          "未发现需要单独阻断的结构性问题"
+        ],
+        "confidence": "高",
+        "followup": null,
+        "review_status": "reviewed"
+      }
+    },
+    {
+      "book_id": "FQ_7670623561408597016",
+      "chapter_no": 206,
+      "chapter_key": "ch_0206",
+      "title": "突然的调令",
+      "card_ref": {
+        "file": "candidates/FQ_7670623561408597016/chapter_cards.jsonl",
+        "line": 206,
+        "card_sha": "c03851b9e2d96328556501629687a7090d8ef9bd"
+      },
+      "semantic_review": {
+        "chapter_function": "突然调令落地",
+        "prior_state": "主角抵达新地区，面对市委和区县领导",
+        "trigger": "地方干部先把他视为援助/镀金干部，随后表示支持经济建设",
+        "protagonist_choice": "快速了解当地班子和项目边界，不急于许诺",
+        "resistance": "级别、年龄和外来身份造成信任压力",
+        "immediate_result": "主角获得新岗位但仍需证明不是过客",
+        "next_pressure": "地方项目选择",
+        "agency": "主动",
+        "information_control": {
+          "reader_can_confirm": [
+            "主角当前目标与本章主要阻力",
+            "本章行动造成的直接变化"
+          ],
+          "protagonist_advantage": "主角拥有调查经验、组织身份、产业资源或岗位判断中的至少一项主动资源",
+          "intentionally_unresolved": "谁会主动合作，谁只想借名义完成考核"
+        },
+        "reader_pull": {
+          "hook": "谁会主动合作，谁只想借名义完成考核",
+          "score": 4,
+          "reason": "章末保留可验证的调查、人身安全、任用或新岗位压力，推动后续行动"
+        },
+        "quality_flags": [
+          "本批复核未保存正文原句，仅保留抽象因果结构",
+          "本章状态与前序章节存在可追踪连接",
+          "未发现需要单独阻断的结构性问题"
+        ],
+        "confidence": "高",
+        "followup": null,
+        "review_status": "reviewed"
+      }
+    },
+    {
+      "book_id": "FQ_7670623561408597016",
+      "chapter_no": 207,
+      "chapter_key": "ch_0207",
+      "title": "压力",
+      "card_ref": {
+        "file": "candidates/FQ_7670623561408597016/chapter_cards.jsonl",
+        "line": 207,
+        "card_sha": "c03851b9e2d96328556501629687a7090d8ef9bd"
+      },
+      "semantic_review": {
+        "chapter_function": "边远地区压力",
+        "prior_state": "新岗位被认为是两三年援助镀金，主角的基层成绩未被充分了解",
+        "trigger": "地方希望他带项目和资金，却没有清晰资源",
+        "protagonist_choice": "拒绝随意承诺，把项目与当地条件匹配",
+        "resistance": "资源错配、地方期待和主角有限权限冲突",
+        "immediate_result": "主角用谨慎拒绝避免把旧项目硬搬过来",
+        "next_pressure": "电话协调和档案人物",
+        "agency": "主动",
+        "information_control": {
+          "reader_can_confirm": [
+            "主角当前目标与本章主要阻力",
+            "本章行动造成的直接变化"
+          ],
+          "protagonist_advantage": "主角拥有调查经验、组织身份、产业资源或岗位判断中的至少一项主动资源",
+          "intentionally_unresolved": "如何在边远地区建立真实信用"
+        },
+        "reader_pull": {
+          "hook": "如何在边远地区建立真实信用",
+          "score": 4,
+          "reason": "章末保留可验证的调查、人身安全、任用或新岗位压力，推动后续行动"
+        },
+        "quality_flags": [
+          "本批复核未保存正文原句，仅保留抽象因果结构",
+          "本章状态与前序章节存在可追踪连接",
+          "未发现需要单独阻断的结构性问题"
+        ],
+        "confidence": "高",
+        "followup": null,
+        "review_status": "reviewed"
+      }
+    },
+    {
+      "book_id": "FQ_7670623561408597016",
+      "chapter_no": 208,
+      "chapter_key": "ch_0208",
+      "title": "事在人为",
+      "card_ref": {
+        "file": "candidates/FQ_7670623561408597016/chapter_cards.jsonl",
+        "line": 208,
+        "card_sha": "c03851b9e2d96328556501629687a7090d8ef9bd"
+      },
+      "semantic_review": {
+        "chapter_function": "事在人为与班底",
+        "prior_state": "主角在新地接连联系资源，尝试寻找能做的项目",
+        "trigger": "干部档案显示本地人选艾山，主角准备见面",
+        "protagonist_choice": "主动识别可用干部和现实资源，而不是等待上级安排",
+        "resistance": "地方人才、项目条件和外部评价不透明",
+        "immediate_result": "新班底的第一名关键成员出现",
+        "next_pressure": "艾山、夏南等本地执行者",
+        "agency": "主动",
+        "information_control": {
+          "reader_can_confirm": [
+            "主角当前目标与本章主要阻力",
+            "本章行动造成的直接变化"
+          ],
+          "protagonist_advantage": "主角拥有调查经验、组织身份、产业资源或岗位判断中的至少一项主动资源",
+          "intentionally_unresolved": "本地干部能否成为真正伙伴而非被动执行者"
+        },
+        "reader_pull": {
+          "hook": "本地干部能否成为真正伙伴而非被动执行者",
+          "score": 4,
+          "reason": "章末保留可验证的调查、人身安全、任用或新岗位压力，推动后续行动"
+        },
+        "quality_flags": [
+          "本批复核未保存正文原句，仅保留抽象因果结构",
+          "本章状态与前序章节存在可追踪连接",
+          "未发现需要单独阻断的结构性问题"
+        ],
+        "confidence": "高",
+        "followup": null,
+        "review_status": "reviewed"
+      }
+    },
+    {
+      "book_id": "FQ_7670623561408597016",
+      "chapter_no": 209,
+      "chapter_key": "ch_0209",
+      "title": "但也得有人",
+      "card_ref": {
+        "file": "candidates/FQ_7670623561408597016/chapter_cards.jsonl",
+        "line": 209,
+        "card_sha": "c03851b9e2d96328556501629687a7090d8ef9bd"
+      },
+      "semantic_review": {
+        "chapter_function": "干部与工具",
+        "prior_state": "主角观察艾山并接受特殊越野车等地方配置",
+        "trigger": "新岗位的车辆和人员配置与普通政府标准不同",
+        "protagonist_choice": "先了解特殊安排的理由和使用边界",
+        "resistance": "边远地区安全、交通与合规标准存在张力",
+        "immediate_result": "主角获得执行条件，也面临特权/合规疑问",
+        "next_pressure": "县域资源盘点",
+        "agency": "主动",
+        "information_control": {
+          "reader_can_confirm": [
+            "主角当前目标与本章主要阻力",
+            "本章行动造成的直接变化"
+          ],
+          "protagonist_advantage": "主角拥有调查经验、组织身份、产业资源或岗位判断中的至少一项主动资源",
+          "intentionally_unresolved": "特殊待遇能否被公共需要和制度依据证明"
+        },
+        "reader_pull": {
+          "hook": "特殊待遇能否被公共需要和制度依据证明",
+          "score": 3,
+          "reason": "章末保留可验证的调查、人身安全、任用或新岗位压力，推动后续行动"
+        },
+        "quality_flags": [
+          "本批复核未保存正文原句，仅保留抽象因果结构",
+          "本章状态与前序章节存在可追踪连接",
+          "需复核车辆采购/使用审批和安全必要性"
+        ],
+        "confidence": "中",
+        "followup": "需复核车辆采购/使用审批和安全必要性",
+        "review_status": "reviewed_with_followup"
+      }
+    },
+    {
+      "book_id": "FQ_7670623561408597016",
+      "chapter_no": 210,
+      "chapter_key": "ch_0210",
+      "title": "天无绝人之路",
+      "card_ref": {
+        "file": "candidates/FQ_7670623561408597016/chapter_cards.jsonl",
+        "line": 210,
+        "card_sha": "c03851b9e2d96328556501629687a7090d8ef9bd"
+      },
+      "semantic_review": {
+        "chapter_function": "寻找生路",
+        "prior_state": "新县经济条件艰苦，科技、农业、制造、矿产等路径逐一受限",
+        "trigger": "主角盘点资源后发现传统产业都不理想",
+        "protagonist_choice": "不急于编造项目，继续寻找可行的县域突破口",
+        "resistance": "地方资源贫乏、上级期待和时间压力",
+        "immediate_result": "新阶段以“寻找可行发展路径”作为核心问题",
+        "next_pressure": "后续调研与项目选择",
+        "agency": "主动",
+        "information_control": {
+          "reader_can_confirm": [
+            "主角当前目标与本章主要阻力",
+            "本章行动造成的直接变化"
+          ],
+          "protagonist_advantage": "主角拥有调查经验、组织身份、产业资源或岗位判断中的至少一项主动资源",
+          "intentionally_unresolved": "主角能否找到不透支财政和环境的生路"
+        },
+        "reader_pull": {
+          "hook": "主角能否找到不透支财政和环境的生路",
+          "score": 4,
+          "reason": "章末保留可验证的调查、人身安全、任用或新岗位压力，推动后续行动"
+        },
+        "quality_flags": [
+          "本批复核未保存正文原句，仅保留抽象因果结构",
+          "本章状态与前序章节存在可追踪连接",
+          "未发现需要单独阻断的结构性问题"
+        ],
+        "confidence": "高",
+        "followup": null,
+        "review_status": "reviewed"
+      }
+    }
+  ],
+  "summary": {
+    "completed": 30,
+    "reviewed": 30,
+    "reviewed_with_followup": 18,
+    "followup_chapters": [
+      181,
+      183,
+      185,
+      186,
+      188,
+      190,
+      191,
+      192,
+      193,
+      194,
+      196,
+      197,
+      198,
+      202,
+      203,
+      205,
+      209,
+      210
+    ],
+    "needs_revision_chapters": [
+      181,
+      183,
+      185,
+      186,
+      188,
+      190,
+      191,
+      192,
+      193,
+      194,
+      196,
+      197,
+      198,
+      202,
+      203,
+      205,
+      209,
+      210
+    ],
+    "dominant_arc": "骗补与家电下乡调查→联合调查及执法报复→返回任命→危险新调令与边远县生路",
+    "strengths": [
+      "政策补贴线从消费问题推进到跨部门腐败调查",
+      "韩方遭遇把调查代价具体化为人身安全与企业撤离风险",
+      "返回部委与新调令完成职业阶段切换，并保留主角主动性"
+    ],
+    "risks": [
+      "第181-187章骗补政策、休假和调查权限需复核",
+      "第188-198章联合调查、派出所伤害、保护伞和省级联动需程序与证据复核",
+      "第201-210章任命、调令、车辆配置和边远县项目边界需组织/财政合规复核"
+    ]
+  }
+}
