@@ -1,0 +1,81 @@
+{
+  "schema_version": "semantic_review.report.v1",
+  "book_id": "FQ_7645556324868049945",
+  "review_scope": {
+    "physical_start": 91,
+    "physical_end": 120,
+    "requested_chapters": 30,
+    "covered_chapters": 30,
+    "source_ref": "main",
+    "source_blob_sha": "55ff33f1770bdabaa2d2eb546428e0de4b9931f5"
+  },
+  "status": "completed_with_revision_notes",
+  "method": "chapter-level semantic contract audit by reading source ranges and preparse cards; abstract-only output",
+  "counts": {
+    "covered": 30,
+    "failed": 0,
+    "needs_revision": 1,
+    "pass_with_notes": 29,
+    "severity_counts": {
+      "critical": 1,
+      "high": 8,
+      "medium": 11,
+      "low": 10
+    }
+  },
+  "global_findings": [
+    {
+      "severity": "critical",
+      "code": "attempted_violence",
+      "chapters": [
+        120
+      ],
+      "finding": "第120章出现针对女主的犯罪阴谋和主角私自捆人风险，必须补报警、证据保全、警方程序与受害者保护。"
+    },
+    {
+      "severity": "high",
+      "code": "workplace_coercion",
+      "chapters": [
+        113,
+        114,
+        115
+      ],
+      "finding": "女主把私人报复带入祁南的服务工作，形成顾客权力压迫与身体凝视，需恢复劳动和同意边界。"
+    },
+    {
+      "severity": "high",
+      "code": "sexual_consent",
+      "chapters": [
+        100,
+        108,
+        109
+      ],
+      "finding": "醉酒咬痕、酒店性脚本和自我价值依赖，使亲密关系再次滑向压力与交易。"
+    },
+    {
+      "severity": "high",
+      "code": "family_economic_coercion",
+      "chapters": [
+        111,
+        112
+      ],
+      "finding": "偷拍误会导致净身出户与经济制裁，需核实证据、提供申诉程序并让人物承担相称后果。"
+    },
+    {
+      "severity": "medium",
+      "code": "medical_and_privacy",
+      "chapters": [
+        97,
+        98,
+        110
+      ],
+      "finding": "心脏急救、偷拍和家族宴会都涉及医疗/隐私，应补知情同意、证据来源和后续保护。"
+    }
+  ],
+  "strengths": [
+    "91至98章把公开对峙、宴会和急救串成清晰的社会关系升级。",
+    "104至109章让女主的恋爱经验缺口和朋友支持变得可见。",
+    "112至119章让祁南真正承担经济后果，同时给厂房事业线加入现实压力。"
+  ],
+  "next_action": "优先重写第120章犯罪程序；随后处理113–115工作场所强迫、100/108/109同意问题和111/112家族经济制裁。"
+}
