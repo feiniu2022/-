@@ -1,0 +1,36 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_1005",
+  "chapter_no": 1005,
+  "chapter_key": "chapter_1005",
+  "title": "他的女人",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 80335,
+    "end_line": 80389
+  },
+  "version": "book06.semantic.v2",
+  "visibility": "author_visible",
+  "confidence": "moderate_pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "追查周国强隐藏资金和保护伞交易的真实载体。把资金流、亲属公司和女性白手套列为调查方向，不接受表面资产结论；调查从周国强个人财产扩展到直播公司和企业往来网络。",
+  "protagonist_goal": "追查周国强隐藏资金和保护伞交易的真实载体",
+  "protagonist_choice": "把资金流、亲属公司和女性白手套列为调查方向，不接受表面资产结论",
+  "obstacle": "公开资产很少，疑似通过儿子直播公司和关联女性公司转移收益",
+  "causal_chain": [
+    "公开资产很少，疑似通过儿子直播公司和关联女性公司转移收益",
+    "把资金流、亲属公司和女性白手套列为调查方向，不接受表面资产结论",
+    "调查从周国强个人财产扩展到直播公司和企业往来网络"
+  ],
+  "ending_change": "调查从周国强个人财产扩展到直播公司和企业往来网络",
+  "cost_or_constraint": "权力犯罪的收益可能隐藏在合法外观和关系链中",
+  "next_pressure": "关联公司看似正常交易，如何获得直接关联证据",
+  "generalizable_rule_candidate": "资产审查要沿关系网络而非只看个人名下财产",
+  "not_for_training": true
+}

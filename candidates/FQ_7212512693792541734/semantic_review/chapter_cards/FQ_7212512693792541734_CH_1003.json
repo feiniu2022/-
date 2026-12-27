@@ -1,0 +1,36 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_1003",
+  "chapter_no": 1003,
+  "chapter_key": "chapter_1003",
+  "title": "审问周国强",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 80207,
+    "end_line": 80273
+  },
+  "version": "book06.semantic.v2",
+  "visibility": "author_visible",
+  "confidence": "moderate_pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "在宣传善后之外确认纪委调查是否有突破口。先不抢着替宣传部解决危机，转而了解秘密调查和周国强状态；秦峰进入新平市秘密调查点，周国强成为连接公安与市级保护伞的关键节点。",
+  "protagonist_goal": "在宣传善后之外确认纪委调查是否有突破口",
+  "protagonist_choice": "先不抢着替宣传部解决危机，转而了解秘密调查和周国强状态",
+  "obstacle": "舆情爆发无法靠本地删帖解决，周国强又被秘密关押且保持沉默",
+  "causal_chain": [
+    "舆情爆发无法靠本地删帖解决，周国强又被秘密关押且保持沉默",
+    "先不抢着替宣传部解决危机，转而了解秘密调查和周国强状态",
+    "秦峰进入新平市秘密调查点，周国强成为连接公安与市级保护伞的关键节点"
+  ],
+  "ending_change": "秦峰进入新平市秘密调查点，周国强成为连接公安与市级保护伞的关键节点",
+  "cost_or_constraint": "把传播善后与纪律审查分轨处理，避免互相泄密",
+  "next_pressure": "周国强会不会开口以及谁在外部阻断调查",
+  "generalizable_rule_candidate": "当公开危机和秘密调查并行时，主角要分别维护证据和舆情",
+  "not_for_training": true
+}

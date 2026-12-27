@@ -1,0 +1,36 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_1012",
+  "chapter_no": 1012,
+  "chapter_key": "chapter_1012",
+  "title": "我没有退路",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 80752,
+    "end_line": 80818
+  },
+  "version": "book06.semantic.v2",
+  "visibility": "author_visible",
+  "confidence": "moderate_pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "让秦峰承受失败行动和市委派系冲突的双重压力。向胡佳芸说明自己必须找到突破口，但接受目前不能急于扩大冲突；秦峰确认自己没有可退位置，却仍把调查推进放在组织安全内。",
+  "protagonist_goal": "让秦峰承受失败行动和市委派系冲突的双重压力",
+  "protagonist_choice": "向胡佳芸说明自己必须找到突破口，但接受目前不能急于扩大冲突",
+  "obstacle": "周启明的行动未完全达成，范子龙逃脱且调查缺少核心证词",
+  "causal_chain": [
+    "周启明的行动未完全达成，范子龙逃脱且调查缺少核心证词",
+    "向胡佳芸说明自己必须找到突破口，但接受目前不能急于扩大冲突",
+    "秦峰确认自己没有可退位置，却仍把调查推进放在组织安全内"
+  ],
+  "ending_change": "秦峰确认自己没有可退位置，却仍把调查推进放在组织安全内",
+  "cost_or_constraint": "个人压力应推动行动而非替代证据",
+  "next_pressure": "如果周国强不开口，周启明的政治布局会如何收束",
+  "generalizable_rule_candidate": "主角在困局中先确认责任和边界，再选择可承受的下一步",
+  "not_for_training": true
+}

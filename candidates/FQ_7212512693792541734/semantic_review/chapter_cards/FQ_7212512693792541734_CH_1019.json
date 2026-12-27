@@ -1,0 +1,36 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_1019",
+  "chapter_no": 1019,
+  "chapter_key": "chapter_1019",
+  "title": "装模作样去北京",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 81195,
+    "end_line": 81261
+  },
+  "version": "book06.semantic.v2",
+  "visibility": "author_visible",
+  "confidence": "moderate_pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "在不暴露幕后安排的情况下完成北京联络和费用结算。以朋友关系接触平台资源，确认张盈盈已完成安排并准备支付成本；舆情行动的执行链闭合，秦峰承担资金和隐秘关系的后果。",
+  "protagonist_goal": "在不暴露幕后安排的情况下完成北京联络和费用结算",
+  "protagonist_choice": "以朋友关系接触平台资源，确认张盈盈已完成安排并准备支付成本",
+  "obstacle": "秦峰必须让外界相信自己只是普通协调，张盈盈又掌握任务成败",
+  "causal_chain": [
+    "秦峰必须让外界相信自己只是普通协调，张盈盈又掌握任务成败",
+    "以朋友关系接触平台资源，确认张盈盈已完成安排并准备支付成本",
+    "舆情行动的执行链闭合，秦峰承担资金和隐秘关系的后果"
+  ],
+  "ending_change": "舆情行动的执行链闭合，秦峰承担资金和隐秘关系的后果",
+  "cost_or_constraint": "暗线执行完成后，主角必须面对成果与追责同时到来的风险",
+  "next_pressure": "这场舆论操作会不会在后续暴露秦峰的参与",
+  "generalizable_rule_candidate": "秘密行动的可持续性取决于责任和资金是否留痕",
+  "not_for_training": true
+}

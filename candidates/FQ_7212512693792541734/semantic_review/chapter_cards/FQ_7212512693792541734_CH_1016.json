@@ -1,0 +1,36 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_1016",
+  "chapter_no": 1016,
+  "chapter_key": "chapter_1016",
+  "title": "他这是在找死啊！",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 81024,
+    "end_line": 81074
+  },
+  "version": "book06.semantic.v2",
+  "visibility": "author_visible",
+  "confidence": "moderate_pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "在山南工人冲突与东阳大局之间判断介入时机。不立即答应林晓燕，而是说明自己当前不能让山南再爆出大事；林晓燕无法理解秦峰的谨慎，秦峰承担“见死不救”的道德压力。",
+  "protagonist_goal": "在山南工人冲突与东阳大局之间判断介入时机",
+  "protagonist_choice": "不立即答应林晓燕，而是说明自己当前不能让山南再爆出大事",
+  "obstacle": "王二宝试图让派出所抓人，工人转向市政府上访，问题可能造成人命风险",
+  "causal_chain": [
+    "王二宝试图让派出所抓人，工人转向市政府上访，问题可能造成人命风险",
+    "不立即答应林晓燕，而是说明自己当前不能让山南再爆出大事",
+    "林晓燕无法理解秦峰的谨慎，秦峰承担“见死不救”的道德压力"
+  ],
+  "ending_change": "林晓燕无法理解秦峰的谨慎，秦峰承担“见死不救”的道德压力",
+  "cost_or_constraint": "角色必须同时承担“现在不做”和“以后可能来不及”的压力",
+  "next_pressure": "延后处理会不会让工人冲突升级",
+  "generalizable_rule_candidate": "时机判断有政治成本，不能把暂缓等同于放弃责任",
+  "not_for_training": true
+}

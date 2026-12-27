@@ -1,0 +1,36 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_1004",
+  "chapter_no": 1004,
+  "chapter_key": "chapter_1004",
+  "title": "这事急不得！",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 80274,
+    "end_line": 80334
+  },
+  "version": "book06.semantic.v2",
+  "visibility": "author_visible",
+  "confidence": "moderate_pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "在周国强沉默时保护调查地点并接受耐心策略。认可胡佳芸的封闭办案和等待心理崩溃策略，向周启明回报进展；调查组保住核心嫌疑人，秦峰被要求跟踪而不能干涉办案。",
+  "protagonist_goal": "在周国强沉默时保护调查地点并接受耐心策略",
+  "protagonist_choice": "认可胡佳芸的封闭办案和等待心理崩溃策略，向周启明回报进展",
+  "obstacle": "逃犯被救走说明系统内部可能通风报信，周国强又是唯一抓手",
+  "causal_chain": [
+    "逃犯被救走说明系统内部可能通风报信，周国强又是唯一抓手",
+    "认可胡佳芸的封闭办案和等待心理崩溃策略，向周启明回报进展",
+    "调查组保住核心嫌疑人，秦峰被要求跟踪而不能干涉办案"
+  ],
+  "ending_change": "调查组保住核心嫌疑人，秦峰被要求跟踪而不能干涉办案",
+  "cost_or_constraint": "真正的突破来自防泄密、稳定审讯环境和等待证据互证",
+  "next_pressure": "时间压力会不会迫使市委采取过激措施",
+  "generalizable_rule_candidate": "面对强硬嫌疑人，安全和程序优先于急于求成",
+  "not_for_training": true
+}

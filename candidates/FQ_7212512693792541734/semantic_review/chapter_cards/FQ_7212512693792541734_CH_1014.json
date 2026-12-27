@@ -1,0 +1,36 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_1014",
+  "chapter_no": 1014,
+  "chapter_key": "chapter_1014",
+  "title": "公司被封了",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 80892,
+    "end_line": 80958
+  },
+  "version": "book06.semantic.v2",
+  "visibility": "author_visible",
+  "confidence": "moderate_pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "了解林晓燕找秦峰的真正目的并决定是否介入。暂缓晚餐安排，先听林晓燕说明，不立即承诺调动或介入；秦峰确认这是旧经开区土地和下岗工人的遗留问题，公共责任再次压上来。",
+  "protagonist_goal": "了解林晓燕找秦峰的真正目的并决定是否介入",
+  "protagonist_choice": "暂缓晚餐安排，先听林晓燕说明，不立即承诺调动或介入",
+  "obstacle": "林晓燕声称个人工作稳定，真正要谈的是山南老锁厂工人和土地处置",
+  "causal_chain": [
+    "林晓燕声称个人工作稳定，真正要谈的是山南老锁厂工人和土地处置",
+    "暂缓晚餐安排，先听林晓燕说明，不立即承诺调动或介入",
+    "秦峰确认这是旧经开区土地和下岗工人的遗留问题，公共责任再次压上来"
+  ],
+  "ending_change": "秦峰确认这是旧经开区土地和下岗工人的遗留问题，公共责任再次压上来",
+  "cost_or_constraint": "制度遗留问题会在私人关系最松弛时重新找上门",
+  "next_pressure": "五百万补偿与八千万土地价值的差距如何解释",
+  "generalizable_rule_candidate": "面对旧账先听完整背景，不因旧关系马上答应行动",
+  "not_for_training": true
+}

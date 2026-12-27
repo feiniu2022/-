@@ -1,0 +1,36 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_0992",
+  "chapter_no": 992,
+  "chapter_key": "chapter_992",
+  "title": "行动计划",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 79560,
+    "end_line": 79616
+  },
+  "version": "book06.semantic.v2",
+  "visibility": "author_visible",
+  "confidence": "moderate_pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "核对秘密行动的保密边界和执行节奏。只确认关键时间与责任链，不越权改动专业方案；命令通过单独渠道下达，周国强被从大厅带离而未引起大范围注意。",
+  "protagonist_goal": "核对秘密行动的保密边界和执行节奏",
+  "protagonist_choice": "只确认关键时间与责任链，不越权改动专业方案",
+  "obstacle": "行动不能在演习大厅公开下令，专业部署由公安系统掌握",
+  "causal_chain": [
+    "行动不能在演习大厅公开下令，专业部署由公安系统掌握",
+    "只确认关键时间与责任链，不越权改动专业方案",
+    "命令通过单独渠道下达，周国强被从大厅带离而未引起大范围注意"
+  ],
+  "ending_change": "命令通过单独渠道下达，周国强被从大厅带离而未引起大范围注意",
+  "cost_or_constraint": "把计划拆成公开流程与保密流程，避免信息在指挥大厅扩散",
+  "next_pressure": "被带走的公安局长是否已经意识到真正的风险",
+  "generalizable_rule_candidate": "高风险任务要把知道范围和执行范围分层",
+  "not_for_training": true
+}

@@ -1,0 +1,36 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_1001",
+  "chapter_no": 1001,
+  "chapter_key": "chapter_1001",
+  "title": "带句话",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 80081,
+    "end_line": 80147
+  },
+  "version": "book06.semantic.v2",
+  "visibility": "author_visible",
+  "confidence": "moderate_pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "确认临时任务何时结束并把周启明的要求传给宣传部长。接受继续留任，转向宋立传达“站在网民角度、争取加分”的要求；秦峰成为市委与宣传部之间的执行接口，宋立得到明确政治压力。",
+  "protagonist_goal": "确认临时任务何时结束并把周启明的要求传给宣传部长",
+  "protagonist_choice": "接受继续留任，转向宋立传达“站在网民角度、争取加分”的要求",
+  "obstacle": "秦峰急于回市委，周启明拒绝承诺时间，舆论工作又不能拖",
+  "causal_chain": [
+    "秦峰急于回市委，周启明拒绝承诺时间，舆论工作又不能拖",
+    "接受继续留任，转向宋立传达“站在网民角度、争取加分”的要求",
+    "秦峰成为市委与宣传部之间的执行接口，宋立得到明确政治压力"
+  ],
+  "ending_change": "秦峰成为市委与宣传部之间的执行接口，宋立得到明确政治压力",
+  "cost_or_constraint": "模糊的政治目标只有落到具体部门责任才会产生动作",
+  "next_pressure": "宣传部会把加分目标理解成真实整改还是舆情包装",
+  "generalizable_rule_candidate": "上级指示要翻译成部门能执行的目标和边界",
+  "not_for_training": true
+}

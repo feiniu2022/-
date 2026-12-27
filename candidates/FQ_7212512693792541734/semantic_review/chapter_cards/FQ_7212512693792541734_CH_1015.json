@@ -1,0 +1,36 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_1015",
+  "chapter_no": 1015,
+  "chapter_key": "chapter_1015",
+  "title": "帮帮老锁厂的工人",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 80959,
+    "end_line": 81023
+  },
+  "version": "book06.semantic.v2",
+  "visibility": "author_visible",
+  "confidence": "moderate_pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "判断老锁厂工人诉求是否有合理补偿依据。要求林晓燕说清土地价值、补偿承诺和王二宝的处理方式；秦峰发现冲突并非单纯闹事，而是产权收益与历史补偿失衡。",
+  "protagonist_goal": "判断老锁厂工人诉求是否有合理补偿依据",
+  "protagonist_choice": "要求林晓燕说清土地价值、补偿承诺和王二宝的处理方式",
+  "obstacle": "六百名下岗工人未获安置，土地低价转让且开发已开工，阻工风险上升",
+  "causal_chain": [
+    "六百名下岗工人未获安置，土地低价转让且开发已开工，阻工风险上升",
+    "要求林晓燕说清土地价值、补偿承诺和王二宝的处理方式",
+    "秦峰发现冲突并非单纯闹事，而是产权收益与历史补偿失衡"
+  ],
+  "ending_change": "秦峰发现冲突并非单纯闹事，而是产权收益与历史补偿失衡",
+  "cost_or_constraint": "公共冲突常来自旧补偿未清而非单一现场事件",
+  "next_pressure": "工人继续阻工会不会引发更大治安和政治后果",
+  "generalizable_rule_candidate": "处理群体诉求要先核对历史责任与现有承诺",
+  "not_for_training": true
+}

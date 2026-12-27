@@ -1,0 +1,36 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_1020",
+  "chapter_no": 1020,
+  "chapter_key": "chapter_1020",
+  "title": "范程死了",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 81262,
+    "end_line": 81366
+  },
+  "version": "book06.semantic.v2",
+  "visibility": "author_visible",
+  "confidence": "moderate_pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "处理黄龙县核心嫌疑人突然死亡带来的调查和政治震荡。立即暂停私人情绪，要求确认死亡现场、通报链和后续审查安排；范程死亡把黄龙山行动从抓捕阶段推入更复杂的证据与舆情阶段。",
+  "protagonist_goal": "处理黄龙县核心嫌疑人突然死亡带来的调查和政治震荡",
+  "protagonist_choice": "立即暂停私人情绪，要求确认死亡现场、通报链和后续审查安排",
+  "obstacle": "胡佳芸通报范程在被双规前自杀，原有证据链和责任判断可能被重新解释",
+  "causal_chain": [
+    "胡佳芸通报范程在被双规前自杀，原有证据链和责任判断可能被重新解释",
+    "立即暂停私人情绪，要求确认死亡现场、通报链和后续审查安排",
+    "范程死亡把黄龙山行动从抓捕阶段推入更复杂的证据与舆情阶段"
+  ],
+  "ending_change": "范程死亡把黄龙山行动从抓捕阶段推入更复杂的证据与舆情阶段",
+  "cost_or_constraint": "调查中的突发死亡会改变所有人的动机和叙事方向，不能直接等同于结案",
+  "next_pressure": "死亡是自杀、被灭口还是另有原因，调查必须避免先入为主",
+  "generalizable_rule_candidate": "关键嫌疑人死亡时先保全事实，再重估剩余证据链",
+  "not_for_training": true
+}

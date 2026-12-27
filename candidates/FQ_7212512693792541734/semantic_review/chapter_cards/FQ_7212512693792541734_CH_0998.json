@@ -1,0 +1,36 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_0998",
+  "chapter_no": 998,
+  "chapter_key": "chapter_998",
+  "title": "唯一的好消息",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 79963,
+    "end_line": 80027
+  },
+  "version": "book06.semantic.v2",
+  "visibility": "author_visible",
+  "confidence": "moderate_pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "从被捕头目处形成可追溯的保护伞证据链。只记录审讯出现突破并要求证据转化为正式材料，不把手段当成功标准；周国强和范程的关联线索被串起，抓捕虽败但调查获得方向。",
+  "protagonist_goal": "从被捕头目处形成可追溯的保护伞证据链",
+  "protagonist_choice": "只记录审讯出现突破并要求证据转化为正式材料，不把手段当成功标准",
+  "obstacle": "嫌疑人起初集体沉默，警方为突破口使用了强硬审讯手段",
+  "causal_chain": [
+    "嫌疑人起初集体沉默，警方为突破口使用了强硬审讯手段",
+    "只记录审讯出现突破并要求证据转化为正式材料，不把手段当成功标准",
+    "周国强和范程的关联线索被串起，抓捕虽败但调查获得方向"
+  ],
+  "ending_change": "周国强和范程的关联线索被串起，抓捕虽败但调查获得方向",
+  "cost_or_constraint": "在失败行动中寻找次级证据链，为下一轮追责保留入口",
+  "next_pressure": "证据能否经程序固定并指向更高层",
+  "generalizable_rule_candidate": "突破口必须转化为可核验供述和物证，不能停留在口头判断",
+  "not_for_training": true
+}

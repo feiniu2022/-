@@ -1,0 +1,36 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_0997",
+  "chapter_no": 997,
+  "chapter_key": "chapter_997",
+  "title": "吃盒饭",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 79912,
+    "end_line": 79962
+  },
+  "version": "book06.semantic.v2",
+  "visibility": "author_visible",
+  "confidence": "moderate_pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "在疲惫和失败情绪中继续完成现场汇报。边吃边听专案进展，要求把已掌握证据与未解漏洞分开；林兴志承认对手能力强，秦峰确认单靠公安局难以迅速收口。",
+  "protagonist_goal": "在疲惫和失败情绪中继续完成现场汇报",
+  "protagonist_choice": "边吃边听专案进展，要求把已掌握证据与未解漏洞分开",
+  "obstacle": "林兴志无暇顾及基本生活，专案线索尚未形成可用结论",
+  "causal_chain": [
+    "林兴志无暇顾及基本生活，专案线索尚未形成可用结论",
+    "边吃边听专案进展，要求把已掌握证据与未解漏洞分开",
+    "林兴志承认对手能力强，秦峰确认单靠公安局难以迅速收口"
+  ],
+  "ending_change": "林兴志承认对手能力强，秦峰确认单靠公安局难以迅速收口",
+  "cost_or_constraint": "高压调查中的日常细节可以显示制度疲劳，但不能替代证据",
+  "next_pressure": "被抓的头目是否能提供突破口",
+  "generalizable_rule_candidate": "让角色在低落时仍完成事实交换，保持行动连续性",
+  "not_for_training": true
+}

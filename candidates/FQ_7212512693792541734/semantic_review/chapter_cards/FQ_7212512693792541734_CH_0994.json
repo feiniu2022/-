@@ -1,0 +1,36 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_0994",
+  "chapter_no": 994,
+  "chapter_key": "chapter_994",
+  "title": "人跑了",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 79747,
+    "end_line": 79807
+  },
+  "version": "book06.semantic.v2",
+  "visibility": "author_visible",
+  "confidence": "moderate_pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "在行动失控时维持其余抓捕和证据链。不擅自改变抓捕方案，要求继续控制已到位嫌疑人并查明漏洞；核心头目逃脱，行动由全胜预期转为追捕与追责并行。",
+  "protagonist_goal": "在行动失控时维持其余抓捕和证据链",
+  "protagonist_choice": "不擅自改变抓捕方案，要求继续控制已到位嫌疑人并查明漏洞",
+  "obstacle": "范子龙在严密布控下突然消失，主要目标脱离控制",
+  "causal_chain": [
+    "范子龙在严密布控下突然消失，主要目标脱离控制",
+    "不擅自改变抓捕方案，要求继续控制已到位嫌疑人并查明漏洞",
+    "核心头目逃脱，行动由全胜预期转为追捕与追责并行"
+  ],
+  "ending_change": "核心头目逃脱，行动由全胜预期转为追捕与追责并行",
+  "cost_or_constraint": "大行动的单点失误会改变胜负，但不能抹去已经形成的证据网",
+  "next_pressure": "谁泄露了信息以及剩余嫌疑人能否保存证据",
+  "generalizable_rule_candidate": "出现关键失败时先保住可得成果，再追查失误来源",
+  "not_for_training": true
+}

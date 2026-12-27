@@ -1,0 +1,36 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_1006",
+  "chapter_no": 1006,
+  "chapter_key": "chapter_1006",
+  "title": "我想见见他",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 80390,
+    "end_line": 80462
+  },
+  "version": "book06.semantic.v2",
+  "visibility": "author_visible",
+  "confidence": "moderate_pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "为沉默嫌疑人寻找非正式但可留痕的沟通入口。请求以联络员身份会见周国强，接受胡佳芸的陪同和警告；秦峰进入封闭房间，周国强首次面对市委书记秘书的直接谈话。",
+  "protagonist_goal": "为沉默嫌疑人寻找非正式但可留痕的沟通入口",
+  "protagonist_choice": "请求以联络员身份会见周国强，接受胡佳芸的陪同和警告",
+  "obstacle": "纪委办案人员受程序约束，周国强对常规审问已有防备",
+  "causal_chain": [
+    "纪委办案人员受程序约束，周国强对常规审问已有防备",
+    "请求以联络员身份会见周国强，接受胡佳芸的陪同和警告",
+    "秦峰进入封闭房间，周国强首次面对市委书记秘书的直接谈话"
+  ],
+  "ending_change": "秦峰进入封闭房间，周国强首次面对市委书记秘书的直接谈话",
+  "cost_or_constraint": "当正规路径陷入僵局，补充沟通可以创造新的心理变量但不能替代取证",
+  "next_pressure": "非办案身份能否撬动周国强的心理防线",
+  "generalizable_rule_candidate": "跨角色沟通要明确自己不是办案人员，避免越过程序边界",
+  "not_for_training": true
+}

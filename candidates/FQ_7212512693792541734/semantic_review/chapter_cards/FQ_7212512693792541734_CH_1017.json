@@ -1,0 +1,36 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_1017",
+  "chapter_no": 1017,
+  "chapter_key": "chapter_1017",
+  "title": "现在不是时候",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 81075,
+    "end_line": 81145
+  },
+  "version": "book06.semantic.v2",
+  "visibility": "author_visible",
+  "confidence": "moderate_pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "安抚林晓燕并保持黄龙山舆论善后不被其他危机打断。明确表示当前不能解决，承诺以后再评估而不虚构立即方案；林晓燕带着失望离开，宋立却已把黄龙山危机从负面转成公众点赞。",
+  "protagonist_goal": "安抚林晓燕并保持黄龙山舆论善后不被其他危机打断",
+  "protagonist_choice": "明确表示当前不能解决，承诺以后再评估而不虚构立即方案",
+  "obstacle": "老锁厂工人确实处于危险边缘，但市委正处理全市舆情和扫黑行动",
+  "causal_chain": [
+    "老锁厂工人确实处于危险边缘，但市委正处理全市舆情和扫黑行动",
+    "明确表示当前不能解决，承诺以后再评估而不虚构立即方案",
+    "林晓燕带着失望离开，宋立却已把黄龙山危机从负面转成公众点赞"
+  ],
+  "ending_change": "林晓燕带着失望离开，宋立却已把黄龙山危机从负面转成公众点赞",
+  "cost_or_constraint": "公共管理里“延后”必须伴随明确的风险记录",
+  "next_pressure": "舆论样板能否真正解决根源，而不只是短期加分",
+  "generalizable_rule_candidate": "阶段性压下次要危机时，要留下可追踪的后续责任",
+  "not_for_training": true
+}

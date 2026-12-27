@@ -1,0 +1,36 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_0999",
+  "chapter_no": 999,
+  "chapter_key": "chapter_999",
+  "title": "平常心对待",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 80028,
+    "end_line": 80080
+  },
+  "version": "book06.semantic.v2",
+  "visibility": "author_visible",
+  "confidence": "moderate_pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "向周启明如实报告失败并防止团队被挫败感拖垮。承认行动失败，同时汇报已获突破和逃犯留下的线索；周启明将失败视为对手下一步动作的机会，要求继续等待并利用破绽。",
+  "protagonist_goal": "向周启明如实报告失败并防止团队被挫败感拖垮",
+  "protagonist_choice": "承认行动失败，同时汇报已获突破和逃犯留下的线索",
+  "obstacle": "范子龙逃脱使市委面临政治被动，公安局也需承担责任",
+  "causal_chain": [
+    "范子龙逃脱使市委面临政治被动，公安局也需承担责任",
+    "承认行动失败，同时汇报已获突破和逃犯留下的线索",
+    "周启明将失败视为对手下一步动作的机会，要求继续等待并利用破绽"
+  ],
+  "ending_change": "周启明将失败视为对手下一步动作的机会，要求继续等待并利用破绽",
+  "cost_or_constraint": "把失败叙述成待观察的动态局面，而不是终局判断",
+  "next_pressure": "逃跑者会如何暴露自己的资源和关系",
+  "generalizable_rule_candidate": "复盘时既不粉饰也不自毁，保留对手犯错的预期",
+  "not_for_training": true
+}

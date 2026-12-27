@@ -1,0 +1,36 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_0996",
+  "chapter_no": 996,
+  "chapter_key": "chapter_996",
+  "title": "不抱希望",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 79859,
+    "end_line": 79911
+  },
+  "version": "book06.semantic.v2",
+  "visibility": "author_visible",
+  "confidence": "moderate_pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "让公安局在失败后同时追逃、审讯和内部复盘。提出三项并行任务：继续追捕、推进审讯、查清失误；市公安局成立专案力量，演习指挥部解散但追捕和调查继续。",
+  "protagonist_goal": "让公安局在失败后同时追逃、审讯和内部复盘",
+  "protagonist_choice": "提出三项并行任务：继续追捕、推进审讯、查清失误",
+  "obstacle": "林兴志面对周启明压力，抓捕失败原因尚未查清",
+  "causal_chain": [
+    "林兴志面对周启明压力，抓捕失败原因尚未查清",
+    "提出三项并行任务：继续追捕、推进审讯、查清失误",
+    "市公安局成立专案力量，演习指挥部解散但追捕和调查继续"
+  ],
+  "ending_change": "市公安局成立专案力量，演习指挥部解散但追捕和调查继续",
+  "cost_or_constraint": "阶段失败后的行动优先级应由可交付任务而非情绪决定",
+  "next_pressure": "公安系统能否查出内部泄密而不被派系干扰",
+  "generalizable_rule_candidate": "领导复盘不能只追责，要把追逃、证据和机制修复并列",
+  "not_for_training": true
+}

@@ -1,0 +1,36 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_1007",
+  "chapter_no": 1007,
+  "chapter_key": "chapter_1007",
+  "title": "这是政治迫害",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 80463,
+    "end_line": 80521
+  },
+  "version": "book06.semantic.v2",
+  "visibility": "author_visible",
+  "confidence": "moderate_pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "让周国强意识到外部保护已经不可靠。以逃犯已被救走和现有证据为背景，与其讨论选择和现实处境；周国强从主动质问转入防守，秦峰掌握其对范程与上层的心理依赖。",
+  "protagonist_goal": "让周国强意识到外部保护已经不可靠",
+  "protagonist_choice": "以逃犯已被救走和现有证据为背景，与其讨论选择和现实处境",
+  "obstacle": "周国强否认犯罪并把调查描述为政治迫害，仍期待派系救援",
+  "causal_chain": [
+    "周国强否认犯罪并把调查描述为政治迫害，仍期待派系救援",
+    "以逃犯已被救走和现有证据为背景，与其讨论选择和现实处境",
+    "周国强从主动质问转入防守，秦峰掌握其对范程与上层的心理依赖"
+  ],
+  "ending_change": "周国强从主动质问转入防守，秦峰掌握其对范程与上层的心理依赖",
+  "cost_or_constraint": "心理防线变化通常先体现在叙事口径，而不是立即供述",
+  "next_pressure": "他会继续沉默还是开始评估自保路径",
+  "generalizable_rule_candidate": "对抗性谈话要揭示选择后果，不能把推测伪装成事实",
+  "not_for_training": true
+}

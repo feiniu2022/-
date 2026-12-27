@@ -1,0 +1,36 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_1013",
+  "chapter_no": 1013,
+  "chapter_key": "chapter_1013",
+  "title": "孩子取名字",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 80819,
+    "end_line": 80891
+  },
+  "version": "book06.semantic.v2",
+  "visibility": "author_visible",
+  "confidence": "moderate_pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "在政治高压中短暂回到亲友和新生儿的日常。先探望李莉和新生儿，表现出对普通生活的迟疑与温柔，再接受工作邀约；秦峰的私人关怀被工作电话重新切开，洪月再次理解他的忙碌。",
+  "protagonist_goal": "在政治高压中短暂回到亲友和新生儿的日常",
+  "protagonist_choice": "先探望李莉和新生儿，表现出对普通生活的迟疑与温柔，再接受工作邀约",
+  "obstacle": "秦峰本来要陪洪月，却被林晓燕的临时饭局打断",
+  "causal_chain": [
+    "秦峰本来要陪洪月，却被林晓燕的临时饭局打断",
+    "先探望李莉和新生儿，表现出对普通生活的迟疑与温柔，再接受工作邀约",
+    "秦峰的私人关怀被工作电话重新切开，洪月再次理解他的忙碌"
+  ],
+  "ending_change": "秦峰的私人关怀被工作电话重新切开，洪月再次理解他的忙碌",
+  "cost_or_constraint": "把照料新生儿的笨拙与政治调查的强硬并置，形成角色反差",
+  "next_pressure": "老锁厂工人诉求会不会把个人情感重新拖回政治风险",
+  "generalizable_rule_candidate": "高压主线间插入家庭场景，可显示主角仍有生活牵挂",
+  "not_for_training": true
+}
