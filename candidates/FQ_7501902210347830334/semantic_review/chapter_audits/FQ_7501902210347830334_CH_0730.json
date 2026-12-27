@@ -1,0 +1,38 @@
+{
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0730",
+  "physical_sequence": 730,
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "chapter_first_line": 65428,
+    "chapter_last_line": 65510,
+    "evidence_lines": [
+      65430,
+      65432,
+      65500,
+      65502,
+      65506
+    ]
+  },
+  "comparison": {
+    "candidate_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0730.json",
+    "candidate_commit": "09248c2d04ca62967d23967b92de1a0ca5a36271",
+    "baseline_status": "candidate_needs_model_review"
+  },
+  "observed": {
+    "perspective_or_decision_owner": "王志行、李修远、煤林村五户",
+    "choice_and_obstacle": "王志行调任被解释为提拔与保护，其他关系户迅速签约，王永德失去政治依靠；阻力转为最后一户。",
+    "consequence_or_change": "四户签约、王永德成为孤立户，拆迁阻力显著下降。"
+  },
+  "interpretation": {
+    "certainty_boundary_or_cost": "王永德仍未签，调动不是对其定罪；剩余一户仍有关系。",
+    "possible_writing_rule": "让组织调动产生群体示范效果，推进主线而不跳过最后阻力。"
+  },
+  "verification_scope": "本批按完整章节范围和实际标题行定位来源证据；语义判断是有来源的初审，不是逐句独立二审，也不是外部模型结论。",
+  "review_status": "primary_source_evidence_audit",
+  "independent_review": "pending",
+  "training_eligible": false,
+  "human_approved": false
+}

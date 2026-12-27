@@ -1,0 +1,38 @@
+{
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0721",
+  "physical_sequence": 721,
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "chapter_first_line": 64685,
+    "chapter_last_line": 64755,
+    "evidence_lines": [
+      64687,
+      64691,
+      64717,
+      64721,
+      64751
+    ]
+  },
+  "comparison": {
+    "candidate_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0721.json",
+    "candidate_commit": "09248c2d04ca62967d23967b92de1a0ca5a36271",
+    "baseline_status": "candidate_needs_model_review"
+  },
+  "observed": {
+    "perspective_or_decision_owner": "云彦昌、宋怀安、李修远",
+    "choice_and_obstacle": "云彦昌听纪委汇报后因李修远认可而相信举报子虚乌有，李修远准备赴县政府汇报；阻力是纪委事实与领导信任的差异。",
+    "consequence_or_change": "李修远对云彦昌的影响力再次确认，举报暂不构成处罚。"
+  },
+  "interpretation": {
+    "certainty_boundary_or_cost": "信任不是证据，纪委调查仍是依据；宋怀安只是观察到影响。",
+    "possible_writing_rule": "让主角的关系资源改变信息解释，但保留正式调查边界。"
+  },
+  "verification_scope": "本批按完整章节范围和实际标题行定位来源证据；语义判断是有来源的初审，不是逐句独立二审，也不是外部模型结论。",
+  "review_status": "primary_source_evidence_audit",
+  "independent_review": "pending",
+  "training_eligible": false,
+  "human_approved": false
+}

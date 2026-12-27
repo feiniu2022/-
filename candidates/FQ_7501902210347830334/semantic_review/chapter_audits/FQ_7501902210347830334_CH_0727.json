@@ -1,0 +1,38 @@
+{
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0727",
+  "physical_sequence": 727,
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "chapter_first_line": 65165,
+    "chapter_last_line": 65245,
+    "evidence_lines": [
+      65167,
+      65169,
+      65203,
+      65239,
+      65241
+    ]
+  },
+  "comparison": {
+    "candidate_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0727.json",
+    "candidate_commit": "09248c2d04ca62967d23967b92de1a0ca5a36271",
+    "baseline_status": "candidate_needs_model_review"
+  },
+  "observed": {
+    "perspective_or_decision_owner": "李修远、张兴东、云彦昌",
+    "choice_and_obstacle": "张兴东主动服务李修远并表现忠心，李修远接受但未纵容；县里召开五人会议讨论王志行调动。",
+    "consequence_or_change": "张兴东的依附更明显，王志行调动进入正式组织程序。"
+  },
+  "interpretation": {
+    "certainty_boundary_or_cost": "服务行为是个人策略，不等于李修远承诺职位；调动仍需流程。",
+    "possible_writing_rule": "通过小动作显示权力中心变化，再转入正式人事程序。"
+  },
+  "verification_scope": "本批按完整章节范围和实际标题行定位来源证据；语义判断是有来源的初审，不是逐句独立二审，也不是外部模型结论。",
+  "review_status": "primary_source_evidence_audit",
+  "independent_review": "pending",
+  "training_eligible": false,
+  "human_approved": false
+}

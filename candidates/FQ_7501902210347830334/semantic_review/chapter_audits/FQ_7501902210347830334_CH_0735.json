@@ -1,0 +1,38 @@
+{
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0735",
+  "physical_sequence": 735,
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "chapter_first_line": 65839,
+    "chapter_last_line": 65919,
+    "evidence_lines": [
+      65841,
+      65843,
+      65909,
+      65913,
+      65915
+    ]
+  },
+  "comparison": {
+    "candidate_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0735.json",
+    "candidate_commit": "09248c2d04ca62967d23967b92de1a0ca5a36271",
+    "baseline_status": "candidate_needs_model_review"
+  },
+  "observed": {
+    "perspective_or_decision_owner": "李修远、侯鹏",
+    "choice_and_obstacle": "李修远通过安排午饭和“我再讲两句”树立亲和力，侯鹏即使不满也只能同意；阻力是好人效果被主角抢走。",
+    "consequence_or_change": "村干部对李修远的好感增强，侯鹏被迫承担配合成本。"
+  },
+  "interpretation": {
+    "certainty_boundary_or_cost": "饭局是一次性安排，不能推断长期支持。",
+    "possible_writing_rule": "用公开场合的礼貌和资源安排夺取人心，形成软性权力。"
+  },
+  "verification_scope": "本批按完整章节范围和实际标题行定位来源证据；语义判断是有来源的初审，不是逐句独立二审，也不是外部模型结论。",
+  "review_status": "primary_source_evidence_audit",
+  "independent_review": "pending",
+  "training_eligible": false,
+  "human_approved": false
+}

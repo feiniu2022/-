@@ -1,0 +1,38 @@
+{
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0733",
+  "physical_sequence": 733,
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "chapter_first_line": 65683,
+    "chapter_last_line": 65761,
+    "evidence_lines": [
+      65685,
+      65687,
+      65751,
+      65753,
+      65757
+    ]
+  },
+  "comparison": {
+    "candidate_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0733.json",
+    "candidate_commit": "09248c2d04ca62967d23967b92de1a0ca5a36271",
+    "baseline_status": "candidate_needs_model_review"
+  },
+  "observed": {
+    "perspective_or_decision_owner": "李修远、王永华、煤林村",
+    "choice_and_obstacle": "二期正式开工，机械和工人进场，李修远的重心分成项目与镇政府权力空间；王永华向王永德施压。",
+    "consequence_or_change": "工程开工、村民士气提升，李修远开始接管王志行留下的实权空间。"
+  },
+  "interpretation": {
+    "certainty_boundary_or_cost": "开工不等于按期完成；王永德最终选择未写定。",
+    "possible_writing_rule": "用公共仪式和权力重分配同时标志新阶段。"
+  },
+  "verification_scope": "本批按完整章节范围和实际标题行定位来源证据；语义判断是有来源的初审，不是逐句独立二审，也不是外部模型结论。",
+  "review_status": "primary_source_evidence_audit",
+  "independent_review": "pending",
+  "training_eligible": false,
+  "human_approved": false
+}

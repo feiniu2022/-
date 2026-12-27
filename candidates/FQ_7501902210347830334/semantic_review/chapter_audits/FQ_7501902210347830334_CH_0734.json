@@ -1,0 +1,38 @@
+{
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0734",
+  "physical_sequence": 734,
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "chapter_first_line": 65762,
+    "chapter_last_line": 65838,
+    "evidence_lines": [
+      65764,
+      65768,
+      65828,
+      65832,
+      65834
+    ]
+  },
+  "comparison": {
+    "candidate_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0734.json",
+    "candidate_commit": "09248c2d04ca62967d23967b92de1a0ca5a36271",
+    "baseline_status": "candidate_needs_model_review"
+  },
+  "observed": {
+    "perspective_or_decision_owner": "李修远、侯鹏、镇村干部",
+    "choice_and_obstacle": "侯鹏主持民生会议却不得不把农业工作交给李修远，李修远抓住机会提出要求；阻力是侯鹏防止其扩大影响。",
+    "consequence_or_change": "李修远获得农业工作话语权，侯鹏被迫公开承认分工。"
+  },
+  "interpretation": {
+    "certainty_boundary_or_cost": "会议发言不等于正式权力完全转移。",
+    "possible_writing_rule": "让主角在日常会议中逐步占据公共议程。"
+  },
+  "verification_scope": "本批按完整章节范围和实际标题行定位来源证据；语义判断是有来源的初审，不是逐句独立二审，也不是外部模型结论。",
+  "review_status": "primary_source_evidence_audit",
+  "independent_review": "pending",
+  "training_eligible": false,
+  "human_approved": false
+}
