@@ -1,0 +1,38 @@
+{
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0707",
+  "physical_sequence": 707,
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "chapter_first_line": 63527,
+    "chapter_last_line": 63601,
+    "evidence_lines": [
+      63529,
+      63561,
+      63567,
+      63593,
+      63595
+    ]
+  },
+  "comparison": {
+    "candidate_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0707.json",
+    "candidate_commit": "09248c2d04ca62967d23967b92de1a0ca5a36271",
+    "baseline_status": "candidate_needs_model_review"
+  },
+  "observed": {
+    "perspective_or_decision_owner": "李修远、苏子莹、王永德等五户",
+    "choice_and_obstacle": "李修远在个人关系上保持克制，面对五户拖延则让其自我稳定；工程报名搬迁继续推进，五户成为少数派。",
+    "consequence_or_change": "多数村民行动使五户社会位置变弱，李修远等待其压力累积。"
+  },
+  "interpretation": {
+    "certainty_boundary_or_cost": "五户尚未签约，所谓欲擒故纵是主角判断。",
+    "possible_writing_rule": "用群体行动改变少数派议价能力，替代强行逼签。"
+  },
+  "verification_scope": "本批按完整章节范围和实际标题行定位来源证据；语义判断是有来源的初审，不是逐句独立二审，也不是外部模型结论。",
+  "review_status": "primary_source_evidence_audit",
+  "independent_review": "pending",
+  "training_eligible": false,
+  "human_approved": false
+}

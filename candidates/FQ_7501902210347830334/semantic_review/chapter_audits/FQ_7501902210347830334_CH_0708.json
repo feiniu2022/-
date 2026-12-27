@@ -1,0 +1,38 @@
+{
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0708",
+  "physical_sequence": 708,
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "chapter_first_line": 63602,
+    "chapter_last_line": 63682,
+    "evidence_lines": [
+      63604,
+      63608,
+      63638,
+      63642,
+      63676
+    ]
+  },
+  "comparison": {
+    "candidate_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0708.json",
+    "candidate_commit": "09248c2d04ca62967d23967b92de1a0ca5a36271",
+    "baseline_status": "candidate_needs_model_review"
+  },
+  "observed": {
+    "perspective_or_decision_owner": "王永德、王志行、李修远、马涛",
+    "choice_and_obstacle": "剩余五户被多数村民视为等赔偿，王永华发出含蓄举报，李修远把信转给张兴国；县纪委决定派调查组。",
+    "consequence_or_change": "举报从传闻进入正式调查流程，王志行受到公共压力。"
+  },
+  "interpretation": {
+    "certainty_boundary_or_cost": "信件没有实质证据，调查组只是了解情况，不等于定性。",
+    "possible_writing_rule": "保持“传闻—调查—结论”的层次，避免把风声写成事实。"
+  },
+  "verification_scope": "本批按完整章节范围和实际标题行定位来源证据；语义判断是有来源的初审，不是逐句独立二审，也不是外部模型结论。",
+  "review_status": "primary_source_evidence_audit",
+  "independent_review": "pending",
+  "training_eligible": false,
+  "human_approved": false
+}

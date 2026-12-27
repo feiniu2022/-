@@ -1,0 +1,38 @@
+{
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0705",
+  "physical_sequence": 705,
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "chapter_first_line": 63369,
+    "chapter_last_line": 63451,
+    "evidence_lines": [
+      63371,
+      63405,
+      63443,
+      63445,
+      63447
+    ]
+  },
+  "comparison": {
+    "candidate_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0705.json",
+    "candidate_commit": "09248c2d04ca62967d23967b92de1a0ca5a36271",
+    "baseline_status": "candidate_needs_model_review"
+  },
+  "observed": {
+    "perspective_or_decision_owner": "李修远、王永华、陈广大",
+    "choice_and_obstacle": "李修远向陈广大暗示王志行影响拆迁，陈广大不愿做脏活，王永华主动答应举报；阻力是工程方担心卷入政治斗争。",
+    "consequence_or_change": "举报动作被移交给更愿意承担的人，王志行风险升高。"
+  },
+  "interpretation": {
+    "certainty_boundary_or_cost": "举报信仍未发出，李修远没有直接署名或下令。",
+    "possible_writing_rule": "把风险外包给自愿盟友，主角保持话语上的可否认性。"
+  },
+  "verification_scope": "本批按完整章节范围和实际标题行定位来源证据；语义判断是有来源的初审，不是逐句独立二审，也不是外部模型结论。",
+  "review_status": "primary_source_evidence_audit",
+  "independent_review": "pending",
+  "training_eligible": false,
+  "human_approved": false
+}

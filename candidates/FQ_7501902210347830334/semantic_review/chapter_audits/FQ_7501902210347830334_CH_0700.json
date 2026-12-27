@@ -1,0 +1,38 @@
+{
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0700",
+  "physical_sequence": 700,
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "chapter_first_line": 62956,
+    "chapter_last_line": 63036,
+    "evidence_lines": [
+      62958,
+      62960,
+      62992,
+      63024,
+      63026
+    ]
+  },
+  "comparison": {
+    "candidate_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0700.json",
+    "candidate_commit": "09248c2d04ca62967d23967b92de1a0ca5a36271",
+    "baseline_status": "candidate_needs_model_review"
+  },
+  "observed": {
+    "perspective_or_decision_owner": "李修远、陈广大、周建中",
+    "choice_and_obstacle": "李修远要求陈广大在入冬前完成二期，并将搬迁和占地任务分派给村干部；阻力是承包商习惯拖期。",
+    "consequence_or_change": "工期成为首要约束，村里获得明确搬迁任务。"
+  },
+  "interpretation": {
+    "certainty_boundary_or_cost": "具体开工计划和完成保证未兑现；工期要求不是合同结果。",
+    "possible_writing_rule": "用时间节点把工程爽点转成可验收责任。"
+  },
+  "verification_scope": "本批按完整章节范围和实际标题行定位来源证据；语义判断是有来源的初审，不是逐句独立二审，也不是外部模型结论。",
+  "review_status": "primary_source_evidence_audit",
+  "independent_review": "pending",
+  "training_eligible": false,
+  "human_approved": false
+}

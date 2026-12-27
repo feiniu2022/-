@@ -1,0 +1,38 @@
+{
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0717",
+  "physical_sequence": 717,
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "chapter_first_line": 64359,
+    "chapter_last_line": 64439,
+    "evidence_lines": [
+      64361,
+      64397,
+      64401,
+      64431,
+      64435
+    ]
+  },
+  "comparison": {
+    "candidate_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0717.json",
+    "candidate_commit": "09248c2d04ca62967d23967b92de1a0ca5a36271",
+    "baseline_status": "candidate_needs_model_review"
+  },
+  "observed": {
+    "perspective_or_decision_owner": "李修远、王启东、陈广大",
+    "choice_and_obstacle": "李修远用事实和程序把王志行调查解释为重点项目常规核验，避免被指控为打击对手；王启东重申必须公平公正。",
+    "consequence_or_change": "组织部长从警告转为认可其工作逻辑，招标程序得到再次约束。"
+  },
+  "interpretation": {
+    "certainty_boundary_or_cost": "王启东没有确认举报来源，仍要求程序无漏洞。",
+    "possible_writing_rule": "用自洽叙述把政治风险转成程序要求，不能写成彻底洗清。"
+  },
+  "verification_scope": "本批按完整章节范围和实际标题行定位来源证据；语义判断是有来源的初审，不是逐句独立二审，也不是外部模型结论。",
+  "review_status": "primary_source_evidence_audit",
+  "independent_review": "pending",
+  "training_eligible": false,
+  "human_approved": false
+}

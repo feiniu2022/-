@@ -1,0 +1,38 @@
+{
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0696",
+  "physical_sequence": 696,
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "chapter_first_line": 62582,
+    "chapter_last_line": 62682,
+    "evidence_lines": [
+      62584,
+      62630,
+      62632,
+      62674,
+      62678
+    ]
+  },
+  "comparison": {
+    "candidate_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0696.json",
+    "candidate_commit": "09248c2d04ca62967d23967b92de1a0ca5a36271",
+    "baseline_status": "candidate_needs_model_review"
+  },
+  "observed": {
+    "perspective_or_decision_owner": "李修远、郑钱、陈广大",
+    "choice_and_obstacle": "郑钱催促公布结果，李修远宣布广大中标并以反问压住其质疑，防止张兴国等人借离场施压。",
+    "consequence_or_change": "广大正式中标，郑钱失控，镇内领导因面子不敢当场离席。"
+  },
+  "interpretation": {
+    "certainty_boundary_or_cost": "中标理由和后续合同仍需落实；郑钱的情绪不是法律结果。",
+    "possible_writing_rule": "让公开宣布结果成为主角掌控场面的二次胜利。"
+  },
+  "verification_scope": "本批按完整章节范围和实际标题行定位来源证据；语义判断是有来源的初审，不是逐句独立二审，也不是外部模型结论。",
+  "review_status": "primary_source_evidence_audit",
+  "independent_review": "pending",
+  "training_eligible": false,
+  "human_approved": false
+}

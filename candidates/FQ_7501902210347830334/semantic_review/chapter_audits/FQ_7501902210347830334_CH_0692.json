@@ -1,0 +1,38 @@
+{
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0692",
+  "physical_sequence": 692,
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "chapter_first_line": 62256,
+    "chapter_last_line": 62330,
+    "evidence_lines": [
+      62258,
+      62260,
+      62292,
+      62322,
+      62326
+    ]
+  },
+  "comparison": {
+    "candidate_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0692.json",
+    "candidate_commit": "09248c2d04ca62967d23967b92de1a0ca5a36271",
+    "baseline_status": "candidate_needs_model_review"
+  },
+  "observed": {
+    "perspective_or_decision_owner": "李修远、张兴国、镇党委成员",
+    "choice_and_obstacle": "张兴国提前到会试图扳回权威，李修远完成流程汇报并主导投标答疑。",
+    "consequence_or_change": "五家公司进入唱标答疑，李修远掌握实质提问权。"
+  },
+  "interpretation": {
+    "certainty_boundary_or_cost": "答疑尚未决定投票；张兴国的提前到场只是姿态。",
+    "possible_writing_rule": "把形式性会议与实质问题权分离，突出主角掌控细节。"
+  },
+  "verification_scope": "本批按完整章节范围和实际标题行定位来源证据；语义判断是有来源的初审，不是逐句独立二审，也不是外部模型结论。",
+  "review_status": "primary_source_evidence_audit",
+  "independent_review": "pending",
+  "training_eligible": false,
+  "human_approved": false
+}

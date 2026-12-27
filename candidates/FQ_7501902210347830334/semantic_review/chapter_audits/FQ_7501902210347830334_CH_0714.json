@@ -1,0 +1,38 @@
+{
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0714",
+  "physical_sequence": 714,
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "chapter_first_line": 64096,
+    "chapter_last_line": 64186,
+    "evidence_lines": [
+      64098,
+      64138,
+      64178,
+      64180,
+      64182
+    ]
+  },
+  "comparison": {
+    "candidate_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0714.json",
+    "candidate_commit": "09248c2d04ca62967d23967b92de1a0ca5a36271",
+    "baseline_status": "candidate_needs_model_review"
+  },
+  "observed": {
+    "perspective_or_decision_owner": "李修远、王志行",
+    "choice_and_obstacle": "王志行求李修远帮忙，李修远暗示工程工期和其亲属签约，但拒绝让其马上签，以免坐实举报内容。",
+    "consequence_or_change": "王志行主动承诺劝签，李修远获得潜在推进但保持程序距离。"
+  },
+  "interpretation": {
+    "certainty_boundary_or_cost": "王永德未签，王志行帮助是自愿表态；纪委调查尚未完。",
+    "possible_writing_rule": "让主角既利用关系又避开时间上的证据链，体现程序意识。"
+  },
+  "verification_scope": "本批按完整章节范围和实际标题行定位来源证据；语义判断是有来源的初审，不是逐句独立二审，也不是外部模型结论。",
+  "review_status": "primary_source_evidence_audit",
+  "independent_review": "pending",
+  "training_eligible": false,
+  "human_approved": false
+}

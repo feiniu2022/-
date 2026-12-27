@@ -1,0 +1,38 @@
+{
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0712",
+  "physical_sequence": 712,
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "chapter_first_line": 63916,
+    "chapter_last_line": 64016,
+    "evidence_lines": [
+      63918,
+      63922,
+      63964,
+      63968,
+      64010
+    ]
+  },
+  "comparison": {
+    "candidate_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0712.json",
+    "candidate_commit": "09248c2d04ca62967d23967b92de1a0ca5a36271",
+    "baseline_status": "candidate_needs_model_review"
+  },
+  "observed": {
+    "perspective_or_decision_owner": "曾鸣、王志行、张兴国、侯鹏、李修远",
+    "choice_and_obstacle": "纪委先谈王志行，再请李修远说明项目；李修远以熟络姿态主动握手，掌握见面气氛。",
+    "consequence_or_change": "调查由王志行转向项目负责人，李修远获得解释机会。"
+  },
+  "interpretation": {
+    "certainty_boundary_or_cost": "谈话内容未完整结束，纪委态度不代表结论。",
+    "possible_writing_rule": "让主角在审查场面主动建立关系，但不把礼貌当成免检。"
+  },
+  "verification_scope": "本批按完整章节范围和实际标题行定位来源证据；语义判断是有来源的初审，不是逐句独立二审，也不是外部模型结论。",
+  "review_status": "primary_source_evidence_audit",
+  "independent_review": "pending",
+  "training_eligible": false,
+  "human_approved": false
+}
