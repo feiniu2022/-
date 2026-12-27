@@ -1,17 +1,17 @@
 {
   "schema_version": "semantic_review_checkpoint.v1",
   "book_id": "FQ_7212512693792541734",
-  "scope": "first2500",
-  "last_reviewed_chapter": 2500,
-  "reviewed_chapters": 2500,
+  "scope": "first2510",
+  "last_reviewed_chapter": 2510,
+  "reviewed_chapters": 2510,
   "failed_chapters": 0,
-  "semantic_cards_path": "candidates/FQ_7212512693792541734/semantic_review/chapters2491_2500_semantic_cards.jsonl",
+  "semantic_cards_path": "candidates/FQ_7212512693792541734/semantic_review/chapters2501_2510_semantic_cards.jsonl",
   "report_path": "semantic_review/quality_audit.json",
   "semantic_review_status": "candidate_reviewed_first2160",
   "model_identity": "not_asserted",
   "independent_review": "pending",
   "book_status": "partial_semantic_review",
-  "updated_at": "2026-12-27T21:01:46.847Z",
+  "updated_at": "2026-12-27T21:04:11.076Z",
   "model_review_status": "first_pass_only",
   "semantic_cards_paths": [
     "semantic_review/first30_semantic_cards.jsonl",
@@ -121,14 +121,15 @@
     "candidates/FQ_7212512693792541734/semantic_review/chapters2461_2470_semantic_cards.jsonl",
     "candidates/FQ_7212512693792541734/semantic_review/chapters2471_2480_semantic_cards.jsonl",
     "candidates/FQ_7212512693792541734/semantic_review/chapters2481_2490_semantic_cards.jsonl",
-    "candidates/FQ_7212512693792541734/semantic_review/chapters2491_2500_semantic_cards.jsonl"
+    "candidates/FQ_7212512693792541734/semantic_review/chapters2491_2500_semantic_cards.jsonl",
+    "candidates/FQ_7212512693792541734/semantic_review/chapters2501_2510_semantic_cards.jsonl"
   ],
-  "latest_batch": "2491-2500",
-  "latest_batch_path": "candidates/FQ_7212512693792541734/semantic_review/chapters2491_2500_semantic_cards.jsonl",
+  "latest_batch": "2501-2510",
+  "latest_batch_path": "candidates/FQ_7212512693792541734/semantic_review/chapters2501_2510_semantic_cards.jsonl",
   "latest_batch_model_review_status": "candidate",
-  "remaining": 1132,
+  "remaining": 1122,
   "coverage_method_latest_batch": "full_source_chapter_read_first_pass",
-  "full_source_candidate_chapters_confirmed_this_method": 370,
+  "full_source_candidate_chapters_confirmed_this_method": 380,
   "full_source_candidate_ranges": [
     [
       2131,
@@ -277,6 +278,10 @@
     [
       2491,
       2500
+    ],
+    [
+      2501,
+      2510
     ]
   ],
   "prior_candidate_coverage_note": "Chapters 1–2130 mixed/sampled."

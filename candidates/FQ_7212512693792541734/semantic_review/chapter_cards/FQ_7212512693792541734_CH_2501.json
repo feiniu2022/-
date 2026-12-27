@@ -1,0 +1,55 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_2501",
+  "chapter_no": 2501,
+  "title": "愤怒的村民",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 199097,
+    "end_line": 199197
+  },
+  "version": "book06.semantic.v2.full_coverage",
+  "visibility": "author_visible",
+  "confidence": "pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "完整读取后的结构候选，抽象本章行动、阻力和后果。",
+  "protagonist_goal": "判断刘家村事件的真实责任并在外地掌握局势",
+  "protagonist_choice": "暂不返回沙洲，先让秘书联络各方并等待市委处理",
+  "obstacle": "纵火与持械冲突造成死伤，村民围堵政府，责任链尚未查清",
+  "opposing_force": "立新集团及其可能操纵者（角色判断，尚待证据）",
+  "causal_chain": [
+    "祖庙被焚引发村民误判",
+    "持械人员与村民冲突并造成死伤",
+    "村民携尸围堵区政府",
+    "责任追查与政治博弈同时升级"
+  ],
+  "ending_change": "区政府被围堵，死亡和伤情统计扩大，秦峰的政治风险转为迫在眉睫",
+  "cost_or_constraint": "秦峰的政治前途受到严重牵连，无法继续置身事外",
+  "next_pressure": "市委必须控制现场并决定是否追查组织者",
+  "generalizable_rule_candidate": "重大群体事件要把触发事件、现场反应和政治动机分开核验",
+  "coverage_method": "full_source_chapter_read_first_pass",
+  "source_read_coverage": 1,
+  "source_lines_read": 101,
+  "source_chars_read": 2329,
+  "source_blocks": [
+    {
+      "start_line": 199097,
+      "end_line": 199197,
+      "status": "read_and_analyzed_first_pass"
+    }
+  ],
+  "evidence_refs": [
+    {
+      "start_line": 199097,
+      "end_line": 199197,
+      "abstract_evidence": "完整正文已读取并抽象。"
+    }
+  ],
+  "not_for_training": true
+}

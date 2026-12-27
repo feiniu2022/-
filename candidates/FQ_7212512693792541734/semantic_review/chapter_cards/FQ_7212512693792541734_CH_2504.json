@@ -1,0 +1,54 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_2504",
+  "chapter_no": 2504,
+  "title": "得让秦峰回来",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 199348,
+    "end_line": 199434
+  },
+  "version": "book06.semantic.v2.full_coverage",
+  "visibility": "author_visible",
+  "confidence": "pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "完整读取后的结构候选，抽象本章行动、阻力和后果。",
+  "protagonist_goal": "让秦峰主动返沙洲承担案件处理，同时控制事件外溢",
+  "protagonist_choice": "支持封锁现场与舆情，并谋划用市委要求和政治交换让秦峰自愿回去",
+  "obstacle": "秦峰不愿回返，事件一旦扩散将牵连市委，强行命令又可能无法换来真正承担",
+  "opposing_force": "舆情扩散风险与市委内部的责任转移",
+  "causal_chain": [
+    "市委讨论封锁村庄、区政府和自媒体",
+    "马山鸣主张让秦峰站到一线",
+    "江龙军意识到需要让秦峰心甘情愿承担"
+  ],
+  "ending_change": "江龙军从简单召回转向准备提供条件，秦峰回返成为解决方案核心",
+  "cost_or_constraint": "信息封锁只能争取时间，无法替代抓人和解释责任",
+  "next_pressure": "江龙军将通过电话谈条件，秦峰会借机换取支持",
+  "generalizable_rule_candidate": "外部危机下的责任交接必须同时处理公开授权与私下动机",
+  "coverage_method": "full_source_chapter_read_first_pass",
+  "source_read_coverage": 1,
+  "source_lines_read": 87,
+  "source_chars_read": 2237,
+  "source_blocks": [
+    {
+      "start_line": 199348,
+      "end_line": 199434,
+      "status": "read_and_analyzed_first_pass"
+    }
+  ],
+  "evidence_refs": [
+    {
+      "start_line": 199348,
+      "end_line": 199434,
+      "abstract_evidence": "完整正文已读取并抽象。"
+    }
+  ],
+  "not_for_training": true
+}

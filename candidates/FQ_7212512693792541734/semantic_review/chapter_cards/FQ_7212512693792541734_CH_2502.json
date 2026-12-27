@@ -1,0 +1,55 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_2502",
+  "chapter_no": 2502,
+  "title": "包围区政府",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 199198,
+    "end_line": 199272
+  },
+  "version": "book06.semantic.v2.full_coverage",
+  "visibility": "author_visible",
+  "confidence": "pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "完整读取后的结构候选，抽象本章行动、阻力和后果。",
+  "protagonist_goal": "协调群体事件的现场安全并确定调查方向",
+  "protagonist_choice": "坚持外围警戒、克制接触，同时要求依法查明凶手",
+  "obstacle": "村民情绪激动并围困政府，警力介入可能刺激冲突，线索又不足",
+  "opposing_force": "未知的有组织暴力团伙及其背后势力",
+  "causal_chain": [
+    "村民围困区政府",
+    "警方保持外围部署以避免升级",
+    "市委要求救治、安抚并追查凶手",
+    "公安推断嫌疑人不是施工民工而是组织化团伙"
+  ],
+  "ending_change": "冯长俊承认嫌疑人具有组织化特征，市委压力集中到抓捕与追责",
+  "cost_or_constraint": "公安系统既要避免二次冲突，又要承担前期布防失误的责任",
+  "next_pressure": "抓捕行动将迫使各方确认幕后指使者",
+  "generalizable_rule_candidate": "群体事件中先降低直接接触风险，再同步保全调查与安抚路径",
+  "coverage_method": "full_source_chapter_read_first_pass",
+  "source_read_coverage": 1,
+  "source_lines_read": 75,
+  "source_chars_read": 2211,
+  "source_blocks": [
+    {
+      "start_line": 199198,
+      "end_line": 199272,
+      "status": "read_and_analyzed_first_pass"
+    }
+  ],
+  "evidence_refs": [
+    {
+      "start_line": 199198,
+      "end_line": 199272,
+      "abstract_evidence": "完整正文已读取并抽象。"
+    }
+  ],
+  "not_for_training": true
+}

@@ -1,0 +1,55 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_2508",
+  "chapter_no": 2508,
+  "title": "请杨总帮个忙",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 199676,
+    "end_line": 199760
+  },
+  "version": "book06.semantic.v2.full_coverage",
+  "visibility": "author_visible",
+  "confidence": "pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "完整读取后的结构候选，抽象本章行动、阻力和后果。",
+  "protagonist_goal": "试探杨志杰并争取其交出涉案人员、协助安抚村民",
+  "protagonist_choice": "不直接指控而以政府求助的方式提出抓人和调解两项要求",
+  "obstacle": "杨志杰装作不知情，拒绝承担违法关联，同时把谈判引向学校搬迁",
+  "opposing_force": "杨志杰及其控制的立新集团",
+  "causal_chain": [
+    "秦峰以群体事件为由提出双重请求",
+    "杨志杰用企业合法身份回避",
+    "双方都用含蓄表达试探对方底牌",
+    "杨拒绝提供实质协助"
+  ],
+  "ending_change": "谈判没有取得交人或安抚承诺，秦峰确认对方不会主动收手",
+  "cost_or_constraint": "主角失去低成本和解路径，只能准备制度化对抗",
+  "next_pressure": "秦峰将返沙洲并依靠公安系统寻找突破口",
+  "generalizable_rule_candidate": "对强势对手的试探应同时保留体面与验证其真实底线",
+  "coverage_method": "full_source_chapter_read_first_pass",
+  "source_read_coverage": 1,
+  "source_lines_read": 85,
+  "source_chars_read": 2378,
+  "source_blocks": [
+    {
+      "start_line": 199676,
+      "end_line": 199760,
+      "status": "read_and_analyzed_first_pass"
+    }
+  ],
+  "evidence_refs": [
+    {
+      "start_line": 199676,
+      "end_line": 199760,
+      "abstract_evidence": "完整正文已读取并抽象。"
+    }
+  ],
+  "not_for_training": true
+}

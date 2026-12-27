@@ -1,0 +1,55 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_2505",
+  "chapter_no": 2505,
+  "title": "回去背锅",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 199435,
+    "end_line": 199509
+  },
+  "version": "book06.semantic.v2.full_coverage",
+  "visibility": "author_visible",
+  "confidence": "pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "完整读取后的结构候选，抽象本章行动、阻力和后果。",
+  "protagonist_goal": "评估立新集团的底牌并决定是否接受其政治条件",
+  "protagonist_choice": "拒绝用搬迁市一中换取表面平息，决定回去承担风险以换取市委支持",
+  "obstacle": "杨志杰掌握传播和地方关系，江龙军不愿放弃南山新区目标，单纯妥协也不能消除刑责",
+  "opposing_force": "立新集团以死伤事件为筹码的政治施压",
+  "causal_chain": [
+    "秦峰推断对方用事件逼迁学校",
+    "他分析仅让步不能替代抓捕和追责",
+    "确认自己必须回去与对方硬碰硬",
+    "把替江龙军担责视作换取省市支持的筹码"
+  ],
+  "ending_change": "秦峰明确愿意返沙洲背负责任，但将要求市委提供全力支持",
+  "cost_or_constraint": "主动承担可能带来政治处分，但换来处理危机的行动权限",
+  "next_pressure": "他需要先在省里建立保护，再与市委谈授权",
+  "generalizable_rule_candidate": "让主角承担代价换取行动权，比无条件妥协更能保持冲突张力",
+  "coverage_method": "full_source_chapter_read_first_pass",
+  "source_read_coverage": 1,
+  "source_lines_read": 75,
+  "source_chars_read": 2244,
+  "source_blocks": [
+    {
+      "start_line": 199435,
+      "end_line": 199509,
+      "status": "read_and_analyzed_first_pass"
+    }
+  ],
+  "evidence_refs": [
+    {
+      "start_line": 199435,
+      "end_line": 199509,
+      "abstract_evidence": "完整正文已读取并抽象。"
+    }
+  ],
+  "not_for_training": true
+}
