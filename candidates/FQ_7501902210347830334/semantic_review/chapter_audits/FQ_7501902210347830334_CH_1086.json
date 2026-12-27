@@ -1,0 +1,57 @@
+{
+  "schema_version": "semantic_chapter_card.v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_1086",
+  "chapter_no": 1086,
+  "chapter_title": "不是谣传",
+  "source_refs": [
+    {
+      "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+      "source_blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+      "start_line": 93646,
+      "end_line": 93728,
+      "read_scope": "full_nonblank_lines"
+    }
+  ],
+  "chapter_goal": "参加县级调研总结并获得对省委认可的官方确认",
+  "protagonist_desire": "把口头传言变成正式政治资本",
+  "protagonist_choice": "坐在中心镇首排并接受云彦昌公开点名",
+  "obstacle": "林海洲的失落和县内复杂的座次、功劳分配",
+  "opposing_force": "县级会议秩序、官方总结口径和竞争关系",
+  "actions": [
+    "进入县委大会议室就座",
+    "观察林海洲情绪与各单位位置",
+    "听取云彦昌总结并准备承担中心镇成绩"
+  ],
+  "reactions": [
+    "众人围绕李修远，林海洲难堪",
+    "云彦昌称其得到省委和市委高度认可"
+  ],
+  "turning_point": "会场确认李修远获得‘高度认可’",
+  "gain": "省委表扬与墨宝传闻被官方认证，政治地位显著提高",
+  "cost": "林海洲的敌意更明确，县内竞争升级",
+  "relationship_changes": [
+    "云彦昌公开背书，李修远与县内单位关系转强"
+  ],
+  "information_changes": [
+    "省级调研总结将由中心镇继续上报详细材料"
+  ],
+  "character_state_changes": [
+    "李修远的政治可见度、资源和责任随本章推进而变化"
+  ],
+  "foreshadowing_created": [
+    "会后利用认可拓展副县级以下人脉"
+  ],
+  "foreshadowing_resolved": [],
+  "world_rules_used": [
+    "体制内礼序、宣传、任职年限与人情关系规则"
+  ],
+  "ending_change": "会场确认李修远获得‘高度认可’",
+  "next_pressure": "会后利用认可拓展副县级以下人脉",
+  "confidence": 0.9,
+  "status": "candidate_first_pass",
+  "independent_review": "pending",
+  "human_approved": false,
+  "training_eligible": false,
+  "notes": "完整非空正文首轮候选；不是独立二审，不进入正式训练库。"
+}
