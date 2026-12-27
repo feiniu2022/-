@@ -1,0 +1,37 @@
+{
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0589",
+  "physical_sequence": 589,
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "chapter_first_line": 53323,
+    "chapter_last_line": 53407,
+    "evidence_lines": [
+      53333,
+      53353,
+      53373,
+      53403
+    ]
+  },
+  "comparison": {
+    "candidate_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0589.json",
+    "candidate_commit": "09248c2d04ca62967d23967b92de1a0ca5a36271",
+    "baseline_status": "candidate_needs_model_review"
+  },
+  "observed": {
+    "perspective_or_decision_owner": "李修远／拆迁小组／魏可／苏子莹",
+    "choice_and_obstacle": "李修远原想拒绝魏可宴请，得知苏子莹在场后同意；统计当日新增五十户后要求村干部参与后续动员。",
+    "consequence_or_change": "签约累计54/113，剩59户；主角从公开工程场景进入私人饭局。"
+  },
+  "interpretation": {
+    "certainty_boundary_or_cost": "54户是文本明确计数；剩余59户中可较易签约的十余户仅属估计。",
+    "possible_writing_rule": "用数量兑现阶段性回报，再转入关系变化。"
+  },
+  "verification_scope": "本批按完整章节范围定位来源证据；语义判断是有来源的初审，不是逐句独立二审。",
+  "review_status": "primary_source_evidence_audit",
+  "independent_review": "pending",
+  "training_eligible": false,
+  "human_approved": false
+}
