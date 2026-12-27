@@ -1,0 +1,37 @@
+{
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0581",
+  "physical_sequence": 581,
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "chapter_first_line": 52641,
+    "chapter_last_line": 52721,
+    "evidence_lines": [
+      52651,
+      52671,
+      52691,
+      52717
+    ]
+  },
+  "comparison": {
+    "candidate_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0581.json",
+    "candidate_commit": "09248c2d04ca62967d23967b92de1a0ca5a36271",
+    "baseline_status": "candidate_needs_model_review"
+  },
+  "observed": {
+    "perspective_or_decision_owner": "李修远／田宏／周建中",
+    "choice_and_obstacle": "李修远拒绝田宏放弃地块置换的特别做法，以统一规则和避免过度比较为由安排他在次日大会带头签约并通知各户。",
+    "consequence_or_change": "同时保留田宏的积极性和周建中的位置，公开动员时间、人员和地点确定。"
+  },
+  "interpretation": {
+    "certainty_boundary_or_cost": "田宏把通知任务理解为信任，但李修远并未承诺提拔。",
+    "possible_writing_rule": "不把积极表态直接兑换成权位，维持竞争的可持续边界。"
+  },
+  "verification_scope": "本批按完整章节范围定位来源证据；语义判断是有来源的初审，不是逐句独立二审。",
+  "review_status": "primary_source_evidence_audit",
+  "independent_review": "pending",
+  "training_eligible": false,
+  "human_approved": false
+}
