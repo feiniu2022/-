@@ -1,0 +1,36 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_1659",
+  "chapter_no": 1659,
+  "chapter_key": "chapter_1659",
+  "title": "“送礼”",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 125785,
+    "end_line": 125865
+  },
+  "version": "book06.semantic.v2",
+  "visibility": "author_visible",
+  "confidence": "limited_pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "秦峰应赵宏健邀请赴家宴，省级组织关系继续为宜安发展提供背景。",
+  "protagonist_goal": "处理““送礼””对应的组织荣誉、家庭责任或治安冲突",
+  "protagonist_choice": "把灾情回报转成新阶段的组织和家庭责任",
+  "obstacle": "秦峰应赵宏健邀请赴家宴",
+  "causal_chain": [
+    "秦峰应赵宏健邀请赴家宴",
+    "把灾情回报转成新阶段的组织和家庭责任",
+    "省级组织关系继续为宜安发展提供背景"
+  ],
+  "ending_change": "省级组织关系继续为宜安发展提供背景",
+  "cost_or_constraint": "本章选择带来组织、家庭或治安程序代价，需以后续证据核验",
+  "next_pressure": "下一章继续处理案件公正、家庭恢复或上级压力",
+  "generalizable_rule_candidate": "让灾情回报和治安冲突都落实到程序责任，避免身份自动替代证据",
+  "not_for_training": true
+}
