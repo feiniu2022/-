@@ -1,0 +1,37 @@
+{
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0522",
+  "physical_sequence": 522,
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "chapter_first_line": 47854,
+    "chapter_last_line": 47932,
+    "evidence_lines": [
+      47864,
+      47884,
+      47904,
+      47928
+    ]
+  },
+  "comparison": {
+    "candidate_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0522.json",
+    "candidate_commit": "09248c2d04ca62967d23967b92de1a0ca5a36271",
+    "baseline_status": "candidate_needs_model_review"
+  },
+  "observed": {
+    "perspective_or_decision_owner": "李修远／王志行／侯鹏",
+    "choice_and_obstacle": "在退耕还林会议上，李修远不接王志行挑衅，提出以沙棘、酸枣等经济作物和产业支撑替代单纯加补贴；拒绝接手具体工作。",
+    "consequence_or_change": "李修远获得侯鹏认可，王志行被公开压回原岗位，中心镇得到一条可继续研究的思路。"
+  },
+  "interpretation": {
+    "certainty_boundary_or_cost": "经济作物是否适配本地、能否落地未验证；李修远仅提出方向。",
+    "possible_writing_rule": "让主角用可推广的产业逻辑赢得话语权，而不是只靠讽刺。"
+  },
+  "verification_scope": "本批按完整章节范围定位来源证据；语义判断是有来源的初审，不是逐句独立二审。",
+  "review_status": "primary_source_evidence_audit",
+  "independent_review": "pending",
+  "training_eligible": false,
+  "human_approved": false
+}
