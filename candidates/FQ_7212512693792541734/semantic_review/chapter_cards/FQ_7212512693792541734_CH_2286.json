@@ -1,0 +1,54 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_2286",
+  "chapter_no": 2286,
+  "chapter_key": "chapter_2286",
+  "title": "走出看守所",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 179286,
+    "end_line": 179382
+  },
+  "version": "book06.semantic.v2.full_coverage",
+  "visibility": "author_visible",
+  "confidence": "pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "主角离开看守所，与周茜重聚；他接受案件可能引发的政治影响，但不再被关押，家庭情感先于职位恢复。",
+  "protagonist_goal": "在获释后重建家庭信任并面对失去职位的后果",
+  "protagonist_choice": "拥抱周茜、承认这段时间给家人造成的伤害，不急着讨论复职",
+  "obstacle": "长时间隔离、司法阴影和家庭成员的情绪积压",
+  "causal_chain": [
+    "长时间隔离、司法阴影和家庭成员的情绪积压",
+    "拥抱周茜、承认这段时间给家人造成的伤害，不急着讨论复职",
+    "主角恢复自由但职位未定，家庭成为最直接的情绪修复场"
+  ],
+  "ending_change": "主角恢复自由但职位未定，家庭成为最直接的情绪修复场",
+  "cost_or_constraint": "本批已完整读取章节源文首轮；抽象卡不复制原文，仍待独立二审与人工复核。",
+  "next_pressure": "接下来需要解释无罪释放的证据基础和省级责任处理",
+  "generalizable_rule_candidate": "释放场景应同时交代情感回归和制度后果未完",
+  "coverage_method": "full_source_chapter_read_first_pass",
+  "source_read_coverage": 1,
+  "source_lines_read": 97,
+  "source_chars_read": 2289,
+  "source_blocks": [
+    {
+      "start_line": 179286,
+      "end_line": 179382,
+      "status": "read_and_analyzed_first_pass"
+    }
+  ],
+  "evidence_refs": [
+    {
+      "start_line": 179286,
+      "end_line": 179382,
+      "abstract_evidence": "完整章节正文已读取；本卡依据章节全段的起始状态、行动选择、对抗反应与结束状态抽象。"
+    }
+  ],
+  "not_for_training": true
+}

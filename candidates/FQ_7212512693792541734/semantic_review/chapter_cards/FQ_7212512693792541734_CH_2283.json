@@ -1,0 +1,54 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_2283",
+  "chapter_no": 2283,
+  "chapter_key": "chapter_2283",
+  "title": "新的情况",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 178995,
+    "end_line": 179101
+  },
+  "version": "book06.semantic.v2.full_coverage",
+  "visibility": "author_visible",
+  "confidence": "pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "严文亮的出现让主角意识到案情可能有新变化；胡佳芸来探视并关心他的生活，主角避免让她陷入过度担忧。",
+  "protagonist_goal": "在获知程序转机之前保持情绪稳定并保护支持者",
+  "protagonist_choice": "不急于追问审查内幕，先接受探视和等待正式信息",
+  "obstacle": "案件已移送司法、严文亮异常到访和家属情绪压力",
+  "causal_chain": [
+    "案件已移送司法、严文亮异常到访和家属情绪压力",
+    "不急于追问审查内幕，先接受探视和等待正式信息",
+    "主角判断案件不再按原计划快速推进，但仍无法确认结果"
+  ],
+  "ending_change": "主角判断案件不再按原计划快速推进，但仍无法确认结果",
+  "cost_or_constraint": "本批已完整读取章节源文首轮；抽象卡不复制原文，仍待独立二审与人工复核。",
+  "next_pressure": "胡佳芸会说明省级层面的严重后果和新调查方向",
+  "generalizable_rule_candidate": "人物在未知转机前的克制能保留悬念与真实感",
+  "coverage_method": "full_source_chapter_read_first_pass",
+  "source_read_coverage": 1,
+  "source_lines_read": 107,
+  "source_chars_read": 2330,
+  "source_blocks": [
+    {
+      "start_line": 178995,
+      "end_line": 179101,
+      "status": "read_and_analyzed_first_pass"
+    }
+  ],
+  "evidence_refs": [
+    {
+      "start_line": 178995,
+      "end_line": 179101,
+      "abstract_evidence": "完整章节正文已读取；本卡依据章节全段的起始状态、行动选择、对抗反应与结束状态抽象。"
+    }
+  ],
+  "not_for_training": true
+}

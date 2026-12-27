@@ -1,0 +1,54 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_2287",
+  "chapter_no": 2287,
+  "chapter_key": "chapter_2287",
+  "title": "担心",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 179383,
+    "end_line": 179509
+  },
+  "version": "book06.semantic.v2.full_coverage",
+  "visibility": "author_visible",
+  "confidence": "pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "主角与周茜见面后面对多个关心他的朋友和复杂旧情，周茜用半开玩笑的方式承认她们的付出，也提醒主角处理好边界。",
+  "protagonist_goal": "在重获自由后重新安置多方关系并接受家庭边界",
+  "protagonist_choice": "与关心者见面但接受周茜对关系边界的明确提醒",
+  "obstacle": "朋友和旧情人的照护投入、婚姻信任和主角的情感欠账",
+  "causal_chain": [
+    "朋友和旧情人的照护投入、婚姻信任和主角的情感欠账",
+    "与关心者见面但接受周茜对关系边界的明确提醒",
+    "主角的支持网络重新聚拢，但婚姻边界被周茜明确标注"
+  ],
+  "ending_change": "主角的支持网络重新聚拢，但婚姻边界被周茜明确标注",
+  "cost_or_constraint": "本批已完整读取章节源文首轮；抽象卡不复制原文，仍待独立二审与人工复核。",
+  "next_pressure": "他会去探望朋友并处理过去的经济与情感承诺",
+  "generalizable_rule_candidate": "修复关系不等于恢复旧秩序，要给边界和责任留下位置",
+  "coverage_method": "full_source_chapter_read_first_pass",
+  "source_read_coverage": 1,
+  "source_lines_read": 127,
+  "source_chars_read": 2304,
+  "source_blocks": [
+    {
+      "start_line": 179383,
+      "end_line": 179509,
+      "status": "read_and_analyzed_first_pass"
+    }
+  ],
+  "evidence_refs": [
+    {
+      "start_line": 179383,
+      "end_line": 179509,
+      "abstract_evidence": "完整章节正文已读取；本卡依据章节全段的起始状态、行动选择、对抗反应与结束状态抽象。"
+    }
+  ],
+  "not_for_training": true
+}
