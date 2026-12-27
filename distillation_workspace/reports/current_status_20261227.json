@@ -1,17 +1,88 @@
 {
-  "generated_at": "2026-12-27T14:14:53+08:00",
-  "project": "WritingOS-Agent v1.0",
-  "source_repo": "feiniu2022/fanqie-novel-fulltext",
-  "distillation_repo": "feiniu2022/-",
-  "branch": "recovery-distill-20261227",
-  "executor_status": "unavailable",
-  "write_policy": "主代理统一落盘；子代理只返回分析，避免隔离挂载写入失败",
-  "existing_artifacts": {
-    "first_book": "FQ_7646327973087300670",
-    "processed_chapters": 7,
-    "verified_chapters": 6,
-    "status": "partial"
+  "project": "WritingOS-Agent",
+  "generated_at": "2026-12-28T03:09:00+08:00",
+  "stage": "candidate_semantic_audit_and_source_qa",
+  "new_full_book_completed": 0,
+  "new_candidate_chapters": 180,
+  "independent_checks": {
+    "chapters_full_qa_book01": 15,
+    "key_claim_samples_book04": 30,
+    "key_claim_samples_book07": 30
   },
-  "new_book_completed": 0,
-  "note": "本报告只记录真实状态，不把模型调用或任务启动当作完成"
+  "books": [
+    {
+      "id": "FQ_7646327973087300670",
+      "branch": "distill-book01-20261228",
+      "structural_files": 412,
+      "source_qa": 15,
+      "requires_correction": 14,
+      "pass_with_note": 1,
+      "correction_proposals": 5,
+      "commit": "62cbf006d72d1d290f72009dbbf5f4a835fe23e3",
+      "next": "remaining correction proposals within 1–15, then 16–30 source QA"
+    },
+    {
+      "id": "FQ_7501902210347830334",
+      "branch": "distill-book02-20261228",
+      "structural_files": 1764,
+      "latest_candidate_range": "91–150",
+      "new_candidate_chapters": 60,
+      "next_unreviewed": 151,
+      "remaining": 1614,
+      "commit": "c51828cbda6b5513272b48309f87f7b7203b8911"
+    },
+    {
+      "id": "FQ_7670623561408597016",
+      "branch": "semantic-review-book04-20261228",
+      "structural_files": 280,
+      "independent_sample": 30,
+      "supported": 14,
+      "needs_revision": 12,
+      "insufficient": 4,
+      "commit": "a37111b4de469848c8342430ea6b6ddaf38c155f",
+      "correction_batch": "pending confirmation"
+    },
+    {
+      "id": "FQ_7326876174989134910",
+      "branch": "semantic-review-book05-20261228",
+      "candidate_processed": 870,
+      "total": 977,
+      "new_candidates": 60,
+      "failed": 1,
+      "remaining": 107,
+      "training_eligible": false,
+      "status": "rights_review_required",
+      "commit": "dd3a3491bfda660515db30b21c4704cafb28624d",
+      "note": "Old candidate batch 781–810 has repeated template fields; prior verified counters do not establish semantic pass. Source rights conflict at physical seq861; paused."
+    },
+    {
+      "id": "FQ_7212512693792541734",
+      "branch": "semantic-review-book06-20261228",
+      "candidate_processed": 810,
+      "total": 3632,
+      "new_candidates": 60,
+      "remaining": 2822,
+      "failed": 0,
+      "independent_review": "pending",
+      "commit": "8f4255eb6a55f0cf511b85f8d5c6a23f052da13e",
+      "next": 811
+    },
+    {
+      "id": "FQ_7645556324868049945",
+      "branch": "semantic-review-book07-20261228",
+      "candidate_processed": 317,
+      "independent_sample": 30,
+      "supported": 24,
+      "needs_revision": 4,
+      "needs_clarification": 2,
+      "corrections": 6,
+      "commit": "85794350824ddbccc5a9be3f09dab81b77f23d76"
+    }
+  ],
+  "environment": {
+    "cloud": "offline",
+    "windows": "online_not_attached",
+    "persistence": "GitHub candidate branches"
+  },
+  "note": "Candidate files are not accepted training data. No external model or formal training acceptance claimed; no original long passages stored."
 }
