@@ -15,12 +15,12 @@
   "source_chars": 4012975,
   "declared_chapters": 1761,
   "parsed_chapters": 1764,
-  "processed_chapters": 1260,
+  "processed_chapters": 1350,
   "failed_chapters": 0,
   "skipped_chapters": 0,
   "stage_size": 15,
-  "stage_count": 19,
-  "source_coverage": 0.7142857142857143,
+  "stage_count": 20,
+  "source_coverage": 0.7653061224489796,
   "metadata_conflicts": [
     "catalog_chapter_count_outdated",
     "source_header_title_alias"
@@ -33,7 +33,7 @@
   "distillation_version": "v1.0-structure-preparse",
   "prompt_version": "gpt-6.2-astra-ultra-structural-preparse-v1",
   "notes": [
-    "第1–90章为详细结构卡，第91–1260章为结构预解析卡，均已独立核验源边界；91–1260章需语义模型复核。",
+    "第1–90章为详细结构卡，第91–1350章为结构预解析卡，均已独立核验源边界；91–1350章需语义模型复核。",
     "未复制正文；整书尚未完成。",
     "当前分支基于 recovery HEAD，未重复写入已有1–90章。"
   ]
