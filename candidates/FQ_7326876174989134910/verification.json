@@ -1,0 +1,73 @@
+{
+  "book_id": "FQ_7326876174989134910",
+  "verification_version": "book05.independent-verification.v1",
+  "checks": [
+    {
+      "name": "source_identity",
+      "pass": true,
+      "detail": "main:59a79317c8915975cebf2ab32b670b4b6b1e5018"
+    },
+    {
+      "name": "anchored_heading_parse",
+      "pass": true,
+      "detail": "977 physical sections"
+    },
+    {
+      "name": "numbered_unique",
+      "pass": true,
+      "detail": "910 numbered headers, 909 unique"
+    },
+    {
+      "name": "duplicate_number_recorded",
+      "pass": true,
+      "detail": "duplicate 55 retained"
+    },
+    {
+      "name": "missing_number_recorded",
+      "pass": true,
+      "detail": "223,229,255,514,518,697,717,747,759,869"
+    },
+    {
+      "name": "extras_separated",
+      "pass": true,
+      "detail": "67 extra sections"
+    },
+    {
+      "name": "card_spans_cover_sections",
+      "pass": true,
+      "detail": "all cards linked to source offsets"
+    },
+    {
+      "name": "no_raw_body_in_card",
+      "pass": true,
+      "detail": "abstract fields only"
+    },
+    {
+      "name": "header_mismatch_flagged",
+      "pass": true,
+      "detail": "declared 982 vs physical 977"
+    }
+  ],
+  "independent_recheck": {
+    "parser_method": "second pass over same source with anchored ^heading regex",
+    "physical_sections": 977,
+    "numbered_headers": 910,
+    "extra_headers": 67,
+    "duplicate_numbers": [
+      55
+    ],
+    "missing_numbers": [
+      223,
+      229,
+      255,
+      514,
+      518,
+      697,
+      717,
+      747,
+      759,
+      869
+    ]
+  },
+  "status": "pass_with_metadata_note"
+}

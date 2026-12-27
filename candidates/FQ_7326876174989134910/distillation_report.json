@@ -1,0 +1,86 @@
+{
+  "report_version": "book05.distillation-report.v1",
+  "book_id": "FQ_7326876174989134910",
+  "title": "天眼风水师",
+  "source": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/05_天眼风水师_7326876174989134910.txt",
+    "blob_sha": "59a79317c8915975cebf2ab32b670b4b6b1e5018",
+    "actual_chars": 1538633,
+    "header_declared_chars": 1121945,
+    "header_declared_chapters": 982
+  },
+  "counts": {
+    "physical_sections": 977,
+    "numbered_headers": 910,
+    "numbered_unique": 909,
+    "extra_headers": 67,
+    "max_number": 919,
+    "duplicate_numbers": [
+      55
+    ],
+    "missing_numbers": [
+      223,
+      229,
+      255,
+      514,
+      518,
+      697,
+      717,
+      747,
+      759,
+      869
+    ],
+    "body_ge_30_chars": 975,
+    "short_or_empty_sections": 2
+  },
+  "verification": {
+    "independent_parser": "same anchored line-heading parser rerun over source",
+    "header_vs_physical_delta": 5,
+    "numbered_sequence_coverage": "909/919",
+    "no_missing_sections_filled": true,
+    "raw_body_not_embedded": true,
+    "all_cards_have_source_span": true,
+    "known_limitations": [
+      "标题声明982章与源文件可识别977段不一致",
+      "编号缺失10项且55号重复，未擅自补写",
+      "短段2项仍保留为卡片并标记"
+    ]
+  },
+  "topic_distribution": {
+    "风水": 3122,
+    "命理": 5988,
+    "修行": 10909,
+    "关系": 3410,
+    "事业": 4502,
+    "旅行": 1373,
+    "教学": 3301,
+    "冲突": 2258,
+    "选择": 1583,
+    "健康": 2125
+  },
+  "recurring_entities": [
+    "师父",
+    "杜乐",
+    "青牛师父",
+    "君君",
+    "父母",
+    "陈锋",
+    "三合",
+    "吉月",
+    "智策师父",
+    "隐师父",
+    "阿茵",
+    "老道儿",
+    "粉丝",
+    "大嘴师父",
+    "陈总",
+    "小智",
+    "古拉",
+    "何香",
+    "艾伦",
+    "阿隆"
+  ],
+  "status": "completed_with_metadata_note"
+}
