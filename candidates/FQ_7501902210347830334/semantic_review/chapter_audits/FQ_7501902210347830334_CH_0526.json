@@ -1,0 +1,37 @@
+{
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0526",
+  "physical_sequence": 526,
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "chapter_first_line": 48198,
+    "chapter_last_line": 48280,
+    "evidence_lines": [
+      48208,
+      48228,
+      48248,
+      48276
+    ]
+  },
+  "comparison": {
+    "candidate_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0526.json",
+    "candidate_commit": "09248c2d04ca62967d23967b92de1a0ca5a36271",
+    "baseline_status": "candidate_needs_model_review"
+  },
+  "observed": {
+    "perspective_or_decision_owner": "李修远／周建中／王永华",
+    "choice_and_obstacle": "李修远要求王永华在资金不足时继续承担项目责任，并以“大局”与能力标准压住其情绪；随后在饭桌上警告周建中偏袒姓周村民。",
+    "consequence_or_change": "王永华留下继续干但承担垫资压力，周建中受到涉及前任入狱的强烈警告；施工纪律被重新收紧。"
+  },
+  "interpretation": {
+    "certainty_boundary_or_cost": "“有实力合作公司”实际指向垫资能力，是李修远的隐含要求；周建中是否改正待观察。",
+    "possible_writing_rule": "把资金诉求转成政治忠诚测试，同时用饭桌上的轻声威胁造成后果感。"
+  },
+  "verification_scope": "本批按完整章节范围定位来源证据；语义判断是有来源的初审，不是逐句独立二审。",
+  "review_status": "primary_source_evidence_audit",
+  "independent_review": "pending",
+  "training_eligible": false,
+  "human_approved": false
+}
