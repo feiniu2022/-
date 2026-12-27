@@ -1,0 +1,69 @@
+{
+  "schema_version": "semantic_review.checkpoint.v1",
+  "book_id": "FQ_7645556324868049945",
+  "review_branch": "semantic-review-book07-20261228",
+  "scope": {
+    "physical_start": 1,
+    "physical_end": 210,
+    "latest_batch_start": 181,
+    "latest_batch_end": 210
+  },
+  "source_blob_sha": "55ff33f1770bdabaa2d2eb546428e0de4b9931f5",
+  "existing_structure_cards": "reused_only",
+  "covered_chapters": 210,
+  "latest_batch_covered": 30,
+  "failed_chapters": [],
+  "needs_revision_chapters": [
+    13,
+    44,
+    85,
+    120,
+    193
+  ],
+  "latest_batch_needs_revision_chapters": [
+    193
+  ],
+  "high_priority_revision_chapters": [
+    73,
+    74,
+    75,
+    77,
+    79,
+    80,
+    81,
+    83,
+    84,
+    86,
+    100,
+    108,
+    109,
+    111,
+    112,
+    113,
+    114,
+    115,
+    132,
+    133,
+    134,
+    135,
+    140,
+    143,
+    153,
+    169,
+    188,
+    192,
+    194,
+    195,
+    197,
+    203,
+    204
+  ],
+  "pass_with_notes_chapters": 205,
+  "status": "semantic_review_completed_with_revision_notes",
+  "method": "abstract semantic audit; does not replace structural cards or claim final literary quality",
+  "next_scope": "211-240",
+  "batch_files": [
+    "semantic_review/chunk_0181_0210.jsonl"
+  ],
+  "note": "Critical chapter 193 adds attempted abduction. High priorities cover surveillance, assault, consent and capital risk."
+}
