@@ -1,0 +1,37 @@
+{
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0532",
+  "physical_sequence": 532,
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "chapter_first_line": 48678,
+    "chapter_last_line": 48756,
+    "evidence_lines": [
+      48688,
+      48708,
+      48728,
+      48752
+    ]
+  },
+  "comparison": {
+    "candidate_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0532.json",
+    "candidate_commit": "09248c2d04ca62967d23967b92de1a0ca5a36271",
+    "baseline_status": "candidate_needs_model_review"
+  },
+  "observed": {
+    "perspective_or_decision_owner": "张兴国／李修远／中心镇各部门",
+    "choice_and_obstacle": "李修远接受迎检会议安排，即使不愿离开村里也按政治程序回镇；规划局实勘被推迟，各部门进入材料、卫生和学习笔记冲刺。",
+    "consequence_or_change": "迎检成为短期最高优先级，煤林村规划暂停一到两天；张兴国重新获得统一调度的公开场景。"
+  },
+  "interpretation": {
+    "certainty_boundary_or_cost": "省委领导是否到中心镇未知；会议要求并不等于全部准备真实完成。",
+    "possible_writing_rule": "用外部检查打断主线，制造项目与组织任务的时间冲突。"
+  },
+  "verification_scope": "本批按完整章节范围定位来源证据；语义判断是有来源的初审，不是逐句独立二审。",
+  "review_status": "primary_source_evidence_audit",
+  "independent_review": "pending",
+  "training_eligible": false,
+  "human_approved": false
+}
