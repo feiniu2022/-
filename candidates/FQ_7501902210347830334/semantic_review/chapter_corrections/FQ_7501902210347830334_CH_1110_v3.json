@@ -1,0 +1,281 @@
+{
+  "schema_version": "semantic-card-correction-v3",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_1110",
+  "chapter_no": 1110,
+  "chapter_title": "镇里就交给您了",
+  "title": "镇里就交给您了",
+  "source_refs": [
+    {
+      "source_path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+      "source_blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+      "start_line": 95410,
+      "end_line": 95490
+    }
+  ],
+  "source_read_scope": "all_nonblank_lines",
+  "source_bounds": {
+    "heading_line": 95410,
+    "first_body_line": 95412,
+    "last_body_line": 95486,
+    "separator_line": 95489,
+    "physical_lines": 81,
+    "nonblank_lines_including_heading_and_separator": 40,
+    "next_chapter_heading_line": 95491
+  },
+  "review_mode": "primary_source_evidence_audit_correction_after_independent_feedback",
+  "candidate_version": "v3",
+  "review_status": "needs_review",
+  "independent_review": "pending",
+  "human_approved": false,
+  "training_eligible": false,
+  "supersedes": {
+    "card_path": "candidates/FQ_7501902210347830334/semantic_review/chapter_corrections/FQ_7501902210347830334_CH_1110_v2.json",
+    "card_blob_sha": "a8b197c9fe1c9baf9df80b858b3dad8d2a13257a",
+    "candidate_version": "v2",
+    "prior_boundary_status": "passed",
+    "prior_semantic_status": "needs_revision",
+    "original_candidate_path": "candidates/FQ_7501902210347830334/semantic_review/chapters1091_1110_semantic_cards.jsonl",
+    "original_candidate_blob_sha": "7c03ec6bf4a13697d3c0e289a0a9a8fd9d60768a",
+    "original_candidate_status": "invalid_due_to_next_chapter_contamination",
+    "prior_versions_preserved": true
+  },
+  "chapter_goal": "在保留本镇应急力量的同时，使自组织救援队尽快前往失联人物所在乡",
+  "protagonist_desire": "尽快寻找失联的县委书记，并尽量避免本镇防汛指挥和人员出现缺口",
+  "protagonist_choice": "李将本镇事务托付镇书记，明确要求戚负责人点选十二人随行，戚实际点选；李拒绝戚随行的请求并将他和其余人员留在镇内",
+  "obstacle": "降雨、灾情未明和离开本镇可能带来的履职风险；县级紧急会议已通知、排定7:30，当前不能确认会议实际召开或县级救援队是否已经出发",
+  "opposing_force": "本镇留守责任、未知灾情与缺少现场信息；县级救援状态未知，使自主行动面临时间与协调上的不确定性",
+  "actions": [
+    "将镇内事务交由镇书记承担，随后乘车前往人员集合点",
+    "向民兵队伍说明失联及可能发生滑坡的情况，允许不愿跨辖区参与者退出",
+    "李下令由戚负责人点名选出十二人并安排两辆车，戚实际完成点选",
+    "拒绝戚的随行请求，要求其与余下人员留在本镇承担应急职责",
+    "全员上车并出发，王维持原有驾驶安排",
+    "出发后先后联系县政府办相关人员询问县级会议及救援情况",
+    "尝试联系李博阳和云彦昌，均未接通；李随后基于个人信任和协调权限判断，联系县委办负责人沈协调当地接应",
+    "向沈提出安排当地人员在乡里等候并带队前往现场的请求，本章无答复或确认"
+  ],
+  "reactions": [
+    "张对李的决定和担当感到沉重，并肯定其重情；另对失联结果可能导致的县内人事波动作出个人设想，并未成为已发生事实",
+    "戚和王在李当众说明情况时才知道失联消息；民兵无人明确退出",
+    "戚主动提出随行，最终服从留守安排",
+    "黄向李说明会议通知与救援联络情况，但无法确认救援队是否已经出发；庞的回复亦未给出明确出发证据"
+  ],
+  "turning_point": "李先使车辆与突击队实际出发（95460–95462）；离镇后才逐一询问县级状况，并从回复措辞推断县级救援队尚未出发（95464–95474）；该推断尚未经独立确认",
+  "gain": "已经组织十二名民兵和车辆实际出发；镇内仍有人留守并安排应急力量。尚无抵达现场、找到目标或成功救援的结果",
+  "cost": "李已实际离开中心镇；张判断如果本镇随后发生情况，此时未经命令离开可能构成履职风险。不能把风险写成已发生失职或处分。张对县内人事波动的推想亦不是李已承担的处罚",
+  "relationship_changes": [
+    "本章没有足够证据认定张与李的既有关系发生改变；张仅在内心肯定李重情和担当",
+    "李与戚完成任务分配，戚服从留守安排；不据此推断双方私人关系变化",
+    "王沿用驾驶安排随队出发，未出现新的私人关系或身份变化"
+  ],
+  "information_changes": [
+    "李在集合前已经知道云彦昌失联；集合时向民兵说明失联及可能发生滑坡，具体灾情未知",
+    "戚和王在李当众说明时才得知失联消息；不能将主角的既有知情误记为本章新增知情",
+    "黄报告县级紧急会议已通知、预定7:30，救援队已联络；会议是否实际召开、救援队是否已经出发均未确定",
+    "李依据庞的模糊回复推断县级救援队还未出发，这是角色判断而非已核实事实",
+    "李尝试联系李博阳和云彦昌但未成功。随后对沈的可信度与协调地位作出自己的判断；对其他县级人员潜在动机的疑虑也只能归于李的想法",
+    "本章结尾向沈请求安排当地接应人员，尚未得到回复，人员身份尚未确定"
+  ],
+  "character_state_changes": [
+    {
+      "role": "李（主角）",
+      "change": "从已有失联消息转入完成镇内交接、组织人员并实际出发；此后才获县级进度信息并作出尚未出发的推断",
+      "source_lines": [
+        95420,
+        95442,
+        95450,
+        95460,
+        95462,
+        95464,
+        95474
+      ]
+    },
+    {
+      "role": "镇书记张",
+      "change": "接受镇内事务托付，对李的担当表现出肯定；关于潜在人事变化仅属其个人设想，不表示关系状态改变",
+      "source_lines": [
+        95420,
+        95426,
+        95428,
+        95432,
+        95434,
+        95436
+      ]
+    },
+    {
+      "role": "武装负责人戚",
+      "change": "从不知失联情况变为知情，依李指示实际点选十二人，随后接受留守任务",
+      "source_lines": [
+        95444,
+        95450,
+        95452,
+        95454,
+        95456,
+        95458
+      ]
+    },
+    {
+      "role": "驾驶员王",
+      "change": "当众获知失联消息；继续履行驾驶安排，未产生新的职务或关系状态",
+      "source_lines": [
+        95422,
+        95424,
+        95446,
+        95462
+      ]
+    }
+  ],
+  "foreshadowing_created": [
+    "当地接应协调请求到章末尚无答复",
+    "李已经离开中心镇，若本镇随后发生情况则可能出现履职冲突；本章未发生该后果"
+  ],
+  "foreshadowing_resolved": [],
+  "world_rules_used": [
+    "跨辖区行动与本镇留守职责同时存在，人员和权限须作明确分配",
+    "主角在协调当地接应时考虑不同县办人员的职位与实际协调能力，这只是其本次选择依据"
+  ],
+  "ending_change": "李的救援队已离镇出发，本镇留守人员已作安排；失联对象仍无法联系。主角已向县委办负责人提出协调接应的请求，尚未收到答复",
+  "next_pressure": "如何得到当地接应并获得灾情、失联人员的可核实状态；县级救援和本镇留守风险仍属未决事项",
+  "unresolved_questions": [
+    "失联人员状态及真实灾情",
+    "县级会议是否实际召开、县级救援队是否实际出发",
+    "沈是否答应协调当地接应以及接应者身份",
+    "本镇留守期间是否发生情况"
+  ],
+  "source_evidence": [
+    {
+      "lines": [
+        95416,
+        95418,
+        95420
+      ],
+      "supports": [
+        "obstacle",
+        "protagonist_choice",
+        "cost"
+      ],
+      "evidence_type": "actual_handoff_and_conditional_risk"
+    },
+    {
+      "lines": [
+        95426,
+        95428,
+        95430,
+        95432,
+        95434,
+        95436
+      ],
+      "supports": [
+        "reactions",
+        "relationship_changes",
+        "cost"
+      ],
+      "evidence_type": "张的态度与设想；不作已发生人事变化或处分"
+    },
+    {
+      "lines": [
+        95438,
+        95440,
+        95442,
+        95444,
+        95446,
+        95448
+      ],
+      "supports": [
+        "information_changes",
+        "reactions",
+        "actions"
+      ],
+      "evidence_type": "主角报告已知情况及戚、王此时获知"
+    },
+    {
+      "lines": [
+        95450,
+        95452,
+        95454,
+        95456,
+        95458
+      ],
+      "supports": [
+        "protagonist_choice",
+        "actions",
+        "character_state_changes",
+        "gain"
+      ],
+      "evidence_type": "李下令、戚实际点选并接受留守"
+    },
+    {
+      "lines": [
+        95422,
+        95424,
+        95460,
+        95462
+      ],
+      "supports": [
+        "turning_point",
+        "actions",
+        "gain",
+        "relationship_changes"
+      ],
+      "evidence_type": "车辆与队伍实际出发，驾驶安排延续"
+    },
+    {
+      "lines": [
+        95464,
+        95466,
+        95468,
+        95470,
+        95472,
+        95474
+      ],
+      "supports": [
+        "information_changes",
+        "turning_point",
+        "obstacle",
+        "reactions"
+      ],
+      "evidence_type": "会议预定时间、已联系救援以及出发状态未知；角色推断不等于证实"
+    },
+    {
+      "lines": [
+        95476,
+        95478,
+        95480,
+        95482
+      ],
+      "supports": [
+        "actions",
+        "information_changes"
+      ],
+      "evidence_type": "联系失联者失败；李的可信度判断和潜在动机疑虑，非他人已证实动机"
+    },
+    {
+      "lines": [
+        95484,
+        95486
+      ],
+      "supports": [
+        "actions",
+        "ending_change",
+        "next_pressure",
+        "world_rules_used"
+      ],
+      "evidence_type": "向沈提出接应安排请求，职位协调能力为李的选择依据，无答复"
+    }
+  ],
+  "confidence": 0.95,
+  "confidence_note": "对本次按源行和复核反馈完成的纠偏表示初审把握；新卡尚未独立核验，不是正式卡或训练数据。",
+  "revision_basis": "独立复核确认95410–95490边界正确，但要求区分实际事件、人物判断、信息知情变化和未完成的请求；本候选落实反馈，尚待独立复核。",
+  "revision_change_log": [
+    "明确县级会议通知时间与未核实执行状态",
+    "校准实际出发和通话的发生顺序",
+    "区分实际离镇和附条件履职风险；不写成处分",
+    "将张的态度与人事设想、王的原驾驶安排从关系变化中分离",
+    "明确不同角色知情的先后、救援队出发只是主角推断、接应仍是请求",
+    "明确李发令、戚点选十二人",
+    "补充未通电话、联系沈的原因及角色主观疑虑范围",
+    "新增对应证据行"
+  ],
+  "created_at": "2026-12-27T22:06:53.522Z"
+}
