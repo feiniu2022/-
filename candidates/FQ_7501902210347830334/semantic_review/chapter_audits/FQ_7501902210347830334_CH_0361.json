@@ -1,0 +1,41 @@
+{
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0361",
+  "physical_sequence": 361,
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "chapter_first_line": 33235,
+    "chapter_last_line": 33325,
+    "evidence_lines": [
+      33247,
+      33257,
+      33267,
+      33277,
+      33287,
+      33297,
+      33307,
+      33317
+    ]
+  },
+  "comparison": {
+    "candidate_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0361.json",
+    "candidate_commit": "dceced1e20d8ff2a5623023aef0ec8a91147d3cb",
+    "baseline_status": "candidate_needs_model_review"
+  },
+  "observed": {
+    "perspective_or_decision_owner": "李修远／刘宏／罗毅",
+    "choice_and_obstacle": "年关礼物继续进入县长储藏间，主角分析礼物价值并接受罗毅的拜年饭局；他明确询问五千礼金的含义。",
+    "consequence_or_change": "人情往来被量化，主角开始主动辨别“正常礼节”和请托。"
+  },
+  "interpretation": {
+    "certainty_boundary_or_cost": "金额和习俗不能直接证明违规。",
+    "possible_writing_rule": "让礼物成为需要判断的信号，而非自动收受。"
+  },
+  "verification_scope": "本批按完整章节范围定位证据点；语义判断是有来源的初审，不是逐句独立二审。",
+  "review_status": "primary_source_evidence_audit",
+  "independent_review": "pending",
+  "training_eligible": false,
+  "human_approved": false
+}

@@ -1,0 +1,40 @@
+{
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0378",
+  "physical_sequence": 378,
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "chapter_first_line": 34888,
+    "chapter_last_line": 34984,
+    "evidence_lines": [
+      34900,
+      34910,
+      34920,
+      34930,
+      34950,
+      34960,
+      34970
+    ]
+  },
+  "comparison": {
+    "candidate_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0378.json",
+    "candidate_commit": "dceced1e20d8ff2a5623023aef0ec8a91147d3cb",
+    "baseline_status": "candidate_needs_model_review"
+  },
+  "observed": {
+    "perspective_or_decision_owner": "李修远／家人",
+    "choice_and_obstacle": "春节拜年和亲属关系展开，主角处理工作与家庭行程。",
+    "consequence_or_change": "节日让人物关系缓和。"
+  },
+  "interpretation": {
+    "certainty_boundary_or_cost": "拜年不等于交换承诺。",
+    "possible_writing_rule": "用节日节奏缓冲权力戏。"
+  },
+  "verification_scope": "本批按完整章节范围定位证据点；语义判断是有来源的初审，不是逐句独立二审。",
+  "review_status": "primary_source_evidence_audit",
+  "independent_review": "pending",
+  "training_eligible": false,
+  "human_approved": false
+}

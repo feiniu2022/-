@@ -1,0 +1,41 @@
+{
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0369",
+  "physical_sequence": 369,
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "chapter_first_line": 33985,
+    "chapter_last_line": 34073,
+    "evidence_lines": [
+      33997,
+      34007,
+      34017,
+      34027,
+      34037,
+      34047,
+      34057,
+      34067
+    ]
+  },
+  "comparison": {
+    "candidate_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0369.json",
+    "candidate_commit": "dceced1e20d8ff2a5623023aef0ec8a91147d3cb",
+    "baseline_status": "candidate_needs_model_review"
+  },
+  "observed": {
+    "perspective_or_decision_owner": "李修远／云彦昌／张兴国",
+    "choice_and_obstacle": "主角为县长准备礼物并以奖金购买保温杯，解释心意来源；中心镇干部等待汇报。",
+    "consequence_or_change": "礼物被包装成公开的感恩表达，县长对主角的信任上升。"
+  },
+  "interpretation": {
+    "certainty_boundary_or_cost": "领导接受礼物不等于所有礼物都合规。",
+    "possible_writing_rule": "将礼物设计为可解释的情感物件。"
+  },
+  "verification_scope": "本批按完整章节范围定位证据点；语义判断是有来源的初审，不是逐句独立二审。",
+  "review_status": "primary_source_evidence_audit",
+  "independent_review": "pending",
+  "training_eligible": false,
+  "human_approved": false
+}

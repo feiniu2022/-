@@ -1,0 +1,41 @@
+{
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0363",
+  "physical_sequence": 363,
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "chapter_first_line": 33409,
+    "chapter_last_line": 33499,
+    "evidence_lines": [
+      33421,
+      33431,
+      33441,
+      33451,
+      33461,
+      33471,
+      33481,
+      33491
+    ]
+  },
+  "comparison": {
+    "candidate_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0363.json",
+    "candidate_commit": "dceced1e20d8ff2a5623023aef0ec8a91147d3cb",
+    "baseline_status": "candidate_needs_model_review"
+  },
+  "observed": {
+    "perspective_or_decision_owner": "杨少妇／李修远",
+    "choice_and_obstacle": "年关单位礼物络绎不绝，杨少妇邀请主角参加聚餐；主角研究下基层文件和评选方式。",
+    "consequence_or_change": "年末礼物和干部流动成为下一阶段政策压力。"
+  },
+  "interpretation": {
+    "certainty_boundary_or_cost": "礼物未逐件判断，报名并非已被选。",
+    "possible_writing_rule": "把日常行政文件接到人物成长。"
+  },
+  "verification_scope": "本批按完整章节范围定位证据点；语义判断是有来源的初审，不是逐句独立二审。",
+  "review_status": "primary_source_evidence_audit",
+  "independent_review": "pending",
+  "training_eligible": false,
+  "human_approved": false
+}
