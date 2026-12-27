@@ -1,0 +1,36 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_1365",
+  "chapter_no": 1365,
+  "chapter_key": "chapter_1365",
+  "title": "尽快拿下他",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 105057,
+    "end_line": 105121
+  },
+  "version": "book06.semantic.v2",
+  "visibility": "author_visible",
+  "confidence": "moderate_pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "王炳荣只想拿全额工程款，秦峰让他尽快做出选择，以审查风险逼出谈判空间。",
+  "protagonist_goal": "处理“尽快拿下他”对应的关系边界、财政或班子冲突",
+  "protagonist_choice": "在资源不足中寻找项目和谈判空间",
+  "obstacle": "王炳荣只想拿全额工程款",
+  "causal_chain": [
+    "王炳荣只想拿全额工程款",
+    "在资源不足中寻找项目和谈判空间",
+    "以审查风险逼出谈判空间"
+  ],
+  "ending_change": "以审查风险逼出谈判空间",
+  "cost_or_constraint": "本章选择带来关系、财政或班子政治代价，需以后续证据核验",
+  "next_pressure": "下一章继续处理宜安的资源缺口、干部责任或关系边界",
+  "generalizable_rule_candidate": "在私人诱惑和公共责任之间保持边界，让公开决策产生可追踪后果",
+  "not_for_training": true
+}

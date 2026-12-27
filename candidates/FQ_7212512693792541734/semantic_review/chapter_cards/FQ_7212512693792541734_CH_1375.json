@@ -1,0 +1,36 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_1375",
+  "chapter_no": 1375,
+  "chapter_key": "chapter_1375",
+  "title": "志在必得",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 105779,
+    "end_line": 105833
+  },
+  "version": "book06.semantic.v2",
+  "visibility": "author_visible",
+  "confidence": "moderate_pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "秦峰带曹长胜对接瀚宇集团，自己负责常委会，建立招商与政治协调的双线分工。",
+  "protagonist_goal": "处理“志在必得”对应的关系边界、财政或班子冲突",
+  "protagonist_choice": "把民生责任转成公开立场并迫使班子面对后果",
+  "obstacle": "秦峰带曹长胜对接瀚宇集团",
+  "causal_chain": [
+    "秦峰带曹长胜对接瀚宇集团",
+    "把民生责任转成公开立场并迫使班子面对后果",
+    "建立招商与政治协调的双线分工"
+  ],
+  "ending_change": "建立招商与政治协调的双线分工",
+  "cost_or_constraint": "本章选择带来关系、财政或班子政治代价，需以后续证据核验",
+  "next_pressure": "下一章继续处理宜安的资源缺口、干部责任或关系边界",
+  "generalizable_rule_candidate": "在私人诱惑和公共责任之间保持边界，让公开决策产生可追踪后果",
+  "not_for_training": true
+}
