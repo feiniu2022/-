@@ -1,0 +1,56 @@
+{
+  "schema_version": "semantic_chapter_card.v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_1397",
+  "chapter_no": 1397,
+  "chapter_title": "停留在嘴上的规划",
+  "source_refs": [
+    {
+      "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+      "source_blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+      "start_line": 117579,
+      "end_line": 117659,
+      "read_scope": "full_nonblank_lines"
+    }
+  ],
+  "chapter_goal": "在不直接推荐邱佳的情况下保持对县委办主任人选的影响，并接受一项可控回报",
+  "protagonist_desire": "不给邱佳无偿支持，同时阻击袁强并让父亲获得衣锦还乡的机会",
+  "protagonist_choice": "明确县委办主任由云彦昌和组织部决定，只承诺有机会如实评价袁强；接受邱佳以镇里名义规划李家庄修路",
+  "obstacle": "邱佳想要李修远直接向云彦昌推荐，李建国又担心给儿子添麻烦",
+  "opposing_force": "岗位竞争、人情交换和基层项目的口头承诺",
+  "actions": [
+    "拒绝主动替邱佳说好话，保留公平公正的评价口径",
+    "允许父亲回村参与修路意见征集",
+    "指出花池镇规划尚未落纸，避免把口头表态当成既成事实"
+  ],
+  "reactions": [
+    "邱佳失望但接受‘顺手阻击袁强’；李建国因道路计划兴奋并愿意回村"
+  ],
+  "turning_point": "邱佳把修路作为隐性回报，李修远认可但提醒规划尚未落实",
+  "gain": "保留影响力和谈判筹码，父亲获得公开体面",
+  "cost": "对邱佳没有形成完整支持，未来可能需要再次交换",
+  "relationship_changes": [
+    "邱佳把李修远视为关键但非无条件盟友；李修远与父亲形成政治资源共享"
+  ],
+  "information_changes": [
+    "袁强能力不够可被如实评价；李家庄道路仍停留在口头规划阶段"
+  ],
+  "character_state_changes": [
+    "李修远在第1397章的政治可见度、资源与责任随本章选择发生变化"
+  ],
+  "foreshadowing_created": [
+    "袁强将找沈庆丰求情；花池镇需把修路计划写进正式规划"
+  ],
+  "foreshadowing_resolved": [],
+  "world_rules_used": [
+    "体制内人情、行政资源与基层财政约束共同决定项目和晋升"
+  ],
+  "ending_change": "邱佳离开后，李修远判断修路规划还没有真正落纸",
+  "next_pressure": "袁强向沈庆丰求救，李修远将被要求表态是否原谅",
+  "confidence": 0.9,
+  "status": "candidate_first_pass",
+  "independent_review": "pending",
+  "human_approved": false,
+  "training_eligible": false,
+  "notes": "完整非空正文首轮候选；不是独立二审，不进入正式训练库。"
+}
