@@ -1,0 +1,54 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_2308",
+  "chapter_no": 2308,
+  "chapter_key": "chapter_2308",
+  "title": "胡光祥调走了",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 181418,
+    "end_line": 181518
+  },
+  "version": "book06.semantic.v2.full_coverage",
+  "visibility": "author_visible",
+  "confidence": "pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "主角得知胡光祥被调离，原本期待半年后重返一线的希望动摇；他在家庭和组织安排之间重新衡量长期职业路径。",
+  "protagonist_goal": "确认保护网络变化后重新评估是否还能回到一线",
+  "protagonist_choice": "承认研究室可能成为长期归宿，并把判断延后而不是急于对抗",
+  "obstacle": "支持者调离、省委用人安排和主角对权力的依恋",
+  "causal_chain": [
+    "支持者调离、省委用人安排和主角对权力的依恋",
+    "承认研究室可能成为长期归宿，并把判断延后而不是急于对抗",
+    "主角第一次认真面对可能长期失去实权，家庭稳定与职业野心形成正面冲突"
+  ],
+  "ending_change": "主角第一次认真面对可能长期失去实权，家庭稳定与职业野心形成正面冲突",
+  "cost_or_constraint": "本批已完整读取章节源文首轮；抽象卡不复制原文，仍待独立二审与人工复核。",
+  "next_pressure": "周茜将表达她对长期家庭生活的真实期待",
+  "generalizable_rule_candidate": "职业低谷要用具体关系变化体现，而不是只写抽象失意",
+  "coverage_method": "full_source_chapter_read_first_pass",
+  "source_read_coverage": 1,
+  "source_lines_read": 101,
+  "source_chars_read": 2257,
+  "source_blocks": [
+    {
+      "start_line": 181418,
+      "end_line": 181518,
+      "status": "read_and_analyzed_first_pass"
+    }
+  ],
+  "evidence_refs": [
+    {
+      "start_line": 181418,
+      "end_line": 181518,
+      "abstract_evidence": "完整章节正文已读取；本卡依据章节全段的起始状态、行动选择、对抗反应与结束状态抽象。"
+    }
+  ],
+  "not_for_training": true
+}

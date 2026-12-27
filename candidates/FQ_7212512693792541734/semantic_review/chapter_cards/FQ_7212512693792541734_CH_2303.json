@@ -1,0 +1,54 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_2303",
+  "chapter_no": 2303,
+  "chapter_key": "chapter_2303",
+  "title": "省委政研室",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 180951,
+    "end_line": 181059
+  },
+  "version": "book06.semantic.v2.full_coverage",
+  "visibility": "author_visible",
+  "confidence": "pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "主角正式进入省委政研室，开始享受规律而清闲的工作；他安排第一次扶贫调研回西泉，把新岗位与旧治理经验连接起来。",
+  "protagonist_goal": "把被动安置的研究岗位转化为仍能影响公共政策的工作",
+  "protagonist_choice": "接受政研室职责并主动安排西泉调研，而不是只等待升迁",
+  "obstacle": "实权缺失、组织安排和他对一线工作的依恋",
+  "causal_chain": [
+    "实权缺失、组织安排和他对一线工作的依恋",
+    "接受政研室职责并主动安排西泉调研，而不是只等待升迁",
+    "主角从一线执行者转为政策研究者，新的工作视角即将检验旧经验"
+  ],
+  "ending_change": "主角从一线执行者转为政策研究者，新的工作视角即将检验旧经验",
+  "cost_or_constraint": "本批已完整读取章节源文首轮；抽象卡不复制原文，仍待独立二审与人工复核。",
+  "next_pressure": "西泉调研将让他面对继任者和自己留下的治理成果",
+  "generalizable_rule_candidate": "换岗位后仍可通过专业行动保持人物主动性",
+  "coverage_method": "full_source_chapter_read_first_pass",
+  "source_read_coverage": 1,
+  "source_lines_read": 109,
+  "source_chars_read": 2325,
+  "source_blocks": [
+    {
+      "start_line": 180951,
+      "end_line": 181059,
+      "status": "read_and_analyzed_first_pass"
+    }
+  ],
+  "evidence_refs": [
+    {
+      "start_line": 180951,
+      "end_line": 181059,
+      "abstract_evidence": "完整章节正文已读取；本卡依据章节全段的起始状态、行动选择、对抗反应与结束状态抽象。"
+    }
+  ],
+  "not_for_training": true
+}

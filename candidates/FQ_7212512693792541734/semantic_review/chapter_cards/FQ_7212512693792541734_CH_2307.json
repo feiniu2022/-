@@ -1,0 +1,54 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_2307",
+  "chapter_no": 2307,
+  "chapter_key": "chapter_2307",
+  "title": "风云激荡的江南省",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 181331,
+    "end_line": 181417
+  },
+  "version": "book06.semantic.v2.full_coverage",
+  "visibility": "author_visible",
+  "confidence": "pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "谢志国提醒政治敏感期任何一件小事都可能牵动大局，主角因无法联系关键支持者而焦虑；他开始接受自己并非永远有人兜底。",
+  "protagonist_goal": "在省级权力震荡中控制冲动并避免把个人焦虑转成行动",
+  "protagonist_choice": "暂不追问无法联系的关系人，留在安全岗位观察局势",
+  "obstacle": "保护网络断联、政治清洗和主角的自责心态",
+  "causal_chain": [
+    "保护网络断联、政治清洗和主角的自责心态",
+    "暂不追问无法联系的关系人，留在安全岗位观察局势",
+    "主角由主动出击转为谨慎等待，心理上的孤立成为新的约束"
+  ],
+  "ending_change": "主角由主动出击转为谨慎等待，心理上的孤立成为新的约束",
+  "cost_or_constraint": "本批已完整读取章节源文首轮；抽象卡不复制原文，仍待独立二审与人工复核。",
+  "next_pressure": "胡光祥调离等消息将改变他对未来主政机会的判断",
+  "generalizable_rule_candidate": "让关键联系人失联能制造不确定性，但要保留事实依据",
+  "coverage_method": "full_source_chapter_read_first_pass",
+  "source_read_coverage": 1,
+  "source_lines_read": 87,
+  "source_chars_read": 2290,
+  "source_blocks": [
+    {
+      "start_line": 181331,
+      "end_line": 181417,
+      "status": "read_and_analyzed_first_pass"
+    }
+  ],
+  "evidence_refs": [
+    {
+      "start_line": 181331,
+      "end_line": 181417,
+      "abstract_evidence": "完整章节正文已读取；本卡依据章节全段的起始状态、行动选择、对抗反应与结束状态抽象。"
+    }
+  ],
+  "not_for_training": true
+}

@@ -1,0 +1,54 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_2305",
+  "chapter_no": 2305,
+  "chapter_key": "chapter_2305",
+  "title": "副市长潘立安",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 181149,
+    "end_line": 181235
+  },
+  "version": "book06.semantic.v2.full_coverage",
+  "visibility": "author_visible",
+  "confidence": "pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "潘立安以礼貌的官方姿态接待主角，主角感到酸涩却保持专业；他期待见谢志国，既想听建议也想确认老师的状态。",
+  "protagonist_goal": "在面对继任者和旧班子时维持调研礼貌与个人尊严",
+  "protagonist_choice": "用学习取经的口吻交流，不公开比较自己与潘立安的权力位置",
+  "obstacle": "继任者的礼貌、主角的失落和对谢志国的情感依赖",
+  "causal_chain": [
+    "继任者的礼貌、主角的失落和对谢志国的情感依赖",
+    "用学习取经的口吻交流，不公开比较自己与潘立安的权力位置",
+    "主角开始把西泉当作职业过去而不是当前战场，见谢志国成为情感补偿"
+  ],
+  "ending_change": "主角开始把西泉当作职业过去而不是当前战场，见谢志国成为情感补偿",
+  "cost_or_constraint": "本批已完整读取章节源文首轮；抽象卡不复制原文，仍待独立二审与人工复核。",
+  "next_pressure": "谢志国将解释省级调整和主角被保护的原因",
+  "generalizable_rule_candidate": "面对接替者时保持专业，能将失落转化为观察",
+  "coverage_method": "full_source_chapter_read_first_pass",
+  "source_read_coverage": 1,
+  "source_lines_read": 87,
+  "source_chars_read": 2361,
+  "source_blocks": [
+    {
+      "start_line": 181149,
+      "end_line": 181235,
+      "status": "read_and_analyzed_first_pass"
+    }
+  ],
+  "evidence_refs": [
+    {
+      "start_line": 181149,
+      "end_line": 181235,
+      "abstract_evidence": "完整章节正文已读取；本卡依据章节全段的起始状态、行动选择、对抗反应与结束状态抽象。"
+    }
+  ],
+  "not_for_training": true
+}

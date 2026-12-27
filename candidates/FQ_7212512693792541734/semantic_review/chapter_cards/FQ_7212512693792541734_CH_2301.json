@@ -1,0 +1,54 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_2301",
+  "chapter_no": 2301,
+  "chapter_key": "chapter_2301",
+  "title": "终于复婚了",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 180751,
+    "end_line": 180845
+  },
+  "version": "book06.semantic.v2.full_coverage",
+  "visibility": "author_visible",
+  "confidence": "pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "主角与周茜正式复婚，随后探望洪月并承认这段旧情仍不可割舍；政治风波留下的职位空档让家庭关系获得短暂稳定。",
+  "protagonist_goal": "在职业悬置期间完成婚姻修复并面对旧情边界",
+  "protagonist_choice": "和周茜领证，同时以朋友身份探望洪月而不承诺回到旧关系",
+  "obstacle": "婚姻重建、旧情未尽和组织职位悬置的双重压力",
+  "causal_chain": [
+    "婚姻重建、旧情未尽和组织职位悬置的双重压力",
+    "和周茜领证，同时以朋友身份探望洪月而不承诺回到旧关系",
+    "家庭关系进入新的法律和情感状态，主角仍需处理洪月的情绪与尊严"
+  ],
+  "ending_change": "家庭关系进入新的法律和情感状态，主角仍需处理洪月的情绪与尊严",
+  "cost_or_constraint": "本批已完整读取章节源文首轮；抽象卡不复制原文，仍待独立二审与人工复核。",
+  "next_pressure": "省委何时安排职位、他是否重返一线仍是未决问题",
+  "generalizable_rule_candidate": "复婚是状态重置，不等于旧情和职业问题自动消失",
+  "coverage_method": "full_source_chapter_read_first_pass",
+  "source_read_coverage": 1,
+  "source_lines_read": 95,
+  "source_chars_read": 2279,
+  "source_blocks": [
+    {
+      "start_line": 180751,
+      "end_line": 180845,
+      "status": "read_and_analyzed_first_pass"
+    }
+  ],
+  "evidence_refs": [
+    {
+      "start_line": 180751,
+      "end_line": 180845,
+      "abstract_evidence": "完整章节正文已读取；本卡依据章节全段的起始状态、行动选择、对抗反应与结束状态抽象。"
+    }
+  ],
+  "not_for_training": true
+}
