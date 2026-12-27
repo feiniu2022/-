@@ -1689,16 +1689,16 @@
     "source_header_title_alias"
   ],
   "verification_note": "第1–1764章均有章节卡与独立源边界核验，结构覆盖100%；第91–1764章结构字段为预解析，semantic_review_required，不能标completed。",
-  "semantic_primary_audited_through": 1070,
-  "semantic_primary_audited_count": 980,
-  "semantic_primary_remaining": 694,
+  "semantic_primary_audited_through": 1090,
+  "semantic_primary_audited_count": 1000,
+  "semantic_primary_remaining": 674,
   "semantic_primary_failed": 0,
-  "last_semantic_batch": "1051-1070",
-  "last_semantic_commit": "c7703ef93fdc3c7e1a09543810a68921c742daf3",
+  "last_semantic_batch": "1071-1090",
+  "last_semantic_commit": "d0db960dcbaacbacad9855d021f8fe7ae81832ff",
   "semantic_review_status": "primary_source_evidence_audit_partial",
   "independent_review": "pending",
-  "last_semantic_source_read_scope": "1051–1070: all nonblank lines of each chapter read; no empty chapter detected; not sampled",
+  "last_semantic_source_read_scope": "1071–1090: all nonblank lines of each chapter read; no empty chapter detected; not sampled",
   "training_eligible": false,
   "human_approved": false,
-  "updated_at": "2026-12-27T21:38:53.878Z"
+  "updated_at": "2026-12-27T21:43:00Z"
 }
