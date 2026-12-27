@@ -1,0 +1,58 @@
+{
+  "schema_version": "semantic_chapter_card.v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_1088",
+  "chapter_no": 1088,
+  "chapter_title": "记得看新闻",
+  "source_refs": [
+    {
+      "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+      "source_blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+      "start_line": 93796,
+      "end_line": 93870,
+      "read_scope": "full_nonblank_lines"
+    }
+  ],
+  "chapter_goal": "维持旧单位情感并承接组织部的示好",
+  "protagonist_desire": "不让旧同事被林海洲牵连，同时扩大关系网",
+  "protagonist_choice": "简短安慰老朱后接受王启东邀约，提醒家人看新闻",
+  "obstacle": "林海洲情绪低压，过多交谈可能牵连老朱",
+  "opposing_force": "县政府办内部氛围和新名声带来的主动邀约",
+  "actions": [
+    "与老朱寒暄并主动结束谈话",
+    "答应约王启东、陈广大周末吃饭",
+    "通知父母收看省电视台新闻"
+  ],
+  "reactions": [
+    "老朱回忆其成长并感慨变化",
+    "王启东主动拉关系",
+    "家人猜测将上省台新闻"
+  ],
+  "turning_point": "下午李修远听见王志涛、周毅讨论赚钱和股票",
+  "gain": "保护旧同事并建立组织系统联系，宣传落到家庭预期",
+  "cost": "日程被饭局占满，家庭也进入公开注视",
+  "relationship_changes": [
+    "与王启东等组织系统干部建立潜在合作"
+  ],
+  "information_changes": [
+    "省电视台新闻将在当晚播出调研内容"
+  ],
+  "character_state_changes": [
+    "李修远的政治可见度、资源和责任随本章推进而变化"
+  ],
+  "foreshadowing_created": [
+    "判断下属是否被牛市诱惑并给出边界"
+  ],
+  "foreshadowing_resolved": [],
+  "world_rules_used": [
+    "体制内礼序、宣传、任职年限与人情关系规则"
+  ],
+  "ending_change": "下午李修远听见王志涛、周毅讨论赚钱和股票",
+  "next_pressure": "判断下属是否被牛市诱惑并给出边界",
+  "confidence": 0.9,
+  "status": "candidate_first_pass",
+  "independent_review": "pending",
+  "human_approved": false,
+  "training_eligible": false,
+  "notes": "完整非空正文首轮候选；不是独立二审，不进入正式训练库。"
+}
