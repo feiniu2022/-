@@ -1,0 +1,58 @@
+{
+  "schema_version": "semantic_chapter_card.v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_1090",
+  "chapter_no": 1090,
+  "chapter_title": "很有哲理",
+  "source_refs": [
+    {
+      "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+      "source_blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+      "start_line": 93942,
+      "end_line": 94014,
+      "read_scope": "full_nonblank_lines"
+    }
+  ],
+  "chapter_goal": "劝阻下属在高位盲目入市，保持工作重心",
+  "protagonist_desire": "让王志涛和周毅自己理解风险并不影响本职工作",
+  "protagonist_choice": "以通俗市场逻辑和两句投资原则劝他们谨慎",
+  "obstacle": "牛市赚钱叙事诱人，主角不能暴露自己掌握未来走势",
+  "opposing_force": "下属求教、股市上涨和主角的隐藏信息优势",
+  "actions": [
+    "引用买在无人问津、卖在人声鼎沸等原则",
+    "解释人人都能赚钱时利润来源成疑",
+    "提醒和家人商量、不得忘本职工作",
+    "离开办公室避免暴露持仓"
+  ],
+  "reactions": [
+    "两人被泼冷水，决定考虑并优先工作",
+    "他们反过来猜测李修远是否买了股票"
+  ],
+  "turning_point": "两人暂不作决定，李修远离开，投资线保持悬念",
+  "gain": "暂时抑制冲动，保持上级威信和纪律边界",
+  "cost": "留下其熟悉股市的疑点，未来可能被追问",
+  "relationship_changes": [
+    "下属更信任李修远，但对其隐私产生好奇"
+  ],
+  "information_changes": [
+    "晚入股市的风险成为明确判断规则"
+  ],
+  "character_state_changes": [
+    "李修远的政治可见度、资源和责任随本章推进而变化"
+  ],
+  "foreshadowing_created": [
+    "股票市场与主角隐藏财富可能在后续引发新选择"
+  ],
+  "foreshadowing_resolved": [],
+  "world_rules_used": [
+    "体制内礼序、宣传、任职年限与人情关系规则"
+  ],
+  "ending_change": "两人暂不作决定，李修远离开，投资线保持悬念",
+  "next_pressure": "股票市场与主角隐藏财富可能在后续引发新选择",
+  "confidence": 0.9,
+  "status": "candidate_first_pass",
+  "independent_review": "pending",
+  "human_approved": false,
+  "training_eligible": false,
+  "notes": "完整非空正文首轮候选；不是独立二审，不进入正式训练库。"
+}
