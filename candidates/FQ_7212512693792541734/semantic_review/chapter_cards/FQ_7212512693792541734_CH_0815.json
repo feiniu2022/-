@@ -1,0 +1,36 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_0815",
+  "chapter_no": 815,
+  "chapter_key": "chapter_815",
+  "title": "第815章 虎虎生威",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 67611,
+    "end_line": 67679
+  },
+  "version": "book06.semantic.v2",
+  "visibility": "author_visible",
+  "confidence": "moderate_pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "在不合规的奢侈招待中保持表面克制。不主动辨认或追问，参与应酬但限定自己角色。风险被话术遮掩，没有形成合规判断。",
+  "protagonist_goal": "在不合规的奢侈招待中保持表面克制",
+  "protagonist_choice": "不主动辨认或追问，参与应酬但限定自己角色",
+  "obstacle": "席间以疑似保护动物和壮阳物作噱头，众人用玩笑掩盖风险",
+  "causal_chain": [
+    "席间以疑似保护动物和壮阳物作噱头，众人用玩笑掩盖风险",
+    "不主动辨认或追问，参与应酬但限定自己角色",
+    "风险被话术遮掩，没有形成合规判断"
+  ],
+  "ending_change": "风险被话术遮掩，没有形成合规判断",
+  "cost_or_constraint": "食用或默许保护动物会产生合规风险",
+  "next_pressure": "酒后谈话会不会触及真正诉求",
+  "generalizable_rule_candidate": "不要把参与场面写成认可行为，保留风险和不确定性",
+  "not_for_training": true
+}

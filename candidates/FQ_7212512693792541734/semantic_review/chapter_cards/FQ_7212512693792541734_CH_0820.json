@@ -1,0 +1,36 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_0820",
+  "chapter_no": 820,
+  "chapter_key": "chapter_820",
+  "title": "第820章 她是个极品女人",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 67922,
+    "end_line": 67978
+  },
+  "version": "book06.semantic.v2",
+  "visibility": "author_visible",
+  "confidence": "moderate_pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "接受帮助但保留对非法处置的拒绝。明确只要真实情况，不要暴力报复，接受按摩后休息。景区调查继续，主角也开始考虑改变住宿。",
+  "protagonist_goal": "接受帮助但保留对非法处置的拒绝",
+  "protagonist_choice": "明确只要真实情况，不要暴力报复，接受按摩后休息",
+  "obstacle": "对方以地下手段解决问题的提议过于直接",
+  "causal_chain": [
+    "对方以地下手段解决问题的提议过于直接",
+    "明确只要真实情况，不要暴力报复，接受按摩后休息",
+    "景区调查继续，主角也开始考虑改变住宿"
+  ],
+  "ending_change": "景区调查继续，主角也开始考虑改变住宿",
+  "cost_or_constraint": "对暴力解决的建议必须拒绝",
+  "next_pressure": "居住隐私与工作安全如何兼顾",
+  "generalizable_rule_candidate": "区分获取信息和实施暴力，保留底线",
+  "not_for_training": true
+}

@@ -1,0 +1,36 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_0831",
+  "chapter_no": 831,
+  "chapter_key": "chapter_831",
+  "title": "第831章 周书记对我不满意",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 68611,
+    "end_line": 68677
+  },
+  "version": "book06.semantic.v2",
+  "visibility": "author_visible",
+  "confidence": "moderate_pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "判断领导沉默背后的不满并应对旧上级试探。半真半假地描述情绪，进入饭局观察旧上级的诉求。确认旧上级希望借自己传话，山南问题进入交换。",
+  "protagonist_goal": "判断领导沉默背后的不满并应对旧上级试探",
+  "protagonist_choice": "半真半假地描述情绪，进入饭局观察旧上级的诉求",
+  "obstacle": "汇报后领导不置可否，旧上级急于知道是否挨批",
+  "causal_chain": [
+    "汇报后领导不置可否，旧上级急于知道是否挨批",
+    "半真半假地描述情绪，进入饭局观察旧上级的诉求",
+    "确认旧上级希望借自己传话，山南问题进入交换"
+  ],
+  "ending_change": "确认旧上级希望借自己传话，山南问题进入交换",
+  "cost_or_constraint": "求助夹带利益交换风险",
+  "next_pressure": "对方会提出什么代价",
+  "generalizable_rule_candidate": "用沉默和试探制造压力，避免全知解读",
+  "not_for_training": true
+}

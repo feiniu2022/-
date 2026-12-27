@@ -1,0 +1,36 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_0812",
+  "chapter_no": 812,
+  "chapter_key": "chapter_812",
+  "title": "第812章 敲诈勒索",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 67368,
+    "end_line": 67460
+  },
+  "version": "book06.semantic.v2",
+  "visibility": "author_visible",
+  "confidence": "moderate_pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "测试报警是否会提供正常保护。提交付款记录并保留签字，不与现场人员争执。案件被按无事处理，停车场又出现新的收费阻力。",
+  "protagonist_goal": "测试报警是否会提供正常保护",
+  "protagonist_choice": "提交付款记录并保留签字，不与现场人员争执",
+  "obstacle": "报警后对方否认，接警者要求当事人证明已被敲诈",
+  "causal_chain": [
+    "报警后对方否认，接警者要求当事人证明已被敲诈",
+    "提交付款记录并保留签字，不与现场人员争执",
+    "案件被按无事处理，停车场又出现新的收费阻力"
+  ],
+  "ending_change": "案件被按无事处理，停车场又出现新的收费阻力",
+  "cost_or_constraint": "警方处置留下签字记录但未立案",
+  "next_pressure": "离开景区是否仍会被继续拦截",
+  "generalizable_rule_candidate": "让制度回应成为冲突的一部分，结果先显示失效",
+  "not_for_training": true
+}

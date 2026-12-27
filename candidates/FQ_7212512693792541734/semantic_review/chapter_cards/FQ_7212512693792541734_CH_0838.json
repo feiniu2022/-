@@ -1,0 +1,36 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_0838",
+  "chapter_no": 838,
+  "chapter_key": "chapter_838",
+  "title": "第838章 黑恶势力头目",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 69056,
+    "end_line": 69112
+  },
+  "version": "book06.semantic.v2",
+  "visibility": "author_visible",
+  "confidence": "moderate_pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "从地下消息确认景区黑恶势力链条。委托可信中间人调查势力关系，要求只报真实情况。得到父子官商保护与地方公安勾连的线索，仍区分传闻。",
+  "protagonist_goal": "从地下消息确认景区黑恶势力链条",
+  "protagonist_choice": "委托可信中间人调查势力关系，要求只报真实情况",
+  "obstacle": "亲历收费和警方推诿，官方渠道难以核验",
+  "causal_chain": [
+    "亲历收费和警方推诿，官方渠道难以核验",
+    "委托可信中间人调查势力关系，要求只报真实情况",
+    "得到父子官商保护与地方公安勾连的线索，仍区分传闻"
+  ],
+  "ending_change": "得到父子官商保护与地方公安勾连的线索，仍区分传闻",
+  "cost_or_constraint": "地下消息只有部分被反复求证",
+  "next_pressure": "哪些内容能进入正式报告",
+  "generalizable_rule_candidate": "把来源等级写清，传闻不能当作已证实事实",
+  "not_for_training": true
+}

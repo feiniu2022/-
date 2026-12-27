@@ -1,0 +1,36 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_0826",
+  "chapter_no": 826,
+  "chapter_key": "chapter_826",
+  "title": "第826章 情况罕见",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 68296,
+    "end_line": 68366
+  },
+  "version": "book06.semantic.v2",
+  "visibility": "author_visible",
+  "confidence": "moderate_pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "解释多个县区同时求见的异常信号。如实汇报并按领导要求交由秘书长排期。出现统一安排的两天窗口，视察地点仍不明。",
+  "protagonist_goal": "解释多个县区同时求见的异常信号",
+  "protagonist_choice": "如实汇报并按领导要求交由秘书长排期",
+  "obstacle": "各县书记突然集中请求，正常日程被打破",
+  "causal_chain": [
+    "各县书记突然集中请求，正常日程被打破",
+    "如实汇报并按领导要求交由秘书长排期",
+    "出现统一安排的两天窗口，视察地点仍不明"
+  ],
+  "ending_change": "出现统一安排的两天窗口，视察地点仍不明",
+  "cost_or_constraint": "各县争抢纯碱项目的利益压力上升",
+  "next_pressure": "是谁提前传出了项目消息",
+  "generalizable_rule_candidate": "大规模来访是信息环境变化的结果，不是自动的阴谋结论",
+  "not_for_training": true
+}

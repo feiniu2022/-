@@ -1,0 +1,36 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_0833",
+  "chapter_no": 833,
+  "chapter_key": "chapter_833",
+  "title": "第833章 刘青峰",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 68735,
+    "end_line": 68811
+  },
+  "version": "book06.semantic.v2",
+  "visibility": "author_visible",
+  "confidence": "moderate_pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "面对带有条件的求助和内部礼物。明确能帮的是事实层面，拒收礼物。关系未断但利益交换被拒绝，另一位熟悉基层的书记到来。",
+  "protagonist_goal": "面对带有条件的求助和内部礼物",
+  "protagonist_choice": "明确能帮的是事实层面，拒收礼物",
+  "obstacle": "旧上级要求带话并递来牛皮纸袋",
+  "causal_chain": [
+    "旧上级要求带话并递来牛皮纸袋",
+    "明确能帮的是事实层面，拒收礼物",
+    "关系未断但利益交换被拒绝，另一位熟悉基层的书记到来"
+  ],
+  "ending_change": "关系未断但利益交换被拒绝，另一位熟悉基层的书记到来",
+  "cost_or_constraint": "视察安排未定且秘书长可能带有私心",
+  "next_pressure": "迟到会不会影响谈话机会",
+  "generalizable_rule_candidate": "把拒收写成边界动作而非道德宣言",
+  "not_for_training": true
+}

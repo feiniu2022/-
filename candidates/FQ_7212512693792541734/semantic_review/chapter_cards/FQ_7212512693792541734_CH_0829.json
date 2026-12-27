@@ -1,0 +1,36 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_0829",
+  "chapter_no": 829,
+  "chapter_key": "chapter_829",
+  "title": "第829章 纯碱项目",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 68483,
+    "end_line": 68541
+  },
+  "version": "book06.semantic.v2",
+  "visibility": "author_visible",
+  "confidence": "moderate_pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "在多方争夺项目时进行限时接待。分时应酬、只透露有限信息并保持工作借口。确认投资方和县区竞争结构，获得实物性人情压力。",
+  "protagonist_goal": "在多方争夺项目时进行限时接待",
+  "protagonist_choice": "分时应酬、只透露有限信息并保持工作借口",
+  "obstacle": "纯碱项目引发全县书记来访，秘密信息不断流动",
+  "causal_chain": [
+    "纯碱项目引发全县书记来访，秘密信息不断流动",
+    "分时应酬、只透露有限信息并保持工作借口",
+    "确认投资方和县区竞争结构，获得实物性人情压力"
+  ],
+  "ending_change": "确认投资方和县区竞争结构，获得实物性人情压力",
+  "cost_or_constraint": "应酬造成体力和隐私成本",
+  "next_pressure": "老领导会怎样施压",
+  "generalizable_rule_candidate": "把并行饭局写成资源竞争，不把收礼当成功",
+  "not_for_training": true
+}

@@ -1,0 +1,36 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_0840",
+  "chapter_no": 840,
+  "chapter_key": "chapter_840",
+  "title": "第840章 谈恋爱",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 69178,
+    "end_line": 69266
+  },
+  "version": "book06.semantic.v2",
+  "visibility": "author_visible",
+  "confidence": "moderate_pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "在持续示好中保持恋爱边界。承认可以认识但拒绝强行推进，接受自然发展。私人关系未定，领导出差安排进入下一阶段。",
+  "protagonist_goal": "在持续示好中保持恋爱边界",
+  "protagonist_choice": "承认可以认识但拒绝强行推进，接受自然发展",
+  "obstacle": "对方要求看电影并暗示私人关系，工作和周末安排都很满",
+  "causal_chain": [
+    "对方要求看电影并暗示私人关系，工作和周末安排都很满",
+    "承认可以认识但拒绝强行推进，接受自然发展",
+    "私人关系未定，领导出差安排进入下一阶段"
+  ],
+  "ending_change": "私人关系未定，领导出差安排进入下一阶段",
+  "cost_or_constraint": "恋爱关系仍未建立且身份风险持续",
+  "next_pressure": "如何兼顾生活与高压工作",
+  "generalizable_rule_candidate": "让拒绝不是冷漠，而是对信息不足和身份风险的判断",
+  "not_for_training": true
+}

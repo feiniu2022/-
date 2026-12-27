@@ -1,0 +1,36 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_0835",
+  "chapter_no": 835,
+  "chapter_key": "chapter_835",
+  "title": "第835章 市长马宏宇",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 68873,
+    "end_line": 68943
+  },
+  "version": "book06.semantic.v2",
+  "visibility": "author_visible",
+  "confidence": "moderate_pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "准备随领导进入家庭私域并识别市长来访。按要求准备茶具，旁听两位主要领导的会谈。工作身份获得接触核心议题的机会，带入923案线。",
+  "protagonist_goal": "准备随领导进入家庭私域并识别市长来访",
+  "protagonist_choice": "按要求准备茶具，旁听两位主要领导的会谈",
+  "obstacle": "日常重复被市长临时拜访打断，阵营关系复杂",
+  "causal_chain": [
+    "日常重复被市长临时拜访打断，阵营关系复杂",
+    "按要求准备茶具，旁听两位主要领导的会谈",
+    "工作身份获得接触核心议题的机会，带入923案线"
+  ],
+  "ending_change": "工作身份获得接触核心议题的机会，带入923案线",
+  "cost_or_constraint": "领导家庭与工作边界变得模糊",
+  "next_pressure": "两位领导会如何谈制度风险",
+  "generalizable_rule_candidate": "用礼仪细节进入高层冲突，不急于替任何一方下判断",
+  "not_for_training": true
+}

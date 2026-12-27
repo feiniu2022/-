@@ -1,0 +1,36 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_0813",
+  "chapter_no": 813,
+  "chapter_key": "chapter_813",
+  "title": "第813章 想去大医院吗？",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 67461,
+    "end_line": 67533
+  },
+  "version": "book06.semantic.v2",
+  "visibility": "author_visible",
+  "confidence": "moderate_pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "在不断加码的收费中保护同行者。索要票据后选择付费离开，并把所见情况留作调查线索。实地观察完成但没有解决景区问题；转向准备晚间会面。",
+  "protagonist_goal": "在不断加码的收费中保护同行者",
+  "protagonist_choice": "索要票据后选择付费离开，并把所见情况留作调查线索",
+  "obstacle": "停车费被重复收取且附带威胁，同行者开始恐惧",
+  "causal_chain": [
+    "停车费被重复收取且附带威胁，同行者开始恐惧",
+    "索要票据后选择付费离开，并把所见情况留作调查线索",
+    "实地观察完成但没有解决景区问题；转向准备晚间会面"
+  ],
+  "ending_change": "实地观察完成但没有解决景区问题；转向准备晚间会面",
+  "cost_or_constraint": "景区强制消费未得到纠正",
+  "next_pressure": "怎样把亲历信息带回正式工作",
+  "generalizable_rule_candidate": "调查者先承担成本，再进入关系和工作场景",
+  "not_for_training": true
+}

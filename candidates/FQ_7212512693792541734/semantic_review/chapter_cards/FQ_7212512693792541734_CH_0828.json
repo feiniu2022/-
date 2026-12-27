@@ -1,0 +1,36 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_0828",
+  "chapter_no": 828,
+  "chapter_key": "chapter_828",
+  "title": "第828章 判断都是错的？",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 68420,
+    "end_line": 68482
+  },
+  "version": "book06.semantic.v2",
+  "visibility": "author_visible",
+  "confidence": "moderate_pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "在未知领导意图时提出自己的建议。提出新联山南黄龙三个候选及各自公共理由。领导暂时同意先按秘书长方案，主角对判断产生怀疑。",
+  "protagonist_goal": "在未知领导意图时提出自己的建议",
+  "protagonist_choice": "提出新联山南黄龙三个候选及各自公共理由",
+  "obstacle": "秘书长让主角代为汇报，正式安排可能带有私心",
+  "causal_chain": [
+    "秘书长让主角代为汇报，正式安排可能带有私心",
+    "提出新联山南黄龙三个候选及各自公共理由",
+    "领导暂时同意先按秘书长方案，主角对判断产生怀疑"
+  ],
+  "ending_change": "领导暂时同意先按秘书长方案，主角对判断产生怀疑",
+  "cost_or_constraint": "领导对建议没有明确评价",
+  "next_pressure": "秘书处会议会不会确认虚职",
+  "generalizable_rule_candidate": "让主角的建议得到模糊回应，保持不确定性",
+  "not_for_training": true
+}
