@@ -1,0 +1,56 @@
+{
+  "schema_version": "semantic_chapter_card.v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_1571",
+  "chapter_no": 1571,
+  "chapter_title": "第1571章 回头让人把效果图送过来",
+  "source_refs": [
+    {
+      "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+      "source_blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+      "start_line": 131445,
+      "end_line": 131517,
+      "read_scope": "full_nonblank_lines"
+    }
+  ],
+  "chapter_goal": "借市领导的支持推进龙挂沟乡建设，同时把高铁站现场的尴尬控制在礼节范围内",
+  "protagonist_desire": "获得向秀杰的明确支持并让乡里项目继续推进，但不让周晋的效果图刺激林海洲",
+  "protagonist_choice": "私下回应向秀杰的示好并承诺送图；压住周晋现场展示图纸；将乡政府大楼交给县建筑公司",
+  "obstacle": "高铁站动工现场紧张，林海洲因项目失误难堪，周晋又想公开炫耀乡里规划",
+  "opposing_force": "高铁站动工现场紧张，林海洲因项目失误难堪，周晋又想公开炫耀乡里规划",
+  "actions": [
+    "私下回应向秀杰的示好并承诺送图；压住周晋现场展示图纸；将乡政府大楼交给县建筑公司"
+  ],
+  "reactions": [
+    "李修远把可能的公开比较压回私下协调，既保住市领导好感又避免林海洲当场翻脸"
+  ],
+  "turning_point": "李修远把可能的公开比较压回私下协调，既保住市领导好感又避免林海洲当场翻脸",
+  "gain": "李修远把可能的公开比较压回私下协调，既保住市领导好感又避免林海洲当场翻脸",
+  "cost": "本章推进伴随新的政治或关系风险，后续仍需正式流程验证。",
+  "relationship_changes": [
+    "回头让人把效果图送过来使李修远与相关领导、对手的关系进入下一阶段"
+  ],
+  "information_changes": [
+    "高铁站动工现场紧张，林海洲因项目失误难堪，周晋又想公开炫耀乡里规划"
+  ],
+  "character_state_changes": [
+    "李修远在本章以主动选择应对阻力：私下回应向秀杰的示好并承诺送图；压住周晋现场展示图纸；将乡政府大楼交给县建筑公司"
+  ],
+  "foreshadowing_created": [
+    "推进征地、土地手续及高铁施工，并处理周晋的投资执行"
+  ],
+  "foreshadowing_resolved": [
+    "李修远把可能的公开比较压回私下协调，既保住市领导好感又避免林海洲当场翻脸"
+  ],
+  "world_rules_used": [
+    "基层项目、教育政策与关系网络相互牵制，公开表态不等于正式程序"
+  ],
+  "ending_change": "向秀杰离开，乡里继续规划，农旅开发进入征地、购地和动工准备",
+  "next_pressure": "推进征地、土地手续及高铁施工，并处理周晋的投资执行",
+  "confidence": 0.86,
+  "status": "candidate_first_pass",
+  "independent_review": "pending",
+  "human_approved": false,
+  "training_eligible": false,
+  "notes": "完整非空正文首轮候选；本章非空行36（含标题）；不是独立二审，不进入正式训练库。"
+}

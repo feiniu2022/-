@@ -1,0 +1,56 @@
+{
+  "schema_version": "semantic_chapter_card.v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_1574",
+  "chapter_no": 1574,
+  "chapter_title": "第1574章 把他电话给我",
+  "source_refs": [
+    {
+      "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+      "source_blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+      "start_line": 131666,
+      "end_line": 131760,
+      "read_scope": "full_nonblank_lines"
+    }
+  ],
+  "chapter_goal": "确认中考优惠办理责任并正式接触新任教育局局长张茂林",
+  "protagonist_desire": "通过饭局和关系协调，让龙挂沟乡学生获得实质性照顾",
+  "protagonist_choice": "从董跃处取得张茂林电话并邀其吃饭，同时约张兴国作陪",
+  "obstacle": "周玉堂离任后政策无人签字，张茂林反复拖延且有林海洲、刘福生关系背景",
+  "opposing_force": "周玉堂离任后政策无人签字，张茂林反复拖延且有林海洲、刘福生关系背景",
+  "actions": [
+    "从董跃处取得张茂林电话并邀其吃饭，同时约张兴国作陪"
+  ],
+  "reactions": [
+    "李修远把教育政策诉求从乡内汇报变成针对张茂林的私人关系谈判"
+  ],
+  "turning_point": "李修远把教育政策诉求从乡内汇报变成针对张茂林的私人关系谈判",
+  "gain": "李修远把教育政策诉求从乡内汇报变成针对张茂林的私人关系谈判",
+  "cost": "本章推进伴随新的政治或关系风险，后续仍需正式流程验证。",
+  "relationship_changes": [
+    "把他电话给我使李修远与相关领导、对手的关系进入下一阶段"
+  ],
+  "information_changes": [
+    "周玉堂离任后政策无人签字，张茂林反复拖延且有林海洲、刘福生关系背景"
+  ],
+  "character_state_changes": [
+    "李修远在本章以主动选择应对阻力：从董跃处取得张茂林电话并邀其吃饭，同时约张兴国作陪"
+  ],
+  "foreshadowing_created": [
+    "处理张茂林的作风与中考政策答复"
+  ],
+  "foreshadowing_resolved": [
+    "李修远把教育政策诉求从乡内汇报变成针对张茂林的私人关系谈判"
+  ],
+  "world_rules_used": [
+    "基层项目、教育政策与关系网络相互牵制，公开表态不等于正式程序"
+  ],
+  "ending_change": "李修远安排好饭局并准备以张兴国面子推动政策",
+  "next_pressure": "处理张茂林的作风与中考政策答复",
+  "confidence": 0.86,
+  "status": "candidate_first_pass",
+  "independent_review": "pending",
+  "human_approved": false,
+  "training_eligible": false,
+  "notes": "完整非空正文首轮候选；本章非空行47（含标题）；不是独立二审，不进入正式训练库。"
+}

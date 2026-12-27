@@ -1,0 +1,56 @@
+{
+  "schema_version": "semantic_chapter_card.v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_1582",
+  "chapter_no": 1582,
+  "chapter_title": "第1582章 没有旧情，只有旧怨",
+  "source_refs": [
+    {
+      "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+      "source_blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+      "start_line": 132330,
+      "end_line": 132414,
+      "read_scope": "full_nonblank_lines"
+    }
+  ],
+  "chapter_goal": "组织第二天领导饭局，并把退休刘福生纳入关系链",
+  "protagonist_desire": "让影响教育、项目和人事的人到场，观察刘福生是否自露其责",
+  "protagonist_choice": "逐一邀请县级领导；带礼品去刘福生家并以闲聊降低其戒心",
+  "obstacle": "饭局规模需要合理解释，刘福生对装修和钱财高度警惕",
+  "opposing_force": "饭局规模需要合理解释，刘福生对装修和钱财高度警惕",
+  "actions": [
+    "逐一邀请县级领导；带礼品去刘福生家并以闲聊降低其戒心"
+  ],
+  "reactions": [
+    "李修远把私人旧怨包装成叙旧，完成公开施压的人员布局"
+  ],
+  "turning_point": "李修远把私人旧怨包装成叙旧，完成公开施压的人员布局",
+  "gain": "李修远把私人旧怨包装成叙旧，完成公开施压的人员布局",
+  "cost": "本章推进伴随新的政治或关系风险，后续仍需正式流程验证。",
+  "relationship_changes": [
+    "没有旧情，只有旧怨使李修远与相关领导、对手的关系进入下一阶段"
+  ],
+  "information_changes": [
+    "饭局规模需要合理解释，刘福生对装修和钱财高度警惕"
+  ],
+  "character_state_changes": [
+    "李修远在本章以主动选择应对阻力：逐一邀请县级领导；带礼品去刘福生家并以闲聊降低其戒心"
+  ],
+  "foreshadowing_created": [
+    "安排座次并启动对张茂林的公开拆解"
+  ],
+  "foreshadowing_resolved": [
+    "李修远把私人旧怨包装成叙旧，完成公开施压的人员布局"
+  ],
+  "world_rules_used": [
+    "基层项目、教育政策与关系网络相互牵制，公开表态不等于正式程序"
+  ],
+  "ending_change": "李修远带刘福生抵达饭店，等待其他领导到齐",
+  "next_pressure": "安排座次并启动对张茂林的公开拆解",
+  "confidence": 0.86,
+  "status": "candidate_first_pass",
+  "independent_review": "pending",
+  "human_approved": false,
+  "training_eligible": false,
+  "notes": "完整非空正文首轮候选；本章非空行42（含标题）；不是独立二审，不进入正式训练库。"
+}

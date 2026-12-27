@@ -1,0 +1,56 @@
+{
+  "schema_version": "semantic_chapter_card.v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_1590",
+  "chapter_no": 1590,
+  "chapter_title": "第1590章 不要说你，我都惹不起",
+  "source_refs": [
+    {
+      "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+      "source_blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+      "start_line": 133026,
+      "end_line": 133114,
+      "read_scope": "full_nonblank_lines"
+    }
+  ],
+  "chapter_goal": "让刘福生压服张茂林，确保龙挂沟乡分数线政策落地",
+  "protagonist_desire": "借刘福生对张茂林的控制，避免教育局局长反扑苏子莹和乡里",
+  "protagonist_choice": "听刘福生痛骂并提醒张茂林关系不可惹；接受其以纪委威胁张茂林",
+  "obstacle": "张茂林受辱后想报复李修远和苏子莹，刘福生担心自己被牵连",
+  "opposing_force": "张茂林受辱后想报复李修远和苏子莹，刘福生担心自己被牵连",
+  "actions": [
+    "听刘福生痛骂并提醒张茂林关系不可惹；接受其以纪委威胁张茂林"
+  ],
+  "reactions": [
+    "反派被迫接受现实：要办降分、停止择校寻租，否则面临纪委风险"
+  ],
+  "turning_point": "反派被迫接受现实：要办降分、停止择校寻租，否则面临纪委风险",
+  "gain": "反派被迫接受现实：要办降分、停止择校寻租，否则面临纪委风险",
+  "cost": "本章推进伴随新的政治或关系风险，后续仍需正式流程验证。",
+  "relationship_changes": [
+    "不要说你，我都惹不起使李修远与相关领导、对手的关系进入下一阶段"
+  ],
+  "information_changes": [
+    "张茂林受辱后想报复李修远和苏子莹，刘福生担心自己被牵连"
+  ],
+  "character_state_changes": [
+    "李修远在本章以主动选择应对阻力：听刘福生痛骂并提醒张茂林关系不可惹；接受其以纪委威胁张茂林"
+  ],
+  "foreshadowing_created": [
+    "跟进正式分数线文件并观察张茂林是否暗中报复"
+  ],
+  "foreshadowing_resolved": [
+    "反派被迫接受现实：要办降分、停止择校寻租，否则面临纪委风险"
+  ],
+  "world_rules_used": [
+    "基层项目、教育政策与关系网络相互牵制，公开表态不等于正式程序"
+  ],
+  "ending_change": "张茂林答应听刘福生，政策落地暂有出口但敌意未消",
+  "next_pressure": "跟进正式分数线文件并观察张茂林是否暗中报复",
+  "confidence": 0.86,
+  "status": "candidate_first_pass",
+  "independent_review": "pending",
+  "human_approved": false,
+  "training_eligible": false,
+  "notes": "完整非空正文首轮候选；本章非空行44（含标题）；不是独立二审，不进入正式训练库。"
+}

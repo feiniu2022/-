@@ -1,0 +1,56 @@
+{
+  "schema_version": "semantic_chapter_card.v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_1585",
+  "chapter_no": 1585,
+  "chapter_title": "第1585章 一个字都不信",
+  "source_refs": [
+    {
+      "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+      "source_blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+      "start_line": 132599,
+      "end_line": 132677,
+      "read_scope": "full_nonblank_lines"
+    }
+  ],
+  "chapter_goal": "用感谢敬酒稳住众人，隐藏真正要处理张茂林的目的",
+  "protagonist_desire": "让饭局在张茂林到来前形成团结且由李修远主导的气氛",
+  "protagonist_choice": "接受王启东让自己发言；以感谢、支持龙挂沟乡为主题敬酒",
+  "obstacle": "参与者都猜到李修远另有目的，刘福生也怀疑被利用",
+  "opposing_force": "参与者都猜到李修远另有目的，刘福生也怀疑被利用",
+  "actions": [
+    "接受王启东让自己发言；以感谢、支持龙挂沟乡为主题敬酒"
+  ],
+  "reactions": [
+    "李修远完成从私宴到政治舞台转换，等待最后一个被处理对象"
+  ],
+  "turning_point": "李修远完成从私宴到政治舞台转换，等待最后一个被处理对象",
+  "gain": "李修远完成从私宴到政治舞台转换，等待最后一个被处理对象",
+  "cost": "本章推进伴随新的政治或关系风险，后续仍需正式流程验证。",
+  "relationship_changes": [
+    "一个字都不信使李修远与相关领导、对手的关系进入下一阶段"
+  ],
+  "information_changes": [
+    "参与者都猜到李修远另有目的，刘福生也怀疑被利用"
+  ],
+  "character_state_changes": [
+    "李修远在本章以主动选择应对阻力：接受王启东让自己发言；以感谢、支持龙挂沟乡为主题敬酒"
+  ],
+  "foreshadowing_created": [
+    "让张茂林迟到并在残羹剩饭中面对既成事实"
+  ],
+  "foreshadowing_resolved": [
+    "李修远完成从私宴到政治舞台转换，等待最后一个被处理对象"
+  ],
+  "world_rules_used": [
+    "基层项目、教育政策与关系网络相互牵制，公开表态不等于正式程序"
+  ],
+  "ending_change": "张茂林准备进入包间，饭局主题即将揭晓",
+  "next_pressure": "让张茂林迟到并在残羹剩饭中面对既成事实",
+  "confidence": 0.86,
+  "status": "candidate_first_pass",
+  "independent_review": "pending",
+  "human_approved": false,
+  "training_eligible": false,
+  "notes": "完整非空正文首轮候选；本章非空行39（含标题）；不是独立二审，不进入正式训练库。"
+}

@@ -1,0 +1,56 @@
+{
+  "schema_version": "semantic_chapter_card.v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_1580",
+  "chapter_no": 1580,
+  "chapter_title": "第1580章 胃口大",
+  "source_refs": [
+    {
+      "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+      "source_blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+      "start_line": 132170,
+      "end_line": 132256,
+      "read_scope": "full_nonblank_lines"
+    }
+  ],
+  "chapter_goal": "估算张茂林提高择校比例的利益，并寻找突破办法",
+  "protagonist_desire": "保护学生名额，同时判断能否通过工程问题反制张茂林",
+  "protagonist_choice": "听董跃揭示利益规模，决定暂不正面举报而寻找关系突破口",
+  "obstacle": "张茂林把招生权收归教育局，计划提高择校比例并谋划体育场、厕所工程",
+  "opposing_force": "张茂林把招生权收归教育局，计划提高择校比例并谋划体育场、厕所工程",
+  "actions": [
+    "听董跃揭示利益规模，决定暂不正面举报而寻找关系突破口"
+  ],
+  "reactions": [
+    "李修远确认张茂林的真正需求是工程分成，而不是教育政策"
+  ],
+  "turning_point": "李修远确认张茂林的真正需求是工程分成，而不是教育政策",
+  "gain": "李修远确认张茂林的真正需求是工程分成，而不是教育政策",
+  "cost": "本章推进伴随新的政治或关系风险，后续仍需正式流程验证。",
+  "relationship_changes": [
+    "胃口大使李修远与相关领导、对手的关系进入下一阶段"
+  ],
+  "information_changes": [
+    "张茂林把招生权收归教育局，计划提高择校比例并谋划体育场、厕所工程"
+  ],
+  "character_state_changes": [
+    "李修远在本章以主动选择应对阻力：听董跃揭示利益规模，决定暂不正面举报而寻找关系突破口"
+  ],
+  "foreshadowing_created": [
+    "等待张茂林提出交换条件并决定如何反制"
+  ],
+  "foreshadowing_resolved": [
+    "李修远确认张茂林的真正需求是工程分成，而不是教育政策"
+  ],
+  "world_rules_used": [
+    "基层项目、教育政策与关系网络相互牵制，公开表态不等于正式程序"
+  ],
+  "ending_change": "张茂林让耿颜拿手机，准备给李修远回电话",
+  "next_pressure": "等待张茂林提出交换条件并决定如何反制",
+  "confidence": 0.86,
+  "status": "candidate_first_pass",
+  "independent_review": "pending",
+  "human_approved": false,
+  "training_eligible": false,
+  "notes": "完整非空正文首轮候选；本章非空行43（含标题）；不是独立二审，不进入正式训练库。"
+}

@@ -1,0 +1,56 @@
+{
+  "schema_version": "semantic_chapter_card.v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_1584",
+  "chapter_no": 1584,
+  "chapter_title": "第1584章 您帮我撑撑腰",
+  "source_refs": [
+    {
+      "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+      "source_blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+      "start_line": 132508,
+      "end_line": 132598,
+      "read_scope": "full_nonblank_lines"
+    }
+  ],
+  "chapter_goal": "完成领导饭局权力排序，让王启东明确支持自己",
+  "protagonist_desire": "在张茂林到场前形成不可逆的领导阵容",
+  "protagonist_choice": "迎接安排各级领导，等待王启东到场；直接请求其撑腰",
+  "obstacle": "饭局身份复杂，刘福生惦记主位，张茂林尚未出现",
+  "opposing_force": "饭局身份复杂，刘福生惦记主位，张茂林尚未出现",
+  "actions": [
+    "迎接安排各级领导，等待王启东到场；直接请求其撑腰"
+  ],
+  "reactions": [
+    "领导阵容完成，李修远从请客人变成饭局叙事中心"
+  ],
+  "turning_point": "领导阵容完成，李修远从请客人变成饭局叙事中心",
+  "gain": "领导阵容完成，李修远从请客人变成饭局叙事中心",
+  "cost": "本章推进伴随新的政治或关系风险，后续仍需正式流程验证。",
+  "relationship_changes": [
+    "您帮我撑撑腰使李修远与相关领导、对手的关系进入下一阶段"
+  ],
+  "information_changes": [
+    "饭局身份复杂，刘福生惦记主位，张茂林尚未出现"
+  ],
+  "character_state_changes": [
+    "李修远在本章以主动选择应对阻力：迎接安排各级领导，等待王启东到场；直接请求其撑腰"
+  ],
+  "foreshadowing_created": [
+    "先以感谢开场，再引出教育和工程问题"
+  ],
+  "foreshadowing_resolved": [
+    "领导阵容完成，李修远从请客人变成饭局叙事中心"
+  ],
+  "world_rules_used": [
+    "基层项目、教育政策与关系网络相互牵制，公开表态不等于正式程序"
+  ],
+  "ending_change": "王启东与李修远进入包间，众人即将就座",
+  "next_pressure": "先以感谢开场，再引出教育和工程问题",
+  "confidence": 0.86,
+  "status": "candidate_first_pass",
+  "independent_review": "pending",
+  "human_approved": false,
+  "training_eligible": false,
+  "notes": "完整非空正文首轮候选；本章非空行45（含标题）；不是独立二审，不进入正式训练库。"
+}

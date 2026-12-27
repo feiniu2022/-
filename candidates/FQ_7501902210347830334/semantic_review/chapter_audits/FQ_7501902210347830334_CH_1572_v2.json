@@ -1,0 +1,56 @@
+{
+  "schema_version": "semantic_chapter_card.v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_1572",
+  "chapter_no": 1572,
+  "chapter_title": "第1572章 外号",
+  "source_refs": [
+    {
+      "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+      "source_blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+      "start_line": 131518,
+      "end_line": 131590,
+      "read_scope": "full_nonblank_lines"
+    }
+  ],
+  "chapter_goal": "在征地完成后推进项目分工，并面对“龙挂沟乡的王”外号",
+  "protagonist_desire": "安排征地补偿和土地手续，同时判断舆论是否会损害自己的权威和项目推进",
+  "protagonist_choice": "给干部逐项派工并决定亲自处理教育局分数线；追问外号来源后把宣传方向暗示给曲辉",
+  "obstacle": "征地涉及两村、手续不完备，乡里舆论称他霸道且一言堂",
+  "opposing_force": "征地涉及两村、手续不完备，乡里舆论称他霸道且一言堂",
+  "actions": [
+    "给干部逐项派工并决定亲自处理教育局分数线；追问外号来源后把宣传方向暗示给曲辉"
+  ],
+  "reactions": [
+    "李修远从准备动工转向主动管理个人政治形象，把外号当成舆论工程处理"
+  ],
+  "turning_point": "李修远从准备动工转向主动管理个人政治形象，把外号当成舆论工程处理",
+  "gain": "李修远从准备动工转向主动管理个人政治形象，把外号当成舆论工程处理",
+  "cost": "本章推进伴随新的政治或关系风险，后续仍需正式流程验证。",
+  "relationship_changes": [
+    "外号使李修远与相关领导、对手的关系进入下一阶段"
+  ],
+  "information_changes": [
+    "征地涉及两村、手续不完备，乡里舆论称他霸道且一言堂"
+  ],
+  "character_state_changes": [
+    "李修远在本章以主动选择应对阻力：给干部逐项派工并决定亲自处理教育局分数线；追问外号来源后把宣传方向暗示给曲辉"
+  ],
+  "foreshadowing_created": [
+    "联系董跃、教育局并为中考照顾政策寻找新负责人"
+  ],
+  "foreshadowing_resolved": [
+    "李修远从准备动工转向主动管理个人政治形象，把外号当成舆论工程处理"
+  ],
+  "world_rules_used": [
+    "基层项目、教育政策与关系网络相互牵制，公开表态不等于正式程序"
+  ],
+  "ending_change": "李修远决定亲自解决中考分数线，负面外号暂被转译为宣传素材",
+  "next_pressure": "联系董跃、教育局并为中考照顾政策寻找新负责人",
+  "confidence": 0.86,
+  "status": "candidate_first_pass",
+  "independent_review": "pending",
+  "human_approved": false,
+  "training_eligible": false,
+  "notes": "完整非空正文首轮候选；本章非空行36（含标题）；不是独立二审，不进入正式训练库。"
+}

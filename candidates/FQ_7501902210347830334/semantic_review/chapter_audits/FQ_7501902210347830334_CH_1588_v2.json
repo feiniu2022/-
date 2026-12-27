@@ -1,0 +1,56 @@
+{
+  "schema_version": "semantic_chapter_card.v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_1588",
+  "chapter_no": 1588,
+  "chapter_title": "第1588章 关系我给你找好了",
+  "source_refs": [
+    {
+      "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+      "source_blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+      "start_line": 132870,
+      "end_line": 132946,
+      "read_scope": "full_nonblank_lines"
+    }
+  ],
+  "chapter_goal": "把体育场项目置于各审批部门公开否决中，逼张茂林承认交易逻辑",
+  "protagonist_desire": "让降分诉求成为公共议题并废掉张茂林工程筹码",
+  "protagonist_choice": "请两办主任确认偏远属性；让规划、国土、财政局分别否决项目",
+  "obstacle": "张茂林试图以程序、项目和择校名额维持优势",
+  "opposing_force": "张茂林试图以程序、项目和择校名额维持优势",
+  "actions": [
+    "请两办主任确认偏远属性；让规划、国土、财政局分别否决项目"
+  ],
+  "reactions": [
+    "张茂林的“关系”被反向召集成审查阵容，项目和教育交换失去遮挡"
+  ],
+  "turning_point": "张茂林的“关系”被反向召集成审查阵容，项目和教育交换失去遮挡",
+  "gain": "张茂林的“关系”被反向召集成审查阵容，项目和教育交换失去遮挡",
+  "cost": "本章推进伴随新的政治或关系风险，后续仍需正式流程验证。",
+  "relationship_changes": [
+    "关系我给你找好了使李修远与相关领导、对手的关系进入下一阶段"
+  ],
+  "information_changes": [
+    "张茂林试图以程序、项目和择校名额维持优势"
+  ],
+  "character_state_changes": [
+    "李修远在本章以主动选择应对阻力：请两办主任确认偏远属性；让规划、国土、财政局分别否决项目"
+  ],
+  "foreshadowing_created": [
+    "迫使张茂林和刘福生离席并让教育政策回到可执行轨道"
+  ],
+  "foreshadowing_resolved": [
+    "张茂林的“关系”被反向召集成审查阵容，项目和教育交换失去遮挡"
+  ],
+  "world_rules_used": [
+    "基层项目、教育政策与关系网络相互牵制，公开表态不等于正式程序"
+  ],
+  "ending_change": "李修远转向刘福生，现场准备追问其与张茂林关系",
+  "next_pressure": "迫使张茂林和刘福生离席并让教育政策回到可执行轨道",
+  "confidence": 0.86,
+  "status": "candidate_first_pass",
+  "independent_review": "pending",
+  "human_approved": false,
+  "training_eligible": false,
+  "notes": "完整非空正文首轮候选；本章非空行38（含标题）；不是独立二审，不进入正式训练库。"
+}

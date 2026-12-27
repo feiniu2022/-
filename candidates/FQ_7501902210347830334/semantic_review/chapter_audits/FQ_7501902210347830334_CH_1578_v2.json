@@ -1,0 +1,56 @@
+{
+  "schema_version": "semantic_chapter_card.v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_1578",
+  "chapter_no": 1578,
+  "chapter_title": "第1578章 记恨",
+  "source_refs": [
+    {
+      "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+      "source_blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+      "start_line": 132024,
+      "end_line": 132094,
+      "read_scope": "full_nonblank_lines"
+    }
+  ],
+  "chapter_goal": "在饭局中守住主人位置并让张茂林做出支持承诺",
+  "protagonist_desire": "取得教育局帮助，不在席面上激化冲突",
+  "protagonist_choice": "接受张兴国调整座位；替张茂林圆场并让董跃散席后送酒",
+  "obstacle": "张茂林把女下属安排在张兴国身边，表现出权力和性别操控",
+  "opposing_force": "张茂林把女下属安排在张兴国身边，表现出权力和性别操控",
+  "actions": [
+    "接受张兴国调整座位；替张茂林圆场并让董跃散席后送酒"
+  ],
+  "reactions": [
+    "李修远表面替张茂林解释，内心把冒犯记为未来清算依据"
+  ],
+  "turning_point": "李修远表面替张茂林解释，内心把冒犯记为未来清算依据",
+  "gain": "李修远表面替张茂林解释，内心把冒犯记为未来清算依据",
+  "cost": "本章推进伴随新的政治或关系风险，后续仍需正式流程验证。",
+  "relationship_changes": [
+    "记恨使李修远与相关领导、对手的关系进入下一阶段"
+  ],
+  "information_changes": [
+    "张茂林把女下属安排在张兴国身边，表现出权力和性别操控"
+  ],
+  "character_state_changes": [
+    "李修远在本章以主动选择应对阻力：接受张兴国调整座位；替张茂林圆场并让董跃散席后送酒"
+  ],
+  "foreshadowing_created": [
+    "要求张茂林说明降低分数线还是另设条件"
+  ],
+  "foreshadowing_resolved": [
+    "李修远表面替张茂林解释，内心把冒犯记为未来清算依据"
+  ],
+  "world_rules_used": [
+    "基层项目、教育政策与关系网络相互牵制，公开表态不等于正式程序"
+  ],
+  "ending_change": "李修远准备正式提出降分请求",
+  "next_pressure": "要求张茂林说明降低分数线还是另设条件",
+  "confidence": 0.86,
+  "status": "candidate_first_pass",
+  "independent_review": "pending",
+  "human_approved": false,
+  "training_eligible": false,
+  "notes": "完整非空正文首轮候选；本章非空行35（含标题）；不是独立二审，不进入正式训练库。"
+}

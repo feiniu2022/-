@@ -1,0 +1,56 @@
+{
+  "schema_version": "semantic_chapter_card.v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_1586",
+  "chapter_no": 1586,
+  "chapter_title": "第1586章 六点半？",
+  "source_refs": [
+    {
+      "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+      "source_blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+      "start_line": 132678,
+      "end_line": 132798,
+      "read_scope": "full_nonblank_lines"
+    }
+  ],
+  "chapter_goal": "让张茂林在众目睽睽下失去进入饭局的主动权，启动公开问责",
+  "protagonist_desire": "让张茂林感受集体冷落，为揭露交易做好铺垫",
+  "protagonist_choice": "故意不接第一通电话，让其自行上楼；当众免提并继续饮酒",
+  "obstacle": "张茂林以为自己来拉关系，实际饭局已吃到一半且座无虚席",
+  "opposing_force": "张茂林以为自己来拉关系，实际饭局已吃到一半且座无虚席",
+  "actions": [
+    "故意不接第一通电话，让其自行上楼；当众免提并继续饮酒"
+  ],
+  "reactions": [
+    "张茂林从被邀请的谈判者变成被围观的迟到者，饭局权力关系翻转"
+  ],
+  "turning_point": "张茂林从被邀请的谈判者变成被围观的迟到者，饭局权力关系翻转",
+  "gain": "张茂林从被邀请的谈判者变成被围观的迟到者，饭局权力关系翻转",
+  "cost": "本章推进伴随新的政治或关系风险，后续仍需正式流程验证。",
+  "relationship_changes": [
+    "六点半？使李修远与相关领导、对手的关系进入下一阶段"
+  ],
+  "information_changes": [
+    "张茂林以为自己来拉关系，实际饭局已吃到一半且座无虚席"
+  ],
+  "character_state_changes": [
+    "李修远在本章以主动选择应对阻力：故意不接第一通电话，让其自行上楼；当众免提并继续饮酒"
+  ],
+  "foreshadowing_created": [
+    "把交易逻辑转成公共问题并让领导逐一表态"
+  ],
+  "foreshadowing_resolved": [
+    "张茂林从被邀请的谈判者变成被围观的迟到者，饭局权力关系翻转"
+  ],
+  "world_rules_used": [
+    "基层项目、教育政策与关系网络相互牵制，公开表态不等于正式程序"
+  ],
+  "ending_change": "张茂林站在满桌人面前无人回应，李修远准备让他坐下",
+  "next_pressure": "把交易逻辑转成公共问题并让领导逐一表态",
+  "confidence": 0.86,
+  "status": "candidate_first_pass",
+  "independent_review": "pending",
+  "human_approved": false,
+  "training_eligible": false,
+  "notes": "完整非空正文首轮候选；本章非空行60（含标题）；不是独立二审，不进入正式训练库。"
+}
