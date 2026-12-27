@@ -1,0 +1,35 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_0787",
+  "chapter_no": 787,
+  "chapter_key": "chapter_787",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 65415,
+    "end_line": 65495
+  },
+  "version": "book06.semantic.v2",
+  "visibility": "author_visible",
+  "confidence": "moderate_pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "把新得的环境认知转为实际工作准备。听取警告和着装建议，回住处后整理任务笔记并检索景区消息。得到具体的行为约束，开始落实此前口头任务；亲近者的安排仍待本人决定。",
+  "protagonist_goal": "把新得的环境认知转为实际工作准备",
+  "protagonist_choice": "听取警告和着装建议，回住处后整理任务笔记并检索景区消息",
+  "obstacle": "群体关系复杂，部分联系只能观察而不能由旁人替自己断言",
+  "causal_chain": [
+    "群体关系复杂，部分联系只能观察而不能由旁人替自己断言",
+    "听取警告和着装建议，回住处后整理任务笔记并检索景区消息",
+    "得到具体的行为约束，开始落实此前口头任务；亲近者的安排仍待本人决定"
+  ],
+  "ending_change": "得到具体的行为约束，开始落实此前口头任务；亲近者的安排仍待本人决定",
+  "cost_or_constraint": "休息时间被学习占用，另一位朋友的未来未决",
+  "next_pressure": "景区信息能否派上用场",
+  "generalizable_rule_candidate": "用礼物、记录和下一步行动收束一场长解释",
+  "not_for_training": true
+}

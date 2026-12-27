@@ -1,0 +1,35 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_0782",
+  "chapter_no": 782,
+  "chapter_key": "chapter_782",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 65130,
+    "end_line": 65194
+  },
+  "version": "book06.semantic.v2",
+  "visibility": "author_visible",
+  "confidence": "moderate_pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "理解为什么自己被放到不擅长的岗位。向信任的前辈直言想离开，接受对任命动机的另一种解读。认识到从前的顺利有赖他人支撑；培养和保护是谈话者的解释。",
+  "protagonist_goal": "理解为什么自己被放到不擅长的岗位",
+  "protagonist_choice": "向信任的前辈直言想离开，接受对任命动机的另一种解读",
+  "obstacle": "高职位带来的应酬与基层工作愿望冲突",
+  "causal_chain": [
+    "高职位带来的应酬与基层工作愿望冲突",
+    "向信任的前辈直言想离开，接受对任命动机的另一种解读",
+    "认识到从前的顺利有赖他人支撑；培养和保护是谈话者的解释"
+  ],
+  "ending_change": "认识到从前的顺利有赖他人支撑；培养和保护是谈话者的解释",
+  "cost_or_constraint": "接受自己以前的成就部分依赖外部支持",
+  "next_pressure": "过去的工作方式能否适应新环境",
+  "generalizable_rule_candidate": "借熟悉主角过去的人指出代价，从主角的抱怨转入成长课题",
+  "not_for_training": true
+}

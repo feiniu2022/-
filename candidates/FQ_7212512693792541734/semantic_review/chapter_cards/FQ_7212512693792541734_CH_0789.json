@@ -1,0 +1,35 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_0789",
+  "chapter_no": 789,
+  "chapter_key": "chapter_789",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 65581,
+    "end_line": 65657
+  },
+  "version": "book06.semantic.v2",
+  "visibility": "author_visible",
+  "confidence": "moderate_pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "理解额外会面的含义并应付旧地的询问。在通知中只提示领导当时状态，婉拒另一方饭局。对会面的性质提出疑问；并未得到会谈内容或目的的确认。",
+  "protagonist_goal": "理解额外会面的含义并应付旧地的询问",
+  "protagonist_choice": "在通知中只提示领导当时状态，婉拒另一方饭局",
+  "obstacle": "正式通知和个人通知可能传递不同信号，来电又试探地点",
+  "causal_chain": [
+    "正式通知和个人通知可能传递不同信号，来电又试探地点",
+    "在通知中只提示领导当时状态，婉拒另一方饭局",
+    "对会面的性质提出疑问；并未得到会谈内容或目的的确认"
+  ],
+  "ending_change": "对会面的性质提出疑问；并未得到会谈内容或目的的确认",
+  "cost_or_constraint": "不能直接回答来访目的，个人邀约也被工作挤占",
+  "next_pressure": "能否避免向旧上司透露行程",
+  "generalizable_rule_candidate": "用程序上的小差异制造可理解的疑问，不把猜测写成答案",
+  "not_for_training": true
+}

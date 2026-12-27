@@ -1,0 +1,35 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_0796",
+  "chapter_no": 796,
+  "chapter_key": "chapter_796",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 66060,
+    "end_line": 66130
+  },
+  "version": "book06.semantic.v2",
+  "visibility": "author_visible",
+  "confidence": "moderate_pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "找到执行调查的恰当边界并应对上司问责。选择先查真实情况，面对批评认错而不透露不掌握的谈话内容。厘清自己不代替决策；上司继续追问领导态度。",
+  "protagonist_goal": "找到执行调查的恰当边界并应对上司问责",
+  "protagonist_choice": "选择先查真实情况，面对批评认错而不透露不掌握的谈话内容",
+  "obstacle": "推测动机耗尽精力，未登记的会面引发批评",
+  "causal_chain": [
+    "推测动机耗尽精力，未登记的会面引发批评",
+    "选择先查真实情况，面对批评认错而不透露不掌握的谈话内容",
+    "厘清自己不代替决策；上司继续追问领导态度"
+  ],
+  "ending_change": "厘清自己不代替决策；上司继续追问领导态度",
+  "cost_or_constraint": "承受上司问责，仍有不明的调查侧重点",
+  "next_pressure": "能否维持两种工作关系又不泄露私下任务",
+  "generalizable_rule_candidate": "主角的顿悟要接受下一场行动检验",
+  "not_for_training": true
+}

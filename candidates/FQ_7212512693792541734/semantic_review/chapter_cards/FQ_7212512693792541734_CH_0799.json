@@ -1,0 +1,35 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_0799",
+  "chapter_no": 799,
+  "chapter_key": "chapter_799",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 66263,
+    "end_line": 66325
+  },
+  "version": "book06.semantic.v2",
+  "visibility": "author_visible",
+  "confidence": "moderate_pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "掌握被经营成果叙事掩盖的另一项民生问题并进入正式工作场景。听取知情者的陈述，按领导要求参与工作接待。形成新增调查线索，承担现场陪同责任；没有证据证明土地处置或投资结果已经解决。",
+  "protagonist_goal": "掌握被经营成果叙事掩盖的另一项民生问题并进入正式工作场景",
+  "protagonist_choice": "听取知情者的陈述，按领导要求参与工作接待",
+  "obstacle": "旧厂职工权益争议复杂；领导参加重要项目接待时主角原无席位",
+  "causal_chain": [
+    "旧厂职工权益争议复杂；领导参加重要项目接待时主角原无席位",
+    "听取知情者的陈述，按领导要求参与工作接待",
+    "形成新增调查线索，承担现场陪同责任；没有证据证明土地处置或投资结果已经解决"
+  ],
+  "ending_change": "形成新增调查线索，承担现场陪同责任；没有证据证明土地处置或投资结果已经解决",
+  "cost_or_constraint": "历史权益问题还未核实，工作负担增加",
+  "next_pressure": "怎样以合适身份完成临时委托",
+  "generalizable_rule_candidate": "用具体群体损失和新工作场景形成并行的公共利益线",
+  "not_for_training": true
+}

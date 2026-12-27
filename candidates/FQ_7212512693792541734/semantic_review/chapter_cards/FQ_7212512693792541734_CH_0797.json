@@ -1,0 +1,35 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_0797",
+  "chapter_no": 797,
+  "chapter_key": "chapter_797",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 66131,
+    "end_line": 66205
+  },
+  "version": "book06.semantic.v2",
+  "visibility": "author_visible",
+  "confidence": "moderate_pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "回应旧部离职意愿并完成另一项约见准备。提醒其与伴侣商量、自主决定；推掉应酬并约见知情旧同事。旧部的决定仍未完成，主角开启园区信息核查。",
+  "protagonist_goal": "回应旧部离职意愿并完成另一项约见准备",
+  "protagonist_choice": "提醒其与伴侣商量、自主决定；推掉应酬并约见知情旧同事",
+  "obstacle": "旧部不愿被新领导利用，稳定工作又关系家庭",
+  "causal_chain": [
+    "旧部不愿被新领导利用，稳定工作又关系家庭",
+    "提醒其与伴侣商量、自主决定；推掉应酬并约见知情旧同事",
+    "旧部的决定仍未完成，主角开启园区信息核查"
+  ],
+  "ending_change": "旧部的决定仍未完成，主角开启园区信息核查",
+  "cost_or_constraint": "旧部可能放弃稳定工作，涉及家庭选择",
+  "next_pressure": "旧同事能否提供可靠近况",
+  "generalizable_rule_candidate": "把忠诚写成有自身生活和代价的选择，而非工具化",
+  "not_for_training": true
+}

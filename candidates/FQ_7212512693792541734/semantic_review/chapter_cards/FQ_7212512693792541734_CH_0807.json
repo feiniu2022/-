@@ -1,0 +1,35 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_0807",
+  "chapter_no": 807,
+  "chapter_key": "chapter_807",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 66929,
+    "end_line": 67015
+  },
+  "version": "book06.semantic.v2",
+  "visibility": "author_visible",
+  "confidence": "moderate_pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "脱离现场并解释此次选择为何不同。拒绝参与后续处置，带同行者离开。两人未继续纠缠，但其他人的后续状态不明；同行者质疑方式。",
+  "protagonist_goal": "脱离现场并解释此次选择为何不同",
+  "protagonist_choice": "拒绝参与后续处置，带同行者离开",
+  "obstacle": "外援以暴力介入，同行者未得到预期的体验",
+  "causal_chain": [
+    "外援以暴力介入，同行者未得到预期的体验",
+    "拒绝参与后续处置，带同行者离开",
+    "两人未继续纠缠，但其他人的后续状态不明；同行者质疑方式"
+  ],
+  "ending_change": "两人未继续纠缠，但其他人的后续状态不明；同行者质疑方式",
+  "cost_or_constraint": "后续暴力处置结果未知，责任不能据离场消失",
+  "next_pressure": "双方对于自身变化还有什么未说出的话",
+  "generalizable_rule_candidate": "反差不等于无代价胜利，保留手段引发的价值冲突",
+  "not_for_training": true
+}

@@ -1,0 +1,35 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_0801",
+  "chapter_no": 801,
+  "chapter_key": "chapter_801",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 66409,
+    "end_line": 66483
+  },
+  "version": "book06.semantic.v2",
+  "visibility": "author_visible",
+  "confidence": "moderate_pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "面对旧亲近者可能在场时守住新身份的界限。拒绝家庭晚餐，赴约后推回不合身份的车钥匙。私人相见推迟；新住处隐私和通勤问题进一步显现。",
+  "protagonist_goal": "面对旧亲近者可能在场时守住新身份的界限",
+  "protagonist_choice": "拒绝家庭晚餐，赴约后推回不合身份的车钥匙",
+  "obstacle": "熟悉住所唤起旧情，回住处又被商业熟人邀约",
+  "causal_chain": [
+    "熟悉住所唤起旧情，回住处又被商业熟人邀约",
+    "拒绝家庭晚餐，赴约后推回不合身份的车钥匙",
+    "私人相见推迟；新住处隐私和通勤问题进一步显现"
+  ],
+  "ending_change": "私人相见推迟；新住处隐私和通勤问题进一步显现",
+  "cost_or_constraint": "拒绝相见仍不能消除感情",
+  "next_pressure": "能否以较有限的形式接受帮助",
+  "generalizable_rule_candidate": "让拒绝的代价通过仍存在的感情表现出来",
+  "not_for_training": true
+}

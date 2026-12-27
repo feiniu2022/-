@@ -1,0 +1,35 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_0781",
+  "chapter_no": 781,
+  "chapter_key": "chapter_781",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 65057,
+    "end_line": 65129
+  },
+  "version": "book06.semantic.v2",
+  "visibility": "author_visible",
+  "confidence": "moderate_pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "弄清此前关于上网的提醒究竟指什么。接下了解投诉动向的任务，克制私人情绪离开。私人身份与职务形成反差，调查对象从园区扩展到旅游地。",
+  "protagonist_goal": "弄清此前关于上网的提醒究竟指什么",
+  "protagonist_choice": "接下了解投诉动向的任务，克制私人情绪离开",
+  "obstacle": "重回熟悉的住所却只能以工作身份停留；景区旧投诉后续不明",
+  "causal_chain": [
+    "重回熟悉的住所却只能以工作身份停留；景区旧投诉后续不明",
+    "接下了解投诉动向的任务，克制私人情绪离开",
+    "私人身份与职务形成反差，调查对象从园区扩展到旅游地"
+  ],
+  "ending_change": "私人身份与职务形成反差，调查对象从园区扩展到旅游地",
+  "cost_or_constraint": "以职业身份进入熟悉地点，旧情只能压住",
+  "next_pressure": "旧投诉经过一年为何重新被关注",
+  "generalizable_rule_candidate": "让同一地点因身份变化产生不同感受，再由新任务打开另一条线",
+  "not_for_training": true
+}

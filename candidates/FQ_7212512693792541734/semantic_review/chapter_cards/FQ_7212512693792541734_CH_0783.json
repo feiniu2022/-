@@ -1,0 +1,35 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_0783",
+  "chapter_no": 783,
+  "chapter_key": "chapter_783",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 65195,
+    "end_line": 65259
+  },
+  "version": "book06.semantic.v2",
+  "visibility": "author_visible",
+  "confidence": "moderate_pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "解决醉酒后发现的大额现金与礼品问题。向有相关工作经历的亲近者展示未处理的钱并具体求问。问题从内心顾忌变为讨论的真实对象；本章没有处理完钱款。",
+  "protagonist_goal": "解决醉酒后发现的大额现金与礼品问题",
+  "protagonist_choice": "向有相关工作经历的亲近者展示未处理的钱并具体求问",
+  "obstacle": "自行退还、留下或报告的后果均令人担忧",
+  "causal_chain": [
+    "自行退还、留下或报告的后果均令人担忧",
+    "向有相关工作经历的亲近者展示未处理的钱并具体求问",
+    "问题从内心顾忌变为讨论的真实对象；本章没有处理完钱款"
+  ],
+  "ending_change": "问题从内心顾忌变为讨论的真实对象；本章没有处理完钱款",
+  "cost_or_constraint": "现金尚未作出处置，关系和责任压力并存",
+  "next_pressure": "前辈继续解释选择的边界",
+  "generalizable_rule_candidate": "把难以启齿的疑虑变为另一个角色能回应的物证",
+  "not_for_training": true
+}

@@ -1,0 +1,35 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_0803",
+  "chapter_no": 803,
+  "chapter_key": "chapter_803",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 66573,
+    "end_line": 66661
+  },
+  "version": "book06.semantic.v2",
+  "visibility": "author_visible",
+  "confidence": "moderate_pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "判断送行者的交往动机并回应突发相遇。不认同其价值观，仍礼貌加上联系方式；向突然出现的旧亲近者说明。新联系成立；第三人凭过去经历提供背景，但判断仍属个人描述。",
+  "protagonist_goal": "判断送行者的交往动机并回应突发相遇",
+  "protagonist_choice": "不认同其价值观，仍礼貌加上联系方式；向突然出现的旧亲近者说明",
+  "obstacle": "对方公开谈利益交换，并要求留下联系方式",
+  "causal_chain": [
+    "对方公开谈利益交换，并要求留下联系方式",
+    "不认同其价值观，仍礼貌加上联系方式；向突然出现的旧亲近者说明",
+    "新联系成立；第三人凭过去经历提供背景，但判断仍属个人描述"
+  ],
+  "ending_change": "新联系成立；第三人凭过去经历提供背景，但判断仍属个人描述",
+  "cost_or_constraint": "礼貌接受联系后仍要处理关系上的不确定性",
+  "next_pressure": "怎样面对一年多未见的人",
+  "generalizable_rule_candidate": "让不同人物独立评价同一关系，不把主角态度当唯一答案",
+  "not_for_training": true
+}

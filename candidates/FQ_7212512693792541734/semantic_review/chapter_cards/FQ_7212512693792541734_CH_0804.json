@@ -1,0 +1,35 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_0804",
+  "chapter_no": 804,
+  "chapter_key": "chapter_804",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 66662,
+    "end_line": 66756
+  },
+  "version": "book06.semantic.v2",
+  "visibility": "author_visible",
+  "confidence": "moderate_pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "说明为何离婚后长期不联系。答应散步，逐层坦白顾虑，随对方来到旧地点。双方隔阂得到具体表达，地位差异由重返旧场景检验。",
+  "protagonist_goal": "说明为何离婚后长期不联系",
+  "protagonist_choice": "答应散步，逐层坦白顾虑，随对方来到旧地点",
+  "obstacle": "双方社会处境变化，联系意愿也不透明",
+  "causal_chain": [
+    "双方社会处境变化，联系意愿也不透明",
+    "答应散步，逐层坦白顾虑，随对方来到旧地点",
+    "双方隔阂得到具体表达，地位差异由重返旧场景检验"
+  ],
+  "ending_change": "双方隔阂得到具体表达，地位差异由重返旧场景检验",
+  "cost_or_constraint": "两人此前都因顾虑停止联系",
+  "next_pressure": "为什么特意重来熟悉的地方",
+  "generalizable_rule_candidate": "让熟悉场景与此刻的角色处境对照验证变化",
+  "not_for_training": true
+}

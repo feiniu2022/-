@@ -1,0 +1,35 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_0786",
+  "chapter_no": 786,
+  "chapter_key": "chapter_786",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 65362,
+    "end_line": 65414
+  },
+  "version": "book06.semantic.v2",
+  "visibility": "author_visible",
+  "confidence": "moderate_pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "确认上任领导现在面对的真实阻力。追问旧事件为何止于地方及人员更替缘由。纠正对前任去向的认知，认识到职位更替不代表力量消失。",
+  "protagonist_goal": "确认上任领导现在面对的真实阻力",
+  "protagonist_choice": "追问旧事件为何止于地方及人员更替缘由",
+  "obstacle": "误以为对方已死亡、原有关系网因此自然瓦解",
+  "causal_chain": [
+    "误以为对方已死亡、原有关系网因此自然瓦解",
+    "追问旧事件为何止于地方及人员更替缘由",
+    "纠正对前任去向的认知，认识到职位更替不代表力量消失"
+  ],
+  "ending_change": "纠正对前任去向的认知，认识到职位更替不代表力量消失",
+  "cost_or_constraint": "错估形势会影响后续工作",
+  "next_pressure": "新任领导是否掌握主动",
+  "generalizable_rule_candidate": "用对一项事实的更正推翻角色原来的总体判断",
+  "not_for_training": true
+}

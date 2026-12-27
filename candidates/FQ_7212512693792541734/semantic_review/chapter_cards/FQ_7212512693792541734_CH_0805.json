@@ -1,0 +1,35 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_0805",
+  "chapter_no": 805,
+  "chapter_key": "chapter_805",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 66757,
+    "end_line": 66837
+  },
+  "version": "book06.semantic.v2",
+  "visibility": "author_visible",
+  "confidence": "moderate_pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "比较两人当下与昔日是否仍能相处。坦白感受和短期事业目标，劝阻故意寻求危险经历的提议。互相承认感情仍在，未许诺复合；对方仍想重演旧事。",
+  "protagonist_goal": "比较两人当下与昔日是否仍能相处",
+  "protagonist_choice": "坦白感受和短期事业目标，劝阻故意寻求危险经历的提议",
+  "obstacle": "都试图保留感情，却承认生活和目标已不同",
+  "causal_chain": [
+    "都试图保留感情，却承认生活和目标已不同",
+    "坦白感受和短期事业目标，劝阻故意寻求危险经历的提议",
+    "互相承认感情仍在，未许诺复合；对方仍想重演旧事"
+  ],
+  "ending_change": "互相承认感情仍在，未许诺复合；对方仍想重演旧事",
+  "cost_or_constraint": "承认双方生活隔阂且未决定未来",
+  "next_pressure": "是否真的会把怀旧付诸行动",
+  "generalizable_rule_candidate": "目标和感情可同时真实，不必靠复合或争吵一笔结清",
+  "not_for_training": true
+}

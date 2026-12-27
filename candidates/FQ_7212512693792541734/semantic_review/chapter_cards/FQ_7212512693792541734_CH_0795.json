@@ -1,0 +1,35 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_0795",
+  "chapter_no": 795,
+  "chapter_key": "chapter_795",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 66003,
+    "end_line": 66059
+  },
+  "version": "book06.semantic.v2",
+  "visibility": "author_visible",
+  "confidence": "moderate_pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "理解各地为何急于求证行程。听取来人解释，回家将几天观察放在一起复盘。形成对制造不确定性和利用既有裂痕的假设，而非验证领导真实决定。",
+  "protagonist_goal": "理解各地为何急于求证行程",
+  "protagonist_choice": "听取来人解释，回家将几天观察放在一起复盘",
+  "obstacle": "不知领导确切目的，各方反应程度却很强",
+  "causal_chain": [
+    "不知领导确切目的，各方反应程度却很强",
+    "听取来人解释，回家将几天观察放在一起复盘",
+    "形成对制造不确定性和利用既有裂痕的假设，而非验证领导真实决定"
+  ],
+  "ending_change": "形成对制造不确定性和利用既有裂痕的假设，而非验证领导真实决定",
+  "cost_or_constraint": "平衡多套假设而非已知结论",
+  "next_pressure": "两个具体调查点与更大设想之间有何联系",
+  "generalizable_rule_candidate": "将零散反应汇总成可验证的多个解释，仍留未知",
+  "not_for_training": true
+}

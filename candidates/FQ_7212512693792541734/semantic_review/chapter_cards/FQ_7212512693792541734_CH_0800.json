@@ -1,0 +1,35 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_0800",
+  "chapter_no": 800,
+  "chapter_key": "chapter_800",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 66326,
+    "end_line": 66408
+  },
+  "version": "book06.semantic.v2",
+  "visibility": "author_visible",
+  "confidence": "moderate_pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "完成接待并把此前积累的调查信息用起来。承担现场应酬责任，查阅笔记汇报，主动接受周末实地了解要求。得以用此前准备回应提问；在熟悉住处看到旧亲近者归来迹象。",
+  "protagonist_goal": "完成接待并把此前积累的调查信息用起来",
+  "protagonist_choice": "承担现场应酬责任，查阅笔记汇报，主动接受周末实地了解要求",
+  "obstacle": "身份和工作强度带来压力，领导延后才询问舆情",
+  "causal_chain": [
+    "身份和工作强度带来压力，领导延后才询问舆情",
+    "承担现场应酬责任，查阅笔记汇报，主动接受周末实地了解要求",
+    "得以用此前准备回应提问；在熟悉住处看到旧亲近者归来迹象"
+  ],
+  "ending_change": "得以用此前准备回应提问；在熟悉住处看到旧亲近者归来迹象",
+  "cost_or_constraint": "过度应酬造成疲惫，旧情触发新犹豫",
+  "next_pressure": "是否接受进屋吃饭的邀请",
+  "generalizable_rule_candidate": "延迟兑现前文准备的价值，再触发不同性质的私人选择",
+  "not_for_training": true
+}
