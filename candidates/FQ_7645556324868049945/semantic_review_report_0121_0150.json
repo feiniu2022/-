@@ -1,0 +1,87 @@
+{
+  "schema_version": "semantic_review.report.v1",
+  "book_id": "FQ_7645556324868049945",
+  "review_scope": {
+    "physical_start": 121,
+    "physical_end": 150,
+    "requested_chapters": 30,
+    "covered_chapters": 30,
+    "source_ref": "main",
+    "source_blob_sha": "55ff33f1770bdabaa2d2eb546428e0de4b9931f5"
+  },
+  "status": "completed_with_revision_notes",
+  "method": "chapter-level semantic contract audit by reading source ranges and preparse cards; abstract-only output",
+  "counts": {
+    "covered": 29,
+    "failed": 0,
+    "needs_revision": 0,
+    "pass_with_notes": 29,
+    "severity_counts": {
+      "critical": 0,
+      "high": 5,
+      "medium": 9,
+      "low": 15
+    }
+  },
+  "global_findings": [
+    {
+      "severity": "high",
+      "code": "persistent_unwanted_pursuit",
+      "chapters": [
+        132,
+        134
+      ],
+      "finding": "李昭年反复追求并无视夏柠柒拒绝，祁南介入导致暴力边缘；应明确报警和拒绝边界。"
+    },
+    {
+      "severity": "high",
+      "code": "surveillance_and_consent",
+      "chapters": [
+        133,
+        143,
+        145
+      ],
+      "finding": "定位器、口腔接触伤口和嫉妒照料重复侵入隐私或身体边界。"
+    },
+    {
+      "severity": "high",
+      "code": "dependency_and_care",
+      "chapters": [
+        125,
+        140,
+        143
+      ],
+      "finding": "供养、喂食、保护承诺和口腔安慰叠加，需保留女主自主与正规医疗支持。"
+    },
+    {
+      "severity": "medium",
+      "code": "health_and_recovery",
+      "chapters": [
+        126,
+        138,
+        139,
+        141,
+        142,
+        146
+      ],
+      "finding": "雨夜、失眠、乡下恢复线应补医生评估、家属支持和真实生活成本。"
+    },
+    {
+      "severity": "low",
+      "code": "volunteer_practice",
+      "chapters": [
+        147,
+        148,
+        149,
+        150
+      ],
+      "finding": "养老院志愿线已形成团队和服务场景，需补培训、隐私和服务优先级。"
+    }
+  ],
+  "strengths": [
+    "121至130章把共同生活、技能训练和平台债务并置，人物从关系修复转向能力成长。",
+    "133至145章将宠物、追求冲突、事业和乡下照料线交织，情感压力有持续后果。",
+    "147至150章开启养老院志愿线，为主角提供非恋爱的人际责任和社会实践。"
+  ],
+  "next_action": "优先处理132/134持续骚扰与135私斗后果，再修正133定位器、140/143依赖照料和138健康线；最后补147–150志愿服务规范。"
+}
