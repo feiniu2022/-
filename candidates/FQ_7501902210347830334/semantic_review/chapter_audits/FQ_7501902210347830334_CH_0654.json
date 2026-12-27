@@ -1,0 +1,39 @@
+{
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0654",
+  "physical_sequence": 654,
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "chapter_first_line": 58896,
+    "chapter_last_line": 58976,
+    "evidence_lines": [
+      58898,
+      58902,
+      58932,
+      58938,
+      58966,
+      58972
+    ]
+  },
+  "comparison": {
+    "candidate_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0654.json",
+    "candidate_commit": "09248c2d04ca62967d23967b92de1a0ca5a36271",
+    "baseline_status": "candidate_needs_model_review"
+  },
+  "observed": {
+    "perspective_or_decision_owner": "李修远、煤林村项目团队、苏子莹",
+    "choice_and_obstacle": "李修远接下揭碑场地布置并检查新教师食堂，借工作名义与苏子莹见面；阻力是临时活动、工程和教育三线并行。",
+    "consequence_or_change": "揭碑准备启动，四名新教师被纳入关照，苏子莹与李修远短暂见面。"
+  },
+  "interpretation": {
+    "certainty_boundary_or_cost": "活动结果和食堂质量未验证；关心也包含私人动机。",
+    "possible_writing_rule": "让主角在高压筹备中仍为具体民生细节留时间，形成可信的多任务管理。"
+  },
+  "verification_scope": "本批按完整章节范围和实际标题行定位来源证据；语义判断是有来源的初审，不是逐句独立二审，也不是外部模型结论。",
+  "review_status": "primary_source_evidence_audit",
+  "independent_review": "pending",
+  "training_eligible": false,
+  "human_approved": false
+}

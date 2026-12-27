@@ -1,0 +1,38 @@
+{
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0632",
+  "physical_sequence": 632,
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "chapter_first_line": 57036,
+    "chapter_last_line": 57126,
+    "evidence_lines": [
+      57038,
+      57076,
+      57084,
+      57114,
+      57120
+    ]
+  },
+  "comparison": {
+    "candidate_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0632.json",
+    "candidate_commit": "09248c2d04ca62967d23967b92de1a0ca5a36271",
+    "baseline_status": "candidate_needs_model_review"
+  },
+  "observed": {
+    "perspective_or_decision_owner": "李修远、万欣欣",
+    "choice_and_obstacle": "李修远解释不同层级的人情边界，答应通过饭局牵线而不替邢伟涛强行承诺，并保持避嫌；回家后记录与苏子莹的感情进展。",
+    "consequence_or_change": "帮助路径被限定为介绍关系而非保证结果，感情线也进入自我复盘。"
+  },
+  "interpretation": {
+    "certainty_boundary_or_cost": "邢伟涛态度和牵线结果未发生；关系笔记是主角个人计划，不是双方确认。",
+    "possible_writing_rule": "把“帮忙”拆成牵线、表达、避嫌和等待，保留对方选择权。"
+  },
+  "verification_scope": "本批按完整章节范围和实际标题行定位来源证据；语义判断是有来源的初审，不是逐句独立二审，也不是外部模型结论。",
+  "review_status": "primary_source_evidence_audit",
+  "independent_review": "pending",
+  "training_eligible": false,
+  "human_approved": false
+}

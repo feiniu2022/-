@@ -1,0 +1,38 @@
+{
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0634",
+  "physical_sequence": 634,
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "chapter_first_line": 57212,
+    "chapter_last_line": 57294,
+    "evidence_lines": [
+      57216,
+      57220,
+      57248,
+      57282,
+      57290
+    ]
+  },
+  "comparison": {
+    "candidate_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0634.json",
+    "candidate_commit": "09248c2d04ca62967d23967b92de1a0ca5a36271",
+    "baseline_status": "candidate_needs_model_review"
+  },
+  "observed": {
+    "perspective_or_decision_owner": "李修远、李清清、周建中",
+    "choice_and_obstacle": "李修远用感恩回忆和现实解释婉拒姐姐的钱，转赴煤林村检查春耕与工程，并提出把黑水河改名幸福河；阻力是资金不能替代背景、人脉和实际治理。",
+    "consequence_or_change": "拒款边界得到家庭理解，河名和治理成果被连接到县级政治表达。"
+  },
+  "interpretation": {
+    "certainty_boundary_or_cost": "改名是否正式、工程成果是否完全落地未定；李修远只提出方向。",
+    "possible_writing_rule": "让拒绝金钱不等于拒绝亲情，再用公共项目命名把成果转成可见符号。"
+  },
+  "verification_scope": "本批按完整章节范围和实际标题行定位来源证据；语义判断是有来源的初审，不是逐句独立二审，也不是外部模型结论。",
+  "review_status": "primary_source_evidence_audit",
+  "independent_review": "pending",
+  "training_eligible": false,
+  "human_approved": false
+}

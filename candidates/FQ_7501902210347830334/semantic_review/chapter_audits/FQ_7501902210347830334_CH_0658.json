@@ -1,0 +1,38 @@
+{
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0658",
+  "physical_sequence": 658,
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "chapter_first_line": 59232,
+    "chapter_last_line": 59324,
+    "evidence_lines": [
+      59234,
+      59242,
+      59274,
+      59314,
+      59320
+    ]
+  },
+  "comparison": {
+    "candidate_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0658.json",
+    "candidate_commit": "09248c2d04ca62967d23967b92de1a0ca5a36271",
+    "baseline_status": "candidate_needs_model_review"
+  },
+  "observed": {
+    "perspective_or_decision_owner": "李修远、云彦昌、段军",
+    "choice_and_obstacle": "李修远提前布置揭碑现场和安保，迎接云彦昌时用带路和规划话题展示亲近与项目熟悉度；阻力是领导视察的安全和表现压力。",
+    "consequence_or_change": "现场准备完成，县长顺利到达，李修远获得带路和汇报位置。"
+  },
+  "interpretation": {
+    "certainty_boundary_or_cost": "仪式尚未开始，安全无事故只是当前状态；亲近表现可能被同僚视为巴结。",
+    "possible_writing_rule": "用具体路线、设备和安保把领导接待写成行动链，而非一句“领导来了”。"
+  },
+  "verification_scope": "本批按完整章节范围和实际标题行定位来源证据；语义判断是有来源的初审，不是逐句独立二审，也不是外部模型结论。",
+  "review_status": "primary_source_evidence_audit",
+  "independent_review": "pending",
+  "training_eligible": false,
+  "human_approved": false
+}

@@ -1,0 +1,39 @@
+{
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0655",
+  "physical_sequence": 655,
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "chapter_first_line": 58977,
+    "chapter_last_line": 59065,
+    "evidence_lines": [
+      58979,
+      58983,
+      59017,
+      59023,
+      59057,
+      59061
+    ]
+  },
+  "comparison": {
+    "candidate_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0655.json",
+    "candidate_commit": "09248c2d04ca62967d23967b92de1a0ca5a36271",
+    "baseline_status": "candidate_needs_model_review"
+  },
+  "observed": {
+    "perspective_or_decision_owner": "李修远、苏子莹、村干部",
+    "choice_and_obstacle": "李修远在活动前审核发言、排查闹事风险并联系派出所；苏子莹以含蓄问题试探他的择偶偏好，感情线与政治戒备并行。",
+    "consequence_or_change": "活动安全准备提高，苏子莹主动把关系话题推近一步，但李修远担心进展过快。"
+  },
+  "interpretation": {
+    "certainty_boundary_or_cost": "是否有人闹事未发现，择偶回答尚未给出；试探不等于确认关系。",
+    "possible_writing_rule": "将公共风险排查与含蓄情感试探并置，保持多线节奏而不让一线吞掉另一线。"
+  },
+  "verification_scope": "本批按完整章节范围和实际标题行定位来源证据；语义判断是有来源的初审，不是逐句独立二审，也不是外部模型结论。",
+  "review_status": "primary_source_evidence_audit",
+  "independent_review": "pending",
+  "training_eligible": false,
+  "human_approved": false
+}

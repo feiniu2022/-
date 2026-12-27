@@ -1,0 +1,39 @@
+{
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0656",
+  "physical_sequence": 656,
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "chapter_first_line": 59066,
+    "chapter_last_line": 59150,
+    "evidence_lines": [
+      59068,
+      59074,
+      59108,
+      59112,
+      59144,
+      59146
+    ]
+  },
+  "comparison": {
+    "candidate_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0656.json",
+    "candidate_commit": "09248c2d04ca62967d23967b92de1a0ca5a36271",
+    "baseline_status": "candidate_needs_model_review"
+  },
+  "observed": {
+    "perspective_or_decision_owner": "李修远、苏子莹",
+    "choice_and_obstacle": "李修远面对苏子莹关于择偶的试探，避免说出功利标准；夜间散步中因路况牵住她的手，关系从语言试探进入身体接触。",
+    "consequence_or_change": "两人在理想与支教目标上产生共鸣，牵手成为关系可见变化。"
+  },
+  "interpretation": {
+    "certainty_boundary_or_cost": "牵手由意外触发，未等同正式恋爱；李修远真实择偶标准仍被隐藏。",
+    "possible_writing_rule": "让关系变化由行动和共同价值触发，同时保留角色未说出口的功利动机。"
+  },
+  "verification_scope": "本批按完整章节范围和实际标题行定位来源证据；语义判断是有来源的初审，不是逐句独立二审，也不是外部模型结论。",
+  "review_status": "primary_source_evidence_audit",
+  "independent_review": "pending",
+  "training_eligible": false,
+  "human_approved": false
+}

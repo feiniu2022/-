@@ -1,0 +1,39 @@
+{
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0659",
+  "physical_sequence": 659,
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "chapter_first_line": 59325,
+    "chapter_last_line": 59403,
+    "evidence_lines": [
+      59327,
+      59335,
+      59359,
+      59367,
+      59391,
+      59399
+    ]
+  },
+  "comparison": {
+    "candidate_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0659.json",
+    "candidate_commit": "09248c2d04ca62967d23967b92de1a0ca5a36271",
+    "baseline_status": "candidate_needs_model_review"
+  },
+  "observed": {
+    "perspective_or_decision_owner": "李修远、云彦昌、张兴国、煤林村村民",
+    "choice_and_obstacle": "李修远现场调整秩序、安排红歌和主持发言，把清淤成果与幸福河命名、乡村振兴连成一体，并突出县级领导功绩。",
+    "consequence_or_change": "一期清淤以仪式形式被公开总结，县长认可被放大，二期动员顺势开始。"
+  },
+  "interpretation": {
+    "certainty_boundary_or_cost": "仪式是政治展示，不等于二期完成；李修远功劳隐去，县长功绩表达由现场反应确认。",
+    "possible_writing_rule": "把成果验收转为公共叙事和下一阶段动员，主角收益以领导信任而非署名呈现。"
+  },
+  "verification_scope": "本批按完整章节范围和实际标题行定位来源证据；语义判断是有来源的初审，不是逐句独立二审，也不是外部模型结论。",
+  "review_status": "primary_source_evidence_audit",
+  "independent_review": "pending",
+  "training_eligible": false,
+  "human_approved": false
+}

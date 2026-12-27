@@ -1,0 +1,38 @@
+{
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0638",
+  "physical_sequence": 638,
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "chapter_first_line": 57558,
+    "chapter_last_line": 57642,
+    "evidence_lines": [
+      57560,
+      57566,
+      57598,
+      57630,
+      57634
+    ]
+  },
+  "comparison": {
+    "candidate_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0638.json",
+    "candidate_commit": "09248c2d04ca62967d23967b92de1a0ca5a36271",
+    "baseline_status": "candidate_needs_model_review"
+  },
+  "observed": {
+    "perspective_or_decision_owner": "李修远、苏子莹、王志涛、卢婷",
+    "choice_and_obstacle": "苏子莹主动发照片并约定返程，李修远借王志涛与卢婷的婚事思考如何绑定卢振海；阻力是感情尚脆弱及政治联盟需要隐蔽推进。",
+    "consequence_or_change": "两条关系线同时升温：苏子莹与李修远恢复联系，卢婷婚事被视为卢振海站队变量。"
+  },
+  "interpretation": {
+    "certainty_boundary_or_cost": "标题并不等于已订婚，实际婚事和卢振海支持未确认；感情仍未正式表白。",
+    "possible_writing_rule": "把亲密关系进展和权力联盟计划并置，但不把推测写成已发生。"
+  },
+  "verification_scope": "本批按完整章节范围和实际标题行定位来源证据；语义判断是有来源的初审，不是逐句独立二审，也不是外部模型结论。",
+  "review_status": "primary_source_evidence_audit",
+  "independent_review": "pending",
+  "training_eligible": false,
+  "human_approved": false
+}

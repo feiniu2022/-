@@ -1,0 +1,38 @@
+{
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0631",
+  "physical_sequence": 631,
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "chapter_first_line": 56947,
+    "chapter_last_line": 57035,
+    "evidence_lines": [
+      56949,
+      56955,
+      56987,
+      57025,
+      57031
+    ]
+  },
+  "comparison": {
+    "candidate_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0631.json",
+    "candidate_commit": "09248c2d04ca62967d23967b92de1a0ca5a36271",
+    "baseline_status": "candidate_needs_model_review"
+  },
+  "observed": {
+    "perspective_or_decision_owner": "李修远、万欣欣、邢伟涛",
+    "choice_and_obstacle": "万欣欣以旧事赔罪并私下求李修远请邢伟涛帮忙，李修远不直接施压，提出三人饭局沟通；阻力是邢伟涛是否愿意及同学间的面子。",
+    "consequence_or_change": "请求从私下求助变成可见的三方协调，李修远获得万欣欣后续人情可能。"
+  },
+  "interpretation": {
+    "certainty_boundary_or_cost": "邢伟涛是否答应、农家乐问题是否解决未确定；李修远承诺帮忙不是结果。",
+    "possible_writing_rule": "让人情协调经过当事人同席和自愿表达，避免主角一句话替所有人决定。"
+  },
+  "verification_scope": "本批按完整章节范围和实际标题行定位来源证据；语义判断是有来源的初审，不是逐句独立二审，也不是外部模型结论。",
+  "review_status": "primary_source_evidence_audit",
+  "independent_review": "pending",
+  "training_eligible": false,
+  "human_approved": false
+}

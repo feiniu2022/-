@@ -1,0 +1,38 @@
+{
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0640",
+  "physical_sequence": 640,
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "chapter_first_line": 57734,
+    "chapter_last_line": 57816,
+    "evidence_lines": [
+      57736,
+      57740,
+      57742,
+      57778,
+      57812
+    ]
+  },
+  "comparison": {
+    "candidate_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0640.json",
+    "candidate_commit": "09248c2d04ca62967d23967b92de1a0ca5a36271",
+    "baseline_status": "candidate_needs_model_review"
+  },
+  "observed": {
+    "perspective_or_decision_owner": "李修远、张耀宗、李老师、张老师",
+    "choice_and_obstacle": "李修远确认张耀宗无意再争权后，承诺争取其副科待遇退休；面对两名旧教师则先听诉求并准备代表政府定调。",
+    "consequence_or_change": "张耀宗获得明确的待遇期待，旧教师的谈判从对抗转入正式沟通。"
+  },
+  "interpretation": {
+    "certainty_boundary_or_cost": "退休待遇未落实，旧教师是否接受安排未定；承诺受组织程序约束。",
+    "possible_writing_rule": "先确认人物真实欲望，再给可兑现但未完成的承诺，避免空降结果。"
+  },
+  "verification_scope": "本批按完整章节范围和实际标题行定位来源证据；语义判断是有来源的初审，不是逐句独立二审，也不是外部模型结论。",
+  "review_status": "primary_source_evidence_audit",
+  "independent_review": "pending",
+  "training_eligible": false,
+  "human_approved": false
+}

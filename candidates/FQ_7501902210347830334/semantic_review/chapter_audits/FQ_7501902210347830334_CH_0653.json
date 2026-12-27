@@ -1,0 +1,38 @@
+{
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0653",
+  "physical_sequence": 653,
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "chapter_first_line": 58825,
+    "chapter_last_line": 58895,
+    "evidence_lines": [
+      58827,
+      58831,
+      58855,
+      58883,
+      58889
+    ]
+  },
+  "comparison": {
+    "candidate_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0653.json",
+    "candidate_commit": "09248c2d04ca62967d23967b92de1a0ca5a36271",
+    "baseline_status": "candidate_needs_model_review"
+  },
+  "observed": {
+    "perspective_or_decision_owner": "李修远、云彦昌、张兴国",
+    "choice_and_obstacle": "李修远确认县长答应主要基于工作而非私交，同时故意加深外界对其受信任的误会；张兴国临时开会并布置迎检任务。",
+    "consequence_or_change": "县长到场提升主角政治势能，镇内工作因领导检查进入高压准备。"
+  },
+  "interpretation": {
+    "certainty_boundary_or_cost": "误会可能反噬，县长支持仍是现场出席；准备疏漏可能导致反效果。",
+    "possible_writing_rule": "让主角利用他人误解获得行动空间，同时付出形象与压力成本。"
+  },
+  "verification_scope": "本批按完整章节范围和实际标题行定位来源证据；语义判断是有来源的初审，不是逐句独立二审，也不是外部模型结论。",
+  "review_status": "primary_source_evidence_audit",
+  "independent_review": "pending",
+  "training_eligible": false,
+  "human_approved": false
+}
