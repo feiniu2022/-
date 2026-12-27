@@ -1,0 +1,634 @@
+{
+  "book_id": "FQ_7670623561408597016",
+  "branch": "semantic-review-book04-20261228",
+  "qa_type": "independent_source_anchored_spot_check",
+  "status": "completed_candidate_level_only",
+  "source": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "path": "fulltext/read_urban_daily_都市日常/04_放弃顶级选调，你说想要去乡镇？_7670623561408597016.txt",
+    "ref": "main",
+    "blob": "16b9dc5f2cf5116606fe3f0d7b15c1815282f27d",
+    "line_convention": "1-based inclusive physical lines; chapter boundaries checked against headings"
+  },
+  "inputs": {
+    "semantic_batch": {
+      "path": "candidates/FQ_7670623561408597016/semantic_review_batch_031_060.json",
+      "blob": "09c0db256e34ebf60b55c5865d702ecb2790578e"
+    },
+    "chapter_cards": {
+      "path": "candidates/FQ_7670623561408597016/chapter_cards.jsonl",
+      "blob": "c03851b9e2d96328556501629687a7090d8ef9bd"
+    }
+  },
+  "method": [
+    "Checked one key semantic claim for every chapter 31–60 against cited source lines.",
+    "Kept source facts abstract; no original prose, dialogue, or long excerpts were copied.",
+    "This is an independent claim-level check, not a complete audit of every semantic field and not external-model or human-final review.",
+    "No result is promoted to training or applied to formal cards."
+  ],
+  "coverage": {
+    "chapter_start": 31,
+    "chapter_end": 60,
+    "chapter_records_checked": 30,
+    "unique_chapters": 30,
+    "cited_range_count": 70
+  },
+  "counts": {
+    "supported": 20,
+    "revise": 3,
+    "insufficient": 7,
+    "chapter_records_checked": 30,
+    "whole_chapters_accepted": 0,
+    "training_promotions": 0
+  },
+  "findings": [
+    {
+      "chapter": 31,
+      "chapter_key": "ch_0031",
+      "verdict": "insufficient",
+      "claim_checked": "主角坚持用记录说明失职链条并主动推进问责",
+      "evidence_line_ranges": [
+        [
+          5536,
+          5604
+        ],
+        [
+          5692,
+          5722
+        ]
+      ],
+      "evidence_relation": "same_chapter_source_lines",
+      "basis": "本章直接描写主角驾车落水、获救失去意识；后段是机关人员决定调查并替他讨公道，没有主角在本章主动提交记录或解释失职链条。"
+    },
+    {
+      "chapter": 32,
+      "chapter_key": "ch_0032",
+      "verdict": "insufficient",
+      "claim_checked": "主角保持证据链并让现场事实替代地方口径",
+      "evidence_line_ranges": [
+        [
+          5737,
+          5765
+        ],
+        [
+          5787,
+          5791
+        ],
+        [
+          5909,
+          5917
+        ]
+      ],
+      "evidence_relation": "same_chapter_source_lines",
+      "basis": "可证的是上级成立联合/专项调查并讨论吹哨记录；主角处于医院恢复并非本章调查推动者。"
+    },
+    {
+      "chapter": 33,
+      "chapter_key": "ch_0033",
+      "verdict": "supported",
+      "claim_checked": "主角接受提级调查问询并提供可核查的巡检、水文记录",
+      "evidence_line_ranges": [
+        [
+          5938,
+          5954
+        ],
+        [
+          5994,
+          6024
+        ],
+        [
+          6088,
+          6096
+        ]
+      ],
+      "evidence_relation": "same_chapter_source_lines",
+      "basis": "中纪委接管调查，主角完整讲述并说明工作留痕和证据，随后找回巡检与水文记录。"
+    },
+    {
+      "chapter": 34,
+      "chapter_key": "ch_0034",
+      "verdict": "revise",
+      "claim_checked": "主角选择共享记录而不是把证据当个人筹码",
+      "evidence_line_ranges": [
+        [
+          6103,
+          6125
+        ],
+        [
+          6191,
+          6201
+        ],
+        [
+          6293,
+          6297
+        ]
+      ],
+      "evidence_relation": "same_chapter_source_lines",
+      "basis": "证据拷贝交接和一等功上报均有据；但‘不是个人筹码’是动机解释，源文只支持交接行为与后续程序。"
+    },
+    {
+      "chapter": 35,
+      "chapter_key": "ch_0035",
+      "verdict": "supported",
+      "claim_checked": "个人抗洪贡献获得组织表彰，同时地方失职继续承压",
+      "evidence_line_ranges": [
+        [
+          6304,
+          6308
+        ],
+        [
+          6430,
+          6438
+        ],
+        [
+          6478,
+          6482
+        ]
+      ],
+      "evidence_relation": "same_chapter_source_lines",
+      "basis": "医院等待、组织批复一等功和对永兴县干部集体失职批评均在本章落地。"
+    },
+    {
+      "chapter": 36,
+      "chapter_key": "ch_0036",
+      "verdict": "supported",
+      "claim_checked": "主角获得新职务并决定以改革处理原有系统问题",
+      "evidence_line_ranges": [
+        [
+          6495,
+          6501
+        ],
+        [
+          6525,
+          6531
+        ],
+        [
+          6677,
+          6679
+        ]
+      ],
+      "evidence_relation": "same_chapter_source_lines",
+      "basis": "勋章、党委副书记任命、主持灾后整治重建和‘彻底改革’均有直接来源。"
+    },
+    {
+      "chapter": 37,
+      "chapter_key": "ch_0037",
+      "verdict": "supported",
+      "claim_checked": "主角识别出蚁力神线索规模超出乡镇能力并提交更高层级",
+      "evidence_line_ranges": [
+        [
+          6724,
+          6748
+        ],
+        [
+          6758,
+          6766
+        ],
+        [
+          6778,
+          6808
+        ],
+        [
+          6838,
+          6840
+        ]
+      ],
+      "evidence_relation": "same_chapter_source_lines",
+      "basis": "检测报告、金额判断、越级提交中纪委并由吴关判断为超级大案均直接出现。"
+    },
+    {
+      "chapter": 38,
+      "chapter_key": "ch_0038",
+      "verdict": "supported",
+      "claim_checked": "主角推荐韩方接任镇纪委书记以补足执行空档",
+      "evidence_line_ranges": [
+        [
+          7039,
+          7043
+        ]
+      ],
+      "evidence_relation": "same_chapter_source_lines",
+      "basis": "章末明确写出人员不足和主角直接推荐韩方接任。"
+    },
+    {
+      "chapter": 39,
+      "chapter_key": "ch_0039",
+      "verdict": "supported",
+      "claim_checked": "主角形成并推动低投入、高附加值产业试行政策",
+      "evidence_line_ranges": [
+        [
+          7116,
+          7132
+        ],
+        [
+          7152,
+          7174
+        ],
+        [
+          7220,
+          7240
+        ]
+      ],
+      "evidence_relation": "same_chapter_source_lines",
+      "basis": "主角评估资源条件后提出情趣内衣产业，考虑纪律边界，召集会议并制定试行政策。"
+    },
+    {
+      "chapter": 40,
+      "chapter_key": "ch_0040",
+      "verdict": "supported",
+      "claim_checked": "首笔海外订单落地，同时灾后专款不能挪用形成资金约束",
+      "evidence_line_ranges": [
+        [
+          7299,
+          7305
+        ],
+        [
+          7363,
+          7371
+        ],
+        [
+          7413,
+          7417
+        ]
+      ],
+      "evidence_relation": "same_chapter_source_lines",
+      "basis": "第一笔订单、产业红利和水库河堤专款用途均有明确记录。"
+    },
+    {
+      "chapter": 41,
+      "chapter_key": "ch_0041",
+      "verdict": "supported",
+      "claim_checked": "上级追问产业可持续性，主角以订单和产业计划回应",
+      "evidence_line_ranges": [
+        [
+          7522,
+          7524
+        ],
+        [
+          7568,
+          7594
+        ]
+      ],
+      "evidence_relation": "same_chapter_source_lines",
+      "basis": "产业计划、境外订单、利润和可持续性提问都在章末展开。"
+    },
+    {
+      "chapter": 42,
+      "chapter_key": "ch_0042",
+      "verdict": "insufficient",
+      "claim_checked": "主角继续做产业而不迎合外界升迁传闻",
+      "evidence_line_ranges": [
+        [
+          7603,
+          7635
+        ],
+        [
+          7749,
+          7787
+        ]
+      ],
+      "evidence_relation": "same_chapter_source_lines",
+      "basis": "本章主要是县委书记认可产业、配人以及部委讨论破格提拔；没有足够章内动作证明‘不迎合传闻’这一主角选择。"
+    },
+    {
+      "chapter": 43,
+      "chapter_key": "ch_0043",
+      "verdict": "insufficient",
+      "claim_checked": "主角用实际项目而不是传闻维持组织正当性",
+      "evidence_line_ranges": [
+        [
+          7794,
+          7798
+        ],
+        [
+          7894,
+          8018
+        ]
+      ],
+      "evidence_relation": "same_chapter_source_lines",
+      "basis": "可见的是他年龄与背景引发机关议论、有人打听组织部门；缺少主角以项目主动回应传闻的具体行动。"
+    },
+    {
+      "chapter": 44,
+      "chapter_key": "ch_0044",
+      "verdict": "supported",
+      "claim_checked": "主角接受党委书记任命并继续推进产业、班子和长期目标",
+      "evidence_line_ranges": [
+        [
+          8029,
+          8049
+        ],
+        [
+          8051,
+          8071
+        ],
+        [
+          8145,
+          8159
+        ]
+      ],
+      "evidence_relation": "same_chapter_source_lines",
+      "basis": "任命落地后直接询问协会进度、推进人员配置并向县委阐明改革目标。"
+    },
+    {
+      "chapter": 45,
+      "chapter_key": "ch_0045",
+      "verdict": "supported",
+      "claim_checked": "主角提出全镇内衣产业十亿产值目标并推动班子补齐",
+      "evidence_line_ranges": [
+        [
+          8198,
+          8206
+        ],
+        [
+          8364,
+          8378
+        ]
+      ],
+      "evidence_relation": "same_chapter_source_lines",
+      "basis": "班子人选讨论和十亿目标均在章末明确。"
+    },
+    {
+      "chapter": 46,
+      "chapter_key": "ch_0046",
+      "verdict": "supported",
+      "claim_checked": "积分制度按质量、效率和安全等维度改善一线工人收入",
+      "evidence_line_ranges": [
+        [
+          8383,
+          8389
+        ],
+        [
+          8543,
+          8551
+        ]
+      ],
+      "evidence_relation": "same_chapter_source_lines",
+      "basis": "制度设计、试行和结果性工资改善均有直接描述。"
+    },
+    {
+      "chapter": 47,
+      "chapter_key": "ch_0047",
+      "verdict": "supported",
+      "claim_checked": "主角把黑恶保护问题明确追问为政府责任并要求正面回应",
+      "evidence_line_ranges": [
+        [
+          8668,
+          8680
+        ],
+        [
+          8728,
+          8736
+        ]
+      ],
+      "evidence_relation": "same_chapter_source_lines",
+      "basis": "会议召开、主角发问和副县长不敢敷衍均有据。"
+    },
+    {
+      "chapter": 48,
+      "chapter_key": "ch_0048",
+      "verdict": "insufficient",
+      "claim_checked": "主角把资源导向合法产业和可持续发展并区分创新与灰色利益",
+      "evidence_line_ranges": [
+        [
+          8751,
+          8769
+        ],
+        [
+          8887,
+          8909
+        ]
+      ],
+      "evidence_relation": "same_chapter_source_lines",
+      "basis": "章内能证实主角要求查清黑恶保护伞并讨论科技方向；‘合法产业/可持续发展’是泛化总结，未以该表述形成独立选择。"
+    },
+    {
+      "chapter": 49,
+      "chapter_key": "ch_0049",
+      "verdict": "revise",
+      "claim_checked": "主角允许韩方离开体制并保留合作关系",
+      "evidence_line_ranges": [
+        [
+          9084,
+          9112
+        ]
+      ],
+      "evidence_relation": "same_chapter_source_lines",
+      "basis": "主角明确劝韩方辞职并说明其更适合产业，但‘保留合作关系’未在本章明确，建议降为后续可能性。"
+    },
+    {
+      "chapter": 50,
+      "chapter_key": "ch_0050",
+      "verdict": "insufficient",
+      "claim_checked": "主角主动推动将涉事人员和保护关系纳入调查",
+      "evidence_line_ranges": [
+        [
+          9253,
+          9275
+        ],
+        [
+          9305,
+          9317
+        ]
+      ],
+      "evidence_relation": "same_chapter_source_lines",
+      "basis": "本章直接触发行动的是住处遭报复，万弘图和宋为民决定交市级调查；未见主角在本章提出调查方案。"
+    },
+    {
+      "chapter": 51,
+      "chapter_key": "ch_0051",
+      "verdict": "supported",
+      "claim_checked": "主角提出由市级带队、公安行动的突击扫黑方案以防止通风报信",
+      "evidence_line_ranges": [
+        [
+          9348,
+          9378
+        ],
+        [
+          9380,
+          9392
+        ]
+      ],
+      "evidence_relation": "same_chapter_source_lines",
+      "basis": "主角与万弘图分析保护链并明确提出市级先行突击方案，万弘图同意。"
+    },
+    {
+      "chapter": 52,
+      "chapter_key": "ch_0052",
+      "verdict": "insufficient",
+      "claim_checked": "主角要求把简单案件背后的长期纵容讲清楚",
+      "evidence_line_ranges": [
+        [
+          9551,
+          9555
+        ],
+        [
+          9643,
+          9669
+        ]
+      ],
+      "evidence_relation": "same_chapter_source_lines",
+      "basis": "抓捕、审讯和市委书记承担责任有据；章末‘明明简单’是主角的反思，不是向他人提出的本章行动要求。"
+    },
+    {
+      "chapter": 53,
+      "chapter_key": "ch_0053",
+      "verdict": "supported",
+      "claim_checked": "主角建议按黑恶势力从重处理并确认报复风险",
+      "evidence_line_ranges": [
+        [
+          9702,
+          9738
+        ],
+        [
+          9760,
+          9772
+        ],
+        [
+          9842,
+          9846
+        ]
+      ],
+      "evidence_relation": "same_chapter_source_lines",
+      "basis": "主角提出处理建议，市级领导同意；后段确认有人报复。"
+    },
+    {
+      "chapter": 54,
+      "chapter_key": "ch_0054",
+      "verdict": "supported",
+      "claim_checked": "韩方辞职申请获批，搭档转向体制外产业",
+      "evidence_line_ranges": [
+        [
+          9875,
+          9915
+        ],
+        [
+          10039,
+          10043
+        ]
+      ],
+      "evidence_relation": "same_chapter_source_lines",
+      "basis": "辞职表递交、主角签字及最终审批通过都有直接记录。"
+    },
+    {
+      "chapter": 55,
+      "chapter_key": "ch_0055",
+      "verdict": "revise",
+      "claim_checked": "主角把候选权交给石伟茂以避免任人唯亲",
+      "evidence_line_ranges": [
+        [
+          10122,
+          10132
+        ],
+        [
+          10168,
+          10204
+        ]
+      ],
+      "evidence_relation": "same_chapter_source_lines",
+      "basis": "交由石伟茂选择的行为明确，动机更准确是尊重配合者、没有自选人并提前搭班子；‘避免任人唯亲’不是原文明确动机。"
+    },
+    {
+      "chapter": 56,
+      "chapter_key": "ch_0056",
+      "verdict": "supported",
+      "claim_checked": "主角接到上级通报后按制度召集班子处理涉案干部与调研压力",
+      "evidence_line_ranges": [
+        [
+          10213,
+          10251
+        ],
+        [
+          10263,
+          10369
+        ]
+      ],
+      "evidence_relation": "same_chapter_source_lines",
+      "basis": "宋为民通报双规和省委调研，主角随后召集班子开会。"
+    },
+    {
+      "chapter": 57,
+      "chapter_key": "ch_0057",
+      "verdict": "supported",
+      "claim_checked": "主角以青年干部培养和岗位安排为核心，减少个人直接插手",
+      "evidence_line_ranges": [
+        [
+          10388,
+          10424
+        ],
+        [
+          10444,
+          10470
+        ],
+        [
+          10482,
+          10488
+        ]
+      ],
+      "evidence_relation": "same_chapter_source_lines",
+      "basis": "会议强调青年干部和法律边界，候选名单由石伟茂研究，主角不直接插手并吸取教训。"
+    },
+    {
+      "chapter": 58,
+      "chapter_key": "ch_0058",
+      "verdict": "supported",
+      "claim_checked": "主角提出成立公司、打造品牌并整合工厂为代工和研发体系",
+      "evidence_line_ranges": [
+        [
+          10549,
+          10619
+        ],
+        [
+          10627,
+          10711
+        ]
+      ],
+      "evidence_relation": "same_chapter_source_lines",
+      "basis": "品牌、公司、产品分档、材料自研、工厂正规化/合作方案均有来源。"
+    },
+    {
+      "chapter": 59,
+      "chapter_key": "ch_0059",
+      "verdict": "supported",
+      "claim_checked": "伍思思被安排到镇内衣公司作为产业执行人员",
+      "evidence_line_ranges": [
+        [
+          10758,
+          10766
+        ],
+        [
+          10886,
+          10890
+        ]
+      ],
+      "evidence_relation": "same_chapter_source_lines",
+      "basis": "新公司与品牌计划后，伍思思正式被介绍为负责内衣公司工作的新人。"
+    },
+    {
+      "chapter": 60,
+      "chapter_key": "ch_0060",
+      "verdict": "supported",
+      "claim_checked": "外部调研人员到访并要求主角讲解福乡镇运作模式",
+      "evidence_line_ranges": [
+        [
+          11031,
+          11031
+        ],
+        [
+          11073,
+          11075
+        ]
+      ],
+      "evidence_relation": "same_chapter_source_lines",
+      "basis": "省委书记龚嘉良等到访并明确要求介绍半年运作模式。"
+    }
+  ],
+  "integrity": {
+    "range_errors": [],
+    "all_chapters_present": true,
+    "chapter_acceptances": 0,
+    "training_promotions": 0,
+    "semantic_model_reviewed": false,
+    "original_cards_modified": false
+  }
+}
