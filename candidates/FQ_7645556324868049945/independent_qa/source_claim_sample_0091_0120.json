@@ -1,0 +1,615 @@
+{
+  "schema_version": "independent_qa.semantic_sample_0091_0120.v1",
+  "book_id": "FQ_7645556324868049945",
+  "branch": "semantic-review-book07-20261228",
+  "source": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "path": "fulltext/read_urban_daily_都市日常/07_穿书反派，把阴湿女主养成病娇了_7645556324868049945.txt",
+    "ref": "main",
+    "blob_sha": "55ff33f1770bdabaa2d2eb546428e0de4b9931f5",
+    "line_convention": "1-based inclusive"
+  },
+  "candidate_source": {
+    "path": "candidates/FQ_7645556324868049945/semantic_review/chunk_0091_0120.jsonl",
+    "blob_sha": "f8ad42fbaefa07b8b234a04ebbaac1ce01ba9f38"
+  },
+  "scope": {
+    "chapters_requested": [
+      91,
+      120
+    ],
+    "chapters_reviewed": 30,
+    "fully_supported": 29,
+    "partially_supported": 1,
+    "unsupported": 0,
+    "partial_chapters": [
+      108
+    ],
+    "unsupported_chapters": [],
+    "source_headers_checked": 30,
+    "original_files_overwritten": 0,
+    "training_promotion": false,
+    "full_book_verified": false
+  },
+  "method": "逐章按source_range回到授权源TXT核对一个关键事件/因果；不复制正文，独立QA不替代逐字段文学终审。",
+  "results": [
+    {
+      "physical_seq": 91,
+      "chapter_id": "FQ_7645556324868049945_CH_0091",
+      "title": "逛街",
+      "source_range": [
+        16727,
+        16891
+      ],
+      "candidate_summary": "夏柠柒第一次正面对林小小，并在祁南跟随下离开；旧三角关系从暗中竞争变成公开对峙。",
+      "verdict": "supported",
+      "source_evidence": [
+        16735,
+        16755,
+        16759
+      ],
+      "source_finding": "女主首次正面面对林小小并拉祁南离开，旧三角公开化",
+      "action": "no_correction"
+    },
+    {
+      "physical_seq": 92,
+      "chapter_id": "FQ_7645556324868049945_CH_0092",
+      "title": "宴会",
+      "source_range": [
+        16892,
+        17068
+      ],
+      "candidate_summary": "购物中夏柠柒为阿嫲购买实用品，叶安苒大量消费奢侈品，祁南和秦时雨成为搬运者；两种阶层生活并置。",
+      "verdict": "supported",
+      "source_evidence": [
+        16894,
+        16896,
+        16900
+      ],
+      "source_finding": "夏柠柒买阿嫲用品，叶安苒奢侈购物，祁南秦时雨搬袋",
+      "action": "no_correction"
+    },
+    {
+      "physical_seq": 93,
+      "chapter_id": "FQ_7645556324868049945_CH_0093",
+      "title": "宴会邀请",
+      "source_range": [
+        17069,
+        17245
+      ],
+      "candidate_summary": "寒假中祁南依赖家庭资源过度休息，姜琴送来宴会请帖；苏晴对他的懒散失望，新的豪门社交任务启动。",
+      "verdict": "supported",
+      "source_evidence": [
+        17071,
+        17075,
+        17097,
+        17113
+      ],
+      "source_finding": "寒假懒散与苏晴失望、宴会请帖启动社交任务",
+      "action": "no_correction"
+    },
+    {
+      "physical_seq": 94,
+      "chapter_id": "FQ_7645556324868049945_CH_0094",
+      "title": "打扮",
+      "source_range": [
+        17246,
+        17424
+      ],
+      "candidate_summary": "姜琴强迫祁南更换正式服装并教他宴会礼仪；祁南接受母亲安排，家庭喜剧承担社会化准备功能。",
+      "verdict": "supported",
+      "source_evidence": [
+        17250,
+        17262,
+        17278,
+        17286
+      ],
+      "source_finding": "姜琴强迫换正装并准备宴会礼仪",
+      "action": "no_correction"
+    },
+    {
+      "physical_seq": 95,
+      "chapter_id": "FQ_7645556324868049945_CH_0095",
+      "title": "王庆",
+      "source_range": [
+        17425,
+        17621
+      ],
+      "candidate_summary": "祁南在宴会上只顾取食物，结识王庆并被其评价外貌和性格；新朋友为后续集团社交提供入口。",
+      "verdict": "supported",
+      "source_evidence": [
+        17429,
+        17437,
+        17515,
+        17531
+      ],
+      "source_finding": "祁南在宴会吃东西结识王庆，身份社交入口打开",
+      "action": "no_correction"
+    },
+    {
+      "physical_seq": 96,
+      "chapter_id": "FQ_7645556324868049945_CH_0096",
+      "title": "高岭之花",
+      "source_range": [
+        17622,
+        17816
+      ],
+      "candidate_summary": "王庆继续调侃祁南与豪门女生的关系，叶安苒和夏柠柒进入场景；祁南的暧昧社交被误读。",
+      "verdict": "supported",
+      "source_evidence": [
+        17628,
+        17694,
+        17704,
+        17746
+      ],
+      "source_finding": "叶安苒、夏柠柒进入场景，豪门追求者误读暧昧",
+      "action": "no_correction"
+    },
+    {
+      "physical_seq": 97,
+      "chapter_id": "FQ_7645556324868049945_CH_0097",
+      "title": "心脏病",
+      "source_range": [
+        17817,
+        17999
+      ],
+      "candidate_summary": "宴会上夏柠柒突然心脏不适，祁南识别症状并迅速联系急救；公开场合的浪漫叙事被真实医疗危机打断。",
+      "verdict": "supported",
+      "source_evidence": [
+        17913,
+        17975,
+        17991,
+        17993
+      ],
+      "source_finding": "心脏病发作，祁南识别并及时拨打急救",
+      "action": "no_correction"
+    },
+    {
+      "physical_seq": 98,
+      "chapter_id": "FQ_7645556324868049945_CH_0098",
+      "title": "家长见面",
+      "source_range": [
+        18000,
+        18168
+      ],
+      "candidate_summary": "祁南与夏柠柒陪同救护车离开并向医生提供身份信息，明确说明不制造宴会骚乱；救援后双方的责任关系加强。",
+      "verdict": "supported",
+      "source_evidence": [
+        18004,
+        18008,
+        18012,
+        18026,
+        18048
+      ],
+      "source_finding": "救护车、医生信息和不扰乱宴会的救援决策均明确",
+      "action": "no_correction"
+    },
+    {
+      "physical_seq": 99,
+      "chapter_id": "FQ_7645556324868049945_CH_0099",
+      "title": "喝醉了",
+      "source_range": [
+        18169,
+        18371
+      ],
+      "candidate_summary": "李昭年在宴会中对夏柠柒搭讪和自恋，夏柠柒拉着祁南离开；轻浮追求与女主的占有欲互相触发。",
+      "verdict": "supported",
+      "source_evidence": [
+        18171,
+        18183,
+        18193,
+        18195
+      ],
+      "source_finding": "李昭年自恋搭讪，女主拉祁南离开并触发占有反应",
+      "action": "no_correction"
+    },
+    {
+      "physical_seq": 100,
+      "chapter_id": "FQ_7645556324868049945_CH_0100",
+      "title": "胡言乱语",
+      "source_range": [
+        18372,
+        18582
+      ],
+      "candidate_summary": "醉酒后的夏柠柒咬住祁南脖子并留下痕迹，祁南无法判断她是否清醒；醉酒状态下的亲密行为造成同意风险。",
+      "verdict": "supported",
+      "source_evidence": [
+        18376,
+        18380,
+        18402,
+        18494
+      ],
+      "source_finding": "醉酒咬脖子留下痕迹，清醒后可能尴尬的同意风险被原文提示",
+      "action": "no_correction"
+    },
+    {
+      "physical_seq": 101,
+      "chapter_id": "FQ_7645556324868049945_CH_0101",
+      "title": "种下的草莓",
+      "source_range": [
+        18583,
+        18795
+      ],
+      "candidate_summary": "沈婉萍发现祁南脖子上的痕迹，家庭成员以玩笑解读两人的关系；女主的行为被社会化目光放大。",
+      "verdict": "supported",
+      "source_evidence": [
+        18585,
+        18593,
+        18611,
+        18757
+      ],
+      "source_finding": "沈婉萍和叶安苒发现痕迹并以家庭/社交目光解读",
+      "action": "no_correction"
+    },
+    {
+      "physical_seq": 102,
+      "chapter_id": "FQ_7645556324868049945_CH_0102",
+      "title": "门票",
+      "source_range": [
+        18796,
+        18974
+      ],
+      "candidate_summary": "夏柠柒来到祁家与姜琴见面，两位女性迅速建立亲密谈话；祁南被排除在外，女主进入他的家庭网络。",
+      "verdict": "supported",
+      "source_evidence": [
+        18816,
+        18832,
+        18920,
+        18956
+      ],
+      "source_finding": "夏柠柒到祁家与姜琴聊天，邀请祁南陪游乐场",
+      "action": "no_correction"
+    },
+    {
+      "physical_seq": 103,
+      "chapter_id": "FQ_7645556324868049945_CH_0103",
+      "title": "谭雪",
+      "source_range": [
+        18975,
+        19131
+      ],
+      "candidate_summary": "谭雪与姜琴和夏柠柒聊天，祁南成为旁观者；宴会后女性社交网络继续扩展，祁南被要求尊重女主。",
+      "verdict": "supported",
+      "source_evidence": [
+        18977,
+        18993,
+        18997,
+        19045
+      ],
+      "source_finding": "女性聊天网络延续，谭雪以感谢为由进入社交线",
+      "action": "no_correction"
+    },
+    {
+      "physical_seq": 104,
+      "chapter_id": "FQ_7645556324868049945_CH_0104",
+      "title": "离家出走",
+      "source_range": [
+        19132,
+        19296
+      ],
+      "candidate_summary": "叶安苒离家出走并请求投宿，夏柠柒因不忍心让她受冻而接纳；朋友关系进入居住边界和监护问题。",
+      "verdict": "supported",
+      "source_evidence": [
+        19144,
+        19170,
+        19182,
+        19212
+      ],
+      "source_finding": "叶安苒离家出走并投宿，夏柠柒接纳",
+      "action": "no_correction"
+    },
+    {
+      "physical_seq": 105,
+      "chapter_id": "FQ_7645556324868049945_CH_0105",
+      "title": "海盗船",
+      "source_range": [
+        19297,
+        19475
+      ],
+      "candidate_summary": "夏柠柒、祁南和叶安苒去游乐园；祁南在海盗船等项目上逞强，女主看穿他的恐惧并反向照顾。",
+      "verdict": "supported",
+      "source_evidence": [
+        19347,
+        19407,
+        19421,
+        19457
+      ],
+      "source_finding": "游乐园海盗船，祁南逞强且自身害怕",
+      "action": "no_correction"
+    },
+    {
+      "physical_seq": 106,
+      "chapter_id": "FQ_7645556324868049945_CH_0106",
+      "title": "碰碰车",
+      "source_range": [
+        19476,
+        19640
+      ],
+      "candidate_summary": "碰碰车和鬼屋项目中，祁南自称保护者却被夏柠柒反向调侃；女主在恐怖场景中表现出不同于表面的冷静。",
+      "verdict": "supported",
+      "source_evidence": [
+        19522,
+        19568,
+        19572,
+        19622,
+        19630
+      ],
+      "source_finding": "碰碰车、鬼屋和保护者反转均有依据",
+      "action": "no_correction"
+    },
+    {
+      "physical_seq": 107,
+      "chapter_id": "FQ_7645556324868049945_CH_0107",
+      "title": "喜欢你",
+      "source_range": [
+        19641,
+        19843
+      ],
+      "candidate_summary": "游乐园结束后祁南休息，夏柠柒主动买水并继续安排项目；她对照顾和占有的界线越来越模糊。",
+      "verdict": "supported",
+      "source_evidence": [
+        19657,
+        19669,
+        19673,
+        19689
+      ],
+      "source_finding": "女主买水并继续安排项目，照顾和依赖上升",
+      "action": "no_correction"
+    },
+    {
+      "physical_seq": 108,
+      "chapter_id": "FQ_7645556324868049945_CH_0108",
+      "title": "病爱",
+      "source_range": [
+        19844,
+        20006
+      ],
+      "candidate_summary": "酒店包厢中夏柠柒以电视剧逻辑谈情侣亲密，祁南拒绝并提醒家人伦理；暧昧进入更直接的性议题。",
+      "verdict": "partial",
+      "source_evidence": [
+        19850,
+        19856,
+        19870,
+        19872,
+        19876,
+        19882
+      ],
+      "source_finding": "本章是包厢内讨论酒店/亲密，不是酒店包厢；拒绝和伦理提醒真实发生",
+      "action": "tighten_setting_claim"
+    },
+    {
+      "physical_seq": 109,
+      "chapter_id": "FQ_7645556324868049945_CH_0109",
+      "title": "学习资料",
+      "source_range": [
+        20007,
+        20191
+      ],
+      "candidate_summary": "叶安苒批评夏柠柒的恋爱执念，女主承认自己缺乏经验并质问为何祁南不心动；朋友从调侃转为情绪支持。",
+      "verdict": "supported",
+      "source_evidence": [
+        20009,
+        20021,
+        20037,
+        20177
+      ],
+      "source_finding": "叶安苒由批评转向支持，女主承认困惑并质问心动",
+      "action": "no_correction"
+    },
+    {
+      "physical_seq": 110,
+      "chapter_id": "FQ_7645556324868049945_CH_0110",
+      "title": "偷拍",
+      "source_range": [
+        20192,
+        20440
+      ],
+      "candidate_summary": "祁南在年货采购时被谭雪拍照或跟拍，夏柠柒怀疑他雇狗仔；隐私、嫉妒和误会再次叠加。",
+      "verdict": "supported",
+      "source_evidence": [
+        20206,
+        20210,
+        20288,
+        20430,
+        20434
+      ],
+      "source_finding": "年货采购遇谭雪，叶安苒偷拍后女主误认狗仔",
+      "action": "no_correction"
+    },
+    {
+      "physical_seq": 111,
+      "chapter_id": "FQ_7645556324868049945_CH_0111",
+      "title": "什么是情商?",
+      "source_range": [
+        20441,
+        20593
+      ],
+      "candidate_summary": "夏柠柒因偷拍误会赶到祁家，祁南反击其控制并拍开她的手；沈婉萍随即要求祁南与家族断绝关系，冲突升级为经济与家族制裁。",
+      "verdict": "supported",
+      "source_evidence": [
+        20449,
+        20455,
+        20479,
+        20587
+      ],
+      "source_finding": "冲突中拍开女主的手，沈婉萍随后宣布断亲制裁",
+      "action": "no_correction"
+    },
+    {
+      "physical_seq": 112,
+      "chapter_id": "FQ_7645556324868049945_CH_0112",
+      "title": "我在洗脚城按摩的那些年",
+      "source_range": [
+        20594,
+        20738
+      ],
+      "candidate_summary": "祁南失去家族供给后在年节找工作，最终进入足疗店；阶层坠落把前期的财富依赖转为生存压力。",
+      "verdict": "supported",
+      "source_evidence": [
+        20600,
+        20616,
+        20618,
+        20624
+      ],
+      "source_finding": "净身出户后找工作并进入足疗店",
+      "action": "no_correction"
+    },
+    {
+      "physical_seq": 113,
+      "chapter_id": "FQ_7645556324868049945_CH_0113",
+      "title": "哎呦喂，给我好好唱呀",
+      "source_range": [
+        20739,
+        20873
+      ],
+      "candidate_summary": "夏柠柒和叶安苒到足疗店，祁南被迫为她们服务；身份落差和私人关系在工作场所碰撞。",
+      "verdict": "supported",
+      "source_evidence": [
+        20755,
+        20775,
+        20789,
+        20803
+      ],
+      "source_finding": "两位女性在足疗店点技师，祁南被迫唱歌服务",
+      "action": "no_correction"
+    },
+    {
+      "physical_seq": 114,
+      "chapter_id": "FQ_7645556324868049945_CH_0114",
+      "title": "金牌技师",
+      "source_range": [
+        20874,
+        21044
+      ],
+      "candidate_summary": "夏柠柒单独点祁南按摩并以投诉、扔鞋等方式逼他继续服务；工作同意与私人关系混为一谈。",
+      "verdict": "supported",
+      "source_evidence": [
+        20880,
+        20882,
+        20888,
+        20904,
+        20944
+      ],
+      "source_finding": "女主单点祁南，以投诉和扔鞋迫使他服务",
+      "action": "no_correction"
+    },
+    {
+      "physical_seq": 115,
+      "chapter_id": "FQ_7645556324868049945_CH_0115",
+      "title": "专属我的",
+      "source_range": [
+        21045,
+        21201
+      ],
+      "candidate_summary": "祁南为夏柠柒提供完整按摩服务，叙事以身体曲线和独占语言加强性张力；他计划离职，劳动线短暂收束。",
+      "verdict": "supported",
+      "source_evidence": [
+        21047,
+        21051,
+        21069,
+        21111,
+        21195
+      ],
+      "source_finding": "完整按摩、独占要求和离职计划有依据",
+      "action": "no_correction"
+    },
+    {
+      "physical_seq": 116,
+      "chapter_id": "FQ_7645556324868049945_CH_0116",
+      "title": "真香",
+      "source_range": [
+        21202,
+        21352
+      ],
+      "candidate_summary": "玲雅答应管理厂房，祁南领取工资并辞去足疗工作；夏柠柒送来的早餐成为两人继续拉扯的日常信号。",
+      "verdict": "supported",
+      "source_evidence": [
+        21204,
+        21210,
+        21228,
+        21338
+      ],
+      "source_finding": "玲雅接管厂房，祁南收工资辞职并继续受早餐拉扯",
+      "action": "no_correction"
+    },
+    {
+      "physical_seq": 117,
+      "chapter_id": "FQ_7645556324868049945_CH_0117",
+      "title": "堕落",
+      "source_range": [
+        21353,
+        21471
+      ],
+      "candidate_summary": "祁南因阶层落差拒绝夏柠柒剩下的早餐，两人继续以食物互相试探；林小小的出现把旧关系重新带回课堂。",
+      "verdict": "supported",
+      "source_evidence": [
+        21357,
+        21363,
+        21381,
+        21415
+      ],
+      "source_finding": "早餐互试探，林小小回到课堂且负债/嫉妒线回归",
+      "action": "no_correction"
+    },
+    {
+      "physical_seq": 118,
+      "chapter_id": "FQ_7645556324868049945_CH_0118",
+      "title": "心理病",
+      "source_range": [
+        21472,
+        21630
+      ],
+      "candidate_summary": "黑猫回到公寓并暗示夏柠柒搬回隔壁；祁南担心她需要心理帮助，双方重新拥有安全的共同空间。",
+      "verdict": "supported",
+      "source_evidence": [
+        21480,
+        21484,
+        21594,
+        21624
+      ],
+      "source_finding": "黑猫回归意味着隔壁重聚，祁南考虑心理帮助",
+      "action": "no_correction"
+    },
+    {
+      "physical_seq": 119,
+      "chapter_id": "FQ_7645556324868049945_CH_0119",
+      "title": "鬼鬼祟祟",
+      "source_range": [
+        21631,
+        21813
+      ],
+      "candidate_summary": "祁南和玲雅规划厂房并骑车返程，夏柠柒在家处理手指伤口并提到阿嫲的照料方式；两条生活线并行。",
+      "verdict": "supported",
+      "source_evidence": [
+        21633,
+        21641,
+        21655,
+        21807
+      ],
+      "source_finding": "厂房规划与骑车返程并行，女主提阿嫲照料伤口",
+      "action": "no_correction"
+    },
+    {
+      "physical_seq": 120,
+      "chapter_id": "FQ_7645556324868049945_CH_0120",
+      "title": "心动",
+      "source_range": [
+        21814,
+        21976
+      ],
+      "candidate_summary": "祁南在夜间事件中保护夏柠柒并制服陈海，警方查出林小小利用身体和聊天记录推动犯罪；女主与祁南关系进入危险复合阶段。",
+      "verdict": "supported",
+      "source_evidence": [
+        21828,
+        21832,
+        21836,
+        21846,
+        21960
+      ],
+      "source_finding": "制服陈海、警方查出林小小动机，关系进入危险复合",
+      "action": "no_correction"
+    }
+  ],
+  "status": "candidate_needs_revision",
+  "critical_note": "第108章的亲密讨论发生在游乐园包厢后，角色提出是否去酒店；不能把场景写成‘酒店包厢’。其余29章抽查的关键主张有源文支持。"
+}
