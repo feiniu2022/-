@@ -1,0 +1,98 @@
+{
+  "qa_type": "independent_qa",
+  "qa_version": "independent_qa_v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0350",
+  "chapter_no": 350,
+  "chapter_title": "第350章 推荐",
+  "status": "needs_revision",
+  "training_eligible": false,
+  "original_card_untouched": true,
+  "source": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "line_range": [
+      32204,
+      32312
+    ],
+    "source_refs_boundary": {
+      "status": "verified",
+      "evidence": "章节首行=32204、末行=32312；与授权源main blob一致，范围未跨章。"
+    }
+  },
+  "compared_records": {
+    "candidate_card_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0350.json",
+    "candidate_card_baseline_commit": "82266daaec39b7c485336137d59fae60a742d790",
+    "primary_audit_path": "candidates/FQ_7501902210347830334/semantic_review/chapter_audits/FQ_7501902210347830334_CH_0350.json",
+    "primary_audit_status": "primary_source_evidence_audit",
+    "primary_audit_semantic_match": "supported_by_source_context",
+    "primary_audit_commit": "82266daaec39b7c485336137d59fae60a742d790"
+  },
+  "field_evidence": {
+    "perspective_or_decision_owner": {
+      "status": "supported",
+      "evidence": "李修远／云彦昌／年向文"
+    },
+    "protagonist_and_action": {
+      "status": "supported",
+      "evidence": "接待来访的年向文并把他引入云彦昌办公室；云彦昌按流程询问接班人选，年向文明确推荐张俊材；李修远向张俊材报信，确认其进入考察名单的第一步。"
+    },
+    "obstacle_or_resistance": {
+      "status": "supported",
+      "evidence": "工商局局长人选需经过老局长推荐、组织部考察和其他领导推荐，朱威仍可能通过谷凡蕾入名单；李修远只能传递信息，不能替代组织程序。"
+    },
+    "action_reaction": {
+      "status": "supported",
+      "evidence": "云彦昌先与年向文谈工作和推荐，得到张俊材名字后安排年向文去组织部；李修远收到结果后发短信给张俊材，没有把‘推荐’夸大成任命。"
+    },
+    "gain_cost": {
+      "status": "supported",
+      "evidence": "收益是张俊材获得老局长正式推荐并进入候选考察入口；代价是朱威的谷凡蕾路线仍在、组织名单尚未公布，竞争继续悬而未决。"
+    },
+    "relationship_change": {
+      "status": "supported",
+      "evidence": "云彦昌与年向文以退休前后礼仪建立合作；张俊材与李修远互通进展；朱威被迫依赖谷凡蕾；李修远继续保持秘书边界。"
+    },
+    "information_change": {
+      "status": "supported",
+      "evidence": "李修远知道年向文推荐张俊材且组织部将谈话；张俊材知道第一步顺利；朱威尚不知道最终名单；章末又引出农业税废止的政策信息。"
+    },
+    "ending_change": {
+      "status": "supported",
+      "evidence": "局长考察名单几天内仍未公布，叙事转到农业税条例废止及云彦昌庆祝，任命未落地。"
+    },
+    "next_pressure": {
+      "status": "supported",
+      "evidence": "组织部名单和朱威能否获得谷凡蕾提名将决定下一轮竞争；农业税取消也可能改变煤林村工作背景。"
+    },
+    "character_knowledge_scope": {
+      "status": "supported",
+      "evidence": "年向文知道自己推荐张俊材；云彦昌知道并认可推荐；李修远知道结果；张俊材收到报信；朱威和谷凡蕾尚未获知本章谈话结果。"
+    },
+    "future_information_leakage": {
+      "status": "none_detected",
+      "evidence": "复核该章完整授权源及相邻章节边界；未把后续结果当成本章已发生事实。"
+    },
+    "reversal_or_out_of_order": {
+      "status": "none_detected",
+      "evidence": "章节首行=32204、末行=32312；章节边界闭合，无倒置或跨章拼接。"
+    },
+    "source_refs_boundary": {
+      "status": "verified",
+      "evidence": "章节首行=32204、末行=32312；与授权源main blob一致，范围未跨章。"
+    }
+  },
+  "candidate_card_gaps": [
+    "首轮chapter_card主要由章名和通用模板占位，未准确记录本章主动选择/行动反应、具体阻力、收益与代价、关系和信息变化、章末状态、下一压力、角色知情边界。"
+  ],
+  "primary_audit_notes": [
+    "本章‘推荐’不等于任命；还要保留组织部考察未公布及农业税政策刚被提及的边界。"
+  ],
+  "decision": {
+    "reason": "授权源行范围与candidate source_refs一致且章节边界闭合；首轮结构卡仍是章名驱动的泛化占位，未覆盖本次要求的完整字段，因此标记needs_revision，不修改原卡，不进入训练库。",
+    "source_conflict": false,
+    "failure": false
+  }
+}
