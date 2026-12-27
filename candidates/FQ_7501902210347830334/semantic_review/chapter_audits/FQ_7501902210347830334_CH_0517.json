@@ -1,0 +1,37 @@
+{
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0517",
+  "physical_sequence": 517,
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "chapter_first_line": 47457,
+    "chapter_last_line": 47535,
+    "evidence_lines": [
+      47467,
+      47487,
+      47507,
+      47531
+    ]
+  },
+  "comparison": {
+    "candidate_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0517.json",
+    "candidate_commit": "09248c2d04ca62967d23967b92de1a0ca5a36271",
+    "baseline_status": "candidate_needs_model_review"
+  },
+  "observed": {
+    "perspective_or_decision_owner": "张兴国／康勇／王志行",
+    "choice_and_obstacle": "王志行向张兴国抱怨工商所不听自己，张兴国不直接接纳而先问侯鹏态度；康勇提出从三名本镇干部的人事关系切入削弱李修远。",
+    "consequence_or_change": "反对李修远的力量从公开争吵转向人事布局，张兴国暂未发起表决。"
+  },
+  "interpretation": {
+    "certainty_boundary_or_cost": "人事调整需要班子表决，张兴国担心再次失控；康勇的方案只是策略提议。",
+    "possible_writing_rule": "把冲突从工程资源转移到“谁能控制执行队伍”的人事层面。"
+  },
+  "verification_scope": "本批按完整章节范围定位来源证据；语义判断是有来源的初审，不是逐句独立二审。",
+  "review_status": "primary_source_evidence_audit",
+  "independent_review": "pending",
+  "training_eligible": false,
+  "human_approved": false
+}
