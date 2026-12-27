@@ -1,0 +1,36 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_1031",
+  "chapter_no": 1031,
+  "chapter_key": "chapter_1031",
+  "title": "新线索",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 82021,
+    "end_line": 82077
+  },
+  "version": "book06.semantic.v2",
+  "visibility": "author_visible",
+  "confidence": "moderate_pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "让周启明理解贺新平受贿证据的性质和时机。提交联络员证词和项目线索，接受暂缓执行而非销毁证据；周启明承认问题但决定等黄龙稳定后再处理，责任由有权者承担。",
+  "protagonist_goal": "让周启明理解贺新平受贿证据的性质和时机",
+  "protagonist_choice": "提交联络员证词和项目线索，接受暂缓执行而非销毁证据",
+  "obstacle": "贺新平收三百万替范子龙公司签违规项目，立即处理会击穿黄龙新秩序",
+  "causal_chain": [
+    "贺新平收三百万替范子龙公司签违规项目，立即处理会击穿黄龙新秩序",
+    "提交联络员证词和项目线索，接受暂缓执行而非销毁证据",
+    "周启明承认问题但决定等黄龙稳定后再处理，责任由有权者承担"
+  ],
+  "ending_change": "周启明承认问题但决定等黄龙稳定后再处理，责任由有权者承担",
+  "cost_or_constraint": "稳定期的暂缓处理不等于事实被赦免",
+  "next_pressure": "贺新平何时失去“暂缓”保护",
+  "generalizable_rule_candidate": "证据可以封存等待时机，但必须保留来源和责任链",
+  "not_for_training": true
+}

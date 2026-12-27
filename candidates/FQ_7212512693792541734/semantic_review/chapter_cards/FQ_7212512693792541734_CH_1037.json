@@ -1,0 +1,36 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_1037",
+  "chapter_no": 1037,
+  "chapter_key": "chapter_1037",
+  "title": "证据不足",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 82457,
+    "end_line": 82533
+  },
+  "version": "book06.semantic.v2",
+  "visibility": "author_visible",
+  "confidence": "moderate_pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "要求派出所重新受理并解释此前“不予立案”的依据。坚持要求说明处理结果、验伤和证据范围，拒绝接受口头劝退；派出所承认此前已做出不立案处理，但无法解释监控、伤情等材料。",
+  "protagonist_goal": "要求派出所重新受理并解释此前“不予立案”的依据",
+  "protagonist_choice": "坚持要求说明处理结果、验伤和证据范围，拒绝接受口头劝退",
+  "obstacle": "值班民警和副所长以重复报案、证据不足和秩序威胁推回责任",
+  "causal_chain": [
+    "值班民警和副所长以重复报案、证据不足和秩序威胁推回责任",
+    "坚持要求说明处理结果、验伤和证据范围，拒绝接受口头劝退",
+    "派出所承认此前已做出不立案处理，但无法解释监控、伤情等材料"
+  ],
+  "ending_change": "派出所承认此前已做出不立案处理，但无法解释监控、伤情等材料",
+  "cost_or_constraint": "“证据不足”本身也需要说明证据收集是否完整",
+  "next_pressure": "李济的关系网能影响到哪一级公安领导",
+  "generalizable_rule_candidate": "程序争议必须落到记录、验伤和执法依据，不停留在吵架",
+  "not_for_training": true
+}

@@ -1,0 +1,36 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_1045",
+  "chapter_no": 1045,
+  "chapter_key": "chapter_1045",
+  "title": "你在这住两天",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 83037,
+    "end_line": 83121
+  },
+  "version": "book06.semantic.v2",
+  "visibility": "author_visible",
+  "confidence": "moderate_pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "为李静安排短期安全和店铺问题的正式问询。联系丁建询问店铺被封原因，让李静暂住洪月处并避免独居；李静获得临时庇护，店铺问题进入区级负责人调查。",
+  "protagonist_goal": "为李静安排短期安全和店铺问题的正式问询",
+  "protagonist_choice": "联系丁建询问店铺被封原因，让李静暂住洪月处并避免独居",
+  "obstacle": "李静遭受创伤且担心再次被报复，秦峰无法立即解决全部后果",
+  "causal_chain": [
+    "李静遭受创伤且担心再次被报复，秦峰无法立即解决全部后果",
+    "联系丁建询问店铺被封原因，让李静暂住洪月处并避免独居",
+    "李静获得临时庇护，店铺问题进入区级负责人调查"
+  ],
+  "ending_change": "李静获得临时庇护，店铺问题进入区级负责人调查",
+  "cost_or_constraint": "受害者脱离危险后才有空间继续完成证据和申诉",
+  "next_pressure": "李静能否安全恢复生活，李济是否继续施压",
+  "generalizable_rule_candidate": "先处理现实安全和居住，再谈长期追责",
+  "not_for_training": true
+}

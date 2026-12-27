@@ -1,0 +1,36 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_1048",
+  "chapter_no": 1048,
+  "chapter_key": "chapter_1048",
+  "title": "温柔乡，英雄冢",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 83248,
+    "end_line": 83308
+  },
+  "version": "book06.semantic.v2",
+  "visibility": "author_visible",
+  "confidence": "moderate_pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "在情感告别后重新接上公安追逃与内部泄密线。接受保持距离，要求林兴志优先保密并顺藤追逃；私人关系暂时封口，范子龙逃跑的暗线调查继续但速度很慢。",
+  "protagonist_goal": "在情感告别后重新接上公安追逃与内部泄密线",
+  "protagonist_choice": "接受保持距离，要求林兴志优先保密并顺藤追逃",
+  "obstacle": "张盈盈提出做朋友，林兴志又报告已找到内鬼线索但不敢公开调查",
+  "causal_chain": [
+    "张盈盈提出做朋友，林兴志又报告已找到内鬼线索但不敢公开调查",
+    "接受保持距离，要求林兴志优先保密并顺藤追逃",
+    "私人关系暂时封口，范子龙逃跑的暗线调查继续但速度很慢"
+  ],
+  "ending_change": "私人关系暂时封口，范子龙逃跑的暗线调查继续但速度很慢",
+  "cost_or_constraint": "情感退场与政治暗线并未同步结束",
+  "next_pressure": "内鬼线索能否在不打草惊蛇的前提下找到逃犯",
+  "generalizable_rule_candidate": "重大追逃应控制知情范围并保留长期耐心",
+  "not_for_training": true
+}

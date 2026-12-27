@@ -1,0 +1,36 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_1033",
+  "chapter_no": 1033,
+  "chapter_key": "chapter_1033",
+  "title": "周启明的警告",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 82141,
+    "end_line": 82211
+  },
+  "version": "book06.semantic.v2",
+  "visibility": "author_visible",
+  "confidence": "moderate_pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "向周启明说明舆论行动由张盈盈协助并接受边界警告。主动披露朋友参与和交换条件，不隐瞒舆论行动的真实成本；周启明提醒不能把公权力用于私人交换，并要求秦峰认识越界风险。",
+  "protagonist_goal": "向周启明说明舆论行动由张盈盈协助并接受边界警告",
+  "protagonist_choice": "主动披露朋友参与和交换条件，不隐瞒舆论行动的真实成本",
+  "obstacle": "秦峰为完成任务欠下私人承诺，可能让个人关系与公共职责发生绑定",
+  "causal_chain": [
+    "秦峰为完成任务欠下私人承诺，可能让个人关系与公共职责发生绑定",
+    "主动披露朋友参与和交换条件，不隐瞒舆论行动的真实成本",
+    "周启明提醒不能把公权力用于私人交换，并要求秦峰认识越界风险"
+  ],
+  "ending_change": "周启明提醒不能把公权力用于私人交换，并要求秦峰认识越界风险",
+  "cost_or_constraint": "隐秘资源若依赖私人交换，成果越大越需要接受边界审查",
+  "next_pressure": "秦峰如何补偿张盈盈又不继续牵连职务",
+  "generalizable_rule_candidate": "把成功行动的幕后资源和个人代价同时纳入复盘",
+  "not_for_training": true
+}

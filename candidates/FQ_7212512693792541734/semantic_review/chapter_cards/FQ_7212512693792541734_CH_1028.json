@@ -1,0 +1,36 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_1028",
+  "chapter_no": 1028,
+  "chapter_key": "chapter_1028",
+  "title": "牵扯到了贺新平",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 81820,
+    "end_line": 81884
+  },
+  "version": "book06.semantic.v2",
+  "visibility": "author_visible",
+  "confidence": "moderate_pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "决定是否把新发现的县长贺新平违法证据交给市委。先听胡佳芸完整说明，意识到必须把证据与稳定风险一起衡量；贺新平从“稳定支点”变成潜在涉案核心，黄龙的接管方案被重新打开。",
+  "protagonist_goal": "决定是否把新发现的县长贺新平违法证据交给市委",
+  "protagonist_choice": "先听胡佳芸完整说明，意识到必须把证据与稳定风险一起衡量",
+  "obstacle": "胡佳芸查到贺新平收受三百万元并把项目给范子龙，但立即抓人会令黄龙彻底停摆",
+  "causal_chain": [
+    "胡佳芸查到贺新平收受三百万元并把项目给范子龙，但立即抓人会令黄龙彻底停摆",
+    "先听胡佳芸完整说明，意识到必须把证据与稳定风险一起衡量",
+    "贺新平从“稳定支点”变成潜在涉案核心，黄龙的接管方案被重新打开"
+  ],
+  "ending_change": "贺新平从“稳定支点”变成潜在涉案核心，黄龙的接管方案被重新打开",
+  "cost_or_constraint": "调查发现不一定立刻行动，时机本身也是政治变量",
+  "next_pressure": "周启明能否承受此时再处理一个县级主官",
+  "generalizable_rule_candidate": "证据重要性与机构连续性要同时进入决策",
+  "not_for_training": true
+}

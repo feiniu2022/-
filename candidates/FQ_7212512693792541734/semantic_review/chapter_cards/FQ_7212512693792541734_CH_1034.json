@@ -1,0 +1,36 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_1034",
+  "chapter_no": 1034,
+  "chapter_key": "chapter_1034",
+  "title": "奇怪的李静",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 82212,
+    "end_line": 82308
+  },
+  "version": "book06.semantic.v2",
+  "visibility": "author_visible",
+  "confidence": "moderate_pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "在回归市委前确认丁军是否适合成为黄龙新的平衡力量，并发现旧关系异常。先接受组织任务，再追问李静的异常状态而不逼她立即说明；丁军保持不争的姿态，李静的沉默则暗示私人危机正在逼近。",
+  "protagonist_goal": "在回归市委前确认丁军是否适合成为黄龙新的平衡力量，并发现旧关系异常",
+  "protagonist_choice": "先接受组织任务，再追问李静的异常状态而不逼她立即说明",
+  "obstacle": "周启明要秦峰摸清丁军想法，秦峰又遇到戴口罩、刻意回避的李静",
+  "causal_chain": [
+    "周启明要秦峰摸清丁军想法，秦峰又遇到戴口罩、刻意回避的李静",
+    "先接受组织任务，再追问李静的异常状态而不逼她立即说明",
+    "丁军保持不争的姿态，李静的沉默则暗示私人危机正在逼近"
+  ],
+  "ending_change": "丁军保持不争的姿态，李静的沉默则暗示私人危机正在逼近",
+  "cost_or_constraint": "新任务常在旧关系露出异常时同时出现",
+  "next_pressure": "李静为何隐藏伤势，谁让她重新陷入困境",
+  "generalizable_rule_candidate": "组织用人观察和私人关系救助可以并行，但不能混为一谈",
+  "not_for_training": true
+}

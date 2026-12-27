@@ -1,0 +1,36 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_1027",
+  "chapter_no": 1027,
+  "chapter_key": "chapter_1027",
+  "title": "打酱油",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 81777,
+    "end_line": 81819
+  },
+  "version": "book06.semantic.v2",
+  "visibility": "author_visible",
+  "confidence": "moderate_pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "理解自己在新派系安排中的有限角色。保持沉默并观察许仁贵如何安排贺新平、丁军等人；秦峰看出黄龙稳定本身就是周启明与新联帮的妥协，个人影响力暂时下降。",
+  "protagonist_goal": "理解自己在新派系安排中的有限角色",
+  "protagonist_choice": "保持沉默并观察许仁贵如何安排贺新平、丁军等人",
+  "obstacle": "许仁贵要求继续查但尽快结案，秦峰被留在会议末位且不便发言",
+  "causal_chain": [
+    "许仁贵要求继续查但尽快结案，秦峰被留在会议末位且不便发言",
+    "保持沉默并观察许仁贵如何安排贺新平、丁军等人",
+    "秦峰看出黄龙稳定本身就是周启明与新联帮的妥协，个人影响力暂时下降"
+  ],
+  "ending_change": "秦峰看出黄龙稳定本身就是周启明与新联帮的妥协，个人影响力暂时下降",
+  "cost_or_constraint": "旁观也能获得结构信息，沉默有时是保护",
+  "next_pressure": "许仁贵会利用维稳把哪些人推上位置",
+  "generalizable_rule_candidate": "在权力交易阶段不抢话语权，先辨认各方底线",
+  "not_for_training": true
+}

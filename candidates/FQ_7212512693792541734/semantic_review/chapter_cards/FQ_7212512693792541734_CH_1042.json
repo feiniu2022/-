@@ -1,0 +1,36 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_1042",
+  "chapter_no": 1042,
+  "chapter_key": "chapter_1042",
+  "title": "人必须过来",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 82816,
+    "end_line": 82886
+  },
+  "version": "book06.semantic.v2",
+  "visibility": "author_visible",
+  "confidence": "moderate_pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "让李济本人面对报案和被调查事实。坚持要求李济到场说明情况，并把“拘留”作为应有结果而非先决条件；李济被迫来到派出所，见到秦峰和李静后暴露其傲慢态度。",
+  "protagonist_goal": "让李济本人面对报案和被调查事实",
+  "protagonist_choice": "坚持要求李济到场说明情况，并把“拘留”作为应有结果而非先决条件",
+  "obstacle": "李济不愿到派出所，市局又担心拘留他造成政治冲突",
+  "causal_chain": [
+    "李济不愿到派出所，市局又担心拘留他造成政治冲突",
+    "坚持要求李济到场说明情况，并把“拘留”作为应有结果而非先决条件",
+    "李济被迫来到派出所，见到秦峰和李静后暴露其傲慢态度"
+  ],
+  "ending_change": "李济被迫来到派出所，见到秦峰和李静后暴露其傲慢态度",
+  "cost_or_constraint": "程序不是口号，需要让关键当事人实际到场",
+  "next_pressure": "现场冲突会不会被李济转成对秦峰的反咬",
+  "generalizable_rule_candidate": "把有背景的人带回正常程序，是权力较量的关键节点",
+  "not_for_training": true
+}

@@ -1,0 +1,36 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_1041",
+  "chapter_no": 1041,
+  "chapter_key": "chapter_1041",
+  "title": "必须公事公办",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 82737,
+    "end_line": 82815
+  },
+  "version": "book06.semantic.v2",
+  "visibility": "author_visible",
+  "confidence": "moderate_pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "把李静的案件从“协商”拉回法定处理流程。要求先立案、验伤、固定证据，再依伤情决定处理，不接受私下通融；公安局承诺重新按程序处理，但拘留李济的政治障碍公开化。",
+  "protagonist_goal": "把李静的案件从“协商”拉回法定处理流程",
+  "protagonist_choice": "要求先立案、验伤、固定证据，再依伤情决定处理，不接受私下通融",
+  "obstacle": "公安局长承认事实却担心拘留副秘书长会得罪政法委书记",
+  "causal_chain": [
+    "公安局长承认事实却担心拘留副秘书长会得罪政法委书记",
+    "要求先立案、验伤、固定证据，再依伤情决定处理，不接受私下通融",
+    "公安局承诺重新按程序处理，但拘留李济的政治障碍公开化"
+  ],
+  "ending_change": "公安局承诺重新按程序处理，但拘留李济的政治障碍公开化",
+  "cost_or_constraint": "法律程序越完整，政治干预越难隐藏",
+  "next_pressure": "如何在程序正确和系统压力之间保持执行力",
+  "generalizable_rule_candidate": "先把程序做全，再讨论权力后果",
+  "not_for_training": true
+}

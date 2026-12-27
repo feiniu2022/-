@@ -1,0 +1,36 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_1029",
+  "chapter_no": 1029,
+  "chapter_key": "chapter_1029",
+  "title": "无解的局",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 81885,
+    "end_line": 81945
+  },
+  "version": "book06.semantic.v2",
+  "visibility": "author_visible",
+  "confidence": "moderate_pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "在是否立即汇报贺新平证据的问题上选择透明还是保密。坚持将事实交由周启明判断，不替上级做最终取舍；秦峰和胡佳芸承认这是两难，但决定不以“替领导着想”为由压住证据。",
+  "protagonist_goal": "在是否立即汇报贺新平证据的问题上选择透明还是保密",
+  "protagonist_choice": "坚持将事实交由周启明判断，不替上级做最终取舍",
+  "obstacle": "告诉周启明会触发新一轮停摆，不报告又可能构成隐瞒",
+  "causal_chain": [
+    "告诉周启明会触发新一轮停摆，不报告又可能构成隐瞒",
+    "坚持将事实交由周启明判断，不替上级做最终取舍",
+    "秦峰和胡佳芸承认这是两难，但决定不以“替领导着想”为由压住证据"
+  ],
+  "ending_change": "秦峰和胡佳芸承认这是两难，但决定不以“替领导着想”为由压住证据",
+  "cost_or_constraint": "无解局面通常要求把决策责任交还真正有权者",
+  "next_pressure": "怎样把真实风险和汇报责任同时保住",
+  "generalizable_rule_candidate": "重大信息宁可带着风险上报，也不以善意隐瞒替代授权",
+  "not_for_training": true
+}

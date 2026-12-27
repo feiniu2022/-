@@ -1,0 +1,36 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_1044",
+  "chapter_no": 1044,
+  "chapter_key": "chapter_1044",
+  "title": "双倍奉还",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 82962,
+    "end_line": 83036
+  },
+  "version": "book06.semantic.v2",
+  "visibility": "author_visible",
+  "confidence": "moderate_pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "在情绪爆发后处理李静安全和后续保护问题。停止纠缠现场，立即联系望江区负责人为李静店铺和安全安排保护；李静暂时脱离李济控制，秦峰转向寻找能恢复经营和安全的制度支点。",
+  "protagonist_goal": "在情绪爆发后处理李静安全和后续保护问题",
+  "protagonist_choice": "停止纠缠现场，立即联系望江区负责人为李静店铺和安全安排保护",
+  "obstacle": "秦峰的报复性动作让李济受伤并发出威胁，正式案件边界被进一步污染",
+  "causal_chain": [
+    "秦峰的报复性动作让李济受伤并发出威胁，正式案件边界被进一步污染",
+    "停止纠缠现场，立即联系望江区负责人为李静店铺和安全安排保护",
+    "李静暂时脱离李济控制，秦峰转向寻找能恢复经营和安全的制度支点"
+  ],
+  "ending_change": "李静暂时脱离李济控制，秦峰转向寻找能恢复经营和安全的制度支点",
+  "cost_or_constraint": "“爽点”并不等于解决，反击后要承担证据和舆论成本",
+  "next_pressure": "个人报复会不会反过来削弱李静的程序案件",
+  "generalizable_rule_candidate": "情绪性反击留下长期风险，后续必须回到程序和安全",
+  "not_for_training": true
+}

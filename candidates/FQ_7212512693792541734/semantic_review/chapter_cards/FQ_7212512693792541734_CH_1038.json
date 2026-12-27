@@ -1,0 +1,36 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_1038",
+  "chapter_no": 1038,
+  "chapter_key": "chapter_1038",
+  "title": "来头不小",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 82534,
+    "end_line": 82594
+  },
+  "version": "book06.semantic.v2",
+  "visibility": "author_visible",
+  "confidence": "moderate_pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "用现有客观材料逼迫公安系统重新看待案件。逐项指出报警记录、执法记录和酒店监控的可核验来源，要求上级介入；秦峰发现基层不是没有线索，而是不愿承认线索的政治含义。",
+  "protagonist_goal": "用现有客观材料逼迫公安系统重新看待案件",
+  "protagonist_choice": "逐项指出报警记录、执法记录和酒店监控的可核验来源，要求上级介入",
+  "obstacle": "派出所否认伤情与监控能证明施暴，且暗示对方背景强大",
+  "causal_chain": [
+    "派出所否认伤情与监控能证明施暴，且暗示对方背景强大",
+    "逐项指出报警记录、执法记录和酒店监控的可核验来源，要求上级介入",
+    "秦峰发现基层不是没有线索，而是不愿承认线索的政治含义"
+  ],
+  "ending_change": "秦峰发现基层不是没有线索，而是不愿承认线索的政治含义",
+  "cost_or_constraint": "权力背景会让基层把举证责任倒置给受害者",
+  "next_pressure": "谁在通过副局长或政法系统向基层施压",
+  "generalizable_rule_candidate": "程序监督要把“找不到证据”还原为是否认真找过证据",
+  "not_for_training": true
+}

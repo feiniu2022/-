@@ -1,0 +1,36 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_1036",
+  "chapter_no": 1036,
+  "chapter_key": "chapter_1036",
+  "title": "王海兵的女婿",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 82392,
+    "end_line": 82456
+  },
+  "version": "book06.semantic.v2",
+  "visibility": "author_visible",
+  "confidence": "moderate_pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "决定是否把李静的遭遇转成一场公开的程序追责。拒绝让李静逃走，带她回到发生报案的派出所并承诺按法律处理；秦峰把私人保护转为制度挑战，矛头指向地方公安的选择性执法。",
+  "protagonist_goal": "决定是否把李静的遭遇转成一场公开的程序追责",
+  "protagonist_choice": "拒绝让李静逃走，带她回到发生报案的派出所并承诺按法律处理",
+  "obstacle": "李济依靠政法委书记岳父和派出所压力，李静已打算变卖财产离开",
+  "causal_chain": [
+    "李济依靠政法委书记岳父和派出所压力，李静已打算变卖财产离开",
+    "拒绝让李静逃走，带她回到发生报案的派出所并承诺按法律处理",
+    "秦峰把私人保护转为制度挑战，矛头指向地方公安的选择性执法"
+  ],
+  "ending_change": "秦峰把私人保护转为制度挑战，矛头指向地方公安的选择性执法",
+  "cost_or_constraint": "背景越强，越要把冲突拉回可核验程序",
+  "next_pressure": "派出所会不会继续以权力背景压下报案",
+  "generalizable_rule_candidate": "帮助受害者最有效的动作是恢复其程序位置，而不是只做私人报复",
+  "not_for_training": true
+}

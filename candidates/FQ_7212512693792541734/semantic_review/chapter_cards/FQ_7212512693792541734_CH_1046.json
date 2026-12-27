@@ -1,0 +1,36 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_1046",
+  "chapter_no": 1046,
+  "chapter_key": "chapter_1046",
+  "title": "我们两清了",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 83122,
+    "end_line": 83192
+  },
+  "version": "book06.semantic.v2",
+  "visibility": "author_visible",
+  "confidence": "moderate_pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "兑现张盈盈的春晚承诺并切断双方的交换关系。明确要求完成这次帮助后两清，不再接受以亲密关系换取资源；秦峰把外部任务的债务划清，但张盈盈的情感诉求并未消失。",
+  "protagonist_goal": "兑现张盈盈的春晚承诺并切断双方的交换关系",
+  "protagonist_choice": "明确要求完成这次帮助后两清，不再接受以亲密关系换取资源",
+  "obstacle": "张盈盈提前回东阳争取名额，把私人关系当作长期筹码",
+  "causal_chain": [
+    "张盈盈提前回东阳争取名额，把私人关系当作长期筹码",
+    "明确要求完成这次帮助后两清，不再接受以亲密关系换取资源",
+    "秦峰把外部任务的债务划清，但张盈盈的情感诉求并未消失"
+  ],
+  "ending_change": "秦峰把外部任务的债务划清，但张盈盈的情感诉求并未消失",
+  "cost_or_constraint": "关系中的交易一旦完成，需要给双方留下清晰退出机制",
+  "next_pressure": "张盈盈能否接受关系终止，春晚名额又会牵涉谁",
+  "generalizable_rule_candidate": "承诺兑现后要明确终止条件，避免交换无限续期",
+  "not_for_training": true
+}

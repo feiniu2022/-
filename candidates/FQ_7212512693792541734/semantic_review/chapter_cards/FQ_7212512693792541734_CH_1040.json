@@ -1,0 +1,36 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_1040",
+  "chapter_no": 1040,
+  "chapter_key": "chapter_1040",
+  "title": "都得罪不起",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 82670,
+    "end_line": 82736
+  },
+  "version": "book06.semantic.v2",
+  "visibility": "author_visible",
+  "confidence": "moderate_pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "在市公安局内部追问选择性执法的责任链。让分管领导面对事实并听取派出所实际处理经过，拒绝用背景大事化小；市公安局确认李济来头导致基层畏惧，但责任链仍需继续上溯。",
+  "protagonist_goal": "在市公安局内部追问选择性执法的责任链",
+  "protagonist_choice": "让分管领导面对事实并听取派出所实际处理经过，拒绝用背景大事化小",
+  "obstacle": "基层副所长承认接到副局长指示，要以证据不足压下案件",
+  "causal_chain": [
+    "基层副所长承认接到副局长指示，要以证据不足压下案件",
+    "让分管领导面对事实并听取派出所实际处理经过，拒绝用背景大事化小",
+    "市公安局确认李济来头导致基层畏惧，但责任链仍需继续上溯"
+  ],
+  "ending_change": "市公安局确认李济来头导致基层畏惧，但责任链仍需继续上溯",
+  "cost_or_constraint": "系统性偏袒往往表现为每一层都把责任推给上一层",
+  "next_pressure": "市局会不会因王海兵而拒绝拘留李济",
+  "generalizable_rule_candidate": "公事公办需要让每一级都承认自己做过什么决定",
+  "not_for_training": true
+}

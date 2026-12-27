@@ -1,0 +1,36 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_1021",
+  "chapter_no": 1021,
+  "chapter_key": "chapter_1021",
+  "title": "我要上春晚",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 81367,
+    "end_line": 81457
+  },
+  "version": "book06.semantic.v2",
+  "visibility": "author_visible",
+  "confidence": "moderate_pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "在范程死亡冲击下处理张盈盈提出的春晚机会请求。先等周启明指示并承认危机，再答应尽量为张盈盈争取而不保证结果；秦峰把个人承诺和政治危机并置，决定先确认组织方向再处理私事。",
+  "protagonist_goal": "在范程死亡冲击下处理张盈盈提出的春晚机会请求",
+  "protagonist_choice": "先等周启明指示并承认危机，再答应尽量为张盈盈争取而不保证结果",
+  "obstacle": "张盈盈要求兑现承诺，范程自杀又可能意味着调查失去关键证人",
+  "causal_chain": [
+    "张盈盈要求兑现承诺，范程自杀又可能意味着调查失去关键证人",
+    "先等周启明指示并承认危机，再答应尽量为张盈盈争取而不保证结果",
+    "秦峰把个人承诺和政治危机并置，决定先确认组织方向再处理私事"
+  ],
+  "ending_change": "秦峰把个人承诺和政治危机并置，决定先确认组织方向再处理私事",
+  "cost_or_constraint": "重大危机与私人交易同时落地，角色必须排序",
+  "next_pressure": "周启明会不会让他继续留在黄龙县善后",
+  "generalizable_rule_candidate": "承诺不能高于组织任务，先处理危机再谈个人回报",
+  "not_for_training": true
+}
