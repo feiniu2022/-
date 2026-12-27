@@ -1,0 +1,56 @@
+{
+  "schema_version": "semantic_chapter_card.v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_1408",
+  "chapter_no": 1408,
+  "chapter_title": "掏心窝的话",
+  "source_refs": [
+    {
+      "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+      "source_blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+      "start_line": 118400,
+      "end_line": 118474,
+      "read_scope": "full_nonblank_lines"
+    }
+  ],
+  "chapter_goal": "利用邱佳上任后的不稳迫使她承认县委办的人事交换规则",
+  "protagonist_desire": "让邱佳为获得李修远支持付出实际代价，而不是只用口头感谢",
+  "protagonist_choice": "先以务实大道理回应邱佳，再把杨少妇能否升副主任作为真正的支持门槛",
+  "obstacle": "邱佳希望李博阳、杨少妇无条件配合，李修远不愿凭几句感谢出让下属影响力",
+  "opposing_force": "县委办内部的复杂派系、名义上下属与实际靠山关系",
+  "actions": [
+    "接受邱佳改口称姐并听她诉说根基不稳",
+    "宣称各位领导务实、她应大刀阔斧工作",
+    "指出李博阳忙于云书记、杨少妇只是后勤科长，无法直接替她解决问题"
+  ],
+  "reactions": [
+    "邱佳表面附和却明显不信；李博阳、杨少妇听出李修远在抬高谈判价格"
+  ],
+  "turning_point": "李修远把‘支持工作’具体化为杨少妇升任副主任的可能",
+  "gain": "让邱佳意识到县委办支持必须通过人事利益交换",
+  "cost": "邱佳感到被拿捏，双方由感谢转为条件谈判",
+  "relationship_changes": [
+    "杨少妇获得晋升议题；邱佳与李博阳、杨少妇的名义上下级关系被李修远重新定义"
+  ],
+  "information_changes": [
+    "县委办内部各派系都有靠山，邱佳尚未建立控制力"
+  ],
+  "character_state_changes": [
+    "李修远在第1408章的政治可见度、资源与责任随本章选择发生变化"
+  ],
+  "foreshadowing_created": [
+    "邱佳需要决定是否推动杨少妇进入副主任人选"
+  ],
+  "foreshadowing_resolved": [],
+  "world_rules_used": [
+    "体制内人情、行政资源与基层财政约束共同决定项目和晋升"
+  ],
+  "ending_change": "邱佳听出李修远真正想要的是副主任人事安排",
+  "next_pressure": "观察邱佳是否接受条件并决定是否公开支持她",
+  "confidence": 0.9,
+  "status": "candidate_first_pass",
+  "independent_review": "pending",
+  "human_approved": false,
+  "training_eligible": false,
+  "notes": "完整非空正文首轮候选；不是独立二审，不进入正式训练库。"
+}
