@@ -1,0 +1,61 @@
+{
+  "schema_version": "semantic_chapter_card.v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_1083",
+  "chapter_no": 1083,
+  "chapter_title": "更重要的位置上",
+  "source_refs": [
+    {
+      "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+      "source_blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+      "start_line": 93433,
+      "end_line": 93503,
+      "read_scope": "full_nonblank_lines"
+    }
+  ],
+  "chapter_goal": "完成送行、接受省电视台采访并承接县级总结",
+  "protagonist_desire": "把调研成绩固化为公开宣传和晋升资本",
+  "protagonist_choice": "配合采访并把梁泽群墨宝留作梅林村公共资产",
+  "obstacle": "省级领导离开后接触减少，采访需与官方口径一致",
+  "opposing_force": "电视台宣传流程、县级接待和项目总结要求",
+  "actions": [
+    "清晨到酒店送梁泽群",
+    "在梅林村接受两小时专题采访",
+    "展示笔记本和项目材料",
+    "交代装裱并参加县里总结安排"
+  ],
+  "reactions": [
+    "采访组按表扬基调顺利完成",
+    "县里热情接待，林海洲全程缺席",
+    "张兴东郑重接受题字"
+  ],
+  "turning_point": "县里通知周三总结会，李修远决定赴云彦昌家吃饭",
+  "gain": "获得电视宣传素材、县级公开总结和更多晋升依据",
+  "cost": "工作与宣传责任继续增加，需应对县内人事竞争",
+  "relationship_changes": [
+    "与省电视台形成宣传合作",
+    "在中心镇和县里地位进一步上升"
+  ],
+  "information_changes": [
+    "周三将召开调研总结会并准备材料",
+    "采访将扩大李修远个人与梅林村关联"
+  ],
+  "character_state_changes": [
+    "李修远的政治可见度、资源和责任随本章推进而变化"
+  ],
+  "foreshadowing_created": [
+    "在书记家讨论晋升时限和人事安排"
+  ],
+  "foreshadowing_resolved": [],
+  "world_rules_used": [
+    "体制内礼序、宣传、任职年限与人情关系规则"
+  ],
+  "ending_change": "县里通知周三总结会，李修远决定赴云彦昌家吃饭",
+  "next_pressure": "在书记家讨论晋升时限和人事安排",
+  "confidence": 0.9,
+  "status": "candidate_first_pass",
+  "independent_review": "pending",
+  "human_approved": false,
+  "training_eligible": false,
+  "notes": "完整非空正文首轮候选；不是独立二审，不进入正式训练库。"
+}
