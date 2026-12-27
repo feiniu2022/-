@@ -31,16 +31,16 @@
     "total_reviewed": 510
   },
   "review": {
-    "semantic_cards_written": 660,
+    "semantic_cards_written": 690,
     "semantic_review_status": "completed",
     "reviewer": "subagent semantic review pass",
     "model_identity": "not_asserted",
     "independent_second_model_review": "pending",
     "raw_text_copied": false,
-    "model_review_status": "completed_first660"
+    "model_review_status": "completed_first690"
   },
   "audit": {
-    "structural_cards_with_semantic_audit": 660,
+    "structural_cards_with_semantic_audit": 690,
     "structural_fidelity": "low_to_medium",
     "common_defects": [
       "generic template beats",
@@ -136,18 +136,21 @@
       "621-630离婚手续、党工委调查组、王涛政治反扑与洪月/周启明家庭线索",
       "631-640纪委证据反制、曹和山冲突、婚姻与怀孕创伤",
       "641-650玻璃厂调查强制对峙、纪委问话、罢免逼宫与建设反腐",
-      "651-660调查组内鬼收网、婚姻终局、同事救助与未知尾随威胁"
+      "651-660调查组内鬼收网、婚姻终局、同事救助与未知尾随威胁",
+      "661-670车祸谋杀疑云、曹和山关系与医院行贿",
+      "671-680车祸证据链、谢志国介入、调查压力与洪月边界",
+      "681-690联合调查组成立、曹和山反扑/潜逃、十二条制度落地"
     ]
   },
   "coverage": {
-    "reviewed": 660,
+    "reviewed": 690,
     "failed": 0,
-    "remaining_chapters": 2972
+    "remaining_chapters": 2942
   },
-  "status": "partial_semantic_review_first660_completed",
+  "status": "partial_semantic_review_first690_completed",
   "next_step": "Continue semantic review in bounded batches and run independent second-model or human quality check before marking book semantic_complete.",
-  "updated_at": "2026-12-28T06:15:00.000Z",
-  "model_review_status": "completed_first660",
+  "updated_at": "2026-12-28T07:05:00.000Z",
+  "model_review_status": "completed_first690",
   "batches": [
     {
       "batch": "31-60",
@@ -503,6 +506,22 @@
         "631-640纪委证据反制、曹和山冲突、婚姻与怀孕创伤",
         "641-650玻璃厂调查强制对峙、纪委问话、罢免逼宫与建设反腐",
         "651-660调查组内鬼收网、婚姻终局、同事救助与未知尾随威胁"
+      ],
+      "status": "completed_needs_independent_second_pass"
+    },
+    {
+      "batch": "661-690",
+      "reviewed": 30,
+      "failed": 0,
+      "model_review_status": "completed",
+      "model_identity": "not_asserted",
+      "independent_review": "pending",
+      "structural_cards_reused": true,
+      "semantic_cards_regenerated": false,
+      "high_priority_flags": [
+        "661-670车祸谋杀疑云、曹和山关系与医院行贿",
+        "671-680车祸证据链、谢志国介入、调查压力与洪月边界",
+        "681-690联合调查组成立、曹和山反扑/潜逃、十二条制度落地"
       ],
       "status": "completed_needs_independent_second_pass"
     }
