@@ -1,0 +1,21 @@
+{
+  "schema_version": "semantic_review.checkpoint.v1",
+  "book_id": "FQ_7645556324868049945",
+  "base_branch": "recovery-distill-20261227",
+  "review_branch": "semantic-review-book07-20261228",
+  "scope": {
+    "physical_start": 1,
+    "physical_end": 30
+  },
+  "source_blob_sha": "55ff33f1770bdabaa2d2eb546428e0de4b9931f5",
+  "existing_structure_cards": "reused_only",
+  "covered_chapters": 30,
+  "failed_chapters": [],
+  "needs_revision_chapters": [
+    13
+  ],
+  "pass_with_notes_chapters": 29,
+  "status": "semantic_review_completed_with_revision_notes",
+  "method": "abstract semantic audit; does not replace structural cards or claim final literary quality",
+  "next_scope": "31-60"
+}
