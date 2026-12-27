@@ -1,17 +1,17 @@
 {
   "schema_version": "semantic_review_checkpoint.v1",
   "book_id": "FQ_7212512693792541734",
-  "scope": "first2210",
-  "last_reviewed_chapter": 2210,
-  "reviewed_chapters": 2210,
+  "scope": "first2220",
+  "last_reviewed_chapter": 2220,
+  "reviewed_chapters": 2220,
   "failed_chapters": 0,
-  "semantic_cards_path": "candidates/FQ_7212512693792541734/semantic_review/chapters2201_2210_semantic_cards.jsonl",
+  "semantic_cards_path": "candidates/FQ_7212512693792541734/semantic_review/chapters2211_2220_semantic_cards.jsonl",
   "report_path": "semantic_review/quality_audit.json",
   "semantic_review_status": "candidate_reviewed_first2160",
   "model_identity": "not_asserted",
   "independent_review": "pending",
   "book_status": "partial_semantic_review",
-  "updated_at": "2026-12-27T20:36:10.688Z",
+  "updated_at": "2026-12-27T20:37:13.725Z",
   "model_review_status": "first_pass_only",
   "semantic_cards_paths": [
     "semantic_review/first30_semantic_cards.jsonl",
@@ -92,14 +92,15 @@
     "candidates/FQ_7212512693792541734/semantic_review/chapters2171_2180_semantic_cards.jsonl",
     "candidates/FQ_7212512693792541734/semantic_review/chapters2181_2190_semantic_cards.jsonl",
     "candidates/FQ_7212512693792541734/semantic_review/chapters2191_2200_semantic_cards.jsonl",
-    "candidates/FQ_7212512693792541734/semantic_review/chapters2201_2210_semantic_cards.jsonl"
+    "candidates/FQ_7212512693792541734/semantic_review/chapters2201_2210_semantic_cards.jsonl",
+    "candidates/FQ_7212512693792541734/semantic_review/chapters2211_2220_semantic_cards.jsonl"
   ],
-  "latest_batch": "2201-2210",
-  "latest_batch_path": "candidates/FQ_7212512693792541734/semantic_review/chapters2201_2210_semantic_cards.jsonl",
+  "latest_batch": "2211-2220",
+  "latest_batch_path": "candidates/FQ_7212512693792541734/semantic_review/chapters2211_2220_semantic_cards.jsonl",
   "latest_batch_model_review_status": "candidate",
-  "remaining": 1422,
+  "remaining": 1412,
   "coverage_method_latest_batch": "full_source_chapter_read_first_pass",
-  "full_source_candidate_chapters_confirmed_this_method": 80,
+  "full_source_candidate_chapters_confirmed_this_method": 90,
   "full_source_candidate_ranges": [
     [
       2131,
@@ -132,6 +133,10 @@
     [
       2201,
       2210
+    ],
+    [
+      2211,
+      2220
     ]
   ],
   "prior_candidate_coverage_note": "Chapters 1–2130 are pre-existing mixed/sampled scope; full-text evidence coverage not established."

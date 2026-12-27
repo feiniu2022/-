@@ -1,0 +1,54 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_2216",
+  "chapter_no": 2216,
+  "chapter_key": "chapter_2216",
+  "title": "秦市长在等你",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 173562,
+    "end_line": 173646
+  },
+  "version": "book06.semantic.v2.full_coverage",
+  "visibility": "author_visible",
+  "confidence": "pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "颜易彬面对主角和调查人员仍试图以身份质问，但主角明确说明正在等他并要求保留证据；压力突破后颜易彬情绪崩溃。",
+  "protagonist_goal": "把失联官员重新置于可审查程序并固定其供述入口",
+  "protagonist_choice": "坚持等候、保存证据并让其面对调查后果，不用威胁换取配合",
+  "obstacle": "官员身份防御、被揭露的恐惧和调查程序压力",
+  "causal_chain": [
+    "官员身份防御、被揭露的恐惧和调查程序压力",
+    "坚持等候、保存证据并让其面对调查后果，不用威胁换取配合",
+    "颜易彬从强撑权势转为崩溃，准备以交代问题换取程序性处理"
+  ],
+  "ending_change": "颜易彬从强撑权势转为崩溃，准备以交代问题换取程序性处理",
+  "cost_or_constraint": "本批已完整读取章节源文首轮；抽象卡不复制原文，仍待独立二审与人工复核。",
+  "next_pressure": "他会提出将行为认定为主动交代，并要求调查人员采纳",
+  "generalizable_rule_candidate": "程序压力应通过证据与正式告知形成，而非个人羞辱",
+  "coverage_method": "full_source_chapter_read_first_pass",
+  "source_read_coverage": 1,
+  "source_lines_read": 85,
+  "source_chars_read": 2293,
+  "source_blocks": [
+    {
+      "start_line": 173562,
+      "end_line": 173646,
+      "status": "read_and_analyzed_first_pass"
+    }
+  ],
+  "evidence_refs": [
+    {
+      "start_line": 173562,
+      "end_line": 173646,
+      "abstract_evidence": "完整章节正文已读取；本卡依据章节全段的起始状态、行动选择、对抗反应与结束状态抽象。"
+    }
+  ],
+  "not_for_training": true
+}
