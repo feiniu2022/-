@@ -1,0 +1,60 @@
+{
+  "schema_version": "semantic_chapter_card.v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_1077",
+  "chapter_no": 1077,
+  "chapter_title": "给大家说说",
+  "source_refs": [
+    {
+      "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+      "source_blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+      "start_line": 92989,
+      "end_line": 93061,
+      "read_scope": "full_nonblank_lines"
+    }
+  ],
+  "chapter_goal": "把敬酒场合转化为梁泽群公开认可自己的机会",
+  "protagonist_desire": "获得高层单独关注并把过去成绩带入当前叙事",
+  "protagonist_choice": "接受梁泽群单独敬酒邀请，进入主桌并完成一圈敬酒",
+  "obstacle": "级别差距、现场拥挤和大量敬酒造成身体压力",
+  "opposing_force": "主桌礼序、领导目光和省市领导的评价",
+  "actions": [
+    "按礼序向梁泽群敬酒",
+    "接受加椅并坐到主桌",
+    "向省市领导逐一敬酒",
+    "回应省电视台专题采访提议"
+  ],
+  "reactions": [
+    "梁泽群点名并单独与其喝酒",
+    "梁泽群要求市里培养李修远",
+    "省电视台台长提出专题采访"
+  ],
+  "turning_point": "梁泽群要求李修远向大家讲述救援经历",
+  "gain": "获得省委副书记公开背书、主桌身份和电视采访机会",
+  "cost": "大量饮酒与更高曝光，必须解释过去成绩",
+  "relationship_changes": [
+    "梁泽群与李修远关系进一步公开化",
+    "省电视台对李修远产生宣传兴趣"
+  ],
+  "information_changes": [
+    "金鑫煤矿救援和省日报文章将被重新纳入宣传"
+  ],
+  "character_state_changes": [
+    "李修远的政治可见度、资源和责任随本章推进而变化"
+  ],
+  "foreshadowing_created": [
+    "在高层面前准确而谦逊地叙述个人功劳"
+  ],
+  "foreshadowing_resolved": [],
+  "world_rules_used": [
+    "体制内礼序、宣传、任职年限与人情关系规则"
+  ],
+  "ending_change": "梁泽群要求李修远向大家讲述救援经历",
+  "next_pressure": "在高层面前准确而谦逊地叙述个人功劳",
+  "confidence": 0.9,
+  "status": "candidate_first_pass",
+  "independent_review": "pending",
+  "human_approved": false,
+  "training_eligible": false,
+  "notes": "完整非空正文首轮候选；不是独立二审，不进入正式训练库。"
+}
