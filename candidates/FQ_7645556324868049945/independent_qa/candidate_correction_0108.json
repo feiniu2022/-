@@ -1,0 +1,78 @@
+{
+  "schema_version": "independent_qa.candidate_correction_0108.v1",
+  "book_id": "FQ_7645556324868049945",
+  "branch": "semantic-review-book07-20261228",
+  "source": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "path": "fulltext/read_urban_daily_都市日常/07_穿书反派，把阴湿女主养成病娇了_7645556324868049945.txt",
+    "ref": "main",
+    "blob_sha": "55ff33f1770bdabaa2d2eb546428e0de4b9931f5",
+    "line_convention": "1-based inclusive",
+    "range": [
+      19844,
+      20006
+    ]
+  },
+  "original_candidate": {
+    "repository": "feiniu2022/-",
+    "branch": "semantic-review-book07-20261228",
+    "path": "candidates/FQ_7645556324868049945/semantic_review/chunk_0091_0120.jsonl",
+    "blob_sha": "f8ad42fbaefa07b8b234a04ebbaac1ce01ba9f38",
+    "commit": "4215d41b450f0586b87f0a1371f0e044b306e6f5"
+  },
+  "qa_basis": {
+    "repository": "feiniu2022/-",
+    "branch": "semantic-review-book07-20261228",
+    "path": "candidates/FQ_7645556324868049945/independent_qa/source_claim_sample_0091_0120.json",
+    "blob_sha": "cfa35bac808f07b1845e9b54730f0e64ba712dd4",
+    "commit": "77d29b04607fbf674f4f45833657e43329e74014"
+  },
+  "scope": {
+    "chapter": 108,
+    "original_files_overwritten": 0,
+    "training_promotion": false,
+    "full_book_verified": false
+  },
+  "correction": {
+    "chapter_id": "FQ_7645556324868049945_CH_0108",
+    "physical_seq": 108,
+    "title": "病爱",
+    "replace": {
+      "semantic_summary": "游乐园游玩结束后，两人在摩天轮包厢及离场后的对话中，夏柠柒以电视剧情侣逻辑提出是否去酒店，祁南以家人与伦理为由拒绝并劝她冷静。她的亲密冲动、害怕被抛下和祁南的边界回应使暧昧进入更直接阶段；场景不是酒店，酒店只是她提出的去处。",
+      "story_contract": {
+        "goal": "在接吻后确定关系方向并测试祁南是否会承担亲密后果",
+        "protagonist_choice": "夏柠柒提出去酒店的设想，祁南拒绝并转向吃饭与冷静对话",
+        "immediate_result": "亲密关系没有进入酒店，女主失落但依赖加深，祁南保持边界并继续照料",
+        "carried_question": "祁南的边界能否维持，夏柠柒会不会把拒绝理解为再次被抛下"
+      }
+    },
+    "evidence": [
+      {
+        "lines": [
+          19850,
+          19856
+        ],
+        "claim": "包厢门打开及离开，地点为游乐园包厢后段"
+      },
+      {
+        "lines": [
+          19868,
+          19886
+        ],
+        "claim": "夏柠柒提出是否去酒店，祁南以阿嫲/伦理提醒拒绝，随后改为吃手抓饼"
+      },
+      {
+        "lines": [
+          19904,
+          19928
+        ],
+        "claim": "祁南说明边界，女主的依赖与心动被推进"
+      }
+    ],
+    "state": "candidate_correction_pending_acceptance"
+  },
+  "notes": [
+    "只修正场景地点与行动边界，不把‘提出去酒店’写成‘进入酒店’。",
+    "未覆盖原语义卡，不代表整书或章节逐字段终审。"
+  ]
+}
