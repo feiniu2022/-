@@ -1,0 +1,36 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_0864",
+  "chapter_no": 864,
+  "chapter_key": "chapter_864",
+  "title": "第864章 视察黄龙县",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 70902,
+    "end_line": 70966
+  },
+  "version": "book06.semantic.v2",
+  "visibility": "author_visible",
+  "confidence": "moderate_pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "观察新联县公开接待与内部裂缝。跟随领导进入县内关键场所，记录表面成绩和关系动作。新联县呈现强大但紧绷的秩序，陈武宁获得单独关注。",
+  "protagonist_goal": "观察新联县公开接待与内部裂缝",
+  "protagonist_choice": "跟随领导进入县内关键场所，记录表面成绩和关系动作",
+  "obstacle": "新联帮核心地区准备充分，陈武宁必须表现稳定",
+  "causal_chain": [
+    "新联帮核心地区准备充分，陈武宁必须表现稳定",
+    "跟随领导进入县内关键场所，记录表面成绩和关系动作",
+    "新联县呈现强大但紧绷的秩序，陈武宁获得单独关注"
+  ],
+  "ending_change": "新联县呈现强大但紧绷的秩序，陈武宁获得单独关注",
+  "cost_or_constraint": "公开车队与真实路线分离",
+  "next_pressure": "领导会否在公开场合释放信号",
+  "generalizable_rule_candidate": "公开稳定和内部猜忌可以同时存在",
+  "not_for_training": true
+}

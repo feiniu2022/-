@@ -1,0 +1,36 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_0858",
+  "chapter_no": 858,
+  "chapter_key": "chapter_858",
+  "title": "第858章 以毒攻毒",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 70462,
+    "end_line": 70542
+  },
+  "version": "book06.semantic.v2",
+  "visibility": "author_visible",
+  "confidence": "moderate_pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "在强硬干预后观察而不擅自离开。暗中跟随到宿舍并确认其进入，随后回到工作。危机暂未扩大，但心理问题没有解决。",
+  "protagonist_goal": "在强硬干预后观察而不擅自离开",
+  "protagonist_choice": "暗中跟随到宿舍并确认其进入，随后回到工作",
+  "obstacle": "主角担心重话导致崩溃，无法确认对方状态",
+  "causal_chain": [
+    "主角担心重话导致崩溃，无法确认对方状态",
+    "暗中跟随到宿舍并确认其进入，随后回到工作",
+    "危机暂未扩大，但心理问题没有解决"
+  ],
+  "ending_change": "危机暂未扩大，但心理问题没有解决",
+  "cost_or_constraint": "秘密行程增加失误成本",
+  "next_pressure": "能否获得专业支持",
+  "generalizable_rule_candidate": "行动者要承担后果观察，不能用一次谈话宣称治愈",
+  "not_for_training": true
+}

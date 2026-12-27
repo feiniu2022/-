@@ -1,0 +1,36 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_0846",
+  "chapter_no": 846,
+  "chapter_key": "chapter_846",
+  "title": "第846章 我能帮你",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 69606,
+    "end_line": 69682
+  },
+  "version": "book06.semantic.v2",
+  "visibility": "author_visible",
+  "confidence": "moderate_pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "在陌生城市为高层饭局寻找可控场所。向熟悉本地圈层的主持人求助，同时准备备用方案。静澜居被确认可用，主角仍未完全放弃自查。",
+  "protagonist_goal": "在陌生城市为高层饭局寻找可控场所",
+  "protagonist_choice": "向熟悉本地圈层的主持人求助，同时准备备用方案",
+  "obstacle": "周末高端餐厅已满，行程又不能出错",
+  "causal_chain": [
+    "周末高端餐厅已满，行程又不能出错",
+    "向熟悉本地圈层的主持人求助，同时准备备用方案",
+    "静澜居被确认可用，主角仍未完全放弃自查"
+  ],
+  "ending_change": "静澜居被确认可用，主角仍未完全放弃自查",
+  "cost_or_constraint": "与旧家庭见面仍有情感负担",
+  "next_pressure": "熟人帮助会提出什么交换",
+  "generalizable_rule_candidate": "求助不是把责任全转交，保留备选和核验",
+  "not_for_training": true
+}

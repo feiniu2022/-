@@ -1,0 +1,36 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_0842",
+  "chapter_no": 842,
+  "chapter_key": "chapter_842",
+  "title": "第842章 公安局局长",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 69330,
+    "end_line": 69394
+  },
+  "version": "book06.semantic.v2",
+  "visibility": "author_visible",
+  "confidence": "moderate_pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "确认局长被私下召见的真正议题。转述黄龙山亲历并列出收费、威胁、报警失效等事实。领导获得一手叙述，问题从传闻进入内部讨论。",
+  "protagonist_goal": "确认局长被私下召见的真正议题",
+  "protagonist_choice": "转述黄龙山亲历并列出收费、威胁、报警失效等事实",
+  "obstacle": "家中会面、纪委书记同时在场，普通工作解释不通",
+  "causal_chain": [
+    "家中会面、纪委书记同时在场，普通工作解释不通",
+    "转述黄龙山亲历并列出收费、威胁、报警失效等事实",
+    "领导获得一手叙述，问题从传闻进入内部讨论"
+  ],
+  "ending_change": "领导获得一手叙述，问题从传闻进入内部讨论",
+  "cost_or_constraint": "秘密会面不能让其他人旁听",
+  "next_pressure": "哪些地下信息能被正式采用",
+  "generalizable_rule_candidate": "用当事人的亲历替代泛泛指控",
+  "not_for_training": true
+}

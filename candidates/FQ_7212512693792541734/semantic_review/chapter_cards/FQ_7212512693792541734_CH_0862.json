@@ -1,0 +1,36 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_0862",
+  "chapter_no": 862,
+  "chapter_key": "chapter_862",
+  "title": "第862章 老板生气了？",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 70772,
+    "end_line": 70844
+  },
+  "version": "book06.semantic.v2",
+  "visibility": "author_visible",
+  "confidence": "moderate_pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "把景区乱象与游客体验联系起来。记录收费、服务和安全方面的异常，并观察领导反应。领导对黄龙县评价转差，调查方向更明确。",
+  "protagonist_goal": "把景区乱象与游客体验联系起来",
+  "protagonist_choice": "记录收费、服务和安全方面的异常，并观察领导反应",
+  "obstacle": "当地接待者试图用常规汇报掩盖问题，游客反馈零散",
+  "causal_chain": [
+    "当地接待者试图用常规汇报掩盖问题，游客反馈零散",
+    "记录收费、服务和安全方面的异常，并观察领导反应",
+    "领导对黄龙县评价转差，调查方向更明确"
+  ],
+  "ending_change": "领导对黄龙县评价转差，调查方向更明确",
+  "cost_or_constraint": "临时改变使秘书处前期安排失效",
+  "next_pressure": "纪委与公安将怎样接手",
+  "generalizable_rule_candidate": "让民间体验成为治理证据入口，而非单纯抱怨",
+  "not_for_training": true
+}

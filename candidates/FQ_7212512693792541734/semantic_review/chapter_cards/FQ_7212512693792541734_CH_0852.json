@@ -1,0 +1,36 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_0852",
+  "chapter_no": 852,
+  "chapter_key": "chapter_852",
+  "title": "第852章 陪我应个饭局",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 70020,
+    "end_line": 70102
+  },
+  "version": "book06.semantic.v2",
+  "visibility": "author_visible",
+  "confidence": "moderate_pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "用熟人资源补上临时饭局的气氛缺口。请主持人及朋友助阵，约定条件并及时到场。饭局氛围迅速改善，领导与投资方开始放松。",
+  "protagonist_goal": "用熟人资源补上临时饭局的气氛缺口",
+  "protagonist_choice": "请主持人及朋友助阵，约定条件并及时到场",
+  "obstacle": "正式饭局人数少、领导不便直接活跃气氛",
+  "causal_chain": [
+    "正式饭局人数少、领导不便直接活跃气氛",
+    "请主持人及朋友助阵，约定条件并及时到场",
+    "饭局氛围迅速改善，领导与投资方开始放松"
+  ],
+  "ending_change": "饭局氛围迅速改善，领导与投资方开始放松",
+  "cost_or_constraint": "强硬话语可能造成伤害",
+  "next_pressure": "陪客能否控制酒局而不喧宾夺主",
+  "generalizable_rule_candidate": "辅助资源要服务目标，不替代主角责任",
+  "not_for_training": true
+}

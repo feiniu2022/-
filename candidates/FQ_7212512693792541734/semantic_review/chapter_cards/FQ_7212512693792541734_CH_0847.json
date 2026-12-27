@@ -1,0 +1,36 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_0847",
+  "chapter_no": 847,
+  "chapter_key": "chapter_847",
+  "title": "第847章 需要我陪你吗？",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 69683,
+    "end_line": 69753
+  },
+  "version": "book06.semantic.v2",
+  "visibility": "author_visible",
+  "confidence": "moderate_pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "确认饭局细节并承受私人关系暗示。逐项核对菜酒与房间，暂不公开反驳介绍。饭局可执行，主角获得两份私人情面压力。",
+  "protagonist_goal": "确认饭局细节并承受私人关系暗示",
+  "protagonist_choice": "逐项核对菜酒与房间，暂不公开反驳介绍",
+  "obstacle": "经理按高层习惯布置，帮助者将主角介绍为男友",
+  "causal_chain": [
+    "经理按高层习惯布置，帮助者将主角介绍为男友",
+    "逐项核对菜酒与房间，暂不公开反驳介绍",
+    "饭局可执行，主角获得两份私人情面压力"
+  ],
+  "ending_change": "饭局可执行，主角获得两份私人情面压力",
+  "cost_or_constraint": "场地安排失败会直接影响接待",
+  "next_pressure": "领导看到陪同者会如何反应",
+  "generalizable_rule_candidate": "公共工作中的称谓误差会产生关系风险",
+  "not_for_training": true
+}

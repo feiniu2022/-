@@ -1,0 +1,36 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_0861",
+  "chapter_no": 861,
+  "chapter_key": "chapter_861",
+  "title": "第861章 不要迎接",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 70695,
+    "end_line": 70771
+  },
+  "version": "book06.semantic.v2",
+  "visibility": "author_visible",
+  "confidence": "moderate_pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "在黄龙县突击观察中确认环境异常。跟随领导观察县城和景区周边，不提前通知完整队伍。看到游客与商铺的真实状态，问题线索得到现场支撑。",
+  "protagonist_goal": "在黄龙县突击观察中确认环境异常",
+  "protagonist_choice": "跟随领导观察县城和景区周边，不提前通知完整队伍",
+  "obstacle": "县级接待准备不足，陪同人员被迫临时组织",
+  "causal_chain": [
+    "县级接待准备不足，陪同人员被迫临时组织",
+    "跟随领导观察县城和景区周边，不提前通知完整队伍",
+    "看到游客与商铺的真实状态，问题线索得到现场支撑"
+  ],
+  "ending_change": "看到游客与商铺的真实状态，问题线索得到现场支撑",
+  "cost_or_constraint": "疲劳和信息过载持续积累",
+  "next_pressure": "领导是否会直接进入景区",
+  "generalizable_rule_candidate": "突击视察的价值来自减少预演，不是制造混乱",
+  "not_for_training": true
+}

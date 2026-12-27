@@ -1,0 +1,36 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_0868",
+  "chapter_no": 868,
+  "chapter_key": "chapter_868",
+  "title": "第868章 提高农民收入",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 71152,
+    "end_line": 71206
+  },
+  "version": "book06.semantic.v2",
+  "visibility": "author_visible",
+  "confidence": "moderate_pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "用农村经验解释两种乡村振兴路径。与村民聊天核实出资、施工和灌溉情况，并向领导解释差异。领导看到项目真实运转，村民收入逻辑被具体化。",
+  "protagonist_goal": "用农村经验解释两种乡村振兴路径",
+  "protagonist_choice": "与村民聊天核实出资、施工和灌溉情况，并向领导解释差异",
+  "obstacle": "安宁村民正在自修道路，干部与群众交流存在距离",
+  "causal_chain": [
+    "安宁村民正在自修道路，干部与群众交流存在距离",
+    "与村民聊天核实出资、施工和灌溉情况，并向领导解释差异",
+    "领导看到项目真实运转，村民收入逻辑被具体化"
+  ],
+  "ending_change": "领导看到项目真实运转，村民收入逻辑被具体化",
+  "cost_or_constraint": "调查线索不能直接指控官员",
+  "next_pressure": "安宁成果能否持续",
+  "generalizable_rule_candidate": "让主角的基层经验成为可验证的比较工具",
+  "not_for_training": true
+}

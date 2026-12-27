@@ -1,0 +1,36 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_0863",
+  "chapter_no": 863,
+  "chapter_key": "chapter_863",
+  "title": "第863章 往枪口上撞",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 70845,
+    "end_line": 70901
+  },
+  "version": "book06.semantic.v2",
+  "visibility": "author_visible",
+  "confidence": "moderate_pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "在正式汇报前保持调查信息分层。只汇报公开行程和工作要求，保留家中密谈内容。县级接待继续猜测，主角保护了行动突然性。",
+  "protagonist_goal": "在正式汇报前保持调查信息分层",
+  "protagonist_choice": "只汇报公开行程和工作要求，保留家中密谈内容",
+  "obstacle": "县里有人询问领导态度，主角不能透露暗查",
+  "causal_chain": [
+    "县里有人询问领导态度，主角不能透露暗查",
+    "只汇报公开行程和工作要求，保留家中密谈内容",
+    "县级接待继续猜测，主角保护了行动突然性"
+  ],
+  "ending_change": "县级接待继续猜测，主角保护了行动突然性",
+  "cost_or_constraint": "主角差点漏掉关键到达信息",
+  "next_pressure": "新联县会否成为下一步突破口",
+  "generalizable_rule_candidate": "信息控制必须按观察者和任务层级区分",
+  "not_for_training": true
+}

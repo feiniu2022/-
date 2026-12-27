@@ -1,0 +1,36 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_0867",
+  "chapter_no": 867,
+  "chapter_key": "chapter_867",
+  "title": "第867章 中途下车",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 71087,
+    "end_line": 71151
+  },
+  "version": "book06.semantic.v2",
+  "visibility": "author_visible",
+  "confidence": "moderate_pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "在安宁县边界突然下车并转换角色。及时提醒领导到达并随行下车，保守处理未知任务。轻车队伍被甩开，主角进入农村实地观察。",
+  "protagonist_goal": "在安宁县边界突然下车并转换角色",
+  "protagonist_choice": "及时提醒领导到达并随行下车，保守处理未知任务",
+  "obstacle": "主角差点睡过头，公开队伍与真实检查线路分离",
+  "causal_chain": [
+    "主角差点睡过头，公开队伍与真实检查线路分离",
+    "及时提醒领导到达并随行下车，保守处理未知任务",
+    "轻车队伍被甩开，主角进入农村实地观察"
+  ],
+  "ending_change": "轻车队伍被甩开，主角进入农村实地观察",
+  "cost_or_constraint": "阶段评价不是最终验收",
+  "next_pressure": "谁拥有真正知情权",
+  "generalizable_rule_candidate": "临时下车让官场视察转成田野调查",
+  "not_for_training": true
+}

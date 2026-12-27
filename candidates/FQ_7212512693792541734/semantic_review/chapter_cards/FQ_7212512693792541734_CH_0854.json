@@ -1,0 +1,36 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_0854",
+  "chapter_no": 854,
+  "chapter_key": "chapter_854",
+  "title": "第854章 是我主动的",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 70182,
+    "end_line": 70248
+  },
+  "version": "book06.semantic.v2",
+  "visibility": "author_visible",
+  "confidence": "moderate_pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "确认醉酒后的关系边界与未知后果。先询问经过并听取对方自愿说明，不急于承诺。私人关系发生不可逆变化，工作任务转为后续善后。",
+  "protagonist_goal": "确认醉酒后的关系边界与未知后果",
+  "protagonist_choice": "先询问经过并听取对方自愿说明，不急于承诺",
+  "obstacle": "醒来后发现异性同处一室且双方衣物散乱",
+  "causal_chain": [
+    "醒来后发现异性同处一室且双方衣物散乱",
+    "先询问经过并听取对方自愿说明，不急于承诺",
+    "私人关系发生不可逆变化，工作任务转为后续善后"
+  ],
+  "ending_change": "私人关系发生不可逆变化，工作任务转为后续善后",
+  "cost_or_constraint": "拒收或接受工作结果无法只看酒量",
+  "next_pressure": "双方是否会对关系提出要求",
+  "generalizable_rule_candidate": "涉及亲密关系时保留同意、记忆和边界的不确定性",
+  "not_for_training": true
+}
