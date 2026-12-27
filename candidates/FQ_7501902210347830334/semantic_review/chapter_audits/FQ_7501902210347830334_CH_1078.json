@@ -1,0 +1,58 @@
+{
+  "schema_version": "semantic_chapter_card.v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_1078",
+  "chapter_no": 1078,
+  "chapter_title": "个人情况",
+  "source_refs": [
+    {
+      "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+      "source_blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+      "start_line": 93062,
+      "end_line": 93128,
+      "read_scope": "full_nonblank_lines"
+    }
+  ],
+  "chapter_goal": "向梁泽群和在场领导说明早期文章与矿难救援经历",
+  "protagonist_desire": "证明能力又不抢走集体功劳",
+  "protagonist_choice": "讲述文章构想和救援方案，同时强调向秀杰、云彦昌及救援队贡献",
+  "obstacle": "矿难是敏感旧事，个人功劳与集体叙事需平衡",
+  "opposing_force": "省电视台宣传需求、梁泽群追问和饭桌众人审视",
+  "actions": [
+    "解释新农村建设文章来源",
+    "说明送氧、供物、通讯三位一体救援方案",
+    "强调连续奋战和十二人获救",
+    "主动抬高协作者功劳"
+  ],
+  "reactions": [
+    "梁泽群对其能力和谦逊更加欣赏",
+    "向秀杰补充现场细节，众领导观察其感恩"
+  ],
+  "turning_point": "梁泽群转而询问李修远是否结婚",
+  "gain": "建立‘有成绩、懂感恩、能担当’的领导印象",
+  "cost": "个人经历曝光增加，也引出私生活问题",
+  "relationship_changes": [
+    "与向秀杰、云彦昌的共同功劳叙事被强化"
+  ],
+  "information_changes": [
+    "梁泽群知道李修远的早期成绩和救援贡献"
+  ],
+  "character_state_changes": [
+    "李修远的政治可见度、资源和责任随本章推进而变化"
+  ],
+  "foreshadowing_created": [
+    "在不暴露与苏子莹关系的情况下回答婚姻问题"
+  ],
+  "foreshadowing_resolved": [],
+  "world_rules_used": [
+    "体制内礼序、宣传、任职年限与人情关系规则"
+  ],
+  "ending_change": "梁泽群转而询问李修远是否结婚",
+  "next_pressure": "在不暴露与苏子莹关系的情况下回答婚姻问题",
+  "confidence": 0.9,
+  "status": "candidate_first_pass",
+  "independent_review": "pending",
+  "human_approved": false,
+  "training_eligible": false,
+  "notes": "完整非空正文首轮候选；不是独立二审，不进入正式训练库。"
+}
