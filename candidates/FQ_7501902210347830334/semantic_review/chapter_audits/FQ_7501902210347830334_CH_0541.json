@@ -1,0 +1,37 @@
+{
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0541",
+  "physical_sequence": 541,
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "chapter_first_line": 49399,
+    "chapter_last_line": 49471,
+    "evidence_lines": [
+      49409,
+      49429,
+      49449,
+      49467
+    ]
+  },
+  "comparison": {
+    "candidate_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0541.json",
+    "candidate_commit": "09248c2d04ca62967d23967b92de1a0ca5a36271",
+    "baseline_status": "candidate_needs_model_review"
+  },
+  "observed": {
+    "perspective_or_decision_owner": "李修远／魏可／肖瑞",
+    "choice_and_obstacle": "李修远在饭局上为即将离开的魏可保留体面，明确肯定她的支教事实并邀请未来回访，同时让周建中控制饮酒以免影响施工。",
+    "consequence_or_change": "魏可从羞愧转为被尊重的感动，肖瑞继续获得留下的心理支撑；工地纪律未被饭局打乱。"
+  },
+  "interpretation": {
+    "certainty_boundary_or_cost": "李修远安抚魏可是现场话语，不等于她改变离开决定；支教手续仍未办完。",
+    "possible_writing_rule": "把离开者的失败重新叙述为有价值的付出，保护共同体情绪。"
+  },
+  "verification_scope": "本批按完整章节范围定位来源证据；语义判断是有来源的初审，不是逐句独立二审。",
+  "review_status": "primary_source_evidence_audit",
+  "independent_review": "pending",
+  "training_eligible": false,
+  "human_approved": false
+}
