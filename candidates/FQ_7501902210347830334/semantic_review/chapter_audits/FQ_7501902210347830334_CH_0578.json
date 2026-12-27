@@ -1,0 +1,37 @@
+{
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0578",
+  "physical_sequence": 578,
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "chapter_first_line": 52388,
+    "chapter_last_line": 52468,
+    "evidence_lines": [
+      52398,
+      52418,
+      52438,
+      52464
+    ]
+  },
+  "comparison": {
+    "candidate_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0578.json",
+    "candidate_commit": "09248c2d04ca62967d23967b92de1a0ca5a36271",
+    "baseline_status": "candidate_needs_model_review"
+  },
+  "observed": {
+    "perspective_or_decision_owner": "李修远／周永祥／周建中",
+    "choice_and_obstacle": "李修远强调困难援助与拆迁签约是两件独立事项，周永祥因长期自尊和孙女教育出路而改变立场，主动要求当场签约。",
+    "consequence_or_change": "宗族中最有影响力的反对者转为愿意签约；周建中看见政策突破口。"
+  },
+  "interpretation": {
+    "certainty_boundary_or_cost": "周永祥尚未实际签署合同；其情绪转变由叙事明确但是否长期稳定仍待观察。",
+    "possible_writing_rule": "让对抗方自己提出关键行动，比直接以权力迫使签字产生更强反转。"
+  },
+  "verification_scope": "本批按完整章节范围定位来源证据；语义判断是有来源的初审，不是逐句独立二审。",
+  "review_status": "primary_source_evidence_audit",
+  "independent_review": "pending",
+  "training_eligible": false,
+  "human_approved": false
+}
