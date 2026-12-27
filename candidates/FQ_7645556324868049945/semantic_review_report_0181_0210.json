@@ -1,0 +1,76 @@
+{
+  "schema_version": "semantic_review.report.v1",
+  "book_id": "FQ_7645556324868049945",
+  "review_scope": {
+    "physical_start": 181,
+    "physical_end": 210,
+    "requested_chapters": 30,
+    "covered_chapters": 30,
+    "source_ref": "main",
+    "source_blob_sha": "55ff33f1770bdabaa2d2eb546428e0de4b9931f5"
+  },
+  "status": "completed_with_revision_notes",
+  "method": "chapter-level semantic contract audit by reading source ranges and preparse cards; abstract-only output",
+  "counts": {
+    "covered": 30,
+    "failed": 0,
+    "needs_revision": 1,
+    "pass_with_notes": 29,
+    "severity_counts": {
+      "critical": 1,
+      "high": 5,
+      "medium": 10,
+      "low": 14
+    }
+  },
+  "global_findings": [
+    {
+      "severity": "critical",
+      "code": "attempted_abduction",
+      "chapters": [
+        193
+      ],
+      "finding": "李昭年策划绑架祁南，必须补报警、证据保全、受害者保护和司法流程。 "
+    },
+    {
+      "severity": "high",
+      "code": "surveillance_and_stalking",
+      "chapters": [
+        188,
+        192,
+        193,
+        194,
+        195
+      ],
+      "finding": "伪造资料、定位追踪、强行表白、群体殴打和私刑反制形成连续安全风险。 "
+    },
+    {
+      "severity": "high",
+      "code": "care_and_consent",
+      "chapters": [
+        187,
+        203,
+        204
+      ],
+      "finding": "夜间进入房间、腹部取暖和同床依恋需要明确空间和身体同意。 "
+    },
+    {
+      "severity": "medium",
+      "code": "business_capital_risk",
+      "chapters": [
+        183,
+        205,
+        208,
+        209,
+        210
+      ],
+      "finding": "厂房扩张、融资和竞标应补商业审查、资本风险与责任。 "
+    }
+  ],
+  "strengths": [
+    "181至190章把恋爱边界、秦时雨离开和青龙帮保护线连接起来。",
+    "191至200章同时推进心理支持、犯罪威胁和家庭节日关系。",
+    "205至210章将企业扩张与叶凡债务、商业竞争并行。"
+  ],
+  "next_action": "优先重写193章绑架程序；随后处理188/192/194/195安全风险和187/203/204亲密同意，再补企业资本审查。"
+}
