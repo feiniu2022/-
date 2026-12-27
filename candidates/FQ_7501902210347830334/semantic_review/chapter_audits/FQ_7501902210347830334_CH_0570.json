@@ -1,0 +1,37 @@
+{
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0570",
+  "physical_sequence": 570,
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "chapter_first_line": 51740,
+    "chapter_last_line": 51818,
+    "evidence_lines": [
+      51750,
+      51770,
+      51790,
+      51814
+    ]
+  },
+  "comparison": {
+    "candidate_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0570.json",
+    "candidate_commit": "09248c2d04ca62967d23967b92de1a0ca5a36271",
+    "baseline_status": "candidate_needs_model_review"
+  },
+  "observed": {
+    "perspective_or_decision_owner": "周建中／周永祥／田宏／史于飞",
+    "choice_and_obstacle": "周建中想用道路和路灯说服二叔爷，田宏准备在最后期限签约并等待周建中失势，史于飞则公开支持镇里。",
+    "consequence_or_change": "村干部表面同阵营、实际各有目标，拆迁尚未达成；李修远下一步需处理周永祥和两姓分化。"
+  },
+  "interpretation": {
+    "certainty_boundary_or_cost": "田宏的盘算是内心推测；周永祥拒绝并非最终决定。",
+    "possible_writing_rule": "通过不同人物的私心与顾虑，说明“村民不团结”比政策本身更难处理。"
+  },
+  "verification_scope": "本批按完整章节范围定位来源证据；语义判断是有来源的初审，不是逐句独立二审。",
+  "review_status": "primary_source_evidence_audit",
+  "independent_review": "pending",
+  "training_eligible": false,
+  "human_approved": false
+}
