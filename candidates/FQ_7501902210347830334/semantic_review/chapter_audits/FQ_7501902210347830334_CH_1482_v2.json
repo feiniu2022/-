@@ -1,0 +1,56 @@
+{
+  "schema_version": "semantic_chapter_card.v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_1482",
+  "chapter_no": 1482,
+  "chapter_title": "道个歉吧！",
+  "source_refs": [
+    {
+      "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+      "source_blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+      "start_line": 124212,
+      "end_line": 124295,
+      "read_scope": "full_nonblank_lines"
+    }
+  ],
+  "chapter_goal": "在不撕破层级关系的情况下让林海洲承担公开误判后果",
+  "protagonist_desire": "保住自己深明大义的形象并留下未来跨县合作空间",
+  "protagonist_choice": "先阻止林海洲道歉，转而以理解老领导和互相学习的姿态收场",
+  "obstacle": "县长道歉会损害双方层级观感，市长又要平衡面子",
+  "opposing_force": "上下级礼序与高铁配套合作的现实需要",
+  "actions": [
+    "在黄克明要求道歉时主动替林海洲解围，并表示今后建设中愿向其学习",
+    "核对本章涉及的人员、手续或现场变化",
+    "依据本章结果安排下一步"
+  ],
+  "reactions": [
+    "黄克明满意并结束会谈；林海洲憋屈离场，云彦昌提醒李修远缓和关系"
+  ],
+  "turning_point": "林海洲从指控者变成被市长训斥的一方",
+  "gain": "树立大义形象并保留日后配套协作通道",
+  "cost": "林海洲敌意更深，龙挂沟乡仍要和西燕县合作",
+  "relationship_changes": [
+    "黄克明更加认可李修远的分寸；林海洲对其杀人诛心般的姿态更恐惧"
+  ],
+  "information_changes": [
+    "站址只等省里正式通知，今后需要两县两乡配合建设"
+  ],
+  "character_state_changes": [
+    "李修远把胜势转为长期关系布局"
+  ],
+  "foreshadowing_created": [
+    "回家后将提出乡政府搬迁和站前开发规划"
+  ],
+  "foreshadowing_resolved": [],
+  "world_rules_used": [
+    "体制内人情、跨县资源争夺与基层财政约束共同决定项目和晋升"
+  ],
+  "ending_change": "树立大义形象并保留日后配套协作通道",
+  "next_pressure": "与云彦昌复盘并提出搬迁方案",
+  "confidence": 0.9,
+  "status": "candidate_first_pass",
+  "independent_review": "pending",
+  "human_approved": false,
+  "training_eligible": false,
+  "notes": "完整非空正文首轮候选；本章正文非空行41（含标题42）；不是独立二审，不进入正式训练库。"
+}

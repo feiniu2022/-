@@ -1,0 +1,56 @@
+{
+  "schema_version": "semantic_chapter_card.v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_1489",
+  "chapter_no": 1489,
+  "chapter_title": "很合理！",
+  "source_refs": [
+    {
+      "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+      "source_blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+      "start_line": 124775,
+      "end_line": 124856,
+      "read_scope": "full_nonblank_lines"
+    }
+  ],
+  "chapter_goal": "提前完成东大地周边底账，为搬迁和站前配套规划铺路",
+  "protagonist_desire": "把高铁站建设需要的征地、人口与空间信息掌握在自己手里",
+  "protagonist_choice": "检查陆平野普查资料，亲自抽查后确认底账，并考虑调整消极干部",
+  "obstacle": "王志行消极、干部配合不足、开发规划需要大量人力",
+  "opposing_force": "乡内人事阻力与即将到来的大建设",
+  "actions": [
+    "核实东大地及黄土沟周边村庄普查，决定保存盖章档案并准备清理不配合的干部",
+    "核对本章涉及的人员、手续或现场变化",
+    "依据本章结果安排下一步"
+  ],
+  "reactions": [
+    "陆平野得到肯定；李修远认为王志行可被放走、乡政府需要重新配班子"
+  ],
+  "turning_point": "摸底从普通普查变成乡政府搬迁和新集镇规划的基础资料",
+  "gain": "取得可靠的周边村庄底账和干部调整方向",
+  "cost": "人事清理可能引起乡内不稳",
+  "relationship_changes": [
+    "李修远更依赖陆平野，准备放开王志行和林静雅"
+  ],
+  "information_changes": [
+    "东大地周边空地足够承接新乡政府、商业和公共服务"
+  ],
+  "character_state_changes": [
+    "李修远开始为高铁红利落地重建组织和空间"
+  ],
+  "foreshadowing_created": [
+    "周五站址定案后将召开全乡部署会"
+  ],
+  "foreshadowing_resolved": [],
+  "world_rules_used": [
+    "体制内人情、跨县资源争夺与基层财政约束共同决定项目和晋升"
+  ],
+  "ending_change": "取得可靠的周边村庄底账和干部调整方向",
+  "next_pressure": "等待省里定案并准备全乡建设部署",
+  "confidence": 0.9,
+  "status": "candidate_first_pass",
+  "independent_review": "pending",
+  "human_approved": false,
+  "training_eligible": false,
+  "notes": "完整非空正文首轮候选；本章正文非空行40（含标题41）；不是独立二审，不进入正式训练库。"
+}

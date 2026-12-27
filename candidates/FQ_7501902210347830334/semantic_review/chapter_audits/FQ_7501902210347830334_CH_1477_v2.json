@@ -1,0 +1,56 @@
+{
+  "schema_version": "semantic_chapter_card.v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_1477",
+  "chapter_no": 1477,
+  "chapter_title": "深不可测",
+  "source_refs": [
+    {
+      "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+      "source_blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+      "start_line": 123813,
+      "end_line": 123902,
+      "read_scope": "full_nonblank_lines"
+    }
+  ],
+  "chapter_goal": "稳住云彦昌并让向阳村站址成为可执行的共同项目",
+  "protagonist_desire": "让云彦昌相信站址可行且愿意在市里替乡里扛压",
+  "protagonist_choice": "用含蓄话术说明停工原因和配套利益，陪云彦昌勘察并接受次日市府会面",
+  "obstacle": "高铁站空间局促、林海洲敌意和市里压力同时存在",
+  "opposing_force": "技术条件、县长报复与市级权力平衡",
+  "actions": [
+    "陪云彦昌查看向阳村和东大地，强调龙挂沟乡可承接配套，并以模糊信息回应黎瑶",
+    "核对本章涉及的人员、手续或现场变化",
+    "依据本章结果安排下一步"
+  ],
+  "reactions": [
+    "云彦昌决定提前向罗清明汇报；黎瑶把李修远视为深不可测并转为恭敬"
+  ],
+  "turning_point": "云彦昌亲自确认现场并承诺次日陪同李修远赴市府",
+  "gain": "取得县委书记的公开陪同和阵营支持",
+  "cost": "必须在市长面前面对林海洲的指控",
+  "relationship_changes": [
+    "黎瑶对李修远的政治能力产生敬畏；云彦昌更愿为其担责"
+  ],
+  "information_changes": [
+    "向阳村站前广场需借东大地；林海洲尚未公开站址变故"
+  ],
+  "character_state_changes": [
+    "李修远把地形劣势转为跨县配套优势"
+  ],
+  "foreshadowing_created": [
+    "市长会谈将成为站址能否落地的关键节点"
+  ],
+  "foreshadowing_resolved": [],
+  "world_rules_used": [
+    "体制内人情、跨县资源争夺与基层财政约束共同决定项目和晋升"
+  ],
+  "ending_change": "取得县委书记的公开陪同和阵营支持",
+  "next_pressure": "市府见面并应对林海洲",
+  "confidence": 0.9,
+  "status": "candidate_first_pass",
+  "independent_review": "pending",
+  "human_approved": false,
+  "training_eligible": false,
+  "notes": "完整非空正文首轮候选；本章正文非空行44（含标题45）；不是独立二审，不进入正式训练库。"
+}

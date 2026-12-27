@@ -1,0 +1,56 @@
+{
+  "schema_version": "semantic_chapter_card.v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_1472",
+  "chapter_no": 1472,
+  "chapter_title": "赶回县里",
+  "source_refs": [
+    {
+      "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+      "source_blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+      "start_line": 123408,
+      "end_line": 123497,
+      "read_scope": "full_nonblank_lines"
+    }
+  ],
+  "chapter_goal": "抢在林海洲向市里活动前让云彦昌知情并接住县内压力",
+  "protagonist_desire": "得到云彦昌支持且巩固黄周二老关系",
+  "protagonist_choice": "拒绝黄老留饭，先送回家、电话汇报周老，再催曲辉赶回县城",
+  "obstacle": "林海洲路程更近且市里可以直接压乡镇",
+  "opposing_force": "县市层级压力和保密造成的信息差",
+  "actions": [
+    "送黄老回家并取得家人式接纳，随后致电周光华和李博阳，要求尽快见云彦昌",
+    "核对本章涉及的人员、手续或现场变化",
+    "依据本章结果安排下一步"
+  ],
+  "reactions": [
+    "黄老把李修远当晚辈并允其进家；云彦昌同意下午接见"
+  ],
+  "turning_point": "李修远结束省城阶段转为县内政治应对",
+  "gain": "取得黄老长期支持并预约云彦昌",
+  "cost": "不休息赶回，需独自承担市里追责风险",
+  "relationship_changes": [
+    "黄老与李修远建立近似祖孙的亲近；云彦昌收到紧急汇报"
+  ],
+  "information_changes": [
+    "省里给西燕县三天活动窗口但黄老认为结果不会改变"
+  ],
+  "character_state_changes": [
+    "李修远把省级关系转化为县内防守准备"
+  ],
+  "foreshadowing_created": [
+    "林海洲可能先到市里告状"
+  ],
+  "foreshadowing_resolved": [],
+  "world_rules_used": [
+    "体制内人情、跨县资源争夺与基层财政约束共同决定项目和晋升"
+  ],
+  "ending_change": "取得黄老长期支持并预约云彦昌",
+  "next_pressure": "向云彦昌解释红色教育和站址反转",
+  "confidence": 0.9,
+  "status": "candidate_first_pass",
+  "independent_review": "pending",
+  "human_approved": false,
+  "training_eligible": false,
+  "notes": "完整非空正文首轮候选；本章正文非空行44（含标题45）；不是独立二审，不进入正式训练库。"
+}

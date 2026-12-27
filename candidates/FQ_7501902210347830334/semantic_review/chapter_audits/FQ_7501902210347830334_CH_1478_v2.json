@@ -1,0 +1,56 @@
+{
+  "schema_version": "semantic_chapter_card.v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_1478",
+  "chapter_no": 1478,
+  "chapter_title": "海州也在啊！",
+  "source_refs": [
+    {
+      "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+      "source_blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+      "start_line": 123904,
+      "end_line": 123991,
+      "read_scope": "full_nonblank_lines"
+    }
+  ],
+  "chapter_goal": "在市长办公室维持站址合法叙事并避免被压制",
+  "protagonist_desire": "让市里把自己看作谦逊有能力的基层干部，而非越级夺项目者",
+  "protagonist_choice": "谦虚承接黄克明赞赏，避免正面冲突，等待罗清明露面表态",
+  "obstacle": "林海洲愤怒、黄克明关切和罗清明支持有限",
+  "opposing_force": "市级领导间的派系平衡与县域利益冲突",
+  "actions": [
+    "随云彦昌进入市长办公室，以归功上级和梁书记认可的方式回应黄克明，并观察罗清明短暂到访",
+    "核对本章涉及的人员、手续或现场变化",
+    "依据本章结果安排下一步"
+  ],
+  "reactions": [
+    "罗清明现身释放云彦昌阵营信号；黄克明没有立即压回站址"
+  ],
+  "turning_point": "市委副书记以不直接介入的方式留下回旋空间",
+  "gain": "市级会谈未形成压回向阳村的决定",
+  "cost": "黄克明仍会要求解释站址变动，林海洲准备继续指控",
+  "relationship_changes": [
+    "李修远的谦逊让黄克明评价上升，林海洲更认定其善于攀附"
+  ],
+  "information_changes": [
+    "罗清明知情并倾向保护云彦昌，但不愿直接与黄克明冲突"
+  ],
+  "character_state_changes": [
+    "李修远用姿态管理把政治风险暂时降温"
+  ],
+  "foreshadowing_created": [
+    "林海洲将继续追问红色教育与勘测巧合"
+  ],
+  "foreshadowing_resolved": [],
+  "world_rules_used": [
+    "体制内人情、跨县资源争夺与基层财政约束共同决定项目和晋升"
+  ],
+  "ending_change": "市级会谈未形成压回向阳村的决定",
+  "next_pressure": "回应黄克明关于站址变动",
+  "confidence": 0.9,
+  "status": "candidate_first_pass",
+  "independent_review": "pending",
+  "human_approved": false,
+  "training_eligible": false,
+  "notes": "完整非空正文首轮候选；本章正文非空行43（含标题44）；不是独立二审，不进入正式训练库。"
+}

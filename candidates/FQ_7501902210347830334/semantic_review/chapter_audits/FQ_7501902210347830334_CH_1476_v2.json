@@ -1,0 +1,56 @@
+{
+  "schema_version": "semantic_chapter_card.v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_1476",
+  "chapter_no": 1476,
+  "chapter_title": "明天去市里",
+  "source_refs": [
+    {
+      "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+      "source_blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+      "start_line": 123740,
+      "end_line": 123811,
+      "read_scope": "full_nonblank_lines"
+    }
+  ],
+  "chapter_goal": "让市里压回李修远并恢复城东站方案",
+  "protagonist_desire": "借市长权力阻止省里决定，至少让李修远放弃推动",
+  "protagonist_choice": "继续诉诸全市大局，暗示市里应从县乡干部层面解决制造麻烦的人",
+  "obstacle": "铁路垂直管理且接到京城电话，黄周老关系很硬",
+  "opposing_force": "省市权限边界与市长的风险权衡",
+  "actions": [
+    "推动黄克明致电省发改委，得知铁路局态度坚决后建议市里向李修远施压",
+    "核对本章涉及的人员、手续或现场变化",
+    "依据本章结果安排下一步"
+  ],
+  "reactions": [
+    "黄克明确认省里难改口，转而决定联系云彦昌；云彦昌接到次日带李修远进市的通知"
+  ],
+  "turning_point": "市级从直接改方案转为约谈涉事干部",
+  "gain": "高铁争议正式进入市长主持的公开会面",
+  "cost": "李修远和云彦昌必须在市政府承受县市层级压力",
+  "relationship_changes": [
+    "黄克明对林海洲的能力与诉求产生保留；云彦昌与李修远共同应战"
+  ],
+  "information_changes": [
+    "铁路局由京城电话推动，地方不能单独改变站址"
+  ],
+  "character_state_changes": [
+    "李修远面对的阻力从县长升级为市长"
+  ],
+  "foreshadowing_created": [
+    "次日市政府将让三方当面解释"
+  ],
+  "foreshadowing_resolved": [],
+  "world_rules_used": [
+    "体制内人情、跨县资源争夺与基层财政约束共同决定项目和晋升"
+  ],
+  "ending_change": "高铁争议正式进入市长主持的公开会面",
+  "next_pressure": "在市政府会谈中守住站址",
+  "confidence": 0.9,
+  "status": "candidate_first_pass",
+  "independent_review": "pending",
+  "human_approved": false,
+  "training_eligible": false,
+  "notes": "完整非空正文首轮候选；本章正文非空行35（含标题36）；不是独立二审，不进入正式训练库。"
+}

@@ -1,0 +1,56 @@
+{
+  "schema_version": "semantic_chapter_card.v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_1473",
+  "chapter_no": 1473,
+  "chapter_title": "你真敢想啊",
+  "source_refs": [
+    {
+      "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+      "source_blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+      "start_line": 123499,
+      "end_line": 123574,
+      "read_scope": "full_nonblank_lines"
+    }
+  ],
+  "chapter_goal": "向云彦昌解释红色教育和站址反转并让县委站到自己一边",
+  "protagonist_desire": "把意外叙事讲圆，避免被指控越级谋划",
+  "protagonist_choice": "用春秋笔法说明红色教育，承认小心思但强调站址成功出于意外",
+  "obstacle": "站址关系西燕县重大利益，保密经历难以解释",
+  "opposing_force": "县委需要在支持发展和避免越级之间找平衡",
+  "actions": [
+    "从红色教育和二老回乡讲起，提交省发改委汇报材料并请求云彦昌判断应对方式",
+    "核对本章涉及的人员、手续或现场变化",
+    "依据本章结果安排下一步"
+  ],
+  "reactions": [
+    "云彦昌从震惊转为准备实地查看和应对市里"
+  ],
+  "turning_point": "云彦昌正式得知向阳村站址可能落地",
+  "gain": "县委书记掌握全貌并愿意接住政治压力",
+  "cost": "云彦昌要为跨县高铁站承担解释责任",
+  "relationship_changes": [
+    "李修远与云彦昌的互信从工作默契升级为共同扛事"
+  ],
+  "information_changes": [
+    "省发改委和铁路局将在周五决定；向阳村是革命老区机会"
+  ],
+  "character_state_changes": [
+    "李修远以汇报技巧把主动谋划包装为偶然获益"
+  ],
+  "foreshadowing_created": [
+    "云彦昌将带他实地看向阳村并面对市里"
+  ],
+  "foreshadowing_resolved": [],
+  "world_rules_used": [
+    "体制内人情、跨县资源争夺与基层财政约束共同决定项目和晋升"
+  ],
+  "ending_change": "县委书记掌握全貌并愿意接住政治压力",
+  "next_pressure": "实地考察向阳村并取得县委现场支持",
+  "confidence": 0.9,
+  "status": "candidate_first_pass",
+  "independent_review": "pending",
+  "human_approved": false,
+  "training_eligible": false,
+  "notes": "完整非空正文首轮候选；本章正文非空行37（含标题38）；不是独立二审，不进入正式训练库。"
+}

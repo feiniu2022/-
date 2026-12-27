@@ -1,0 +1,56 @@
+{
+  "schema_version": "semantic_chapter_card.v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_1490",
+  "chapter_no": 1490,
+  "chapter_title": "焦头烂额",
+  "source_refs": [
+    {
+      "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+      "source_blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+      "start_line": 124858,
+      "end_line": 124929,
+      "read_scope": "full_nonblank_lines"
+    }
+  ],
+  "chapter_goal": "在站址正式落定前掌握西燕县反应并准备龙挂沟乡建设部署",
+  "protagonist_desire": "让向阳村方案不可逆，同时为周一县里汇报三年规划准备材料",
+  "protagonist_choice": "通过黎瑶放出站址消息，观察林海洲应对，并在乡内准备方案会议",
+  "obstacle": "林海洲威信受损、县内利益群体反弹、正式方案只剩两天准备",
+  "opposing_force": "西燕县内部反弹与跨县协作压力",
+  "actions": [
+    "确认西燕县舆论和干部反应，等待周五省里会议，同时让王安准备县政府党组会议",
+    "核对本章涉及的人员、手续或现场变化",
+    "依据本章结果安排下一步"
+  ],
+  "reactions": [
+    "林海洲因东站落空和威信受损焦头烂额；西燕县只能等待西燕站方案"
+  ],
+  "turning_point": "向阳村站址在省里会议中确定，西燕县无法再改",
+  "gain": "高铁站最终锁定向阳村，龙挂沟乡发展窗口打开",
+  "cost": "西燕县怨气和建设配套协作将长期存在",
+  "relationship_changes": [
+    "林海洲与李修远的竞争进入项目执行阶段"
+  ],
+  "information_changes": [
+    "站名仍为西燕站；周五确定后周一县里将讨论建设规划"
+  ],
+  "character_state_changes": [
+    "李修远从争取站址进入全乡大建设前夜"
+  ],
+  "foreshadowing_created": [
+    "县里将正式听取乡政府搬迁和三年规划"
+  ],
+  "foreshadowing_resolved": [],
+  "world_rules_used": [
+    "体制内人情、跨县资源争夺与基层财政约束共同决定项目和晋升"
+  ],
+  "ending_change": "高铁站最终锁定向阳村，龙挂沟乡发展窗口打开",
+  "next_pressure": "向黄老、周老和云彦昌通报，周一县委县政府正式汇报三年规划",
+  "confidence": 0.9,
+  "status": "candidate_first_pass",
+  "independent_review": "pending",
+  "human_approved": false,
+  "training_eligible": false,
+  "notes": "完整非空正文首轮候选；本章正文非空行35（含标题36）；不是独立二审，不进入正式训练库。"
+}

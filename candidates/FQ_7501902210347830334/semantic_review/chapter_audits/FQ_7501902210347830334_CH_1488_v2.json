@@ -1,0 +1,56 @@
+{
+  "schema_version": "semantic_chapter_card.v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_1488",
+  "chapter_no": 1488,
+  "chapter_title": "你不应该最清楚吗？",
+  "source_refs": [
+    {
+      "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+      "source_blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+      "start_line": 124692,
+      "end_line": 124773,
+      "read_scope": "full_nonblank_lines"
+    }
+  ],
+  "chapter_goal": "把黎瑶的处境转成对高铁项目有利的执行资源",
+  "protagonist_desire": "稳定界岭乡，同时保留黎瑶作为跨县配套协调点",
+  "protagonist_choice": "让黎瑶回乡散播自己为争站受罚的叙事，先稳住乡里，再等待新的搬迁动作",
+  "obstacle": "县里可能撤换黎瑶，舆论需要控制且真实动机不能公开",
+  "opposing_force": "县级问责与乡内职位争夺",
+  "actions": [
+    "要求黎瑶把高铁站争取包装成她为界岭乡受罚的政绩，并承诺未来再给她安排",
+    "核对本章涉及的人员、手续或现场变化",
+    "依据本章结果安排下一步"
+  ],
+  "reactions": [
+    "黎瑶接受依附李修远并回乡稳定舆论"
+  ],
+  "turning_point": "黎瑶从被骂的‘罪人’变成乡里拥护的争站干部",
+  "gain": "暂时保住黎瑶位置并获得一个可配合的界岭乡接口",
+  "cost": "黎瑶名声与李修远的操盘关系可能留下隐患",
+  "relationship_changes": [
+    "黎瑶转为听命于李修远；界岭乡群众对她形成同情"
+  ],
+  "information_changes": [
+    "搬迁计划若公开，界岭乡将承担高铁配套而龙挂沟乡获得更多红利"
+  ],
+  "character_state_changes": [
+    "李修远将政治舆论当作跨县项目工具"
+  ],
+  "foreshadowing_created": [
+    "黎瑶会继续向李修远汇报，东大地摸底将加速"
+  ],
+  "foreshadowing_resolved": [],
+  "world_rules_used": [
+    "体制内人情、跨县资源争夺与基层财政约束共同决定项目和晋升"
+  ],
+  "ending_change": "暂时保住黎瑶位置并获得一个可配合的界岭乡接口",
+  "next_pressure": "完成东大地周边征地和人口底账",
+  "confidence": 0.9,
+  "status": "candidate_first_pass",
+  "independent_review": "pending",
+  "human_approved": false,
+  "training_eligible": false,
+  "notes": "完整非空正文首轮候选；本章正文非空行40（含标题41）；不是独立二审，不进入正式训练库。"
+}

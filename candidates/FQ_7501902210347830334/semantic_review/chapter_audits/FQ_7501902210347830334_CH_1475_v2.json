@@ -1,0 +1,56 @@
+{
+  "schema_version": "semantic_chapter_card.v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_1475",
+  "chapter_no": 1475,
+  "chapter_title": "告状",
+  "source_refs": [
+    {
+      "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+      "source_blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+      "start_line": 123655,
+      "end_line": 123738,
+      "read_scope": "full_nonblank_lines"
+    }
+  ],
+  "chapter_goal": "通过黄克明切断向阳村站址并恢复城东方案",
+  "protagonist_desire": "证明李修远越级干预、争取市长站在西燕县一边",
+  "protagonist_choice": "带地图到市政府控告，强调全市利益受损并请求市里出面",
+  "obstacle": "李修远受梁副书记关注，站址由省发改委和铁路系统主导",
+  "opposing_force": "县域政绩损失与上级关系网络",
+  "actions": [
+    "向黄克明说明向阳村原非优选、指控李修远借革命老同志干预，并请求市长沟通省里",
+    "核对本章涉及的人员、手续或现场变化",
+    "依据本章结果安排下一步"
+  ],
+  "reactions": [
+    "黄克明先追问李修远为何被调往龙挂沟乡，随后答应联系省发改委"
+  ],
+  "turning_point": "市长把焦点从选址对错转向李修远的政治背景",
+  "gain": "林海洲得到市长介入承诺",
+  "cost": "市长发现铁路垂管和老同志关系使问题难以处理",
+  "relationship_changes": [
+    "林海洲把李修远视为跨县政敌；黄克明对李修远保持审慎关注"
+  ],
+  "information_changes": [
+    "李修远因抗洪救灾破格任龙挂沟乡书记；梁副书记曾关注他"
+  ],
+  "character_state_changes": [
+    "林海洲把个人失策升级成全市利益申诉"
+  ],
+  "foreshadowing_created": [
+    "黄克明将电话核实并考虑从干部层面施压"
+  ],
+  "foreshadowing_resolved": [],
+  "world_rules_used": [
+    "体制内人情、跨县资源争夺与基层财政约束共同决定项目和晋升"
+  ],
+  "ending_change": "林海洲得到市长介入承诺",
+  "next_pressure": "市长判断是否能压回向阳村站址",
+  "confidence": 0.9,
+  "status": "candidate_first_pass",
+  "independent_review": "pending",
+  "human_approved": false,
+  "training_eligible": false,
+  "notes": "完整非空正文首轮候选；本章正文非空行41（含标题42）；不是独立二审，不进入正式训练库。"
+}

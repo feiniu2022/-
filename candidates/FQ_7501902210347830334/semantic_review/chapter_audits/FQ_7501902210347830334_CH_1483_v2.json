@@ -1,0 +1,56 @@
+{
+  "schema_version": "semantic_chapter_card.v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_1483",
+  "chapter_no": 1483,
+  "chapter_title": "谁能分的清？",
+  "source_refs": [
+    {
+      "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+      "source_blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+      "start_line": 124297,
+      "end_line": 124388,
+      "read_scope": "full_nonblank_lines"
+    }
+  ],
+  "chapter_goal": "把高铁站红利转成龙挂沟乡空间和财政规划",
+  "protagonist_desire": "借站前广场和交通入口重构乡政府、商贸与旅游布局",
+  "protagonist_choice": "提出把乡政府搬至东大地，围绕高铁站建设配套和集镇",
+  "obstacle": "站名和属地模糊、征地开发复杂，且名义建设方是西燕县",
+  "opposing_force": "跨县资源分配和基层财政不足",
+  "actions": [
+    "用地图说明向阳村地块狭窄、东大地宽阔，提出乡政府搬迁、商贸旅馆和旅游展示一体化开发",
+    "核对本章涉及的人员、手续或现场变化",
+    "依据本章结果安排下一步"
+  ],
+  "reactions": [
+    "云彦昌震惊后认可方案把高铁站价值榨到最大"
+  ],
+  "turning_point": "站址争夺转成龙挂沟乡主动规划新政府驻地",
+  "gain": "形成乡政府搬迁与站前开发的系统方案",
+  "cost": "龙挂沟乡需承担征地、基建和跨县配套责任",
+  "relationship_changes": [
+    "云彦昌把李修远视为能主政一方的干部"
+  ],
+  "information_changes": [
+    "高铁站朝向东大地，旅客出站即可进入黄塬县地界"
+  ],
+  "character_state_changes": [
+    "李修远从争项目转入利用项目重构乡域"
+  ],
+  "foreshadowing_created": [
+    "正式汇报需要县委支持，林海洲可能被新方案再次刺激"
+  ],
+  "foreshadowing_resolved": [],
+  "world_rules_used": [
+    "体制内人情、跨县资源争夺与基层财政约束共同决定项目和晋升"
+  ],
+  "ending_change": "形成乡政府搬迁与站前开发的系统方案",
+  "next_pressure": "获得云彦昌正式批准并向市里延后汇报",
+  "confidence": 0.9,
+  "status": "candidate_first_pass",
+  "independent_review": "pending",
+  "human_approved": false,
+  "training_eligible": false,
+  "notes": "完整非空正文首轮候选；本章正文非空行45（含标题46）；不是独立二审，不进入正式训练库。"
+}

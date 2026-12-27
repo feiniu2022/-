@@ -1,0 +1,56 @@
+{
+  "schema_version": "semantic_chapter_card.v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_1486",
+  "chapter_no": 1486,
+  "chapter_title": "犯天条了？",
+  "source_refs": [
+    {
+      "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+      "source_blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+      "start_line": 124532,
+      "end_line": 124615,
+      "read_scope": "full_nonblank_lines"
+    }
+  ],
+  "chapter_goal": "在黎瑶求助前确认她的承压程度并保留合作筹码",
+  "protagonist_desire": "让黎瑶先承担自己选择的风险，再决定是否继续使用她",
+  "protagonist_choice": "饭局后暂不接电话，回乡途中再接听被堵在乡政府门口的黎瑶",
+  "obstacle": "黎瑶遭县长公开辱骂，可能反水或把责任推回李修远",
+  "opposing_force": "合作伙伴的政治风险与县长报复",
+  "actions": [
+    "让黎瑶在等待中暴露焦虑，接通电话后同意回乡见面",
+    "核对本章涉及的人员、手续或现场变化",
+    "依据本章结果安排下一步"
+  ],
+  "reactions": [
+    "黎瑶从愤怒求见转为只能等待李修远处理"
+  ],
+  "turning_point": "黎瑶从投名状执行者变成需要李修远安置的风险点",
+  "gain": "确认黎瑶已被逼到只能求助",
+  "cost": "必须面对她的情绪和后续岗位安排",
+  "relationship_changes": [
+    "黎瑶对李修远的依赖上升，林海洲对她的敌意公开化"
+  ],
+  "information_changes": [
+    "林海洲在乡政府骂黎瑶一小时，已将她定性为吃里扒外"
+  ],
+  "character_state_changes": [
+    "李修远把合作者的危机纳入下一轮布局"
+  ],
+  "foreshadowing_created": [
+    "办公室谈判将决定黎瑶是否继续留在界岭乡"
+  ],
+  "foreshadowing_resolved": [],
+  "world_rules_used": [
+    "体制内人情、跨县资源争夺与基层财政约束共同决定项目和晋升"
+  ],
+  "ending_change": "确认黎瑶已被逼到只能求助",
+  "next_pressure": "让黎瑶认识风险并转为可控盟友",
+  "confidence": 0.9,
+  "status": "candidate_first_pass",
+  "independent_review": "pending",
+  "human_approved": false,
+  "training_eligible": false,
+  "notes": "完整非空正文首轮候选；本章正文非空行41（含标题42）；不是独立二审，不进入正式训练库。"
+}

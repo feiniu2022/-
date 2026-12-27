@@ -1,0 +1,56 @@
+{
+  "schema_version": "semantic_chapter_card.v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_1487",
+  "chapter_no": 1487,
+  "chapter_title": "待不下去了",
+  "source_refs": [
+    {
+      "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+      "source_blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+      "start_line": 124617,
+      "end_line": 124690,
+      "read_scope": "full_nonblank_lines"
+    }
+  ],
+  "chapter_goal": "让黎瑶认识风险并从受害者转为可控盟友",
+  "protagonist_desire": "让她停止索要交待，改用可执行的配合价值换援手",
+  "protagonist_choice": "承认站址是自己推动的，同时反问她是否不知向阳村风险，要求她承担选择后果",
+  "obstacle": "黎瑶情绪崩溃、名声受损且想把责任推给李修远",
+  "opposing_force": "西燕县整体利益与界岭乡局部利益的冲突",
+  "actions": [
+    "指出她明知向阳村不适合且主动上报，拒绝用成功结果为她兜底，逼她提出能配合建设的价值",
+    "核对本章涉及的人员、手续或现场变化",
+    "依据本章结果安排下一步"
+  ],
+  "reactions": [
+    "黎瑶从责问转为请求留下，并承诺听从李修远、协助高铁建设"
+  ],
+  "turning_point": "黎瑶承认自己不能只拿好处不承担风险",
+  "gain": "取得黎瑶继续留任并执行配合的意愿",
+  "cost": "她的名声已成为李修远未来的政治负担",
+  "relationship_changes": [
+    "李修远掌握对黎瑶的心理和项目控制权"
+  ],
+  "information_changes": [
+    "向阳村站址对西燕县损失明显，界岭乡却能直接获益"
+  ],
+  "character_state_changes": [
+    "李修远把责任教育转化为盟友筛选"
+  ],
+  "foreshadowing_created": [
+    "将给黎瑶一套舆论稳定方案"
+  ],
+  "foreshadowing_resolved": [],
+  "world_rules_used": [
+    "体制内人情、跨县资源争夺与基层财政约束共同决定项目和晋升"
+  ],
+  "ending_change": "取得黎瑶继续留任并执行配合的意愿",
+  "next_pressure": "把黎瑶的处境转成项目执行资源",
+  "confidence": 0.9,
+  "status": "candidate_first_pass",
+  "independent_review": "pending",
+  "human_approved": false,
+  "training_eligible": false,
+  "notes": "完整非空正文首轮候选；本章正文非空行36（含标题37）；不是独立二审，不进入正式训练库。"
+}

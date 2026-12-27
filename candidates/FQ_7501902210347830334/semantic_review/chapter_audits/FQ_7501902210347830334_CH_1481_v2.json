@@ -1,0 +1,56 @@
+{
+  "schema_version": "semantic_chapter_card.v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_1481",
+  "chapter_no": 1481,
+  "chapter_title": "以退为进",
+  "source_refs": [
+    {
+      "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+      "source_blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+      "start_line": 124145,
+      "end_line": 124210,
+      "read_scope": "full_nonblank_lines"
+    }
+  ],
+  "chapter_goal": "以退为进封死市长要求给二老打电话的可能",
+  "protagonist_desire": "保住二老支持、乡民利益和自己不徇私的名声",
+  "protagonist_choice": "以乡民利益为由公开请辞，拒绝代替龙挂沟乡回绝二老的帮助",
+  "obstacle": "市里可能要求撤回关系介入，林海洲趁机煽动责任归咎",
+  "opposing_force": "干部辞职压力与革命老区公共利益叙事",
+  "actions": [
+    "把二老支持解释为两万乡民的发展机会，并当场提出辞去书记乡长职务",
+    "核对本章涉及的人员、手续或现场变化",
+    "依据本章结果安排下一步"
+  ],
+  "reactions": [
+    "黄克明立即安抚并表态市里不会逼他打电话；林海洲意识到自己彻底输掉"
+  ],
+  "turning_point": "市长从可能施压转为保护李修远并确认站址方向不可逆",
+  "gain": "封住撤回关系的要求，站址政治方向锁定",
+  "cost": "承担公开请辞带来的声誉与后续敌意",
+  "relationship_changes": [
+    "黄克明对李修远转为温和保护；林海洲的挫败和恐惧加深"
+  ],
+  "information_changes": [
+    "二老关系来自革命老区情感而非李修远私利；逼辞职可能触发更高层反应"
+  ],
+  "character_state_changes": [
+    "李修远用自我牺牲姿态把个人诉求改写为公共责任"
+  ],
+  "foreshadowing_created": [
+    "黄克明将要求林海洲为无端指控道歉"
+  ],
+  "foreshadowing_resolved": [],
+  "world_rules_used": [
+    "体制内人情、跨县资源争夺与基层财政约束共同决定项目和晋升"
+  ],
+  "ending_change": "封住撤回关系的要求，站址政治方向锁定",
+  "next_pressure": "让林海洲道歉并结束市长会谈",
+  "confidence": 0.9,
+  "status": "candidate_first_pass",
+  "independent_review": "pending",
+  "human_approved": false,
+  "training_eligible": false,
+  "notes": "完整非空正文首轮候选；本章正文非空行32（含标题33）；不是独立二审，不进入正式训练库。"
+}

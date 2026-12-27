@@ -1,0 +1,56 @@
+{
+  "schema_version": "semantic_chapter_card.v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_1485",
+  "chapter_no": 1485,
+  "chapter_title": "这话和其他人说就算了，和我说合适吗？",
+  "source_refs": [
+    {
+      "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+      "source_blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+      "start_line": 124463,
+      "end_line": 124530,
+      "read_scope": "full_nonblank_lines"
+    }
+  ],
+  "chapter_goal": "借罗清明饭局拓展上级支持并接受政治敲打",
+  "protagonist_desire": "让市委副书记看见项目潜力并获得可调用的市级通道",
+  "protagonist_choice": "接受罗清明关于提前汇报的提醒，恭敬认错并感谢其支持",
+  "obstacle": "罗清明对正科级干部态度疏离，支持可能只是客气",
+  "opposing_force": "市委派系关系与信息控制",
+  "actions": [
+    "在饭局中按云彦昌安排汇报高铁站，承认事发突然并承诺以后提前报备",
+    "核对本章涉及的人员、手续或现场变化",
+    "依据本章结果安排下一步"
+  ],
+  "reactions": [
+    "罗清明给出可到市里找他的原则性表态，但未表现出强烈扶持"
+  ],
+  "turning_point": "李修远判断不能把仕途和项目完全寄托在罗清明身上",
+  "gain": "取得一个可联系市里的口头通道",
+  "cost": "确认仍需靠项目成绩和黄老等关系，而非单一派系",
+  "relationship_changes": [
+    "云彦昌更想为李修远争取罗清明；李修远保持克制"
+  ],
+  "information_changes": [
+    "罗清明属于云彦昌的上级保护伞，但对李修远级别低有所保留"
+  ],
+  "character_state_changes": [
+    "李修远把饭局敲打转为长期政治判断"
+  ],
+  "foreshadowing_created": [
+    "黎瑶将因林海洲追责来求助"
+  ],
+  "foreshadowing_resolved": [],
+  "world_rules_used": [
+    "体制内人情、跨县资源争夺与基层财政约束共同决定项目和晋升"
+  ],
+  "ending_change": "取得一个可联系市里的口头通道",
+  "next_pressure": "处理黎瑶被林海洲公开追责",
+  "confidence": 0.9,
+  "status": "candidate_first_pass",
+  "independent_review": "pending",
+  "human_approved": false,
+  "training_eligible": false,
+  "notes": "完整非空正文首轮候选；本章正文非空行33（含标题34）；不是独立二审，不进入正式训练库。"
+}

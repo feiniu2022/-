@@ -1,0 +1,56 @@
+{
+  "schema_version": "semantic_chapter_card.v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_1471",
+  "chapter_no": 1471,
+  "chapter_title": "怎么都这样？",
+  "source_refs": [
+    {
+      "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+      "source_blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+      "start_line": 123327,
+      "end_line": 123406,
+      "read_scope": "full_nonblank_lines"
+    }
+  ],
+  "chapter_goal": "稳住向阳村站址并给西燕县寻找关系的窗口",
+  "protagonist_desire": "让省里最终确定向阳村而不被林海洲拖回城东",
+  "protagonist_choice": "在郑逸飞处保持礼貌，主动与王安交流并等待三天决定",
+  "obstacle": "林海洲坚持反对并要求周五前找关系",
+  "opposing_force": "地方利益冲突与县长阻力",
+  "actions": [
+    "在省发改委保持低调，和王安建立未来合作，同时让林海洲带着三天窗口回县",
+    "核对本章涉及的人员、手续或现场变化",
+    "依据本章结果安排下一步"
+  ],
+  "reactions": [
+    "郑逸飞给出周五决策窗口；林海洲迁怒王安并要求远离李修远"
+  ],
+  "turning_point": "省里暂缓定案但明确向阳村方向",
+  "gain": "锁定三天政治缓冲并拓展王安关系",
+  "cost": "林海洲将转向市里求助",
+  "relationship_changes": [
+    "王安对李修远保持交流意愿；林海洲敌意加深"
+  ],
+  "information_changes": [
+    "郑逸飞认可梁副书记与李修远的关系；周五再定站址"
+  ],
+  "character_state_changes": [
+    "李修远从争取者转为等待对手反应"
+  ],
+  "foreshadowing_created": [
+    "林海洲将向市长告状"
+  ],
+  "foreshadowing_resolved": [],
+  "world_rules_used": [
+    "体制内人情、跨县资源争夺与基层财政约束共同决定项目和晋升"
+  ],
+  "ending_change": "锁定三天政治缓冲并拓展王安关系",
+  "next_pressure": "赶回县里向云彦昌汇报",
+  "confidence": 0.9,
+  "status": "candidate_first_pass",
+  "independent_review": "pending",
+  "human_approved": false,
+  "training_eligible": false,
+  "notes": "完整非空正文首轮候选；本章正文非空行39（含标题40）；不是独立二审，不进入正式训练库。"
+}

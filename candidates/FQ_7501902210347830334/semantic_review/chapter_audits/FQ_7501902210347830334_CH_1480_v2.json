@@ -1,0 +1,56 @@
+{
+  "schema_version": "semantic_chapter_card.v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_1480",
+  "chapter_no": 1480,
+  "chapter_title": "继续说啊？",
+  "source_refs": [
+    {
+      "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+      "source_blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+      "start_line": 124072,
+      "end_line": 124143,
+      "read_scope": "full_nonblank_lines"
+    }
+  ],
+  "chapter_goal": "让林海洲的‘指使上报’指控因无法自证而失效",
+  "protagonist_desire": "保护自己和黎瑶，把真正运作留在台下",
+  "protagonist_choice": "保持沉默并以嘲弄回应，等待黄克明要求林海洲说清细节",
+  "obstacle": "林海洲掌握黎瑶和道路作为推断证据",
+  "opposing_force": "市长要求事实链，而林海洲不能承认拿站址做人情",
+  "actions": [
+    "不主动补充幕后细节，让黄克明反问李修远如何跨县指使上报，逼林海洲继续说明",
+    "核对本章涉及的人员、手续或现场变化",
+    "依据本章结果安排下一步"
+  ],
+  "reactions": [
+    "黄克明严厉警告不能泼脏水；林海洲说到利用黎瑶便因真实动机不可公开而卡住"
+  ],
+  "turning_point": "林海洲无法把‘黎瑶投名状’转化为可公开证据",
+  "gain": "指控失去证据支撑，云彦昌确认李修远没有被抓住把柄",
+  "cost": "黄克明对林海洲的能力和判断力明显失望",
+  "relationship_changes": [
+    "林海洲更畏惧李修远，黄克明与云彦昌形成保护性压力"
+  ],
+  "information_changes": [
+    "向阳村被纳入备选源于林海洲自己的决策，公开解释会暴露其用站址拉拢下属"
+  ],
+  "character_state_changes": [
+    "李修远以不说破的方式让对手自陷逻辑困境"
+  ],
+  "foreshadowing_created": [
+    "黄克明将逼林海洲为失控指控负责"
+  ],
+  "foreshadowing_resolved": [],
+  "world_rules_used": [
+    "体制内人情、跨县资源争夺与基层财政约束共同决定项目和晋升"
+  ],
+  "ending_change": "指控失去证据支撑，云彦昌确认李修远没有被抓住把柄",
+  "next_pressure": "以退为进封死市长要求打电话的可能",
+  "confidence": 0.9,
+  "status": "candidate_first_pass",
+  "independent_review": "pending",
+  "human_approved": false,
+  "training_eligible": false,
+  "notes": "完整非空正文首轮候选；本章正文非空行35（含标题36）；不是独立二审，不进入正式训练库。"
+}
