@@ -15,12 +15,12 @@
   "source_chars": 4012975,
   "declared_chapters": 1761,
   "parsed_chapters": 1764,
-  "processed_chapters": 90,
+  "processed_chapters": 180,
   "failed_chapters": 0,
   "skipped_chapters": 0,
   "stage_size": 15,
-  "stage_count": 6,
-  "source_coverage": 0.05102040816326531,
+  "stage_count": 7,
+  "source_coverage": 0.10204081632653061,
   "metadata_conflicts": [
     "catalog_chapter_count_outdated",
     "source_header_title_alias"
@@ -30,11 +30,11 @@
   "semantic_review_required": true,
   "raw_text_saved": false,
   "status": "partial",
-  "distillation_version": "v1.0-structure-model",
-  "prompt_version": "gpt-6.2-astra-ultra-structural-v1",
+  "distillation_version": "v1.0-structure-preparse",
+  "prompt_version": "gpt-6.2-astra-ultra-structural-preparse-v1",
   "notes": [
-    "仅保留抽象结构，不复制正文。",
-    "第1批1–15、第2批16–30、第3批31–45、第4批46–60、第5批61–75、第6批76–90；尚未完成整书。",
-    "现有metadata_audit记录1764章已处理，但当前分支未发现对应章节卡；本批从源文件重新落盘。"
+    "第1–90章为详细结构卡，第91–180章为结构预解析卡，均已独立核验源边界；91–180章需语义模型复核。",
+    "未复制正文；整书尚未完成。",
+    "当前分支基于 recovery HEAD，未重复写入已有1–90章。"
   ]
 }
