@@ -14,22 +14,22 @@
       "id": "FQ_7646327973087300670",
       "branch": "distill-book01-20261228",
       "structural_files": 412,
-      "source_qa": 15,
-      "requires_correction": 14,
-      "pass_with_note": 1,
-      "correction_proposals": 5,
-      "commit": "62cbf006d72d1d290f72009dbbf5f4a835fe23e3",
+      "source_qa": 20,
+      "requires_correction": 18,
+      "pass_with_note": 2,
+      "correction_proposals": 10,
+      "commit": "8ebd7e446afcfba9d8608e5718e757556b489d81",
       "next": "remaining correction proposals within 1–15, then 16–30 source QA"
     },
     {
       "id": "FQ_7501902210347830334",
       "branch": "distill-book02-20261228",
       "structural_files": 1764,
-      "latest_candidate_range": "91–150",
-      "new_candidate_chapters": 60,
-      "next_unreviewed": 151,
-      "remaining": 1614,
-      "commit": "c51828cbda6b5513272b48309f87f7b7203b8911"
+      "latest_candidate_range": "91–180",
+      "new_candidate_chapters": 90,
+      "next_unreviewed": 181,
+      "remaining": 1584,
+      "commit": "42b8a76885731f10ad14dc4461bc70c0fc8d5957"
     },
     {
       "id": "FQ_7670623561408597016",
@@ -62,14 +62,15 @@
     {
       "id": "FQ_7212512693792541734",
       "branch": "semantic-review-book06-20261228",
-      "candidate_processed": 810,
+      "candidate_processed": 840,
       "total": 3632,
       "new_candidates": 60,
-      "remaining": 2822,
+      "remaining": 2792,
       "failed": 0,
       "independent_review": "pending",
-      "commit": "8f4255eb6a55f0cf511b85f8d5c6a23f052da13e",
-      "next": 811
+      "commit": "29870a5c18cac8cc33b3dcaa8101fa311335d088",
+      "next": 811,
+      "latest_candidate_range": "1–840"
     },
     {
       "id": "FQ_7645556324868049945",
@@ -89,5 +90,5 @@
     "persistence": "GitHub candidate branches"
   },
   "note": "Candidate files are not accepted training data. No external model or formal training acceptance claimed; no original long passages stored.",
-  "updated_at": "2026-12-28T03:10:30+08:00"
+  "updated_at": "2026-12-28T03:12:30+08:00"
 }
