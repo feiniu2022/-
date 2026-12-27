@@ -1,0 +1,54 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_2343",
+  "chapter_no": 2343,
+  "chapter_key": "chapter_2343",
+  "title": "美丽的保姆",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 184835,
+    "end_line": 184923
+  },
+  "version": "book06.semantic.v2.full_coverage",
+  "visibility": "author_visible",
+  "confidence": "pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "江龙军得知省里不重视主角，企业关系人又为主角安排了看似家政实为关系试探的年轻保姆；主角在接待与隐私边界之间保持警觉。",
+  "protagonist_goal": "识别地方企业对其生活和廉政边界的试探",
+  "protagonist_choice": "要求说明保姆来源和安排性质，不把私人照护当作无害好意",
+  "obstacle": "省级冷落、企业接待和个人生活被利益集团渗透",
+  "causal_chain": [
+    "省级冷落、企业接待和个人生活被利益集团渗透",
+    "要求说明保姆来源和安排性质，不把私人照护当作无害好意",
+    "主角确认立新集团正在用生活安排摸底并施加软性影响"
+  ],
+  "ending_change": "主角确认立新集团正在用生活安排摸底并施加软性影响",
+  "cost_or_constraint": "本批已完整读取章节源文首轮；抽象卡不复制原文，仍待独立二审与人工复核。",
+  "next_pressure": "保姆的真实身份、企业动机和秘书长的知情范围待核验",
+  "generalizable_rule_candidate": "廉政风险也会从生活安排进入，人物要先问来源和关系",
+  "coverage_method": "full_source_chapter_read_first_pass",
+  "source_read_coverage": 1,
+  "source_lines_read": 89,
+  "source_chars_read": 2312,
+  "source_blocks": [
+    {
+      "start_line": 184835,
+      "end_line": 184923,
+      "status": "read_and_analyzed_first_pass"
+    }
+  ],
+  "evidence_refs": [
+    {
+      "start_line": 184835,
+      "end_line": 184923,
+      "abstract_evidence": "完整章节正文已读取；本卡依据章节全段的起始状态、行动选择、对抗反应与结束状态抽象。"
+    }
+  ],
+  "not_for_training": true
+}

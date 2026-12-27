@@ -1,0 +1,54 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_2348",
+  "chapter_no": 2348,
+  "chapter_key": "chapter_2348",
+  "title": "豪华的市长办公室",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 185324,
+    "end_line": 185422
+  },
+  "version": "book06.semantic.v2.full_coverage",
+  "visibility": "author_visible",
+  "confidence": "pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "主角发现市长后勤和办公室安排被秘书长越权控制，办公室主任被边缘化；豪华办公室及隐藏设施显示地方权力结构对新市长的包装与监控。",
+  "protagonist_goal": "在接管市长办公空间时判断谁真正控制行政信息",
+  "protagonist_choice": "观察办公室布置和人员分工，不急于公开拆穿越权安排",
+  "obstacle": "秘书长越权、办公室主任受压和利益集团对市长的包装",
+  "causal_chain": [
+    "秘书长越权、办公室主任受压和利益集团对市长的包装",
+    "观察办公室布置和人员分工，不急于公开拆穿越权安排",
+    "主角意识到自己的办公环境也是权力博弈的一部分，行政支持并不独立"
+  ],
+  "ending_change": "主角意识到自己的办公环境也是权力博弈的一部分，行政支持并不独立",
+  "cost_or_constraint": "本批已完整读取章节源文首轮；抽象卡不复制原文，仍待独立二审与人工复核。",
+  "next_pressure": "他必须建立可靠的直接汇报和信息渠道",
+  "generalizable_rule_candidate": "办公空间与后勤安排可揭示控制链，但需要后续事实验证",
+  "coverage_method": "full_source_chapter_read_first_pass",
+  "source_read_coverage": 1,
+  "source_lines_read": 99,
+  "source_chars_read": 2332,
+  "source_blocks": [
+    {
+      "start_line": 185324,
+      "end_line": 185422,
+      "status": "read_and_analyzed_first_pass"
+    }
+  ],
+  "evidence_refs": [
+    {
+      "start_line": 185324,
+      "end_line": 185422,
+      "abstract_evidence": "完整章节正文已读取；本卡依据章节全段的起始状态、行动选择、对抗反应与结束状态抽象。"
+    }
+  ],
+  "not_for_training": true
+}

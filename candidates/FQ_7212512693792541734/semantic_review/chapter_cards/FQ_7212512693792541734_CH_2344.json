@@ -1,0 +1,54 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_2344",
+  "chapter_no": 2344,
+  "chapter_key": "chapter_2344",
+  "title": "保姆孙雨涵",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 184924,
+    "end_line": 185026
+  },
+  "version": "book06.semantic.v2.full_coverage",
+  "visibility": "author_visible",
+  "confidence": "pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "主角核对年轻保姆的合同和身份，发现安排过于刻意；他不急于公开拒绝，而是把问题带回家庭沟通并保持观察。",
+  "protagonist_goal": "在不激化地方关系的前提下保护家庭和个人边界",
+  "protagonist_choice": "确认文件、保留观察，不立即让地方官员知道自己已完全识破",
+  "obstacle": "企业软性渗透、秘书长安排和主角新任身份脆弱",
+  "causal_chain": [
+    "企业软性渗透、秘书长安排和主角新任身份脆弱",
+    "确认文件、保留观察，不立即让地方官员知道自己已完全识破",
+    "保姆成为沙洲利益网络伸向主角生活的一个节点，主角的警惕性被建立"
+  ],
+  "ending_change": "保姆成为沙洲利益网络伸向主角生活的一个节点，主角的警惕性被建立",
+  "cost_or_constraint": "本批已完整读取章节源文首轮；抽象卡不复制原文，仍待独立二审与人工复核。",
+  "next_pressure": "周茜会要求主角处理好这类诱导，地方也会继续测试他",
+  "generalizable_rule_candidate": "面对可疑好意，先核实和留痕，比立即情绪拒绝更有效",
+  "coverage_method": "full_source_chapter_read_first_pass",
+  "source_read_coverage": 1,
+  "source_lines_read": 103,
+  "source_chars_read": 2310,
+  "source_blocks": [
+    {
+      "start_line": 184924,
+      "end_line": 185026,
+      "status": "read_and_analyzed_first_pass"
+    }
+  ],
+  "evidence_refs": [
+    {
+      "start_line": 184924,
+      "end_line": 185026,
+      "abstract_evidence": "完整章节正文已读取；本卡依据章节全段的起始状态、行动选择、对抗反应与结束状态抽象。"
+    }
+  ],
+  "not_for_training": true
+}

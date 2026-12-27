@@ -1,0 +1,54 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_2345",
+  "chapter_no": 2345,
+  "chapter_key": "chapter_2345",
+  "title": "先在沙洲活下来",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 185027,
+    "end_line": 185111
+  },
+  "version": "book06.semantic.v2.full_coverage",
+  "visibility": "author_visible",
+  "confidence": "pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "主角向周茜说明房子和保姆安排，周茜要求他自己判断是否违规；主角决定先扮演地方想要的“可合作市长”，以求在沙洲活下来。",
+  "protagonist_goal": "在不放弃独立性的前提下完成初期生存和信息积累",
+  "protagonist_choice": "与周茜坦诚说明风险，并选择策略性顺从而非立刻对抗",
+  "obstacle": "家庭担忧、地方利益网络和主角缺乏班子支持",
+  "causal_chain": [
+    "家庭担忧、地方利益网络和主角缺乏班子支持",
+    "与周茜坦诚说明风险，并选择策略性顺从而非立刻对抗",
+    "主角为沙洲阶段设定生存策略：表面顺从、暗中观察、等待突破口"
+  ],
+  "ending_change": "主角为沙洲阶段设定生存策略：表面顺从、暗中观察、等待突破口",
+  "cost_or_constraint": "本批已完整读取章节源文首轮；抽象卡不复制原文，仍待独立二审与人工复核。",
+  "next_pressure": "他必须在何时停止表演并真正出手之间找到时机",
+  "generalizable_rule_candidate": "策略伪装要明确目标和退出条件，避免变成真正屈服",
+  "coverage_method": "full_source_chapter_read_first_pass",
+  "source_read_coverage": 1,
+  "source_lines_read": 85,
+  "source_chars_read": 2370,
+  "source_blocks": [
+    {
+      "start_line": 185027,
+      "end_line": 185111,
+      "status": "read_and_analyzed_first_pass"
+    }
+  ],
+  "evidence_refs": [
+    {
+      "start_line": 185027,
+      "end_line": 185111,
+      "abstract_evidence": "完整章节正文已读取；本卡依据章节全段的起始状态、行动选择、对抗反应与结束状态抽象。"
+    }
+  ],
+  "not_for_training": true
+}

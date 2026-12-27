@@ -1,0 +1,54 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_2342",
+  "chapter_no": 2342,
+  "chapter_key": "chapter_2342",
+  "title": "真假草包",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 184758,
+    "end_line": 184834
+  },
+  "version": "book06.semantic.v2.full_coverage",
+  "visibility": "author_visible",
+  "confidence": "pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "江龙军向秘书长解释沙洲像随时可能爆炸的地方，要求维持市政府平衡并警告立新集团；主角在宴席上继续展示顺从。",
+  "protagonist_goal": "理解市委书记的自保逻辑并获得有限保护",
+  "protagonist_choice": "维持场面合作，不在公开宴席上挑战地方权力",
+  "obstacle": "江龙军想平安离任、邵宏利的对立和立新集团的压力",
+  "causal_chain": [
+    "江龙军想平安离任、邵宏利的对立和立新集团的压力",
+    "维持场面合作，不在公开宴席上挑战地方权力",
+    "主角被纳入班子平衡棋局，江龙军承认需要保护他但不准备彻底清理旧势力"
+  ],
+  "ending_change": "主角被纳入班子平衡棋局，江龙军承认需要保护他但不准备彻底清理旧势力",
+  "cost_or_constraint": "本批已完整读取章节源文首轮；抽象卡不复制原文，仍待独立二审与人工复核。",
+  "next_pressure": "企业集团会用私人接待和关系安排测试主角",
+  "generalizable_rule_candidate": "地方书记的支持常常是条件性维稳，不等于支持改革",
+  "coverage_method": "full_source_chapter_read_first_pass",
+  "source_read_coverage": 1,
+  "source_lines_read": 77,
+  "source_chars_read": 2373,
+  "source_blocks": [
+    {
+      "start_line": 184758,
+      "end_line": 184834,
+      "status": "read_and_analyzed_first_pass"
+    }
+  ],
+  "evidence_refs": [
+    {
+      "start_line": 184758,
+      "end_line": 184834,
+      "abstract_evidence": "完整章节正文已读取；本卡依据章节全段的起始状态、行动选择、对抗反应与结束状态抽象。"
+    }
+  ],
+  "not_for_training": true
+}
