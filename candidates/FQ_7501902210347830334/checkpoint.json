@@ -1,17 +1,17 @@
 {
   "book_id": "FQ_7501902210347830334",
-  "processed_chapters": 15,
-  "verified_chapters": 15,
+  "processed_chapters": 30,
+  "verified_chapters": 30,
   "failed_chapters": 0,
   "needs_review_chapters": [],
-  "source_coverage": "15/1764",
+  "source_coverage": "30/1764",
   "status": "partial",
-  "next_action": "continue fetching source chunks from chapter 16",
+  "next_action": "continue fetching source chunks from chapter 31",
   "version": "gpt-6.2-astra-ultra-structural-v1",
-  "last_update": "2026-12-27T14:00Z",
+  "last_update": "2026-12-27T14:15Z",
   "metadata_conflicts": [
     "catalog_chapter_count_outdated",
     "source_header_title_alias"
   ],
-  "verification_note": "第1–15章均有章节卡与独立核验文件；第1批阶段卡ARC_001已写入。整书尚未完成，不能标completed。"
+  "verification_note": "第1–30章均有章节卡与独立核验文件；ARC_001、ARC_002阶段卡已写入。整书尚未完成，不能标completed。"
 }
