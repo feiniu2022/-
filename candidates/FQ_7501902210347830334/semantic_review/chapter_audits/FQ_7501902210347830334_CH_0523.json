@@ -1,0 +1,37 @@
+{
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0523",
+  "physical_sequence": 523,
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "chapter_first_line": 47933,
+    "chapter_last_line": 48027,
+    "evidence_lines": [
+      47943,
+      47963,
+      47983,
+      48023
+    ]
+  },
+  "comparison": {
+    "candidate_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0523.json",
+    "candidate_commit": "09248c2d04ca62967d23967b92de1a0ca5a36271",
+    "baseline_status": "candidate_needs_model_review"
+  },
+  "observed": {
+    "perspective_or_decision_owner": "李修远／侯鹏／张兴东／田宏",
+    "choice_and_obstacle": "李修远暗示侯鹏注意王志行与张兴国的往来，同时让张兴东关注周建中偏袒姓周和田宏的不满；自己继续谋划以卢婷的工作机会影响卢振海。",
+    "consequence_or_change": "侯鹏开始警惕王志行，村级派系被纳入李修远监控；李修远准备以人情和职位布局长期联盟。"
+  },
+  "interpretation": {
+    "certainty_boundary_or_cost": "周建中偏袒程度来自单一反映；给卢婷提职只是设想，未有正式安排。",
+    "possible_writing_rule": "让主角通过信息流而不是直接命令，管理多个层级的潜在叛变。"
+  },
+  "verification_scope": "本批按完整章节范围定位来源证据；语义判断是有来源的初审，不是逐句独立二审。",
+  "review_status": "primary_source_evidence_audit",
+  "independent_review": "pending",
+  "training_eligible": false,
+  "human_approved": false
+}
