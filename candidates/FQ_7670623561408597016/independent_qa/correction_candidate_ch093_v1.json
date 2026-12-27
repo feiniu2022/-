@@ -1,0 +1,99 @@
+{
+  "book_id": "FQ_7670623561408597016",
+  "branch": "semantic-review-book04-20261228",
+  "status": "correction_candidate_needs_review",
+  "candidate_type": "source_anchored_chapter_correction",
+  "chapter": {
+    "chapter_no": 93,
+    "chapter_key": "ch_0093"
+  },
+  "source": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "path": "fulltext/read_urban_daily_都市日常/04_放弃顶级选调，你说想要去乡镇？_7670623561408597016.txt",
+    "ref": "main",
+    "blob": "16b9dc5f2cf5116606fe3f0d7b15c1815282f27d",
+    "line_ranges": [
+      [
+        16780,
+        16830
+      ],
+      [
+        16846,
+        16878
+      ],
+      [
+        17022,
+        17044
+      ]
+    ],
+    "line_convention": "1-based inclusive physical lines"
+  },
+  "input_artifacts": {
+    "semantic_batch": {
+      "path": "candidates/FQ_7670623561408597016/semantic_review_batch_091_120.json",
+      "blob": "55fb267320970db77ccaf605eda519c10c6572c3"
+    },
+    "independent_qa": {
+      "path": "candidates/FQ_7670623561408597016/independent_qa/semantic_checks_091_120_v1.json",
+      "blob": "ffa2ca557ae54e0cad3f692e1d0efa4cfe32b8b3"
+    }
+  },
+  "changes": [
+    {
+      "field": "chapter_function",
+      "prior": "年前案件收束",
+      "proposed": "命案现场判断与诱捕式保护"
+    },
+    {
+      "field": "trigger",
+      "prior": "现场证据和幸存者情况指向常见私人动机可能",
+      "proposed": "现场勘查条件不足，重伤儿童抢救无效；主角需要在证据受损情况下继续判断风险"
+    },
+    {
+      "field": "protagonist_choice",
+      "prior": "主角接受案件未必牵涉庞大阴谋，但要求程序收束",
+      "proposed": "主角安排对外暂称重伤儿童已抢救成功并派刑警守候，试图防止凶手灭口；同时根据现场伤口与搜索痕迹判断熟人仇杀可能"
+    },
+    {
+      "field": "resistance",
+      "prior": "重伤儿童无法立即完整陈述，证据与公众恐慌并存",
+      "proposed": "现场脚印和痕迹已被村民破坏，缺少法医/痕检设备，唯一重伤者死亡增加信息不确定性"
+    },
+    {
+      "field": "immediate_result",
+      "prior": "案件暂时朝可解释方向收束，地方仍保持警戒",
+      "proposed": "形成主动诱捕与现场判断两条线；案件随后因凶手未逃、仇杀动机明确而迅速告破"
+    },
+    {
+      "field": "next_pressure",
+      "prior": "节前秩序与干部责任",
+      "proposed": "案情善后、节前治安巡逻和公众安全压力"
+    },
+    {
+      "field": "agency",
+      "prior": "主动",
+      "proposed": "主动（设置假信息、安排守候、现场判断）"
+    },
+    {
+      "field": "information_control.intentionally_unresolved",
+      "prior": "简单动机是否会掩盖制度或治安漏洞",
+      "proposed": "凶手是否会被诱使灭口、现场判断能否与后续调查闭环"
+    },
+    {
+      "field": "reader_pull.hook",
+      "prior": "简单动机是否会掩盖制度或治安漏洞",
+      "proposed": "主角设置的守候能否抓到继续灭口的凶手？"
+    }
+  ],
+  "method": [
+    "只修改被独立QA指出的主角行动归因与章功能，不把案件结果提前写成章首事实。",
+    "只存抽象结构，不复制原文或对白。",
+    "保留旧语义批次和QA文件，不自动覆盖正式章节卡，不推广训练库。"
+  ],
+  "stats": {
+    "candidate_chapters": 1,
+    "field_proposals": 9,
+    "whole_chapters_accepted": 0,
+    "training_promotions": 0
+  }
+}
