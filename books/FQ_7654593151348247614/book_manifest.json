@@ -1,0 +1,33 @@
+{
+  "book_id": "FQ_7654593151348247614",
+  "bookId": "7654593151348247614",
+  "title": "人在诡异，靠第四天灾登顶至高",
+  "author": "我时糕手",
+  "category": "西方奇幻",
+  "source_path": "/workspace/scratch/2706a3afab05/fulltext_first6/FQ_7654593151348247614.txt",
+  "file_sha256": "2740bea4830cc050ffb53f5fe425c772bc27e494e203bcdf56577a8a3e55714a",
+  "source_chars": 1328089,
+  "total_chapters": 522,
+  "processed_chapters": 522,
+  "failed_chapters": 0,
+  "skipped_chapters": 0,
+  "merged_arcs": 18,
+  "source_coverage": 1.0,
+  "status": "needs_review",
+  "distillation_version": "v1.0-structure-heuristic",
+  "prompt_version": "v1.0",
+  "semantic_review_required": true,
+  "raw_text_saved": false,
+  "last_updated": "2026-12-27",
+  "metadata_conflict": "CSV/manifest 519 vs TXT 522; processed actual TXT 522",
+  "completion_gate": {
+    "chapter_coverage": 1.0,
+    "artifacts_present": true,
+    "metadata_conflict": true,
+    "semantic_review_required": true,
+    "allow_completed": false
+  },
+  "quality_notes": [
+    "当前状态按主代理要求保持 needs_review：仓库CSV/manifest记录519章，而TXT实际识别522章，需人工核验来源口径后才能标completed。"
+  ]
+}
