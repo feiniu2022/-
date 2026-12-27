@@ -1,0 +1,36 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_1155",
+  "chapter_no": 1155,
+  "chapter_key": "chapter_1155",
+  "title": "何副市长",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 90803,
+    "end_line": 90881
+  },
+  "version": "book06.semantic.v2",
+  "visibility": "author_visible",
+  "confidence": "moderate_pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "让何洪明在陆通处置中站到可执行位置。用省级调查和市级责任提醒他，要求公开站队而非私下观望；何洪明在周启明面前承诺处理陆通风险。",
+  "protagonist_goal": "让何洪明在陆通处置中站到可执行位置",
+  "protagonist_choice": "用省级调查和市级责任提醒他，要求公开站队而非私下观望",
+  "obstacle": "何洪明对王海兵体系有历史联系，直接介入可能引发猜忌",
+  "causal_chain": [
+    "何洪明对王海兵体系有历史联系，直接介入可能引发猜忌",
+    "用省级调查和市级责任提醒他，要求公开站队而非私下观望",
+    "何洪明在周启明面前承诺处理陆通风险"
+  ],
+  "ending_change": "何洪明在周启明面前承诺处理陆通风险",
+  "cost_or_constraint": "中间派一旦承担任务，才真正脱离观望",
+  "next_pressure": "他的态度会不会因陆文杰求助而改变",
+  "generalizable_rule_candidate": "对关键中间人要把责任写进公开流程",
+  "not_for_training": true
+}

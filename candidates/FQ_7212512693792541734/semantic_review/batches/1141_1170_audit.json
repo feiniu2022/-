@@ -1,0 +1,147 @@
+{
+  "schema_version": "batch_review_report.v2",
+  "book_id": "FQ_7212512693792541734",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 89843,
+    "end_line": 91880
+  },
+  "chapter_range": [
+    1141,
+    1170
+  ],
+  "candidate_cards": 30,
+  "failed_this_batch": 0,
+  "independently_verified_this_batch": 0,
+  "human_verified_this_batch": 0,
+  "training_eligible": false,
+  "raw_text_copied": false,
+  "retains_unique_expression": false,
+  "coverage_basis": "Read complete source line intervals for 1141–1170 and generated differentiated abstract candidates. No independent second-pass or human approval.",
+  "prior_file_inventory": {
+    "files": 38,
+    "unique_chapter_ids": 1140,
+    "coverage": [
+      1,
+      1140
+    ],
+    "test": "Ordered IDs and file existence only; no duplicate IDs found."
+  },
+  "source_discrepancies": [
+    {
+      "chapters": [
+        1141,
+        1142,
+        1143,
+        1144
+      ],
+      "record": "白泉大桥、陆通处置和市委日程包含角色与组织推断，候选卡不作现实商业或政治事实判断。"
+    },
+    {
+      "chapters": [
+        1145,
+        1146,
+        1147,
+        1148,
+        1149,
+        1150,
+        1151,
+        1152,
+        1153,
+        1154,
+        1155,
+        1156,
+        1157,
+        1158,
+        1159,
+        1160
+      ],
+      "record": "秘密调查、照片、送礼、利益交换和处置手段只抽象为叙事风险，不提供现实规避或伤害方法。"
+    },
+    {
+      "chapters": [
+        1161,
+        1162,
+        1163,
+        1164,
+        1165,
+        1166,
+        1167,
+        1168,
+        1169,
+        1170
+      ],
+      "record": "陆通危机、乡村产业和派系选择按人物视角记录，不推断现实人物或组织。"
+    }
+  ],
+  "sensitive_content_review_notes": [
+    {
+      "chapters": [
+        1158,
+        1159,
+        1160,
+        1161,
+        1162,
+        1163,
+        1164
+      ],
+      "note": "照片回收、打手、威胁和利益交换仅摘要为风险冲突，不提供暴力、胁迫、追踪或规避执法指导。"
+    },
+    {
+      "chapters": [
+        1141,
+        1142,
+        1143,
+        1152,
+        1153,
+        1165
+      ],
+      "note": "工程接盘、政商关系和产业扶持只保留结构，不给现实融资、利益输送或操控建议。"
+    },
+    {
+      "chapters": [
+        1145,
+        1146,
+        1169,
+        1170
+      ],
+      "note": "政治调查与派系选择只做抽象因果，不作现实政治结论。"
+    }
+  ],
+  "new_cards": [
+    "candidates/FQ_7212512693792541734/semantic_review/chapter_cards/FQ_7212512693792541734_CH_1141.json",
+    "candidates/FQ_7212512693792541734/semantic_review/chapter_cards/FQ_7212512693792541734_CH_1142.json",
+    "candidates/FQ_7212512693792541734/semantic_review/chapter_cards/FQ_7212512693792541734_CH_1143.json",
+    "candidates/FQ_7212512693792541734/semantic_review/chapter_cards/FQ_7212512693792541734_CH_1144.json",
+    "candidates/FQ_7212512693792541734/semantic_review/chapter_cards/FQ_7212512693792541734_CH_1145.json",
+    "candidates/FQ_7212512693792541734/semantic_review/chapter_cards/FQ_7212512693792541734_CH_1146.json",
+    "candidates/FQ_7212512693792541734/semantic_review/chapter_cards/FQ_7212512693792541734_CH_1147.json",
+    "candidates/FQ_7212512693792541734/semantic_review/chapter_cards/FQ_7212512693792541734_CH_1148.json",
+    "candidates/FQ_7212512693792541734/semantic_review/chapter_cards/FQ_7212512693792541734_CH_1149.json",
+    "candidates/FQ_7212512693792541734/semantic_review/chapter_cards/FQ_7212512693792541734_CH_1150.json",
+    "candidates/FQ_7212512693792541734/semantic_review/chapter_cards/FQ_7212512693792541734_CH_1151.json",
+    "candidates/FQ_7212512693792541734/semantic_review/chapter_cards/FQ_7212512693792541734_CH_1152.json",
+    "candidates/FQ_7212512693792541734/semantic_review/chapter_cards/FQ_7212512693792541734_CH_1153.json",
+    "candidates/FQ_7212512693792541734/semantic_review/chapter_cards/FQ_7212512693792541734_CH_1154.json",
+    "candidates/FQ_7212512693792541734/semantic_review/chapter_cards/FQ_7212512693792541734_CH_1155.json",
+    "candidates/FQ_7212512693792541734/semantic_review/chapter_cards/FQ_7212512693792541734_CH_1156.json",
+    "candidates/FQ_7212512693792541734/semantic_review/chapter_cards/FQ_7212512693792541734_CH_1157.json",
+    "candidates/FQ_7212512693792541734/semantic_review/chapter_cards/FQ_7212512693792541734_CH_1158.json",
+    "candidates/FQ_7212512693792541734/semantic_review/chapter_cards/FQ_7212512693792541734_CH_1159.json",
+    "candidates/FQ_7212512693792541734/semantic_review/chapter_cards/FQ_7212512693792541734_CH_1160.json",
+    "candidates/FQ_7212512693792541734/semantic_review/chapter_cards/FQ_7212512693792541734_CH_1161.json",
+    "candidates/FQ_7212512693792541734/semantic_review/chapter_cards/FQ_7212512693792541734_CH_1162.json",
+    "candidates/FQ_7212512693792541734/semantic_review/chapter_cards/FQ_7212512693792541734_CH_1163.json",
+    "candidates/FQ_7212512693792541734/semantic_review/chapter_cards/FQ_7212512693792541734_CH_1164.json",
+    "candidates/FQ_7212512693792541734/semantic_review/chapter_cards/FQ_7212512693792541734_CH_1165.json",
+    "candidates/FQ_7212512693792541734/semantic_review/chapter_cards/FQ_7212512693792541734_CH_1166.json",
+    "candidates/FQ_7212512693792541734/semantic_review/chapter_cards/FQ_7212512693792541734_CH_1167.json",
+    "candidates/FQ_7212512693792541734/semantic_review/chapter_cards/FQ_7212512693792541734_CH_1168.json",
+    "candidates/FQ_7212512693792541734/semantic_review/chapter_cards/FQ_7212512693792541734_CH_1169.json",
+    "candidates/FQ_7212512693792541734/semantic_review/chapter_cards/FQ_7212512693792541734_CH_1170.json"
+  ],
+  "next_unreviewed": 1171
+}

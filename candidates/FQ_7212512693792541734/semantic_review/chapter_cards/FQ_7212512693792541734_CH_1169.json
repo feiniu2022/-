@@ -1,0 +1,36 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_1169",
+  "chapter_no": 1169,
+  "chapter_key": "chapter_1169",
+  "title": "下一个许仁贵",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 91759,
+    "end_line": 91819
+  },
+  "version": "book06.semantic.v2",
+  "visibility": "author_visible",
+  "confidence": "moderate_pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "识别陈武宁对政法委书记位置的真实意图并提醒其表态。告诉他不表态会被视为潜在新派系，要求主动表达立场；陈武宁意识到自己可能成为下一个被清理的对象。",
+  "protagonist_goal": "识别陈武宁对政法委书记位置的真实意图并提醒其表态",
+  "protagonist_choice": "告诉他不表态会被视为潜在新派系，要求主动表达立场",
+  "obstacle": "王海兵和许仁贵倒台后陈武宁成为最大中间力量",
+  "causal_chain": [
+    "王海兵和许仁贵倒台后陈武宁成为最大中间力量",
+    "告诉他不表态会被视为潜在新派系，要求主动表达立场",
+    "陈武宁意识到自己可能成为下一个被清理的对象"
+  ],
+  "ending_change": "陈武宁意识到自己可能成为下一个被清理的对象",
+  "cost_or_constraint": "中间派必须在关键时点给出可见信号",
+  "next_pressure": "他会选择靠向周启明还是继续观望",
+  "generalizable_rule_candidate": "权力真空中保持中立也会被重新解释",
+  "not_for_training": true
+}

@@ -1,0 +1,36 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_1164",
+  "chapter_no": 1164,
+  "chapter_key": "chapter_1164",
+  "title": "你就是个怂包",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 91418,
+    "end_line": 91468
+  },
+  "version": "book06.semantic.v2",
+  "visibility": "author_visible",
+  "confidence": "moderate_pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "在何洪明面前锁定陆文杰交易和周家声誉风险。让何洪明拒绝并退回旧银行卡，明确不再接受贿赂；何洪明彻底与陆文杰切割，陆通危机进入公开处置。",
+  "protagonist_goal": "在何洪明面前锁定陆文杰交易和周家声誉风险",
+  "protagonist_choice": "让何洪明拒绝并退回旧银行卡，明确不再接受贿赂",
+  "obstacle": "陆文杰指责何洪明不敢出手并递上银行卡",
+  "causal_chain": [
+    "陆文杰指责何洪明不敢出手并递上银行卡",
+    "让何洪明拒绝并退回旧银行卡，明确不再接受贿赂",
+    "何洪明彻底与陆文杰切割，陆通危机进入公开处置"
+  ],
+  "ending_change": "何洪明彻底与陆文杰切割，陆通危机进入公开处置",
+  "cost_or_constraint": "退出旧网络需要有可见动作",
+  "next_pressure": "何洪明是否会把全部证据交出来",
+  "generalizable_rule_candidate": "公开退回利益能形成切割信号",
+  "not_for_training": true
+}

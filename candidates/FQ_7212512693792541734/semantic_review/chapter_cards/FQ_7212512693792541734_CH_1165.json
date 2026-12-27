@@ -1,0 +1,36 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_1165",
+  "chapter_no": 1165,
+  "chapter_key": "chapter_1165",
+  "title": "再去安宁县视察",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 91469,
+    "end_line": 91529
+  },
+  "version": "book06.semantic.v2",
+  "visibility": "author_visible",
+  "confidence": "moderate_pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "借周启明视察安宁酒厂推进乡村振兴和政治稳定。安排工作接待而不搞仪式，陪同周启明了解产业和项目；安宁酒厂获得市级帮扶方向，秦峰继续承担联络。",
+  "protagonist_goal": "借周启明视察安宁酒厂推进乡村振兴和政治稳定",
+  "protagonist_choice": "安排工作接待而不搞仪式，陪同周启明了解产业和项目",
+  "obstacle": "酒厂需要项目扶持，刘青峰也要展示务实治理",
+  "causal_chain": [
+    "酒厂需要项目扶持，刘青峰也要展示务实治理",
+    "安排工作接待而不搞仪式，陪同周启明了解产业和项目",
+    "安宁酒厂获得市级帮扶方向，秦峰继续承担联络"
+  ],
+  "ending_change": "安宁酒厂获得市级帮扶方向，秦峰继续承担联络",
+  "cost_or_constraint": "产业项目的成败会影响地方领导评价",
+  "next_pressure": "刘青峰会否借视察争取更高职位",
+  "generalizable_rule_candidate": "民生项目是政治稳定的长期抓手",
+  "not_for_training": true
+}

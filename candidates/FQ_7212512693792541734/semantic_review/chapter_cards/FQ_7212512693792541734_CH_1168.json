@@ -1,0 +1,36 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_1168",
+  "chapter_no": 1168,
+  "chapter_key": "chapter_1168",
+  "title": "周书记怎么想",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 91686,
+    "end_line": 91758
+  },
+  "version": "book06.semantic.v2",
+  "visibility": "author_visible",
+  "confidence": "moderate_pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "决定是否立即抓捕陆文杰并评估其爆雷风险。建议先依据现有证据控制人，再同步补证和资产处置；陆通处置进入抓捕与保交楼并行的临界点。",
+  "protagonist_goal": "决定是否立即抓捕陆文杰并评估其爆雷风险",
+  "protagonist_choice": "建议先依据现有证据控制人，再同步补证和资产处置",
+  "obstacle": "何洪明称取证复杂，陆通牵涉购房者和银行，拖延可能失控",
+  "causal_chain": [
+    "何洪明称取证复杂，陆通牵涉购房者和银行，拖延可能失控",
+    "建议先依据现有证据控制人，再同步补证和资产处置",
+    "陆通处置进入抓捕与保交楼并行的临界点"
+  ],
+  "ending_change": "陆通处置进入抓捕与保交楼并行的临界点",
+  "cost_or_constraint": "公共危机处理要同步保护群众预期",
+  "next_pressure": "逮捕会否引发购房者恐慌和项目停摆",
+  "generalizable_rule_candidate": "抓捕、取证、安置需要并行而不能互相等待",
+  "not_for_training": true
+}

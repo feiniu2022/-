@@ -1,0 +1,36 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_1167",
+  "chapter_no": 1167,
+  "chapter_key": "chapter_1167",
+  "title": "立刻滚出去",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 91605,
+    "end_line": 91685
+  },
+  "version": "book06.semantic.v2",
+  "visibility": "author_visible",
+  "confidence": "moderate_pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "在周家阻止陆文杰继续纠缠并保护周启明情绪。要求他立即离开并等待公安安保到位，不与其私斗；特警赶到，周家安全恢复，秦峰承担现场失误。",
+  "protagonist_goal": "在周家阻止陆文杰继续纠缠并保护周启明情绪",
+  "protagonist_choice": "要求他立即离开并等待公安安保到位，不与其私斗",
+  "obstacle": "陆文杰跪求原谅，拒绝离开并把秦峰当作秘书对手",
+  "causal_chain": [
+    "陆文杰跪求原谅，拒绝离开并把秦峰当作秘书对手",
+    "要求他立即离开并等待公安安保到位，不与其私斗",
+    "特警赶到，周家安全恢复，秦峰承担现场失误"
+  ],
+  "ending_change": "特警赶到，周家安全恢复，秦峰承担现场失误",
+  "cost_or_constraint": "关系破裂后闯入私人空间会升级风险",
+  "next_pressure": "陆文杰会不会走向更极端的报复",
+  "generalizable_rule_candidate": "面对闯入和威胁先保证家人安全",
+  "not_for_training": true
+}

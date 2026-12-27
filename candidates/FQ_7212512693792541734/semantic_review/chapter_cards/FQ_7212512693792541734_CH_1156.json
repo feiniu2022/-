@@ -1,0 +1,36 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_1156",
+  "chapter_no": 1156,
+  "chapter_key": "chapter_1156",
+  "title": "威胁何洪明",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 90882,
+    "end_line": 90952
+  },
+  "version": "book06.semantic.v2",
+  "visibility": "author_visible",
+  "confidence": "moderate_pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "确认何洪明是否把陆通当成个人风险而非公共任务。强调购房者和公司暴雷的公共后果，要求其明确承诺；何洪明改变态度，接受市政府和公安协同处理。",
+  "protagonist_goal": "确认何洪明是否把陆通当成个人风险而非公共任务",
+  "protagonist_choice": "强调购房者和公司暴雷的公共后果，要求其明确承诺",
+  "obstacle": "何洪明担心影响政法系统，秦峰需要让他接受不能拖延",
+  "causal_chain": [
+    "何洪明担心影响政法系统，秦峰需要让他接受不能拖延",
+    "强调购房者和公司暴雷的公共后果，要求其明确承诺",
+    "何洪明改变态度，接受市政府和公安协同处理"
+  ],
+  "ending_change": "何洪明改变态度，接受市政府和公安协同处理",
+  "cost_or_constraint": "政治压力需要转化为可执行责任",
+  "next_pressure": "他能否控制陆文杰和相关部门",
+  "generalizable_rule_candidate": "用公共责任压过个人得失，但不替对方做决定",
+  "not_for_training": true
+}

@@ -1,0 +1,36 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_1157",
+  "chapter_no": 1157,
+  "chapter_key": "chapter_1157",
+  "title": "尚方宝剑",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 90953,
+    "end_line": 91011
+  },
+  "version": "book06.semantic.v2",
+  "visibility": "author_visible",
+  "confidence": "moderate_pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "把周启明的授权转为督促何洪明的证据。交出写给胡书记的信作为授权信号，要求何洪明按此推进；何洪明获得明确支持，秦峰掌握对其执行的约束。",
+  "protagonist_goal": "把周启明的授权转为督促何洪明的证据",
+  "protagonist_choice": "交出写给胡书记的信作为授权信号，要求何洪明按此推进",
+  "obstacle": "何洪明需要省级支持，周启明又要在省里做检讨",
+  "causal_chain": [
+    "何洪明需要省级支持，周启明又要在省里做检讨",
+    "交出写给胡书记的信作为授权信号，要求何洪明按此推进",
+    "何洪明获得明确支持，秦峰掌握对其执行的约束"
+  ],
+  "ending_change": "何洪明获得明确支持，秦峰掌握对其执行的约束",
+  "cost_or_constraint": "一封信既是保护也是责任锁定",
+  "next_pressure": "信件会否成为新的政治筹码",
+  "generalizable_rule_candidate": "权力授权必须有边界和用途",
+  "not_for_training": true
+}

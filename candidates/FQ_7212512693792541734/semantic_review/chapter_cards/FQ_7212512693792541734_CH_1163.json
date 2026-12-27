@@ -1,0 +1,36 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_1163",
+  "chapter_no": 1163,
+  "chapter_key": "chapter_1163",
+  "title": "有人在整我",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 91353,
+    "end_line": 91417
+  },
+  "version": "book06.semantic.v2",
+  "visibility": "author_visible",
+  "confidence": "moderate_pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "确认陆文杰会如何用资源逼迫何洪明。利用其自保心理等待其暴露更多信息，不承诺帮忙；何洪明被迫接触陆文杰但保持警惕。",
+  "protagonist_goal": "确认陆文杰会如何用资源逼迫何洪明",
+  "protagonist_choice": "利用其自保心理等待其暴露更多信息，不承诺帮忙",
+  "obstacle": "他准备酒店、金钱和关系交换，试图让何洪明替他解决秦峰",
+  "causal_chain": [
+    "他准备酒店、金钱和关系交换，试图让何洪明替他解决秦峰",
+    "利用其自保心理等待其暴露更多信息，不承诺帮忙",
+    "何洪明被迫接触陆文杰但保持警惕"
+  ],
+  "ending_change": "何洪明被迫接触陆文杰但保持警惕",
+  "cost_or_constraint": "请托越重，越暴露自己的违法链",
+  "next_pressure": "陆文杰会否把责任推给周家",
+  "generalizable_rule_candidate": "当对手把关系当护身符时，真实风险会反噬",
+  "not_for_training": true
+}

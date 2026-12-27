@@ -1,0 +1,36 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_1153",
+  "chapter_no": 1153,
+  "chapter_key": "chapter_1153",
+  "title": "得妻如此",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 90669,
+    "end_line": 90747
+  },
+  "version": "book06.semantic.v2",
+  "visibility": "author_visible",
+  "confidence": "moderate_pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "把陆通资产接盘与何洪明的政法系统位置联系起来。接受由何洪明承担秘密调查和行政协调，再让萧建安接项目；处理方案从商人接盘升级为市委和公安协同。",
+  "protagonist_goal": "把陆通资产接盘与何洪明的政法系统位置联系起来",
+  "protagonist_choice": "接受由何洪明承担秘密调查和行政协调，再让萧建安接项目",
+  "obstacle": "周启明不便直接出面，必须寻找行政接管和公安配合",
+  "causal_chain": [
+    "周启明不便直接出面，必须寻找行政接管和公安配合",
+    "接受由何洪明承担秘密调查和行政协调，再让萧建安接项目",
+    "处理方案从商人接盘升级为市委和公安协同"
+  ],
+  "ending_change": "处理方案从商人接盘升级为市委和公安协同",
+  "cost_or_constraint": "接盘不是买卖而是政治与民生的组合方案",
+  "next_pressure": "何洪明是否愿意在敏感时期承担责任",
+  "generalizable_rule_candidate": "复杂企业危机要有行政、司法和市场三方接口",
+  "not_for_training": true
+}

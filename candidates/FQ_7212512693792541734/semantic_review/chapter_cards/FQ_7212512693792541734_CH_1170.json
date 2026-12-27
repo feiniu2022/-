@@ -1,0 +1,36 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_1170",
+  "chapter_no": 1170,
+  "chapter_key": "chapter_1170",
+  "title": "只能选一个",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 91820,
+    "end_line": 91880
+  },
+  "version": "book06.semantic.v2",
+  "visibility": "author_visible",
+  "confidence": "moderate_pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "让陈武宁理解新班子首要目标是稳定而非扩张。建议陈武宁在两种政治路线中选择一边并用行动证明；陈武宁带秦峰去茶楼，准备通过私下谈话表态。",
+  "protagonist_goal": "让陈武宁理解新班子首要目标是稳定而非扩张",
+  "protagonist_choice": "建议陈武宁在两种政治路线中选择一边并用行动证明",
+  "obstacle": "省里震怒后周启明承受压力，拉帮结派成为新禁区",
+  "causal_chain": [
+    "省里震怒后周启明承受压力，拉帮结派成为新禁区",
+    "建议陈武宁在两种政治路线中选择一边并用行动证明",
+    "陈武宁带秦峰去茶楼，准备通过私下谈话表态"
+  ],
+  "ending_change": "陈武宁带秦峰去茶楼，准备通过私下谈话表态",
+  "cost_or_constraint": "政治中间地带会越来越窄",
+  "next_pressure": "他会用什么方式证明选择",
+  "generalizable_rule_candidate": "复杂人事要把安全、立场和利益一起衡量",
+  "not_for_training": true
+}

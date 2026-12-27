@@ -1,0 +1,36 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_1162",
+  "chapter_no": 1162,
+  "chapter_key": "chapter_1162",
+  "title": "麻烦不断",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 91294,
+    "end_line": 91352
+  },
+  "version": "book06.semantic.v2",
+  "visibility": "author_visible",
+  "confidence": "moderate_pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "让陆文杰的资金困局逼出何洪明的行动。等待陆文杰主动求助并观察他能否把何洪明拖下水；陆文杰把公司危机描述成公共灾难，何洪明被迫见面。",
+  "protagonist_goal": "让陆文杰的资金困局逼出何洪明的行动",
+  "protagonist_choice": "等待陆文杰主动求助并观察他能否把何洪明拖下水",
+  "obstacle": "报警、黑道和政治求助均失效，陆通濒临倒闭",
+  "causal_chain": [
+    "报警、黑道和政治求助均失效，陆通濒临倒闭",
+    "等待陆文杰主动求助并观察他能否把何洪明拖下水",
+    "陆文杰把公司危机描述成公共灾难，何洪明被迫见面"
+  ],
+  "ending_change": "陆文杰把公司危机描述成公共灾难，何洪明被迫见面",
+  "cost_or_constraint": "危机让权力交易从暗示变成明牌",
+  "next_pressure": "何洪明会否接受钱和女人换保护",
+  "generalizable_rule_candidate": "对手越急越会暴露真正依赖对象",
+  "not_for_training": true
+}

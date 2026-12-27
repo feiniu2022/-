@@ -1,0 +1,36 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_1145",
+  "chapter_no": 1145,
+  "chapter_key": "chapter_1145",
+  "title": "后悔吗",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 90105,
+    "end_line": 90193
+  },
+  "version": "book06.semantic.v2",
+  "visibility": "author_visible",
+  "confidence": "moderate_pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "在许仁贵被带走前听见他对权力和腐败的自我解释。倾听而不替他辩护，把个人选择和环境压力分开；许仁贵承认自己早知会有今天，秦峰对权力代价有新认识。",
+  "protagonist_goal": "在许仁贵被带走前听见他对权力和腐败的自我解释",
+  "protagonist_choice": "倾听而不替他辩护，把个人选择和环境压力分开",
+  "obstacle": "许仁贵承认收钱收礼但把自己困在体制染缸中",
+  "causal_chain": [
+    "许仁贵承认收钱收礼但把自己困在体制染缸中",
+    "倾听而不替他辩护，把个人选择和环境压力分开",
+    "许仁贵承认自己早知会有今天，秦峰对权力代价有新认识"
+  ],
+  "ending_change": "许仁贵承认自己早知会有今天，秦峰对权力代价有新认识",
+  "cost_or_constraint": "体制中人的自我辩解也是一种情节回收",
+  "next_pressure": "周启明会如何处理机关风气",
+  "generalizable_rule_candidate": "人物悔恨不能抵消责任，只能丰富动机",
+  "not_for_training": true
+}

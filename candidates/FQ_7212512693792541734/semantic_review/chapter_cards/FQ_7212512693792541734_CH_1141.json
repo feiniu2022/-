@@ -1,0 +1,36 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_1141",
+  "chapter_no": 1141,
+  "chapter_key": "chapter_1141",
+  "title": "亏本买卖",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 89843,
+    "end_line": 89899
+  },
+  "version": "book06.semantic.v2",
+  "visibility": "author_visible",
+  "confidence": "moderate_pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "判断萧建安是否愿接白泉大桥烂尾项目。把桥梁风险和胡佳芸的人情边界说清，不逼他立即答应；萧建安承认项目危险但愿去现场评估，秦峰承诺不让他做亏本买卖。",
+  "protagonist_goal": "判断萧建安是否愿接白泉大桥烂尾项目",
+  "protagonist_choice": "把桥梁风险和胡佳芸的人情边界说清，不逼他立即答应",
+  "obstacle": "工程质量和付款风险都高，量大不等于能收款",
+  "causal_chain": [
+    "工程质量和付款风险都高，量大不等于能收款",
+    "把桥梁风险和胡佳芸的人情边界说清，不逼他立即答应",
+    "萧建安承认项目危险但愿去现场评估，秦峰承诺不让他做亏本买卖"
+  ],
+  "ending_change": "萧建安承认项目危险但愿去现场评估，秦峰承诺不让他做亏本买卖",
+  "cost_or_constraint": "民生项目的政治价值不能掩盖商业亏损",
+  "next_pressure": "胡佳芸能给出什么付款和便利条件",
+  "generalizable_rule_candidate": "公共工程接盘要先算现金流和责任",
+  "not_for_training": true
+}
