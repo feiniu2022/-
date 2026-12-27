@@ -1,0 +1,54 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_2387",
+  "chapter_no": 2387,
+  "chapter_key": "chapter_2387",
+  "title": "威胁秦峰",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 188845,
+    "end_line": 188943
+  },
+  "version": "book06.semantic.v2.full_coverage",
+  "visibility": "author_visible",
+  "confidence": "pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "对手以项目和关系对主角施压，主角识别威胁并保持程序底线。",
+  "protagonist_goal": "确认威胁来源并守住职责",
+  "protagonist_choice": "要求对方按程序沟通，不接受私下条件",
+  "obstacle": "地方势力、项目利益和人身压力",
+  "causal_chain": [
+    "地方势力、项目利益和人身压力",
+    "要求对方按程序沟通，不接受私下条件",
+    "冲突升级但主角保持主动"
+  ],
+  "ending_change": "冲突升级但主角保持主动",
+  "cost_or_constraint": "本批已完整读取章节源文首轮；抽象卡不复制原文，仍待独立二审与人工复核。",
+  "next_pressure": "威胁会转向生活和班子",
+  "generalizable_rule_candidate": "将威胁转为可记录的程序问题",
+  "coverage_method": "full_source_chapter_read_first_pass",
+  "source_read_coverage": 1,
+  "source_lines_read": 99,
+  "source_chars_read": 2363,
+  "source_blocks": [
+    {
+      "start_line": 188845,
+      "end_line": 188943,
+      "status": "read_and_analyzed_first_pass"
+    }
+  ],
+  "evidence_refs": [
+    {
+      "start_line": 188845,
+      "end_line": 188943,
+      "abstract_evidence": "完整章节正文已读取；本卡依据全段状态、选择、反应与结果抽象。"
+    }
+  ],
+  "not_for_training": true
+}

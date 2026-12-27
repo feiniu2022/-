@@ -1,0 +1,54 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_2388",
+  "chapter_no": 2388,
+  "chapter_key": "chapter_2388",
+  "title": "沙洲宾馆十七楼",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 188944,
+    "end_line": 189032
+  },
+  "version": "book06.semantic.v2.full_coverage",
+  "visibility": "author_visible",
+  "confidence": "pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "沙洲宾馆的会面成为利益方施压节点，主角观察安全与关系安排。",
+  "protagonist_goal": "在私下会面中保持安全与边界",
+  "protagonist_choice": "控制会谈范围并拒绝不明条件",
+  "obstacle": "孤立环境和地方利益网络",
+  "causal_chain": [
+    "孤立环境和地方利益网络",
+    "控制会谈范围并拒绝不明条件",
+    "主角确认生活安排也可成为控制工具"
+  ],
+  "ending_change": "主角确认生活安排也可成为控制工具",
+  "cost_or_constraint": "本批已完整读取章节源文首轮；抽象卡不复制原文，仍待独立二审与人工复核。",
+  "next_pressure": "下一步可能出现更直接的诱导",
+  "generalizable_rule_candidate": "私人会面要保留退出与核验空间",
+  "coverage_method": "full_source_chapter_read_first_pass",
+  "source_read_coverage": 1,
+  "source_lines_read": 89,
+  "source_chars_read": 2255,
+  "source_blocks": [
+    {
+      "start_line": 188944,
+      "end_line": 189032,
+      "status": "read_and_analyzed_first_pass"
+    }
+  ],
+  "evidence_refs": [
+    {
+      "start_line": 188944,
+      "end_line": 189032,
+      "abstract_evidence": "完整章节正文已读取；本卡依据全段状态、选择、反应与结果抽象。"
+    }
+  ],
+  "not_for_training": true
+}

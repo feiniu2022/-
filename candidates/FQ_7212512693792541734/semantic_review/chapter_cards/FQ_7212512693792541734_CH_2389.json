@@ -1,0 +1,54 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_2389",
+  "chapter_no": 2389,
+  "chapter_key": "chapter_2389",
+  "title": "保证绝对的安全",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 189033,
+    "end_line": 189121
+  },
+  "version": "book06.semantic.v2.full_coverage",
+  "visibility": "author_visible",
+  "confidence": "pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "对方承诺安全和照顾，主角辨别其真实意图。",
+  "protagonist_goal": "识别安全承诺背后的交换",
+  "protagonist_choice": "不直接接受承诺，要求可验证条件",
+  "obstacle": "安全焦虑、利益交换与信任缺失",
+  "causal_chain": [
+    "安全焦虑、利益交换与信任缺失",
+    "不直接接受承诺，要求可验证条件",
+    "主角保留了独立性"
+  ],
+  "ending_change": "主角保留了独立性",
+  "cost_or_constraint": "本批已完整读取章节源文首轮；抽象卡不复制原文，仍待独立二审与人工复核。",
+  "next_pressure": "承诺可能变成套牢",
+  "generalizable_rule_candidate": "安全承诺必须可验证",
+  "coverage_method": "full_source_chapter_read_first_pass",
+  "source_read_coverage": 1,
+  "source_lines_read": 89,
+  "source_chars_read": 2250,
+  "source_blocks": [
+    {
+      "start_line": 189033,
+      "end_line": 189121,
+      "status": "read_and_analyzed_first_pass"
+    }
+  ],
+  "evidence_refs": [
+    {
+      "start_line": 189033,
+      "end_line": 189121,
+      "abstract_evidence": "完整章节正文已读取；本卡依据全段状态、选择、反应与结果抽象。"
+    }
+  ],
+  "not_for_training": true
+}
