@@ -1,0 +1,36 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_2113",
+  "chapter_no": 2113,
+  "chapter_key": "chapter_2113",
+  "title": "最后一次",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 164607,
+    "end_line": 164719
+  },
+  "version": "book06.semantic.v2",
+  "visibility": "author_visible",
+  "confidence": "limited_pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "主角准备离开学习三个月，并向洪月说明就医安排",
+  "protagonist_goal": "尊重就医决定并交代自己不能陪同的限制",
+  "protagonist_choice": "将陪伴缺席转化为明确交接责任",
+  "obstacle": "学习安排和长期照护同时发生",
+  "causal_chain": [
+    "学习安排和长期照护同时发生",
+    "将陪伴缺席转化为明确交接责任",
+    "洪月的就医线进入等待阶段"
+  ],
+  "ending_change": "洪月的就医线进入等待阶段",
+  "cost_or_constraint": "本批按代表段落抽样，仅记录可由抽样支持的结构约束；完整语义仍待独立核验。",
+  "next_pressure": "照护安排应体现对象选择与照护者能力边界",
+  "generalizable_rule_candidate": "照护安排应体现对象选择与照护者能力边界",
+  "not_for_training": true
+}

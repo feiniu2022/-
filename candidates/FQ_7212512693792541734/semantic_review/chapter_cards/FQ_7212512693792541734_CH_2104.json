@@ -1,0 +1,36 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_2104",
+  "chapter_no": 2104,
+  "chapter_key": "chapter_2104",
+  "title": "不会打击报复",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 163800,
+    "end_line": 163894
+  },
+  "version": "book06.semantic.v2",
+  "visibility": "author_visible",
+  "confidence": "limited_pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "主角面对举报者的解释，并重新被要求提出县级人事意见",
+  "protagonist_goal": "接受组织赋予的职责而不以个人恩怨选人",
+  "protagonist_choice": "将人事建议重新放入正式评估",
+  "obstacle": "旧推荐失败已损伤其判断信心",
+  "causal_chain": [
+    "旧推荐失败已损伤其判断信心",
+    "将人事建议重新放入正式评估",
+    "既有信任体系需要重建，接班问题重新开启"
+  ],
+  "ending_change": "既有信任体系需要重建，接班问题重新开启",
+  "cost_or_constraint": "本批按代表段落抽样，仅记录可由抽样支持的结构约束；完整语义仍待独立核验。",
+  "next_pressure": "失败过的人仍可履职，但要说明新判断依据",
+  "generalizable_rule_candidate": "失败过的人仍可履职，但要说明新判断依据",
+  "not_for_training": true
+}

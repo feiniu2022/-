@@ -1,0 +1,36 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_2110",
+  "chapter_no": 2110,
+  "chapter_key": "chapter_2110",
+  "title": "重义气",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 164320,
+    "end_line": 164426
+  },
+  "version": "book06.semantic.v2",
+  "visibility": "author_visible",
+  "confidence": "limited_pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "旧友表达对主角帮助的感谢，主角感受到人情关系的重量",
+  "protagonist_goal": "承认帮助的后果但不把感谢转换为长期债权",
+  "protagonist_choice": "保留友情而不要求交换利益",
+  "obstacle": "个人情谊与职业机会相互牵连",
+  "causal_chain": [
+    "个人情谊与职业机会相互牵连",
+    "保留友情而不要求交换利益",
+    "旧友关系更紧密，主角承担私人压力"
+  ],
+  "ending_change": "旧友关系更紧密，主角承担私人压力",
+  "cost_or_constraint": "本批按代表段落抽样，仅记录可由抽样支持的结构约束；完整语义仍待独立核验。",
+  "next_pressure": "情义应通过实际代价呈现而不是无限交换",
+  "generalizable_rule_candidate": "情义应通过实际代价呈现而不是无限交换",
+  "not_for_training": true
+}

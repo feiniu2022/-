@@ -1,0 +1,36 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_2130",
+  "chapter_no": 2130,
+  "chapter_key": "chapter_2130",
+  "title": "我有知觉了！",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 166190,
+    "end_line": 166284
+  },
+  "version": "book06.semantic.v2",
+  "visibility": "author_visible",
+  "confidence": "limited_pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "洪月报告恢复感觉但仍未能站立，并坚持未来偿还费用",
+  "protagonist_goal": "尊重她对健康和独立的表达",
+  "protagonist_choice": "接受她自主偿还的意愿而不夸大疗效",
+  "obstacle": "改善尚有限，后续治疗和生活情况未定",
+  "causal_chain": [
+    "改善尚有限，后续治疗和生活情况未定",
+    "接受她自主偿还的意愿而不夸大疗效",
+    "关系由单向照护向更平等的期待移动"
+  ],
+  "ending_change": "关系由单向照护向更平等的期待移动",
+  "cost_or_constraint": "本批按代表段落抽样，仅记录可由抽样支持的结构约束；完整语义仍待独立核验。",
+  "next_pressure": "恢复线应体现主体性和渐进变化而非神奇痊愈",
+  "generalizable_rule_candidate": "恢复线应体现主体性和渐进变化而非神奇痊愈",
+  "not_for_training": true
+}

@@ -1,0 +1,36 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_2123",
+  "chapter_no": 2123,
+  "chapter_key": "chapter_2123",
+  "title": "黄健成被带走",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 165573,
+    "end_line": 165651
+  },
+  "version": "book06.semantic.v2",
+  "visibility": "author_visible",
+  "confidence": "limited_pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "主角继续保持对调查消息的克制，结束学习生活并返程",
+  "protagonist_goal": "完成学习与关系告别后回到原职责",
+  "protagonist_choice": "把工作和私人离别分开处理",
+  "obstacle": "新局势尚未明朗，短暂私人安排终止",
+  "causal_chain": [
+    "新局势尚未明朗，短暂私人安排终止",
+    "把工作和私人离别分开处理",
+    "返程开启市级新阶段"
+  ],
+  "ending_change": "返程开启市级新阶段",
+  "cost_or_constraint": "本批按代表段落抽样，仅记录可由抽样支持的结构约束；完整语义仍待独立核验。",
+  "next_pressure": "短暂休整结束需要情感和职责双重交接",
+  "generalizable_rule_candidate": "短暂休整结束需要情感和职责双重交接",
+  "not_for_training": true
+}

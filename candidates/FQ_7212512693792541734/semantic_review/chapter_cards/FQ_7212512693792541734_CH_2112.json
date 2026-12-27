@@ -1,0 +1,36 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_2112",
+  "chapter_no": 2112,
+  "chapter_key": "chapter_2112",
+  "title": "被套牢",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 164524,
+    "end_line": 164606
+  },
+  "version": "book06.semantic.v2",
+  "visibility": "author_visible",
+  "confidence": "limited_pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "主角意识到财务帮助可能造成被绑定的风险",
+  "protagonist_goal": "明确自己需要资源又担心失去独立性的矛盾",
+  "protagonist_choice": "承认风险并寻求清晰边界",
+  "obstacle": "资金压力与关系义务互相强化",
+  "causal_chain": [
+    "资金压力与关系义务互相强化",
+    "承认风险并寻求清晰边界",
+    "资源困境尚未解决，后续决定将有代价"
+  ],
+  "ending_change": "资源困境尚未解决，后续决定将有代价",
+  "cost_or_constraint": "本批按代表段落抽样，仅记录可由抽样支持的结构约束；完整语义仍待独立核验。",
+  "next_pressure": "人物接受帮助时必须留下依赖风险",
+  "generalizable_rule_candidate": "人物接受帮助时必须留下依赖风险",
+  "not_for_training": true
+}
