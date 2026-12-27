@@ -1,0 +1,36 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_2092",
+  "chapter_no": 2092,
+  "chapter_key": "chapter_2092",
+  "title": "那个女人",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 162742,
+    "end_line": 162824
+  },
+  "version": "book06.semantic.v2",
+  "visibility": "author_visible",
+  "confidence": "limited_pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "企业家担心主角倒台影响项目，主角强调项目应独立于个人",
+  "protagonist_goal": "让正常施工和个人风险分离",
+  "protagonist_choice": "承诺只在企业自身合规前提下保护项目",
+  "obstacle": "停工可能造成重大商业损失",
+  "causal_chain": [
+    "停工可能造成重大商业损失",
+    "承诺只在企业自身合规前提下保护项目",
+    "投资者暂时稳定但调查未结束"
+  ],
+  "ending_change": "投资者暂时稳定但调查未结束",
+  "cost_or_constraint": "本批按代表段落抽样，仅记录可由抽样支持的结构约束；完整语义仍待独立核验。",
+  "next_pressure": "公共项目应能脱离主角权力继续",
+  "generalizable_rule_candidate": "公共项目应能脱离主角权力继续",
+  "not_for_training": true
+}

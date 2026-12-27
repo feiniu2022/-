@@ -1,0 +1,36 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_2095",
+  "chapter_no": 2095,
+  "chapter_key": "chapter_2095",
+  "title": "今晚不许走",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 163005,
+    "end_line": 163103
+  },
+  "version": "book06.semantic.v2",
+  "visibility": "author_visible",
+  "confidence": "limited_pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "周茜与女儿来到住所，家庭生活暂时恢复",
+  "protagonist_goal": "通过做饭与照护承担父亲和伴侣责任",
+  "protagonist_choice": "让亲密由共同生活而非身份宣告呈现",
+  "obstacle": "两人关系尚需考虑公开形象和选择",
+  "causal_chain": [
+    "两人关系尚需考虑公开形象和选择",
+    "让亲密由共同生活而非身份宣告呈现",
+    "家庭获得短暂稳定"
+  ],
+  "ending_change": "家庭获得短暂稳定",
+  "cost_or_constraint": "本批按代表段落抽样，仅记录可由抽样支持的结构约束；完整语义仍待独立核验。",
+  "next_pressure": "温馨生活可以构成真实收益",
+  "generalizable_rule_candidate": "温馨生活可以构成真实收益",
+  "not_for_training": true
+}

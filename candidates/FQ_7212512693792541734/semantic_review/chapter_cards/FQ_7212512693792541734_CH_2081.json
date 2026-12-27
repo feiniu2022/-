@@ -1,0 +1,36 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_2081",
+  "chapter_no": 2081,
+  "chapter_key": "chapter_2081",
+  "title": "胡佳芸的逼问",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 161701,
+    "end_line": 161791
+  },
+  "version": "book06.semantic.v2",
+  "visibility": "author_visible",
+  "confidence": "limited_pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "主角得知内幕后心情沉重，私人关系也需要坦诚面对",
+  "protagonist_goal": "承认自己未能兼顾家事并表达歉意",
+  "protagonist_choice": "用诚实沟通取代逃避",
+  "obstacle": "政治压力和旧关系的伤害同时存在",
+  "causal_chain": [
+    "政治压力和旧关系的伤害同时存在",
+    "用诚实沟通取代逃避",
+    "家庭关系更明确，职业危机继续"
+  ],
+  "ending_change": "家庭关系更明确，职业危机继续",
+  "cost_or_constraint": "本批按代表段落抽样，仅记录可由抽样支持的结构约束；完整语义仍待独立核验。",
+  "next_pressure": "压力后的道歉要指向具体责任",
+  "generalizable_rule_candidate": "压力后的道歉要指向具体责任",
+  "not_for_training": true
+}

@@ -1,0 +1,36 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_2076",
+  "chapter_no": 2076,
+  "chapter_key": "chapter_2076",
+  "title": "做贼",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 161222,
+    "end_line": 161300
+  },
+  "version": "book06.semantic.v2",
+  "visibility": "author_visible",
+  "confidence": "limited_pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "明星朋友与主角久未见面，秘密接触带来隐私压力",
+  "protagonist_goal": "维持对方选择权并控制私人接触边界",
+  "protagonist_choice": "先明确见面不改变公共合作流程",
+  "obstacle": "公众身份、职业声誉和关系距离",
+  "causal_chain": [
+    "公众身份、职业声誉和关系距离",
+    "先明确见面不改变公共合作流程",
+    "关系持续牵引主角"
+  ],
+  "ending_change": "关系持续牵引主角",
+  "cost_or_constraint": "本批按代表段落抽样，仅记录可由抽样支持的结构约束；完整语义仍待独立核验。",
+  "next_pressure": "亲密隐私的风险要在行为中体现",
+  "generalizable_rule_candidate": "亲密隐私的风险要在行为中体现",
+  "not_for_training": true
+}
