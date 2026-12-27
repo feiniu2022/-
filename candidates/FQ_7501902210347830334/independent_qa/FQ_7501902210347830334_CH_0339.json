@@ -1,0 +1,98 @@
+{
+  "qa_type": "independent_qa",
+  "qa_version": "independent_qa_v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0339",
+  "chapter_no": 339,
+  "chapter_title": "第339章 限时赛",
+  "status": "needs_revision",
+  "training_eligible": false,
+  "original_card_untouched": true,
+  "source": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "line_range": [
+      31165,
+      31255
+    ],
+    "source_refs_boundary": {
+      "status": "verified",
+      "evidence": "章节首行=31165、末行=31255；与授权源main blob一致，范围未跨章。"
+    }
+  },
+  "compared_records": {
+    "candidate_card_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0339.json",
+    "candidate_card_baseline_commit": "82266daaec39b7c485336137d59fae60a742d790",
+    "primary_audit_path": "candidates/FQ_7501902210347830334/semantic_review/chapter_audits/FQ_7501902210347830334_CH_0339.json",
+    "primary_audit_status": "primary_source_evidence_audit",
+    "primary_audit_semantic_match": "supported_by_source_context",
+    "primary_audit_commit": "82266daaec39b7c485336137d59fae60a742d790"
+  },
+  "field_evidence": {
+    "perspective_or_decision_owner": {
+      "status": "supported",
+      "evidence": "李修远"
+    },
+    "protagonist_and_action": {
+      "status": "supported",
+      "evidence": "继续消化庞志峰的黄金十年警告，明确自己不能主动向云彦昌表达外放倾向；次日约杨少妇看住房，并在小区门口先让她进楼、自己抽烟后再进入以避免传言。"
+    },
+    "obstacle_or_resistance": {
+      "status": "supported",
+      "evidence": "年龄节点意味着机会有限，但李修远不能留下求调痕迹；与杨少妇单独看房又有绯闻风险，需保持秘书名声。"
+    },
+    "action_reaction": {
+      "status": "supported",
+      "evidence": "李修远接受‘限时赛’的判断却选择克制行动，只办理住房查看；他通过错开进门时间降低和杨少妇同行的可见度。"
+    },
+    "gain_cost": {
+      "status": "supported",
+      "evidence": "收益是保住仕途选择的主动权并推进住房落地；代价是承受机会窗口焦虑、刻意保持距离和传言压力，外放仍未落地。"
+    },
+    "relationship_change": {
+      "status": "supported",
+      "evidence": "李修远与杨少妇保持工作合作但刻意隔开私生活印象；他对刘福生传播的八卦心知肚明。"
+    },
+    "information_change": {
+      "status": "supported",
+      "evidence": "李修远知道体制内年龄门槛与杨少妇房源位置；云彦昌不知道他此刻在看房；周末熟人可能看到但尚未发生冲突。"
+    },
+    "ending_change": {
+      "status": "supported",
+      "evidence": "李修远抽烟后独自进入家属小区上楼，房屋实况尚未查看。"
+    },
+    "next_pressure": {
+      "status": "supported",
+      "evidence": "查看房屋并决定是否占用，随后将面对张俊材接班线的新消息。"
+    },
+    "character_knowledge_scope": {
+      "status": "supported",
+      "evidence": "李修远知道自己想要住房但不想有绯闻；杨少妇知道他刻意避嫌；旁人只能看到他单独进小区。"
+    },
+    "future_information_leakage": {
+      "status": "none_detected",
+      "evidence": "复核该章完整授权源及相邻章节边界；未把后续结果当成本章已发生事实。"
+    },
+    "reversal_or_out_of_order": {
+      "status": "none_detected",
+      "evidence": "章节首行=31165、末行=31255；章节边界闭合，无倒置或跨章拼接。"
+    },
+    "source_refs_boundary": {
+      "status": "verified",
+      "evidence": "章节首行=31165、末行=31255；与授权源main blob一致，范围未跨章。"
+    }
+  },
+  "candidate_card_gaps": [
+    "首轮chapter_card主要由章名和通用模板占位，未准确记录本章主动选择/行动反应、具体阻力、收益与代价、关系和信息变化、章末状态、下一压力、角色知情边界。"
+  ],
+  "primary_audit_notes": [
+    "候选卡漏掉不主动求调和看房避嫌，不能把住房入住或外放当作本章既成结果。"
+  ],
+  "decision": {
+    "reason": "授权源行范围与candidate source_refs一致且章节边界闭合；首轮结构卡仍是章名驱动的泛化占位，未覆盖本次要求的完整字段，因此标记needs_revision，不修改原卡，不进入训练库。",
+    "source_conflict": false,
+    "failure": false
+  }
+}
