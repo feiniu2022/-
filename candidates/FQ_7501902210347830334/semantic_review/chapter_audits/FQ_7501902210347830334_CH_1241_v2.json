@@ -1,0 +1,33 @@
+{
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_1241",
+  "chapter_no": 1241,
+  "source_refs": [
+    {
+      "source_path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+      "source_blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+      "start_line": 105759,
+      "end_line": 105831,
+      "nonblank_body_lines": 34,
+      "nonblank_including_heading": 35
+    }
+  ],
+  "source_read_scope": "all_nonblank_lines",
+  "review_status": "primary_source_evidence_audit_v2",
+  "independent_review": "pending",
+  "training_eligible": false,
+  "human_approved": false,
+  "card_path": "candidates/FQ_7501902210347830334/semantic_review/chapters1231_1250_semantic_cards_v2.jsonl",
+  "card_jsonl_line": 11,
+  "previous_candidate_card_path": null,
+  "previous_partial_audit": null,
+  "source_heading_verified": true,
+  "ending_state_reviewed": true,
+  "body_nonblank_line_count": 34,
+  "all_nonblank_body_lines_read": true,
+  "distinct_evidence_anchor": {
+    "turning_point": "把‘进村抓人’改成‘通知开会’，行动从可能的村内冲突变成无阻力传唤",
+    "ending_change": "梁永国进入李修远办公室，专案组准备当场传唤"
+  },
+  "notes": "仅语义初审纠偏候选，全文非空正文已读，未独立二审、人工审核或训练准入。"
+}
