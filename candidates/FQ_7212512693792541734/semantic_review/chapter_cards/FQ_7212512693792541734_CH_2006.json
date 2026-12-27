@@ -1,0 +1,36 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_2006",
+  "chapter_no": 2006,
+  "chapter_key": "chapter_2006",
+  "title": "无法无天",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 154724,
+    "end_line": 154834
+  },
+  "version": "book06.semantic.v2",
+  "visibility": "author_visible",
+  "confidence": "limited_pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "执法现场亲属反抗，主角不私下干预",
+  "protagonist_goal": "让机关按程序处置",
+  "protagonist_choice": "保持距离承担舆论代价",
+  "obstacle": "情绪和身份可能干扰秩序",
+  "causal_chain": [
+    "情绪和身份可能干扰秩序",
+    "保持距离承担舆论代价",
+    "家庭冲突成为正式记录"
+  ],
+  "ending_change": "家庭冲突成为正式记录",
+  "cost_or_constraint": "本批按代表段落抽样，仅记录可由抽样支持的结构约束；完整语义仍待独立核验。",
+  "next_pressure": "选择制度必须保留情感成本",
+  "generalizable_rule_candidate": "选择制度必须保留情感成本",
+  "not_for_training": true
+}

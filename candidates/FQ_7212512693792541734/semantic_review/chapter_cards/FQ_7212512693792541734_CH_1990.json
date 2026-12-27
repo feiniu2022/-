@@ -1,0 +1,36 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_1990",
+  "chapter_no": 1990,
+  "chapter_key": "chapter_1990",
+  "title": "众洋化工厂的案子",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 153084,
+    "end_line": 153178
+  },
+  "version": "book06.semantic.v2",
+  "visibility": "author_visible",
+  "confidence": "limited_pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "公安干部讨论旧化工厂案，主角追问背后的权力与程序",
+  "protagonist_goal": "调查责任链而非只看表面破案",
+  "protagonist_choice": "从拖延机制寻找证据入口",
+  "obstacle": "旧案涉及多部门和舆论压制",
+  "causal_chain": [
+    "旧案涉及多部门和舆论压制",
+    "从拖延机制寻找证据入口",
+    "公安线进入高风险阶段"
+  ],
+  "ending_change": "公安线进入高风险阶段",
+  "cost_or_constraint": "本批按代表段落抽样，仅记录可由抽样支持的结构约束；完整语义仍待独立核验。",
+  "next_pressure": "调查既问谁做，也问系统为何允许",
+  "generalizable_rule_candidate": "调查既问谁做，也问系统为何允许",
+  "not_for_training": true
+}

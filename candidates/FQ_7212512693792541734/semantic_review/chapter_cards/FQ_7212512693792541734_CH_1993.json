@@ -1,0 +1,36 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_1993",
+  "chapter_no": 1993,
+  "chapter_key": "chapter_1993",
+  "title": "打市财政秋风",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 153365,
+    "end_line": 153451
+  },
+  "version": "book06.semantic.v2",
+  "visibility": "author_visible",
+  "confidence": "limited_pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "主角提出用财政和项目安排形成谈判筹码",
+  "protagonist_goal": "把策略落到有边界的条件",
+  "protagonist_choice": "要求明确责任与交换前提",
+  "obstacle": "市委书记缺乏快速解决空间",
+  "causal_chain": [
+    "市委书记缺乏快速解决空间",
+    "要求明确责任与交换前提",
+    "战略主动权短暂回到主角一方"
+  ],
+  "ending_change": "战略主动权短暂回到主角一方",
+  "cost_or_constraint": "本批按代表段落抽样，仅记录可由抽样支持的结构约束；完整语义仍待独立核验。",
+  "next_pressure": "策略要有前提和失败出口",
+  "generalizable_rule_candidate": "策略要有前提和失败出口",
+  "not_for_training": true
+}

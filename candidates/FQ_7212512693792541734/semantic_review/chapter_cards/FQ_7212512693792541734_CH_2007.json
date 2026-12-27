@@ -1,0 +1,36 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_2007",
+  "chapter_no": 2007,
+  "chapter_key": "chapter_2007",
+  "title": "我累了",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 154835,
+    "end_line": 154943
+  },
+  "version": "book06.semantic.v2",
+  "visibility": "author_visible",
+  "confidence": "limited_pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "主角陪女儿散步获得短暂幸福，电话打破安静",
+  "protagonist_goal": "先完成陪伴再面对纠缠",
+  "protagonist_choice": "不逃避后续对话",
+  "obstacle": "亲属问题持续影响婚姻",
+  "causal_chain": [
+    "亲属问题持续影响婚姻",
+    "不逃避后续对话",
+    "婚姻矛盾再次前置"
+  ],
+  "ending_change": "婚姻矛盾再次前置",
+  "cost_or_constraint": "本批按代表段落抽样，仅记录可由抽样支持的结构约束；完整语义仍待独立核验。",
+  "next_pressure": "短暂幸福能放大下一次打断",
+  "generalizable_rule_candidate": "短暂幸福能放大下一次打断",
+  "not_for_training": true
+}
