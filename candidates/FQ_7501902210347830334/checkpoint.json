@@ -1681,7 +1681,7 @@
   ],
   "source_coverage": "1764/1764",
   "status": "partial",
-  "next_action": "semantic review and arc/story-level consolidation for chapters 91–1764",
+  "next_action": "semantic review and arc/story-level consolidation for chapters 1351–1764",
   "version": "gpt-6.2-astra-ultra-structural-preparse-v1",
   "last_update": "2026-12-28",
   "metadata_conflicts": [
@@ -1689,21 +1689,26 @@
     "source_header_title_alias"
   ],
   "verification_note": "第1–1764章均有章节卡与独立源边界核验，结构覆盖100%；第91–1764章结构字段为预解析，semantic_review_required，不能标completed。",
-  "semantic_primary_audited_through": 1330,
-  "semantic_primary_audited_count": 1240,
-  "semantic_primary_remaining": 434,
+  "semantic_primary_audited_through": 1350,
+  "semantic_primary_audited_count": 1260,
+  "semantic_primary_remaining": 414,
   "semantic_primary_failed": 0,
-  "last_semantic_batch": "1311-1330",
-  "last_semantic_commit": "15eed59885feea5583b6b14e97d1ad2b6f9e71cd",
+  "last_semantic_batch": "1331-1350",
+  "last_semantic_commit": "6ce8497c6601102af595a31590cedab78b0f7b76",
   "semantic_review_status": "primary_source_evidence_audit_partial",
   "independent_review": "pending",
-  "last_semantic_source_read_scope": "1311–1330：逐章读取全部非空正文；0空正文；含标题757行、正文737行；不是抽样。",
+  "last_semantic_source_read_scope": "1331–1350：逐章读取全部非空正文；0空正文；含标题769行、正文749行；不是抽样。",
   "training_eligible": false,
   "human_approved": false,
   "updated_at": "2026-12-28T00:00:00Z",
-  "last_semantic_card_path": "candidates/FQ_7501902210347830334/semantic_review/chapters1311_1330_semantic_cards_v2.jsonl",
-  "last_semantic_batch_path": "candidates/FQ_7501902210347830334/semantic_review/batch_1311_1330.json",
-  "last_semantic_nonblank_line_total": 757,
-  "last_semantic_source_line_range": "111019-112552",
-  "last_semantic_failed_chapters": []
+  "last_semantic_card_path": "candidates/FQ_7501902210347830334/semantic_review/chapters1331_1350_semantic_cards_v2.jsonl",
+  "last_semantic_batch_path": "candidates/FQ_7501902210347830334/semantic_review/batch_1331_1350.json",
+  "last_semantic_nonblank_line_total": 769,
+  "last_semantic_source_line_range": "112553-114110",
+  "last_semantic_failed_chapters": [],
+  "unreviewed_in_preparse_range_after_this_batch": {
+    "first": 1351,
+    "last": 1764,
+    "count": 414
+  }
 }
