@@ -1,0 +1,98 @@
+{
+  "qa_type": "independent_qa",
+  "qa_version": "independent_qa_v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0384",
+  "chapter_no": 384,
+  "chapter_title": "第384章 深得人心",
+  "status": "needs_revision",
+  "training_eligible": false,
+  "original_card_untouched": true,
+  "source": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "line_range": [
+      35510,
+      35604
+    ],
+    "source_refs_boundary": {
+      "status": "verified",
+      "evidence": "章节首行为35510、末行为35604；与授权源 main blob 一致，范围未跨章。"
+    }
+  },
+  "compared_records": {
+    "candidate_card_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0384.json",
+    "candidate_card_baseline_commit": "dceced1e20d8ff2a5623023aef0ec8a91147d3cb",
+    "primary_audit_path": "candidates/FQ_7501902210347830334/semantic_review/chapter_audits/FQ_7501902210347830334_CH_0384.json",
+    "primary_audit_status": "primary_source_evidence_audit",
+    "primary_audit_semantic_match": "not_supported",
+    "primary_audit_commit": "0e933d4b548f48e4d0a02cf47cec21c49c563d78"
+  },
+  "field_evidence": {
+    "perspective_or_decision_owner": {
+      "status": "supported",
+      "evidence": "李修远／朱威／张俊材／钱俊／卓云涛"
+    },
+    "protagonist_and_action": {
+      "status": "supported",
+      "evidence": "李修远在姐姐酒席上致电张俊材，反问朱威在工商局‘深得人心’，借此触发张俊材到婚礼现场施压。"
+    },
+    "obstacle_or_resistance": {
+      "status": "supported",
+      "evidence": "朱威要维持婚礼和局内人脉；张俊材需要把个人竞争转化为公开但可退的组织信号。"
+    },
+    "action_reaction": {
+      "status": "supported",
+      "evidence": "张俊材赴二楼送红包并指出不能滥用监管权，暗示朱威对楼下酒席的威胁；李修远未写成已处分朱威。"
+    },
+    "gain_cost": {
+      "status": "supported",
+      "evidence": "朱威的婚礼/人脉开始失稳，张俊材获得公开施压的机会；代价是冲突进一步公开化。"
+    },
+    "relationship_change": {
+      "status": "supported",
+      "evidence": "李修远与张俊材协作更明显；朱威与局内同事关系受压，钱俊、卓云涛等开始观察站队。"
+    },
+    "information_change": {
+      "status": "supported",
+      "evidence": "李修远知道张俊材会来；朱威直到张俊材出现才知道公开施压，宾客只听到部分指向。"
+    },
+    "ending_change": {
+      "status": "supported",
+      "evidence": "章末张俊材刚进入婚礼并抛出质问，尚未出现宾客离场或朱威失势结果。"
+    },
+    "next_pressure": {
+      "status": "supported",
+      "evidence": "张俊材是否带走宾客、朱威婚礼现场如何反应。"
+    },
+    "character_knowledge_scope": {
+      "status": "supported",
+      "evidence": "李修远知道张俊材会来；朱威直到张俊材出现才知道公开施压，宾客只听到部分指向。"
+    },
+    "future_information_leakage": {
+      "status": "none_detected",
+      "evidence": "复核本章完整授权源及相邻章节边界；没有把后续结果写成本章已发生事实。"
+    },
+    "reversal_or_out_of_order": {
+      "status": "none_detected",
+      "evidence": "章节行号35510-35604连续且顺序正常，无倒置、跨章拼接或越章。"
+    },
+    "source_refs_boundary": {
+      "status": "verified",
+      "evidence": "候选卡 source_refs 与授权源 35510-35604 边界一致。"
+    }
+  },
+  "candidate_card_gaps": [
+    "首轮 chapter_card 仍是章名驱动的通用占位，未准确记录本章主动选择、具体阻力、行动/反应、收益/代价、关系与信息变化、章末状态、下一压力、知情范围。"
+  ],
+  "primary_audit_notes": [
+    "初审写成团队信任，正文核心是李修远借张俊材公开敲打朱威，不能提前写成已深得人心。"
+  ],
+  "decision": {
+    "reason": "授权源边界闭合，原卡仍为章名驱动的泛化占位；独立复核补全事实字段并标记needs_revision，不修改原卡，不进入训练库。",
+    "source_conflict": false,
+    "failure": false
+  }
+}

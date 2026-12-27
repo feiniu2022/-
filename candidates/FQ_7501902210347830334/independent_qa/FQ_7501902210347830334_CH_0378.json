@@ -1,0 +1,98 @@
+{
+  "qa_type": "independent_qa",
+  "qa_version": "independent_qa_v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0378",
+  "chapter_no": 378,
+  "chapter_title": "第378章 拜年",
+  "status": "needs_revision",
+  "training_eligible": false,
+  "original_card_untouched": true,
+  "source": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "line_range": [
+      34888,
+      34984
+    ],
+    "source_refs_boundary": {
+      "status": "verified",
+      "evidence": "章节首行为34888、末行为34984；与授权源 main blob 一致，范围未跨章。"
+    }
+  },
+  "compared_records": {
+    "candidate_card_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0378.json",
+    "candidate_card_baseline_commit": "dceced1e20d8ff2a5623023aef0ec8a91147d3cb",
+    "primary_audit_path": "candidates/FQ_7501902210347830334/semantic_review/chapter_audits/FQ_7501902210347830334_CH_0378.json",
+    "primary_audit_status": "primary_source_evidence_audit",
+    "primary_audit_semantic_match": "partial",
+    "primary_audit_commit": "0e933d4b548f48e4d0a02cf47cec21c49c563d78"
+  },
+  "field_evidence": {
+    "perspective_or_decision_owner": {
+      "status": "supported",
+      "evidence": "李修远／王怡／李家人／邻居"
+    },
+    "protagonist_and_action": {
+      "status": "supported",
+      "evidence": "李修远在年夜饭后回家陪父母；听到王怡可能被分配到中心镇时识别出名单已提前流出，但没有立即插手。"
+    },
+    "obstacle_or_resistance": {
+      "status": "supported",
+      "evidence": "教师分配名单尚未正式确定，关系运作和信息泄露并存；邻居又把拜年变成对李修远职位的试探。"
+    },
+    "action_reaction": {
+      "status": "supported",
+      "evidence": "李修远只在心里记下王怡可能去中心镇，随后对邻居保持礼貌并回避工作细节；没有把名单当成已定结果。"
+    },
+    "gain_cost": {
+      "status": "supported",
+      "evidence": "获得一条尚未公布的分配信息并维持家庭/邻里关系；代价是必须承受亲友对权力的期待与打探。"
+    },
+    "relationship_change": {
+      "status": "supported",
+      "evidence": "家人看到他的新闻影响力；王怡只知道传闻中的分配方向，李修远没有承诺帮她留城或调动。"
+    },
+    "information_change": {
+      "status": "supported",
+      "evidence": "李修远知道名单在云彦昌桌上但未定；家人和王怡不知道名单尚未最终确定的全部背景。"
+    },
+    "ending_change": {
+      "status": "supported",
+      "evidence": "‘应该去中心镇’是传闻/待定，不是选中结果；拜年也不等于交换承诺。"
+    },
+    "next_pressure": {
+      "status": "supported",
+      "evidence": "教师分配名单公布及亲友是否提出进一步请求。"
+    },
+    "character_knowledge_scope": {
+      "status": "supported",
+      "evidence": "李修远知道名单在云彦昌桌上但未定；家人和王怡不知道名单尚未最终确定的全部背景。"
+    },
+    "future_information_leakage": {
+      "status": "none_detected",
+      "evidence": "复核本章完整授权源及相邻章节边界；没有把后续结果写成本章已发生事实。"
+    },
+    "reversal_or_out_of_order": {
+      "status": "none_detected",
+      "evidence": "章节行号34888-34984连续且顺序正常，无倒置、跨章拼接或越章。"
+    },
+    "source_refs_boundary": {
+      "status": "verified",
+      "evidence": "候选卡 source_refs 与授权源 34888-34984 边界一致。"
+    }
+  },
+  "candidate_card_gaps": [
+    "首轮 chapter_card 仍是章名驱动的通用占位，未准确记录本章主动选择、具体阻力、行动/反应、收益/代价、关系与信息变化、章末状态、下一压力、知情范围。"
+  ],
+  "primary_audit_notes": [
+    "初审把本章概括为节日缓冲，漏掉王怡分配名单的‘流出但未确定’状态边界。"
+  ],
+  "decision": {
+    "reason": "授权源边界闭合，原卡仍为章名驱动的泛化占位；独立复核补全事实字段并标记needs_revision，不修改原卡，不进入训练库。",
+    "source_conflict": false,
+    "failure": false
+  }
+}
