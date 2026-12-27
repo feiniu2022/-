@@ -20,21 +20,22 @@
       "211-240",
       "241-270",
       "271-300",
-      "301-330"
+      "301-330",
+      "331-360"
     ],
-    "total_reviewed": 330
+    "total_reviewed": 360
   },
   "review": {
-    "semantic_cards_written": 330,
+    "semantic_cards_written": 360,
     "semantic_review_status": "completed",
     "reviewer": "subagent semantic review pass",
     "model_identity": "not_asserted",
     "independent_second_model_review": "pending",
     "raw_text_copied": false,
-    "model_review_status": "completed_first330"
+    "model_review_status": "completed_first360"
   },
   "audit": {
-    "structural_cards_with_semantic_audit": 330,
+    "structural_cards_with_semantic_audit": 360,
     "structural_fidelity": "low_to_medium",
     "common_defects": [
       "generic template beats",
@@ -95,18 +96,22 @@
       "291-300公安换防、矿难隐瞒、自伤/家庭边界、陆国华证人及严打行动",
       "301-310严打政治行动、矿区关系、群体闹事、证据不足下的止损与交易",
       "311-320梅塘村重组、证人保护、县级压力、关系边界和组织支持",
-      "321-330矿难证据链、电子取证、举报、公安换防与个人兜底"
+      "321-330矿难证据链、电子取证、举报、公安换防与个人兜底",
+      "331-338矿难现场、七人死亡、暴力阻挡、封矿与证据保全",
+      "339-346家庭财产冲突、停职后救灾、黄玉杰阻挠与证据转交",
+      "347-350联合调查、旧手机视频、公安内鬼怀疑、情感边界与证人保护",
+      "351-360刺杀、旧手机被夺、伤后隔离、联合调查和组织保护"
     ]
   },
   "coverage": {
-    "reviewed": 330,
+    "reviewed": 360,
     "failed": 0,
-    "remaining_chapters": 3302
+    "remaining_chapters": 3272
   },
-  "status": "partial_semantic_review_first330_completed",
+  "status": "partial_semantic_review_first360_completed",
   "next_step": "Continue semantic review in bounded batches and run independent second-model or human quality check before marking book semantic_complete.",
-  "updated_at": "2026-12-27T19:10:00.000Z",
-  "model_review_status": "completed_first330",
+  "updated_at": "2026-12-28T00:00:00.000Z",
+  "model_review_status": "completed_first360",
   "batches": [
     {
       "batch": "31-60",
@@ -284,6 +289,23 @@
         "301-310严打政治行动、矿区关系、群体闹事、证据不足下的止损与交易",
         "311-320梅塘村重组、证人保护、县级压力、关系边界和组织支持",
         "321-330矿难证据链、电子取证、举报、公安换防与个人兜底"
+      ],
+      "status": "completed_needs_independent_second_pass"
+    },
+    {
+      "batch": "331-360",
+      "reviewed": 30,
+      "failed": 0,
+      "model_review_status": "completed",
+      "model_identity": "not_asserted",
+      "independent_review": "pending",
+      "structural_cards_reused": true,
+      "semantic_cards_regenerated": false,
+      "high_priority_flags": [
+        "331-338矿难现场、七人死亡、暴力阻挡、封矿与证据保全",
+        "339-346家庭财产冲突、停职后救灾、黄玉杰阻挠与证据转交",
+        "347-350联合调查、旧手机视频、公安内鬼怀疑、情感边界与证人保护",
+        "351-360刺杀、旧手机被夺、伤后隔离、联合调查和组织保护"
       ],
       "status": "completed_needs_independent_second_pass"
     }
