@@ -31,16 +31,16 @@
     "total_reviewed": 510
   },
   "review": {
-    "semantic_cards_written": 510,
+    "semantic_cards_written": 540,
     "semantic_review_status": "completed",
     "reviewer": "subagent semantic review pass",
     "model_identity": "not_asserted",
     "independent_second_model_review": "pending",
     "raw_text_copied": false,
-    "model_review_status": "completed_first510"
+    "model_review_status": "completed_first540"
   },
   "audit": {
-    "structural_cards_with_semantic_audit": 510,
+    "structural_cards_with_semantic_audit": 540,
     "structural_fidelity": "low_to_medium",
     "common_defects": [
       "generic template beats",
@@ -121,18 +121,21 @@
       "461-470王二宝断裂、经开区班子、派系交换与胡广顺利益饭局",
       "471-480王涛请托、婚姻冷战、经开区上任、门卫索贿与机构整顿",
       "481-490经开区廉政边界、企业送礼、机构建制与旧关系",
-      "491-500经开区分工、营商效率、疲惫、年轻职员边界与微腐败预防"
+      "491-500经开区分工、营商效率、疲惫、年轻职员边界与微腐败预防",
+      "511-520企业宴请/色情诱导、项目腐败与婚姻关系边界",
+      "521-530停工敲诈、民工堵门舆论与工程质量责任",
+      "531-540政治稳定与工程清算、辞职威胁和经开区权限"
     ]
   },
   "coverage": {
-    "reviewed": 510,
+    "reviewed": 540,
     "failed": 0,
-    "remaining_chapters": 3122
+    "remaining_chapters": 3092
   },
-  "status": "partial_semantic_review_first510_completed",
+  "status": "partial_semantic_review_first540_completed",
   "next_step": "Continue semantic review in bounded batches and run independent second-model or human quality check before marking book semantic_complete.",
-  "updated_at": "2026-12-28T02:30:00.000Z",
-  "model_review_status": "completed_first510",
+  "updated_at": "2026-12-28T03:20:00.000Z",
+  "model_review_status": "completed_first540",
   "batches": [
     {
       "batch": "31-60",
@@ -408,6 +411,22 @@
       "high_priority_flags": [
         "481-490经开区廉政边界、企业送礼、机构建制与旧关系",
         "491-500经开区分工、营商效率、疲惫、年轻职员边界与微腐败预防"
+      ],
+      "status": "completed_needs_independent_second_pass"
+    },
+    {
+      "batch": "511-540",
+      "reviewed": 30,
+      "failed": 0,
+      "model_review_status": "completed",
+      "model_identity": "not_asserted",
+      "independent_review": "pending",
+      "structural_cards_reused": true,
+      "semantic_cards_regenerated": false,
+      "high_priority_flags": [
+        "511-520企业宴请/色情诱导、项目腐败与婚姻关系边界",
+        "521-530停工敲诈、民工堵门舆论与工程质量责任",
+        "531-540政治稳定与工程清算、辞职威胁和经开区权限"
       ],
       "status": "completed_needs_independent_second_pass"
     }
