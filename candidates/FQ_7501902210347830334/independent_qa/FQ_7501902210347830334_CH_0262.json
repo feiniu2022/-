@@ -1,0 +1,94 @@
+{
+  "qa_type": "independent_qa",
+  "qa_version": "independent_qa_v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0262",
+  "chapter_no": 262,
+  "chapter_title": "第262章 劝说",
+  "status": "needs_revision",
+  "training_eligible": false,
+  "original_card_untouched": true,
+  "source": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "line_range": [
+      23838,
+      23926
+    ],
+    "source_refs_boundary": {
+      "status": "verified",
+      "evidence": "章节首行=23838、末行=23926；与授权源main blob一致，范围未跨章。"
+    }
+  },
+  "compared_records": {
+    "candidate_card_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0262.json",
+    "candidate_card_baseline_commit": "47c1726fb04b50f578791e911a2cb190b0b411aa",
+    "primary_audit_path": "candidates/FQ_7501902210347830334/semantic_review/chapter_audits/FQ_7501902210347830334_CH_0262.json",
+    "primary_audit_status": "primary_source_evidence_audit",
+    "primary_audit_semantic_match": "supported_by_source_context"
+  },
+  "field_evidence": {
+    "perspective_or_decision_owner": {
+      "status": "supported",
+      "evidence": "李修远／邱博文／云彦昌"
+    },
+    "protagonist_and_action": {
+      "status": "supported",
+      "evidence": "李修远要求信访局按正常程序安抚并选代表，同时向云彦昌报告；云彦昌考虑直接约谈金塬矿业，李修远先顺后劝其别分散精力。"
+    },
+    "obstacle_or_resistance": {
+      "status": "supported",
+      "evidence": "工人诉求紧迫但无法直接解决，强硬约谈可能让云彦昌陷入与丁耀阳的消耗。"
+    },
+    "action_reaction": {
+      "status": "supported",
+      "evidence": "邱博文按标准流程疏散并带代表；云彦昌认可李修远的程序建议，暂缓立即硬碰。"
+    },
+    "gain_cost": {
+      "status": "supported",
+      "evidence": "现场秩序恢复，云彦昌接受‘按流程’和暂不亲自下场的策略。；代价：信访局背锅、工人只是暂时安抚，金塬矿业问题仍未解决。"
+    },
+    "relationship_change": {
+      "status": "supported",
+      "evidence": "李修远成为云彦昌的风险过滤器；邱博文承担执行压力。"
+    },
+    "information_change": {
+      "status": "supported",
+      "evidence": "李修远认为背后可能是金塬矿业某些人而非丁耀阳本人；云彦昌准备约谈但尚未决定。"
+    },
+    "ending_change": {
+      "status": "supported",
+      "evidence": "上访被疏散，县长与金塬矿业的正面冲突被暂时推迟。"
+    },
+    "next_pressure": {
+      "status": "supported",
+      "evidence": "下一章要处理上访幕后和门卫责任，李修远会寻找更有杠杆的手段。"
+    },
+    "character_knowledge_scope": {
+      "status": "supported",
+      "evidence": "本章知情边界按已发生信息记录：李修远认为背后可能是金塬矿业某些人而非丁耀阳本人；云彦昌准备约谈但尚未决定。；未将后续结果写成已知事实。"
+    },
+    "future_information_leakage": {
+      "status": "none_detected",
+      "evidence": "复核完整章节及相邻边界，未发现把未发生的后续结果写成本章事实。"
+    },
+    "reversal_or_out_of_order": {
+      "status": "none_detected",
+      "evidence": "章节首尾行与primary audit一致，未发现倒置、越章或跨章拼接。"
+    },
+    "source_refs_boundary": {
+      "status": "verified",
+      "evidence": "章节首行=23838、末行=23926；与授权源main blob一致，范围未跨章。"
+    }
+  },
+  "candidate_card_gaps": [
+    "首轮chapter_card主要由章名和通用模板占位，未准确记录本章主动选择/行动反应、具体阻力、收益与代价、关系和信息变化、章末状态、下一压力、角色知情边界。"
+  ],
+  "decision": {
+    "reason": "授权源行范围与primary audit一致，逐章读取正文支持事件方向；但原结构卡仍是章名驱动的泛化占位，未覆盖本次要求的完整字段，因此标记needs_revision，不修改原卡，不进入训练库。",
+    "source_conflict": false,
+    "failure": false
+  }
+}

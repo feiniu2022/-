@@ -1,0 +1,94 @@
+{
+  "qa_type": "independent_qa",
+  "qa_version": "independent_qa_v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0255",
+  "chapter_no": 255,
+  "chapter_title": "第255章 两桃杀三士",
+  "status": "needs_revision",
+  "training_eligible": false,
+  "original_card_untouched": true,
+  "source": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "line_range": [
+      23183,
+      23277
+    ],
+    "source_refs_boundary": {
+      "status": "verified",
+      "evidence": "章节首行=23183、末行=23277；与授权源main blob一致，范围未跨章。"
+    }
+  },
+  "compared_records": {
+    "candidate_card_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0255.json",
+    "candidate_card_baseline_commit": "47c1726fb04b50f578791e911a2cb190b0b411aa",
+    "primary_audit_path": "candidates/FQ_7501902210347830334/semantic_review/chapter_audits/FQ_7501902210347830334_CH_0255.json",
+    "primary_audit_status": "primary_source_evidence_audit",
+    "primary_audit_semantic_match": "supported_by_source_context"
+  },
+  "field_evidence": {
+    "perspective_or_decision_owner": {
+      "status": "supported",
+      "evidence": "李修远／庞志峰／宋涛／赵慧兰"
+    },
+    "protagonist_and_action": {
+      "status": "supported",
+      "evidence": "李修远用自己曾被提拔的经历反驳宋涛，并借刘福生‘欣赏有能力年轻人’的威胁话语包装黄伟；随后投票支持罗毅人选。"
+    },
+    "obstacle_or_resistance": {
+      "status": "supported",
+      "evidence": "宋涛想把综合科交给老王，信息科又被赵慧兰争夺，庞志峰拥有最后决定权。"
+    },
+    "action_reaction": {
+      "status": "supported",
+      "evidence": "宋涛和赵慧兰因‘刘副县长认可’而改口；庞志峰支持赵慧兰的人选，罗毅脸色转冷。"
+    },
+    "gain_cost": {
+      "status": "supported",
+      "evidence": "黄伟确定为综合科副科长，李修远把综合科牢牢纳入自己范围。；代价：信息科落入赵慧兰阵营，原本联手对抗庞志峰的平衡被打破。"
+    },
+    "relationship_change": {
+      "status": "supported",
+      "evidence": "李修远与黄伟利益绑定；罗毅对李修远仍合作但对赵慧兰和庞志峰不满。"
+    },
+    "information_change": {
+      "status": "supported",
+      "evidence": "六名班子成员的利益链和两项副科长人选的投票结构公开。"
+    },
+    "ending_change": {
+      "status": "supported",
+      "evidence": "黄伟人选落定，信息科失守，班子短暂平衡重新被打破。"
+    },
+    "next_pressure": {
+      "status": "supported",
+      "evidence": "下一章综合科内部会因晋升和跟对人而人心浮动，王志涛会试探位置。"
+    },
+    "character_knowledge_scope": {
+      "status": "supported",
+      "evidence": "本章知情边界按已发生信息记录：六名班子成员的利益链和两项副科长人选的投票结构公开。；未将后续结果写成已知事实。"
+    },
+    "future_information_leakage": {
+      "status": "none_detected",
+      "evidence": "复核完整章节及相邻边界，未发现把未发生的后续结果写成本章事实。"
+    },
+    "reversal_or_out_of_order": {
+      "status": "none_detected",
+      "evidence": "章节首尾行与primary audit一致，未发现倒置、越章或跨章拼接。"
+    },
+    "source_refs_boundary": {
+      "status": "verified",
+      "evidence": "章节首行=23183、末行=23277；与授权源main blob一致，范围未跨章。"
+    }
+  },
+  "candidate_card_gaps": [
+    "首轮chapter_card主要由章名和通用模板占位，未准确记录本章主动选择/行动反应、具体阻力、收益与代价、关系和信息变化、章末状态、下一压力、角色知情边界。"
+  ],
+  "decision": {
+    "reason": "授权源行范围与primary audit一致，逐章读取正文支持事件方向；但原结构卡仍是章名驱动的泛化占位，未覆盖本次要求的完整字段，因此标记needs_revision，不修改原卡，不进入训练库。",
+    "source_conflict": false,
+    "failure": false
+  }
+}

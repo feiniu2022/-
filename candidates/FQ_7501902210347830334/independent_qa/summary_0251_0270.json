@@ -1,0 +1,298 @@
+{
+  "qa_type": "independent_qa_summary",
+  "qa_version": "independent_qa_v1",
+  "book_id": "FQ_7501902210347830334",
+  "range": {
+    "chapter_start": 251,
+    "chapter_end": 270,
+    "count": 20
+  },
+  "candidate_card_baseline_commit": "47c1726fb04b50f578791e911a2cb190b0b411aa",
+  "source": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a"
+  },
+  "primary_audit": {
+    "status": "verified_present",
+    "path_pattern": "candidates/FQ_7501902210347830334/semantic_review/chapter_audits/FQ_7501902210347830334_CH_####.json",
+    "candidate_audit_commit": "47c1726fb04b50f578791e911a2cb190b0b411aa"
+  },
+  "counts": {
+    "verified": 0,
+    "needs_revision": 19,
+    "source_conflict": 1,
+    "failed": 0,
+    "training_eligible": 0,
+    "original_cards_modified": 0
+  },
+  "decisions": [
+    "20章逐章读取授权源main完整正文并对照首轮chapter_cards与primary audits；CH251–269边界闭合，未发现越章、倒置或未来信息泄漏。",
+    "首轮20张chapter_card均为章名驱动的通用占位，未承载主动选择、行动反应、阻力、收益/代价、关系/信息变化、章末变化、下一压力和知情范围；CH251–269标记needs_revision。",
+    "CH270首轮card及primary audit把source_refs写成24606-24605，起点大于终点；实际授权源边界为24606-24706，标记source_conflict。",
+    "本批仅新增独立QA，不改原卡、不进入训练库；未来信息泄漏均未检出。"
+  ],
+  "chapters": [
+    {
+      "chapter_no": 251,
+      "chapter_id": "FQ_7501902210347830334_CH_0251",
+      "chapter_title": "第251章 一飞冲天",
+      "status": "needs_revision",
+      "source_line_range": [
+        22817,
+        22911
+      ],
+      "source_conflict": false,
+      "future_information_leakage": "none_detected",
+      "reversal_or_out_of_order": "none_detected"
+    },
+    {
+      "chapter_no": 252,
+      "chapter_id": "FQ_7501902210347830334_CH_0252",
+      "chapter_title": "第252章 我来办",
+      "status": "needs_revision",
+      "source_line_range": [
+        22912,
+        23006
+      ],
+      "source_conflict": false,
+      "future_information_leakage": "none_detected",
+      "reversal_or_out_of_order": "none_detected"
+    },
+    {
+      "chapter_no": 253,
+      "chapter_id": "FQ_7501902210347830334_CH_0253",
+      "chapter_title": "第253章 威胁",
+      "status": "needs_revision",
+      "source_line_range": [
+        23007,
+        23089
+      ],
+      "source_conflict": false,
+      "future_information_leakage": "none_detected",
+      "reversal_or_out_of_order": "none_detected"
+    },
+    {
+      "chapter_no": 254,
+      "chapter_id": "FQ_7501902210347830334_CH_0254",
+      "chapter_title": "第254章 插手",
+      "status": "needs_revision",
+      "source_line_range": [
+        23090,
+        23182
+      ],
+      "source_conflict": false,
+      "future_information_leakage": "none_detected",
+      "reversal_or_out_of_order": "none_detected"
+    },
+    {
+      "chapter_no": 255,
+      "chapter_id": "FQ_7501902210347830334_CH_0255",
+      "chapter_title": "第255章 两桃杀三士",
+      "status": "needs_revision",
+      "source_line_range": [
+        23183,
+        23277
+      ],
+      "source_conflict": false,
+      "future_information_leakage": "none_detected",
+      "reversal_or_out_of_order": "none_detected"
+    },
+    {
+      "chapter_no": 256,
+      "chapter_id": "FQ_7501902210347830334_CH_0256",
+      "chapter_title": "第256章 有想法",
+      "status": "needs_revision",
+      "source_line_range": [
+        23278,
+        23372
+      ],
+      "source_conflict": false,
+      "future_information_leakage": "none_detected",
+      "reversal_or_out_of_order": "none_detected"
+    },
+    {
+      "chapter_no": 257,
+      "chapter_id": "FQ_7501902210347830334_CH_0257",
+      "chapter_title": "第257章 知道感恩的小人",
+      "status": "needs_revision",
+      "source_line_range": [
+        23373,
+        23469
+      ],
+      "source_conflict": false,
+      "future_information_leakage": "none_detected",
+      "reversal_or_out_of_order": "none_detected"
+    },
+    {
+      "chapter_no": 258,
+      "chapter_id": "FQ_7501902210347830334_CH_0258",
+      "chapter_title": "第258章 为难",
+      "status": "needs_revision",
+      "source_line_range": [
+        23470,
+        23556
+      ],
+      "source_conflict": false,
+      "future_information_leakage": "none_detected",
+      "reversal_or_out_of_order": "none_detected"
+    },
+    {
+      "chapter_no": 259,
+      "chapter_id": "FQ_7501902210347830334_CH_0259",
+      "chapter_title": "第259章 我能帮忙",
+      "status": "needs_revision",
+      "source_line_range": [
+        23557,
+        23645
+      ],
+      "source_conflict": false,
+      "future_information_leakage": "none_detected",
+      "reversal_or_out_of_order": "none_detected"
+    },
+    {
+      "chapter_no": 260,
+      "chapter_id": "FQ_7501902210347830334_CH_0260",
+      "chapter_title": "第260章 得偿所愿",
+      "status": "needs_revision",
+      "source_line_range": [
+        23646,
+        23734
+      ],
+      "source_conflict": false,
+      "future_information_leakage": "none_detected",
+      "reversal_or_out_of_order": "none_detected"
+    },
+    {
+      "chapter_no": 261,
+      "chapter_id": "FQ_7501902210347830334_CH_0261",
+      "chapter_title": "第261章 按流程来",
+      "status": "needs_revision",
+      "source_line_range": [
+        23735,
+        23837
+      ],
+      "source_conflict": false,
+      "future_information_leakage": "none_detected",
+      "reversal_or_out_of_order": "none_detected"
+    },
+    {
+      "chapter_no": 262,
+      "chapter_id": "FQ_7501902210347830334_CH_0262",
+      "chapter_title": "第262章 劝说",
+      "status": "needs_revision",
+      "source_line_range": [
+        23838,
+        23926
+      ],
+      "source_conflict": false,
+      "future_information_leakage": "none_detected",
+      "reversal_or_out_of_order": "none_detected"
+    },
+    {
+      "chapter_no": 263,
+      "chapter_id": "FQ_7501902210347830334_CH_0263",
+      "chapter_title": "第263章 不合理",
+      "status": "needs_revision",
+      "source_line_range": [
+        23927,
+        24019
+      ],
+      "source_conflict": false,
+      "future_information_leakage": "none_detected",
+      "reversal_or_out_of_order": "none_detected"
+    },
+    {
+      "chapter_no": 264,
+      "chapter_id": "FQ_7501902210347830334_CH_0264",
+      "chapter_title": "第264章 检查",
+      "status": "needs_revision",
+      "source_line_range": [
+        24020,
+        24124
+      ],
+      "source_conflict": false,
+      "future_information_leakage": "none_detected",
+      "reversal_or_out_of_order": "none_detected"
+    },
+    {
+      "chapter_no": 265,
+      "chapter_id": "FQ_7501902210347830334_CH_0265",
+      "chapter_title": "第265章 幕后主使",
+      "status": "needs_revision",
+      "source_line_range": [
+        24125,
+        24211
+      ],
+      "source_conflict": false,
+      "future_information_leakage": "none_detected",
+      "reversal_or_out_of_order": "none_detected"
+    },
+    {
+      "chapter_no": 266,
+      "chapter_id": "FQ_7501902210347830334_CH_0266",
+      "chapter_title": "第266章 坦诚",
+      "status": "needs_revision",
+      "source_line_range": [
+        24212,
+        24316
+      ],
+      "source_conflict": false,
+      "future_information_leakage": "none_detected",
+      "reversal_or_out_of_order": "none_detected"
+    },
+    {
+      "chapter_no": 267,
+      "chapter_id": "FQ_7501902210347830334_CH_0267",
+      "chapter_title": "第267章 我说你行，你就行",
+      "status": "needs_revision",
+      "source_line_range": [
+        24317,
+        24411
+      ],
+      "source_conflict": false,
+      "future_information_leakage": "none_detected",
+      "reversal_or_out_of_order": "none_detected"
+    },
+    {
+      "chapter_no": 268,
+      "chapter_id": "FQ_7501902210347830334_CH_0268",
+      "chapter_title": "第268章 低头",
+      "status": "needs_revision",
+      "source_line_range": [
+        24412,
+        24504
+      ],
+      "source_conflict": false,
+      "future_information_leakage": "none_detected",
+      "reversal_or_out_of_order": "none_detected"
+    },
+    {
+      "chapter_no": 269,
+      "chapter_id": "FQ_7501902210347830334_CH_0269",
+      "chapter_title": "第269章 狼子野心",
+      "status": "needs_revision",
+      "source_line_range": [
+        24505,
+        24605
+      ],
+      "source_conflict": false,
+      "future_information_leakage": "none_detected",
+      "reversal_or_out_of_order": "none_detected"
+    },
+    {
+      "chapter_no": 270,
+      "chapter_id": "FQ_7501902210347830334_CH_0270",
+      "chapter_title": "第270章 中秋",
+      "status": "source_conflict",
+      "source_line_range": [
+        24606,
+        24706
+      ],
+      "source_conflict": true,
+      "future_information_leakage": "none_detected",
+      "reversal_or_out_of_order": "none_detected"
+    }
+  ]
+}

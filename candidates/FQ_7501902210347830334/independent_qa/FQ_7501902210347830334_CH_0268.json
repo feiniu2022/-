@@ -1,0 +1,94 @@
+{
+  "qa_type": "independent_qa",
+  "qa_version": "independent_qa_v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0268",
+  "chapter_no": 268,
+  "chapter_title": "第268章 低头",
+  "status": "needs_revision",
+  "training_eligible": false,
+  "original_card_untouched": true,
+  "source": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "line_range": [
+      24412,
+      24504
+    ],
+    "source_refs_boundary": {
+      "status": "verified",
+      "evidence": "章节首行=24412、末行=24504；与授权源main blob一致，范围未跨章。"
+    }
+  },
+  "compared_records": {
+    "candidate_card_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0268.json",
+    "candidate_card_baseline_commit": "47c1726fb04b50f578791e911a2cb190b0b411aa",
+    "primary_audit_path": "candidates/FQ_7501902210347830334/semantic_review/chapter_audits/FQ_7501902210347830334_CH_0268.json",
+    "primary_audit_status": "primary_source_evidence_audit",
+    "primary_audit_semantic_match": "supported_by_source_context"
+  },
+  "field_evidence": {
+    "perspective_or_decision_owner": {
+      "status": "supported",
+      "evidence": "李修远／杨敏敏／丁耀阳"
+    },
+    "protagonist_and_action": {
+      "status": "supported",
+      "evidence": "李修远拒绝接受金塬矿业附条件的四百万，说明县政府不能像乞讨；逼杨敏敏匿名揭发违规，数日后调查与环保督导消息同时传出。"
+    },
+    "obstacle_or_resistance": {
+      "status": "supported",
+      "evidence": "杨敏敏顾忌张副县长旧情，金塬矿业只想分期付款并派人监管；李修远需要把主动权夺回。"
+    },
+    "action_reaction": {
+      "status": "supported",
+      "evidence": "杨敏敏犹豫后答应匿名举报；云彦昌召开县长办公会立调查组；丁耀阳来电要求汇报工作。"
+    },
+    "gain_cost": {
+      "status": "supported",
+      "evidence": "获得主动施压效果，环保督导和采矿权调查把金塬矿业推上风口。；代价：杨敏敏心理负担和调查风险上升，李修远的策略变成真实政治行动。"
+    },
+    "relationship_change": {
+      "status": "supported",
+      "evidence": "杨敏敏从被动保护者转为主动举报者；丁耀阳从拒绝县政府转为试探性示好。"
+    },
+    "information_change": {
+      "status": "supported",
+      "evidence": "匿名举报已触发调查；省环保督导组可能来县检查；丁耀阳开始请求见云彦昌。"
+    },
+    "ending_change": {
+      "status": "supported",
+      "evidence": "丁耀阳终于来电预约汇报，显示其态度正在低头。"
+    },
+    "next_pressure": {
+      "status": "supported",
+      "evidence": "下一章李修远要决定是否立即安排丁耀阳，且金塬矿业会提出人员与资金条件。"
+    },
+    "character_knowledge_scope": {
+      "status": "supported",
+      "evidence": "本章知情边界按已发生信息记录：匿名举报已触发调查；省环保督导组可能来县检查；丁耀阳开始请求见云彦昌。；未将后续结果写成已知事实。"
+    },
+    "future_information_leakage": {
+      "status": "none_detected",
+      "evidence": "复核完整章节及相邻边界，未发现把未发生的后续结果写成本章事实。"
+    },
+    "reversal_or_out_of_order": {
+      "status": "none_detected",
+      "evidence": "章节首尾行与primary audit一致，未发现倒置、越章或跨章拼接。"
+    },
+    "source_refs_boundary": {
+      "status": "verified",
+      "evidence": "章节首行=24412、末行=24504；与授权源main blob一致，范围未跨章。"
+    }
+  },
+  "candidate_card_gaps": [
+    "首轮chapter_card主要由章名和通用模板占位，未准确记录本章主动选择/行动反应、具体阻力、收益与代价、关系和信息变化、章末状态、下一压力、角色知情边界。"
+  ],
+  "decision": {
+    "reason": "授权源行范围与primary audit一致，逐章读取正文支持事件方向；但原结构卡仍是章名驱动的泛化占位，未覆盖本次要求的完整字段，因此标记needs_revision，不修改原卡，不进入训练库。",
+    "source_conflict": false,
+    "failure": false
+  }
+}

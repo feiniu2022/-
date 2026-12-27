@@ -1,0 +1,94 @@
+{
+  "qa_type": "independent_qa",
+  "qa_version": "independent_qa_v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0265",
+  "chapter_no": 265,
+  "chapter_title": "第265章 幕后主使",
+  "status": "needs_revision",
+  "training_eligible": false,
+  "original_card_untouched": true,
+  "source": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "line_range": [
+      24125,
+      24211
+    ],
+    "source_refs_boundary": {
+      "status": "verified",
+      "evidence": "章节首行=24125、末行=24211；与授权源main blob一致，范围未跨章。"
+    }
+  },
+  "compared_records": {
+    "candidate_card_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0265.json",
+    "candidate_card_baseline_commit": "47c1726fb04b50f578791e911a2cb190b0b411aa",
+    "primary_audit_path": "candidates/FQ_7501902210347830334/semantic_review/chapter_audits/FQ_7501902210347830334_CH_0265.json",
+    "primary_audit_status": "primary_source_evidence_audit",
+    "primary_audit_semantic_match": "supported_by_source_context"
+  },
+  "field_evidence": {
+    "perspective_or_decision_owner": {
+      "status": "supported",
+      "evidence": "李修远／赵慧兰／宋涛／田志远"
+    },
+    "protagonist_and_action": {
+      "status": "supported",
+      "evidence": "李修远逼赵慧兰接受宋涛卸任后勤科科长，并约派出所调查上访带头人；查出田志远是主谋，随后向云彦昌汇报。"
+    },
+    "obstacle_or_resistance": {
+      "status": "supported",
+      "evidence": "赵慧兰试图用级别和情分保宋涛，田志远的复工动机可能牵涉中心镇田志军。"
+    },
+    "action_reaction": {
+      "status": "supported",
+      "evidence": "赵慧兰从硬顶转为低头，宋涛提交申请；派出所锁定田志远，云彦昌认为无需深挖。"
+    },
+    "gain_cost": {
+      "status": "supported",
+      "evidence": "后勤科科长位置空出，幕后上访主谋与利益动机明确。；代价：李修远的强势造成赵慧兰和宋涛的敌意；田志军是否参与仍不确定。"
+    },
+    "relationship_change": {
+      "status": "supported",
+      "evidence": "赵慧兰不再能把李修远当普通班子成员；李修远与田志远的冲突从群体转为政治线索。"
+    },
+    "information_change": {
+      "status": "supported",
+      "evidence": "上访带头人是原金鑫煤矿常务副矿长田志远，复工才能保住其晋升机会；田志军可能牵涉但无证据。"
+    },
+    "ending_change": {
+      "status": "supported",
+      "evidence": "李修远向云彦昌提出自己已有解决金塬矿业的想法，尚未展开。"
+    },
+    "next_pressure": {
+      "status": "supported",
+      "evidence": "下一章要交代这个想法，并处理杨敏敏说服张副县长后的资金消息。"
+    },
+    "character_knowledge_scope": {
+      "status": "supported",
+      "evidence": "本章知情边界按已发生信息记录：上访带头人是原金鑫煤矿常务副矿长田志远，复工才能保住其晋升机会；田志军可能牵涉但无证据。；未将后续结果写成已知事实。"
+    },
+    "future_information_leakage": {
+      "status": "none_detected",
+      "evidence": "复核完整章节及相邻边界，未发现把未发生的后续结果写成本章事实。"
+    },
+    "reversal_or_out_of_order": {
+      "status": "none_detected",
+      "evidence": "章节首尾行与primary audit一致，未发现倒置、越章或跨章拼接。"
+    },
+    "source_refs_boundary": {
+      "status": "verified",
+      "evidence": "章节首行=24125、末行=24211；与授权源main blob一致，范围未跨章。"
+    }
+  },
+  "candidate_card_gaps": [
+    "首轮chapter_card主要由章名和通用模板占位，未准确记录本章主动选择/行动反应、具体阻力、收益与代价、关系和信息变化、章末状态、下一压力、角色知情边界。"
+  ],
+  "decision": {
+    "reason": "授权源行范围与primary audit一致，逐章读取正文支持事件方向；但原结构卡仍是章名驱动的泛化占位，未覆盖本次要求的完整字段，因此标记needs_revision，不修改原卡，不进入训练库。",
+    "source_conflict": false,
+    "failure": false
+  }
+}

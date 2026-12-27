@@ -1,0 +1,94 @@
+{
+  "qa_type": "independent_qa",
+  "qa_version": "independent_qa_v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0270",
+  "chapter_no": 270,
+  "chapter_title": "第270章 中秋",
+  "status": "source_conflict",
+  "training_eligible": false,
+  "original_card_untouched": true,
+  "source": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "line_range": [
+      24606,
+      24605
+    ],
+    "source_refs_boundary": {
+      "status": "source_conflict",
+      "evidence": "首轮card与primary audit均写为24606-24605，起点大于终点；授权源实际第270章从24606开始，下一章第271章从24707开始，正确闭合范围应为24606-24706。"
+    }
+  },
+  "compared_records": {
+    "candidate_card_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0270.json",
+    "candidate_card_baseline_commit": "47c1726fb04b50f578791e911a2cb190b0b411aa",
+    "primary_audit_path": "candidates/FQ_7501902210347830334/semantic_review/chapter_audits/FQ_7501902210347830334_CH_0270.json",
+    "primary_audit_status": "primary_source_evidence_audit",
+    "primary_audit_semantic_match": "source_boundary_conflict"
+  },
+  "field_evidence": {
+    "perspective_or_decision_owner": {
+      "status": "supported",
+      "evidence": "李修远／杨敏敏／云彦昌"
+    },
+    "protagonist_and_action": {
+      "status": "supported",
+      "evidence": "杨敏敏正式任后勤科科长后到李修远办公室致谢；李修远转而揣摩云彦昌对中秋礼物的边界，并收取、筛选节礼及陪同回市。"
+    },
+    "obstacle_or_resistance": {
+      "status": "supported",
+      "evidence": "任命冲击政府办利益格局，节礼既要维系人情又不能越过贵重和廉政边界。"
+    },
+    "action_reaction": {
+      "status": "supported",
+      "evidence": "综合科成为议论焦点；云彦昌教李修远‘无负担的人情’，接受老家小米并让他招呼客人。"
+    },
+    "gain_cost": {
+      "status": "supported",
+      "evidence": "杨敏敏职位落定，李修远学会领导收礼的筛选规则并获得更深的私人信任。；代价：承担节礼筛选和潜在廉政风险，需为领导处理人情往来。"
+    },
+    "relationship_change": {
+      "status": "supported",
+      "evidence": "杨敏敏与李修远形成提拔—效忠关系；云彦昌把秘书当可培养的年轻干部。"
+    },
+    "information_change": {
+      "status": "supported",
+      "evidence": "政府办内部五名领导来自综合科的格局公开；中秋礼物分级和云彦昌家属信息被李修远掌握。"
+    },
+    "ending_change": {
+      "status": "supported",
+      "evidence": "中秋当天李修远到云彦昌家送自家小米并留下招呼客人，节礼线进入日常人情。"
+    },
+    "next_pressure": {
+      "status": "supported",
+      "evidence": "下一章将承接中秋家庭/单位人情与新农项目推进；无本章越章断言。"
+    },
+    "character_knowledge_scope": {
+      "status": "supported",
+      "evidence": "本章知情边界按已发生信息记录：政府办内部五名领导来自综合科的格局公开；中秋礼物分级和云彦昌家属信息被李修远掌握。；未将后续结果写成已知事实。"
+    },
+    "future_information_leakage": {
+      "status": "none_detected",
+      "evidence": "复核完整章节及相邻边界，未发现把未发生的后续结果写成本章事实。"
+    },
+    "reversal_or_out_of_order": {
+      "status": "none_detected",
+      "evidence": "正文顺序本身连续；但首轮source_refs存在倒置边界，需修正引用后再核验。"
+    },
+    "source_refs_boundary": {
+      "status": "source_conflict",
+      "evidence": "首轮card与primary audit均写为24606-24605，起点大于终点；授权源实际第270章从24606开始，下一章第271章从24707开始，正确闭合范围应为24606-24706。"
+    }
+  },
+  "candidate_card_gaps": [
+    "首轮chapter_card主要由章名和通用模板占位，未准确记录本章主动选择/行动反应、具体阻力、收益与代价、关系和信息变化、章末状态、下一压力、角色知情边界。"
+  ],
+  "decision": {
+    "reason": "正文与语义方向可核验，但首轮card及primary audit的source_refs范围反向（24606-24605），属于可定位的来源冲突；修正边界后再进入二审。",
+    "source_conflict": true,
+    "failure": false
+  }
+}

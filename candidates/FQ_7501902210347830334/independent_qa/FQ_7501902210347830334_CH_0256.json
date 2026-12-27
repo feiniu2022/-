@@ -1,0 +1,94 @@
+{
+  "qa_type": "independent_qa",
+  "qa_version": "independent_qa_v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0256",
+  "chapter_no": 256,
+  "chapter_title": "第256章 有想法",
+  "status": "needs_revision",
+  "training_eligible": false,
+  "original_card_untouched": true,
+  "source": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "line_range": [
+      23278,
+      23372
+    ],
+    "source_refs_boundary": {
+      "status": "verified",
+      "evidence": "章节首行=23278、末行=23372；与授权源main blob一致，范围未跨章。"
+    }
+  },
+  "compared_records": {
+    "candidate_card_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0256.json",
+    "candidate_card_baseline_commit": "47c1726fb04b50f578791e911a2cb190b0b411aa",
+    "primary_audit_path": "candidates/FQ_7501902210347830334/semantic_review/chapter_audits/FQ_7501902210347830334_CH_0256.json",
+    "primary_audit_status": "primary_source_evidence_audit",
+    "primary_audit_semantic_match": "supported_by_source_context"
+  },
+  "field_evidence": {
+    "perspective_or_decision_owner": {
+      "status": "supported",
+      "evidence": "李修远／李博阳／王志涛／黄伟"
+    },
+    "protagonist_and_action": {
+      "status": "supported",
+      "evidence": "李修远的晋升让综合科人心浮动；王志涛绕弯试探副科长机会，李博阳识破后直接劝其别抱希望，黄伟则盘算跟随李修远。"
+    },
+    "obstacle_or_resistance": {
+      "status": "supported",
+      "evidence": "副科长空缺有限，王志涛既想要机会又缺少主动争取和仕途心态；黄伟仍担心中午得罪刘福生。"
+    },
+    "action_reaction": {
+      "status": "supported",
+      "evidence": "李博阳装傻后直说可能性不大，王志涛苦涩；黄伟把中午扛事视为获得重视的关键。"
+    },
+    "gain_cost": {
+      "status": "supported",
+      "evidence": "李修远阵营识别出王志涛不适合争位、黄伟更能执行的差异。；代价：综合科朋友关系被晋升重新排序，王志涛的失落和嫉妒累积。"
+    },
+    "relationship_change": {
+      "status": "supported",
+      "evidence": "王志涛与李博阳从朋友转为被劝退的下属关系；黄伟与李修远的潜在绑定增强。"
+    },
+    "information_change": {
+      "status": "supported",
+      "evidence": "综合科五名领导/班子成员的格局被众人看见；王志涛意识到自己不在核心名单。"
+    },
+    "ending_change": {
+      "status": "supported",
+      "evidence": "王志涛被明确告知机会不大，黄伟仍在等待正式任命。"
+    },
+    "next_pressure": {
+      "status": "supported",
+      "evidence": "下一章李修远将向黄伟宣布任命并提出额外任务，忠诚要被兑现。"
+    },
+    "character_knowledge_scope": {
+      "status": "supported",
+      "evidence": "本章知情边界按已发生信息记录：综合科五名领导/班子成员的格局被众人看见；王志涛意识到自己不在核心名单。；未将后续结果写成已知事实。"
+    },
+    "future_information_leakage": {
+      "status": "none_detected",
+      "evidence": "复核完整章节及相邻边界，未发现把未发生的后续结果写成本章事实。"
+    },
+    "reversal_or_out_of_order": {
+      "status": "none_detected",
+      "evidence": "章节首尾行与primary audit一致，未发现倒置、越章或跨章拼接。"
+    },
+    "source_refs_boundary": {
+      "status": "verified",
+      "evidence": "章节首行=23278、末行=23372；与授权源main blob一致，范围未跨章。"
+    }
+  },
+  "candidate_card_gaps": [
+    "首轮chapter_card主要由章名和通用模板占位，未准确记录本章主动选择/行动反应、具体阻力、收益与代价、关系和信息变化、章末状态、下一压力、角色知情边界。"
+  ],
+  "decision": {
+    "reason": "授权源行范围与primary audit一致，逐章读取正文支持事件方向；但原结构卡仍是章名驱动的泛化占位，未覆盖本次要求的完整字段，因此标记needs_revision，不修改原卡，不进入训练库。",
+    "source_conflict": false,
+    "failure": false
+  }
+}

@@ -1,0 +1,94 @@
+{
+  "qa_type": "independent_qa",
+  "qa_version": "independent_qa_v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0251",
+  "chapter_no": 251,
+  "chapter_title": "第251章 一飞冲天",
+  "status": "needs_revision",
+  "training_eligible": false,
+  "original_card_untouched": true,
+  "source": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "line_range": [
+      22817,
+      22911
+    ],
+    "source_refs_boundary": {
+      "status": "verified",
+      "evidence": "章节首行=22817、末行=22911；与授权源main blob一致，范围未跨章。"
+    }
+  },
+  "compared_records": {
+    "candidate_card_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0251.json",
+    "candidate_card_baseline_commit": "47c1726fb04b50f578791e911a2cb190b0b411aa",
+    "primary_audit_path": "candidates/FQ_7501902210347830334/semantic_review/chapter_audits/FQ_7501902210347830334_CH_0251.json",
+    "primary_audit_status": "primary_source_evidence_audit",
+    "primary_audit_semantic_match": "supported_by_source_context"
+  },
+  "field_evidence": {
+    "perspective_or_decision_owner": {
+      "status": "supported",
+      "evidence": "李修远／云彦昌／县政府办新班子"
+    },
+    "protagonist_and_action": {
+      "status": "supported",
+      "evidence": "李修远周末完成新农示范村方案，会议上坐上主席台并发表围绕云彦昌落实决策的讲话。"
+    },
+    "obstacle_or_resistance": {
+      "status": "supported",
+      "evidence": "煤矿出资、村民清淤报酬和项目可持续性尚未落实；年轻秘书坐上主席台也引发同僚窥视。"
+    },
+    "action_reaction": {
+      "status": "supported",
+      "evidence": "班子成员和旧同事对其跃升复杂；云彦昌的项目与新班子获得正式推进。"
+    },
+    "gain_cost": {
+      "status": "supported",
+      "evidence": "获得政府办领导班子席位、公开发言权和新农项目的制度入口。；代价：身份曝光后必须承担项目方案和人事关系风险，仍依赖云彦昌的提携。"
+    },
+    "relationship_change": {
+      "status": "supported",
+      "evidence": "李修远与云彦昌由秘书—领导进入共同推进项目的协作；同僚从同事转为观察者。"
+    },
+    "information_change": {
+      "status": "supported",
+      "evidence": "煤矿出资、村民出工、财政引光伏滴灌的三段方案被明确；四名新增班子成员名单公开。"
+    },
+    "ending_change": {
+      "status": "supported",
+      "evidence": "李修远完成从台下到主席台的身份跃迁并等待第一次班子与项目会议。"
+    },
+    "next_pressure": {
+      "status": "supported",
+      "evidence": "下一章要处理班子分工、综合科副科长空缺和新农委员会饭局的权力边界。"
+    },
+    "character_knowledge_scope": {
+      "status": "supported",
+      "evidence": "本章知情边界按已发生信息记录：煤矿出资、村民出工、财政引光伏滴灌的三段方案被明确；四名新增班子成员名单公开。；未将后续结果写成已知事实。"
+    },
+    "future_information_leakage": {
+      "status": "none_detected",
+      "evidence": "复核完整章节及相邻边界，未发现把未发生的后续结果写成本章事实。"
+    },
+    "reversal_or_out_of_order": {
+      "status": "none_detected",
+      "evidence": "章节首尾行与primary audit一致，未发现倒置、越章或跨章拼接。"
+    },
+    "source_refs_boundary": {
+      "status": "verified",
+      "evidence": "章节首行=22817、末行=22911；与授权源main blob一致，范围未跨章。"
+    }
+  },
+  "candidate_card_gaps": [
+    "首轮chapter_card主要由章名和通用模板占位，未准确记录本章主动选择/行动反应、具体阻力、收益与代价、关系和信息变化、章末状态、下一压力、角色知情边界。"
+  ],
+  "decision": {
+    "reason": "授权源行范围与primary audit一致，逐章读取正文支持事件方向；但原结构卡仍是章名驱动的泛化占位，未覆盖本次要求的完整字段，因此标记needs_revision，不修改原卡，不进入训练库。",
+    "source_conflict": false,
+    "failure": false
+  }
+}

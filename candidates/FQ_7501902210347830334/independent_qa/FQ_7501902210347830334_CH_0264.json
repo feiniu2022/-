@@ -1,0 +1,94 @@
+{
+  "qa_type": "independent_qa",
+  "qa_version": "independent_qa_v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0264",
+  "chapter_no": 264,
+  "chapter_title": "第264章 检查",
+  "status": "needs_revision",
+  "training_eligible": false,
+  "original_card_untouched": true,
+  "source": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "line_range": [
+      24020,
+      24124
+    ],
+    "source_refs_boundary": {
+      "status": "verified",
+      "evidence": "章节首行=24020、末行=24124；与授权源main blob一致，范围未跨章。"
+    }
+  },
+  "compared_records": {
+    "candidate_card_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0264.json",
+    "candidate_card_baseline_commit": "47c1726fb04b50f578791e911a2cb190b0b411aa",
+    "primary_audit_path": "candidates/FQ_7501902210347830334/semantic_review/chapter_audits/FQ_7501902210347830334_CH_0264.json",
+    "primary_audit_status": "primary_source_evidence_audit",
+    "primary_audit_semantic_match": "supported_by_source_context"
+  },
+  "field_evidence": {
+    "perspective_or_decision_owner": {
+      "status": "supported",
+      "evidence": "李修远／宋涛／赵慧兰"
+    },
+    "protagonist_and_action": {
+      "status": "supported",
+      "evidence": "李修远拒收赵慧兰代收的检查，明确要交给云彦昌，并暗示赵慧兰承担门卫责任；随后要求宋涛不再兼任后勤科科长。"
+    },
+    "obstacle_or_resistance": {
+      "status": "supported",
+      "evidence": "宋涛与赵慧兰试图把小事内部消化，赵慧兰以资历和往日支持施压。"
+    },
+    "action_reaction": {
+      "status": "supported",
+      "evidence": "宋涛写检查但求赵慧兰保管；赵慧兰出面劝和，听到可能承担未来上访责任后低头求缓和。"
+    },
+    "gain_cost": {
+      "status": "supported",
+      "evidence": "拿到迫使宋涛卸任的政治杠杆，削弱赵慧兰阵营在后勤科的防线。；代价：班子关系恶化并可能被视作打击报复；李修远必须把敲打包装为职责。"
+    },
+    "relationship_change": {
+      "status": "supported",
+      "evidence": "赵慧兰从可交换的支持者变成被李修远约束的对手；宋涛彻底处于被动。"
+    },
+    "information_change": {
+      "status": "supported",
+      "evidence": "门卫与上访责任链落到后勤科；赵慧兰承认无法保护宋涛继续兼任。"
+    },
+    "ending_change": {
+      "status": "supported",
+      "evidence": "李修远要求次日看到宋涛主动不适合担任后勤科科长的申请。"
+    },
+    "next_pressure": {
+      "status": "supported",
+      "evidence": "下一章赵慧兰会决定是否接受，李修远还会追查上访带头人。"
+    },
+    "character_knowledge_scope": {
+      "status": "supported",
+      "evidence": "本章知情边界按已发生信息记录：门卫与上访责任链落到后勤科；赵慧兰承认无法保护宋涛继续兼任。；未将后续结果写成已知事实。"
+    },
+    "future_information_leakage": {
+      "status": "none_detected",
+      "evidence": "复核完整章节及相邻边界，未发现把未发生的后续结果写成本章事实。"
+    },
+    "reversal_or_out_of_order": {
+      "status": "none_detected",
+      "evidence": "章节首尾行与primary audit一致，未发现倒置、越章或跨章拼接。"
+    },
+    "source_refs_boundary": {
+      "status": "verified",
+      "evidence": "章节首行=24020、末行=24124；与授权源main blob一致，范围未跨章。"
+    }
+  },
+  "candidate_card_gaps": [
+    "首轮chapter_card主要由章名和通用模板占位，未准确记录本章主动选择/行动反应、具体阻力、收益与代价、关系和信息变化、章末状态、下一压力、角色知情边界。"
+  ],
+  "decision": {
+    "reason": "授权源行范围与primary audit一致，逐章读取正文支持事件方向；但原结构卡仍是章名驱动的泛化占位，未覆盖本次要求的完整字段，因此标记needs_revision，不修改原卡，不进入训练库。",
+    "source_conflict": false,
+    "failure": false
+  }
+}

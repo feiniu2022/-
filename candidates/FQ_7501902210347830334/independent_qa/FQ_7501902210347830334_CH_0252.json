@@ -1,0 +1,94 @@
+{
+  "qa_type": "independent_qa",
+  "qa_version": "independent_qa_v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0252",
+  "chapter_no": 252,
+  "chapter_title": "第252章 我来办",
+  "status": "needs_revision",
+  "training_eligible": false,
+  "original_card_untouched": true,
+  "source": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "line_range": [
+      22912,
+      23006
+    ],
+    "source_refs_boundary": {
+      "status": "verified",
+      "evidence": "章节首行=22912、末行=23006；与授权源main blob一致，范围未跨章。"
+    }
+  },
+  "compared_records": {
+    "candidate_card_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0252.json",
+    "candidate_card_baseline_commit": "47c1726fb04b50f578791e911a2cb190b0b411aa",
+    "primary_audit_path": "candidates/FQ_7501902210347830334/semantic_review/chapter_audits/FQ_7501902210347830334_CH_0252.json",
+    "primary_audit_status": "primary_source_evidence_audit",
+    "primary_audit_semantic_match": "supported_by_source_context"
+  },
+  "field_evidence": {
+    "perspective_or_decision_owner": {
+      "status": "supported",
+      "evidence": "李修远／罗毅／刘福生饭局"
+    },
+    "protagonist_and_action": {
+      "status": "supported",
+      "evidence": "李修远代表云彦昌参加新农委员会饭局，拒绝刘福生把杨敏敏安排到主桌，安排黄伟以家事理由带她离开。"
+    },
+    "obstacle_or_resistance": {
+      "status": "supported",
+      "evidence": "刘福生是副县长且故意破坏饭局规矩；罗毅不敢硬顶，黄伟需承受直接冲突。"
+    },
+    "action_reaction": {
+      "status": "supported",
+      "evidence": "黄伟接受安排，刘福生转而点名并施压黄伟；李修远以综合科名义护住黄伟。"
+    },
+    "gain_cost": {
+      "status": "supported",
+      "evidence": "守住云彦昌代表的饭局秩序，识别黄伟的担当，并让黄伟成为可用执行者。；代价：公开触碰刘福生面子，黄伟和李修远都被记住，关系风险上升。"
+    },
+    "relationship_change": {
+      "status": "supported",
+      "evidence": "李修远与黄伟由普通下属转为共同扛事；罗毅显出执行犹疑；刘福生与李修远对立加深。"
+    },
+    "information_change": {
+      "status": "supported",
+      "evidence": "委员会成员和各单位对李修远代表云彦昌的身份有了现场认知；刘福生明确记住黄伟。"
+    },
+    "ending_change": {
+      "status": "supported",
+      "evidence": "杨敏敏被带离主桌，刘福生留下带威胁意味的‘以后’。"
+    },
+    "next_pressure": {
+      "status": "supported",
+      "evidence": "下一章要承受刘福生的暗示并进入政府办班子分工与人事调整。"
+    },
+    "character_knowledge_scope": {
+      "status": "supported",
+      "evidence": "本章知情边界按已发生信息记录：委员会成员和各单位对李修远代表云彦昌的身份有了现场认知；刘福生明确记住黄伟。；未将后续结果写成已知事实。"
+    },
+    "future_information_leakage": {
+      "status": "none_detected",
+      "evidence": "复核完整章节及相邻边界，未发现把未发生的后续结果写成本章事实。"
+    },
+    "reversal_or_out_of_order": {
+      "status": "none_detected",
+      "evidence": "章节首尾行与primary audit一致，未发现倒置、越章或跨章拼接。"
+    },
+    "source_refs_boundary": {
+      "status": "verified",
+      "evidence": "章节首行=22912、末行=23006；与授权源main blob一致，范围未跨章。"
+    }
+  },
+  "candidate_card_gaps": [
+    "首轮chapter_card主要由章名和通用模板占位，未准确记录本章主动选择/行动反应、具体阻力、收益与代价、关系和信息变化、章末状态、下一压力、角色知情边界。"
+  ],
+  "decision": {
+    "reason": "授权源行范围与primary audit一致，逐章读取正文支持事件方向；但原结构卡仍是章名驱动的泛化占位，未覆盖本次要求的完整字段，因此标记needs_revision，不修改原卡，不进入训练库。",
+    "source_conflict": false,
+    "failure": false
+  }
+}

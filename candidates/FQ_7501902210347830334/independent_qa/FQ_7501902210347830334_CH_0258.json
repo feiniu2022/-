@@ -1,0 +1,94 @@
+{
+  "qa_type": "independent_qa",
+  "qa_version": "independent_qa_v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0258",
+  "chapter_no": 258,
+  "chapter_title": "第258章 为难",
+  "status": "needs_revision",
+  "training_eligible": false,
+  "original_card_untouched": true,
+  "source": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "line_range": [
+      23470,
+      23556
+    ],
+    "source_refs_boundary": {
+      "status": "verified",
+      "evidence": "章节首行=23470、末行=23556；与授权源main blob一致，范围未跨章。"
+    }
+  },
+  "compared_records": {
+    "candidate_card_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0258.json",
+    "candidate_card_baseline_commit": "47c1726fb04b50f578791e911a2cb190b0b411aa",
+    "primary_audit_path": "candidates/FQ_7501902210347830334/semantic_review/chapter_audits/FQ_7501902210347830334_CH_0258.json",
+    "primary_audit_status": "primary_source_evidence_audit",
+    "primary_audit_semantic_match": "supported_by_source_context"
+  },
+  "field_evidence": {
+    "perspective_or_decision_owner": {
+      "status": "supported",
+      "evidence": "李修远／云彦昌／杨敏敏"
+    },
+    "protagonist_and_action": {
+      "status": "supported",
+      "evidence": "李修远得知黄伟晋升已传开，听云彦昌说明张景辉拒绝协调煤矿资金；下班后拒绝杨敏敏的感谢开场。"
+    },
+    "obstacle_or_resistance": {
+      "status": "supported",
+      "evidence": "金塬矿业拒绝出八百万至一千万生态修复金，张景辉不愿出面，杨敏敏受刘福生逼迫。"
+    },
+    "action_reaction": {
+      "status": "supported",
+      "evidence": "云彦昌要求继续推进并汇报；杨敏敏转而以感谢和自保寻求李修远保护，李修远保持冷淡。"
+    },
+    "gain_cost": {
+      "status": "supported",
+      "evidence": "确认项目资金和工人安置的现实卡点，获得杨敏敏可能掌握外部关系的入口。；代价：新农项目第一步被钱卡住；李修远承担跨部门协调和保护杨敏敏的压力。"
+    },
+    "relationship_change": {
+      "status": "supported",
+      "evidence": "云彦昌把李修远当左膀右臂，杨敏敏从普通同事转为求庇护者。"
+    },
+    "information_change": {
+      "status": "supported",
+      "evidence": "张景辉拒绝替云彦昌谈钱；杨敏敏在下班后继续靠近李修远但未披露底牌。"
+    },
+    "ending_change": {
+      "status": "supported",
+      "evidence": "李修远用‘之前你有机会拒绝’拒绝杨敏敏的模糊感谢。"
+    },
+    "next_pressure": {
+      "status": "supported",
+      "evidence": "下一章杨敏敏会提出能联系煤矿的旧关系，李修远需判断可信度。"
+    },
+    "character_knowledge_scope": {
+      "status": "supported",
+      "evidence": "本章知情边界按已发生信息记录：张景辉拒绝替云彦昌谈钱；杨敏敏在下班后继续靠近李修远但未披露底牌。；未将后续结果写成已知事实。"
+    },
+    "future_information_leakage": {
+      "status": "none_detected",
+      "evidence": "复核完整章节及相邻边界，未发现把未发生的后续结果写成本章事实。"
+    },
+    "reversal_or_out_of_order": {
+      "status": "none_detected",
+      "evidence": "章节首尾行与primary audit一致，未发现倒置、越章或跨章拼接。"
+    },
+    "source_refs_boundary": {
+      "status": "verified",
+      "evidence": "章节首行=23470、末行=23556；与授权源main blob一致，范围未跨章。"
+    }
+  },
+  "candidate_card_gaps": [
+    "首轮chapter_card主要由章名和通用模板占位，未准确记录本章主动选择/行动反应、具体阻力、收益与代价、关系和信息变化、章末状态、下一压力、角色知情边界。"
+  ],
+  "decision": {
+    "reason": "授权源行范围与primary audit一致，逐章读取正文支持事件方向；但原结构卡仍是章名驱动的泛化占位，未覆盖本次要求的完整字段，因此标记needs_revision，不修改原卡，不进入训练库。",
+    "source_conflict": false,
+    "failure": false
+  }
+}

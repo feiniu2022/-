@@ -1,0 +1,94 @@
+{
+  "qa_type": "independent_qa",
+  "qa_version": "independent_qa_v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0257",
+  "chapter_no": 257,
+  "chapter_title": "第257章 知道感恩的小人",
+  "status": "needs_revision",
+  "training_eligible": false,
+  "original_card_untouched": true,
+  "source": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "line_range": [
+      23373,
+      23469
+    ],
+    "source_refs_boundary": {
+      "status": "verified",
+      "evidence": "章节首行=23373、末行=23469；与授权源main blob一致，范围未跨章。"
+    }
+  },
+  "compared_records": {
+    "candidate_card_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0257.json",
+    "candidate_card_baseline_commit": "47c1726fb04b50f578791e911a2cb190b0b411aa",
+    "primary_audit_path": "candidates/FQ_7501902210347830334/semantic_review/chapter_audits/FQ_7501902210347830334_CH_0257.json",
+    "primary_audit_status": "primary_source_evidence_audit",
+    "primary_audit_semantic_match": "supported_by_source_context"
+  },
+  "field_evidence": {
+    "perspective_or_decision_owner": {
+      "status": "supported",
+      "evidence": "李修远／黄伟"
+    },
+    "protagonist_and_action": {
+      "status": "supported",
+      "evidence": "李修远通知黄伟获任综合科副科长，并肯定其在饭局上扛住刘福生；借机要求黄伟处理西关街道林静雅的事。"
+    },
+    "obstacle_or_resistance": {
+      "status": "supported",
+      "evidence": "黄伟过去为曲辉巴结、替人背锅，需证明新的忠诚；林静雅背后有工商局副局长儿子关系。"
+    },
+    "action_reaction": {
+      "status": "supported",
+      "evidence": "黄伟激动感恩，主动揭开姐姐陪领导的旧事并答应不问原因办理林静雅线索。"
+    },
+    "gain_cost": {
+      "status": "supported",
+      "evidence": "黄伟正式得到职位和任务，李修远获得一个愿意执行灰度事务的下属。；代价：黄伟用不堪经历换取信任并背负林静雅处理风险；李修远把私怨转为组织行动。"
+    },
+    "relationship_change": {
+      "status": "supported",
+      "evidence": "李修远—黄伟从提拔关系变成忠诚与任务交换；黄伟与曲辉彻底切割。"
+    },
+    "information_change": {
+      "status": "supported",
+      "evidence": "李修远知道黄伟过去的投靠方式和林静雅熟人关系；黄伟知道李修远对林静雅不满但不知全部原因。"
+    },
+    "ending_change": {
+      "status": "supported",
+      "evidence": "黄伟接受处理林静雅的任务，没有询问缘由。"
+    },
+    "next_pressure": {
+      "status": "supported",
+      "evidence": "下一章正式任命传播，煤矿资金难题和杨敏敏的求助会同时压上来。"
+    },
+    "character_knowledge_scope": {
+      "status": "supported",
+      "evidence": "本章知情边界按已发生信息记录：李修远知道黄伟过去的投靠方式和林静雅熟人关系；黄伟知道李修远对林静雅不满但不知全部原因。；未将后续结果写成已知事实。"
+    },
+    "future_information_leakage": {
+      "status": "none_detected",
+      "evidence": "复核完整章节及相邻边界，未发现把未发生的后续结果写成本章事实。"
+    },
+    "reversal_or_out_of_order": {
+      "status": "none_detected",
+      "evidence": "章节首尾行与primary audit一致，未发现倒置、越章或跨章拼接。"
+    },
+    "source_refs_boundary": {
+      "status": "verified",
+      "evidence": "章节首行=23373、末行=23469；与授权源main blob一致，范围未跨章。"
+    }
+  },
+  "candidate_card_gaps": [
+    "首轮chapter_card主要由章名和通用模板占位，未准确记录本章主动选择/行动反应、具体阻力、收益与代价、关系和信息变化、章末状态、下一压力、角色知情边界。"
+  ],
+  "decision": {
+    "reason": "授权源行范围与primary audit一致，逐章读取正文支持事件方向；但原结构卡仍是章名驱动的泛化占位，未覆盖本次要求的完整字段，因此标记needs_revision，不修改原卡，不进入训练库。",
+    "source_conflict": false,
+    "failure": false
+  }
+}

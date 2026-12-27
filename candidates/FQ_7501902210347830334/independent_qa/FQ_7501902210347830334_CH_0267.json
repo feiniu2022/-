@@ -1,0 +1,94 @@
+{
+  "qa_type": "independent_qa",
+  "qa_version": "independent_qa_v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0267",
+  "chapter_no": 267,
+  "chapter_title": "第267章 我说你行，你就行",
+  "status": "needs_revision",
+  "training_eligible": false,
+  "original_card_untouched": true,
+  "source": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "line_range": [
+      24317,
+      24411
+    ],
+    "source_refs_boundary": {
+      "status": "verified",
+      "evidence": "章节首行=24317、末行=24411；与授权源main blob一致，范围未跨章。"
+    }
+  },
+  "compared_records": {
+    "candidate_card_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0267.json",
+    "candidate_card_baseline_commit": "47c1726fb04b50f578791e911a2cb190b0b411aa",
+    "primary_audit_path": "candidates/FQ_7501902210347830334/semantic_review/chapter_audits/FQ_7501902210347830334_CH_0267.json",
+    "primary_audit_status": "primary_source_evidence_audit",
+    "primary_audit_semantic_match": "supported_by_source_context"
+  },
+  "field_evidence": {
+    "perspective_or_decision_owner": {
+      "status": "supported",
+      "evidence": "李修远／云彦昌／杨敏敏"
+    },
+    "protagonist_and_action": {
+      "status": "supported",
+      "evidence": "李修远把杨敏敏的秘密和资金条件完整报告云彦昌，提出推动省环保督导、匿名重启采矿权调查双线施压；随后给杨敏敏后勤科科长位置并暗示举报。"
+    },
+    "obstacle_or_resistance": {
+      "status": "supported",
+      "evidence": "环保督导需掌握尺度，采矿权调查可能越界；杨敏敏不确定要不要背叛张副县长。"
+    },
+    "action_reaction": {
+      "status": "supported",
+      "evidence": "云彦昌认可方案并让李修远负责杨敏敏线；杨敏敏先因升职兴奋，听到举报要求后震惊。"
+    },
+    "gain_cost": {
+      "status": "supported",
+      "evidence": "获得县长授权的调查组名义和两条逼金塬矿业主动低头的杠杆。；代价：李修远把权力操作与杨敏敏的任命绑定，自己也承担调查合法性和政治后果。"
+    },
+    "relationship_change": {
+      "status": "supported",
+      "evidence": "云彦昌给李修远超出秘书职责的信任；杨敏敏成为受益又受控的执行者。"
+    },
+    "information_change": {
+      "status": "supported",
+      "evidence": "县长知道张副县长—丁耀阳—采矿权线索；杨敏敏知道自己必须在情面与举报之间选择。"
+    },
+    "ending_change": {
+      "status": "supported",
+      "evidence": "杨敏敏被要求考虑举报，不再只是拿到科长职位。"
+    },
+    "next_pressure": {
+      "status": "supported",
+      "evidence": "下一章要逼杨敏敏选择，并让调查和环保消息实际落地。"
+    },
+    "character_knowledge_scope": {
+      "status": "supported",
+      "evidence": "本章知情边界按已发生信息记录：县长知道张副县长—丁耀阳—采矿权线索；杨敏敏知道自己必须在情面与举报之间选择。；未将后续结果写成已知事实。"
+    },
+    "future_information_leakage": {
+      "status": "none_detected",
+      "evidence": "复核完整章节及相邻边界，未发现把未发生的后续结果写成本章事实。"
+    },
+    "reversal_or_out_of_order": {
+      "status": "none_detected",
+      "evidence": "章节首尾行与primary audit一致，未发现倒置、越章或跨章拼接。"
+    },
+    "source_refs_boundary": {
+      "status": "verified",
+      "evidence": "章节首行=24317、末行=24411；与授权源main blob一致，范围未跨章。"
+    }
+  },
+  "candidate_card_gaps": [
+    "首轮chapter_card主要由章名和通用模板占位，未准确记录本章主动选择/行动反应、具体阻力、收益与代价、关系和信息变化、章末状态、下一压力、角色知情边界。"
+  ],
+  "decision": {
+    "reason": "授权源行范围与primary audit一致，逐章读取正文支持事件方向；但原结构卡仍是章名驱动的泛化占位，未覆盖本次要求的完整字段，因此标记needs_revision，不修改原卡，不进入训练库。",
+    "source_conflict": false,
+    "failure": false
+  }
+}
