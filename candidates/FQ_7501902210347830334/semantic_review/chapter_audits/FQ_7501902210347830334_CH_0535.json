@@ -1,0 +1,37 @@
+{
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0535",
+  "physical_sequence": 535,
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "chapter_first_line": 48921,
+    "chapter_last_line": 48995,
+    "evidence_lines": [
+      48931,
+      48951,
+      48971,
+      48991
+    ]
+  },
+  "comparison": {
+    "candidate_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0535.json",
+    "candidate_commit": "09248c2d04ca62967d23967b92de1a0ca5a36271",
+    "baseline_status": "candidate_needs_model_review"
+  },
+  "observed": {
+    "perspective_or_decision_owner": "苏子莹／王怡／李修远",
+    "choice_and_obstacle": "苏子莹没有给王怡肯定答案，反而指出她并不了解李修远；她随后在迎检和规划工作中继续观察李修远的行动。",
+    "consequence_or_change": "王怡的追求没有获得外部背书，苏子莹对李修远的情感意识变得更明确；规划方案约定下周定稿。"
+  },
+  "interpretation": {
+    "certainty_boundary_or_cost": "苏子莹的“心动”是内心波动，未转为行动或表白；规划图仍未落地。",
+    "possible_writing_rule": "用两个女性对主角的不同理解，突出主角魅力来自行动和志向而非标签。"
+  },
+  "verification_scope": "本批按完整章节范围定位来源证据；语义判断是有来源的初审，不是逐句独立二审。",
+  "review_status": "primary_source_evidence_audit",
+  "independent_review": "pending",
+  "training_eligible": false,
+  "human_approved": false
+}
