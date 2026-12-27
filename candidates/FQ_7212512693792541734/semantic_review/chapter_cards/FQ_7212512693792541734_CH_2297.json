@@ -1,0 +1,54 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_2297",
+  "chapter_no": 2297,
+  "chapter_key": "chapter_2297",
+  "title": "负面情绪",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 180407,
+    "end_line": 180495
+  },
+  "version": "book06.semantic.v2.full_coverage",
+  "visibility": "author_visible",
+  "confidence": "pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "主角得知支持者长期为他的案件奔波却因压力不得不松口，理解这场事故对所有人都造成了代价；他开始预感组织会让步于政治稳定。",
+  "protagonist_goal": "接受政治结果可能不公平，同时保留个人尊严",
+  "protagonist_choice": "感谢支持者并表态理解组织压力，不以情绪攻击仍在帮他的人",
+  "obstacle": "清白、政治稳定和职位补偿之间的结构性不平等",
+  "causal_chain": [
+    "清白、政治稳定和职位补偿之间的结构性不平等",
+    "感谢支持者并表态理解组织压力，不以情绪攻击仍在帮他的人",
+    "主角从等待公道转向准备接受降权安排，情绪上出现不甘但更清醒"
+  ],
+  "ending_change": "主角从等待公道转向准备接受降权安排，情绪上出现不甘但更清醒",
+  "cost_or_constraint": "本批已完整读取章节源文首轮；抽象卡不复制原文，仍待独立二审与人工复核。",
+  "next_pressure": "省委会正式与他谈工作调整，并把安排解释成政治处理",
+  "generalizable_rule_candidate": "受害者接受不公平安排时要保留具体代价和自主判断",
+  "coverage_method": "full_source_chapter_read_first_pass",
+  "source_read_coverage": 1,
+  "source_lines_read": 89,
+  "source_chars_read": 2309,
+  "source_blocks": [
+    {
+      "start_line": 180407,
+      "end_line": 180495,
+      "status": "read_and_analyzed_first_pass"
+    }
+  ],
+  "evidence_refs": [
+    {
+      "start_line": 180407,
+      "end_line": 180495,
+      "abstract_evidence": "完整章节正文已读取；本卡依据章节全段的起始状态、行动选择、对抗反应与结束状态抽象。"
+    }
+  ],
+  "not_for_training": true
+}

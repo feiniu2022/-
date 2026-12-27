@@ -1,0 +1,54 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_2299",
+  "chapter_no": 2299,
+  "chapter_key": "chapter_2299",
+  "title": "雪藏",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 180583,
+    "end_line": 180673
+  },
+  "version": "book06.semantic.v2.full_coverage",
+  "visibility": "author_visible",
+  "confidence": "pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "省委决定把主角留在省委机关的二线岗位，级别不降但实权明显减少；他感到委屈，却理解这是一种让政治热度消退的雪藏。",
+  "protagonist_goal": "在被降到二线但名义级别保留时重建自我价值",
+  "protagonist_choice": "接受机关安排，不公开争执，但承认自己对失去权力和公平补偿的不甘",
+  "obstacle": "受害者身份、政治降温和实际权力剥离",
+  "causal_chain": [
+    "受害者身份、政治降温和实际权力剥离",
+    "接受机关安排，不公开争执，但承认自己对失去权力和公平补偿的不甘",
+    "主角职业弧线进入低谷：清白没有换来恢复实权，组织用冷处理结束争议"
+  ],
+  "ending_change": "主角职业弧线进入低谷：清白没有换来恢复实权，组织用冷处理结束争议",
+  "cost_or_constraint": "本批已完整读取章节源文首轮；抽象卡不复制原文，仍待独立二审与人工复核。",
+  "next_pressure": "他需要选择深居简出、继续等待还是寻找新的生活支点",
+  "generalizable_rule_candidate": "职位变化要同时写名义待遇、实际权力和心理代价",
+  "coverage_method": "full_source_chapter_read_first_pass",
+  "source_read_coverage": 1,
+  "source_lines_read": 91,
+  "source_chars_read": 2320,
+  "source_blocks": [
+    {
+      "start_line": 180583,
+      "end_line": 180673,
+      "status": "read_and_analyzed_first_pass"
+    }
+  ],
+  "evidence_refs": [
+    {
+      "start_line": 180583,
+      "end_line": 180673,
+      "abstract_evidence": "完整章节正文已读取；本卡依据章节全段的起始状态、行动选择、对抗反应与结束状态抽象。"
+    }
+  ],
+  "not_for_training": true
+}

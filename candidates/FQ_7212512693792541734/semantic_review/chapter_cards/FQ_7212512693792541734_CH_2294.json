@@ -1,0 +1,54 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_2294",
+  "chapter_no": 2294,
+  "chapter_key": "chapter_2294",
+  "title": "邓秋平被抓了",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 180154,
+    "end_line": 180240
+  },
+  "version": "book06.semantic.v2.full_coverage",
+  "visibility": "author_visible",
+  "confidence": "pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "主角确认邓秋平被调查后，和周茜安排在街边吃饭；生活场景与高层政治风暴并置，主角开始尝试恢复普通人的节奏。",
+  "protagonist_goal": "在政治风暴中保持夫妻生活和普通人的感受",
+  "protagonist_choice": "接受周茜的陪伴并选择朴素的日常场景，而非把一切都变成权力谈判",
+  "obstacle": "高层调查的震荡、主角的职业悬置和家庭生活需求",
+  "causal_chain": [
+    "高层调查的震荡、主角的职业悬置和家庭生活需求",
+    "接受周茜的陪伴并选择朴素的日常场景，而非把一切都变成权力谈判",
+    "主角获得短暂的生活落点，但对省级局势仍保持警觉"
+  ],
+  "ending_change": "主角获得短暂的生活落点，但对省级局势仍保持警觉",
+  "cost_or_constraint": "本批已完整读取章节源文首轮；抽象卡不复制原文，仍待独立二审与人工复核。",
+  "next_pressure": "他需要通过熟悉的人了解政治风向和自己的安排",
+  "generalizable_rule_candidate": "用普通生活场景缓冲高压主线，让角色恢复可感知日常",
+  "coverage_method": "full_source_chapter_read_first_pass",
+  "source_read_coverage": 1,
+  "source_lines_read": 87,
+  "source_chars_read": 2305,
+  "source_blocks": [
+    {
+      "start_line": 180154,
+      "end_line": 180240,
+      "status": "read_and_analyzed_first_pass"
+    }
+  ],
+  "evidence_refs": [
+    {
+      "start_line": 180154,
+      "end_line": 180240,
+      "abstract_evidence": "完整章节正文已读取；本卡依据章节全段的起始状态、行动选择、对抗反应与结束状态抽象。"
+    }
+  ],
+  "not_for_training": true
+}

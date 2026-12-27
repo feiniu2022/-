@@ -1,0 +1,54 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_2291",
+  "chapter_no": 2291,
+  "chapter_key": "chapter_2291",
+  "title": "栽树摘桃",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 179837,
+    "end_line": 179929
+  },
+  "version": "book06.semantic.v2.full_coverage",
+  "visibility": "author_visible",
+  "confidence": "pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "主角与李静核对餐饮项目收益，发现自己奠定的基础正在产生回报；与此同时，西泉的治理成果由别人接手，他产生了栽树者未能摘桃的失落。",
+  "protagonist_goal": "在失去实权岗位后重新判断个人资产、贡献与组织回报",
+  "protagonist_choice": "接受项目分红信息并承认自己对西泉成果被他人接手的复杂情绪",
+  "obstacle": "商业收益、政治贡献和职位安排之间的落差",
+  "causal_chain": [
+    "商业收益、政治贡献和职位安排之间的落差",
+    "接受项目分红信息并承认自己对西泉成果被他人接手的复杂情绪",
+    "主角从公共权力场暂时退到私人经营与情绪消化，失去岗位的代价变得具体"
+  ],
+  "ending_change": "主角从公共权力场暂时退到私人经营与情绪消化，失去岗位的代价变得具体",
+  "cost_or_constraint": "本批已完整读取章节源文首轮；抽象卡不复制原文，仍待独立二审与人工复核。",
+  "next_pressure": "组织会决定他是否能回到一线，以及政治事故如何定性",
+  "generalizable_rule_candidate": "用经济收益和政治失落并置表现人物状态变化",
+  "coverage_method": "full_source_chapter_read_first_pass",
+  "source_read_coverage": 1,
+  "source_lines_read": 93,
+  "source_chars_read": 2331,
+  "source_blocks": [
+    {
+      "start_line": 179837,
+      "end_line": 179929,
+      "status": "read_and_analyzed_first_pass"
+    }
+  ],
+  "evidence_refs": [
+    {
+      "start_line": 179837,
+      "end_line": 179929,
+      "abstract_evidence": "完整章节正文已读取；本卡依据章节全段的起始状态、行动选择、对抗反应与结束状态抽象。"
+    }
+  ],
+  "not_for_training": true
+}
