@@ -1,0 +1,56 @@
+{
+  "schema_version": "semantic_chapter_card.v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_1385",
+  "chapter_no": 1385,
+  "chapter_title": "这么晚才回来？",
+  "source_refs": [
+    {
+      "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+      "source_blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+      "start_line": 116665,
+      "end_line": 116743,
+      "read_scope": "full_nonblank_lines"
+    }
+  ],
+  "chapter_goal": "选定能够承载双方未来和阶层体面的住房",
+  "protagonist_desire": "用合适房产弥补家庭差距并给苏子莹确定感",
+  "protagonist_choice": "否定商圈噪杂楼盘，选择岚河湾大三居并准备一次性付款",
+  "obstacle": "高端房价与对苏家体面的要求，苏子莹晚归引发父母担忧",
+  "opposing_force": "阶层差距、资产承诺与家庭审查",
+  "actions": [
+    "比较商圈楼盘和河畔楼盘的环境与价格",
+    "决定次日办理八十五万购房手续",
+    "回家后暂不透露男友身份"
+  ],
+  "reactions": [
+    "销售认可两人购买能力；苏父母因她晚归而要求追问神秘男友"
+  ],
+  "turning_point": "岚河湾大三居成为两人的共同住房选择，苏家开始正面讨论婚恋风险",
+  "gain": "共同未来获得具体地址和资产基础",
+  "cost": "大额现金支出且秘密关系即将暴露",
+  "relationship_changes": [
+    "李修远与苏子莹形成共同置业绑定；苏父母对女儿恋爱更加警觉"
+  ],
+  "information_changes": [
+    "房子需2009年交付，双方暂不急住；苏父母只知道女儿有神秘男友"
+  ],
+  "character_state_changes": [
+    "李修远在第1385章的政治可见度、资源与责任随本章选择发生变化"
+  ],
+  "foreshadowing_created": [
+    "母亲进入苏子莹房间追问男友身份"
+  ],
+  "foreshadowing_resolved": [],
+  "world_rules_used": [
+    "体制内人情、行政资源与基层财政约束共同决定项目和晋升"
+  ],
+  "ending_change": "岚河湾大三居成为两人的共同住房选择，苏家开始正面讨论婚恋风险",
+  "next_pressure": "母亲进入苏子莹房间追问男友身份",
+  "confidence": 0.9,
+  "status": "candidate_first_pass",
+  "independent_review": "pending",
+  "human_approved": false,
+  "training_eligible": false,
+  "notes": "完整非空正文首轮候选；不是独立二审，不进入正式训练库。"
+}

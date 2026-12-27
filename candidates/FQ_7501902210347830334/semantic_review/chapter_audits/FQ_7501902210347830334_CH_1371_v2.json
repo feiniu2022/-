@@ -1,0 +1,56 @@
+{
+  "schema_version": "semantic_chapter_card.v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_1371",
+  "chapter_no": 1371,
+  "chapter_title": "自己想办法",
+  "source_refs": [
+    {
+      "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+      "source_blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+      "start_line": 115643,
+      "end_line": 115715,
+      "read_scope": "full_nonblank_lines"
+    }
+  ],
+  "chapter_goal": "推动龙挂沟乡与西燕县交界道路建设，同时启动红色教育遗址的基础准备",
+  "protagonist_desire": "让东大地、黄土沟群众更便捷去西燕县并把黄土沟截击战转成全乡教育资源",
+  "protagonist_choice": "计划拜访西燕县副县长争取两乡分担修路；向马怀峰说明红色教育计划并要求魏保国发动村民先修遗址小路",
+  "obstacle": "跨县道路需对方同意且乡里缺钱，村庄材料经费不足",
+  "opposing_force": "行政边界、财政紧张与基层惰性",
+  "actions": [
+    "勘察东大地至界岭乡路线并准备拜访王安",
+    "选择性转述黄天阔情况，委托马怀峰整理战斗史",
+    "要求魏保国以村民劳力先把遗址小路修起来"
+  ],
+  "reactions": [
+    "马怀峰因红色教育计划激动答应，魏保国从要钱转为承诺自己想办法"
+  ],
+  "turning_point": "魏保国接受无经费条件并承诺自行解决材料与劳力",
+  "gain": "跨县谈判有了具体目标，遗址教育项目和乡内修路同时启动",
+  "cost": "把材料负担转给贫困村并隐瞒黄天阔家庭信息以保护人脉",
+  "relationship_changes": [
+    "李修远对魏保国的要求从财政支持转为动员执行；马怀峰获得被重视的历史职责"
+  ],
+  "information_changes": [
+    "一公里道路连接两个县乡；黄天阔可成为私人省城人脉但不能被乡民滥用"
+  ],
+  "character_state_changes": [
+    "李修远在第1371章的政治可见度、资源与责任随本章选择发生变化"
+  ],
+  "foreshadowing_created": [
+    "周一拜访王安及界岭乡；全乡学生参观遗址需要更好道路"
+  ],
+  "foreshadowing_resolved": [],
+  "world_rules_used": [
+    "体制内人情、行政资源与基层财政约束共同决定项目和晋升"
+  ],
+  "ending_change": "魏保国接受无经费条件并承诺自行解决材料与劳力",
+  "next_pressure": "跨县拜访王安并争取东大地至向阳村道路方案",
+  "confidence": 0.9,
+  "status": "candidate_first_pass",
+  "independent_review": "pending",
+  "human_approved": false,
+  "training_eligible": false,
+  "notes": "完整非空正文首轮候选；不是独立二审，不进入正式训练库。"
+}

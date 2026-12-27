@@ -1,0 +1,57 @@
+{
+  "schema_version": "semantic_chapter_card.v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_1379",
+  "chapter_no": 1379,
+  "chapter_title": "新的一年",
+  "source_refs": [
+    {
+      "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+      "source_blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+      "start_line": 116213,
+      "end_line": 116287,
+      "read_scope": "full_nonblank_lines"
+    }
+  ],
+  "chapter_goal": "完成年度工作收束并保持仕途、恋爱与家庭资源同步推进",
+  "protagonist_desire": "稳住苏子莹关系和省城上升通道，同时让龙挂沟乡在人事和民生上不断档",
+  "protagonist_choice": "连夜回乡维持苏子莹关系，推动教师录用和征兵收尾，委托他人应付会议并送赵慧兰回县",
+  "obstacle": "偏远交通、冬季会议成本、乡里缺钱及亲属关系压力",
+  "opposing_force": "仕途时间分配、远程治理与婚恋阶层差距",
+  "actions": [
+    "向苏子莹解释晚归并维持秘密关系",
+    "安排教师招聘、征兵、年终会议和节日慰问",
+    "让王万禾等代参加低价值会议，完成赵慧兰送行",
+    "检查魏保国修建的红色遗址道路"
+  ],
+  "reactions": [
+    "苏子莹获得正式教师编制并与李修远更稳定；乡里工作在其缺席时仍能运转"
+  ],
+  "turning_point": "2007年结束，赵慧兰离开后副乡长位置空出，红色道路完成初步修建",
+  "gain": "恋爱未来、组织空缺和红色教育项目同时推进",
+  "cost": "对父母和苏家继续隐瞒关系，频繁缺席家庭且依赖下属代会",
+  "relationship_changes": [
+    "李修远与苏子莹走向共同生活；赵慧兰由同僚转为离任关系"
+  ],
+  "information_changes": [
+    "教师编制、征兵与红色道路成果可成为年终政绩叙事"
+  ],
+  "character_state_changes": [
+    "李修远在第1379章的政治可见度、资源与责任随本章选择发生变化"
+  ],
+  "foreshadowing_created": [
+    "空缺副乡长和年后党政班子调整"
+  ],
+  "foreshadowing_resolved": [],
+  "world_rules_used": [
+    "体制内人情、行政资源与基层财政约束共同决定项目和晋升"
+  ],
+  "ending_change": "2007年结束，赵慧兰离开后副乡长位置空出，红色道路完成初步修建",
+  "next_pressure": "在腊八送行后处理过节福利与领导礼物预算",
+  "confidence": 0.9,
+  "status": "candidate_first_pass",
+  "independent_review": "pending",
+  "human_approved": false,
+  "training_eligible": false,
+  "notes": "完整非空正文首轮候选；不是独立二审，不进入正式训练库。"
+}

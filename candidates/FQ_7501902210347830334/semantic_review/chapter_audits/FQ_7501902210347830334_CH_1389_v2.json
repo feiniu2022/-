@@ -1,0 +1,56 @@
+{
+  "schema_version": "semantic_chapter_card.v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_1389",
+  "chapter_no": 1389,
+  "chapter_title": "回家了",
+  "source_refs": [
+    {
+      "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+      "source_blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+      "start_line": 116969,
+      "end_line": 117045,
+      "read_scope": "full_nonblank_lines"
+    }
+  ],
+  "chapter_goal": "在家庭团圆与领导陪同之间维持仕途优先级",
+  "protagonist_desire": "不因春节缺席失去云彦昌圈层位置并让父母接受自己的忙碌",
+  "protagonist_choice": "承诺尽快回家却在除夕午后陪李博阳去云彦昌家，进门先向云家女儿拜年",
+  "obstacle": "父母期待团圆、亲戚竞争性走动且领导家来客众多",
+  "opposing_force": "家庭情感与政治陪同的时间冲突",
+  "actions": [
+    "让家人先吃团圆饭，接受曲辉贴春联并协助整理",
+    "携李博阳前往云彦昌家参与除夕聚会",
+    "听见张虹提到云晓晴后主动打电话拜年"
+  ],
+  "reactions": [
+    "云彦昌圈层把李修远视作家人并对其特殊待遇产生挫败；家人理解其仕途忙碌"
+  ],
+  "turning_point": "李修远进云家如同回家，政治关系明显超过普通下属",
+  "gain": "稳住除夕核心圈层位置并扩大与云家女儿女婿的亲密度",
+  "cost": "牺牲父母除夕团聚并让亲戚围绕其权力重新排序",
+  "relationship_changes": [
+    "李修远与曲辉形成互助；云彦昌及家人对其亲近公开化"
+  ],
+  "information_changes": [
+    "袁强可能接任县委办主任，云家除夕客群显示权力网络"
+  ],
+  "character_state_changes": [
+    "李修远在第1389章的政治可见度、资源与责任随本章选择发生变化"
+  ],
+  "foreshadowing_created": [
+    "在云家客厅处理饮酒与工作汇报，展示三年晋升"
+  ],
+  "foreshadowing_resolved": [],
+  "world_rules_used": [
+    "体制内人情、行政资源与基层财政约束共同决定项目和晋升"
+  ],
+  "ending_change": "李修远进云家如同回家，政治关系明显超过普通下属",
+  "next_pressure": "在云家客厅处理饮酒与工作汇报，展示三年晋升",
+  "confidence": 0.9,
+  "status": "candidate_first_pass",
+  "independent_review": "pending",
+  "human_approved": false,
+  "training_eligible": false,
+  "notes": "完整非空正文首轮候选；不是独立二审，不进入正式训练库。"
+}

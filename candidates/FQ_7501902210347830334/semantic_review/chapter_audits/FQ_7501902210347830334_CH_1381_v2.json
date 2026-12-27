@@ -1,0 +1,56 @@
+{
+  "schema_version": "semantic_chapter_card.v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_1381",
+  "chapter_no": 1381,
+  "chapter_title": "竞争激烈",
+  "source_refs": [
+    {
+      "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+      "source_blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+      "start_line": 116361,
+      "end_line": 116439,
+      "read_scope": "full_nonblank_lines"
+    }
+  ],
+  "chapter_goal": "在副县长职位竞争中支持盟友并维持县市关系",
+  "protagonist_desire": "帮助邵志行争取副处，同时利用省城关系为自己和苏子莹未来铺路",
+  "protagonist_choice": "答应陪邵志行向云彦昌进言，连续给县级和县直领导送礼并前往省城跑关系",
+  "obstacle": "副县长名额由多方竞争且市里拥有主要决定权，乡里工作需远程安排",
+  "opposing_force": "干部晋升竞争、关系网络与礼物成本",
+  "actions": [
+    "在饭局中替邵志行向云彦昌说好话",
+    "连续拜访县领导、组织部和交通局等关键部门",
+    "把乡里工作交给王万禾后带苏子莹去省城"
+  ],
+  "reactions": [
+    "云彦昌明确表示竞争激烈；李修远开始安排省城拜访、买房买车"
+  ],
+  "turning_point": "刘福生退休使副县长职位空出，李修远把支持盟友和个人婚恋置产并行推进",
+  "gain": "盟友获得公开支持，省城关系维护和共同置业计划启动",
+  "cost": "高密度送礼、应酬和离岗削弱时间与廉政安全",
+  "relationship_changes": [
+    "李修远与邵志行、云彦昌互惠加强；苏子莹被纳入其长期未来"
+  ],
+  "information_changes": [
+    "副县长需上市委常委会，县内正科竞争者众多"
+  ],
+  "character_state_changes": [
+    "李修远在第1381章的政治可见度、资源与责任随本章选择发生变化"
+  ],
+  "foreshadowing_created": [
+    "省城拜访云晓晴、黄天阔、康宇轩、郭立军并购房"
+  ],
+  "foreshadowing_resolved": [],
+  "world_rules_used": [
+    "体制内人情、行政资源与基层财政约束共同决定项目和晋升"
+  ],
+  "ending_change": "刘福生退休使副县长职位空出，李修远把支持盟友和个人婚恋置产并行推进",
+  "next_pressure": "省城拜访云晓晴、黄天阔、康宇轩、郭立军并购房",
+  "confidence": 0.9,
+  "status": "candidate_first_pass",
+  "independent_review": "pending",
+  "human_approved": false,
+  "training_eligible": false,
+  "notes": "完整非空正文首轮候选；不是独立二审，不进入正式训练库。"
+}

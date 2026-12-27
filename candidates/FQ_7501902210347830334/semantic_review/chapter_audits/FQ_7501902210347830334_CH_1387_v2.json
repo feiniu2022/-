@@ -1,0 +1,56 @@
+{
+  "schema_version": "semantic_chapter_card.v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_1387",
+  "chapter_no": 1387,
+  "chapter_title": "打我，骂我！",
+  "source_refs": [
+    {
+      "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+      "source_blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+      "start_line": 116823,
+      "end_line": 116893,
+      "read_scope": "full_nonblank_lines"
+    }
+  ],
+  "chapter_goal": "利用春节值班安排为曲辉进入乡党委班子铺路",
+  "protagonist_desire": "把曲辉的忠诚转成可控的组织支持并消除旧日芥蒂",
+  "protagonist_choice": "将曲辉排入春节值班领导名单，明确告知年后有望入党委班子",
+  "obstacle": "曲辉曾在县政府办与其作对，提拔需要组织部程序和班子名额",
+  "opposing_force": "旧怨、组织程序与下属忠诚表演",
+  "actions": [
+    "以值班表释放党政班子信号",
+    "说明已和沈庆丰沟通七人班子调整",
+    "允许曲辉在办公室自扇耳光、认错并重新表态"
+  ],
+  "reactions": [
+    "曲辉激动鞠躬并自打耳光，承认过去错误，表示愿意担当"
+  ],
+  "turning_point": "曲辉用公开自责换得李修远确认提拔可能，旧怨开始消解",
+  "gain": "获得一个强烈依附、愿意执行的党政办骨干",
+  "cost": "提拔承诺提高曲辉期待并使李修远承担用人后果",
+  "relationship_changes": [
+    "曲辉由有芥蒂的下属转为公开效忠者"
+  ],
+  "information_changes": [
+    "春节值班表在乡里被视作领导名单；年后班子将扩为七人"
+  ],
+  "character_state_changes": [
+    "李修远在第1387章的政治可见度、资源与责任随本章选择发生变化"
+  ],
+  "foreshadowing_created": [
+    "李修远将带曲辉见沈庆丰并推进组织程序"
+  ],
+  "foreshadowing_resolved": [],
+  "world_rules_used": [
+    "体制内人情、行政资源与基层财政约束共同决定项目和晋升"
+  ],
+  "ending_change": "曲辉用公开自责换得李修远确认提拔可能，旧怨开始消解",
+  "next_pressure": "李修远将带曲辉见沈庆丰并推进组织程序",
+  "confidence": 0.9,
+  "status": "candidate_first_pass",
+  "independent_review": "pending",
+  "human_approved": false,
+  "training_eligible": false,
+  "notes": "完整非空正文首轮候选；不是独立二审，不进入正式训练库。"
+}

@@ -1,0 +1,57 @@
+{
+  "schema_version": "semantic_chapter_card.v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_1377",
+  "chapter_no": 1377,
+  "chapter_title": "变化和感受",
+  "source_refs": [
+    {
+      "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+      "source_blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+      "start_line": 116067,
+      "end_line": 116141,
+      "read_scope": "full_nonblank_lines"
+    }
+  ],
+  "chapter_goal": "守住龙挂沟乡财政底线并在年末人事变化中抢占先手",
+  "protagonist_desire": "不动用省道专款、暂缓债务，同时把沈庆丰升任组织部长转成自身人事资源",
+  "protagonist_choice": "接受界岭乡出资，要求财政专款专用并拖延旧账；第一时间赴县祝贺沈庆丰",
+  "obstacle": "乡财政无钱、债主集中催款、冬季停工且人事窗口即将打开",
+  "opposing_force": "现金流约束、责任转移与升迁竞争",
+  "actions": [
+    "以乡里困难解释不再分摊连接路并维持合作",
+    "要求赵慧兰贷款只能用于东平村省道",
+    "面对要账坚持拖延或推给前任签字",
+    "在沈庆丰上任后立即赶往县里请示"
+  ],
+  "reactions": [
+    "债主暂时无法逼款，第一场雪让工地停工；沈庆丰接受汇报安排"
+  ],
+  "turning_point": "冬雪暂停工程、县委组织部更换负责人，李修远获得人事窗口",
+  "gain": "专款保护和新组织部长关系同时建立",
+  "cost": "继续拖欠会损害信用，借前任已故推责缺乏长期正当性",
+  "relationship_changes": [
+    "李修远与沈庆丰关系从旧同事转为组织人事合作"
+  ],
+  "information_changes": [
+    "明年赵慧兰回县、陆平野和曲辉的人事安排需要组织部支持"
+  ],
+  "character_state_changes": [
+    "李修远在第1377章的政治可见度、资源与责任随本章选择发生变化"
+  ],
+  "foreshadowing_created": [
+    "拜访沈庆丰并争取副乡长与党政办主任安排"
+  ],
+  "foreshadowing_resolved": [],
+  "world_rules_used": [
+    "体制内人情、行政资源与基层财政约束共同决定项目和晋升"
+  ],
+  "ending_change": "冬雪暂停工程、县委组织部更换负责人，李修远获得人事窗口",
+  "next_pressure": "在沈庆丰办公室把祝贺转化为具体人事承诺",
+  "confidence": 0.9,
+  "status": "candidate_first_pass",
+  "independent_review": "pending",
+  "human_approved": false,
+  "training_eligible": false,
+  "notes": "完整非空正文首轮候选；不是独立二审，不进入正式训练库。"
+}

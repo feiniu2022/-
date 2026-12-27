@@ -1,0 +1,56 @@
+{
+  "schema_version": "semantic_chapter_card.v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_1384",
+  "chapter_no": 1384,
+  "chapter_title": "真是累了",
+  "source_refs": [
+    {
+      "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+      "source_blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+      "start_line": 116596,
+      "end_line": 116664,
+      "read_scope": "full_nonblank_lines"
+    }
+  ],
+  "chapter_goal": "在不承担错误投资建议责任的同时推进共同置业",
+  "protagonist_desire": "保持朋友关系并与苏子莹选到能被其家庭接受的住房",
+  "protagonist_choice": "不强迫康宇轩和郭立军割肉，只说明看空观点；推迟接苏子莹时间后开始看高端楼盘",
+  "obstacle": "股市走势无法确定且苏家可能发现恋情，置业选择受阶层和预算约束",
+  "opposing_force": "信息不对称、家庭审视与长期承诺",
+  "actions": [
+    "在饭局上表达对未来行情不乐观",
+    "以疲惫为由九点再接苏子莹",
+    "与苏子莹看房并淘汰普通或嘈杂楼盘"
+  ],
+  "reactions": [
+    "朋友礼貌收下礼物但不改投资；苏子莹父母从她早出晚归猜测有男友"
+  ],
+  "turning_point": "两人将高端河畔小区列为共同居所候选",
+  "gain": "避免对朋友造成直接投资责任，恋爱进入购房实操阶段",
+  "cost": "继续隐瞒恋情并承担置业资金和家长审视压力",
+  "relationship_changes": [
+    "苏子莹对李修远更信任但开始考虑向父母坦白；朋友保持原投资"
+  ],
+  "information_changes": [
+    "两人计划用一百万购房买车，苏父母已察觉异常"
+  ],
+  "character_state_changes": [
+    "李修远在第1384章的政治可见度、资源与责任随本章选择发生变化"
+  ],
+  "foreshadowing_created": [
+    "次日确定房源并面对苏家追问"
+  ],
+  "foreshadowing_resolved": [],
+  "world_rules_used": [
+    "体制内人情、行政资源与基层财政约束共同决定项目和晋升"
+  ],
+  "ending_change": "两人将高端河畔小区列为共同居所候选",
+  "next_pressure": "次日确定房源并面对苏家追问",
+  "confidence": 0.9,
+  "status": "candidate_first_pass",
+  "independent_review": "pending",
+  "human_approved": false,
+  "training_eligible": false,
+  "notes": "完整非空正文首轮候选；不是独立二审，不进入正式训练库。"
+}

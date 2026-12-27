@@ -1,0 +1,56 @@
+{
+  "schema_version": "semantic_chapter_card.v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_1380",
+  "chapter_no": 1380,
+  "chapter_title": "哪有企业？",
+  "source_refs": [
+    {
+      "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+      "source_blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+      "start_line": 116288,
+      "end_line": 116360,
+      "read_scope": "full_nonblank_lines"
+    }
+  ],
+  "chapter_goal": "在没有企业税源的乡镇完成过节福利并维持领导人情网络",
+  "protagonist_desire": "既给工作人员发福利稳住基层，又不减少过年给上级送礼的预算",
+  "protagonist_choice": "把广华建筑公司视为施工企业并接受王永华、陈广大送来的六万元，公开转入年底福利方案",
+  "obstacle": "乡里无正常企业、财政短缺且施工方送款可能构成隐性利益交换",
+  "opposing_force": "基层福利、领导礼序与项目承包关系",
+  "actions": [
+    "用企业过节费名义绕开取消福利的压力",
+    "当面推辞后接受两家施工企业的现金",
+    "让曲辉和陆平野制定并发放六万元福利"
+  ],
+  "reactions": [
+    "施工方获得表达人情的台阶，乡干部收到福利后普遍称赞李修远"
+  ],
+  "turning_point": "六万元被从施工方转成全乡福利，基层对李修远的支持明显上升",
+  "gain": "解决年终现金缺口并稳住基层士气",
+  "cost": "接受施工方现金带来廉政和审计风险，形成后续施工人情债",
+  "relationship_changes": [
+    "李修远与广华建筑公司关系从项目合作变为隐性互惠；干部更依赖其福利安排"
+  ],
+  "information_changes": [
+    "赵慧兰离任、党政办和副乡长人选将在年后调整"
+  ],
+  "character_state_changes": [
+    "李修远在第1380章的政治可见度、资源与责任随本章选择发生变化"
+  ],
+  "foreshadowing_created": [
+    "春节前后走访、礼品和施工方关系继续发酵"
+  ],
+  "foreshadowing_resolved": [],
+  "world_rules_used": [
+    "体制内人情、行政资源与基层财政约束共同决定项目和晋升"
+  ],
+  "ending_change": "六万元被从施工方转成全乡福利，基层对李修远的支持明显上升",
+  "next_pressure": "春节前走动领导并参与副县长职位竞争",
+  "confidence": 0.9,
+  "status": "candidate_first_pass",
+  "independent_review": "pending",
+  "human_approved": false,
+  "training_eligible": false,
+  "notes": "完整非空正文首轮候选；不是独立二审，不进入正式训练库。"
+}

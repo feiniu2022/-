@@ -1,0 +1,56 @@
+{
+  "schema_version": "semantic_chapter_card.v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_1376",
+  "chapter_no": 1376,
+  "chapter_title": "钱我们出了",
+  "source_refs": [
+    {
+      "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+      "source_blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+      "start_line": 116004,
+      "end_line": 116066,
+      "read_scope": "full_nonblank_lines"
+    }
+  ],
+  "chapter_goal": "在不正式承诺十公里项目的情况下促成县界连接路",
+  "protagonist_desire": "保持黎瑶的合作热情、免除龙挂沟乡部分资金并守住自身风险边界",
+  "protagonist_choice": "以会向两县及市交通部门反映为名给出无承诺支持，接受黎瑶提出由界岭乡承担连接路费用",
+  "obstacle": "黎瑶把李修远的关系背景当成项目希望，拒绝或收钱都会影响互信",
+  "opposing_force": "人情交换、财政压力与政治责任",
+  "actions": [
+    "接待西燕县交通局并借高铁站价值认同对方",
+    "用多层级协调的模糊说法替代明确承诺",
+    "在黎瑶主动提出出资后暂不拒绝"
+  ],
+  "reactions": [
+    "黎瑶把模糊表态理解为真心帮忙，主动承诺界岭乡出钱修四百米"
+  ],
+  "turning_point": "合作条件从请求关系支持变为对方先承担连接路成本",
+  "gain": "连接路资金压力被对方主动承担，谈判关系暂时稳定",
+  "cost": "接受无实质帮助却获得资金的交换会带来回款和声誉压力",
+  "relationship_changes": [
+    "黎瑶更加信任并依赖李修远；李修远开始盘算事后退钱以维持讲究"
+  ],
+  "information_changes": [
+    "连接高铁站仍是拖延策略，界岭乡出资建立了隐性人情账"
+  ],
+  "character_state_changes": [
+    "李修远在第1376章的政治可见度、资源与责任随本章选择发生变化"
+  ],
+  "foreshadowing_created": [
+    "黎瑶会继续追问项目，李修远需决定是否退回资金"
+  ],
+  "foreshadowing_resolved": [],
+  "world_rules_used": [
+    "体制内人情、行政资源与基层财政约束共同决定项目和晋升"
+  ],
+  "ending_change": "合作条件从请求关系支持变为对方先承担连接路成本",
+  "next_pressure": "处理出资后的财政安排并应对冬季停工与干部变动",
+  "confidence": 0.9,
+  "status": "candidate_first_pass",
+  "independent_review": "pending",
+  "human_approved": false,
+  "training_eligible": false,
+  "notes": "完整非空正文首轮候选；不是独立二审，不进入正式训练库。"
+}

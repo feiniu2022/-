@@ -1,0 +1,56 @@
+{
+  "schema_version": "semantic_chapter_card.v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_1375",
+  "chapter_no": 1375,
+  "chapter_title": "名声",
+  "source_refs": [
+    {
+      "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+      "source_blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+      "start_line": 115931,
+      "end_line": 116003,
+      "read_scope": "full_nonblank_lines"
+    }
+  ],
+  "chapter_goal": "在维持界岭乡关系的同时避免为失控项目背书",
+  "protagonist_desire": "拿到一公里道路的可行规划，判断十公里项目是否会损害自身名声",
+  "protagonist_choice": "不直接拒绝黎瑶，派王万禾调查项目并让交通局先做连接路规划，随后热情参加测量",
+  "obstacle": "黎瑶期待其动用关系，项目却缺乏县乡共识且李修远无法掌控施工质量",
+  "opposing_force": "政治声誉、项目责任与人情压力",
+  "actions": [
+    "分析十公里道路的必要性和责任边界",
+    "让王万禾调查黎瑶的背景、支持与反对者",
+    "请县交通局规划龙挂沟乡境内约四百米并赴现场测量"
+  ],
+  "reactions": [
+    "王万禾查明黎瑶几乎孤军推动，黎瑶因李修远热情赴约而继续期待"
+  ],
+  "turning_point": "调查确认项目在县里未过、界岭乡内部也不统一",
+  "gain": "把自身工作锁定在可控的一公里连接路，保留对外关系",
+  "cost": "用模糊承诺拖延黎瑶，未来仍可能被追问",
+  "relationship_changes": [
+    "李修远把王万禾当作外部信息侦查手；黎瑶更加重视其态度"
+  ],
+  "information_changes": [
+    "黎瑶原靠县委副书记但失去靠山，项目是她争政绩的个人推动"
+  ],
+  "character_state_changes": [
+    "李修远在第1375章的政治可见度、资源与责任随本章选择发生变化"
+  ],
+  "foreshadowing_created": [
+    "交通局测量和午宴将测试李修远如何表态"
+  ],
+  "foreshadowing_resolved": [],
+  "world_rules_used": [
+    "体制内人情、行政资源与基层财政约束共同决定项目和晋升"
+  ],
+  "ending_change": "调查确认项目在县里未过、界岭乡内部也不统一",
+  "next_pressure": "在测量现场应对黎瑶再次请求并处理资金问题",
+  "confidence": 0.9,
+  "status": "candidate_first_pass",
+  "independent_review": "pending",
+  "human_approved": false,
+  "training_eligible": false,
+  "notes": "完整非空正文首轮候选；不是独立二审，不进入正式训练库。"
+}

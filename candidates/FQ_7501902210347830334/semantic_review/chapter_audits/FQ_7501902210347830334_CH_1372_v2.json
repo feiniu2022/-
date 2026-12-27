@@ -1,0 +1,56 @@
+{
+  "schema_version": "semantic_chapter_card.v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_1372",
+  "chapter_no": 1372,
+  "chapter_title": "不错的结果",
+  "source_refs": [
+    {
+      "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+      "source_blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+      "start_line": 115716,
+      "end_line": 115790,
+      "read_scope": "full_nonblank_lines"
+    }
+  ],
+  "chapter_goal": "争取东大地至向阳村道路和通往高铁站的交通便利",
+  "protagonist_desire": "让龙挂沟乡居民借西燕县高铁站出行并以较低成本修通一公里道路",
+  "protagonist_choice": "耐心等待王安会面，提出道路、延伸道路和班车三项请求，接受各自修建与部分协助的折中方案",
+  "obstacle": "西燕县已有规划、县界责任不同且王安掌握是否协调的主动权",
+  "opposing_force": "跨县利益不对称与行政资源分配",
+  "actions": [
+    "在西燕县政府等待王安并先以贫困乡开场",
+    "提出向阳村至县城道路、班车及县界道路一起推进",
+    "接受王安打电话协调界岭乡并按县界各自施工"
+  ],
+  "reactions": [
+    "王安拒绝承诺县城道路却同意协调班车和县界路，李修远认可这是可接受结果"
+  ],
+  "turning_point": "王安明确支持县界道路并让李修远直接找界岭乡刘书记",
+  "gain": "取得西燕县县级协调入口和一公里道路的可执行路径",
+  "cost": "通往高铁站的整体方案未获承诺，龙挂沟乡仍需承担自身部分资金",
+  "relationship_changes": [
+    "李修远与王安建立一次具体人情交换；曲辉见证其克制不与门卫争执"
+  ],
+  "information_changes": [
+    "西燕县高铁西站临近完工但冬季停工；班车需黄塬县负责车辆运营"
+  ],
+  "character_state_changes": [
+    "李修远在第1372章的政治可见度、资源与责任随本章选择发生变化"
+  ],
+  "foreshadowing_created": [
+    "刘书记与界岭乡将决定实际配合程度"
+  ],
+  "foreshadowing_resolved": [],
+  "world_rules_used": [
+    "体制内人情、行政资源与基层财政约束共同决定项目和晋升"
+  ],
+  "ending_change": "王安明确支持县界道路并让李修远直接找界岭乡刘书记",
+  "next_pressure": "带着王安的电话前往界岭乡刘书记处",
+  "confidence": 0.9,
+  "status": "candidate_first_pass",
+  "independent_review": "pending",
+  "human_approved": false,
+  "training_eligible": false,
+  "notes": "完整非空正文首轮候选；不是独立二审，不进入正式训练库。"
+}

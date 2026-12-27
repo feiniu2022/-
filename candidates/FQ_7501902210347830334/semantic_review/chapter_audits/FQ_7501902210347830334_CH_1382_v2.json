@@ -1,0 +1,56 @@
+{
+  "schema_version": "semantic_chapter_card.v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_1382",
+  "chapter_no": 1382,
+  "chapter_title": "周一来接我",
+  "source_refs": [
+    {
+      "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+      "source_blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+      "start_line": 116440,
+      "end_line": 116520,
+      "read_scope": "full_nonblank_lines"
+    }
+  ],
+  "chapter_goal": "借省城拜访强化云彦昌家庭关系并试探陆远回县任职",
+  "protagonist_desire": "让自己成为云家在西川市的可靠晚辈，并为副县长人选增加隐性资源",
+  "protagonist_choice": "避开省委家属院门口与苏父母正面相遇，带礼物拜访云晓晴夫妇并用经济分析吹捧陆远",
+  "obstacle": "与苏子莹关系尚未公开，自己在云家仍需把握亲疏分寸",
+  "opposing_force": "身份差距、秘密恋情与家族政治网络",
+  "actions": [
+    "送苏子莹到家属院外后离开",
+    "向云晓晴汇报云彦昌夫妇近况并送烟酒土产",
+    "顺着陆远谈黄塬县转型，暗示其适合回县任副县长"
+  ],
+  "reactions": [
+    "云晓晴夫妇热情接待并接受礼物，陆远被捧得飘飘然"
+  ],
+  "turning_point": "云家省城亲属把李修远当作替他们照顾父母的可信关系人",
+  "gain": "与云家女儿女婿的关系明显加深并为陆远留下政治想象",
+  "cost": "持续送礼和隐瞒苏家关系的双重风险",
+  "relationship_changes": [
+    "李修远与云晓晴、陆远从领导亲属关系转为近似家人；苏子莹仍被隐瞒"
+  ],
+  "information_changes": [
+    "陆远对副县长职位有兴趣，苏子莹父母尚不知恋情"
+  ],
+  "character_state_changes": [
+    "李修远在第1382章的政治可见度、资源与责任随本章选择发生变化"
+  ],
+  "foreshadowing_created": [
+    "赴黄天阔处讲红色故事并参加省城饭局"
+  ],
+  "foreshadowing_resolved": [],
+  "world_rules_used": [
+    "体制内人情、行政资源与基层财政约束共同决定项目和晋升"
+  ],
+  "ending_change": "云家省城亲属把李修远当作替他们照顾父母的可信关系人",
+  "next_pressure": "赴黄天阔处讲红色故事并参加省城饭局",
+  "confidence": 0.9,
+  "status": "candidate_first_pass",
+  "independent_review": "pending",
+  "human_approved": false,
+  "training_eligible": false,
+  "notes": "完整非空正文首轮候选；不是独立二审，不进入正式训练库。"
+}

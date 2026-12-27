@@ -1,0 +1,56 @@
+{
+  "schema_version": "semantic_chapter_card.v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_1374",
+  "chapter_no": 1374,
+  "chapter_title": "两个乡的分量不一样",
+  "source_refs": [
+    {
+      "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+      "source_blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+      "start_line": 115862,
+      "end_line": 115930,
+      "read_scope": "full_nonblank_lines"
+    }
+  ],
+  "chapter_goal": "评估界岭乡道路合作的真实范围与政治代价",
+  "protagonist_desire": "在不先承诺的情况下争取一公里路并探清黎瑶能提供的条件",
+  "protagonist_choice": "用低姿态说明交通需求，接受黎瑶提出的十公里直达高铁站方案并继续试探",
+  "obstacle": "十公里道路远超原始请求，审批与资金均未落实",
+  "opposing_force": "项目包装、跨县利益和黎瑶对外援关系的期待",
+  "actions": [
+    "说明东大地群众去西燕县的实际困难",
+    "接受黎瑶提出的乡到高铁站直达道路设想",
+    "听取她以两个乡居民共同受益来提高项目分量的论证"
+  ],
+  "reactions": [
+    "黎瑶判断李修远背景深，要求他帮忙疏通审批；李修远保持表面赞成"
+  ],
+  "turning_point": "黎瑶把一公里连接路重新包装成两个乡共同争取的十公里项目",
+  "gain": "获得对方愿意承担连接路并争取整体工程的潜在方案",
+  "cost": "可能被卷入自己无法控制的十公里项目并承担声誉风险",
+  "relationship_changes": [
+    "黎瑶把李修远视为有省市关系的关键资源；李修远对黎瑶保持审慎"
+  ],
+  "information_changes": [
+    "项目在县市审批和资金上均有缺口，黎瑶背后支持者不明"
+  ],
+  "character_state_changes": [
+    "李修远在第1374章的政治可见度、资源与责任随本章选择发生变化"
+  ],
+  "foreshadowing_created": [
+    "调查黎瑶背景与项目阻力后再决定是否帮忙"
+  ],
+  "foreshadowing_resolved": [],
+  "world_rules_used": [
+    "体制内人情、行政资源与基层财政约束共同决定项目和晋升"
+  ],
+  "ending_change": "黎瑶把一公里连接路重新包装成两个乡共同争取的十公里项目",
+  "next_pressure": "核查高铁站道路项目的支持者、阻力和可行性",
+  "confidence": 0.9,
+  "status": "candidate_first_pass",
+  "independent_review": "pending",
+  "human_approved": false,
+  "training_eligible": false,
+  "notes": "完整非空正文首轮候选；不是独立二审，不进入正式训练库。"
+}

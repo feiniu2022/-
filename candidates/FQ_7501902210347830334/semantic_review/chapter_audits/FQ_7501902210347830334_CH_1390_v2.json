@@ -1,0 +1,56 @@
+{
+  "schema_version": "semantic_chapter_card.v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_1390",
+  "chapter_no": 1390,
+  "chapter_title": "三年的进步",
+  "source_refs": [
+    {
+      "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+      "source_blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+      "start_line": 117046,
+      "end_line": 117114,
+      "read_scope": "full_nonblank_lines"
+    }
+  ],
+  "chapter_goal": "在云彦昌除夕圈层中展示已从秘书成长为可代表云家的干部",
+  "protagonist_desire": "让云书记认可龙挂沟乡成果并用云家亲密度提升自身政治话语权",
+  "protagonist_choice": "以云晓晴要求为名限制云彦昌饮酒，向在场干部汇报张家寨慰问并呈上乡土特产",
+  "obstacle": "来客多且职位竞争激烈，既要谦逊又要显出与云家的特殊关系",
+  "opposing_force": "圈层座次、领导健康与政绩叙事",
+  "actions": [
+    "接受袁强让座并以党校校长称呼给足体面",
+    "代云家女儿劝云彦昌少喝酒并在必要时挡酒",
+    "汇报张家寨灾后生活和群众土特产"
+  ],
+  "reactions": [
+    "众人默认其有权代云彦昌作主，云彦昌被乡亲心意打动；亲戚因其权势而卷入走动"
+  ],
+  "turning_point": "三年内从拎包秘书到能代表云家管酒、汇报政绩的核心亲信",
+  "gain": "获得圈层公开承认与云彦昌对基层成果的情感认可",
+  "cost": "更高可见度带来站队、挡酒和家族人情义务",
+  "relationship_changes": [
+    "李修远与云彦昌从上下级近似亲属；云家圈层默认其特殊地位"
+  ],
+  "information_changes": [
+    "龙挂沟乡灾后重建已成为云彦昌可对外讲述的政绩；袁强可能进县委办"
+  ],
+  "character_state_changes": [
+    "李修远在第1390章的政治可见度、资源与责任随本章选择发生变化"
+  ],
+  "foreshadowing_created": [
+    "春节后干部调整及李修远继续在云系和苏家之间上升"
+  ],
+  "foreshadowing_resolved": [],
+  "world_rules_used": [
+    "体制内人情、行政资源与基层财政约束共同决定项目和晋升"
+  ],
+  "ending_change": "三年内从拎包秘书到能代表云家管酒、汇报政绩的核心亲信",
+  "next_pressure": "春节后干部调整及李修远继续在云系和苏家之间上升",
+  "confidence": 0.9,
+  "status": "candidate_first_pass",
+  "independent_review": "pending",
+  "human_approved": false,
+  "training_eligible": false,
+  "notes": "完整非空正文首轮候选；不是独立二审，不进入正式训练库。"
+}

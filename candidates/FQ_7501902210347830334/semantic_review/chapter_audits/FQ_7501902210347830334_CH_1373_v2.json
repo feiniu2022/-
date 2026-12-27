@@ -1,0 +1,56 @@
+{
+  "schema_version": "semantic_chapter_card.v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_1373",
+  "chapter_no": 1373,
+  "chapter_title": "懂规矩",
+  "source_refs": [
+    {
+      "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+      "source_blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+      "start_line": 115791,
+      "end_line": 115861,
+      "read_scope": "full_nonblank_lines"
+    }
+  ],
+  "chapter_goal": "把王安的县级支持转成界岭乡的实际配合",
+  "protagonist_desire": "在不显得拿县长压人的情况下锁定道路协作并维护跨县关系",
+  "protagonist_choice": "感谢王安并承诺未来回报，按礼数请饭；接受刘书记将事情交给乡长黎瑶处理",
+  "obstacle": "界岭乡是县界现场主体，临退休书记偏稳且对外县干部没有天然义务",
+  "opposing_force": "地方关系、退休心态与人情礼序",
+  "actions": [
+    "向王安表达感谢并多次提出请饭",
+    "不与西燕县门卫和刘书记计较，顺势访问界岭乡",
+    "在刘书记安排下转入黎瑶办公室具体协商"
+  ],
+  "reactions": [
+    "王安认可其懂规矩但推迟饭局；刘书记热情接待并让黎瑶负责"
+  ],
+  "turning_point": "道路谈判从县长层面下沉到黎瑶手中",
+  "gain": "获得界岭乡实际谈判对象和一顿正式协调饭局",
+  "cost": "欠下王安人情并必须承担外县基层关系维护成本",
+  "relationship_changes": [
+    "李修远与王安形成互惠预期；刘书记和黎瑶对其态度转为合作"
+  ],
+  "information_changes": [
+    "王安支持是基于旧接待人情和对李修远潜力的判断"
+  ],
+  "character_state_changes": [
+    "李修远在第1373章的政治可见度、资源与责任随本章选择发生变化"
+  ],
+  "foreshadowing_created": [
+    "黎瑶会提出更大范围的高铁站道路诉求"
+  ],
+  "foreshadowing_resolved": [],
+  "world_rules_used": [
+    "体制内人情、行政资源与基层财政约束共同决定项目和晋升"
+  ],
+  "ending_change": "道路谈判从县长层面下沉到黎瑶手中",
+  "next_pressure": "与黎瑶协商道路并判断其真正目标",
+  "confidence": 0.9,
+  "status": "candidate_first_pass",
+  "independent_review": "pending",
+  "human_approved": false,
+  "training_eligible": false,
+  "notes": "完整非空正文首轮候选；不是独立二审，不进入正式训练库。"
+}
