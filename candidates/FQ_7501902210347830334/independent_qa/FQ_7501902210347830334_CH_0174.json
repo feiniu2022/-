@@ -1,0 +1,78 @@
+{
+  "qa_type": "independent_qa",
+  "qa_version": "independent_qa_v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0174",
+  "chapter_no": 174,
+  "chapter_title": "第174章 底气和勇气",
+  "status": "needs_revision",
+  "training_eligible": false,
+  "original_card_untouched": true,
+  "source": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "line_range": [
+      15740,
+      15832
+    ],
+    "source_refs_boundary": {
+      "status": "verified",
+      "evidence": "章节首行=15740、末行=15832；与授权源blob一致，范围未跨章。"
+    }
+  },
+  "compared_records": {
+    "candidate_card_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0174.json",
+    "candidate_card_baseline_commit": "c51828cbda6b5513272b48309f87f7b7203b8911",
+    "primary_audit_path": "candidates/FQ_7501902210347830334/semantic_review/chapter_audits/FQ_7501902210347830334_CH_0174.json",
+    "primary_audit_status": "primary_source_evidence_audit",
+    "primary_audit_semantic_match": "supported_by_source_context"
+  },
+  "field_evidence": {
+    "protagonist_and_action": {
+      "status": "supported",
+      "evidence": "李修远承认本地经验来源，云彦昌两次阅读后肯定稿件，并把三年煤渣山种花园目标作为共同赌注。"
+    },
+    "obstacle_or_resistance": {
+      "status": "supported",
+      "evidence": "矿村污染、财政和治理协调尚未解决；公开承诺会把失败成本绑定到二人。"
+    },
+    "gain_cost": {
+      "status": "supported",
+      "evidence": "取得县长的工作信任和明确中期主线，获得继续调查的正当性。 代价：三年目标成为不可轻易撤回的政策承诺，庞志峰也听见并可能据此判断权力关系。"
+    },
+    "relationship_change": {
+      "status": "supported",
+      "evidence": "李修远与云彦昌形成共同承担目标的绑定；庞志峰旁听到信任和赌注。"
+    },
+    "information_change": {
+      "status": "supported",
+      "evidence": "李修远、云彦昌知道赌注，庞志峰只知道谈话内容，不代表全县已接受可行性。"
+    },
+    "ending_change": {
+      "status": "supported",
+      "evidence": "稿件得到领导肯定，矿村示范村目标被说出口，后续需用资料和行动证明。"
+    },
+    "next_pressure": {
+      "status": "supported",
+      "evidence": "继续考察中心镇、收集数据，且要应对办公室权力反应。"
+    },
+    "character_knowledge_scope": {
+      "status": "supported",
+      "evidence": "不把三年期限当作已验证结果，也不把庞志峰的震惊当社会共识。"
+    },
+    "future_information_leakage": {
+      "status": "none_detected",
+      "evidence": "没有把下一章及更后续任命、调查结论、项目成败或人物最终态度提前写入本章事实。"
+    }
+  },
+  "candidate_card_gaps": [
+    "首轮chapter_card主要由章名和通用模板占位，未准确记录本章主动选择、具体阻力、收益/代价、关系与信息变化、章末状态、下一压力及角色知情边界。"
+  ],
+  "decision": {
+    "reason": "授权源行范围、首轮primary audit与本次独立语义复核一致；但原结构卡仍是章名驱动的泛化占位，未覆盖本次要求的完整字段，因此标记needs_revision，不修改原卡，不进入训练库。",
+    "source_conflict": false,
+    "failure": false
+  }
+}
