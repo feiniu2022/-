@@ -1,0 +1,37 @@
+{
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0481",
+  "physical_sequence": 481,
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "chapter_first_line": 44399,
+    "chapter_last_line": 44489,
+    "evidence_lines": [
+      44409,
+      44429,
+      44449,
+      44485
+    ]
+  },
+  "comparison": {
+    "candidate_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0481.json",
+    "candidate_commit": "09248c2d04ca62967d23967b92de1a0ca5a36271",
+    "baseline_status": "candidate_needs_model_review"
+  },
+  "observed": {
+    "perspective_or_decision_owner": "李修远／田宏／王志涛",
+    "choice_and_obstacle": "李修远把村民动员大会、工程拆分和资金安排分别交给不同的人，并主动促成王志涛与卢婷相亲；表面是工作分工和生活撮合，叙事同时显示他在寻找党委班子盟友。",
+    "consequence_or_change": "任务被分散到三个村干部，工程前期继续推进；王志涛与卢婷的关系线被启动，卢振海的家庭关系被纳入后续政治联络。"
+  },
+  "interpretation": {
+    "certainty_boundary_or_cost": "分工公平是可见管理动作；把相亲当作结盟手段是文本叙述支持的动机推断，尚未形成正式支持。",
+    "possible_writing_rule": "用生活安排承载政治布局，使人物选择同时改变工程执行和班子关系。"
+  },
+  "verification_scope": "本批按完整章节范围定位来源证据；语义判断是有来源的初审，不是逐句独立二审。",
+  "review_status": "primary_source_evidence_audit",
+  "independent_review": "pending",
+  "training_eligible": false,
+  "human_approved": false
+}
