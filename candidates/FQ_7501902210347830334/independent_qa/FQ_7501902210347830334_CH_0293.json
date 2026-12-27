@@ -1,0 +1,98 @@
+{
+  "qa_type": "independent_qa",
+  "qa_version": "independent_qa_v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0293",
+  "chapter_no": 293,
+  "chapter_title": "第293章 怪味",
+  "status": "needs_revision",
+  "training_eligible": false,
+  "original_card_untouched": true,
+  "source": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "line_range": [
+      26837,
+      26937
+    ],
+    "source_refs_boundary": {
+      "status": "verified",
+      "evidence": "章节首行=26837、末行=26937；与授权源main blob一致，范围未跨章。"
+    }
+  },
+  "compared_records": {
+    "candidate_card_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0293.json",
+    "candidate_card_baseline_commit": "b46ff0b000940b3f6cb5bf08766162cb66d95ff1",
+    "primary_audit_path": "candidates/FQ_7501902210347830334/semantic_review/chapter_audits/FQ_7501902210347830334_CH_0293.json",
+    "primary_audit_status": "primary_source_evidence_audit",
+    "primary_audit_semantic_match": "supported_by_source_context",
+    "primary_audit_commit": "5c2e8073dbf42bb61f28fa1ebdca0e9c601043d6"
+  },
+  "field_evidence": {
+    "perspective_or_decision_owner": {
+      "status": "supported",
+      "evidence": "李修远／李清清／张志豪／周俊良"
+    },
+    "protagonist_and_action": {
+      "status": "supported",
+      "evidence": "李修远追问煤林村传闻，要求姐夫联系村民并隐瞒自己身份，以走亲访友方式入村；带两瓶酒作拜访礼，现场闻到怪味并向周俊良了解家庭和项目。"
+    },
+    "obstacle_or_resistance": {
+      "status": "supported",
+      "evidence": "目前只有亲属转述，李修远缺证据且可能惊动镇村；身份曝光会影响村民真实表达。"
+    },
+    "action_reaction": {
+      "status": "supported",
+      "evidence": "张志豪联系周俊良并带路；周俊良先客套后接受来访，带两人查看村内情况；李修远保持普通亲戚身份。"
+    },
+    "gain_cost": {
+      "status": "supported",
+      "evidence": "获得村民第一手入口、确认村里确有怪味并看到贫困家庭；代价是暗访方式和送礼都可能造成信息偏差，尚未核实工程责任。"
+    },
+    "relationship_change": {
+      "status": "supported",
+      "evidence": "李修远与姐夫形成调查协作；周俊良把他当朋友亲戚接待，并未知道其县政府身份。"
+    },
+    "information_change": {
+      "status": "supported",
+      "evidence": "李修远知道污染传闻值得查、周俊良家境与妻病；周俊良只知道‘小舅子’，不知道调查目的。"
+    },
+    "ending_change": {
+      "status": "supported",
+      "evidence": "三人开始沿村查看并追问怪味来源，章末仍在取证开端。"
+    },
+    "next_pressure": {
+      "status": "supported",
+      "evidence": "要到淤泥堆放点和黑水河实地核验，并判断是否强行摊派。"
+    },
+    "character_knowledge_scope": {
+      "status": "supported",
+      "evidence": "李修远知道污染传闻值得查、周俊良家境与妻病；周俊良只知道‘小舅子’，不知道调查目的。"
+    },
+    "future_information_leakage": {
+      "status": "none_detected",
+      "evidence": "复核本章完整正文及相邻章边界，未发现把未发生的后续结果写入chapter_card；正文边界闭合。"
+    },
+    "reversal_or_out_of_order": {
+      "status": "none_detected",
+      "evidence": "章节首尾行=26837-26937与授权源一致，未发现倒置、越章或跨章拼接。"
+    },
+    "source_refs_boundary": {
+      "status": "verified",
+      "evidence": "章节首行=26837、末行=26937；与授权源main blob一致，范围未跨章。"
+    }
+  },
+  "candidate_card_gaps": [
+    "首轮chapter_card主要由章名和通用模板占位，未准确记录本章主动选择/行动反应、具体阻力、收益与代价、关系和信息变化、章末状态、下一压力、角色知情边界。"
+  ],
+  "primary_audit_notes": [
+    "primary audit与正文方向一致；‘村民说法仍需核验’是本章关键边界。"
+  ],
+  "decision": {
+    "reason": "授权源行范围与primary audit一致；逐章读取正文后，首轮结构卡仍是章名驱动的泛化占位，未覆盖本次要求的完整字段，因此标记needs_revision，不修改原卡，不进入训练库。",
+    "source_conflict": false,
+    "failure": false
+  }
+}

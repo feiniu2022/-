@@ -1,0 +1,98 @@
+{
+  "qa_type": "independent_qa",
+  "qa_version": "independent_qa_v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0309",
+  "chapter_no": 309,
+  "chapter_title": "第309章 感动",
+  "status": "needs_revision",
+  "training_eligible": false,
+  "original_card_untouched": true,
+  "source": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "line_range": [
+      28343,
+      28449
+    ],
+    "source_refs_boundary": {
+      "status": "verified",
+      "evidence": "章节首行=28343、末行=28449；与授权源main blob一致，范围未跨章。"
+    }
+  },
+  "compared_records": {
+    "candidate_card_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0309.json",
+    "candidate_card_baseline_commit": "b46ff0b000940b3f6cb5bf08766162cb66d95ff1",
+    "primary_audit_path": "candidates/FQ_7501902210347830334/semantic_review/chapter_audits/FQ_7501902210347830334_CH_0309.json",
+    "primary_audit_status": "primary_source_evidence_audit",
+    "primary_audit_semantic_match": "partially_supported_with_boundary_note",
+    "primary_audit_commit": "82266daaec39b7c485336137d59fae60a742d790"
+  },
+  "field_evidence": {
+    "perspective_or_decision_owner": {
+      "status": "supported",
+      "evidence": "李修远／王志涛／黄伟／张兴国"
+    },
+    "protagonist_and_action": {
+      "status": "supported",
+      "evidence": "王志涛被李修远的赴宴承诺感动并通知张兴国；李修远拒绝坐张兴国派来的车，改让综合科副科长黄伟开车，带王志涛赴饭局并安排座次。"
+    },
+    "obstacle_or_resistance": {
+      "status": "supported",
+      "evidence": "李修远要帮朋友却不能接受过于显眼的接送，王志涛与黄伟关系尴尬，饭局目的仍未公开谈。"
+    },
+    "action_reaction": {
+      "status": "supported",
+      "evidence": "王志涛取钱准备付账并主动倒酒；黄伟以司机身份喝茶；张兴国在包间门口迎接，李修远不坐主位。"
+    },
+    "gain_cost": {
+      "status": "supported",
+      "evidence": "李修远保持名声和谈判气场，团队出场层次被建立；代价是带黄伟和王志涛进入敏感饭局，关系和责任暴露。"
+    },
+    "relationship_change": {
+      "status": "supported",
+      "evidence": "王志涛从被帮者转为主动承担饭局礼数；黄伟作为可用班底加入；张兴国主动放低姿态。"
+    },
+    "information_change": {
+      "status": "supported",
+      "evidence": "到章末各方只完成入席和寒暄，张兴国尚未说明求情内容；职务交换仍未谈。"
+    },
+    "ending_change": {
+      "status": "supported",
+      "evidence": "酒菜上桌，王志涛开始倒酒，真正的谈判留到下一章。"
+    },
+    "next_pressure": {
+      "status": "supported",
+      "evidence": "张兴国将以项目责任和王志涛岗位为话题求助，李修远需要设条件。"
+    },
+    "character_knowledge_scope": {
+      "status": "supported",
+      "evidence": "到章末各方只完成入席和寒暄，张兴国尚未说明求情内容；职务交换仍未谈。"
+    },
+    "future_information_leakage": {
+      "status": "none_detected",
+      "evidence": "复核本章完整正文及相邻章边界，未发现把未发生的后续结果写入chapter_card；正文边界闭合。"
+    },
+    "reversal_or_out_of_order": {
+      "status": "none_detected",
+      "evidence": "章节首尾行=28343-28449与授权源一致，未发现倒置、越章或跨章拼接。"
+    },
+    "source_refs_boundary": {
+      "status": "verified",
+      "evidence": "章节首行=28343、末行=28449；与授权源main blob一致，范围未跨章。"
+    }
+  },
+  "candidate_card_gaps": [
+    "首轮chapter_card主要由章名和通用模板占位，未准确记录本章主动选择/行动反应、具体阻力、收益与代价、关系和信息变化、章末状态、下一压力、角色知情边界。"
+  ],
+  "primary_audit_notes": [
+    "primary audit的出场/座次判断有依据；‘张兴国仍想用职务换支持’来自上下文推断，章内尚未明说，不应当作已兑现事实。"
+  ],
+  "decision": {
+    "reason": "授权源行范围与primary audit存在边界/语义过度；逐章读取正文后，首轮结构卡仍是章名驱动的泛化占位，未覆盖本次要求的完整字段，因此标记needs_revision，不修改原卡，不进入训练库。",
+    "source_conflict": false,
+    "failure": false
+  }
+}

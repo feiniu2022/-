@@ -1,0 +1,98 @@
+{
+  "qa_type": "independent_qa",
+  "qa_version": "independent_qa_v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0303",
+  "chapter_no": 303,
+  "chapter_title": "第303章 名师出高徒",
+  "status": "needs_revision",
+  "training_eligible": false,
+  "original_card_untouched": true,
+  "source": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "line_range": [
+      27781,
+      27873
+    ],
+    "source_refs_boundary": {
+      "status": "verified",
+      "evidence": "章节首行=27781、末行=27873；与授权源main blob一致，范围未跨章。"
+    }
+  },
+  "compared_records": {
+    "candidate_card_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0303.json",
+    "candidate_card_baseline_commit": "b46ff0b000940b3f6cb5bf08766162cb66d95ff1",
+    "primary_audit_path": "candidates/FQ_7501902210347830334/semantic_review/chapter_audits/FQ_7501902210347830334_CH_0303.json",
+    "primary_audit_status": "primary_source_evidence_audit",
+    "primary_audit_semantic_match": "supported_by_source_context",
+    "primary_audit_commit": "82266daaec39b7c485336137d59fae60a742d790"
+  },
+  "field_evidence": {
+    "perspective_or_decision_owner": {
+      "status": "supported",
+      "evidence": "张兴国／侯鹏／王志涛／李修远／云彦昌"
+    },
+    "protagonist_and_action": {
+      "status": "supported",
+      "evidence": "张兴国和侯鹏商量通过政府办关系打听李修远；李修远向云彦昌报告二人检讨请求，随后陪县长打羽毛球；张兴国转而到王志涛家拜访。"
+    },
+    "obstacle_or_resistance": {
+      "status": "supported",
+      "evidence": "中心镇主官见不到县长，缺少李修远的私人关系入口；王志涛与李修远旧交但当前职位差距扩大。"
+    },
+    "action_reaction": {
+      "status": "supported",
+      "evidence": "云彦昌仍不愿见张侯，改约运动；张兴国找王志涛作为中间人，王志涛惊讶且有旧日被拒的芥蒂。"
+    },
+    "gain_cost": {
+      "status": "supported",
+      "evidence": "张兴国找到潜在人脉入口，王志涛被重新赋予中间人价值；代价是王志涛可能被卷入中心镇案和关系交换。"
+    },
+    "relationship_change": {
+      "status": "supported",
+      "evidence": "张兴国→王志涛→李修远的链路形成；李修远与云彦昌维持信任但不知张已上门。"
+    },
+    "information_change": {
+      "status": "supported",
+      "evidence": "张兴国只知道需要接近李修远，不知道王志涛是否能说服他；王志涛未答应邀请。"
+    },
+    "ending_change": {
+      "status": "supported",
+      "evidence": "王志涛认出张兴国并准备应对，饭局和调动请求尚未提出。"
+    },
+    "next_pressure": {
+      "status": "supported",
+      "evidence": "张兴国会以职位承诺换王志涛邀请，李修远将面临朋友请求。"
+    },
+    "character_knowledge_scope": {
+      "status": "supported",
+      "evidence": "张兴国只知道需要接近李修远，不知道王志涛是否能说服他；王志涛未答应邀请。"
+    },
+    "future_information_leakage": {
+      "status": "none_detected",
+      "evidence": "复核本章完整正文及相邻章边界，未发现把未发生的后续结果写入chapter_card；正文边界闭合。"
+    },
+    "reversal_or_out_of_order": {
+      "status": "none_detected",
+      "evidence": "章节首尾行=27781-27873与授权源一致，未发现倒置、越章或跨章拼接。"
+    },
+    "source_refs_boundary": {
+      "status": "verified",
+      "evidence": "章节首行=27781、末行=27873；与授权源main blob一致，范围未跨章。"
+    }
+  },
+  "candidate_card_gaps": [
+    "首轮chapter_card主要由章名和通用模板占位，未准确记录本章主动选择/行动反应、具体阻力、收益与代价、关系和信息变化、章末状态、下一压力、角色知情边界。"
+  ],
+  "primary_audit_notes": [
+    "primary audit的‘关系网络反向运作’支持；不应把王志涛写成已答应中间人任务。"
+  ],
+  "decision": {
+    "reason": "授权源行范围与primary audit一致；逐章读取正文后，首轮结构卡仍是章名驱动的泛化占位，未覆盖本次要求的完整字段，因此标记needs_revision，不修改原卡，不进入训练库。",
+    "source_conflict": false,
+    "failure": false
+  }
+}

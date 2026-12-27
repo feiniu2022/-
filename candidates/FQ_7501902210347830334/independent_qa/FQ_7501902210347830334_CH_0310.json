@@ -1,0 +1,98 @@
+{
+  "qa_type": "independent_qa",
+  "qa_version": "independent_qa_v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0310",
+  "chapter_no": 310,
+  "chapter_title": "第310章 我听错了？",
+  "status": "needs_revision",
+  "training_eligible": false,
+  "original_card_untouched": true,
+  "source": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "line_range": [
+      28450,
+      28540
+    ],
+    "source_refs_boundary": {
+      "status": "verified",
+      "evidence": "章节首行=28450、末行=28540；与授权源main blob一致，范围未跨章。"
+    }
+  },
+  "compared_records": {
+    "candidate_card_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0310.json",
+    "candidate_card_baseline_commit": "b46ff0b000940b3f6cb5bf08766162cb66d95ff1",
+    "primary_audit_path": "candidates/FQ_7501902210347830334/semantic_review/chapter_audits/FQ_7501902210347830334_CH_0310.json",
+    "primary_audit_status": "primary_source_evidence_audit",
+    "primary_audit_semantic_match": "contradicted_by_chapter_boundary",
+    "primary_audit_commit": "82266daaec39b7c485336137d59fae60a742d790"
+  },
+  "field_evidence": {
+    "perspective_or_decision_owner": {
+      "status": "supported",
+      "evidence": "张兴国／李修远／王志涛／黄伟"
+    },
+    "protagonist_and_action": {
+      "status": "supported",
+      "evidence": "饭局上张兴国向李修远道歉并请求替他向云彦昌解释，李修远指出指导委员会责任和清淤项目压力，答应在确认张兴国未参与前提下寻找解释机会；张兴国提出党政办副主任，李修远反问听说的是主任。"
+    },
+    "obstacle_or_resistance": {
+      "status": "supported",
+      "evidence": "张兴国既要撇清纪委责任又要取得县长见面机会，李修远不能无条件背书；王志涛岗位成为谈判筹码。"
+    },
+    "action_reaction": {
+      "status": "supported",
+      "evidence": "张兴国自罚、求情并承诺人格担保；李修远保持条件式支持；听到‘副主任’后放下酒杯抬价，张兴国意识到不是听错而是要主任。"
+    },
+    "gain_cost": {
+      "status": "supported",
+      "evidence": "李修远把朋友帮忙转为有条件的组织谈判，并抬高王志涛岗位预期；代价是公开介入涉案乡镇关系，张兴国未必能兑现。"
+    },
+    "relationship_change": {
+      "status": "supported",
+      "evidence": "张兴国从求见者变成被李修远设条件的谈判者；王志涛仍处于被谈判位置，黄伟保持旁观。"
+    },
+    "information_change": {
+      "status": "supported",
+      "evidence": "本章只确认张兴国自称未参与、李修远提出主任要求；是否兑现、是否见县长留待后章。"
+    },
+    "ending_change": {
+      "status": "supported",
+      "evidence": "张兴国听出‘听说是主任’的真实要求，包间陷入安静，谈判未完。"
+    },
+    "next_pressure": {
+      "status": "supported",
+      "evidence": "张兴国要回应主任要求并继续谈条件，不能提前写成已任命或已达成。"
+    },
+    "character_knowledge_scope": {
+      "status": "supported",
+      "evidence": "本章只确认张兴国自称未参与、李修远提出主任要求；是否兑现、是否见县长留待后章。"
+    },
+    "future_information_leakage": {
+      "status": "detected_in_primary_audit",
+      "evidence": "primary audit把‘经发办主任作为实际条件/谈判完成’提前到章后；源文只到提出要求并停在未决，标记future_leakage_in_primary_audit。"
+    },
+    "reversal_or_out_of_order": {
+      "status": "none_detected",
+      "evidence": "章节首尾行=28450-28540与授权源一致，未发现倒置、越章或跨章拼接。"
+    },
+    "source_refs_boundary": {
+      "status": "verified",
+      "evidence": "章节首行=28450、末行=28540；与授权源main blob一致，范围未跨章。"
+    }
+  },
+  "candidate_card_gaps": [
+    "首轮chapter_card主要由章名和通用模板占位，未准确记录本章主动选择/行动反应、具体阻力、收益与代价、关系和信息变化、章末状态、下一压力、角色知情边界。"
+  ],
+  "primary_audit_notes": [
+    "primary audit把‘经发办主任作为实际条件/谈判完成’提前到章后；源文只到提出要求并停在未决，标记future_leakage_in_primary_audit。"
+  ],
+  "decision": {
+    "reason": "授权源行范围与primary audit存在边界/语义过度；逐章读取正文后，首轮结构卡仍是章名驱动的泛化占位，未覆盖本次要求的完整字段，因此标记needs_revision，不修改原卡，不进入训练库。",
+    "source_conflict": false,
+    "failure": false
+  }
+}

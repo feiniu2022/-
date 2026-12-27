@@ -1,0 +1,98 @@
+{
+  "qa_type": "independent_qa",
+  "qa_version": "independent_qa_v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0291",
+  "chapter_no": 291,
+  "chapter_title": "第291章 艰苦朴素",
+  "status": "needs_revision",
+  "training_eligible": false,
+  "original_card_untouched": true,
+  "source": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "line_range": [
+      26631,
+      26743
+    ],
+    "source_refs_boundary": {
+      "status": "verified",
+      "evidence": "章节首行=26631、末行=26743；与授权源main blob一致，范围未跨章。"
+    }
+  },
+  "compared_records": {
+    "candidate_card_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0291.json",
+    "candidate_card_baseline_commit": "b46ff0b000940b3f6cb5bf08766162cb66d95ff1",
+    "primary_audit_path": "candidates/FQ_7501902210347830334/semantic_review/chapter_audits/FQ_7501902210347830334_CH_0291.json",
+    "primary_audit_status": "primary_source_evidence_audit",
+    "primary_audit_semantic_match": "supported_by_source_context",
+    "primary_audit_commit": "5c2e8073dbf42bb61f28fa1ebdca0e9c601043d6"
+  },
+  "field_evidence": {
+    "perspective_or_decision_owner": {
+      "status": "supported",
+      "evidence": "李修远／刘福生／云彦昌／县政府办同僚"
+    },
+    "protagonist_and_action": {
+      "status": "supported",
+      "evidence": "刘福生在看过张革材料后签完积压文件，接受按程序处理王来庆，并答应以‘艰苦朴素’为由坐公交去市里；李修远随后把结果交给同事并向云彦昌汇报。"
+    },
+    "obstacle_or_resistance": {
+      "status": "supported",
+      "evidence": "副县长级别与怒气、司机问题和张革材料的潜在反查风险，使李修远必须让对方体面收场。"
+    },
+    "action_reaction": {
+      "status": "supported",
+      "evidence": "刘福生由踢门发火转为赔笑离开；围观同僚震惊；云彦昌认可李修远手腕并说未来可外放，但只是两年后的可能。"
+    },
+    "gain_cost": {
+      "status": "supported",
+      "evidence": "取得签字、司机处理和车辆安排三项即时成果，个人在政府办的威势上升；代价是与刘福生结怨并承担越级施压的声誉风险。"
+    },
+    "relationship_change": {
+      "status": "supported",
+      "evidence": "同僚由旁观新人改看成有手段的政府办领导；刘福生被迫把冲突包装成自我纠错。"
+    },
+    "information_change": {
+      "status": "supported",
+      "evidence": "李修远、刘福生、云彦昌知道材料与谈判实质；旁观同僚只看到刘福生笑脸离开，不知材料内容。"
+    },
+    "ending_change": {
+      "status": "supported",
+      "evidence": "刘福生签字并离开，李修远拿着结果回到办公室，短期冲突结算但余波刚开始。"
+    },
+    "next_pressure": {
+      "status": "supported",
+      "evidence": "政府办将围观并重新评估李修远，刘福生的面子和后续关系仍是压力。"
+    },
+    "character_knowledge_scope": {
+      "status": "supported",
+      "evidence": "李修远、刘福生、云彦昌知道材料与谈判实质；旁观同僚只看到刘福生笑脸离开，不知材料内容。"
+    },
+    "future_information_leakage": {
+      "status": "none_detected",
+      "evidence": "复核本章完整正文及相邻章边界，未发现把未发生的后续结果写入chapter_card；正文边界闭合。"
+    },
+    "reversal_or_out_of_order": {
+      "status": "none_detected",
+      "evidence": "章节首尾行=26631-26743与授权源一致，未发现倒置、越章或跨章拼接。"
+    },
+    "source_refs_boundary": {
+      "status": "verified",
+      "evidence": "章节首行=26631、末行=26743；与授权源main blob一致，范围未跨章。"
+    }
+  },
+  "candidate_card_gaps": [
+    "首轮chapter_card主要由章名和通用模板占位，未准确记录本章主动选择/行动反应、具体阻力、收益与代价、关系和信息变化、章末状态、下一压力、角色知情边界。"
+  ],
+  "primary_audit_notes": [
+    "primary audit基本受正文支持；‘外放’在本章只是云彦昌的两年后展望，不能写成已定任命。"
+  ],
+  "decision": {
+    "reason": "授权源行范围与primary audit一致；逐章读取正文后，首轮结构卡仍是章名驱动的泛化占位，未覆盖本次要求的完整字段，因此标记needs_revision，不修改原卡，不进入训练库。",
+    "source_conflict": false,
+    "failure": false
+  }
+}

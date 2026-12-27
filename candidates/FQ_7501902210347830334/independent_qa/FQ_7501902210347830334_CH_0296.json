@@ -1,0 +1,98 @@
+{
+  "qa_type": "independent_qa",
+  "qa_version": "independent_qa_v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0296",
+  "chapter_no": 296,
+  "chapter_title": "第296章 扫雪",
+  "status": "needs_revision",
+  "training_eligible": false,
+  "original_card_untouched": true,
+  "source": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "line_range": [
+      27126,
+      27226
+    ],
+    "source_refs_boundary": {
+      "status": "verified",
+      "evidence": "章节首行=27126、末行=27226；与授权源main blob一致，范围未跨章。"
+    }
+  },
+  "compared_records": {
+    "candidate_card_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0296.json",
+    "candidate_card_baseline_commit": "b46ff0b000940b3f6cb5bf08766162cb66d95ff1",
+    "primary_audit_path": "candidates/FQ_7501902210347830334/semantic_review/chapter_audits/FQ_7501902210347830334_CH_0296.json",
+    "primary_audit_status": "primary_source_evidence_audit",
+    "primary_audit_semantic_match": "partially_supported_with_boundary_note",
+    "primary_audit_commit": "5c2e8073dbf42bb61f28fa1ebdca0e9c601043d6"
+  },
+  "field_evidence": {
+    "perspective_or_decision_owner": {
+      "status": "supported",
+      "evidence": "李修远／云彦昌／供暖公司刘总／公路局等民生部门"
+    },
+    "protagonist_and_action": {
+      "status": "supported",
+      "evidence": "雪天李修远准备县长次日民生保障会，按要求通知公路局并在会议间隙向供暖公司负责人提醒供暖责任；同时安排日程和文件。"
+    },
+    "obstacle_or_resistance": {
+      "status": "supported",
+      "evidence": "降雪带来道路、供暖、供电和困难群众保障等多部门压力，煤林村问题又迟迟没有结果。"
+    },
+    "action_reaction": {
+      "status": "supported",
+      "evidence": "云彦昌补充公路局参会；供暖公司负责人表示会及时改正；李修远只是以‘摸摸自家暖气’含蓄提醒，没有现场验收。"
+    },
+    "gain_cost": {
+      "status": "supported",
+      "evidence": "把民生事项纳入应急会议并提醒供暖负责人；代价是协调责任扩大，供暖是否改善尚未在本章兑现。"
+    },
+    "relationship_change": {
+      "status": "supported",
+      "evidence": "李修远继续作为县长的日程和协调中枢；各民生部门获得被追责的预期。"
+    },
+    "information_change": {
+      "status": "supported",
+      "evidence": "本章只确知天气和会议安排，供暖问题尚未验证，煤林村调查也无新结果。"
+    },
+    "ending_change": {
+      "status": "supported",
+      "evidence": "会议准备完成并进入正式召开前的安排，下一步是检查与协调而非已解决。"
+    },
+    "next_pressure": {
+      "status": "supported",
+      "evidence": "次日民生保障会议、供暖检修和煤林村结果将继续推进。"
+    },
+    "character_knowledge_scope": {
+      "status": "supported",
+      "evidence": "本章只确知天气和会议安排，供暖问题尚未验证，煤林村调查也无新结果。"
+    },
+    "future_information_leakage": {
+      "status": "none_detected",
+      "evidence": "复核本章完整正文及相邻章边界，未发现把未发生的后续结果写入chapter_card；正文边界闭合。"
+    },
+    "reversal_or_out_of_order": {
+      "status": "none_detected",
+      "evidence": "章节首尾行=27126-27226与授权源一致，未发现倒置、越章或跨章拼接。"
+    },
+    "source_refs_boundary": {
+      "status": "verified",
+      "evidence": "章节首行=27126、末行=27226；与授权源main blob一致，范围未跨章。"
+    }
+  },
+  "candidate_card_gaps": [
+    "首轮chapter_card主要由章名和通用模板占位，未准确记录本章主动选择/行动反应、具体阻力、收益与代价、关系和信息变化、章末状态、下一压力、角色知情边界。"
+  ],
+  "primary_audit_notes": [
+    "primary audit把供暖提醒写成协调能力可见，方向可支持；任何‘已检修/已变暖’结果属于下一章，不能回填本章。"
+  ],
+  "decision": {
+    "reason": "授权源行范围与primary audit存在边界/语义过度；逐章读取正文后，首轮结构卡仍是章名驱动的泛化占位，未覆盖本次要求的完整字段，因此标记needs_revision，不修改原卡，不进入训练库。",
+    "source_conflict": false,
+    "failure": false
+  }
+}

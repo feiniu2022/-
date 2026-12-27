@@ -1,0 +1,322 @@
+{
+  "qa_type": "independent_qa_summary",
+  "qa_version": "independent_qa_v1",
+  "book_id": "FQ_7501902210347830334",
+  "range": {
+    "chapter_start": 291,
+    "chapter_end": 310,
+    "count": 20
+  },
+  "candidate_card_baseline_commit": "b46ff0b000940b3f6cb5bf08766162cb66d95ff1",
+  "source": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a"
+  },
+  "primary_audit": {
+    "status": "verified_present",
+    "path_pattern": "candidates/FQ_7501902210347830334/semantic_review/chapter_audits/FQ_7501902210347830334_CH_####.json",
+    "candidate_audit_commits": [
+      "5c2e8073dbf42bb61f28fa1ebdca0e9c601043d6",
+      "82266daaec39b7c485336137d59fae60a742d790"
+    ]
+  },
+  "counts": {
+    "verified": 0,
+    "needs_revision": 20,
+    "source_conflict": 0,
+    "failed": 0,
+    "training_eligible": 0,
+    "original_cards_modified": 0
+  },
+  "decisions": [
+    "20章逐章读取授权源main完整正文并对照首轮chapter_cards与primary audits；CH291–310边界全部闭合，均与blob 4670912851de6d73fdea896b865a3ab027e9689a一致，未发现原文越章、倒置或跨章拼接。",
+    "首轮20张chapter_card均为章名驱动的通用占位，未承载主动选择、行动反应、阻力、收益/代价、关系/信息变化、章末变化、下一压力和知情范围；全部标记needs_revision。",
+    "独立复核发现primary audit存在边界过度：CH306把CH307内容前置；CH307把CH308的赴宴决定前置；CH308把CH309–310饭局谈判前置；CH310把下一章才可能出现的主任条件兑现前置。CH296的供暖改善仅在后章出现，CH309的职位交换尚未在章内明说。以上不改变源边界判定，但必须阻止未来信息进入结构卡。",
+    "本批仅新增独立QA，不改原卡、不进入训练库；后续应按field_evidence回填结构卡，再进行二审。"
+  ],
+  "chapters": [
+    {
+      "chapter_no": 291,
+      "chapter_id": "FQ_7501902210347830334_CH_0291",
+      "chapter_title": "第291章 艰苦朴素",
+      "status": "needs_revision",
+      "source_line_range": [
+        26631,
+        26743
+      ],
+      "source_conflict": false,
+      "future_information_leakage": "none_detected",
+      "reversal_or_out_of_order": "none_detected",
+      "primary_audit_boundary_note": "primary audit基本受正文支持；‘外放’在本章只是云彦昌的两年后展望，不能写成已定任命。"
+    },
+    {
+      "chapter_no": 292,
+      "chapter_id": "FQ_7501902210347830334_CH_0292",
+      "chapter_title": "第292章 不如不建",
+      "status": "needs_revision",
+      "source_line_range": [
+        26744,
+        26836
+      ],
+      "source_conflict": false,
+      "future_information_leakage": "none_detected",
+      "reversal_or_out_of_order": "none_detected",
+      "primary_audit_boundary_note": "primary audit支持舆论余波，但未覆盖章末新农村传闻；不能把项目问题当本章已查明。"
+    },
+    {
+      "chapter_no": 293,
+      "chapter_id": "FQ_7501902210347830334_CH_0293",
+      "chapter_title": "第293章 怪味",
+      "status": "needs_revision",
+      "source_line_range": [
+        26837,
+        26937
+      ],
+      "source_conflict": false,
+      "future_information_leakage": "none_detected",
+      "reversal_or_out_of_order": "none_detected",
+      "primary_audit_boundary_note": "primary audit与正文方向一致；‘村民说法仍需核验’是本章关键边界。"
+    },
+    {
+      "chapter_no": 294,
+      "chapter_id": "FQ_7501902210347830334_CH_0294",
+      "chapter_title": "第294章 强行摊派",
+      "status": "needs_revision",
+      "source_line_range": [
+        26938,
+        27032
+      ],
+      "source_conflict": false,
+      "future_information_leakage": "none_detected",
+      "reversal_or_out_of_order": "none_detected",
+      "primary_audit_boundary_note": "primary audit支持‘项目道德风险浮出、县长决定暗访’，但村民说法在本章仍未正式核实。"
+    },
+    {
+      "chapter_no": 295,
+      "chapter_id": "FQ_7501902210347830334_CH_0295",
+      "chapter_title": "第295章 糊弄",
+      "status": "needs_revision",
+      "source_line_range": [
+        27033,
+        27125
+      ],
+      "source_conflict": false,
+      "future_information_leakage": "none_detected",
+      "reversal_or_out_of_order": "none_detected",
+      "primary_audit_boundary_note": "primary audit支持暗访和纪委方向；‘立案/调查范围’在章末仍未完全确定。"
+    },
+    {
+      "chapter_no": 296,
+      "chapter_id": "FQ_7501902210347830334_CH_0296",
+      "chapter_title": "第296章 扫雪",
+      "status": "needs_revision",
+      "source_line_range": [
+        27126,
+        27226
+      ],
+      "source_conflict": false,
+      "future_information_leakage": "none_detected",
+      "reversal_or_out_of_order": "none_detected",
+      "primary_audit_boundary_note": "primary audit把供暖提醒写成协调能力可见，方向可支持；任何‘已检修/已变暖’结果属于下一章，不能回填本章。"
+    },
+    {
+      "chapter_no": 297,
+      "chapter_id": "FQ_7501902210347830334_CH_0297",
+      "chapter_title": "第297章 胆子太大",
+      "status": "needs_revision",
+      "source_line_range": [
+        27227,
+        27317
+      ],
+      "source_conflict": false,
+      "future_information_leakage": "none_detected",
+      "reversal_or_out_of_order": "none_detected",
+      "primary_audit_boundary_note": "primary audit与正文一致；必须保留‘涉案范围未定’边界。"
+    },
+    {
+      "chapter_no": 298,
+      "chapter_id": "FQ_7501902210347830334_CH_0298",
+      "chapter_title": "第298章 人选",
+      "status": "needs_revision",
+      "source_line_range": [
+        27318,
+        27424
+      ],
+      "source_conflict": false,
+      "future_information_leakage": "none_detected",
+      "reversal_or_out_of_order": "none_detected",
+      "primary_audit_boundary_note": "primary audit支持‘李修远成为候选’，但明确不是任命。"
+    },
+    {
+      "chapter_no": 299,
+      "chapter_id": "FQ_7501902210347830334_CH_0299",
+      "chapter_title": "第299章 水至清则无鱼",
+      "status": "needs_revision",
+      "source_line_range": [
+        27425,
+        27505
+      ],
+      "source_conflict": false,
+      "future_information_leakage": "none_detected",
+      "reversal_or_out_of_order": "none_detected",
+      "primary_audit_boundary_note": "primary audit支持价值总结，但不应把监督人选或方案写成已定。"
+    },
+    {
+      "chapter_no": 300,
+      "chapter_id": "FQ_7501902210347830334_CH_0300",
+      "chapter_title": "第300章 名额",
+      "status": "needs_revision",
+      "source_line_range": [
+        27506,
+        27596
+      ],
+      "source_conflict": false,
+      "future_information_leakage": "none_detected",
+      "reversal_or_out_of_order": "none_detected",
+      "primary_audit_boundary_note": "primary audit基本支持本章‘名额’线；规划和推荐不能写成已分配。"
+    },
+    {
+      "chapter_no": 301,
+      "chapter_id": "FQ_7501902210347830334_CH_0301",
+      "chapter_title": "第301章 条件",
+      "status": "needs_revision",
+      "source_line_range": [
+        27597,
+        27685
+      ],
+      "source_conflict": false,
+      "future_information_leakage": "none_detected",
+      "reversal_or_out_of_order": "none_detected",
+      "primary_audit_boundary_note": "primary audit支持名额制度与推荐思路，但不能把推荐写成已获奖。"
+    },
+    {
+      "chapter_no": 302,
+      "chapter_id": "FQ_7501902210347830334_CH_0302",
+      "chapter_title": "第302章 毛遂自荐",
+      "status": "needs_revision",
+      "source_line_range": [
+        27686,
+        27780
+      ],
+      "source_conflict": false,
+      "future_information_leakage": "none_detected",
+      "reversal_or_out_of_order": "none_detected",
+      "primary_audit_boundary_note": "primary audit支持‘掌握对外入口’，但不能将检讨视为问题已解决。"
+    },
+    {
+      "chapter_no": 303,
+      "chapter_id": "FQ_7501902210347830334_CH_0303",
+      "chapter_title": "第303章 名师出高徒",
+      "status": "needs_revision",
+      "source_line_range": [
+        27781,
+        27873
+      ],
+      "source_conflict": false,
+      "future_information_leakage": "none_detected",
+      "reversal_or_out_of_order": "none_detected",
+      "primary_audit_boundary_note": "primary audit的‘关系网络反向运作’支持；不应把王志涛写成已答应中间人任务。"
+    },
+    {
+      "chapter_no": 304,
+      "chapter_id": "FQ_7501902210347830334_CH_0304",
+      "chapter_title": "第304章 我愿意",
+      "status": "needs_revision",
+      "source_line_range": [
+        27874,
+        27962
+      ],
+      "source_conflict": false,
+      "future_information_leakage": "none_detected",
+      "reversal_or_out_of_order": "none_detected",
+      "primary_audit_boundary_note": "primary audit支持职业选择比较；口头承诺和正式调动必须分开。"
+    },
+    {
+      "chapter_no": 305,
+      "chapter_id": "FQ_7501902210347830334_CH_0305",
+      "chapter_title": "第305章 铁了心",
+      "status": "needs_revision",
+      "source_line_range": [
+        27963,
+        28047
+      ],
+      "source_conflict": false,
+      "future_information_leakage": "none_detected",
+      "reversal_or_out_of_order": "none_detected",
+      "primary_audit_boundary_note": "primary audit支持‘意向增强’，但‘家人支持不是职业保障’是边界，未发生正式调动。"
+    },
+    {
+      "chapter_no": 306,
+      "chapter_id": "FQ_7501902210347830334_CH_0306",
+      "chapter_title": "第306章 别学我",
+      "status": "needs_revision",
+      "source_line_range": [
+        28048,
+        28134
+      ],
+      "source_conflict": false,
+      "future_information_leakage": "detected_in_primary_audit",
+      "reversal_or_out_of_order": "none_detected",
+      "primary_audit_boundary_note": "primary audit越过本章边界，把CH307的‘先看中心镇水深’写入CH306；标记audit_boundary_overreach，不是源行冲突。"
+    },
+    {
+      "chapter_no": 307,
+      "chapter_id": "FQ_7501902210347830334_CH_0307",
+      "chapter_title": "第307章 求人办事",
+      "status": "needs_revision",
+      "source_line_range": [
+        28135,
+        28249
+      ],
+      "source_conflict": false,
+      "future_information_leakage": "detected_in_primary_audit",
+      "reversal_or_out_of_order": "none_detected",
+      "primary_audit_boundary_note": "primary audit把‘决定仍赴约’提前到本章末；实际同意赴宴在CH308，标记future_leakage_in_primary_audit。"
+    },
+    {
+      "chapter_no": 308,
+      "chapter_id": "FQ_7501902210347830334_CH_0308",
+      "chapter_title": "第308章 我们是朋友吗？",
+      "status": "needs_revision",
+      "source_line_range": [
+        28250,
+        28342
+      ],
+      "source_conflict": false,
+      "future_information_leakage": "detected_in_primary_audit",
+      "reversal_or_out_of_order": "none_detected",
+      "primary_audit_boundary_note": "primary audit把饭局谈判和价码上调写到本章，实际属于CH309-310；标记future_leakage_in_primary_audit。"
+    },
+    {
+      "chapter_no": 309,
+      "chapter_id": "FQ_7501902210347830334_CH_0309",
+      "chapter_title": "第309章 感动",
+      "status": "needs_revision",
+      "source_line_range": [
+        28343,
+        28449
+      ],
+      "source_conflict": false,
+      "future_information_leakage": "none_detected",
+      "reversal_or_out_of_order": "none_detected",
+      "primary_audit_boundary_note": "primary audit的出场/座次判断有依据；‘张兴国仍想用职务换支持’来自上下文推断，章内尚未明说，不应当作已兑现事实。"
+    },
+    {
+      "chapter_no": 310,
+      "chapter_id": "FQ_7501902210347830334_CH_0310",
+      "chapter_title": "第310章 我听错了？",
+      "status": "needs_revision",
+      "source_line_range": [
+        28450,
+        28540
+      ],
+      "source_conflict": false,
+      "future_information_leakage": "detected_in_primary_audit",
+      "reversal_or_out_of_order": "none_detected",
+      "primary_audit_boundary_note": "primary audit把‘经发办主任作为实际条件/谈判完成’提前到章后；源文只到提出要求并停在未决，标记future_leakage_in_primary_audit。"
+    }
+  ],
+  "__summary": true
+}

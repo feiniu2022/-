@@ -1,0 +1,98 @@
+{
+  "qa_type": "independent_qa",
+  "qa_version": "independent_qa_v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0292",
+  "chapter_no": 292,
+  "chapter_title": "第292章 不如不建",
+  "status": "needs_revision",
+  "training_eligible": false,
+  "original_card_untouched": true,
+  "source": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "line_range": [
+      26744,
+      26836
+    ],
+    "source_refs_boundary": {
+      "status": "verified",
+      "evidence": "章节首行=26744、末行=26836；与授权源main blob一致，范围未跨章。"
+    }
+  },
+  "compared_records": {
+    "candidate_card_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0292.json",
+    "candidate_card_baseline_commit": "b46ff0b000940b3f6cb5bf08766162cb66d95ff1",
+    "primary_audit_path": "candidates/FQ_7501902210347830334/semantic_review/chapter_audits/FQ_7501902210347830334_CH_0292.json",
+    "primary_audit_status": "primary_source_evidence_audit",
+    "primary_audit_semantic_match": "supported_by_source_context",
+    "primary_audit_commit": "5c2e8073dbf42bb61f28fa1ebdca0e9c601043d6"
+  },
+  "field_evidence": {
+    "perspective_or_decision_owner": {
+      "status": "supported",
+      "evidence": "李修远／庞志峰／刘福生／李博阳／杨少妇／李修远家人"
+    },
+    "protagonist_and_action": {
+      "status": "supported",
+      "evidence": "李修远在食堂观察刘福生事件的舆论余波，向李博阳和杨少妇递交签完文件并提醒不要松懈；晚间听到姐夫称煤林村新农村‘祸害人’后追问原因。"
+    },
+    "obstacle_or_resistance": {
+      "status": "supported",
+      "evidence": "表面解释把冲突归咎于司机，副科以上干部却看出真正的权力较量；项目成效与家人听来的负面说法相冲突。"
+    },
+    "action_reaction": {
+      "status": "supported",
+      "evidence": "罗毅在食堂主动陪坐；刘福生被塑造成‘主动纠错’；家人从闲聊转为谨慎说明煤林村传闻。"
+    },
+    "gain_cost": {
+      "status": "supported",
+      "evidence": "李修远巩固了同僚威信并获得煤林村异常的第一条生活线索；代价是项目声誉出现裂缝，必须核验道听途说。"
+    },
+    "relationship_change": {
+      "status": "supported",
+      "evidence": "李修远与李博阳、杨少妇继续结成工作同盟；姐夫因意识到其领导身份而收住话头，家庭沟通变得谨慎。"
+    },
+    "information_change": {
+      "status": "supported",
+      "evidence": "一般科员接受表面说法，干部层另有判断；李修远只知道村民传闻，不知道真实工程情况。"
+    },
+    "ending_change": {
+      "status": "supported",
+      "evidence": "李修远从姐夫口中听见‘不给钱免费打工、淤泥有怪味’，追问具体情况，调查入口转到煤林村。"
+    },
+    "next_pressure": {
+      "status": "supported",
+      "evidence": "需通过亲属朋友核验清淤、工钱和污染，不能把传闻当成已证实事实。"
+    },
+    "character_knowledge_scope": {
+      "status": "supported",
+      "evidence": "一般科员接受表面说法，干部层另有判断；李修远只知道村民传闻，不知道真实工程情况。"
+    },
+    "future_information_leakage": {
+      "status": "none_detected",
+      "evidence": "复核本章完整正文及相邻章边界，未发现把未发生的后续结果写入chapter_card；正文边界闭合。"
+    },
+    "reversal_or_out_of_order": {
+      "status": "none_detected",
+      "evidence": "章节首尾行=26744-26836与授权源一致，未发现倒置、越章或跨章拼接。"
+    },
+    "source_refs_boundary": {
+      "status": "verified",
+      "evidence": "章节首行=26744、末行=26836；与授权源main blob一致，范围未跨章。"
+    }
+  },
+  "candidate_card_gaps": [
+    "首轮chapter_card主要由章名和通用模板占位，未准确记录本章主动选择/行动反应、具体阻力、收益与代价、关系和信息变化、章末状态、下一压力、角色知情边界。"
+  ],
+  "primary_audit_notes": [
+    "primary audit支持舆论余波，但未覆盖章末新农村传闻；不能把项目问题当本章已查明。"
+  ],
+  "decision": {
+    "reason": "授权源行范围与primary audit一致；逐章读取正文后，首轮结构卡仍是章名驱动的泛化占位，未覆盖本次要求的完整字段，因此标记needs_revision，不修改原卡，不进入训练库。",
+    "source_conflict": false,
+    "failure": false
+  }
+}

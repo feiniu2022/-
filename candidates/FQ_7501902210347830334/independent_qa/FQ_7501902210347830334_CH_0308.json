@@ -1,0 +1,98 @@
+{
+  "qa_type": "independent_qa",
+  "qa_version": "independent_qa_v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0308",
+  "chapter_no": 308,
+  "chapter_title": "第308章 我们是朋友吗？",
+  "status": "needs_revision",
+  "training_eligible": false,
+  "original_card_untouched": true,
+  "source": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "line_range": [
+      28250,
+      28342
+    ],
+    "source_refs_boundary": {
+      "status": "verified",
+      "evidence": "章节首行=28250、末行=28342；与授权源main blob一致，范围未跨章。"
+    }
+  },
+  "compared_records": {
+    "candidate_card_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0308.json",
+    "candidate_card_baseline_commit": "b46ff0b000940b3f6cb5bf08766162cb66d95ff1",
+    "primary_audit_path": "candidates/FQ_7501902210347830334/semantic_review/chapter_audits/FQ_7501902210347830334_CH_0308.json",
+    "primary_audit_status": "primary_source_evidence_audit",
+    "primary_audit_semantic_match": "contradicted_by_chapter_boundary",
+    "primary_audit_commit": "82266daaec39b7c485336137d59fae60a742d790"
+  },
+  "field_evidence": {
+    "perspective_or_decision_owner": {
+      "status": "supported",
+      "evidence": "李修远／王志涛"
+    },
+    "protagonist_and_action": {
+      "status": "supported",
+      "evidence": "李修远追问饭局是否是调动条件；王志涛承认张兴国想借他打听消息。李修远向王志涛说明清淤案、纪委与县长态度，确认朋友关系后决定亲自赴宴。"
+    },
+    "obstacle_or_resistance": {
+      "status": "supported",
+      "evidence": "中心镇项目已进入纪委调查，参加饭局可能被视作替涉案主官说情；王志涛此前并不了解其中风险。"
+    },
+    "action_reaction": {
+      "status": "supported",
+      "evidence": "王志涛从想否认到承认并低落道歉；李修远没有立即答应，而是在确认‘朋友’后承担风险。"
+    },
+    "gain_cost": {
+      "status": "supported",
+      "evidence": "王志涛获得李修远明确的赴宴承诺和情感支持；代价是李修远主动卷入张兴国求见/解释的政治场景。"
+    },
+    "relationship_change": {
+      "status": "supported",
+      "evidence": "两人的同事情谊被重新确认，李修远把王志涛视为值得帮的朋友；张兴国仍未直接见到李修远。"
+    },
+    "information_change": {
+      "status": "supported",
+      "evidence": "李修远知道田志军兄弟、两百万工程和县长态度；张兴国是否涉案仍只有自称清白，不能判定。"
+    },
+    "ending_change": {
+      "status": "supported",
+      "evidence": "李修远让王志涛通知张兴国当晚见面，饭局尚未开始。"
+    },
+    "next_pressure": {
+      "status": "supported",
+      "evidence": "饭局中的座次、司机安排和张兴国如何求情将施压。"
+    },
+    "character_knowledge_scope": {
+      "status": "supported",
+      "evidence": "李修远知道田志军兄弟、两百万工程和县长态度；张兴国是否涉案仍只有自称清白，不能判定。"
+    },
+    "future_information_leakage": {
+      "status": "detected_in_primary_audit",
+      "evidence": "primary audit把饭局谈判和价码上调写到本章，实际属于CH309-310；标记future_leakage_in_primary_audit。"
+    },
+    "reversal_or_out_of_order": {
+      "status": "none_detected",
+      "evidence": "章节首尾行=28250-28342与授权源一致，未发现倒置、越章或跨章拼接。"
+    },
+    "source_refs_boundary": {
+      "status": "verified",
+      "evidence": "章节首行=28250、末行=28342；与授权源main blob一致，范围未跨章。"
+    }
+  },
+  "candidate_card_gaps": [
+    "首轮chapter_card主要由章名和通用模板占位，未准确记录本章主动选择/行动反应、具体阻力、收益与代价、关系和信息变化、章末状态、下一压力、角色知情边界。"
+  ],
+  "primary_audit_notes": [
+    "primary audit把饭局谈判和价码上调写到本章，实际属于CH309-310；标记future_leakage_in_primary_audit。"
+  ],
+  "decision": {
+    "reason": "授权源行范围与primary audit存在边界/语义过度；逐章读取正文后，首轮结构卡仍是章名驱动的泛化占位，未覆盖本次要求的完整字段，因此标记needs_revision，不修改原卡，不进入训练库。",
+    "source_conflict": false,
+    "failure": false
+  }
+}

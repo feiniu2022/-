@@ -1,0 +1,98 @@
+{
+  "qa_type": "independent_qa",
+  "qa_version": "independent_qa_v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0298",
+  "chapter_no": 298,
+  "chapter_title": "第298章 人选",
+  "status": "needs_revision",
+  "training_eligible": false,
+  "original_card_untouched": true,
+  "source": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "line_range": [
+      27318,
+      27424
+    ],
+    "source_refs_boundary": {
+      "status": "verified",
+      "evidence": "章节首行=27318、末行=27424；与授权源main blob一致，范围未跨章。"
+    }
+  },
+  "compared_records": {
+    "candidate_card_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0298.json",
+    "candidate_card_baseline_commit": "b46ff0b000940b3f6cb5bf08766162cb66d95ff1",
+    "primary_audit_path": "candidates/FQ_7501902210347830334/semantic_review/chapter_audits/FQ_7501902210347830334_CH_0298.json",
+    "primary_audit_status": "primary_source_evidence_audit",
+    "primary_audit_semantic_match": "supported_by_source_context",
+    "primary_audit_commit": "5c2e8073dbf42bb61f28fa1ebdca0e9c601043d6"
+  },
+  "field_evidence": {
+    "perspective_or_decision_owner": {
+      "status": "supported",
+      "evidence": "云彦昌／宋怀安／李修远"
+    },
+    "protagonist_and_action": {
+      "status": "supported",
+      "evidence": "李修远在纪委饭局听取案情后观察云彦昌的沉重情绪；云彦昌权衡是否需要派可信之人监督煤林村，想到李修远但因舍不得暂不下任命。"
+    },
+    "obstacle_or_resistance": {
+      "status": "supported",
+      "evidence": "追查过深会牵连更多人，项目又需要能站住脚的监督者；李修远作为现任秘书过于顺手。"
+    },
+    "action_reaction": {
+      "status": "supported",
+      "evidence": "宋怀安把话题转向生活并试图介绍外甥女；李修远以认识万欣欣婉拒，云彦昌继续思考人选。"
+    },
+    "gain_cost": {
+      "status": "supported",
+      "evidence": "李修远成为监督项目的明确候选，责任和晋升可能上升；代价是若外放将离开熟悉的秘书岗位，且任命尚未发生。"
+    },
+    "relationship_change": {
+      "status": "supported",
+      "evidence": "云彦昌对李修远的信任和不舍同时增强；宋怀安与李修远保持工作上的知情关系。"
+    },
+    "information_change": {
+      "status": "supported",
+      "evidence": "县长只是‘考虑’人选，李修远并未被告知或任命；不能把候选写成职位事实。"
+    },
+    "ending_change": {
+      "status": "supported",
+      "evidence": "云彦昌暂缓决定，心里留下‘也许让李修远去’的未决念头。"
+    },
+    "next_pressure": {
+      "status": "supported",
+      "evidence": "人选、岗位空缺和项目监督需求会继续推动云彦昌选择。"
+    },
+    "character_knowledge_scope": {
+      "status": "supported",
+      "evidence": "县长只是‘考虑’人选，李修远并未被告知或任命；不能把候选写成职位事实。"
+    },
+    "future_information_leakage": {
+      "status": "none_detected",
+      "evidence": "复核本章完整正文及相邻章边界，未发现把未发生的后续结果写入chapter_card；正文边界闭合。"
+    },
+    "reversal_or_out_of_order": {
+      "status": "none_detected",
+      "evidence": "章节首尾行=27318-27424与授权源一致，未发现倒置、越章或跨章拼接。"
+    },
+    "source_refs_boundary": {
+      "status": "verified",
+      "evidence": "章节首行=27318、末行=27424；与授权源main blob一致，范围未跨章。"
+    }
+  },
+  "candidate_card_gaps": [
+    "首轮chapter_card主要由章名和通用模板占位，未准确记录本章主动选择/行动反应、具体阻力、收益与代价、关系和信息变化、章末状态、下一压力、角色知情边界。"
+  ],
+  "primary_audit_notes": [
+    "primary audit支持‘李修远成为候选’，但明确不是任命。"
+  ],
+  "decision": {
+    "reason": "授权源行范围与primary audit一致；逐章读取正文后，首轮结构卡仍是章名驱动的泛化占位，未覆盖本次要求的完整字段，因此标记needs_revision，不修改原卡，不进入训练库。",
+    "source_conflict": false,
+    "failure": false
+  }
+}

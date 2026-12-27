@@ -1,0 +1,98 @@
+{
+  "qa_type": "independent_qa",
+  "qa_version": "independent_qa_v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0305",
+  "chapter_no": 305,
+  "chapter_title": "第305章 铁了心",
+  "status": "needs_revision",
+  "training_eligible": false,
+  "original_card_untouched": true,
+  "source": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "line_range": [
+      27963,
+      28047
+    ],
+    "source_refs_boundary": {
+      "status": "verified",
+      "evidence": "章节首行=27963、末行=28047；与授权源main blob一致，范围未跨章。"
+    }
+  },
+  "compared_records": {
+    "candidate_card_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0305.json",
+    "candidate_card_baseline_commit": "b46ff0b000940b3f6cb5bf08766162cb66d95ff1",
+    "primary_audit_path": "candidates/FQ_7501902210347830334/semantic_review/chapter_audits/FQ_7501902210347830334_CH_0305.json",
+    "primary_audit_status": "primary_source_evidence_audit",
+    "primary_audit_semantic_match": "supported_by_source_context",
+    "primary_audit_commit": "82266daaec39b7c485336137d59fae60a742d790"
+  },
+  "field_evidence": {
+    "perspective_or_decision_owner": {
+      "status": "supported",
+      "evidence": "王志涛／张兴国／王向军"
+    },
+    "protagonist_and_action": {
+      "status": "supported",
+      "evidence": "王志涛坚持去中心镇，父亲同意买车并承诺支持；张兴国答应安排但说明需县政府办放人，王志涛主动说自己与李修远、吴依依关系好，并答应约李修远吃饭。"
+    },
+    "obstacle_or_resistance": {
+      "status": "supported",
+      "evidence": "家人承担购车和离家成本，张兴国仍担心付出一个副股级岗位；正式调动要跨单位同意。"
+    },
+    "action_reaction": {
+      "status": "supported",
+      "evidence": "张兴国听到李修远关系后兴奋，追问其家庭和姐姐姐夫，提出次日晚宴；王志涛犹豫后咬牙答应。"
+    },
+    "gain_cost": {
+      "status": "supported",
+      "evidence": "王志涛得到可操作的调动路径和饭局任务；代价是被张兴国当作接近李修远的桥梁、可能背负人情债。"
+    },
+    "relationship_change": {
+      "status": "supported",
+      "evidence": "张兴国重新把王志涛视为关系入口而非单纯任用对象；王志涛对李修远的旧情被政治化。"
+    },
+    "information_change": {
+      "status": "supported",
+      "evidence": "张兴国知道李修远开面馆、姐姐嫁中心镇等线索，但不知道李修远是否会赴约。"
+    },
+    "ending_change": {
+      "status": "supported",
+      "evidence": "饭局被约在次日，张兴国准备通过王志涛接近李修远。"
+    },
+    "next_pressure": {
+      "status": "supported",
+      "evidence": "王志涛需要成功邀请且解释调动动机，李修远尚未答应。"
+    },
+    "character_knowledge_scope": {
+      "status": "supported",
+      "evidence": "张兴国知道李修远开面馆、姐姐嫁中心镇等线索，但不知道李修远是否会赴约。"
+    },
+    "future_information_leakage": {
+      "status": "none_detected",
+      "evidence": "复核本章完整正文及相邻章边界，未发现把未发生的后续结果写入chapter_card；正文边界闭合。"
+    },
+    "reversal_or_out_of_order": {
+      "status": "none_detected",
+      "evidence": "章节首尾行=27963-28047与授权源一致，未发现倒置、越章或跨章拼接。"
+    },
+    "source_refs_boundary": {
+      "status": "verified",
+      "evidence": "章节首行=27963、末行=28047；与授权源main blob一致，范围未跨章。"
+    }
+  },
+  "candidate_card_gaps": [
+    "首轮chapter_card主要由章名和通用模板占位，未准确记录本章主动选择/行动反应、具体阻力、收益与代价、关系和信息变化、章末状态、下一压力、角色知情边界。"
+  ],
+  "primary_audit_notes": [
+    "primary audit支持‘意向增强’，但‘家人支持不是职业保障’是边界，未发生正式调动。"
+  ],
+  "decision": {
+    "reason": "授权源行范围与primary audit一致；逐章读取正文后，首轮结构卡仍是章名驱动的泛化占位，未覆盖本次要求的完整字段，因此标记needs_revision，不修改原卡，不进入训练库。",
+    "source_conflict": false,
+    "failure": false
+  }
+}

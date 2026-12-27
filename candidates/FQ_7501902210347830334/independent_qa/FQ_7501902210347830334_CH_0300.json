@@ -1,0 +1,98 @@
+{
+  "qa_type": "independent_qa",
+  "qa_version": "independent_qa_v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0300",
+  "chapter_no": 300,
+  "chapter_title": "第300章 名额",
+  "status": "needs_revision",
+  "training_eligible": false,
+  "original_card_untouched": true,
+  "source": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "line_range": [
+      27506,
+      27596
+    ],
+    "source_refs_boundary": {
+      "status": "verified",
+      "evidence": "章节首行=27506、末行=27596；与授权源main blob一致，范围未跨章。"
+    }
+  },
+  "compared_records": {
+    "candidate_card_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0300.json",
+    "candidate_card_baseline_commit": "b46ff0b000940b3f6cb5bf08766162cb66d95ff1",
+    "primary_audit_path": "candidates/FQ_7501902210347830334/semantic_review/chapter_audits/FQ_7501902210347830334_CH_0300.json",
+    "primary_audit_status": "primary_source_evidence_audit",
+    "primary_audit_semantic_match": "supported_by_source_context",
+    "primary_audit_commit": "5c2e8073dbf42bb61f28fa1ebdca0e9c601043d6"
+  },
+  "field_evidence": {
+    "perspective_or_decision_owner": {
+      "status": "supported",
+      "evidence": "李修远／云彦昌／罗毅"
+    },
+    "protagonist_and_action": {
+      "status": "supported",
+      "evidence": "李修远盘算去中心镇任职的晋升收益与秘书岗位的差异，随后向罗毅询问县级先进单位、先进个人和优秀公务员的名额规则。"
+    },
+    "obstacle_or_resistance": {
+      "status": "supported",
+      "evidence": "实职副科机会、任期时间和评优名额都受制度与领导掌握，李修远不能自行决定。"
+    },
+    "action_reaction": {
+      "status": "supported",
+      "evidence": "云彦昌没有在散步时宣布任命；罗毅分项解释县委、政府、乡镇和企业名额，李修远开始准备评优。"
+    },
+    "gain_cost": {
+      "status": "supported",
+      "evidence": "获得职位路径和评优制度信息，找到可争取的荣誉入口；代价是过早计算晋升可能暴露进取心并卷入名额交换。"
+    },
+    "relationship_change": {
+      "status": "supported",
+      "evidence": "李修远与罗毅开始围绕推荐名额形成互相试探；云彦昌仍保持观察。"
+    },
+    "information_change": {
+      "status": "supported",
+      "evidence": "名额只是制度额度和规划，不等于李修远已经获奖或调任。"
+    },
+    "ending_change": {
+      "status": "supported",
+      "evidence": "罗毅说明单位推荐规则，评优争取线正式开启。"
+    },
+    "next_pressure": {
+      "status": "supported",
+      "evidence": "李修远要与吴依依、罗毅等协调推荐人选，并面对领导班子会议。"
+    },
+    "character_knowledge_scope": {
+      "status": "supported",
+      "evidence": "名额只是制度额度和规划，不等于李修远已经获奖或调任。"
+    },
+    "future_information_leakage": {
+      "status": "none_detected",
+      "evidence": "复核本章完整正文及相邻章边界，未发现把未发生的后续结果写入chapter_card；正文边界闭合。"
+    },
+    "reversal_or_out_of_order": {
+      "status": "none_detected",
+      "evidence": "章节首尾行=27506-27596与授权源一致，未发现倒置、越章或跨章拼接。"
+    },
+    "source_refs_boundary": {
+      "status": "verified",
+      "evidence": "章节首行=27506、末行=27596；与授权源main blob一致，范围未跨章。"
+    }
+  },
+  "candidate_card_gaps": [
+    "首轮chapter_card主要由章名和通用模板占位，未准确记录本章主动选择/行动反应、具体阻力、收益与代价、关系和信息变化、章末状态、下一压力、角色知情边界。"
+  ],
+  "primary_audit_notes": [
+    "primary audit基本支持本章‘名额’线；规划和推荐不能写成已分配。"
+  ],
+  "decision": {
+    "reason": "授权源行范围与primary audit一致；逐章读取正文后，首轮结构卡仍是章名驱动的泛化占位，未覆盖本次要求的完整字段，因此标记needs_revision，不修改原卡，不进入训练库。",
+    "source_conflict": false,
+    "failure": false
+  }
+}

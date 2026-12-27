@@ -1,0 +1,98 @@
+{
+  "qa_type": "independent_qa",
+  "qa_version": "independent_qa_v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0294",
+  "chapter_no": 294,
+  "chapter_title": "第294章 强行摊派",
+  "status": "needs_revision",
+  "training_eligible": false,
+  "original_card_untouched": true,
+  "source": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "line_range": [
+      26938,
+      27032
+    ],
+    "source_refs_boundary": {
+      "status": "verified",
+      "evidence": "章节首行=26938、末行=27032；与授权源main blob一致，范围未跨章。"
+    }
+  },
+  "compared_records": {
+    "candidate_card_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0294.json",
+    "candidate_card_baseline_commit": "b46ff0b000940b3f6cb5bf08766162cb66d95ff1",
+    "primary_audit_path": "candidates/FQ_7501902210347830334/semantic_review/chapter_audits/FQ_7501902210347830334_CH_0294.json",
+    "primary_audit_status": "primary_source_evidence_audit",
+    "primary_audit_semantic_match": "supported_by_source_context",
+    "primary_audit_commit": "5c2e8073dbf42bb61f28fa1ebdca0e9c601043d6"
+  },
+  "field_evidence": {
+    "perspective_or_decision_owner": {
+      "status": "supported",
+      "evidence": "李修远／周俊良／云彦昌"
+    },
+    "protagonist_and_action": {
+      "status": "supported",
+      "evidence": "李修远查看淤泥堆放和黑水河，听到村民每家出壮劳力、按工分仅十五元的强行摊派；返县后立即向云彦昌汇报，云彦昌撤掉上午行程并准备暗访。"
+    },
+    "obstacle_or_resistance": {
+      "status": "supported",
+      "evidence": "污染淤泥随意堆放、清淤现场混乱，且村民缺少议价渠道；李修远只有村民叙述尚未与镇方对质。"
+    },
+    "action_reaction": {
+      "status": "supported",
+      "evidence": "周俊良说明矿工失业和低工分负担；李修远判断项目有人做手脚；云彦昌听后阴沉并决定亲自去现场。"
+    },
+    "gain_cost": {
+      "status": "supported",
+      "evidence": "获得具体工钱、污染和强制劳作证据线索，推动县长介入；代价是可能触碰中心镇利益并让周俊良担心报复。"
+    },
+    "relationship_change": {
+      "status": "supported",
+      "evidence": "周俊良信任李修远吐露实情；李修远与云彦昌的信任转化为快速行动。"
+    },
+    "information_change": {
+      "status": "supported",
+      "evidence": "李修远知道前期清淤与村里宣传不符，但不知道承包链和贪腐金额；云彦昌只收到一手汇报。"
+    },
+    "ending_change": {
+      "status": "supported",
+      "evidence": "云彦昌的车在十五分钟后驶向煤林村，调查从私下走访升级为县长暗访。"
+    },
+    "next_pressure": {
+      "status": "supported",
+      "evidence": "现场核验、镇村干部反应及是否启动纪委将构成下一压力。"
+    },
+    "character_knowledge_scope": {
+      "status": "supported",
+      "evidence": "李修远知道前期清淤与村里宣传不符，但不知道承包链和贪腐金额；云彦昌只收到一手汇报。"
+    },
+    "future_information_leakage": {
+      "status": "none_detected",
+      "evidence": "复核本章完整正文及相邻章边界，未发现把未发生的后续结果写入chapter_card；正文边界闭合。"
+    },
+    "reversal_or_out_of_order": {
+      "status": "none_detected",
+      "evidence": "章节首尾行=26938-27032与授权源一致，未发现倒置、越章或跨章拼接。"
+    },
+    "source_refs_boundary": {
+      "status": "verified",
+      "evidence": "章节首行=26938、末行=27032；与授权源main blob一致，范围未跨章。"
+    }
+  },
+  "candidate_card_gaps": [
+    "首轮chapter_card主要由章名和通用模板占位，未准确记录本章主动选择/行动反应、具体阻力、收益与代价、关系和信息变化、章末状态、下一压力、角色知情边界。"
+  ],
+  "primary_audit_notes": [
+    "primary audit支持‘项目道德风险浮出、县长决定暗访’，但村民说法在本章仍未正式核实。"
+  ],
+  "decision": {
+    "reason": "授权源行范围与primary audit一致；逐章读取正文后，首轮结构卡仍是章名驱动的泛化占位，未覆盖本次要求的完整字段，因此标记needs_revision，不修改原卡，不进入训练库。",
+    "source_conflict": false,
+    "failure": false
+  }
+}
