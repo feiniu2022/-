@@ -1,0 +1,55 @@
+{
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_1006",
+  "physical_sequence": 1006,
+  "chapter_title": "精益求精",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "chapter_first_line": 87960,
+    "chapter_last_line": 88028,
+    "evidence_lines": [
+      87964,
+      87970,
+      87986,
+      87992,
+      88018
+    ]
+  },
+  "source_refs": [
+    {
+      "repository": "feiniu2022/fanqie-novel-fulltext",
+      "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+      "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+      "chapter_first_line": 87960,
+      "chapter_last_line": 88028,
+      "evidence_lines": [
+        87964,
+        87970,
+        87986,
+        87992,
+        88018
+      ]
+    }
+  ],
+  "observed": {
+    "perspective_or_decision_owner": "李修远、云彦昌、林海洲",
+    "choice_and_obstacle": "云彦昌提出直接解决，李修远选择自行承担压力继续完工；林海洲到现场提出多项问题并要求暂停",
+    "consequence_or_change": "主角获得有限支持，又立即遇到实际工期威胁"
+  },
+  "interpretation": {
+    "certainty_boundary_or_cost": "各项质量问题是否严重尚未核实；主角不应以目标为由忽略安全要求",
+    "possible_writing_rule": "先让角色主动选择承受风险，再以现场阻力检查其承诺"
+  },
+  "comparison": {
+    "structural_candidate_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_1006.json",
+    "structural_baseline_commit": "09248c2d04ca62967d23967b92de1a0ca5a36271",
+    "comparison_note": "来源证据补充与因果初审，非替代结构卡。"
+  },
+  "review_status": "primary_source_evidence_audit",
+  "independent_review": "pending",
+  "training_eligible": false,
+  "human_approved": false,
+  "verification_scope": "逐章完整非空正文已在本次初审中读取，没有抽样替代；不含独立二审、逐字段终审、人工审核或外部模型结论。"
+}

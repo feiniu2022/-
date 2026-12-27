@@ -1,0 +1,55 @@
+{
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0994",
+  "physical_sequence": 994,
+  "chapter_title": "拉拢",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "chapter_first_line": 87108,
+    "chapter_last_line": 87172,
+    "evidence_lines": [
+      87118,
+      87136,
+      87144,
+      87156,
+      87168
+    ]
+  },
+  "source_refs": [
+    {
+      "repository": "feiniu2022/fanqie-novel-fulltext",
+      "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+      "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+      "chapter_first_line": 87108,
+      "chapter_last_line": 87172,
+      "evidence_lines": [
+        87118,
+        87136,
+        87144,
+        87156,
+        87168
+      ]
+    }
+  ],
+  "observed": {
+    "perspective_or_decision_owner": "林海洲、李修远、张兴国",
+    "choice_and_obstacle": "林海洲专门听取李修远对工程的介绍并公开称赞支持，私下关系也给出接触邀请",
+    "consequence_or_change": "张兴国的争取失效，李修远却因担心功劳与忠诚冲突决定向原上级汇报"
+  },
+  "interpretation": {
+    "certainty_boundary_or_cost": "称赞是可观察行为，拉拢和抢功均为李修远的解释，不能当成已发生结果",
+    "possible_writing_rule": "让同一份表扬对不同角色意味着机会、嫉妒和危险，避免单线爽点"
+  },
+  "comparison": {
+    "structural_candidate_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0994.json",
+    "structural_baseline_commit": "09248c2d04ca62967d23967b92de1a0ca5a36271",
+    "comparison_note": "来源证据补充与因果初审，非替代结构卡。"
+  },
+  "review_status": "primary_source_evidence_audit",
+  "independent_review": "pending",
+  "training_eligible": false,
+  "human_approved": false,
+  "verification_scope": "逐章完整非空正文已在本次初审中读取，没有抽样替代；不含独立二审、逐字段终审、人工审核或外部模型结论。"
+}

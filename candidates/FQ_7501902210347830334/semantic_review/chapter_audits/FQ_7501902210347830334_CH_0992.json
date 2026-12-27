@@ -1,0 +1,53 @@
+{
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0992",
+  "physical_sequence": 992,
+  "chapter_title": "不想被误解",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "chapter_first_line": 86972,
+    "chapter_last_line": 87038,
+    "evidence_lines": [
+      86990,
+      87008,
+      87014,
+      87026
+    ]
+  },
+  "source_refs": [
+    {
+      "repository": "feiniu2022/fanqie-novel-fulltext",
+      "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+      "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+      "chapter_first_line": 86972,
+      "chapter_last_line": 87038,
+      "evidence_lines": [
+        86990,
+        87008,
+        87014,
+        87026
+      ]
+    }
+  ],
+  "observed": {
+    "perspective_or_decision_owner": "李修远、苏子莹、邱博文",
+    "choice_and_obstacle": "李修远在饭局后向苏子莹询问新任干部背景，但主动转话题以免暴露自己职业野心；随后着手接待调研",
+    "consequence_or_change": "恋人与工作之间的保密边界明确，外界传言仍未解决且新上级即将到场"
+  },
+  "interpretation": {
+    "certainty_boundary_or_cost": "苏子莹未确认新任者的家庭关系；主角对误解的预想属于内心判断",
+    "possible_writing_rule": "让不同信息渠道提供不同精度的线索，再由主角决定对谁透露多少"
+  },
+  "comparison": {
+    "structural_candidate_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0992.json",
+    "structural_baseline_commit": "09248c2d04ca62967d23967b92de1a0ca5a36271",
+    "comparison_note": "来源证据补充与因果初审，非替代结构卡。"
+  },
+  "review_status": "primary_source_evidence_audit",
+  "independent_review": "pending",
+  "training_eligible": false,
+  "human_approved": false,
+  "verification_scope": "逐章完整非空正文已在本次初审中读取，没有抽样替代；不含独立二审、逐字段终审、人工审核或外部模型结论。"
+}

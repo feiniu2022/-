@@ -1,0 +1,55 @@
+{
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0998",
+  "physical_sequence": 998,
+  "chapter_title": "暗流涌动",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "chapter_first_line": 87398,
+    "chapter_last_line": 87464,
+    "evidence_lines": [
+      87416,
+      87428,
+      87444,
+      87448,
+      87460
+    ]
+  },
+  "source_refs": [
+    {
+      "repository": "feiniu2022/fanqie-novel-fulltext",
+      "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+      "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+      "chapter_first_line": 87398,
+      "chapter_last_line": 87464,
+      "evidence_lines": [
+        87416,
+        87428,
+        87444,
+        87448,
+        87460
+      ]
+    }
+  ],
+  "observed": {
+    "perspective_or_decision_owner": "李修远、苏子莹、林海洲",
+    "choice_and_obstacle": "主角宿醉后被恋人照顾；市级专题却删减其采访，重点报道林海洲，随后县里正式任命",
+    "consequence_or_change": "期待中的宣传收益发生反转，主角付出代价却失去可见功劳，政治换届正式落地"
+  },
+  "interpretation": {
+    "certainty_boundary_or_cost": "剪辑结果已发生，但主角推断由谁指使尚未独立证实",
+    "possible_writing_rule": "让前章付出在后章遭到反向兑现，形成读者认知落差和新的行动理由"
+  },
+  "comparison": {
+    "structural_candidate_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0998.json",
+    "structural_baseline_commit": "09248c2d04ca62967d23967b92de1a0ca5a36271",
+    "comparison_note": "来源证据补充与因果初审，非替代结构卡。"
+  },
+  "review_status": "primary_source_evidence_audit",
+  "independent_review": "pending",
+  "training_eligible": false,
+  "human_approved": false,
+  "verification_scope": "逐章完整非空正文已在本次初审中读取，没有抽样替代；不含独立二审、逐字段终审、人工审核或外部模型结论。"
+}

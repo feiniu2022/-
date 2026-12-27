@@ -1,0 +1,57 @@
+{
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_1010",
+  "physical_sequence": 1010,
+  "chapter_title": "踏实等着",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "chapter_first_line": 88244,
+    "chapter_last_line": 88312,
+    "evidence_lines": [
+      88258,
+      88268,
+      88272,
+      88280,
+      88284,
+      88306
+    ]
+  },
+  "source_refs": [
+    {
+      "repository": "feiniu2022/fanqie-novel-fulltext",
+      "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+      "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+      "chapter_first_line": 88244,
+      "chapter_last_line": 88312,
+      "evidence_lines": [
+        88258,
+        88268,
+        88272,
+        88280,
+        88284,
+        88306
+      ]
+    }
+  ],
+  "observed": {
+    "perspective_or_decision_owner": "李修远、黄伟、杨少妇",
+    "choice_and_obstacle": "两位旧同事请求安置，主角让他们先维持工作并承诺在未来人事调整中考虑发展",
+    "consequence_or_change": "焦虑暂时转化为信任和期待，团队联系增强但具体安排仍未兑现"
+  },
+  "interpretation": {
+    "certainty_boundary_or_cost": "晋升是主角预测和安抚，不是已落实结果；承诺的实际能力仍需后续检验",
+    "possible_writing_rule": "把安慰写成有时间条件的承诺，下一次结果必须验收，避免人物靠空头许愿永久忠诚"
+  },
+  "comparison": {
+    "structural_candidate_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_1010.json",
+    "structural_baseline_commit": "09248c2d04ca62967d23967b92de1a0ca5a36271",
+    "comparison_note": "来源证据补充与因果初审，非替代结构卡。"
+  },
+  "review_status": "primary_source_evidence_audit",
+  "independent_review": "pending",
+  "training_eligible": false,
+  "human_approved": false,
+  "verification_scope": "逐章完整非空正文已在本次初审中读取，没有抽样替代；不含独立二审、逐字段终审、人工审核或外部模型结论。"
+}

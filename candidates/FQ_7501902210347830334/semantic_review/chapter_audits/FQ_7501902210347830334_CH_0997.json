@@ -1,0 +1,55 @@
+{
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0997",
+  "physical_sequence": 997,
+  "chapter_title": "不行也行",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "chapter_first_line": 87327,
+    "chapter_last_line": 87397,
+    "evidence_lines": [
+      87331,
+      87369,
+      87375,
+      87383,
+      87393
+    ]
+  },
+  "source_refs": [
+    {
+      "repository": "feiniu2022/fanqie-novel-fulltext",
+      "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+      "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+      "chapter_first_line": 87327,
+      "chapter_last_line": 87397,
+      "evidence_lines": [
+        87331,
+        87369,
+        87375,
+        87383,
+        87393
+      ]
+    }
+  ],
+  "observed": {
+    "perspective_or_decision_owner": "李修远、林海洲、市级宣传人员",
+    "choice_and_obstacle": "主角对新合作关系感到不安，市级宣传洽谈中受酒桌压力，仍选择承担身体代价争取报道",
+    "consequence_or_change": "宣传机会可能扩大，但主角在新上级面前亲身感受到权力不对称"
+  },
+  "interpretation": {
+    "certainty_boundary_or_cost": "不鼓励高风险饮酒；现场答应专题报道不意味着内容、署名或效果已确定",
+    "possible_writing_rule": "让争取资源的行为附带即时的真实代价，随后再检验承诺是否兑现"
+  },
+  "comparison": {
+    "structural_candidate_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0997.json",
+    "structural_baseline_commit": "09248c2d04ca62967d23967b92de1a0ca5a36271",
+    "comparison_note": "来源证据补充与因果初审，非替代结构卡。"
+  },
+  "review_status": "primary_source_evidence_audit",
+  "independent_review": "pending",
+  "training_eligible": false,
+  "human_approved": false,
+  "verification_scope": "逐章完整非空正文已在本次初审中读取，没有抽样替代；不含独立二审、逐字段终审、人工审核或外部模型结论。"
+}

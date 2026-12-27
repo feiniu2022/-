@@ -1,0 +1,55 @@
+{
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_1001",
+  "physical_sequence": 1001,
+  "chapter_title": "示好",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "chapter_first_line": 87593,
+    "chapter_last_line": 87667,
+    "evidence_lines": [
+      87595,
+      87609,
+      87616,
+      87643,
+      87655
+    ]
+  },
+  "source_refs": [
+    {
+      "repository": "feiniu2022/fanqie-novel-fulltext",
+      "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+      "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+      "chapter_first_line": 87593,
+      "chapter_last_line": 87667,
+      "evidence_lines": [
+        87595,
+        87609,
+        87616,
+        87643,
+        87655
+      ]
+    }
+  ],
+  "observed": {
+    "perspective_or_decision_owner": "李修远、周建中、张兴国",
+    "choice_and_obstacle": "李修远检查工程收尾，张兴国在旧关系权势增强后主动来访，希望共同邀请上级",
+    "consequence_or_change": "项目接近完成，镇内关系重新调整，主角的地位在日常行动中反映出来"
+  },
+  "interpretation": {
+    "certainty_boundary_or_cost": "项目呈现不等于生态真实改善；预计完工仍未验收，示好也不等于长期忠诚",
+    "possible_writing_rule": "把场地变化与关系变化并置，用具体完成指标检验声誉背后的实质"
+  },
+  "comparison": {
+    "structural_candidate_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_1001.json",
+    "structural_baseline_commit": "09248c2d04ca62967d23967b92de1a0ca5a36271",
+    "comparison_note": "来源证据补充与因果初审，非替代结构卡。"
+  },
+  "review_status": "primary_source_evidence_audit",
+  "independent_review": "pending",
+  "training_eligible": false,
+  "human_approved": false,
+  "verification_scope": "逐章完整非空正文已在本次初审中读取，没有抽样替代；不含独立二审、逐字段终审、人工审核或外部模型结论。"
+}

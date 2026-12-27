@@ -1,0 +1,55 @@
+{
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_1004",
+  "physical_sequence": 1004,
+  "chapter_title": "交换条件",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "chapter_first_line": 87808,
+    "chapter_last_line": 87882,
+    "evidence_lines": [
+      87822,
+      87824,
+      87842,
+      87864,
+      87878
+    ]
+  },
+  "source_refs": [
+    {
+      "repository": "feiniu2022/fanqie-novel-fulltext",
+      "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+      "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+      "chapter_first_line": 87808,
+      "chapter_last_line": 87882,
+      "evidence_lines": [
+        87822,
+        87824,
+        87842,
+        87864,
+        87878
+      ]
+    }
+  ],
+  "observed": {
+    "perspective_or_decision_owner": "李修远、林海洲、黄伟",
+    "choice_and_obstacle": "林海洲提出推迟项目收尾，李修远把它与岗位建议联系起来并拒绝即时承诺；他随后安排向云彦昌汇报",
+    "consequence_or_change": "职业利益和项目时间目标正面冲突，旧同事也在换届后请求支持"
+  },
+  "interpretation": {
+    "certainty_boundary_or_cost": "是否为交换条件是主角的判断，林海洲没有明说；没有任何正式工期变更",
+    "possible_writing_rule": "让诱人的新岗位附带价值冲突，人物选择才有真实损失与风险"
+  },
+  "comparison": {
+    "structural_candidate_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_1004.json",
+    "structural_baseline_commit": "09248c2d04ca62967d23967b92de1a0ca5a36271",
+    "comparison_note": "来源证据补充与因果初审，非替代结构卡。"
+  },
+  "review_status": "primary_source_evidence_audit",
+  "independent_review": "pending",
+  "training_eligible": false,
+  "human_approved": false,
+  "verification_scope": "逐章完整非空正文已在本次初审中读取，没有抽样替代；不含独立二审、逐字段终审、人工审核或外部模型结论。"
+}

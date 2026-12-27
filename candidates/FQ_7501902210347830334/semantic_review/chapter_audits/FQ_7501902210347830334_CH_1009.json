@@ -1,0 +1,55 @@
+{
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_1009",
+  "physical_sequence": 1009,
+  "chapter_title": "文字体现",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "chapter_first_line": 88171,
+    "chapter_last_line": 88243,
+    "evidence_lines": [
+      88175,
+      88183,
+      88193,
+      88209,
+      88235
+    ]
+  },
+  "source_refs": [
+    {
+      "repository": "feiniu2022/fanqie-novel-fulltext",
+      "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+      "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+      "chapter_first_line": 88171,
+      "chapter_last_line": 88243,
+      "evidence_lines": [
+        88175,
+        88183,
+        88193,
+        88209,
+        88235
+      ]
+    }
+  ],
+  "observed": {
+    "perspective_or_decision_owner": "李修远、苏子莹、施工方、周峰、黄伟",
+    "choice_and_obstacle": "主角隐去争功困境，施工恢复并要求书面反映整改；周峰承诺关注项目，旧同事反映新领导环境下的危机",
+    "consequence_or_change": "私人关系与项目风险、组织换届风险并行，主角获得帮助但留下质量和组织责任"
+  },
+  "interpretation": {
+    "certainty_boundary_or_cost": "书面整改不证明实际安全问题已解决；周峰的支持属角色承诺，不应视为合规检查替代",
+    "possible_writing_rule": "让短期推进带来程序与人际隐患，保持多个待验证后果"
+  },
+  "comparison": {
+    "structural_candidate_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_1009.json",
+    "structural_baseline_commit": "09248c2d04ca62967d23967b92de1a0ca5a36271",
+    "comparison_note": "来源证据补充与因果初审，非替代结构卡。"
+  },
+  "review_status": "primary_source_evidence_audit",
+  "independent_review": "pending",
+  "training_eligible": false,
+  "human_approved": false,
+  "verification_scope": "逐章完整非空正文已在本次初审中读取，没有抽样替代；不含独立二审、逐字段终审、人工审核或外部模型结论。"
+}
