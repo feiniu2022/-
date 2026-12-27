@@ -1,0 +1,78 @@
+{
+  "qa_type": "independent_qa",
+  "qa_version": "independent_qa_v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0187",
+  "chapter_no": 187,
+  "chapter_title": "第187章 机会",
+  "status": "needs_revision",
+  "training_eligible": false,
+  "original_card_untouched": true,
+  "source": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "line_range": [
+      16929,
+      17017
+    ],
+    "source_refs_boundary": {
+      "status": "verified",
+      "evidence": "章节首行=16929、末行=17017；与授权源blob一致，范围未跨章。"
+    }
+  },
+  "compared_records": {
+    "candidate_card_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0187.json",
+    "candidate_card_baseline_commit": "42b8a76885731f10ad14dc4461bc70c0fc8d5957",
+    "primary_audit_path": "candidates/FQ_7501902210347830334/semantic_review/chapter_audits/FQ_7501902210347830334_CH_0187.json",
+    "primary_audit_status": "primary_source_evidence_audit",
+    "primary_audit_semantic_match": "supported_by_source_context"
+  },
+  "field_evidence": {
+    "protagonist_and_action": {
+      "status": "supported",
+      "evidence": "李修远允许张军被介绍但不替他包装，听取水利局对河谷清淤、深井截流和水量恢复的意见，并承诺继续收集方案而不当场许诺工程。"
+    },
+    "obstacle_or_resistance": {
+      "status": "supported",
+      "evidence": "张军表达能力不足，煤林村宗族/矿农关系复杂，水利工程有塌陷和清淤难度。"
+    },
+    "gain_cost": {
+      "status": "supported",
+      "evidence": "获得水利问题的可行技术路径和煤林村社会结构资料，张军被看见但未被主角收编。 代价：只承诺收集和研究，没有资金、立项或恢复水量保证；午饭应酬消耗时间。"
+    },
+    "relationship_change": {
+      "status": "supported",
+      "evidence": "张军与李修远建立礼貌联系；张兴国因李修远安抚而暂时放心；水利局成为政策协作方。"
+    },
+    "information_change": {
+      "status": "supported",
+      "evidence": "李修远知道现场资料和技术意见；张军只知道自己错过展示；张兴国不知道最终政策能否落地。"
+    },
+    "ending_change": {
+      "status": "supported",
+      "evidence": "走访结束后李修远答应整理资料并向云彦昌汇报，未作工程决定。"
+    },
+    "next_pressure": {
+      "status": "supported",
+      "evidence": "回县整理数据、继续修改讲话稿并准备全县干部大会。"
+    },
+    "character_knowledge_scope": {
+      "status": "supported",
+      "evidence": "不把技术建议写成已批工程，不把张军的羡慕写成已获机会。"
+    },
+    "future_information_leakage": {
+      "status": "none_detected",
+      "evidence": "没有把下一章及更后续任命、调查结论、项目成败或人物最终态度提前写入本章事实。"
+    }
+  },
+  "candidate_card_gaps": [
+    "首轮chapter_card主要由章名和通用模板占位，未准确记录本章主动选择、具体阻力、收益/代价、关系与信息变化、章末状态、下一压力及角色知情边界。"
+  ],
+  "decision": {
+    "reason": "授权源行范围、首轮primary audit与本次独立语义复核一致；但原结构卡仍是章名驱动的泛化占位，未覆盖本次要求的完整字段，因此标记needs_revision，不修改原卡，不进入训练库。",
+    "source_conflict": false,
+    "failure": false
+  }
+}
