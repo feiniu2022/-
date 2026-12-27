@@ -1,0 +1,359 @@
+{
+  "book_id": "FQ_7670623561408597016",
+  "branch": "semantic-review-book04-20261228",
+  "qa_type": "independent_source_verification_of_correction_candidates",
+  "status": "verified_as_field_candidates_not_applied",
+  "source": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "path": "fulltext/read_urban_daily_都市日常/04_放弃顶级选调，你说想要去乡镇？_7670623561408597016.txt",
+    "blob": "16b9dc5f2cf5116606fe3f0d7b15c1815282f27d",
+    "line_convention": "1-based inclusive physical lines"
+  },
+  "inputs": {
+    "correction_file": {
+      "path": "candidates/FQ_7670623561408597016/independent_qa/correction_candidates_001_030_v1.json",
+      "blob": "80990960356cd6e20ea88f6fe277711cf4c9ca1b",
+      "commit": "b87fe8928bc5b5e41b3edc640978b8e6727841a0"
+    },
+    "previous_qa_preserved": {
+      "path": "candidates/FQ_7670623561408597016/independent_qa/semantic_checks_001_030_v1.json",
+      "blob": "8b4cc51a3145fe990948777273b343a1b723a9a0"
+    }
+  },
+  "method": [
+    "All 16 chapter-level correction records were independently checked against their cited source spans.",
+    "Each cited span was range-checked and the core proposed correction was compared with the source; no raw source prose is included in this artifact.",
+    "This is not a full audit of every one of the 152 atomic field deltas, and it does not apply candidates to official cards."
+  ],
+  "coverage": {
+    "correction_records_checked": 16,
+    "chapter_numbers": [
+      1,
+      5,
+      6,
+      9,
+      10,
+      12,
+      13,
+      14,
+      17,
+      19,
+      20,
+      22,
+      25,
+      27,
+      28,
+      30
+    ],
+    "cited_span_count": 42,
+    "atomic_field_deltas_in_input": 152,
+    "atomic_field_deltas_exhaustively_checked": false
+  },
+  "counts": {
+    "accepted_broad": 16,
+    "rejected": 0,
+    "accepted_with_qualification": 9,
+    "accepted_plain": 7,
+    "chapters_accepted": 0,
+    "training_promotions": 0
+  },
+  "findings": [
+    {
+      "chapter": 1,
+      "verdict": "accepted_with_qualification",
+      "checked": [
+        [
+          110,
+          136
+        ],
+        [
+          158,
+          168
+        ]
+      ],
+      "basis": "同一章可见组织约见、当面对谈及主角明确不愿按部委路径发展；退出/替代流程确实未在章内落实。",
+      "qualification": "‘组织程序尚未解决’是章末状态概括，不等于组织已经否定其选择。"
+    },
+    {
+      "chapter": 5,
+      "verdict": "accepted_with_qualification",
+      "checked": [
+        [
+          768,
+          800
+        ],
+        [
+          814,
+          836
+        ],
+        [
+          868,
+          890
+        ]
+      ],
+      "basis": "主角预期退出但面试/体检推进，导师电话明确提到公示名单有其姓名；建议未把公示等同正式任命。",
+      "qualification": "名单信息由对话转述，QA接受该事实为章内信息，不把它扩大为正式录取。"
+    },
+    {
+      "chapter": 6,
+      "verdict": "accepted_with_qualification",
+      "checked": [
+        [
+          917,
+          937
+        ],
+        [
+          995,
+          1023
+        ],
+        [
+          1035,
+          1051
+        ],
+        [
+          1075,
+          1075
+        ],
+        [
+          1082,
+          1102
+        ]
+      ],
+      "basis": "学业导师支持与实习带教负责人分属不同关系；提前报到和策略调整在本章，支教履历询问跨到章末，任务期限出现在下一章边界。",
+      "qualification": "‘争取挂职’是主角自述的目标性策略，不是已获得挂职。"
+    },
+    {
+      "chapter": 9,
+      "verdict": "accepted_with_qualification",
+      "checked": [
+        [
+          1516,
+          1520
+        ],
+        [
+          1528,
+          1532
+        ],
+        [
+          1584,
+          1608
+        ]
+      ],
+      "basis": "材料格式由带教者处理，主角在次日主动询问修改；办公室既往处理对主角不可见，不能推出其刻意控制传播。",
+      "qualification": "‘没有传播证据’是信息范围判断，不是断言材料未被传播。"
+    },
+    {
+      "chapter": 10,
+      "verdict": "accepted",
+      "checked": [
+        [
+          1623,
+          1633
+        ],
+        [
+          1639,
+          1655
+        ],
+        [
+          1737,
+          1749
+        ],
+        [
+          1779,
+          1779
+        ]
+      ],
+      "basis": "主角询问改稿并接到新题；带教者/上级推动改稿和呈报；处长表达个人升迁期待，均有直接依据。"
+    },
+    {
+      "chapter": 12,
+      "verdict": "accepted",
+      "checked": [
+        [
+          2031,
+          2057
+        ],
+        [
+          2107,
+          2147
+        ]
+      ],
+      "basis": "任职文件明确永兴县福乡镇纪委书记、两年期限和下一步报到安排；章内未把报到后的履职写成已发生。"
+    },
+    {
+      "chapter": 13,
+      "verdict": "accepted",
+      "checked": [
+        [
+          2186,
+          2206
+        ],
+        [
+          2212,
+          2220
+        ],
+        [
+          2308,
+          2318
+        ]
+      ],
+      "basis": "主角依安排到县组织部门报到并被引见县委书记；岗位在前章已定，本章重点是当地接触，修订未重复等待分配。"
+    },
+    {
+      "chapter": 14,
+      "verdict": "accepted",
+      "checked": [
+        [
+          2437,
+          2453
+        ],
+        [
+          2467,
+          2483
+        ],
+        [
+          2491,
+          2497
+        ]
+      ],
+      "basis": "岗位交接对话明确三名配员被上级借调，随后召开班子介绍会；缺员是本章可见实际阻力。"
+    },
+    {
+      "chapter": 17,
+      "verdict": "accepted",
+      "checked": [
+        [
+          2976,
+          3006
+        ],
+        [
+          3028,
+          3048
+        ]
+      ],
+      "basis": "主角把两份材料和证据交至县纪委负责人并由其翻阅；证据引起反应，但没有在本章写成处分或立案完成。"
+    },
+    {
+      "chapter": 19,
+      "verdict": "accepted_with_qualification",
+      "checked": [
+        [
+          3248,
+          3270
+        ],
+        [
+          3406,
+          3436
+        ]
+      ],
+      "basis": "本章可见涉事者向县委负责人求助及后者的帮助/维稳倾向；没有主角当面新决策的直接证据，删除该断言正确。",
+      "qualification": "不能由本章缺少主角镜头证明主角‘绝对没有行动’，只能标记未证实。"
+    },
+    {
+      "chapter": 20,
+      "verdict": "accepted_with_qualification",
+      "checked": [
+        [
+          3443,
+          3505
+        ],
+        [
+          3517,
+          3559
+        ],
+        [
+          3571,
+          3573
+        ]
+      ],
+      "basis": "县级负责人提出资金、退还款项、促成撤案方向，并商议以防汛值守暂时调开主角；县纪委负责人随后应下安排。",
+      "qualification": "方案已商议/同意不等于举报已撤、案件已结或正式通知已送达主角。"
+    },
+    {
+      "chapter": 22,
+      "verdict": "accepted",
+      "checked": [
+        [
+          3865,
+          3919
+        ],
+        [
+          3943,
+          3977
+        ]
+      ],
+      "basis": "水位变化、联系受阻和坝体承载疑问均在本章出现；修订去除与现场无关的城市口碑主题，也未宣告必然溃坝。"
+    },
+    {
+      "chapter": 25,
+      "verdict": "accepted_with_qualification",
+      "checked": [
+        [
+          4482,
+          4504
+        ]
+      ],
+      "basis": "主角正式通报危情并请求召集会议和提前转移；当前证据只到请求发出，未出现答复、签字或执行。",
+      "qualification": "‘尚未形成命令’是本章可见范围结论，不评价章外是否随后执行。"
+    },
+    {
+      "chapter": 27,
+      "verdict": "accepted",
+      "checked": [
+        [
+          4708,
+          4736
+        ],
+        [
+          4834,
+          4852
+        ],
+        [
+          4862,
+          4880
+        ]
+      ],
+      "basis": "县级链路失联后主角联系原单位并向市级报告；现场人员接续沟通；市级领导开始联络和响应。没有证据支持主角此刻追查瞒报者，删除该动机正确。"
+    },
+    {
+      "chapter": 28,
+      "verdict": "accepted_with_qualification",
+      "checked": [
+        [
+          4891,
+          4935
+        ],
+        [
+          4949,
+          4995
+        ]
+      ],
+      "basis": "市级联络与现场方案并行；吴有财提出并准备亲自驾驶，苏鸣接受并组织装车；此前QA的驾驶归因已纠正。",
+      "qualification": "方案结果和最终执行者在本章未完成，后续第30章才出现苏鸣亲自驾驶。"
+    },
+    {
+      "chapter": 30,
+      "verdict": "accepted_with_qualification",
+      "checked": [
+        [
+          5333,
+          5383
+        ],
+        [
+          5485,
+          5525
+        ]
+      ],
+      "basis": "苏鸣明确安排撤离、准备绳索并亲自坐上老东风，在章末踩下油门；结果和安全状态尚未揭示。",
+      "qualification": "本记录仅确认行动开始，不能推断成功、受伤或结局。"
+    }
+  ],
+  "integrity": {
+    "range_errors": [],
+    "all_16_present": true,
+    "chapter_acceptances": 0,
+    "training_promotions": 0,
+    "original_correction_file_modified": false
+  },
+  "decision": "All 16 correction records are accepted as source-supported field-level candidates (9 carry explicit scope qualifications; 0 rejected). They remain pending application/author approval and must not be promoted automatically."
+}
