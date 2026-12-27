@@ -18,18 +18,19 @@
       "requires_correction": 18,
       "pass_with_note": 2,
       "correction_proposals": 20,
-      "commit": "2259b83e06b6f1a85aa7adc28043513487564c14",
-      "next": "remaining correction proposals within 1–15, then 16–30 source QA"
+      "commit": "1ea0921dfafaf8960a327b8c3bfaacf042402ac7",
+      "next": "remaining correction proposals within 1–15, then 16–30 source QA",
+      "patch_fields_verified": 10
     },
     {
       "id": "FQ_7501902210347830334",
       "branch": "distill-book02-20261228",
       "structural_files": 1764,
-      "latest_candidate_range": "91–210",
-      "new_candidate_chapters": 120,
-      "next_unreviewed": 211,
-      "remaining": 1554,
-      "commit": "4a017220cfe563210b05b02d9dc5f2a29fb6d451"
+      "latest_candidate_range": "91–240",
+      "new_candidate_chapters": 150,
+      "next_unreviewed": 241,
+      "remaining": 1524,
+      "commit": "47c1726fb04b50f578791e911a2cb190b0b411aa"
     },
     {
       "id": "FQ_7670623561408597016",
@@ -92,5 +93,5 @@
     "persistence": "GitHub candidate branches"
   },
   "note": "Candidate files are not accepted training data. No external model or formal training acceptance claimed; no original long passages stored.",
-  "updated_at": "2026-12-28T03:15:30+08:00"
+  "updated_at": "2026-12-28T03:17:40+08:00"
 }
