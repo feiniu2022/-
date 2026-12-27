@@ -1,0 +1,186 @@
+{
+  "schema_version": "semantic-card-correction-v2",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_1110",
+  "chapter_no": 1110,
+  "chapter_title": "镇里就交给您了",
+  "title": "镇里就交给您了",
+  "source_refs": [
+    {
+      "source_path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+      "source_blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+      "start_line": 95410,
+      "end_line": 95490
+    }
+  ],
+  "source_read_scope": "all_nonblank_lines",
+  "source_bounds": {
+    "heading_line": 95410,
+    "first_body_line": 95412,
+    "last_body_line": 95486,
+    "separator_line": 95489,
+    "physical_lines": 81,
+    "nonblank_lines_including_heading_and_separator": 40,
+    "next_chapter_heading_line": 95491
+  },
+  "review_mode": "primary_source_evidence_audit_correction",
+  "candidate_version": "v2",
+  "review_status": "needs_review",
+  "independent_review": "pending",
+  "human_approved": false,
+  "training_eligible": false,
+  "supersedes": {
+    "card_path": "candidates/FQ_7501902210347830334/semantic_review/chapters1091_1110_semantic_cards.jsonl",
+    "card_blob_sha": "7c03ec6bf4a13697d3c0e289a0a9a8fd9d60768a",
+    "chapter_audit_path": "candidates/FQ_7501902210347830334/semantic_review/chapter_audits/FQ_7501902210347830334_CH_1110.json",
+    "chapter_audit_blob_sha": "cd9d444eed203c5219a2c80dbed355d3904ee2bf",
+    "old_source_refs": [
+      {
+        "source_path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+        "source_blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+        "start_line": 95410,
+        "end_line": 95549
+      }
+    ],
+    "old_candidate_status": "invalid_due_to_next_chapter_contamination"
+  },
+  "chapter_goal": "在保留中心镇应急指挥力量的同时，组织队伍尽快赶赴失联目标所在乡",
+  "protagonist_desire": "尽快寻找失联的县委书记，且不让本镇防汛力量空缺",
+  "protagonist_choice": "将本镇事务托付书记，亲自组织十二名民兵出发，并留下武装负责人率其余人员继续承担本镇防汛",
+  "obstacle": "灾情不明且下雨，离开本镇有职务责任风险；县级紧急会议及救援启动尚不明确",
+  "opposing_force": "本镇留守责任、可能的灾情、县级流程等待和有限的现场信息",
+  "actions": [
+    "完成镇内指挥交接",
+    "向集合人员说明情况并允许不愿参与者退出",
+    "从突击队选出十二人并组织车辆",
+    "安排武装负责人和其他队员留守镇内",
+    "带队离镇，联系县级相关人员确认救援进展",
+    "仍未能联系失联人员，转而请县委办负责人安排当地接应人员"
+  ],
+  "reactions": [
+    "镇书记感到决定沉重并考虑潜在政治后果",
+    "突击队无人明确退出；武装负责人主动提出随行，后服从留守安排",
+    "县级联系人能提供的信息有限，县级救援是否已经出发尚无明确证实"
+  ],
+  "turning_point": "在县级救援尚未明确启动时，主角完成授权分工并使自组织救援队正式出发",
+  "gain": "形成一支已经出发的有组织救援队伍；同时保留本镇基本应急力量",
+  "cost": "主角离开本镇职责现场；若本镇或救援行动发生问题，可能承担行政与政治责任",
+  "relationship_changes": [
+    "镇书记承担主要留守责任，并重新评价主角的忠诚与担当",
+    "武装负责人接受镇内留守分工；驾驶员随主角行动"
+  ],
+  "information_changes": [
+    "获知失联地点所在乡的相关村落可能发生山体滑坡，但具体情况未明",
+    "县级救援已被联系，但据现有答复判断尚未正式出发；这是主角基于通话作出的判断",
+    "当地接应人员需要通过县委办协调，本章结束前尚未得到确认"
+  ],
+  "character_state_changes": [
+    {
+      "role": "主角",
+      "change": "从获知重大失联事件转入亲自组织并带队救援",
+      "source_lines": [
+        95420,
+        95442,
+        95450,
+        95462
+      ]
+    },
+    {
+      "role": "镇书记",
+      "change": "承担留守责任并产生对潜在政治后果的担忧",
+      "source_lines": [
+        95420,
+        95426,
+        95432,
+        95434
+      ]
+    },
+    {
+      "role": "武装负责人",
+      "change": "从主动请战改为服从在本镇留守的任务安排",
+      "source_lines": [
+        95454,
+        95456,
+        95458
+      ]
+    }
+  ],
+  "foreshadowing_created": [
+    "当地接应协调请求尚未得到回复",
+    "主角离镇与本镇防汛责任之间的潜在后果未解除"
+  ],
+  "foreshadowing_resolved": [],
+  "world_rules_used": [
+    "极端天气应急行动中，组织化队伍与指挥授权影响行动速度；跨辖区救援同时受到本镇职务责任约束"
+  ],
+  "ending_change": "本镇留守安排完成、救援突击队已在前往目标乡的路上；当地接应及现场情况仍待确认",
+  "next_pressure": "如何取得当地接应、确认实际灾情和失联人员状态，同时避免留守责任出现缺口",
+  "unresolved_questions": [
+    "失联人员情况",
+    "县级救援队实际出发状态",
+    "当地接应安排",
+    "目标村落灾害真实规模",
+    "本镇留守期间是否出现新的风险"
+  ],
+  "source_evidence": [
+    {
+      "lines": [
+        95416,
+        95420
+      ],
+      "supports": [
+        "obstacle",
+        "cost",
+        "protagonist_choice"
+      ]
+    },
+    {
+      "lines": [
+        95438,
+        95442,
+        95448,
+        95450,
+        95452,
+        95454,
+        95456,
+        95458
+      ],
+      "supports": [
+        "actions",
+        "reactions",
+        "protagonist_choice",
+        "relationship_changes"
+      ]
+    },
+    {
+      "lines": [
+        95460,
+        95462,
+        95464,
+        95466,
+        95470,
+        95472,
+        95474,
+        95476
+      ],
+      "supports": [
+        "turning_point",
+        "gain",
+        "information_changes"
+      ]
+    },
+    {
+      "lines": [
+        95484,
+        95486
+      ],
+      "supports": [
+        "ending_change",
+        "next_pressure",
+        "unresolved_questions"
+      ]
+    }
+  ],
+  "confidence": 0.95,
+  "confidence_note": "仅表示初次源证据纠偏的把握；未独立核验，不属于正式卡或训练数据。"
+}
