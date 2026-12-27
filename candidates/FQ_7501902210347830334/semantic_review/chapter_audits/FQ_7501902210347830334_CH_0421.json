@@ -1,0 +1,41 @@
+{
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0421",
+  "physical_sequence": 421,
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "chapter_first_line": 38989,
+    "chapter_last_line": 39079,
+    "evidence_lines": [
+      39001,
+      39011,
+      39021,
+      39031,
+      39041,
+      39051,
+      39061,
+      39071
+    ]
+  },
+  "comparison": {
+    "candidate_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0421.json",
+    "candidate_commit": "98750d88e326e9107e7f568250ee5cd0f12a9eea",
+    "baseline_status": "candidate_needs_model_review"
+  },
+  "observed": {
+    "perspective_or_decision_owner": "李修远／于少华／侯鹏",
+    "choice_and_obstacle": "主角让王志涛卡住于少华的审批，展示利益与流程的权力；侯鹏发现镇政府控制力被削弱。",
+    "consequence_or_change": "新岗位第一次使用审批权，内部反弹出现。"
+  },
+  "interpretation": {
+    "certainty_boundary_or_cost": "卡审批需要合法依据，不能当作任意报复。",
+    "possible_writing_rule": "让权力的微妙处体现为可见利益后果。"
+  },
+  "verification_scope": "本批按完整章节范围定位证据点；语义判断是有来源的初审，不是逐句独立二审。",
+  "review_status": "primary_source_evidence_audit",
+  "independent_review": "pending",
+  "training_eligible": false,
+  "human_approved": false
+}

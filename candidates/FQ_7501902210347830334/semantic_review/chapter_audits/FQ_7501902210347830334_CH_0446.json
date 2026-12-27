@@ -1,0 +1,41 @@
+{
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0446",
+  "physical_sequence": 446,
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "chapter_first_line": 41270,
+    "chapter_last_line": 41350,
+    "evidence_lines": [
+      41282,
+      41292,
+      41302,
+      41312,
+      41322,
+      41332,
+      41342,
+      41346
+    ]
+  },
+  "comparison": {
+    "candidate_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0446.json",
+    "candidate_commit": "98750d88e326e9107e7f568250ee5cd0f12a9eea",
+    "baseline_status": "candidate_needs_model_review"
+  },
+  "observed": {
+    "perspective_or_decision_owner": "李修远／王志涛",
+    "choice_and_obstacle": "主角安排下乡抽调并要求王志涛负责，建立干事制度。",
+    "consequence_or_change": "团队执行链明确。"
+  },
+  "interpretation": {
+    "certainty_boundary_or_cost": "仍有成员抵触。",
+    "possible_writing_rule": "权威必须落到任务分配。"
+  },
+  "verification_scope": "本批按完整章节范围定位证据点；语义判断是有来源的初审，不是逐句独立二审。",
+  "review_status": "primary_source_evidence_audit",
+  "independent_review": "pending",
+  "training_eligible": false,
+  "human_approved": false
+}

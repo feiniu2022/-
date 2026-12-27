@@ -1,0 +1,41 @@
+{
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0426",
+  "physical_sequence": 426,
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "chapter_first_line": 39430,
+    "chapter_last_line": 39522,
+    "evidence_lines": [
+      39442,
+      39452,
+      39462,
+      39472,
+      39482,
+      39492,
+      39502,
+      39512
+    ]
+  },
+  "comparison": {
+    "candidate_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0426.json",
+    "candidate_commit": "98750d88e326e9107e7f568250ee5cd0f12a9eea",
+    "baseline_status": "candidate_needs_model_review"
+  },
+  "observed": {
+    "perspective_or_decision_owner": "张兴国／康勇／李修远",
+    "choice_and_obstacle": "镇干部认为主角手段强，但乡镇事务复杂；主角开始安排经发办、综治办和教育等会议。",
+    "consequence_or_change": "主角从斗争转向系统治理。"
+  },
+  "interpretation": {
+    "certainty_boundary_or_cost": "权力尚未完全掌握。",
+    "possible_writing_rule": "用任务清单展现管理规模。"
+  },
+  "verification_scope": "本批按完整章节范围定位证据点；语义判断是有来源的初审，不是逐句独立二审。",
+  "review_status": "primary_source_evidence_audit",
+  "independent_review": "pending",
+  "training_eligible": false,
+  "human_approved": false
+}

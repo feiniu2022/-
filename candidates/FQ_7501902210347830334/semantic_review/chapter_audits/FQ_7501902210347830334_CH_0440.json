@@ -1,0 +1,41 @@
+{
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0440",
+  "physical_sequence": 440,
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "chapter_first_line": 40722,
+    "chapter_last_line": 40816,
+    "evidence_lines": [
+      40734,
+      40744,
+      40754,
+      40764,
+      40774,
+      40784,
+      40794,
+      40804
+    ]
+  },
+  "comparison": {
+    "candidate_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0440.json",
+    "candidate_commit": "98750d88e326e9107e7f568250ee5cd0f12a9eea",
+    "baseline_status": "candidate_needs_model_review"
+  },
+  "observed": {
+    "perspective_or_decision_owner": "王志行／王志涛／李修远",
+    "choice_and_obstacle": "抽调下乡引发经发办内部推诿，周毅主动承担，王志涛获得管理威信；王志行试图把责任推给主角。",
+    "consequence_or_change": "权力开始通过谁愿意承担任务体现。"
+  },
+  "interpretation": {
+    "certainty_boundary_or_cost": "抽调结果未定。",
+    "possible_writing_rule": "让基层执行考验团队关系。"
+  },
+  "verification_scope": "本批按完整章节范围定位证据点；语义判断是有来源的初审，不是逐句独立二审。",
+  "review_status": "primary_source_evidence_audit",
+  "independent_review": "pending",
+  "training_eligible": false,
+  "human_approved": false
+}

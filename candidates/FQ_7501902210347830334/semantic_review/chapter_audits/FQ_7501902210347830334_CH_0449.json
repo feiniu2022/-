@@ -1,0 +1,40 @@
+{
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0449",
+  "physical_sequence": 449,
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "chapter_first_line": 41523,
+    "chapter_last_line": 41619,
+    "evidence_lines": [
+      41535,
+      41545,
+      41555,
+      41565,
+      41585,
+      41595,
+      41605
+    ]
+  },
+  "comparison": {
+    "candidate_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0449.json",
+    "candidate_commit": "98750d88e326e9107e7f568250ee5cd0f12a9eea",
+    "baseline_status": "candidate_needs_model_review"
+  },
+  "observed": {
+    "perspective_or_decision_owner": "李修远／团队",
+    "choice_and_obstacle": "主角给团队情绪价值，鼓励承担任务；成员开始认可其领导方式。",
+    "consequence_or_change": "权威与情感结合。"
+  },
+  "interpretation": {
+    "certainty_boundary_or_cost": "认可尚未转化为结果。",
+    "possible_writing_rule": "让管理不只靠命令。"
+  },
+  "verification_scope": "本批按完整章节范围定位证据点；语义判断是有来源的初审，不是逐句独立二审。",
+  "review_status": "primary_source_evidence_audit",
+  "independent_review": "pending",
+  "training_eligible": false,
+  "human_approved": false
+}

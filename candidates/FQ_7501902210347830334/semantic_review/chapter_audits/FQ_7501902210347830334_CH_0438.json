@@ -1,0 +1,41 @@
+{
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0438",
+  "physical_sequence": 438,
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "chapter_first_line": 40536,
+    "chapter_last_line": 40632,
+    "evidence_lines": [
+      40548,
+      40558,
+      40568,
+      40578,
+      40588,
+      40598,
+      40608,
+      40618
+    ]
+  },
+  "comparison": {
+    "candidate_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0438.json",
+    "candidate_commit": "98750d88e326e9107e7f568250ee5cd0f12a9eea",
+    "baseline_status": "candidate_needs_model_review"
+  },
+  "observed": {
+    "perspective_or_decision_owner": "王怡／家人",
+    "choice_and_obstacle": "王怡家人认为主角背景不凡并考虑再撮合，王怡面对是否错过机会。",
+    "consequence_or_change": "社会对年轻副镇长的想象改变家庭计划。"
+  },
+  "interpretation": {
+    "certainty_boundary_or_cost": "背景猜测不是真实事实。",
+    "possible_writing_rule": "让他人误读主角来源。"
+  },
+  "verification_scope": "本批按完整章节范围定位证据点；语义判断是有来源的初审，不是逐句独立二审。",
+  "review_status": "primary_source_evidence_audit",
+  "independent_review": "pending",
+  "training_eligible": false,
+  "human_approved": false
+}

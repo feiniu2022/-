@@ -1,0 +1,41 @@
+{
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0432",
+  "physical_sequence": 432,
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "chapter_first_line": 39978,
+    "chapter_last_line": 40062,
+    "evidence_lines": [
+      39990,
+      40000,
+      40010,
+      40020,
+      40030,
+      40040,
+      40050,
+      40056
+    ]
+  },
+  "comparison": {
+    "candidate_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0432.json",
+    "candidate_commit": "98750d88e326e9107e7f568250ee5cd0f12a9eea",
+    "baseline_status": "candidate_needs_model_review"
+  },
+  "observed": {
+    "perspective_or_decision_owner": "李修远／校长／苏子莹",
+    "choice_and_obstacle": "主角支持直言老师并要求校长重视，之后了解支教教师和相亲话题。",
+    "consequence_or_change": "基层教师看到领导不只听好话。"
+  },
+  "interpretation": {
+    "certainty_boundary_or_cost": "支持不等于立刻解决资源。",
+    "possible_writing_rule": "让权力表现为允许说真话。"
+  },
+  "verification_scope": "本批按完整章节范围定位证据点；语义判断是有来源的初审，不是逐句独立二审。",
+  "review_status": "primary_source_evidence_audit",
+  "independent_review": "pending",
+  "training_eligible": false,
+  "human_approved": false
+}

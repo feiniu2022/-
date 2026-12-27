@@ -1,0 +1,41 @@
+{
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0442",
+  "physical_sequence": 442,
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "chapter_first_line": 40906,
+    "chapter_last_line": 40998,
+    "evidence_lines": [
+      40918,
+      40928,
+      40938,
+      40948,
+      40958,
+      40968,
+      40978,
+      40988
+    ]
+  },
+  "comparison": {
+    "candidate_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0442.json",
+    "candidate_commit": "98750d88e326e9107e7f568250ee5cd0f12a9eea",
+    "baseline_status": "candidate_needs_model_review"
+  },
+  "observed": {
+    "perspective_or_decision_owner": "经发办团队",
+    "choice_and_obstacle": "团队对下乡任务态度分化，周毅和小刘愿意承担，于少华的威信下降。",
+    "consequence_or_change": "新团队形成不同的责任文化。"
+  },
+  "interpretation": {
+    "certainty_boundary_or_cost": "关系变化尚未稳定。",
+    "possible_writing_rule": "让集体沉默和主动承担分别传递立场。"
+  },
+  "verification_scope": "本批按完整章节范围定位证据点；语义判断是有来源的初审，不是逐句独立二审。",
+  "review_status": "primary_source_evidence_audit",
+  "independent_review": "pending",
+  "training_eligible": false,
+  "human_approved": false
+}
