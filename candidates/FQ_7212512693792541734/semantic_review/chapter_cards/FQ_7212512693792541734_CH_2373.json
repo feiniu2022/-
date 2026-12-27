@@ -1,0 +1,54 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_2373",
+  "chapter_no": 2373,
+  "chapter_key": "chapter_2373",
+  "title": "逼迫秦峰",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 187575,
+    "end_line": 187651
+  },
+  "version": "book06.semantic.v2.full_coverage",
+  "visibility": "author_visible",
+  "confidence": "pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "主角故意拖延项目汇报，迫使书记主动提出要求；书记以市长形象和政治责任施压。",
+  "protagonist_goal": "把项目谈判主动权从被动听令转回自己手中",
+  "protagonist_choice": "不急于汇报，等待书记先表明立场",
+  "obstacle": "书记的政治威胁、主角的傀儡形象和项目争议",
+  "causal_chain": [
+    "书记的政治威胁、主角的傀儡形象和项目争议",
+    "不急于汇报，等待书记先表明立场",
+    "主角用拖延换到明确的政治压力，后续可据此要求权力回收"
+  ],
+  "ending_change": "主角用拖延换到明确的政治压力，后续可据此要求权力回收",
+  "cost_or_constraint": "本批已完整读取章节源文首轮；抽象卡不复制原文，仍待独立二审与人工复核。",
+  "next_pressure": "书记会要求他签署或否决文件",
+  "generalizable_rule_candidate": "谈判中让对手先说清底线能减少被动承诺",
+  "coverage_method": "full_source_chapter_read_first_pass",
+  "source_read_coverage": 1,
+  "source_lines_read": 77,
+  "source_chars_read": 2340,
+  "source_blocks": [
+    {
+      "start_line": 187575,
+      "end_line": 187651,
+      "status": "read_and_analyzed_first_pass"
+    }
+  ],
+  "evidence_refs": [
+    {
+      "start_line": 187575,
+      "end_line": 187651,
+      "abstract_evidence": "完整章节正文已读取；本卡依据章节全段的起始状态、行动选择、对抗反应与结束状态抽象。"
+    }
+  ],
+  "not_for_training": true
+}

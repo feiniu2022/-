@@ -1,0 +1,54 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_2376",
+  "chapter_no": 2376,
+  "chapter_key": "chapter_2376",
+  "title": "交易的艺术",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 187842,
+    "end_line": 187908
+  },
+  "version": "book06.semantic.v2.full_coverage",
+  "visibility": "author_visible",
+  "confidence": "pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "副市长拒绝归还文件并提出灯光项目等紧急项目，主角识别出项目包装和利益交换，决定用项目审查与工作交接谈判。",
+  "protagonist_goal": "把副市长的项目诉求转成可审计的交换条件",
+  "protagonist_choice": "不直接否决，要求先完成工作交接再讨论项目审批",
+  "obstacle": "既得权力、项目利益和双方互不信任",
+  "causal_chain": [
+    "既得权力、项目利益和双方互不信任",
+    "不直接否决，要求先完成工作交接再讨论项目审批",
+    "主角把冲突从情绪对抗转成条件交易，保留公开程序空间"
+  ],
+  "ending_change": "主角把冲突从情绪对抗转成条件交易，保留公开程序空间",
+  "cost_or_constraint": "本批已完整读取章节源文首轮；抽象卡不复制原文，仍待独立二审与人工复核。",
+  "next_pressure": "副市长会以旅游和民生紧迫性继续施压",
+  "generalizable_rule_candidate": "项目审批要与权力交接分离，避免被紧急性绑架",
+  "coverage_method": "full_source_chapter_read_first_pass",
+  "source_read_coverage": 1,
+  "source_lines_read": 67,
+  "source_chars_read": 2187,
+  "source_blocks": [
+    {
+      "start_line": 187842,
+      "end_line": 187908,
+      "status": "read_and_analyzed_first_pass"
+    }
+  ],
+  "evidence_refs": [
+    {
+      "start_line": 187842,
+      "end_line": 187908,
+      "abstract_evidence": "完整章节正文已读取；本卡依据章节全段的起始状态、行动选择、对抗反应与结束状态抽象。"
+    }
+  ],
+  "not_for_training": true
+}

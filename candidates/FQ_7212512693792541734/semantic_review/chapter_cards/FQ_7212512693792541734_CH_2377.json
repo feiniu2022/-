@@ -1,0 +1,54 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_2377",
+  "chapter_no": 2377,
+  "chapter_key": "chapter_2377",
+  "title": "把工作交接了",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 187909,
+    "end_line": 187999
+  },
+  "version": "book06.semantic.v2.full_coverage",
+  "visibility": "author_visible",
+  "confidence": "pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "主角听完副市长对项目重要性的包装，答应在完成交接后再批灯光项目；双方形成表面温和、实质针锋相对的谈判。",
+  "protagonist_goal": "拖住不透明项目，同时保留对方可接受的表面出口",
+  "protagonist_choice": "承认项目可能重要，但把签字与资料交接绑定",
+  "obstacle": "副市长用项目逼签、主角缺乏班子支持",
+  "causal_chain": [
+    "副市长用项目逼签、主角缺乏班子支持",
+    "承认项目可能重要，但把签字与资料交接绑定",
+    "双方冲突被明确为权力交接和项目审批的交换"
+  ],
+  "ending_change": "双方冲突被明确为权力交接和项目审批的交换",
+  "cost_or_constraint": "本批已完整读取章节源文首轮；抽象卡不复制原文，仍待独立二审与人工复核。",
+  "next_pressure": "副市长会用威胁和关系阻止交接",
+  "generalizable_rule_candidate": "用条件化承诺争取时间和公开合法性",
+  "coverage_method": "full_source_chapter_read_first_pass",
+  "source_read_coverage": 1,
+  "source_lines_read": 91,
+  "source_chars_read": 2387,
+  "source_blocks": [
+    {
+      "start_line": 187909,
+      "end_line": 187999,
+      "status": "read_and_analyzed_first_pass"
+    }
+  ],
+  "evidence_refs": [
+    {
+      "start_line": 187909,
+      "end_line": 187999,
+      "abstract_evidence": "完整章节正文已读取；本卡依据章节全段的起始状态、行动选择、对抗反应与结束状态抽象。"
+    }
+  ],
+  "not_for_training": true
+}

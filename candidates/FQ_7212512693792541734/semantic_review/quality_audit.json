@@ -1,9 +1,9 @@
 {
   "schema_version": "semantic_review_report.v1",
   "book_id": "FQ_7212512693792541734",
-  "scope": "first2370",
+  "scope": "first2380",
   "review": {
-    "semantic_cards_written": 2370,
+    "semantic_cards_written": 2380,
     "semantic_review_status": "partial",
     "reviewer": "subagent semantic review pass",
     "model_identity": "not_asserted",
@@ -115,10 +115,10 @@
     ]
   },
   "coverage": {
-    "reviewed": 2370,
+    "reviewed": 2380,
     "failed": 0,
-    "remaining": 1262,
-    "full_source_candidate_chapters_confirmed_this_method": 240,
+    "remaining": 1252,
+    "full_source_candidate_chapters_confirmed_this_method": 250,
     "full_source_candidate_ranges": [
       [
         2131,
@@ -215,13 +215,17 @@
       [
         2361,
         2370
+      ],
+      [
+        2371,
+        2380
       ]
     ],
     "prior_candidate_coverage_note": "Chapters 1–2130 are pre-existing mixed/sampled scope; full-text evidence coverage not established."
   },
-  "status": "partial_semantic_review_first2370_candidates",
+  "status": "partial_semantic_review_first2380_candidates",
   "next_step": "Continue complete source coverage; independently audit legacy sample-only candidates before marking semantic_complete.",
-  "updated_at": "2026-12-27T20:48:46.786Z",
+  "updated_at": "2026-12-27T20:49:32.439Z",
   "model_review_status": "first_pass_only",
   "batches": [
     {
@@ -1411,6 +1415,21 @@
       "source_coverage": 1,
       "source_lines_read": 942,
       "source_chars_read": 22983,
+      "status": "completed_needs_independent_second_pass"
+    },
+    {
+      "batch": "2371-2380",
+      "reviewed": 10,
+      "failed": 0,
+      "model_review_status": "first_pass_only",
+      "model_identity": "not_asserted",
+      "independent_review": "pending",
+      "structural_cards_reused": false,
+      "semantic_cards_regenerated": true,
+      "coverage_method": "full_source_chapter_read_first_pass",
+      "source_coverage": 1,
+      "source_lines_read": 918,
+      "source_chars_read": 23176,
       "status": "completed_needs_independent_second_pass"
     }
   ]
