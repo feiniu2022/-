@@ -1,0 +1,131 @@
+{
+  "format": "book_scoped_semantic_candidate_independent_qa_v1",
+  "book_id": "FQ_7646327973087300670",
+  "branch_checked": "distill-book01-20261228",
+  "source_repository": "feiniu2022/fanqie-novel-fulltext",
+  "source_path": "fulltext/read_urban_daily_都市日常/01_公安局长之扫黑风暴_7646327973087300670.txt",
+  "source_blob_sha": "c45a71e46dbcfff232a982d3c4ac9e68f0df0418",
+  "scope": {
+    "candidates_checked": 2,
+    "chapters": [
+      21,
+      35
+    ],
+    "pass": 0,
+    "needs_revision": 2,
+    "old_cards_overwritten": 0,
+    "training_eligible": false
+  },
+  "method": "independent source comparison of complete candidate fields; no overwrite; no training promotion",
+  "limitations": [
+    "本次只核验第21章纠正版和第35章完整候选，不补造22–30缺卡。",
+    "源文支持的角色事实与作者/读者视角推断已分开标注。"
+  ],
+  "records": [
+    {
+      "chapter_no": 21,
+      "chapter_id": "FQ_7646327973087300670_CH_0021",
+      "candidate_path": "candidates/FQ_7646327973087300670/corrected_cards/correction_proposals_0021_v1.json",
+      "source_ref": {
+        "repository": "feiniu2022/fanqie-novel-fulltext",
+        "path": "fulltext/read_urban_daily_都市日常/01_公安局长之扫黑风暴_7646327973087300670.txt",
+        "blob_sha": "c45a71e46dbcfff232a982d3c4ac9e68f0df0418",
+        "lines_inclusive": [
+          1766,
+          1848
+        ]
+      },
+      "verdict": "needs_revision",
+      "supported_fields": [
+        "chapter_goal",
+        "protagonist_desire",
+        "protagonist_choice",
+        "obstacle",
+        "opposing_force",
+        "actions",
+        "reactions",
+        "turning_point",
+        "information_changes",
+        "character_state_changes",
+        "foreshadowing_created",
+        "ending_change",
+        "next_pressure"
+      ],
+      "needs_revision_fields": {
+        "cost": "‘必须牺牲阿狗’超过源文；源文只写王大龙让阿狗离开/‘送他走’，没有呈现实际死亡或已完成牺牲。应改为‘被迫安排阿狗离开并让阿虎外逃，承担清理关系的代价’。",
+        "relationship_changes": "王大龙与林英在本章没有直接互动，‘敌对关系’应标为王大龙一侧对她的预防性判断，不应写成双方关系已经建立。",
+        "gain": "‘后续调查获得可追查方向’是编辑层面的推断，需标为作者视角，不是角色当场获得。"
+      },
+      "evidence_map": {
+        "pressure": [
+          1768,
+          1792
+        ],
+        "family": [
+          1794,
+          1806
+        ],
+        "lin_background": [
+          1808,
+          1844
+        ]
+      },
+      "training_eligible": false
+    },
+    {
+      "chapter_no": 35,
+      "chapter_id": "FQ_7646327973087300670_CH_0035",
+      "candidate_path": "candidates/FQ_7646327973087300670/semantic_review/semantic_candidate_0035_v1.json",
+      "source_ref": {
+        "repository": "feiniu2022/fanqie-novel-fulltext",
+        "path": "fulltext/read_urban_daily_都市日常/01_公安局长之扫黑风暴_7646327973087300670.txt",
+        "blob_sha": "c45a71e46dbcfff232a982d3c4ac9e68f0df0418",
+        "lines_inclusive": [
+          2860,
+          2958
+        ]
+      },
+      "verdict": "needs_revision",
+      "supported_fields": [
+        "protagonist_desire",
+        "protagonist_choice",
+        "obstacle",
+        "opposing_force",
+        "actions",
+        "reactions",
+        "turning_point",
+        "gain",
+        "cost",
+        "relationship_changes",
+        "character_state_changes",
+        "foreshadowing_created",
+        "world_rules_used",
+        "ending_change",
+        "next_pressure",
+        "unresolved_questions"
+      ],
+      "needs_revision_fields": {
+        "chapter_goal": "把‘保护可能见过高兰案情节的老梁’写成林英本章目标没有源文依据。老梁逃亡是并行线，林英在本章尚不知道他的情况；章节目标应聚焦林英保密突袭不了情KTV。",
+        "information_changes": "‘林英知道老梁可能见过高兰案关键材料’不成立，源文没有林英获知老梁逃亡或目击内容。应拆成reader_visible：旧势力在搜寻老梁；林英_visible：临检目标和队伍内部存在泄密风险。",
+        "relationship_changes": "林英与周越的防备关系是观察到紧张后的推断，不是已经确认的勾连关系。",
+        "gain": "林英获得未提前泄露的临检机会有源文支持；老梁线提供的调查方向是读者层面信息，不应写成林英已获得。",
+        "protagonist_desire": "对KTV突袭和队伍保密有直接依据；保护老梁部分应移除。"
+      },
+      "evidence_map": {
+        "witness": [
+          2860,
+          2901
+        ],
+        "operation_setup": [
+          2902,
+          2946
+        ],
+        "raid": [
+          2947,
+          2958
+        ]
+      },
+      "training_eligible": false
+    }
+  ]
+}
