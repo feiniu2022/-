@@ -1,0 +1,36 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_1515",
+  "chapter_no": 1515,
+  "chapter_key": "chapter_1515",
+  "title": "完全没想到",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 114869,
+    "end_line": 114927
+  },
+  "version": "book06.semantic.v2",
+  "visibility": "author_visible",
+  "confidence": "moderate_pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "秦峰面对五人小组决定，黄明突然反对元少军，出乎所有人意料。",
+  "protagonist_goal": "处理“完全没想到”对应的治安、干部或关系压力",
+  "protagonist_choice": "在宜安人事与利益关系中争取可见支持",
+  "obstacle": "秦峰面对五人小组决定",
+  "causal_chain": [
+    "秦峰面对五人小组决定",
+    "在宜安人事与利益关系中争取可见支持",
+    "出乎所有人意料"
+  ],
+  "ending_change": "出乎所有人意料",
+  "cost_or_constraint": "本章选择带来治安、干部或情感代价，需以后续证据核验",
+  "next_pressure": "下一章继续处理宜安治理、干部任免或关系边界",
+  "generalizable_rule_candidate": "把治安治理和人事选择落到可见责任，同时保留私人关系的边界与后果",
+  "not_for_training": true
+}
