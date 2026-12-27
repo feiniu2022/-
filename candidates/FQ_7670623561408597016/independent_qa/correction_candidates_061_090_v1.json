@@ -1,0 +1,257 @@
+{
+  "book_id": "FQ_7670623561408597016",
+  "branch": "semantic-review-book04-20261228",
+  "qa_type": "source_anchored_correction_candidates",
+  "status": "candidate_followup_only",
+  "scope": "Corrected field-level candidates for the 2 revise and 3 insufficient findings in independent QA chapters 61–90. Original QA and semantic batch preserved.",
+  "source": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "path": "fulltext/read_urban_daily_都市日常/04_放弃顶级选调，你说想要去乡镇？_7670623561408597016.txt",
+    "ref": "main",
+    "blob": "16b9dc5f2cf5116606fe3f0d7b15c1815282f27d",
+    "line_convention": "1-based inclusive physical lines"
+  },
+  "inputs": {
+    "qa": {
+      "path": "candidates/FQ_7670623561408597016/independent_qa/semantic_checks_061_090_v1.json",
+      "blob": "51dc3e061f8bef2d5f0c6f17a4b8834e9891e05a"
+    },
+    "semantic_batch": {
+      "path": "candidates/FQ_7670623561408597016/semantic_review_batch_061_090.json",
+      "blob": "cf152055e3b4d143e57c1062e0725797f9b11d9c"
+    }
+  },
+  "method": [
+    "Each non-supported QA finding is converted to a source-anchored field-level candidate.",
+    "Candidates distinguish protagonist actions, institutional actions, and private interactions.",
+    "No candidate overwrites the semantic batch, QA, or formal cards; no training promotion."
+  ],
+  "stats": {
+    "candidate_chapters": 5,
+    "from_revise": 2,
+    "from_insufficient": 3,
+    "field_proposals": 27,
+    "whole_chapters_accepted": 0,
+    "training_promotions": 0
+  },
+  "limitations": [
+    "Candidates are not accepted chapter cards.",
+    "‘Not observed in chapter’ is scoped to the cited chapter evidence, not a global character claim.",
+    "All facts are abstracted; no original prose/dialogue copied."
+  ],
+  "correction_candidates": [
+    {
+      "chapter": 61,
+      "chapter_key": "ch_0061",
+      "source_verdict": "insufficient",
+      "evidence_line_ranges": [
+        [
+          11088,
+          11112
+        ],
+        [
+          11138,
+          11148
+        ]
+      ],
+      "changes": [
+        {
+          "field": "chapter_function",
+          "prior": "省级视野与人才争夺",
+          "proposed": "省级调研与基层项目讲解"
+        },
+        {
+          "field": "trigger",
+          "prior": "省级领导亲自了解项目并评价主角能力",
+          "proposed": "省委书记到场调研并了解产业运作与项目计划"
+        },
+        {
+          "field": "protagonist_choice",
+          "prior": "用项目数据说明成绩来自基层执行而非个人包装",
+          "proposed": "主动邀请省委书记为项目剪彩，并把具体讲解交给石伟茂；本章未观察到其亲自用数据证明成绩"
+        },
+        {
+          "field": "immediate_result",
+          "prior": "主角获得进入省级平台的可能性但暂不离开基层",
+          "proposed": "项目获得省级关注，省委书记提出若非挂职便想调其到省委办公厅"
+        },
+        {
+          "field": "next_pressure",
+          "prior": "省级领导是否会把主角带走，地方改革会否失去核心执行者",
+          "proposed": "省级人才吸纳与基层项目继续推进之间的取舍"
+        },
+        {
+          "field": "agency",
+          "prior": "主动",
+          "proposed": "主动（邀请剪彩、安排讲解）；数据讲解由石伟茂完成"
+        }
+      ],
+      "status": "correction_candidate_needs_review"
+    },
+    {
+      "chapter": 73,
+      "chapter_key": "ch_0073",
+      "source_verdict": "revise",
+      "evidence_line_ranges": [
+        [
+          13300,
+          13474
+        ]
+      ],
+      "changes": [
+        {
+          "field": "chapter_function",
+          "prior": "资源价值与合作关系",
+          "proposed": "水源勘察与产业可行性验证"
+        },
+        {
+          "field": "trigger",
+          "prior": "县级干部与主角在调研后讨论合作与关系",
+          "proposed": "主角发现河水清澈后提出沿河取样并前往黑白山核查水源"
+        },
+        {
+          "field": "protagonist_choice",
+          "prior": "保持工作合作，同时不让私人宴请替代正式论证",
+          "proposed": "主动取样、要求化验并提醒不要过早把清水等同合格矿泉水；私人请客仅发生在勘察结束后的交流"
+        },
+        {
+          "field": "immediate_result",
+          "prior": "水资源项目进入县级领导共同视野",
+          "proposed": "源头水样、地形与取水量初步支持矿泉水假设，但仍待实验室检测和许可证"
+        },
+        {
+          "field": "next_pressure",
+          "prior": "毒检结果与产业推进",
+          "proposed": "水质检测、采矿/取水许可与产业可行性"
+        }
+      ],
+      "status": "correction_candidate_needs_review"
+    },
+    {
+      "chapter": 80,
+      "chapter_key": "ch_0080",
+      "source_verdict": "revise",
+      "evidence_line_ranges": [
+        [
+          14681,
+          14892
+        ]
+      ],
+      "changes": [
+        {
+          "field": "chapter_function",
+          "prior": "关系边界与假期",
+          "proposed": "假期互动与驻京安排"
+        },
+        {
+          "field": "trigger",
+          "prior": "主角与苏垚杉讨论门禁、休假和出行",
+          "proposed": "两人围绕门禁、休假出行和驻京住宿展开私人互动"
+        },
+        {
+          "field": "protagonist_choice",
+          "prior": "接受私人关系和工作压力并行的短暂缓冲",
+          "proposed": "参与假期出行、露营等安排，并处理苏垚杉的住宿/家庭安排；不推断其内心把私人线当作工作压力缓冲"
+        },
+        {
+          "field": "immediate_result",
+          "prior": "主角获得暂时休整，私人线索被推到前景",
+          "proposed": "国庆出行和关系互动推进，随后驻京住宿与工作手续线索出现"
+        },
+        {
+          "field": "next_pressure",
+          "prior": "假期同行与新的产业事务",
+          "proposed": "返回工作后继续办理产业/取水手续，并处理私人关系边界"
+        }
+      ],
+      "status": "correction_candidate_needs_review"
+    },
+    {
+      "chapter": 86,
+      "chapter_key": "ch_0086",
+      "source_verdict": "insufficient",
+      "evidence_line_ranges": [
+        [
+          15899,
+          15921
+        ],
+        [
+          15989,
+          16089
+        ]
+      ],
+      "changes": [
+        {
+          "field": "chapter_function",
+          "prior": "县长助理与权力安排",
+          "proposed": "县长助理任命进入组织程序"
+        },
+        {
+          "field": "trigger",
+          "prior": "宋为民开始推动县长助理任用并准备应对新干部",
+          "proposed": "宋为民认为矿泉水项目和主角成绩足以推动县长助理任用，组织程序随后展开"
+        },
+        {
+          "field": "protagonist_choice",
+          "prior": "接受职位升级，同时要求新任领导服从县域工作规则",
+          "proposed": "主角得知安排后表示意外并担心晋升过快；本章未观察到他提出‘新任领导服从规则’的要求"
+        },
+        {
+          "field": "agency",
+          "prior": "主动",
+          "proposed": "institutional_action；主角主要是得知、思考和回应"
+        },
+        {
+          "field": "immediate_result",
+          "prior": "主角迈向县级核心岗位，组织杠杆扩大",
+          "proposed": "兼任县长助理的决定进入公示/任命流程，主角仍兼任福乡镇党委书记"
+        },
+        {
+          "field": "next_pressure",
+          "prior": "新班子到位与制度基础",
+          "proposed": "任命公示、县级工作分工和新领导班子到位"
+        }
+      ],
+      "status": "correction_candidate_needs_review"
+    },
+    {
+      "chapter": 89,
+      "chapter_key": "ch_0089",
+      "source_verdict": "insufficient",
+      "evidence_line_ranges": [
+        [
+          16322,
+          16430
+        ]
+      ],
+      "changes": [
+        {
+          "field": "chapter_function",
+          "prior": "共识下的分歧",
+          "proposed": "产业前景共识下的利益盘算"
+        },
+        {
+          "field": "trigger",
+          "prior": "不同领导对收益、资源和后续权力已有各自盘算",
+          "proposed": "罗星追问保健品市场与投产时间，主角说明企业规模与留存存在不确定，各方由此形成不同盘算"
+        },
+        {
+          "field": "protagonist_choice",
+          "prior": "主角保持推进但开始防范组织内部的利益分化",
+          "proposed": "主角继续讨论市场与企业归属，但本章未观察到其主动制定防范组织分化的行动"
+        },
+        {
+          "field": "immediate_result",
+          "prior": "会议形成的合作并不稳固，新的派系风险出现",
+          "proposed": "罗星把项目与自身晋升联系，主角考虑企业是否留在永兴县，彼此目标并不完全一致"
+        },
+        {
+          "field": "next_pressure",
+          "prior": "广告与宣传决策",
+          "proposed": "项目落地、企业留存和宣传/资源分配如何处理"
+        }
+      ],
+      "status": "correction_candidate_needs_review"
+    }
+  ]
+}
