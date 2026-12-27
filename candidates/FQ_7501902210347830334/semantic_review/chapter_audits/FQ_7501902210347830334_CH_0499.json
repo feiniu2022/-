@@ -1,0 +1,37 @@
+{
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0499",
+  "physical_sequence": 499,
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "chapter_first_line": 45969,
+    "chapter_last_line": 46065,
+    "evidence_lines": [
+      45979,
+      45999,
+      46019,
+      46061
+    ]
+  },
+  "comparison": {
+    "candidate_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0499.json",
+    "candidate_commit": "09248c2d04ca62967d23967b92de1a0ca5a36271",
+    "baseline_status": "candidate_needs_model_review"
+  },
+  "observed": {
+    "perspective_or_decision_owner": "李修远／苏子莹／王怡",
+    "choice_and_obstacle": "李修远与苏子莹晨跑中的调侃短暂越过暧昧边界，但他随后把注意力转回动员会；得知王怡要来后选择不共餐，以避免情绪干扰和名誉误会。",
+    "consequence_or_change": "苏子莹出现被忽视的失落，李修远保持工作优先和公开边界；他开始召集侯鹏、卢振海等人前往煤林村。"
+  },
+  "interpretation": {
+    "certainty_boundary_or_cost": "暧昧升温是苏子莹主观感受，李修远没有给出关系承诺；不共餐并非对王怡的正式拒绝声明。",
+    "possible_writing_rule": "让一次轻浮玩笑立即被工作纪律打断，维持主角的边界感和节奏。"
+  },
+  "verification_scope": "本批按完整章节范围定位来源证据；语义判断是有来源的初审，不是逐句独立二审。",
+  "review_status": "primary_source_evidence_audit",
+  "independent_review": "pending",
+  "training_eligible": false,
+  "human_approved": false
+}
