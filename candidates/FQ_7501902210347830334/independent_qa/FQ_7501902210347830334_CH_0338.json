@@ -1,0 +1,98 @@
+{
+  "qa_type": "independent_qa",
+  "qa_version": "independent_qa_v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0338",
+  "chapter_no": 338,
+  "chapter_title": "第338章 黄金十年",
+  "status": "needs_revision",
+  "training_eligible": false,
+  "original_card_untouched": true,
+  "source": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "line_range": [
+      31072,
+      31164
+    ],
+    "source_refs_boundary": {
+      "status": "verified",
+      "evidence": "章节首行=31072、末行=31164；与授权源main blob一致，范围未跨章。"
+    }
+  },
+  "compared_records": {
+    "candidate_card_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0338.json",
+    "candidate_card_baseline_commit": "82266daaec39b7c485336137d59fae60a742d790",
+    "primary_audit_path": "candidates/FQ_7501902210347830334/semantic_review/chapter_audits/FQ_7501902210347830334_CH_0338.json",
+    "primary_audit_status": "primary_source_evidence_audit",
+    "primary_audit_semantic_match": "supported_by_source_context",
+    "primary_audit_commit": "82266daaec39b7c485336137d59fae60a742d790"
+  },
+  "field_evidence": {
+    "perspective_or_decision_owner": {
+      "status": "supported",
+      "evidence": "李修远／庞志峰"
+    },
+    "protagonist_and_action": {
+      "status": "supported",
+      "evidence": "接受庞志峰在隐蔽火锅店的晚餐邀请，听其讲仕途黄金十年和领导可能不放人的经验；李修远理解暗示，承认中心镇机会更快但表示是否外放不由自己。"
+    },
+    "obstacle_or_resistance": {
+      "status": "supported",
+      "evidence": "庞志峰既怕李修远被云彦昌留住又有自身位置焦虑；李修远想外放却不能主动留下痕迹，且需在饭局中维持上下级分寸。"
+    },
+    "action_reaction": {
+      "status": "supported",
+      "evidence": "李修远主动请客、选择安静地点并听完庞志峰的经历；他把‘领导舍不得放人’与‘一步慢步步慢’拼接成外放建议，但不直接表态求调。"
+    },
+    "gain_cost": {
+      "status": "supported",
+      "evidence": "收益是得到关于年龄窗口和秘书被留用风险的经验判断；代价是饮酒和政治选择压力增加，外放仍没有任何正式程序。"
+    },
+    "relationship_change": {
+      "status": "supported",
+      "evidence": "庞志峰以经验提醒李修远并间接希望其早下放；李修远看穿其保护政府办主任位置的心思但仍接受有价值的意见。"
+    },
+    "information_change": {
+      "status": "supported",
+      "evidence": "李修远知道自己在政府办能提但可能走得慢，也知道云彦昌才是决定者；庞志峰不知道李修远真实偏好。"
+    },
+    "ending_change": {
+      "status": "supported",
+      "evidence": "晚餐结束仍未决定外放，叙事转向次日看家属院房子。"
+    },
+    "next_pressure": {
+      "status": "supported",
+      "evidence": "李修远要处理住房和保持与云彦昌的秘书关系，同时等待真正的外放机会。"
+    },
+    "character_knowledge_scope": {
+      "status": "supported",
+      "evidence": "庞志峰只掌握一般经验与李修远在政府办的处境；李修远知道庞志峰暗示，不等于云彦昌已提出调动。"
+    },
+    "future_information_leakage": {
+      "status": "none_detected",
+      "evidence": "复核该章完整授权源及相邻章节边界；未把后续结果当成本章已发生事实。"
+    },
+    "reversal_or_out_of_order": {
+      "status": "none_detected",
+      "evidence": "章节首行=31072、末行=31164；章节边界闭合，无倒置或跨章拼接。"
+    },
+    "source_refs_boundary": {
+      "status": "verified",
+      "evidence": "章节首行=31072、末行=31164；与授权源main blob一致，范围未跨章。"
+    }
+  },
+  "candidate_card_gaps": [
+    "首轮chapter_card主要由章名和通用模板占位，未准确记录本章主动选择/行动反应、具体阻力、收益与代价、关系和信息变化、章末状态、下一压力、角色知情边界。"
+  ],
+  "primary_audit_notes": [
+    "候选卡应区分仕途建议与正式任命，不能把饭局暗示写成外放已经确定。"
+  ],
+  "decision": {
+    "reason": "授权源行范围与candidate source_refs一致且章节边界闭合；首轮结构卡仍是章名驱动的泛化占位，未覆盖本次要求的完整字段，因此标记needs_revision，不修改原卡，不进入训练库。",
+    "source_conflict": false,
+    "failure": false
+  }
+}
