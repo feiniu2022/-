@@ -8,7 +8,7 @@
   ],
   "chapter_goal": "用到任信息差改变地方势力的判断，同时建立加密证据线。",
   "protagonist_desire": "林英希望尽快解开证据并开展调查。",
-  "protagonist_choice": "要求徐庞立即继续破译，而非等待正式到任安排。",
+  "protagonist_choice": "要求徐庞马上继续破译，不延迟处理加密资料。",
   "obstacle": "加密技术超出原先预期；地方权力集团仍在防备新任领导。",
   "opposing_force": "马国良与刘义雄的既有利益关系。",
   "actions": [
@@ -54,9 +54,9 @@
   "next_pressure": "她在哪里、正在调查什么，以及证据能否解开仍未明朗。",
   "confidence": null,
   "unresolved_questions": [
-    "加密者身份",
-    "U盘内容",
-    "林英不去县府的具体安排"
+    "加密内容或加密对象的身份",
+    "林英不去县府的具体安排",
+    "地方势力下一步反应"
   ],
   "status": "candidate",
   "version": "v1.0-distill-1-repair"
