@@ -1,0 +1,36 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_1842",
+  "chapter_no": 1842,
+  "chapter_key": "chapter_1842",
+  "title": "当选副市长",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 140008,
+    "end_line": 140122
+  },
+  "version": "book06.semantic.v2",
+  "visibility": "author_visible",
+  "confidence": "limited_pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "家庭矛盾未解之际，主角通过法定选举获得副市长职位",
+  "protagonist_goal": "接受新职务并完成公开宣誓",
+  "protagonist_choice": "在正式程序中承担更大公共角色",
+  "obstacle": "新职位扩大责任，也让原有关系必须重新定位",
+  "causal_chain": [
+    "新职位扩大责任，也让原有关系必须重新定位",
+    "在正式程序中承担更大公共角色",
+    "身份从县级主政者转为市级决策者，权力范围和压力同步上升"
+  ],
+  "ending_change": "身份从县级主政者转为市级决策者，权力范围和压力同步上升",
+  "cost_or_constraint": "本批按代表段落抽样，仅记录可由抽样支持的结构约束；完整语义仍待独立核验。",
+  "next_pressure": "身份跃迁要通过公开制度场景落地，而非旁白宣布",
+  "generalizable_rule_candidate": "身份跃迁要通过公开制度场景落地，而非旁白宣布",
+  "not_for_training": true
+}

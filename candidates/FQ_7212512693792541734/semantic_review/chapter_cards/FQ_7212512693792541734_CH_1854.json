@@ -1,0 +1,36 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_1854",
+  "chapter_no": 1854,
+  "chapter_key": "chapter_1854",
+  "title": "我哥出事了",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 140938,
+    "end_line": 141022
+  },
+  "version": "book06.semantic.v2",
+  "visibility": "author_visible",
+  "confidence": "limited_pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "洪月来电求助，涉及亲属交通事故和人员伤亡，私人关系与公共责任相撞",
+  "protagonist_goal": "承诺尽力了解情况，但不保证结果，先厘清事实",
+  "protagonist_choice": "以有限帮助替代直接干预，保持对后果的诚实说明",
+  "obstacle": "亲属压力强烈，事故责任和程序公正不可随意改写",
+  "causal_chain": [
+    "亲属压力强烈，事故责任和程序公正不可随意改写",
+    "以有限帮助替代直接干预，保持对后果的诚实说明",
+    "主角进入另一条家庭危机线，情感关系迫使他承担新的伦理压力"
+  ],
+  "ending_change": "主角进入另一条家庭危机线，情感关系迫使他承担新的伦理压力",
+  "cost_or_constraint": "本批按代表段落抽样，仅记录可由抽样支持的结构约束；完整语义仍待独立核验。",
+  "next_pressure": "危机求助场景要把能做与不能做说清，避免万能解决",
+  "generalizable_rule_candidate": "危机求助场景要把能做与不能做说清，避免万能解决",
+  "not_for_training": true
+}

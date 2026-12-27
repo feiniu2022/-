@@ -1,0 +1,36 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_1852",
+  "chapter_no": 1852,
+  "chapter_key": "chapter_1852",
+  "title": "立场分歧",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 140804,
+    "end_line": 140872
+  },
+  "version": "book06.semantic.v2",
+  "visibility": "author_visible",
+  "confidence": "limited_pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "县级班子讨论是否立案，县长关注发展损失，纪委关注程序边界",
+  "protagonist_goal": "提出先由县纪委核实，再按结果向市纪委报告",
+  "protagonist_choice": "寻找合情与合规都可解释的过渡步骤",
+  "obstacle": "立案会让旧部失去缓冲空间，也可能影响县域发展",
+  "causal_chain": [
+    "立案会让旧部失去缓冲空间，也可能影响县域发展",
+    "寻找合情与合规都可解释的过渡步骤",
+    "调查得到继续推进的授权，但最终裁量仍留在上级"
+  ],
+  "ending_change": "调查得到继续推进的授权，但最终裁量仍留在上级",
+  "cost_or_constraint": "本批按代表段落抽样，仅记录可由抽样支持的结构约束；完整语义仍待独立核验。",
+  "next_pressure": "制度冲突可以通过分阶段程序推进，而不是强行选边",
+  "generalizable_rule_candidate": "制度冲突可以通过分阶段程序推进，而不是强行选边",
+  "not_for_training": true
+}

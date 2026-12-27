@@ -1,0 +1,36 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_1841",
+  "chapter_no": 1841,
+  "chapter_key": "chapter_1841",
+  "title": "统一认识",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 139915,
+    "end_line": 140007
+  },
+  "version": "book06.semantic.v2",
+  "visibility": "author_visible",
+  "confidence": "limited_pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "县委书记召集班子统一认识，给调查建立集体授权",
+  "protagonist_goal": "让县长接受先核实再上报的方案，同时继续照顾家庭线",
+  "protagonist_choice": "通过分层目标和明确边界形成共同决策",
+  "obstacle": "部门立场不同，任何单独决定都可能被归责",
+  "causal_chain": [
+    "部门立场不同，任何单独决定都可能被归责",
+    "通过分层目标和明确边界形成共同决策",
+    "团队口径统一，家庭情绪段落为后续私人压力埋伏"
+  ],
+  "ending_change": "团队口径统一，家庭情绪段落为后续私人压力埋伏",
+  "cost_or_constraint": "本批按代表段落抽样，仅记录可由抽样支持的结构约束；完整语义仍待独立核验。",
+  "next_pressure": "先统一责任边界再推进调查，可提高冲突的可信度",
+  "generalizable_rule_candidate": "先统一责任边界再推进调查，可提高冲突的可信度",
+  "not_for_training": true
+}

@@ -1,0 +1,36 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_1857",
+  "chapter_no": 1857,
+  "chapter_key": "chapter_1857",
+  "title": "他是醉驾",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 141209,
+    "end_line": 141285
+  },
+  "version": "book06.semantic.v2",
+  "visibility": "author_visible",
+  "confidence": "limited_pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "饭局中旧领导说明事故涉及酒后驾驶，暗示处理空间有限",
+  "protagonist_goal": "接受法律与职业风险的约束，不要求对方无条件干预",
+  "protagonist_choice": "把能做的支持限定在程序解释和风险提醒",
+  "obstacle": "当事人想要减轻后果，旧领导也面临声誉风险",
+  "causal_chain": [
+    "当事人想要减轻后果，旧领导也面临声誉风险",
+    "把能做的支持限定在程序解释和风险提醒",
+    "主角明确无法依靠个人关系抹去责任，转向寻找正当路径"
+  ],
+  "ending_change": "主角明确无法依靠个人关系抹去责任，转向寻找正当路径",
+  "cost_or_constraint": "本批按代表段落抽样，仅记录可由抽样支持的结构约束；完整语义仍待独立核验。",
+  "next_pressure": "敏感事故线要突出责任和边界，不能把关系写成逃责技巧",
+  "generalizable_rule_candidate": "敏感事故线要突出责任和边界，不能把关系写成逃责技巧",
+  "not_for_training": true
+}

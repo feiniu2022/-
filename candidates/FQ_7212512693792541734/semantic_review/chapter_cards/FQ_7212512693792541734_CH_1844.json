@@ -1,0 +1,36 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_1844",
+  "chapter_no": 1844,
+  "chapter_key": "chapter_1844",
+  "title": "省长的批示",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 140214,
+    "end_line": 140288
+  },
+  "version": "book06.semantic.v2",
+  "visibility": "author_visible",
+  "confidence": "limited_pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "省级文件给出扶贫工作的明确批示，改变主角在市政府的谈判筹码",
+  "protagonist_goal": "把批示视为责任而非单纯权力，开始计算实施后果",
+  "protagonist_choice": "要求把批示转成具体分工并评估影响",
+  "obstacle": "省级意图尚未完全公开，市政府态度未知",
+  "causal_chain": [
+    "省级意图尚未完全公开，市政府态度未知",
+    "要求把批示转成具体分工并评估影响",
+    "扶贫职责获得制度支持，刘小平不得不面对新的监督者"
+  ],
+  "ending_change": "扶贫职责获得制度支持，刘小平不得不面对新的监督者",
+  "cost_or_constraint": "本批按代表段落抽样，仅记录可由抽样支持的结构约束；完整语义仍待独立核验。",
+  "next_pressure": "上级文件既是资源也是责任，避免把授权写成无代价外挂",
+  "generalizable_rule_candidate": "上级文件既是资源也是责任，避免把授权写成无代价外挂",
+  "not_for_training": true
+}

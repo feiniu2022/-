@@ -1,0 +1,36 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_1859",
+  "chapter_no": 1859,
+  "chapter_key": "chapter_1859",
+  "title": "这点小事",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 141387,
+    "end_line": 141479
+  },
+  "version": "book06.semantic.v2",
+  "visibility": "author_visible",
+  "confidence": "limited_pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "主角向企业伙伴求助处理事故善后，试图让家属和程序获得妥善沟通",
+  "protagonist_goal": "把需求表达为协调和责任承担，而非逃避责任",
+  "protagonist_choice": "引入第三方沟通，同时承认不能预设结论",
+  "obstacle": "当事人身份、死者家属与交警判断之间存在冲突",
+  "causal_chain": [
+    "当事人身份、死者家属与交警判断之间存在冲突",
+    "引入第三方沟通，同时承认不能预设结论",
+    "事故危机仍未结束，新的资源关系被激活并带来伦理审查"
+  ],
+  "ending_change": "事故危机仍未结束，新的资源关系被激活并带来伦理审查",
+  "cost_or_constraint": "本批按代表段落抽样，仅记录可由抽样支持的结构约束；完整语义仍待独立核验。",
+  "next_pressure": "外部资源介入应让问题更复杂，不能瞬间解决核心责任",
+  "generalizable_rule_candidate": "外部资源介入应让问题更复杂，不能瞬间解决核心责任",
+  "not_for_training": true
+}

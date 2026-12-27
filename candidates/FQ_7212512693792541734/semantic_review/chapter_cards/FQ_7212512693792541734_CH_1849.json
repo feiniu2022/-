@@ -1,0 +1,36 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_1849",
+  "chapter_no": 1849,
+  "chapter_key": "chapter_1849",
+  "title": "吴山泉的检讨",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 140597,
+    "end_line": 140679
+  },
+  "version": "book06.semantic.v2",
+  "visibility": "author_visible",
+  "confidence": "limited_pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "旧部到办公室承认项目违规，主角用沉默制造责任压力",
+  "protagonist_goal": "让对方先完整说明问题，再决定是否给出处理路径",
+  "protagonist_choice": "不接受空泛表态，要求事实和具体责任",
+  "obstacle": "旧部希望用成绩抵消违规，且害怕失去信任",
+  "causal_chain": [
+    "旧部希望用成绩抵消违规，且害怕失去信任",
+    "不接受空泛表态，要求事实和具体责任",
+    "吴山泉被迫从自我辩护转为承认问题，调查证据开始形成"
+  ],
+  "ending_change": "吴山泉被迫从自我辩护转为承认问题，调查证据开始形成",
+  "cost_or_constraint": "本批按代表段落抽样，仅记录可由抽样支持的结构约束；完整语义仍待独立核验。",
+  "next_pressure": "短暂沉默可成为权力工具，但应服务于事实揭示而非羞辱",
+  "generalizable_rule_candidate": "短暂沉默可成为权力工具，但应服务于事实揭示而非羞辱",
+  "not_for_training": true
+}

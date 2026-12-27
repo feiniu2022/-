@@ -1,0 +1,36 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_1851",
+  "chapter_no": 1851,
+  "chapter_key": "chapter_1851",
+  "title": "不留余地",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 140749,
+    "end_line": 140803
+  },
+  "version": "book06.semantic.v2",
+  "visibility": "author_visible",
+  "confidence": "limited_pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "市委书记与市长协商政府分工，主角得到关键部门的分管位置",
+  "protagonist_goal": "接受能带来治理资源的职责，并准备承受对手反弹",
+  "protagonist_choice": "以省级批示和集体分工为依据推进安排",
+  "obstacle": "扶贫和旅游等资金密集领域成为权力焦点",
+  "causal_chain": [
+    "扶贫和旅游等资金密集领域成为权力焦点",
+    "以省级批示和集体分工为依据推进安排",
+    "市长的利益空间被压缩，主角正式进入资源分配核心"
+  ],
+  "ending_change": "市长的利益空间被压缩，主角正式进入资源分配核心",
+  "cost_or_constraint": "本批按代表段落抽样，仅记录可由抽样支持的结构约束；完整语义仍待独立核验。",
+  "next_pressure": "职务分工应同时带来资源、责任和敌意三种后果",
+  "generalizable_rule_candidate": "职务分工应同时带来资源、责任和敌意三种后果",
+  "not_for_training": true
+}

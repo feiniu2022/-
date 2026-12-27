@@ -1,0 +1,36 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_1845",
+  "chapter_no": 1845,
+  "chapter_key": "chapter_1845",
+  "title": "省里的意图",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 140289,
+    "end_line": 140369
+  },
+  "version": "book06.semantic.v2",
+  "visibility": "author_visible",
+  "confidence": "limited_pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "主角与书记解读省里安排，确认扶贫职责带有监督市政府的意味",
+  "protagonist_goal": "接受与既有对手共事并争取主导权",
+  "protagonist_choice": "把省级意图翻译成可执行的职责边界",
+  "obstacle": "个人关系紧张且城市资源配置存在竞争",
+  "causal_chain": [
+    "个人关系紧张且城市资源配置存在竞争",
+    "把省级意图翻译成可执行的职责边界",
+    "秦峰被推向市政府权力核心，冲突从县域升到市级"
+  ],
+  "ending_change": "秦峰被推向市政府权力核心，冲突从县域升到市级",
+  "cost_or_constraint": "本批按代表段落抽样，仅记录可由抽样支持的结构约束；完整语义仍待独立核验。",
+  "next_pressure": "宏观任命应通过角色对立关系具体化，形成下一阶段主线",
+  "generalizable_rule_candidate": "宏观任命应通过角色对立关系具体化，形成下一阶段主线",
+  "not_for_training": true
+}

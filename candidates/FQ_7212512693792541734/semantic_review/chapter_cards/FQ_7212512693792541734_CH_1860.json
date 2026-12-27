@@ -1,0 +1,36 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_1860",
+  "chapter_no": 1860,
+  "chapter_key": "chapter_1860",
+  "title": "市政府报到",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 141480,
+    "end_line": 141574
+  },
+  "version": "book06.semantic.v2",
+  "visibility": "author_visible",
+  "confidence": "limited_pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "主角完成新市政府报到，获得生活支持并面对市长关于分工的试探",
+  "protagonist_goal": "以服从组织安排回应分工询问，暂不暴露全部判断",
+  "protagonist_choice": "保持克制，先报到再等待正式会议",
+  "obstacle": "市长想摸清其立场，省级批示又已改变权力格局",
+  "causal_chain": [
+    "市长想摸清其立场，省级批示又已改变权力格局",
+    "保持克制，先报到再等待正式会议",
+    "主角正式进入市政府系统，分工争议成为下一阶段的直接压力"
+  ],
+  "ending_change": "主角正式进入市政府系统，分工争议成为下一阶段的直接压力",
+  "cost_or_constraint": "本批按代表段落抽样，仅记录可由抽样支持的结构约束；完整语义仍待独立核验。",
+  "next_pressure": "新阶段开局用报到、分工和试探三步完成身份切换",
+  "generalizable_rule_candidate": "新阶段开局用报到、分工和试探三步完成身份切换",
+  "not_for_training": true
+}
