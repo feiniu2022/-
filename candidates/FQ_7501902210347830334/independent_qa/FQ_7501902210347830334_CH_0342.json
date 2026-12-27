@@ -1,0 +1,98 @@
+{
+  "qa_type": "independent_qa",
+  "qa_version": "independent_qa_v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0342",
+  "chapter_no": 342,
+  "chapter_title": "第342章 那么激动干吗？",
+  "status": "needs_revision",
+  "training_eligible": false,
+  "original_card_untouched": true,
+  "source": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "line_range": [
+      31438,
+      31530
+    ],
+    "source_refs_boundary": {
+      "status": "verified",
+      "evidence": "章节首行=31438、末行=31530；与授权源main blob一致，范围未跨章。"
+    }
+  },
+  "compared_records": {
+    "candidate_card_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0342.json",
+    "candidate_card_baseline_commit": "82266daaec39b7c485336137d59fae60a742d790",
+    "primary_audit_path": "candidates/FQ_7501902210347830334/semantic_review/chapter_audits/FQ_7501902210347830334_CH_0342.json",
+    "primary_audit_status": "primary_source_evidence_audit",
+    "primary_audit_semantic_match": "supported_by_source_context",
+    "primary_audit_commit": "82266daaec39b7c485336137d59fae60a742d790"
+  },
+  "field_evidence": {
+    "perspective_or_decision_owner": {
+      "status": "supported",
+      "evidence": "李修远／云彦昌"
+    },
+    "protagonist_and_action": {
+      "status": "supported",
+      "evidence": "审阅煤林村清淤工程被田氏兄弟搅乱、成本从两百万升至两百五十多万的材料并向云彦昌汇报；面对项目必须成功的压力，试探提出调整中心镇镇长，云彦昌反而提出让他去任常务副镇长。"
+    },
+    "obstacle_or_resistance": {
+      "status": "supported",
+      "evidence": "工程二次污染、费用上升且村民工资待解决；省日报内参已有领导‘阅’批，项目不能失败；李修远还要在离开云彦昌与承担项目之间表演分寸。"
+    },
+    "action_reaction": {
+      "status": "supported",
+      "evidence": "李修远先从‘换镇长’侧面试探，云彦昌明确给出中心镇常务副镇长方案；李修远按三秒节奏起身坚决拒绝，刻意表现舍不得领导。"
+    },
+    "gain_cost": {
+      "status": "supported",
+      "evidence": "收益是获得云彦昌亲口提出的外放岗位和项目授权可能；代价是要离开熟悉的秘书位置、承受失败责任，且任命还需考察手续。"
+    },
+    "relationship_change": {
+      "status": "supported",
+      "evidence": "云彦昌对李修远的能力和信任超过其他人，但舍不得放人；李修远以情义表演维持信任；田氏兄弟造成的工程问题成为共同敌手。"
+    },
+    "information_change": {
+      "status": "supported",
+      "evidence": "云彦昌知道李修远最懂新农示范村并认为他最合适；李修远知道岗位尚需进一步谈话/考察；不存在正式任命。"
+    },
+    "ending_change": {
+      "status": "supported",
+      "evidence": "云彦昌提出让李修远去中心镇，但李修远拒绝且方案尚未落定，下一章将继续劝说。"
+    },
+    "next_pressure": {
+      "status": "supported",
+      "evidence": "云彦昌需要说服李修远接受外放，李修远要保持拒绝姿态又不能错失机会。"
+    },
+    "character_knowledge_scope": {
+      "status": "supported",
+      "evidence": "李修远知道自己真正想去但故意拒绝；云彦昌知道他的能力与信任度；王志涛只提供材料，不知谈话内容。"
+    },
+    "future_information_leakage": {
+      "status": "none_detected",
+      "evidence": "复核该章完整授权源及相邻章节边界；未把后续结果当成本章已发生事实。"
+    },
+    "reversal_or_out_of_order": {
+      "status": "none_detected",
+      "evidence": "章节首行=31438、末行=31530；章节边界闭合，无倒置或跨章拼接。"
+    },
+    "source_refs_boundary": {
+      "status": "verified",
+      "evidence": "章节首行=31438、末行=31530；与授权源main blob一致，范围未跨章。"
+    }
+  },
+  "candidate_card_gaps": [
+    "首轮chapter_card主要由章名和通用模板占位，未准确记录本章主动选择/行动反应、具体阻力、收益与代价、关系和信息变化、章末状态、下一压力、角色知情边界。"
+  ],
+  "primary_audit_notes": [
+    "候选卡不能把‘提出岗位’升级为‘已任常务副镇长’，还需保留项目成本和内参批示压力。"
+  ],
+  "decision": {
+    "reason": "授权源行范围与candidate source_refs一致且章节边界闭合；首轮结构卡仍是章名驱动的泛化占位，未覆盖本次要求的完整字段，因此标记needs_revision，不修改原卡，不进入训练库。",
+    "source_conflict": false,
+    "failure": false
+  }
+}
