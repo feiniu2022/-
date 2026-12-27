@@ -1,0 +1,36 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_0937",
+  "chapter_no": 937,
+  "chapter_key": "chapter_937",
+  "title": "阻止调查",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 75893,
+    "end_line": 75955
+  },
+  "version": "book06.semantic.v2",
+  "visibility": "author_visible",
+  "confidence": "moderate_pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "识别公安局长私下接触与县委公开劝阻的配合关系。不开门接受私下游说，正面记录冯平的停止调查要求；秦峰确认对方试图把责任停在县委层面，调查对象被明确保护。",
+  "protagonist_goal": "识别公安局长私下接触与县委公开劝阻的配合关系",
+  "protagonist_choice": "不开门接受私下游说，正面记录冯平的停止调查要求",
+  "obstacle": "于建波在酒店敲门未果，冯平随后要求停止公安局调查",
+  "causal_chain": [
+    "于建波在酒店敲门未果，冯平随后要求停止公安局调查",
+    "不开门接受私下游说，正面记录冯平的停止调查要求",
+    "秦峰确认对方试图把责任停在县委层面，调查对象被明确保护"
+  ],
+  "ending_change": "秦峰确认对方试图把责任停在县委层面，调查对象被明确保护",
+  "cost_or_constraint": "不开门避免私下交易，却留下对方可否认空间",
+  "next_pressure": "清江县把督察组逼到“查或乱”的两难位置",
+  "generalizable_rule_candidate": "停止调查是否会造成更大政治后果",
+  "not_for_training": true
+}

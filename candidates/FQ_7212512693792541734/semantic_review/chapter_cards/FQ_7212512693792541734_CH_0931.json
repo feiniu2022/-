@@ -1,0 +1,36 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_0931",
+  "chapter_no": 931,
+  "chapter_key": "chapter_931",
+  "title": "我们清江很难",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 75541,
+    "end_line": 75587
+  },
+  "version": "book06.semantic.v2",
+  "visibility": "author_visible",
+  "confidence": "moderate_pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "平衡清江县的政治抱怨与督察任务。不替清江的诉苦站队，先确认其意图并守住督察身份；县委书记把项目落空包装成集体寒心，试图让演习受阻显得合理。",
+  "protagonist_goal": "平衡清江县的政治抱怨与督察任务",
+  "protagonist_choice": "不替清江的诉苦站队，先确认其意图并守住督察身份",
+  "obstacle": "冯平以项目失利和干部情绪施压",
+  "causal_chain": [
+    "冯平以项目失利和干部情绪施压",
+    "不替清江的诉苦站队，先确认其意图并守住督察身份",
+    "县委书记把项目落空包装成集体寒心，试图让演习受阻显得合理"
+  ],
+  "ending_change": "县委书记把项目落空包装成集体寒心，试图让演习受阻显得合理",
+  "cost_or_constraint": "继续调查可能触碰清江对市委的怨气",
+  "next_pressure": "秦峰识别出诉苦背后的政治讯号，清江的对抗被重新定义为待查阻力",
+  "generalizable_rule_candidate": "清江会怎样把“不配合”转化成公开责任争议",
+  "not_for_training": true
+}

@@ -1,0 +1,36 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_0936",
+  "chapter_no": 936,
+  "chapter_key": "chapter_936",
+  "title": "态度坚决",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 75834,
+    "end_line": 75892
+  },
+  "version": "book06.semantic.v2",
+  "visibility": "author_visible",
+  "confidence": "moderate_pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "取得市委对扩大调查和责任追究的明确支持。向周启明汇报范围与责任问题，并把速度要求带回督察组；市委明确要求限时提交报告，秦峰随后接到于建波求见信号。",
+  "protagonist_goal": "取得市委对扩大调查和责任追究的明确支持",
+  "protagonist_choice": "向周启明汇报范围与责任问题，并把速度要求带回督察组",
+  "obstacle": "清江县基层普遍失职，继续查会触碰县级权力核心",
+  "causal_chain": [
+    "清江县基层普遍失职，继续查会触碰县级权力核心",
+    "向周启明汇报范围与责任问题，并把速度要求带回督察组",
+    "市委明确要求限时提交报告，秦峰随后接到于建波求见信号"
+  ],
+  "ending_change": "市委明确要求限时提交报告，秦峰随后接到于建波求见信号",
+  "cost_or_constraint": "取得授权意味着必须在时限内交报告",
+  "next_pressure": "调查从事实核验进入对领导责任的直接碰撞",
+  "generalizable_rule_candidate": "公安局长会以私下沟通还是组织程序来阻断调查",
+  "not_for_training": true
+}

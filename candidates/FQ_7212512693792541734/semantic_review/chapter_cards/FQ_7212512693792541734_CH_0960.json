@@ -1,0 +1,36 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_0960",
+  "chapter_no": 960,
+  "chapter_key": "chapter_960",
+  "title": "宏大计划",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 77430,
+    "end_line": 77478
+  },
+  "version": "book06.semantic.v2",
+  "visibility": "author_visible",
+  "confidence": "moderate_pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "把周启明的战略意图转成多组督察安排。按阵营和风险拆分队伍，自己负责安宁与新联、高翔宇负责竹溪山南、彭杰留守清江并去黄龙；督察任务从单县行动升级为跨县分组，黄龙成为高风险后续节点。",
+  "protagonist_goal": "把周启明的战略意图转成多组督察安排",
+  "protagonist_choice": "按阵营和风险拆分队伍，自己负责安宁与新联、高翔宇负责竹溪山南、彭杰留守清江并去黄龙",
+  "obstacle": "各县的政治风险和配合程度不同，统一行动会造成误伤",
+  "causal_chain": [
+    "各县的政治风险和配合程度不同，统一行动会造成误伤",
+    "按阵营和风险拆分队伍，自己负责安宁与新联、高翔宇负责竹溪山南、彭杰留守清江并去黄龙",
+    "督察任务从单县行动升级为跨县分组，黄龙成为高风险后续节点"
+  ],
+  "ending_change": "督察任务从单县行动升级为跨县分组，黄龙成为高风险后续节点",
+  "cost_or_constraint": "分组后不同负责人可能出现执行偏差",
+  "next_pressure": "周末即将开始的新一轮督察需要处理不同政治环境",
+  "generalizable_rule_candidate": "先按风险分配负责人，再让每组承担清晰责任",
+  "not_for_training": true
+}

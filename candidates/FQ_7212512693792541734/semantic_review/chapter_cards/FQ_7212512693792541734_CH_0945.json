@@ -1,0 +1,36 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_0945",
+  "chapter_no": 945,
+  "chapter_key": "chapter_945",
+  "title": "不能查",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 76439,
+    "end_line": 76505
+  },
+  "version": "book06.semantic.v2",
+  "visibility": "author_visible",
+  "confidence": "moderate_pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "决定陷阱事件应如何处理而不牺牲督察主线。先记录违规饮酒和泄密风险，保留证据并把重点拉回清江县公安局；秦峰把“内部纪律问题”和“外部阻挠”分开处理，次日继续督查。",
+  "protagonist_goal": "决定陷阱事件应如何处理而不牺牲督察主线",
+  "protagonist_choice": "先记录违规饮酒和泄密风险，保留证据并把重点拉回清江县公安局",
+  "obstacle": "高翔宇指出内部可能有内鬼，继续查内部又会拖慢公安调查",
+  "causal_chain": [
+    "高翔宇指出内部可能有内鬼，继续查内部又会拖慢公安调查",
+    "先记录违规饮酒和泄密风险，保留证据并把重点拉回清江县公安局",
+    "秦峰把“内部纪律问题”和“外部阻挠”分开处理，次日继续督查"
+  ],
+  "ending_change": "秦峰把“内部纪律问题”和“外部阻挠”分开处理，次日继续督查",
+  "cost_or_constraint": "内鬼线暂不深挖导致风险未清",
+  "next_pressure": "督察组面临内外两条线同时失守的压力",
+  "generalizable_rule_candidate": "公安局能否在规定时间内派出负责人",
+  "not_for_training": true
+}

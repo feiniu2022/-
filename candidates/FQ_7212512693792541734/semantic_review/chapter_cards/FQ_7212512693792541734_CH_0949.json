@@ -1,0 +1,36 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_0949",
+  "chapter_no": 949,
+  "chapter_key": "chapter_949",
+  "title": "于建波的命令",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 76719,
+    "end_line": 76787
+  },
+  "version": "book06.semantic.v2",
+  "visibility": "author_visible",
+  "confidence": "moderate_pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "核实副局长缺席背后的真实命令链。不当场公开冯平电话，先让刘东义接管业务并接受问询；秦峰掌握地方命令与市委命令冲突的证据，但暂不掀开底牌。",
+  "protagonist_goal": "核实副局长缺席背后的真实命令链",
+  "protagonist_choice": "不当场公开冯平电话，先让刘东义接管业务并接受问询",
+  "obstacle": "刘东义承认接到冯平电话，既被要求留在县城又担心不服从后果",
+  "causal_chain": [
+    "刘东义承认接到冯平电话，既被要求留在县城又担心不服从后果",
+    "不当场公开冯平电话，先让刘东义接管业务并接受问询",
+    "秦峰掌握地方命令与市委命令冲突的证据，但暂不掀开底牌"
+  ],
+  "ending_change": "秦峰掌握地方命令与市委命令冲突的证据，但暂不掀开底牌",
+  "cost_or_constraint": "保留冯平命令增加后续取证压力",
+  "next_pressure": "公安系统的行政稳定与政治追责被迫同时处理",
+  "generalizable_rule_candidate": "于建波被查后谁来维持公安局运转",
+  "not_for_training": true
+}

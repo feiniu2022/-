@@ -1,0 +1,36 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_0959",
+  "chapter_no": 959,
+  "chapter_key": "chapter_959",
+  "title": "顺势而为",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 77365,
+    "end_line": 77429
+  },
+  "version": "book06.semantic.v2",
+  "visibility": "author_visible",
+  "confidence": "moderate_pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "从清江行动中读出周启明的整体布局。结合彭伟和各县关系重新推演，并确认自己没有偏离计划；清江被认定为削弱新联帮、扶持林远并牵动罗楚的关键一步。",
+  "protagonist_goal": "从清江行动中读出周启明的整体布局",
+  "protagonist_choice": "结合彭伟和各县关系重新推演，并确认自己没有偏离计划",
+  "obstacle": "秦峰只能看到局部行动，周启明借演习和923案推进全市政治重组",
+  "causal_chain": [
+    "秦峰只能看到局部行动，周启明借演习和923案推进全市政治重组",
+    "结合彭伟和各县关系重新推演，并确认自己没有偏离计划",
+    "清江被认定为削弱新联帮、扶持林远并牵动罗楚的关键一步"
+  ],
+  "ending_change": "清江被认定为削弱新联帮、扶持林远并牵动罗楚的关键一步",
+  "cost_or_constraint": "看懂布局不等于掌握最终结果",
+  "next_pressure": "下一站黄龙县可能成为更大清洗节点",
+  "generalizable_rule_candidate": "长线布局要把局部任务与阵营变化同时纳入复盘",
+  "not_for_training": true
+}

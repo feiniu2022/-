@@ -1,0 +1,36 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_0938",
+  "chapter_no": 938,
+  "chapter_key": "chapter_938",
+  "title": "是个死局",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 75956,
+    "end_line": 76010
+  },
+  "version": "book06.semantic.v2",
+  "visibility": "author_visible",
+  "confidence": "moderate_pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "在调查与地方稳定之间选择可承担的路径。不自行决定，向周启明汇报现场风险和可能后果；秦峰承认局面超出个人权限，决策权回到市委。",
+  "protagonist_goal": "在调查与地方稳定之间选择可承担的路径",
+  "protagonist_choice": "不自行决定，向周启明汇报现场风险和可能后果",
+  "obstacle": "冯平以公安瘫痪和政治风波为由制造两难",
+  "causal_chain": [
+    "冯平以公安瘫痪和政治风波为由制造两难",
+    "不自行决定，向周启明汇报现场风险和可能后果",
+    "秦峰承认局面超出个人权限，决策权回到市委"
+  ],
+  "ending_change": "秦峰承认局面超出个人权限，决策权回到市委",
+  "cost_or_constraint": "无论继续或停下都要承担政治后果",
+  "next_pressure": "督察行动等待更高层的策略性授权",
+  "generalizable_rule_candidate": "市委会选择妥协、强查还是借势反制",
+  "not_for_training": true
+}

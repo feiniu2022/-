@@ -1,0 +1,36 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_0932",
+  "chapter_no": 932,
+  "chapter_key": "chapter_932",
+  "title": "冯平的威胁",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 75588,
+    "end_line": 75658
+  },
+  "version": "book06.semantic.v2",
+  "visibility": "author_visible",
+  "confidence": "moderate_pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "在威胁式诉苦下保持审查独立。拒绝宴请与特殊住宿，按既定原则启动正式询问；调查从县委县政府转向公安基层，接待与工作边界被先行划定。",
+  "protagonist_goal": "在威胁式诉苦下保持审查独立",
+  "protagonist_choice": "拒绝宴请与特殊住宿，按既定原则启动正式询问",
+  "obstacle": "冯平用全县干部灰心暗示扩大调查会引发不稳",
+  "causal_chain": [
+    "冯平用全县干部灰心暗示扩大调查会引发不稳",
+    "拒绝宴请与特殊住宿，按既定原则启动正式询问",
+    "调查从县委县政府转向公安基层，接待与工作边界被先行划定"
+  ],
+  "ending_change": "调查从县委县政府转向公安基层，接待与工作边界被先行划定",
+  "cost_or_constraint": "拒绝接待会减少地方缓冲",
+  "next_pressure": "督察组建立不接受利益安排的工作基线，真正阻力指向基层警务",
+  "generalizable_rule_candidate": "县公安系统是否会用隐性拖延抵抗检查",
+  "not_for_training": true
+}

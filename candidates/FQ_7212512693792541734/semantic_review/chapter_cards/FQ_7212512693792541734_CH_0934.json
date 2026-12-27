@@ -1,0 +1,36 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_0934",
+  "chapter_no": 934,
+  "chapter_key": "chapter_934",
+  "title": "主动坦白",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 75710,
+    "end_line": 75770
+  },
+  "version": "book06.semantic.v2",
+  "visibility": "author_visible",
+  "confidence": "moderate_pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "判断林远是否愿意承担清江县的真实责任。不替林远下结论，要求他把局势和责任说清楚；林远主动把失败归到自己身上，形成可利用的内部突破口。",
+  "protagonist_goal": "判断林远是否愿意承担清江县的真实责任",
+  "protagonist_choice": "不替林远下结论，要求他把局势和责任说清楚",
+  "obstacle": "林远承认演习只推进到县公安局，县委与冯平的说法存在差异",
+  "causal_chain": [
+    "林远承认演习只推进到县公安局，县委与冯平的说法存在差异",
+    "不替林远下结论，要求他把局势和责任说清楚",
+    "林远主动把失败归到自己身上，形成可利用的内部突破口"
+  ],
+  "ending_change": "林远主动把失败归到自己身上，形成可利用的内部突破口",
+  "cost_or_constraint": "林远的表态可能是自保也可能是结盟",
+  "next_pressure": "县长从被动接待者变成可能的合作节点",
+  "generalizable_rule_candidate": "基层公安的实际执行是否支持林远的自我检讨",
+  "not_for_training": true
+}

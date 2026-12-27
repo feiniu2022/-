@@ -1,0 +1,36 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_0946",
+  "chapter_no": 946,
+  "chapter_key": "chapter_946",
+  "title": "全部都跑光了",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 76506,
+    "end_line": 76578
+  },
+  "version": "book06.semantic.v2",
+  "visibility": "author_visible",
+  "confidence": "moderate_pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "让缺席的公安领导无法继续用忙碌掩盖拒查。要求逐级通知并记录谁能回场，公开确认领导班子整体缺位；清江县公安局的缺席不是偶发，已成为集体规避督查的证据。",
+  "protagonist_goal": "让缺席的公安领导无法继续用忙碌掩盖拒查",
+  "protagonist_choice": "要求逐级通知并记录谁能回场，公开确认领导班子整体缺位",
+  "obstacle": "公安局局长、政委和副局长分别以行动、下乡或病假缺席",
+  "causal_chain": [
+    "公安局局长、政委和副局长分别以行动、下乡或病假缺席",
+    "要求逐级通知并记录谁能回场，公开确认领导班子整体缺位",
+    "清江县公安局的缺席不是偶发，已成为集体规避督查的证据"
+  ],
+  "ending_change": "清江县公安局的缺席不是偶发，已成为集体规避督查的证据",
+  "cost_or_constraint": "缺席记录会扩大与清江公安的冲突",
+  "next_pressure": "督察组必须在没有正面负责人时决定是否等待或升级",
+  "generalizable_rule_candidate": "于建波会不会亲自出面解释缺席安排",
+  "not_for_training": true
+}

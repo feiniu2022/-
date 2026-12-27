@@ -1,0 +1,36 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_0958",
+  "chapter_no": 958,
+  "chapter_key": "chapter_958",
+  "title": "阳谋与阴谋",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 77310,
+    "end_line": 77364
+  },
+  "version": "book06.semantic.v2",
+  "visibility": "author_visible",
+  "confidence": "moderate_pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "向周启明报告酒店设局并确认后续任务。完整说明事件并接受暂不回市委的安排，转向指挥部汇报；周启明把事件归入政治博弈，要求秦峰完成现有工作后再汇报。",
+  "protagonist_goal": "向周启明报告酒店设局并确认后续任务",
+  "protagonist_choice": "完整说明事件并接受暂不回市委的安排，转向指挥部汇报",
+  "obstacle": "陷阱显示有人用下作手段阻断秦峰，但直接追查可能扩大冲突",
+  "causal_chain": [
+    "陷阱显示有人用下作手段阻断秦峰，但直接追查可能扩大冲突",
+    "完整说明事件并接受暂不回市委的安排，转向指挥部汇报",
+    "周启明把事件归入政治博弈，要求秦峰完成现有工作后再汇报"
+  ],
+  "ending_change": "周启明把事件归入政治博弈，要求秦峰完成现有工作后再汇报",
+  "cost_or_constraint": "上报后不一定立即获得回市委承诺",
+  "next_pressure": "秦峰的回归时间被延后，暗线责任尚未公开",
+  "generalizable_rule_candidate": "许仁贵会如何看待秦峰继续留在一线",
+  "not_for_training": true
+}
