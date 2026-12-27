@@ -1,0 +1,55 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_2595",
+  "chapter_no": 2595,
+  "title": "文字游戏的陷阱",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 207431,
+    "end_line": 207541
+  },
+  "version": "book06.semantic.v2.full_coverage",
+  "visibility": "author_visible",
+  "confidence": "pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "完整读取后的结构候选，抽象本章行动、阻力和后果。",
+  "protagonist_goal": "在高层调查中保持用词和事实边界，避免被引导承认不实内容",
+  "protagonist_choice": "用事实解释住所、办公用品和与立新集团的关系，拒绝掉入承认式问答",
+  "obstacle": "举报材料可能经过文字陷阱设计，任何模糊承认都会被记录为问题",
+  "opposing_force": "调查话术、政商利益与证据叙事",
+  "causal_chain": [
+    "秦峰说明别墅与办公用品安排",
+    "问询者把接待、居住和关系往违规方向引",
+    "秦峰逐项区分知情、同意和实际获利",
+    "调查重点从视频转向整体廉政与生活作风"
+  ],
+  "ending_change": "秦峰暂时守住事实叙述，但被卷入更广泛的调查叙事",
+  "cost_or_constraint": "主动说明无法控制问询记录如何被解释，省纪委掌握最终定性权",
+  "next_pressure": "调查组将继续追问杨志杰、刘小楠和私人交往",
+  "generalizable_rule_candidate": "调查陷阱常通过模糊词把‘知道’转成‘同意’，必须逐层拆开",
+  "coverage_method": "full_source_chapter_read_first_pass",
+  "source_read_coverage": 1,
+  "source_lines_read": 111,
+  "source_chars_read": 2375,
+  "source_blocks": [
+    {
+      "start_line": 207431,
+      "end_line": 207541,
+      "status": "read_and_analyzed_first_pass"
+    }
+  ],
+  "evidence_refs": [
+    {
+      "start_line": 207431,
+      "end_line": 207541,
+      "abstract_evidence": "完整正文已读取并抽象。"
+    }
+  ],
+  "not_for_training": true
+}

@@ -1,0 +1,55 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_2591",
+  "chapter_no": 2591,
+  "title": "省委的态度",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 207069,
+    "end_line": 207165
+  },
+  "version": "book06.semantic.v2.full_coverage",
+  "visibility": "author_visible",
+  "confidence": "pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "完整读取后的结构候选，抽象本章行动、阻力和后果。",
+  "protagonist_goal": "在实名举报后争取组织中的主动和政治支持",
+  "protagonist_choice": "先向胡光祥、洪副部长报告，再主动联系省委书记和纪委说明情况",
+  "obstacle": "举报视频已扩散，省委可能先入为主，秦峰缺少甘凉本地保护",
+  "opposing_force": "省委调查态度与秦峰的外来派身份",
+  "causal_chain": [
+    "秦峰向两位旧领导汇报",
+    "主动要求向省委书记说明",
+    "被要求直接去省纪委",
+    "判断主动说明与被动调查的性质差异"
+  ],
+  "ending_change": "秦峰确认省委没有接受解释而是直接启动纪委调查，危机升级为组织层面",
+  "cost_or_constraint": "主动赴纪委可能从市长变为被调查对象，政治生命面临终结",
+  "next_pressure": "他将通知江龙军并把沙洲责任交给当地班子",
+  "generalizable_rule_candidate": "在组织危机中，主动说明本身就是争取记录和后续解释空间",
+  "coverage_method": "full_source_chapter_read_first_pass",
+  "source_read_coverage": 1,
+  "source_lines_read": 97,
+  "source_chars_read": 2352,
+  "source_blocks": [
+    {
+      "start_line": 207069,
+      "end_line": 207165,
+      "status": "read_and_analyzed_first_pass"
+    }
+  ],
+  "evidence_refs": [
+    {
+      "start_line": 207069,
+      "end_line": 207165,
+      "abstract_evidence": "完整正文已读取并抽象。"
+    }
+  ],
+  "not_for_training": true
+}

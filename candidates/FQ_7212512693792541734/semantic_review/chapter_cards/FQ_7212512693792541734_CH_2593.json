@@ -1,0 +1,55 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_2593",
+  "chapter_no": 2593,
+  "title": "主动说明情况",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 207251,
+    "end_line": 207345
+  },
+  "version": "book06.semantic.v2.full_coverage",
+  "visibility": "author_visible",
+  "confidence": "pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "完整读取后的结构候选，抽象本章行动、阻力和后果。",
+  "protagonist_goal": "以主动姿态向省纪委解释举报视频并保留记录",
+  "protagonist_choice": "拒绝用模糊的‘交代问题’，坚持称为主动说明，并如实描述与刘小楠关系",
+  "obstacle": "省纪委已接到省委指示，调查人员态度公事且可能寻找其他问题",
+  "opposing_force": "组织问询与领导干部的名誉危机",
+  "causal_chain": [
+    "杨雨欣追问秦峰是否有靠山",
+    "秦峰独自到省纪委",
+    "强调自己主动说明而非被动交代",
+    "向田志杰完整否认强奸殴打"
+  ],
+  "ending_change": "省纪委暂记录举报说明并暗示后续调查，秦峰进入正式问询状态",
+  "cost_or_constraint": "用词和态度成为唯一可控变量，实质调查权已在组织手中",
+  "next_pressure": "纪委会继续追问其他举报材料和居住、作风问题",
+  "generalizable_rule_candidate": "在调查中准确区分事实陈述、主动说明和承认问题，能保护程序位置",
+  "coverage_method": "full_source_chapter_read_first_pass",
+  "source_read_coverage": 1,
+  "source_lines_read": 95,
+  "source_chars_read": 2262,
+  "source_blocks": [
+    {
+      "start_line": 207251,
+      "end_line": 207345,
+      "status": "read_and_analyzed_first_pass"
+    }
+  ],
+  "evidence_refs": [
+    {
+      "start_line": 207251,
+      "end_line": 207345,
+      "abstract_evidence": "完整正文已读取并抽象。"
+    }
+  ],
+  "not_for_training": true
+}

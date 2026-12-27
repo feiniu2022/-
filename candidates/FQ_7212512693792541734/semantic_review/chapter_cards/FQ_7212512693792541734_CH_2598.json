@@ -1,0 +1,55 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_2598",
+  "chapter_no": 2598,
+  "title": "沙河之上",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 207726,
+    "end_line": 207828
+  },
+  "version": "book06.semantic.v2.full_coverage",
+  "visibility": "author_visible",
+  "confidence": "pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "完整读取后的结构候选，抽象本章行动、阻力和后果。",
+  "protagonist_goal": "揭示刘小楠被迫录视频并阻止其成为灭口证据",
+  "protagonist_choice": "杨雨欣安排尹达秘密救人，刘小楠被黑产绑架并被迫跳河",
+  "obstacle": "犯罪团伙控制其家人、伪造遗书和现场视频，官方舆情可能同步配合",
+  "opposing_force": "黑产暴力、绑架胁迫与舆论伪造",
+  "causal_chain": [
+    "尹达开始执行秘密救援",
+    "刘小楠遭绑架、殴打并被迫录制举报视频",
+    "对方以弟妹为人质逼迫她跳河",
+    "光头拍摄‘自杀’并提前安排报警"
+  ],
+  "ending_change": "刘小楠被推入沙河，计划从诬陷升级为制造死亡事实",
+  "cost_or_constraint": "她生死未卜，秦峰的举报被设计成死者遗言，几乎无法反驳",
+  "next_pressure": "警方和杨雨欣必须争夺刘小楠的生死与证据",
+  "generalizable_rule_candidate": "当对手控制证人和家属时，舆论叙事可以被伪造成既成事实",
+  "coverage_method": "full_source_chapter_read_first_pass",
+  "source_read_coverage": 1,
+  "source_lines_read": 103,
+  "source_chars_read": 2265,
+  "source_blocks": [
+    {
+      "start_line": 207726,
+      "end_line": 207828,
+      "status": "read_and_analyzed_first_pass"
+    }
+  ],
+  "evidence_refs": [
+    {
+      "start_line": 207726,
+      "end_line": 207828,
+      "abstract_evidence": "完整正文已读取并抽象。"
+    }
+  ],
+  "not_for_training": true
+}

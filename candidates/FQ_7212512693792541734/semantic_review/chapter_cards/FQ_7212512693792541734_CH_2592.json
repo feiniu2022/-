@@ -1,0 +1,55 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_2592",
+  "chapter_no": 2592,
+  "title": "他会保你们",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 207166,
+    "end_line": 207250
+  },
+  "version": "book06.semantic.v2.full_coverage",
+  "visibility": "author_visible",
+  "confidence": "pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "完整读取后的结构候选，抽象本章行动、阻力和后果。",
+  "protagonist_goal": "在赴省纪委前保护亲信并安排沙洲的政治切割",
+  "protagonist_choice": "要求陈国华、张新明回沙洲、不行动、如实配合，并与自己做政治切割",
+  "obstacle": "两人担心秦峰被留置，可能冲动救援；江龙军的保护承诺不可靠",
+  "opposing_force": "组织调查与核心团队的政治存续",
+  "causal_chain": [
+    "秦峰主动去省纪委",
+    "向陈国华、张新明说明最坏结果",
+    "要求他们不要隐瞒、不要替他行动",
+    "在大堂遇到杨雨欣并判断她能理解危机"
+  ],
+  "ending_change": "秦峰把个人风险与团队生存分开，孤身进入省纪委",
+  "cost_or_constraint": "他放弃即时支持，若组织调查失控将缺乏内部协调",
+  "next_pressure": "杨雨欣会试图判断他的靠山与救援可能",
+  "generalizable_rule_candidate": "领导在危机中要先保住团队成员，避免无效救援变成共同失势",
+  "coverage_method": "full_source_chapter_read_first_pass",
+  "source_read_coverage": 1,
+  "source_lines_read": 85,
+  "source_chars_read": 2254,
+  "source_blocks": [
+    {
+      "start_line": 207166,
+      "end_line": 207250,
+      "status": "read_and_analyzed_first_pass"
+    }
+  ],
+  "evidence_refs": [
+    {
+      "start_line": 207166,
+      "end_line": 207250,
+      "abstract_evidence": "完整正文已读取并抽象。"
+    }
+  ],
+  "not_for_training": true
+}

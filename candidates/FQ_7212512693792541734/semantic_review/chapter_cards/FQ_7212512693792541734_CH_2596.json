@@ -1,0 +1,55 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_2596",
+  "chapter_no": 2596,
+  "title": "恶毒的计划",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 207542,
+    "end_line": 207630
+  },
+  "version": "book06.semantic.v2.full_coverage",
+  "visibility": "author_visible",
+  "confidence": "pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "完整读取后的结构候选，抽象本章行动、阻力和后果。",
+  "protagonist_goal": "揭示对秦峰的举报不只是视频，而是系统性政治陷阱",
+  "protagonist_choice": "通过调查范围和举报材料判断邵宏利、杨志杰的合谋动机",
+  "obstacle": "省委态度先入为主，实名视频、失踪证人和补充材料互相强化",
+  "opposing_force": "反派联盟的舆论、证据和组织压力",
+  "causal_chain": [
+    "省纪委主案人员扩展调查问题",
+    "网络实名举报成为入口",
+    "幕后还有大量针对秦峰的举报材料",
+    "秦峰推断对手利用省委对其不满制造无解局"
+  ],
+  "ending_change": "秦峰确认自己面对的是一套让他无法自证的计划",
+  "cost_or_constraint": "局面已经不靠单一证据真假，而靠组织和舆论共同塑造结论",
+  "next_pressure": "他需要在调查中保住基本程序和不被提前定性",
+  "generalizable_rule_candidate": "强敌的高阶陷阱不是伪造一件事，而是让所有独立信息指向同一结论",
+  "coverage_method": "full_source_chapter_read_first_pass",
+  "source_read_coverage": 1,
+  "source_lines_read": 89,
+  "source_chars_read": 2301,
+  "source_blocks": [
+    {
+      "start_line": 207542,
+      "end_line": 207630,
+      "status": "read_and_analyzed_first_pass"
+    }
+  ],
+  "evidence_refs": [
+    {
+      "start_line": 207542,
+      "end_line": 207630,
+      "abstract_evidence": "完整正文已读取并抽象。"
+    }
+  ],
+  "not_for_training": true
+}
