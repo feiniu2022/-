@@ -1,0 +1,98 @@
+{
+  "qa_type": "independent_qa",
+  "qa_version": "independent_qa_v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0337",
+  "chapter_no": 337,
+  "chapter_title": "第337章 态度",
+  "status": "needs_revision",
+  "training_eligible": false,
+  "original_card_untouched": true,
+  "source": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "line_range": [
+      30985,
+      31071
+    ],
+    "source_refs_boundary": {
+      "status": "verified",
+      "evidence": "章节首行=30985、末行=31071；与授权源main blob一致，范围未跨章。"
+    }
+  },
+  "compared_records": {
+    "candidate_card_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0337.json",
+    "candidate_card_baseline_commit": "82266daaec39b7c485336137d59fae60a742d790",
+    "primary_audit_path": "candidates/FQ_7501902210347830334/semantic_review/chapter_audits/FQ_7501902210347830334_CH_0337.json",
+    "primary_audit_status": "primary_source_evidence_audit",
+    "primary_audit_semantic_match": "supported_by_source_context",
+    "primary_audit_commit": "82266daaec39b7c485336137d59fae60a742d790"
+  },
+  "field_evidence": {
+    "perspective_or_decision_owner": {
+      "status": "supported",
+      "evidence": "李修远／张俊材"
+    },
+    "protagonist_and_action": {
+      "status": "supported",
+      "evidence": "继续要求张俊材查朱威年龄和奥迪车利益链、做民生成绩并争取年向文推荐；自己留下保温杯准备年后送云彦昌，拒收茶叶，叮嘱张俊材给云彦昌送不贵重且不同款的礼品。"
+    },
+    "obstacle_or_resistance": {
+      "status": "supported",
+      "evidence": "朱威可能通过企业和隐性利益规避风险，张俊材需要在考察前快速积累证据和成绩；送礼又要有态度但不能撞礼或留下收钱痕迹。"
+    },
+    "action_reaction": {
+      "status": "supported",
+      "evidence": "张俊材接受查证、成绩和推荐任务；李修远有意识地把杯子作为给云彦昌的独特礼物，拒绝茶叶并让张俊材另选特色礼品。"
+    },
+    "gain_cost": {
+      "status": "supported",
+      "evidence": "收益是把合作转成具体的竞争动作，保留对领导的独特礼物和张俊材拜访路径；代价是继续承担暗查与送礼的边界风险，张俊材尚无正式提名。"
+    },
+    "relationship_change": {
+      "status": "supported",
+      "evidence": "张俊材对李修远压力很大但服从；李修远与云彦昌的秘书关系通过礼物维护；杨少妇的后勤安排继续稳定；朱威暂未察觉调查。"
+    },
+    "information_change": {
+      "status": "supported",
+      "evidence": "李修远知道朱威年龄和车辆线索需要查证；张俊材知道必须尽快；云彦昌只会收到不贵重礼品且未承诺人选。"
+    },
+    "ending_change": {
+      "status": "supported",
+      "evidence": "本章末进入年底加班，张俊材随后准备去云彦昌家送礼；钱未被接受但礼物可能留下。"
+    },
+    "next_pressure": {
+      "status": "supported",
+      "evidence": "年末考察、礼物反馈和张俊材查证结果将决定竞争走向。"
+    },
+    "character_knowledge_scope": {
+      "status": "supported",
+      "evidence": "李修远知道杯子是给云彦昌的，张俊材知道不能送同款；云彦昌不知道礼物安排细节；朱威不知道调查计划。"
+    },
+    "future_information_leakage": {
+      "status": "none_detected",
+      "evidence": "复核该章完整授权源及相邻章节边界；未把后续结果当成本章已发生事实。"
+    },
+    "reversal_or_out_of_order": {
+      "status": "none_detected",
+      "evidence": "章节首行=30985、末行=31071；章节边界闭合，无倒置或跨章拼接。"
+    },
+    "source_refs_boundary": {
+      "status": "verified",
+      "evidence": "章节首行=30985、末行=31071；与授权源main blob一致，范围未跨章。"
+    }
+  },
+  "candidate_card_gaps": [
+    "首轮chapter_card主要由章名和通用模板占位，未准确记录本章主动选择/行动反应、具体阻力、收益与代价、关系和信息变化、章末状态、下一压力、角色知情边界。"
+  ],
+  "primary_audit_notes": [
+    "候选卡未记录‘钱未收、礼品留下’以及调查仍未出结果的边界。"
+  ],
+  "decision": {
+    "reason": "授权源行范围与candidate source_refs一致且章节边界闭合；首轮结构卡仍是章名驱动的泛化占位，未覆盖本次要求的完整字段，因此标记needs_revision，不修改原卡，不进入训练库。",
+    "source_conflict": false,
+    "failure": false
+  }
+}
