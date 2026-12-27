@@ -1,0 +1,463 @@
+{
+  "schema_version": "independent_qa.candidate_corrections_0129_0149.v1",
+  "book_id": "FQ_7645556324868049945",
+  "branch": "semantic-review-book07-20261228",
+  "source": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "path": "fulltext/read_urban_daily_都市日常/07_穿书反派，把阴湿女主养成病娇了_7645556324868049945.txt",
+    "ref": "main",
+    "blob_sha": "55ff33f1770bdabaa2d2eb546428e0de4b9931f5",
+    "line_convention": "1-based inclusive"
+  },
+  "original_candidate": {
+    "repository": "feiniu2022/-",
+    "branch": "semantic-review-book07-20261228",
+    "path": "candidates/FQ_7645556324868049945/semantic_review/chunk_0121_0150.jsonl",
+    "commit": "4215d41b450f0586b87f0a1371f0e044b306e6f5",
+    "blob_sha": "48b46cf180d09b20de19618874da71a2c1039ed8"
+  },
+  "qa_basis": {
+    "repository": "feiniu2022/-",
+    "branch": "semantic-review-book07-20261228",
+    "path": "candidates/FQ_7645556324868049945/independent_qa/source_claim_sample_0121_0150.json",
+    "commit": "e1dfe2bc1633b340651df4762e78e1a8937b1c4b",
+    "blob_sha": "085938ecd5019218a964454b355173adf5ac25b4"
+  },
+  "scope": {
+    "correction_candidates": 8,
+    "chapters": [
+      129,
+      137,
+      138,
+      140,
+      143,
+      145,
+      148,
+      149
+    ],
+    "unsupported_replaced": [
+      137,
+      138,
+      140,
+      143,
+      145,
+      148,
+      149
+    ],
+    "partial_revised": [
+      129
+    ],
+    "original_files_overwritten": 0,
+    "training_promotion": false,
+    "full_book_verified": false
+  },
+  "method": "根据独立QA的partial/unsupported标记，回到每章source_range重建抽象事件卡；保留邻章证据用于证明错位，不复制正文、不覆盖原卡、不进入正式训练库。",
+  "corrections": [
+    {
+      "book_id": "FQ_7645556324868049945",
+      "chapter_id": "FQ_7645556324868049945_CH_0129",
+      "physical_seq": 129,
+      "chapter_title": "加更",
+      "source_ref": {
+        "path": "fulltext/read_urban_daily_都市日常/07_穿书反派，把阴湿女主养成病娇了_7645556324868049945.txt",
+        "ref": "main",
+        "blob_sha": "55ff33f1770bdabaa2d2eb546428e0de4b9931f5",
+        "range": [
+          23417,
+          23575
+        ]
+      },
+      "kind": "tighten_claim",
+      "issue": "reward_mechanism_overstated",
+      "replace": {
+        "semantic_summary": "两人确认同年生日后一起玩王者，祁南教夏柠柒基础操作。她发现游戏亲密系统并检查其关系设置，确认没有情侣绑定；游戏互动引出不安全感与占有欲，祁南随后答应日常照料和陪玩。",
+        "story_contract": {
+          "goal": "通过游戏共同活动显露女主的不安全感和依赖",
+          "protagonist_choice": "教她游戏并在她检查亲密关系后继续陪玩",
+          "immediate_result": "未出现触碰奖励；亲密系统引发她的担忧，生活照料与陪玩承诺加强",
+          "carried_question": "游戏和日常供养会否进一步成为控制关系的工具"
+        }
+      },
+      "evidence": [
+        {
+          "lines": [
+            23423,
+            23449,
+            23453
+          ],
+          "claim": "同年生日与游戏教学"
+        },
+        {
+          "lines": [
+            23461,
+            23485
+          ],
+          "claim": "亲密系统引发不安全，检查后没有情侣绑定"
+        },
+        {
+          "lines": [
+            23523,
+            23551
+          ],
+          "claim": "继续陪玩并提出饮食/房租照料"
+        }
+      ],
+      "state": "candidate_correction_pending_acceptance"
+    },
+    {
+      "book_id": "FQ_7645556324868049945",
+      "chapter_id": "FQ_7645556324868049945_CH_0137",
+      "physical_seq": 137,
+      "chapter_title": "番外",
+      "source_ref": {
+        "path": "fulltext/read_urban_daily_都市日常/07_穿书反派，把阴湿女主养成病娇了_7645556324868049945.txt",
+        "ref": "main",
+        "blob_sha": "55ff33f1770bdabaa2d2eb546428e0de4b9931f5",
+        "range": [
+          24783,
+          25013
+        ]
+      },
+      "kind": "replace_misaligned_summary",
+      "issue": "summary_from_chapter_138",
+      "replace": {
+        "semantic_summary": "野餐场景中，祁南用旺仔牛奶和茉莉花茶调制饮品，叶安苒借黑暗料理互相打趣，几人以夸张表演制造轻松笑料。本章不是失眠和香囊线；失眠与助眠香囊在第138章出现。",
+        "story_contract": {
+          "goal": "用野餐和黑暗饮品制造群像喜剧并维持朋友关系",
+          "protagonist_choice": "参与叶安苒的饮品恶作剧和临时表演",
+          "immediate_result": "群体关系在玩笑中维持，祁南和叶安苒互相吐槽；健康线尚未进入本章",
+          "carried_question": "失眠和香囊线如何影响下一阶段相处"
+        }
+      },
+      "evidence": [
+        {
+          "lines": [
+            24783,
+            24797
+          ],
+          "claim": "野餐和自制饮品"
+        },
+        {
+          "lines": [
+            24807,
+            24819
+          ],
+          "claim": "苏晴试喝，叶安苒与祁南互相吐槽"
+        },
+        {
+          "lines": [
+            24999,
+            25007
+          ],
+          "claim": "表演结束，未出现失眠/香囊"
+        }
+      ],
+      "state": "candidate_correction_pending_acceptance"
+    },
+    {
+      "book_id": "FQ_7645556324868049945",
+      "chapter_id": "FQ_7645556324868049945_CH_0138",
+      "physical_seq": 138,
+      "chapter_title": "街角书屋",
+      "source_ref": {
+        "path": "fulltext/read_urban_daily_都市日常/07_穿书反派，把阴湿女主养成病娇了_7645556324868049945.txt",
+        "ref": "main",
+        "blob_sha": "55ff33f1770bdabaa2d2eb546428e0de4b9931f5",
+        "range": [
+          25014,
+          25220
+        ]
+      },
+      "kind": "replace_misaligned_summary",
+      "issue": "summary_from_chapter_139",
+      "replace": {
+        "semantic_summary": "祁南睡眠持续恶化，夏柠柒为他制作助眠香囊；他在街角书屋看到与自身穿越经历相似的小说并追问是否会穿越回去，随后急忙回公寓。阿嫲变故与赶赴金麦镇在第139章才发生。",
+        "story_contract": {
+          "goal": "让失眠和身世文本触发祁南对终局/回归的恐惧",
+          "protagonist_choice": "接受香囊并在书店追查与自己经历相似的故事",
+          "immediate_result": "他确认书中没有中途回归线索，转而赶回公寓；阿嫲危机尚未在本章发生",
+          "carried_question": "身世危机是否会迫使他离开城市去找夏柠柒"
+        }
+      },
+      "evidence": [
+        {
+          "lines": [
+            25014,
+            25040
+          ],
+          "claim": "失眠与助眠香囊"
+        },
+        {
+          "lines": [
+            25186,
+            25208
+          ],
+          "claim": "书店读到相似故事并追问是否回归"
+        },
+        {
+          "lines": [
+            25214,
+            25219
+          ],
+          "claim": "回公寓动作收束，金麦镇行动在下一章"
+        }
+      ],
+      "state": "candidate_correction_pending_acceptance"
+    },
+    {
+      "book_id": "FQ_7645556324868049945",
+      "chapter_id": "FQ_7645556324868049945_CH_0140",
+      "physical_seq": 140,
+      "chapter_title": "故事始于夏天2",
+      "source_ref": {
+        "path": "fulltext/read_urban_daily_都市日常/07_穿书反派，把阴湿女主养成病娇了_7645556324868049945.txt",
+        "ref": "main",
+        "blob_sha": "55ff33f1770bdabaa2d2eb546428e0de4b9931f5",
+        "range": [
+          25400,
+          25588
+        ]
+      },
+      "kind": "replace_misaligned_summary",
+      "issue": "summary_from_chapter_141",
+      "replace": {
+        "semantic_summary": "祁南喂夏柠柒吃完粥，沈婉萍提出以金钱挽留他照顾女儿，祁南拒绝报酬并承诺陪她过完整个夏天。两人的照料和留守承诺在本章落地；买菜熬海鲜粥属于第141章。",
+        "story_contract": {
+          "goal": "把照料从临时救急推进为整个夏天的陪伴承诺",
+          "protagonist_choice": "喂粥并拒绝金钱，以陪伴作为回应",
+          "immediate_result": "夏柠柒恢复进食且抓住他询问是否离开；祁南承诺不走并陪她留在金麦镇",
+          "carried_question": "长期陪伴会如何改变两人的依赖与边界"
+        }
+      },
+      "evidence": [
+        {
+          "lines": [
+            25402,
+            25418
+          ],
+          "claim": "喂粥和挽留"
+        },
+        {
+          "lines": [
+            25426,
+            25438
+          ],
+          "claim": "沈婉萍提出付费留人，祁南拒绝"
+        },
+        {
+          "lines": [
+            25572,
+            25582
+          ],
+          "claim": "承诺陪完整个夏天"
+        }
+      ],
+      "state": "candidate_correction_pending_acceptance"
+    },
+    {
+      "book_id": "FQ_7645556324868049945",
+      "chapter_id": "FQ_7645556324868049945_CH_0143",
+      "physical_seq": 143,
+      "chapter_title": "暑期实践",
+      "source_ref": {
+        "path": "fulltext/read_urban_daily_都市日常/07_穿书反派，把阴湿女主养成病娇了_7645556324868049945.txt",
+        "ref": "main",
+        "blob_sha": "55ff33f1770bdabaa2d2eb546428e0de4b9931f5",
+        "range": [
+          25945,
+          26119
+        ]
+      },
+      "kind": "replace_misaligned_summary",
+      "issue": "summary_from_chapter_144",
+      "replace": {
+        "semantic_summary": "夏柠柒查看祁南被螃蟹夹伤的手，并用口腔接触安慰；祁南因阿嫲的照料习惯产生复杂情绪，随后两人决定参加暑期社会实践。关系照料带有同意边界问题，但本章没有‘祁南做饭、女主希望他依赖自己’的事件。",
+        "story_contract": {
+          "goal": "把身体照料与社会实践选择连接起来",
+          "protagonist_choice": "接受女主对伤口的照料，随后提出参加志愿实践",
+          "immediate_result": "伤口被处理，双方决定通过实践完成学校要求并尝试支教",
+          "carried_question": "共同实践会否让照料关系转为平等合作"
+        }
+      },
+      "evidence": [
+        {
+          "lines": [
+            25945,
+            25959
+          ],
+          "claim": "螃蟹伤口与口腔接触"
+        },
+        {
+          "lines": [
+            25963,
+            25979
+          ],
+          "claim": "阿嫲照料记忆与边界反应"
+        },
+        {
+          "lines": [
+            26109,
+            26113
+          ],
+          "claim": "决定参加社会实践/支教"
+        }
+      ],
+      "state": "candidate_correction_pending_acceptance"
+    },
+    {
+      "book_id": "FQ_7645556324868049945",
+      "chapter_id": "FQ_7645556324868049945_CH_0145",
+      "physical_seq": 145,
+      "chapter_title": "要冷静",
+      "source_ref": {
+        "path": "fulltext/read_urban_daily_都市日常/07_穿书反派，把阴湿女主养成病娇了_7645556324868049945.txt",
+        "ref": "main",
+        "blob_sha": "55ff33f1770bdabaa2d2eb546428e0de4b9931f5",
+        "range": [
+          26301,
+          26455
+        ]
+      },
+      "kind": "replace_misaligned_summary",
+      "issue": "summary_from_later_rural_chapters",
+      "replace": {
+        "semantic_summary": "夏柠柒因听见祁南与玲雅通话而产生危机感，要求他替自己吹头发；祁南同时规划厂房后续，并与玲雅保持项目联系。本章没有修车、路人提亲或养老院社交，农村养老院线从第146章开始。",
+        "story_contract": {
+          "goal": "把玲雅电话引发的嫉妒转成日常照料与事业分心",
+          "protagonist_choice": "夏柠柒要求吹头发，祁南一边照料她一边谋划厂房",
+          "immediate_result": "女主获得即时安抚，祁南的事业线继续推进；养老院行动尚未发生",
+          "carried_question": "嫉妒与事业分心会否影响夏柠柒对他的控制"
+        }
+      },
+      "evidence": [
+        {
+          "lines": [
+            26301,
+            26315
+          ],
+          "claim": "女主自省占有欲与玲雅危机"
+        },
+        {
+          "lines": [
+            26333,
+            26339
+          ],
+          "claim": "要求吹头发并得到答应"
+        },
+        {
+          "lines": [
+            26435,
+            26441
+          ],
+          "claim": "祁南谋划厂房与后续反制"
+        }
+      ],
+      "state": "candidate_correction_pending_acceptance"
+    },
+    {
+      "book_id": "FQ_7645556324868049945",
+      "chapter_id": "FQ_7645556324868049945_CH_0148",
+      "physical_seq": 148,
+      "chapter_title": "镇长",
+      "source_ref": {
+        "path": "fulltext/read_urban_daily_都市日常/07_穿书反派，把阴湿女主养成病娇了_7645556324868049945.txt",
+        "ref": "main",
+        "blob_sha": "55ff33f1770bdabaa2d2eb546428e0de4b9931f5",
+        "range": [
+          26854,
+          27090
+        ]
+      },
+      "kind": "replace_misaligned_summary",
+      "issue": "summary_from_chapter_149",
+      "replace": {
+        "semantic_summary": "祁南已经开始在养老院做志愿服务，打扫、陪伴老人并获得院长认可；同时他收到第二天大学生志愿者到来的安排，镇长上门慰问并试探其家庭背景。本章不是迎接新团队正式到达。",
+        "story_contract": {
+          "goal": "确认祁南在养老院建立责任感并为志愿者团队到来铺垫",
+          "protagonist_choice": "主动承担养老院劳动并接受接送新志愿者任务",
+          "immediate_result": "院长认可他的服务，镇长因家庭背景来往，团队到达留到下一章",
+          "carried_question": "新志愿者加入后，祁南能否把个人服务经验转成团队组织"
+        }
+      },
+      "evidence": [
+        {
+          "lines": [
+            26854,
+            26860
+          ],
+          "claim": "志愿服务已开始"
+        },
+        {
+          "lines": [
+            26984,
+            27026
+          ],
+          "claim": "安排第二天接送志愿者，镇长到访"
+        },
+        {
+          "lines": [
+            27054,
+            27080
+          ],
+          "claim": "镇长慰问与关系试探"
+        }
+      ],
+      "state": "candidate_correction_pending_acceptance"
+    },
+    {
+      "book_id": "FQ_7645556324868049945",
+      "chapter_id": "FQ_7645556324868049945_CH_0149",
+      "physical_seq": 149,
+      "chapter_title": "新人自愿者",
+      "source_ref": {
+        "path": "fulltext/read_urban_daily_都市日常/07_穿书反派，把阴湿女主养成病娇了_7645556324868049945.txt",
+        "ref": "main",
+        "blob_sha": "55ff33f1770bdabaa2d2eb546428e0de4b9931f5",
+        "range": [
+          27091,
+          27275
+        ]
+      },
+      "kind": "replace_misaligned_summary",
+      "issue": "summary_from_chapter_150",
+      "replace": {
+        "semantic_summary": "祁南在镇口迎接大学生志愿者，按支教/扶贫/养老院任务分流并带队熟悉路线；院长选他做组长，说明补贴与实践证书规则。本章不包含聚餐、农家乐或临时住所入住，聚餐场景在第150章。",
+        "story_contract": {
+          "goal": "把养老院志愿者团队正式接入并建立组织秩序",
+          "protagonist_choice": "接待、分流并接受组长职责",
+          "immediate_result": "新志愿者完成初步分组，祁南成为组长并负责安排工作",
+          "carried_question": "团队社交与住宿安排会否影响服务效率"
+        }
+      },
+      "evidence": [
+        {
+          "lines": [
+            27091,
+            27121
+          ],
+          "claim": "迎接并分流志愿者"
+        },
+        {
+          "lines": [
+            27229,
+            27263
+          ],
+          "claim": "建群、规则和组长任命"
+        },
+        {
+          "lines": [
+            27269,
+            27274
+          ],
+          "claim": "入住安排留到下一章"
+        }
+      ],
+      "state": "candidate_correction_pending_acceptance"
+    }
+  ],
+  "notes": [
+    "137–138、140、143、145、148–149为相邻章节语义错位，已按实际源段重建。",
+    "129仅收紧奖励机制断言，保留游戏亲密系统与照料事实。",
+    "本文件只供合并验收和人工接受，不代表整书通过。"
+  ]
+}
