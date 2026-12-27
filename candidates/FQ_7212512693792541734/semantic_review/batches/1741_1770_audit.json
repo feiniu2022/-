@@ -86,5 +86,11 @@
     "candidates/FQ_7212512693792541734/semantic_review/chapter_cards/FQ_7212512693792541734_CH_1769.json",
     "candidates/FQ_7212512693792541734/semantic_review/chapter_cards/FQ_7212512693792541734_CH_1770.json"
   ],
-  "next_unreviewed": 1771
+  "next_unreviewed": 1771,
+  "arithmetic_correction": {
+    "previous_remaining": 1892,
+    "correct_remaining": 1862,
+    "formula": "3632-1770=1862",
+    "corrected_at": "2026-12-27T20:09:53.198Z"
+  }
 }
