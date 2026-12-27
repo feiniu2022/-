@@ -1,0 +1,36 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_0908",
+  "chapter_no": 908,
+  "chapter_key": "chapter_908",
+  "title": "第908章 一个熟悉的女人",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 73996,
+    "end_line": 74090
+  },
+  "version": "book06.semantic.v2",
+  "visibility": "author_visible",
+  "confidence": "moderate_pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "在匿名举报后的工作场景保持低调。减少外出应酬，搬离显眼住所并控制公开行为。日常安全感改善，但声誉影响仍未消退。",
+  "protagonist_goal": "在匿名举报后的工作场景保持低调",
+  "protagonist_choice": "减少外出应酬，搬离显眼住所并控制公开行为",
+  "obstacle": "流言开始扩散，主角成为送礼和招待的靶子",
+  "causal_chain": [
+    "流言开始扩散，主角成为送礼和招待的靶子",
+    "减少外出应酬，搬离显眼住所并控制公开行为",
+    "日常安全感改善，但声誉影响仍未消退"
+  ],
+  "ending_change": "日常安全感改善，但声誉影响仍未消退",
+  "cost_or_constraint": "好友家庭承担债务与人情",
+  "next_pressure": "谁在继续观察他的生活",
+  "generalizable_rule_candidate": "低调只能降低风险，不能自动消除已有谣言",
+  "not_for_training": true
+}

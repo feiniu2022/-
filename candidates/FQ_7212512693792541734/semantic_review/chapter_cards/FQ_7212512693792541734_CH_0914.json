@@ -1,0 +1,36 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_0914",
+  "chapter_no": 914,
+  "chapter_key": "chapter_914",
+  "title": "第914章 杀鸡儆猴",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 74418,
+    "end_line": 74482
+  },
+  "version": "book06.semantic.v2",
+  "visibility": "author_visible",
+  "confidence": "moderate_pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "改写演习发言稿以体现真正政治目标。根据演习根因重写核心段落并反复校对。领导认可稿件，主角取得话语权并获任督察组组长。",
+  "protagonist_goal": "改写演习发言稿以体现真正政治目标",
+  "protagonist_choice": "根据演习根因重写核心段落并反复校对",
+  "obstacle": "原稿语言漂亮却泛泛，无法表达坚持党领导和制度风险",
+  "causal_chain": [
+    "原稿语言漂亮却泛泛，无法表达坚持党领导和制度风险",
+    "根据演习根因重写核心段落并反复校对",
+    "领导认可稿件，主角取得话语权并获任督察组组长"
+  ],
+  "ending_change": "领导认可稿件，主角取得话语权并获任督察组组长",
+  "cost_or_constraint": "亲密和旧伤并存，无法简单复合",
+  "next_pressure": "如何选择第一只“鸡”",
+  "generalizable_rule_candidate": "文稿质量来自意图对齐，不只是修辞",
+  "not_for_training": true
+}

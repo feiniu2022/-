@@ -1,0 +1,36 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_0915",
+  "chapter_no": 915,
+  "chapter_key": "chapter_915",
+  "title": "第915章 你想的太简单了",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 74483,
+    "end_line": 74537
+  },
+  "version": "book06.semantic.v2",
+  "visibility": "author_visible",
+  "confidence": "moderate_pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "识别演习不配合背后的更深势力。听取胡佳芸对幕后支持的分析，修正立威的单一判断。主角意识到督察组可能卷入阵营冲突。",
+  "protagonist_goal": "识别演习不配合背后的更深势力",
+  "protagonist_choice": "听取胡佳芸对幕后支持的分析，修正立威的单一判断",
+  "obstacle": "下面区县阳奉阴违，表面只是执行懈怠",
+  "causal_chain": [
+    "下面区县阳奉阴违，表面只是执行懈怠",
+    "听取胡佳芸对幕后支持的分析，修正立威的单一判断",
+    "主角意识到督察组可能卷入阵营冲突"
+  ],
+  "ending_change": "主角意识到督察组可能卷入阵营冲突",
+  "cost_or_constraint": "身体透支和工作叠加",
+  "next_pressure": "马宏宇是否在背后推动",
+  "generalizable_rule_candidate": "先区分表面执行问题与利益集团指使，再决定行动",
+  "not_for_training": true
+}

@@ -1,0 +1,36 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_0910",
+  "chapter_no": 910,
+  "chapter_key": "chapter_910",
+  "title": "第910章 我离不开你",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 74168,
+    "end_line": 74230
+  },
+  "version": "book06.semantic.v2",
+  "visibility": "author_visible",
+  "confidence": "moderate_pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "面对突发疾病时把现场协调交给专业团队。只传递已知情况，等待专家会诊并安抚家属。病情初步稳定，政治保密要求形成。",
+  "protagonist_goal": "面对突发疾病时把现场协调交给专业团队",
+  "protagonist_choice": "只传递已知情况，等待专家会诊并安抚家属",
+  "obstacle": "家属焦急、秘书长施压、诊断尚未确定",
+  "causal_chain": [
+    "家属焦急、秘书长施压、诊断尚未确定",
+    "只传递已知情况，等待专家会诊并安抚家属",
+    "病情初步稳定，政治保密要求形成"
+  ],
+  "ending_change": "病情初步稳定，政治保密要求形成",
+  "cost_or_constraint": "私人时间被病情打断",
+  "next_pressure": "许仁贵会如何追责",
+  "generalizable_rule_candidate": "用状态更新代替猜测和承诺",
+  "not_for_training": true
+}

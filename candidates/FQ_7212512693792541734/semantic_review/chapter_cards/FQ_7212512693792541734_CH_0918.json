@@ -1,0 +1,36 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_0918",
+  "chapter_no": 918,
+  "chapter_key": "chapter_918",
+  "title": "第918章 我来接替你工作",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 74690,
+    "end_line": 74754
+  },
+  "version": "book06.semantic.v2",
+  "visibility": "author_visible",
+  "confidence": "moderate_pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "向临时接替者交接而不泄露秘密。先拖延交接并清理办公室私密资料。办公室暂时易主，主角保留信息控制。",
+  "protagonist_goal": "向临时接替者交接而不泄露秘密",
+  "protagonist_choice": "先拖延交接并清理办公室私密资料",
+  "obstacle": "秘书长安排唐俊接替，主角怀疑其与流言和招待所有关",
+  "causal_chain": [
+    "秘书长安排唐俊接替，主角怀疑其与流言和招待所有关",
+    "先拖延交接并清理办公室私密资料",
+    "办公室暂时易主，主角保留信息控制"
+  ],
+  "ending_change": "办公室暂时易主，主角保留信息控制",
+  "cost_or_constraint": "督察权力使主角成为明确靶心",
+  "next_pressure": "唐俊会不会借接替之机继续布局",
+  "generalizable_rule_candidate": "交接应先划清可见资料与私密资料",
+  "not_for_training": true
+}

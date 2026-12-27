@@ -1,0 +1,36 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_0917",
+  "chapter_no": 917,
+  "chapter_key": "chapter_917",
+  "title": "第917章 你还恨我吗？",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 74603,
+    "end_line": 74689
+  },
+  "version": "book06.semantic.v2",
+  "visibility": "author_visible",
+  "confidence": "moderate_pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "在旧婚姻的感谢和请求中保持分寸。接受照护承诺，不评论她与陆文杰关系。私人关系短暂缓和，主角继续承担照护责任。",
+  "protagonist_goal": "在旧婚姻的感谢和请求中保持分寸",
+  "protagonist_choice": "接受照护承诺，不评论她与陆文杰关系",
+  "obstacle": "周茜感谢照护父亲并请求继续帮忙，双方仍有旧情",
+  "causal_chain": [
+    "周茜感谢照护父亲并请求继续帮忙，双方仍有旧情",
+    "接受照护承诺，不评论她与陆文杰关系",
+    "私人关系短暂缓和，主角继续承担照护责任"
+  ],
+  "ending_change": "私人关系短暂缓和，主角继续承担照护责任",
+  "cost_or_constraint": "不同派系借审查互相试探",
+  "next_pressure": "个人生活何时能真正开始",
+  "generalizable_rule_candidate": "把感情、责任和未复合分开写",
+  "not_for_training": true
+}

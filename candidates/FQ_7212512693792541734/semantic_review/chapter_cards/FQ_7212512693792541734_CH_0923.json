@@ -1,0 +1,36 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_0923",
+  "chapter_no": 923,
+  "chapter_key": "chapter_923",
+  "title": "第923章 探你口风",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 75035,
+    "end_line": 75115
+  },
+  "version": "book06.semantic.v2",
+  "visibility": "author_visible",
+  "confidence": "moderate_pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "确认基层违规背后的监督责任。让调查继续向公安分局和区级领导延伸。问题从个人失职变成监管责任争议。",
+  "protagonist_goal": "确认基层违规背后的监督责任",
+  "protagonist_choice": "让调查继续向公安分局和区级领导延伸",
+  "obstacle": "基层问题明确，但区委区政府可能声称不知情",
+  "causal_chain": [
+    "基层问题明确，但区委区政府可能声称不知情",
+    "让调查继续向公安分局和区级领导延伸",
+    "问题从个人失职变成监管责任争议"
+  ],
+  "ending_change": "问题从个人失职变成监管责任争议",
+  "cost_or_constraint": "领导责任和直接责任可能冲突",
+  "next_pressure": "望江区会如何应对通报",
+  "generalizable_rule_candidate": "执行责任要区分直接行为与领导责任",
+  "not_for_training": true
+}

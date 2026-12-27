@@ -1,17 +1,17 @@
 {
   "schema_version": "semantic_review_checkpoint.v1",
   "book_id": "FQ_7212512693792541734",
-  "scope": "first900",
-  "last_reviewed_chapter": 900,
-  "reviewed_chapters": 900,
+  "scope": "first930",
+  "last_reviewed_chapter": 930,
+  "reviewed_chapters": 930,
   "failed_chapters": 0,
-  "semantic_cards_path": "candidates/FQ_7212512693792541734/semantic_review/chapters871_900_semantic_cards.jsonl",
+  "semantic_cards_path": "candidates/FQ_7212512693792541734/semantic_review/chapters901_930_semantic_cards.jsonl",
   "report_path": "semantic_review/quality_audit.json",
-  "semantic_review_status": "candidate_reviewed_first900",
+  "semantic_review_status": "candidate_reviewed_first930",
   "model_identity": "not_asserted",
   "independent_review": "pending",
   "book_status": "partial_semantic_review",
-  "updated_at": "2026-12-27T19:12:21.431Z",
+  "updated_at": "2026-12-27T19:13:20.787Z",
   "model_review_status": "first_pass_only",
   "semantic_cards_paths": [
     "semantic_review/first30_semantic_cards.jsonl",
@@ -43,9 +43,10 @@
     "candidates/FQ_7212512693792541734/semantic_review/chapters781_810_semantic_cards.jsonl",
     "candidates/FQ_7212512693792541734/semantic_review/chapters811_840_semantic_cards.jsonl",
     "candidates/FQ_7212512693792541734/semantic_review/chapters841_870_semantic_cards.jsonl",
-    "candidates/FQ_7212512693792541734/semantic_review/chapters871_900_semantic_cards.jsonl"
+    "candidates/FQ_7212512693792541734/semantic_review/chapters871_900_semantic_cards.jsonl",
+    "candidates/FQ_7212512693792541734/semantic_review/chapters901_930_semantic_cards.jsonl"
   ],
-  "latest_batch": "871-900",
-  "latest_batch_path": "candidates/FQ_7212512693792541734/semantic_review/chapters871_900_semantic_cards.jsonl",
+  "latest_batch": "901-930",
+  "latest_batch_path": "candidates/FQ_7212512693792541734/semantic_review/chapters901_930_semantic_cards.jsonl",
   "latest_batch_model_review_status": "candidate"
 }

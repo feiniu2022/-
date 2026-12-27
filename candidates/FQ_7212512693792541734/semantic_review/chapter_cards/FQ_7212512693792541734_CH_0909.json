@@ -1,0 +1,36 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_0909",
+  "chapter_no": 909,
+  "chapter_key": "chapter_909",
+  "title": "第909章 我不能再耽误你",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 74091,
+    "end_line": 74167
+  },
+  "version": "book06.semantic.v2",
+  "visibility": "author_visible",
+  "confidence": "moderate_pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "在病房里安排医疗与政治秩序。让专业团队查房，挡住无关人员，汇报市长探望。周启明在安全环境中接待必要来客，主角获得更多联络任务。",
+  "protagonist_goal": "在病房里安排医疗与政治秩序",
+  "protagonist_choice": "让专业团队查房，挡住无关人员，汇报市长探望",
+  "obstacle": "医院领导想借病情接近市委书记，家属关系又复杂",
+  "causal_chain": [
+    "医院领导想借病情接近市委书记，家属关系又复杂",
+    "让专业团队查房，挡住无关人员，汇报市长探望",
+    "周启明在安全环境中接待必要来客，主角获得更多联络任务"
+  ],
+  "ending_change": "周启明在安全环境中接待必要来客，主角获得更多联络任务",
+  "cost_or_constraint": "主角付出资金，帮助可能被误解为利益输送",
+  "next_pressure": "病情恢复后如何继续工作",
+  "generalizable_rule_candidate": "病房是医疗场所，不应变成人情场",
+  "not_for_training": true
+}

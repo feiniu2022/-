@@ -1,0 +1,36 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_0919",
+  "chapter_no": 919,
+  "chapter_key": "chapter_919",
+  "title": "第919章 动员大会",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 74755,
+    "end_line": 74827
+  },
+  "version": "book06.semantic.v2",
+  "visibility": "author_visible",
+  "confidence": "moderate_pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "在动员大会上接受临时督察任命。准备讲话稿、参加会议，听到公开宣布督察组。主角成为全市演习督察组长，威慑命令公开化。",
+  "protagonist_goal": "在动员大会上接受临时督察任命",
+  "protagonist_choice": "准备讲话稿、参加会议，听到公开宣布督察组",
+  "obstacle": "会议级别高且全市单位在场，主角原本只是秘书",
+  "causal_chain": [
+    "会议级别高且全市单位在场，主角原本只是秘书",
+    "准备讲话稿、参加会议，听到公开宣布督察组",
+    "主角成为全市演习督察组长，威慑命令公开化"
+  ],
+  "ending_change": "主角成为全市演习督察组长，威慑命令公开化",
+  "cost_or_constraint": "组内分工可能被派系左右",
+  "next_pressure": "如何在会后迅速组建队伍",
+  "generalizable_rule_candidate": "公开任命改变身份，也制造政治敌意",
+  "not_for_training": true
+}

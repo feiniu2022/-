@@ -1,0 +1,36 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_0927",
+  "chapter_no": 927,
+  "chapter_key": "chapter_927",
+  "title": "第927章 要不要请示秘书长？",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 75305,
+    "end_line": 75357
+  },
+  "version": "book06.semantic.v2",
+  "visibility": "author_visible",
+  "confidence": "moderate_pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "拒绝把督察组变成逐级请示机构。坚持在职权范围内先通报调查并事后汇报。望江区得到限期整改和处分建议，第一站形成示范。",
+  "protagonist_goal": "拒绝把督察组变成逐级请示机构",
+  "protagonist_choice": "坚持在职权范围内先通报调查并事后汇报",
+  "obstacle": "彭杰借秘书长指示要求先请示，调查节奏可能被拖慢",
+  "causal_chain": [
+    "彭杰借秘书长指示要求先请示，调查节奏可能被拖慢",
+    "坚持在职权范围内先通报调查并事后汇报",
+    "望江区得到限期整改和处分建议，第一站形成示范"
+  ],
+  "ending_change": "望江区得到限期整改和处分建议，第一站形成示范",
+  "cost_or_constraint": "通报可能引发秘书长不满",
+  "next_pressure": "市委会否支持处理结果",
+  "generalizable_rule_candidate": "督察要有独立执行空间，不能只做传话",
+  "not_for_training": true
+}

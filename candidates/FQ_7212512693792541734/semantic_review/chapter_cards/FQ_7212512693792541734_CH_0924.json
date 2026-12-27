@@ -1,0 +1,36 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_0924",
+  "chapter_no": 924,
+  "chapter_key": "chapter_924",
+  "title": "第924章 先去望江区",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 75116,
+    "end_line": 75192
+  },
+  "version": "book06.semantic.v2",
+  "visibility": "author_visible",
+  "confidence": "moderate_pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "面对被调查者的迂回解释保持证据导向。要求提供命令传达、值班和检查记录，不接受口头保证。调查材料形成闭环，主角获得第一手判断。",
+  "protagonist_goal": "面对被调查者的迂回解释保持证据导向",
+  "protagonist_choice": "要求提供命令传达、值班和检查记录，不接受口头保证",
+  "obstacle": "基层负责人试图把问题归为临时疏忽",
+  "causal_chain": [
+    "基层负责人试图把问题归为临时疏忽",
+    "要求提供命令传达、值班和检查记录，不接受口头保证",
+    "调查材料形成闭环，主角获得第一手判断"
+  ],
+  "ending_change": "调查材料形成闭环，主角获得第一手判断",
+  "cost_or_constraint": "证据收集耗费时间，演习临近",
+  "next_pressure": "是否需要继续扩大调查",
+  "generalizable_rule_candidate": "每个结论都应落到可核验记录",
+  "not_for_training": true
+}

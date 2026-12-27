@@ -1,0 +1,36 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_0926",
+  "chapter_no": 926,
+  "chapter_key": "chapter_926",
+  "title": "第926章 改正的机会",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 75238,
+    "end_line": 75304
+  },
+  "version": "book06.semantic.v2",
+  "visibility": "author_visible",
+  "confidence": "moderate_pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "在望江区责任定性上把握强度。听取高翔宇和彭杰意见，区分区级领导与公安系统责任。形成从严但有限的处分建议，保留市委最终定责权。",
+  "protagonist_goal": "在望江区责任定性上把握强度",
+  "protagonist_choice": "听取高翔宇和彭杰意见，区分区级领导与公安系统责任",
+  "obstacle": "问题不大但需要杀鸡儆猴，处理过重会影响配合",
+  "causal_chain": [
+    "问题不大但需要杀鸡儆猴，处理过重会影响配合",
+    "听取高翔宇和彭杰意见，区分区级领导与公安系统责任",
+    "形成从严但有限的处分建议，保留市委最终定责权"
+  ],
+  "ending_change": "形成从严但有限的处分建议，保留市委最终定责权",
+  "cost_or_constraint": "处理过重会损害配合和稳定",
+  "next_pressure": "是否先请示秘书长",
+  "generalizable_rule_candidate": "处理建议要产生警示又不制造政治震荡",
+  "not_for_training": true
+}

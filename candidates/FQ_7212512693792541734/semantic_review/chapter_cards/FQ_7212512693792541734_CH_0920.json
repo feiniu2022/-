@@ -1,0 +1,36 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_0920",
+  "chapter_no": 920,
+  "chapter_key": "chapter_920",
+  "title": "第920章 针锋相对",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 74828,
+    "end_line": 74888
+  },
+  "version": "book06.semantic.v2",
+  "visibility": "author_visible",
+  "confidence": "moderate_pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "在督察组内部处理秘书长派系影响。暂不公开冲突，先组织首次会议并分工。纪委与委办的立场差异显现，第一站选择受关注。",
+  "protagonist_goal": "在督察组内部处理秘书长派系影响",
+  "protagonist_choice": "暂不公开冲突，先组织首次会议并分工",
+  "obstacle": "彭杰强调秘书长指示，高翔宇坚持专业调查",
+  "causal_chain": [
+    "彭杰强调秘书长指示，高翔宇坚持专业调查",
+    "暂不公开冲突，先组织首次会议并分工",
+    "纪委与委办的立场差异显现，第一站选择受关注"
+  ],
+  "ending_change": "纪委与委办的立场差异显现，第一站选择受关注",
+  "cost_or_constraint": "公开命令将仇恨集中到主角",
+  "next_pressure": "怎样兼顾专业与政治授权",
+  "generalizable_rule_candidate": "组内分歧要落在职责边界而非人格攻击",
+  "not_for_training": true
+}

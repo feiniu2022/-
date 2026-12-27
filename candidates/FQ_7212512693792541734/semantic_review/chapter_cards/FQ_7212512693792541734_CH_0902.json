@@ -1,0 +1,36 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_0902",
+  "chapter_no": 902,
+  "chapter_key": "chapter_902",
+  "title": "第902章 当局者迷",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 73562,
+    "end_line": 73618
+  },
+  "version": "book06.semantic.v2",
+  "visibility": "author_visible",
+  "confidence": "moderate_pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "判断安宁县争项目是否还有机会。用省发改委考察的信号纠正其悲观，要求先做好接待。安宁县重新获得行动动力，主角留下保密边界。",
+  "protagonist_goal": "判断安宁县争项目是否还有机会",
+  "protagonist_choice": "用省发改委考察的信号纠正其悲观，要求先做好接待",
+  "obstacle": "县里认为项目已内定，书记担忧接待浪费",
+  "causal_chain": [
+    "县里认为项目已内定，书记担忧接待浪费",
+    "用省发改委考察的信号纠正其悲观，要求先做好接待",
+    "安宁县重新获得行动动力，主角留下保密边界"
+  ],
+  "ending_change": "安宁县重新获得行动动力，主角留下保密边界",
+  "cost_or_constraint": "宴席和送礼关系让主角继续承受人情压力",
+  "next_pressure": "酒驾检查会不会暴露权限误用",
+  "generalizable_rule_candidate": "暗示不是承诺，避免把内部推断说成决定",
+  "not_for_training": true
+}

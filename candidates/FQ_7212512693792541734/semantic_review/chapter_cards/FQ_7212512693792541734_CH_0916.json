@@ -1,0 +1,36 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_0916",
+  "chapter_no": 916,
+  "chapter_key": "chapter_916",
+  "title": "第916章 马宏宇的报复",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 74538,
+    "end_line": 74602
+  },
+  "version": "book06.semantic.v2",
+  "visibility": "author_visible",
+  "confidence": "moderate_pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "确认演习阻力来自政治报复而非单纯懈怠。听胡佳芸分析后重新定位任务风险，决定慎重选目标。主角意识到自己已进入政治泥潭，接受督察组人选。",
+  "protagonist_goal": "确认演习阻力来自政治报复而非单纯懈怠",
+  "protagonist_choice": "听胡佳芸分析后重新定位任务风险，决定慎重选目标",
+  "obstacle": "纯碱项目选址改变了阵营利益，区县不配合从上周突然增加",
+  "causal_chain": [
+    "纯碱项目选址改变了阵营利益，区县不配合从上周突然增加",
+    "听胡佳芸分析后重新定位任务风险，决定慎重选目标",
+    "主角意识到自己已进入政治泥潭，接受督察组人选"
+  ],
+  "ending_change": "主角意识到自己已进入政治泥潭，接受督察组人选",
+  "cost_or_constraint": "举报审查可能牵连全市送礼链",
+  "next_pressure": "第一只“鸡”该从哪里挑",
+  "generalizable_rule_candidate": "先找阻力变化时间点，再连接利益事件",
+  "not_for_training": true
+}
