@@ -1,0 +1,56 @@
+{
+  "schema_version": "semantic_chapter_card.v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_1407",
+  "chapter_no": 1407,
+  "chapter_title": "还没复工？",
+  "source_refs": [
+    {
+      "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+      "source_blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+      "start_line": 118315,
+      "end_line": 118399,
+      "read_scope": "full_nonblank_lines"
+    }
+  ],
+  "chapter_goal": "以庆功饭局确认两名亲信晋升，并提前准备张兴国调研和高铁停工疑点",
+  "protagonist_desire": "把陆平野、曲辉的晋升转成对自己可见的忠诚，同时保证东平村项目不被新副县长挑错",
+  "protagonist_choice": "用三杯酒庆祝复工、宣布任命、要求继续努力；安排正常接待张兴国并再次观察西燕高铁站未复工",
+  "obstacle": "新副县长可能借调研找茬，跨县高铁项目持续停工原因不明",
+  "opposing_force": "县政府新权力、工程质量与干部忠诚",
+  "actions": [
+    "宣布东平村工地全面复工并现场视察",
+    "在饭局上点名陆平野、曲辉提副科/进班子",
+    "收到张兴国来乡调研通知后要求正常接待、准备项目资料"
+  ],
+  "reactions": [
+    "两人当众哽咽表忠心；乡里干部感受权力分配；高铁工地依旧漆黑使李修远皱眉"
+  ],
+  "turning_point": "曲辉、陆平野正式晋升消息在饭局上公开，团队完成一次权力再分配",
+  "gain": "获得两个副科级执行者并稳住东平村工程声誉",
+  "cost": "两人忠诚与项目质量都绑定在李修远身上；高铁停工可能牵出更大问题",
+  "relationship_changes": [
+    "曲辉、陆平野公开成为李修远的提拔受益者；张兴国转为即将检查的对手"
+  ],
+  "information_changes": [
+    "张兴国上任后下周一来龙挂沟乡调研；西燕高铁站进入三月仍未复工"
+  ],
+  "character_state_changes": [
+    "李修远在第1407章的政治可见度、资源与责任随本章选择发生变化"
+  ],
+  "foreshadowing_created": [
+    "调研可能围绕东平村工程挑错，高铁停工将继续提供异常线索"
+  ],
+  "foreshadowing_resolved": [],
+  "world_rules_used": [
+    "体制内人情、行政资源与基层财政约束共同决定项目和晋升"
+  ],
+  "ending_change": "李修远带着两名新晋干部赴沈庆丰饭局，同时准备张兴国调研",
+  "next_pressure": "处理邱佳的县委办求助与跨单位人事交换",
+  "confidence": 0.9,
+  "status": "candidate_first_pass",
+  "independent_review": "pending",
+  "human_approved": false,
+  "training_eligible": false,
+  "notes": "完整非空正文首轮候选；不是独立二审，不进入正式训练库。"
+}
