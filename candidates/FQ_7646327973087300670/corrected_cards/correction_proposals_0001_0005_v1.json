@@ -1,0 +1,488 @@
+{
+  "format": "book_scoped_chapter_card_correction_v1",
+  "book_id": "FQ_7646327973087300670",
+  "source_blob_sha": "c45a71e46dbcfff232a982d3c4ac9e68f0df0418",
+  "source_completion": "serial_snapshot",
+  "prior_candidate_commit": "69e1018fa2e6a3d49cb7ac23f9a952570a0b109f",
+  "qa_base_commit": "f3f55045d63801f43f5a716c7bdd50fd2f4d445e",
+  "scope": {
+    "flagged_chapters_total": 14,
+    "corrected_card_proposals_this_batch": 5,
+    "pending_other_flagged": 9,
+    "independently_verified_replacements": 0,
+    "training_eligible": false
+  },
+  "status": "candidate_only",
+  "records": [
+    {
+      "book_id": "FQ_7646327973087300670",
+      "chapter_id": "FQ_7646327973087300670_CH_0001",
+      "chapter_no": 1,
+      "chapter_title": "县长之死",
+      "source_refs": [
+        {
+          "repository": "feiniu2022/fanqie-novel-fulltext",
+          "path": "fulltext/read_urban_daily_都市日常/01_公安局长之扫黑风暴_7646327973087300670.txt",
+          "blob_sha": "c45a71e46dbcfff232a982d3c4ac9e68f0df0418",
+          "lines_inclusive": [
+            18,
+            96
+          ]
+        }
+      ],
+      "chapter_goal": "建立一宗反常死亡与地方内部压制调查的冲突，并留下独立知情者。",
+      "protagonist_desire": "本章未出现全书主角；法医希望保留真实检查记录，地方负责人希望避免事件外传。",
+      "protagonist_choice": "法医先制作纸质报告，再在被问及报告时否认已经写好；地方负责人要求处理异常情况。",
+      "obstacle": "法医受到行政与职权威压，按程序保留重要证据的要求与上级命令相冲突。",
+      "opposing_force": "要求移交尸体和阻止信息流通的地方干部。",
+      "actions": [
+        "地方负责人获悉检查异常，向关联人员追问并要求压下消息。",
+        "法医将初步检查结果打印并收入信封。",
+        "刘姓干部与另外两人取走尸体；法医提出程序异议后被迫止言。",
+        "法医未向对方交出纸质报告。"
+      ],
+      "reactions": [
+        "地方负责人惊惧，不愿上级得知。",
+        "王姓商人否认自己指使相关行为。",
+        "法医意识到取走尸体的程序异常。"
+      ],
+      "turning_point": "法医已经留下书面记录，而对方尚未获知这一事实。",
+      "gain": "读者知道掩盖行为与独立报告线索并存；法医暂时保住手中的书面材料。",
+      "cost": "正式检查未能继续；持有材料的人面临威胁，实际安全尚无保证。",
+      "relationship_changes": [
+        "法医与刘姓干部由正常职务关系转为受到压制的知情者与上级。",
+        "地方负责人对王姓商人表达强烈不信任，但双方关系并未在本章结束。"
+      ],
+      "information_changes": [
+        "读者见到法医初查发现异常与地方负责人欲压下消息的行动。",
+        "实际加害人身份、指使关系、完整死因仍未查实。"
+      ],
+      "character_state_changes": [
+        "法医由不知所措转为主动保存记录；上级质问使她更加警惕。"
+      ],
+      "foreshadowing_created": [
+        "已存在但未交出的检查记录。",
+        "尸体移交后能否继续依法检查尚未知。"
+      ],
+      "foreshadowing_resolved": [],
+      "world_rules_used": [
+        "本书中尸体解剖、移交与报告本应遵守程序；眼前权力关系阻碍程序执行。"
+      ],
+      "ending_change": "尸体离开检查场所，法医留下的报告没有交出，刘姓干部转向她继续问话。",
+      "next_pressure": "能否继续保住已存在的记录，以及地方干部的下一步要求。",
+      "unresolved_questions": [
+        "具体加害人及行为是否有人指使",
+        "纸质报告如何影响后续调查",
+        "尸体接下来如何处理"
+      ],
+      "perspective": "分线：地方负责人、刘姓警务干部、王姓商人及法医；主角未登场",
+      "confidence": "high for directly observed events; causal/transferable interpretations provisional",
+      "status": "candidate_correction_pending_independent_review",
+      "visibility": "author_visible",
+      "evidence_map": {
+        "opening": [
+          20,
+          46
+        ],
+        "investigation": [
+          50,
+          68
+        ],
+        "decision": [
+          74,
+          90
+        ],
+        "ending": [
+          86,
+          92
+        ]
+      },
+      "claim_limits": [
+        "当事人所说的怀疑及否认都不是直接查实的案情结论。",
+        "尸体被带走不等于此章已完成火化。",
+        "全书主角不在此章，无需强配主角行动。"
+      ],
+      "prior_card_path": "candidates/FQ_7646327973087300670/chapter_cards/FQ_7646327973087300670_CH_0001.json",
+      "prior_card_commit": "69e1018fa2e6a3d49cb7ac23f9a952570a0b109f",
+      "qa_commit": "f3f55045d63801f43f5a716c7bdd50fd2f4d445e"
+    },
+    {
+      "book_id": "FQ_7646327973087300670",
+      "chapter_id": "FQ_7646327973087300670_CH_0002",
+      "chapter_no": 2,
+      "chapter_title": "临危受命",
+      "source_refs": [
+        {
+          "repository": "feiniu2022/fanqie-novel-fulltext",
+          "path": "fulltext/read_urban_daily_都市日常/01_公安局长之扫黑风暴_7646327973087300670.txt",
+          "blob_sha": "c45a71e46dbcfff232a982d3c4ac9e68f0df0418",
+          "lines_inclusive": [
+            97,
+            187
+          ]
+        }
+      ],
+      "chapter_goal": "让新负责人进入任务，并以明确的行政与人员要求应对已知风险。",
+      "protagonist_desire": "林英希望查清连续县长死亡或失踪案件，取得足以调查的权限和可信支援。",
+      "protagonist_choice": "提出临时兼任职务，并交出已经选好的人员名单；对本地常规支援提出疑虑。",
+      "obstacle": "权限需上级协调，调查环境危险，常规支援的可信度有待判断。",
+      "opposing_force": "任命流程和先前案件显示的未知风险，而非已证实涉案的所有本地人员。",
+      "actions": [
+        "地方副职得知外来人事安排，对升职受阻不满。",
+        "林英就查案所需权限与上级商量。",
+        "林英提出人员需求并获得名单签字。",
+        "她以先前保护未奏效为理由质疑依赖地方队伍。"
+      ],
+      "reactions": [
+        "上级认为兼任方案不同寻常，愿意沟通是否可行。",
+        "上级对林英预先挑选人员的结果表现认可。",
+        "支援来源受到质疑时，上级明显震惊。"
+      ],
+      "turning_point": "林英在接受任务之外主动定义执行条件；已挑选的人员得到签字，但行政任命仍待协调。",
+      "gain": "获得人员名单签署及向组织部门协调的承诺；尚未正式取得新增行政职务。",
+      "cost": "必须承担查案安全风险；对本地常规支援的疑虑增加准备负担。",
+      "relationship_changes": [
+        "林英与上级形成明确的任务和资源协调关系。",
+        "地方副职对现有支持者的承诺仍期望但受挫。"
+      ],
+      "information_changes": [
+        "上级获悉林英的准备程度与支援疑虑。",
+        "读者知晓林英在地方从政经验有限。"
+      ],
+      "character_state_changes": [
+        "林英从任务准备转为提出具体执行条件；上级从常规保护思路转为重新评估。"
+      ],
+      "foreshadowing_created": [
+        "临时兼任提议是否获准。",
+        "支援渠道是否可靠。",
+        "上级对林英与死者资料的未明猜测。"
+      ],
+      "foreshadowing_resolved": [],
+      "world_rules_used": [
+        "跨系统任命与临时行政权限需要组织协调；支持人员的选择需要批准。"
+      ],
+      "ending_change": "林英提出前一位失踪者的保护曾未奏效，令上级怀疑常规支援的可靠性。",
+      "next_pressure": "协调临时权限及另寻可信支援还需行动。",
+      "unresolved_questions": [
+        "临时兼任能否获准",
+        "前次保护未奏效的具体原因",
+        "三起案件的内在关系"
+      ],
+      "perspective": "赵玉马、孟建国、林英",
+      "confidence": "high for directly observed events; causal/transferable interpretations provisional",
+      "status": "candidate_correction_pending_independent_review",
+      "visibility": "author_visible",
+      "evidence_map": {
+        "local_stake": [
+          99,
+          117
+        ],
+        "assignment": [
+          121,
+          145
+        ],
+        "authority": [
+          147,
+          159
+        ],
+        "personnel": [
+          161,
+          179
+        ],
+        "ending": [
+          181,
+          183
+        ]
+      },
+      "claim_limits": [
+        "行政兼任尚未正式宣布；名单签字不等于所有人已经抵达。",
+        "武警是否被污染与境外势力是否涉案，均为角色疑虑。"
+      ],
+      "prior_card_path": "candidates/FQ_7646327973087300670/chapter_cards/FQ_7646327973087300670_CH_0002.json",
+      "prior_card_commit": "69e1018fa2e6a3d49cb7ac23f9a952570a0b109f",
+      "qa_commit": "f3f55045d63801f43f5a716c7bdd50fd2f4d445e"
+    },
+    {
+      "book_id": "FQ_7646327973087300670",
+      "chapter_id": "FQ_7646327973087300670_CH_0003",
+      "chapter_no": 3,
+      "chapter_title": "密谋陷害",
+      "source_refs": [
+        {
+          "repository": "feiniu2022/fanqie-novel-fulltext",
+          "path": "fulltext/read_urban_daily_都市日常/01_公安局长之扫黑风暴_7646327973087300670.txt",
+          "blob_sha": "c45a71e46dbcfff232a982d3c4ac9e68f0df0418",
+          "lines_inclusive": [
+            188,
+            262
+          ]
+        }
+      ],
+      "chapter_goal": "为新负责人取得另一个联系渠道，并交代阻挠者的升迁利益与合作关系。",
+      "protagonist_desire": "林英希望得到不依赖本县体系的援助渠道；刘义雄希望兑现拖延的正职承诺。",
+      "protagonist_choice": "林英提出从更上一级或市级获得支援；刘义雄在获得再度承诺后答应阻拦新任者。",
+      "obstacle": "可信队伍尚未落实；本地权力中介利用职位承诺约束下属，而新任者背景出乎他们预期。",
+      "opposing_force": "阻挠新任者的地方利益集团与未兑现的政治承诺。",
+      "actions": [
+        "林英提出调整援助来源，上级给予联系人。",
+        "刘义雄因升迁落空表达不满，与王姓商人发生冲突。",
+        "马国良重新承诺帮助解决职位，并要求刘处理新任者。",
+        "得知来者背景及性别后，刘提出制造丑闻的设想。"
+      ],
+      "reactions": [
+        "上级尊重林英的疑虑并指引进一步联系。",
+        "刘义雄因再次获得升迁承诺而暂时稳定。",
+        "地方负责人和刘义雄对新任者背景重新估计。"
+      ],
+      "turning_point": "下属的职位诉求被再次绑定到阻止新任者的任务，敌方的设想由排斥转向利用名誉。",
+      "gain": "林英得到一个可联系的上级渠道；地方集团暂时恢复合作，但只是口头约定。",
+      "cost": "援助尚未到场；对立方内部旧承诺仍未兑现。",
+      "relationship_changes": [
+        "林英与另一支援联系人建立潜在而非已形成的协作。",
+        "刘义雄与马国良从不满转为暂时接受新的任务；与王姓商人存在互相依赖和摩擦。"
+      ],
+      "information_changes": [
+        "读者知晓地方干部因职位落空而不满，以及他们开始考虑阻止新任者。",
+        "新负责人尚不知道他们的具体设想。"
+      ],
+      "character_state_changes": [
+        "刘义雄从准备向上级索要说法，转为接受交换条件后谋划排斥。"
+      ],
+      "foreshadowing_created": [
+        "新的支援联系人是否能提供援助。",
+        "地方集团谋划损害新任者名誉是否会实施。"
+      ],
+      "foreshadowing_resolved": [],
+      "world_rules_used": [
+        "职位任命和资源分配可成为本书人物利益交易的筹码；口头承诺并非已履行。"
+      ],
+      "ending_change": "刘义雄提出一项损害新任者名誉的方案，尚未落实人员与执行。",
+      "next_pressure": "地方阻挠设想将如何发展，林英能否借新的联络渠道应对未知风险。",
+      "unresolved_questions": [
+        "升职承诺会否兑现",
+        "新任者背景能否改变地方集团的判断",
+        "另一个援助渠道是否成功"
+      ],
+      "perspective": "林英与孟建国的短线，随后切入刘义雄和马国良",
+      "confidence": "high for directly observed events; causal/transferable interpretations provisional",
+      "status": "candidate_correction_pending_independent_review",
+      "visibility": "author_visible",
+      "evidence_map": {
+        "support": [
+          190,
+          196
+        ],
+        "local_conflict": [
+          198,
+          214
+        ],
+        "bargain": [
+          216,
+          238
+        ],
+        "ending": [
+          240,
+          258
+        ]
+      },
+      "claim_limits": [
+        "第4章中的车站会合、队员私事及布置不能提前纳入本章。",
+        "敌方设想不是已执行的行动。"
+      ],
+      "prior_card_path": "candidates/FQ_7646327973087300670/chapter_cards/FQ_7646327973087300670_CH_0003.json",
+      "prior_card_commit": "69e1018fa2e6a3d49cb7ac23f9a952570a0b109f",
+      "qa_commit": "f3f55045d63801f43f5a716c7bdd50fd2f4d445e"
+    },
+    {
+      "book_id": "FQ_7646327973087300670",
+      "chapter_id": "FQ_7646327973087300670_CH_0004",
+      "chapter_no": 4,
+      "chapter_title": "胆大包天",
+      "source_refs": [
+        {
+          "repository": "feiniu2022/fanqie-novel-fulltext",
+          "path": "fulltext/read_urban_daily_都市日常/01_公安局长之扫黑风暴_7646327973087300670.txt",
+          "blob_sha": "c45a71e46dbcfff232a982d3c4ac9e68f0df0418",
+          "lines_inclusive": [
+            263,
+            357
+          ]
+        }
+      ],
+      "chapter_goal": "把对立方的想法推进到准备阶段，并让主角的队伍、行动底线和到任处境具体化。",
+      "protagonist_desire": "林英需要组成能配合公务任务的行动团队，并先判断当地状况。",
+      "protagonist_choice": "将遵守任务指挥作为有个人旧案者同行的条件；不立即公开进入单位，并在观察到异常后寻求核实。",
+      "obstacle": "一名队员有个人动机；团队进入当地已引起关注，而附近人员的真实任务尚不清楚。",
+      "opposing_force": "对主角任职不满的地方人员；现场复杂性和自身职权边界也限制直接行动。",
+      "actions": [
+        "地方干部把阻挠新任者的设想转为准备工作。",
+        "林英与段飞会合，要求公务优先。",
+        "另外两名队员到场，团队进入当地。",
+        "团队察觉跟随及附近人员异常，林英安排初步查看。",
+        "队员提出附近人员可能在办其他案件。"
+      ],
+      "reactions": [
+        "段飞承诺不会只顾个人目的。",
+        "队员报告附近有人，林英对此警惕。",
+        "林英克制立即动手的冲动，考虑其他解释。"
+      ],
+      "turning_point": "新任者已抵达并形成团队；异常迹象并非只有一种解释，令她保持判断开放。",
+      "gain": "队伍正式会合，成员能力和各自任务条件得到初步明确。",
+      "cost": "个人动机可能与团队目标冲突；公开行动尚受环境信息不足限制。",
+      "relationship_changes": [
+        "段飞接受林英的公务约束。",
+        "新队员开始相互认识并形成初步工作组。"
+      ],
+      "information_changes": [
+        "读者从段飞的叙述得知其个人旧案与当地警务人员相关。",
+        "林英知道正在被关注或附近有异常人群，但并未确定这些人的全部身份与任务。"
+      ],
+      "character_state_changes": [
+        "林英的行动从招募转向现场判断。",
+        "段飞将个人目的与公务目标同时表达，但实际能否自律尚未验证。"
+      ],
+      "foreshadowing_created": [
+        "段飞提供的个人旧案辨识线索。",
+        "附近人员的任务真实指向。",
+        "阻挠新任者的准备是否会发生。"
+      ],
+      "foreshadowing_resolved": [],
+      "world_rules_used": [
+        "公务身份要求行动受到约束；私人动机不自动等同于公共职责。"
+      ],
+      "ending_change": "主角尚未完成下一步安排，突然听到外界惊叫。",
+      "next_pressure": "确认突发声响及周围异常活动的原因。",
+      "unresolved_questions": [
+        "附近人员究竟为何出现",
+        "段飞能否坚持公务底线",
+        "地方阻挠计划将如何发展"
+      ],
+      "perspective": "地方干部线与林英团队线",
+      "confidence": "high for directly observed events; causal/transferable interpretations provisional",
+      "status": "candidate_correction_pending_independent_review",
+      "visibility": "author_visible",
+      "evidence_map": {
+        "opposition": [
+          265,
+          279
+        ],
+        "recruitment": [
+          281,
+          299
+        ],
+        "team": [
+          301,
+          325
+        ],
+        "observation": [
+          327,
+          353
+        ]
+      },
+      "claim_limits": [
+        "不是准备进入当地，而是已到当地。",
+        "没有依据称主角已进入案发现场。",
+        "原卡的部分正文不足问题通过完整章节范围消除，但候选仍待独立批准。"
+      ],
+      "prior_card_path": "candidates/FQ_7646327973087300670/chapter_cards/FQ_7646327973087300670_CH_0004.json",
+      "prior_card_commit": "69e1018fa2e6a3d49cb7ac23f9a952570a0b109f",
+      "qa_commit": "f3f55045d63801f43f5a716c7bdd50fd2f4d445e"
+    },
+    {
+      "book_id": "FQ_7646327973087300670",
+      "chapter_id": "FQ_7646327973087300670_CH_0005",
+      "chapter_no": 5,
+      "chapter_title": "古怪的任命",
+      "source_refs": [
+        {
+          "repository": "feiniu2022/fanqie-novel-fulltext",
+          "path": "fulltext/read_urban_daily_都市日常/01_公安局长之扫黑风暴_7646327973087300670.txt",
+          "blob_sha": "c45a71e46dbcfff232a982d3c4ac9e68f0df0418",
+          "lines_inclusive": [
+            358,
+            454
+          ]
+        }
+      ],
+      "chapter_goal": "让主角意外获得一条待查线索，同时让对立方因任命变化失去原有安排。",
+      "protagonist_desire": "林英希望厘清追捕的缘由和新出现的关键信息。",
+      "protagonist_choice": "在事实未明时不直接介入追捕，先派人了解；收下陌生人留下的物件后观察其身份与处境。",
+      "obstacle": "被追捕者身份、物件内容与交付动机均不明；地方任命变化带来的对立仍在发展。",
+      "opposing_force": "来源和目的尚不明的追捕，与准备阻拦新任者的地方权力关系。",
+      "actions": [
+        "团队报告此前县长的联络员被追捕。",
+        "林英暂缓干预并安排人员初查情况。",
+        "一名年轻人留下物件及转交请求后离开。",
+        "外面的呼喊促使林英把交付人与被追捕者联系起来。",
+        "地方负责人得知新增任命令原有两项人事安排落空，向更高层询问来源。"
+      ],
+      "reactions": [
+        "主角对突然发生的交付保持疑惑。",
+        "地方负责人因任命方式与来源而不安。"
+      ],
+      "turning_point": "不起眼的交付变成与既有案件直接相关的待查线索；地方负责人同时得知任命源于省里。",
+      "gain": "主角已取得一件来源可追查但尚未打开的物件；读者获知新的任命改变地方权力预期。",
+      "cost": "物件交付人的警告带来潜在风险，但未能证实其内容或威胁。地方负责人原先的人事安排受挫。",
+      "relationship_changes": [
+        "主角与被追捕者形成一次性的线索交接关系，互相信任并未建立。",
+        "地方负责人对更高层安排的掌控感下降。"
+      ],
+      "information_changes": [
+        "主角知道交付人留下的请求，并根据追捕者呼喊认出其可能身份。",
+        "地方负责人得知新任者兼任多个职务且任命来自省级层面。",
+        "物件内容仍未知。"
+      ],
+      "character_state_changes": [
+        "主角由外围观察转向持有待核实线索。",
+        "地方负责人由预期安排转向试图弄清上级意图。"
+      ],
+      "foreshadowing_created": [
+        "物件内容与指定转交人的关系。",
+        "交付动机究竟出于巧合还是有意选择。",
+        "省级任命的实际含义。"
+      ],
+      "foreshadowing_resolved": [],
+      "world_rules_used": [
+        "信息获得、来源确认和内容核实是不同阶段；行政任命改变现有职位与权限分配。"
+      ],
+      "ending_change": "地方负责人获悉任命由省里决定，不明白上级意图。",
+      "next_pressure": "主角查明物件内容与交付人的目的，地方各方如何应对新任命。",
+      "unresolved_questions": [
+        "物件内容与可信度",
+        "交付人是否知道主角身份",
+        "追捕理由与旧案关系",
+        "地方负责人将如何解释省级决定"
+      ],
+      "perspective": "林英团队、交付人、马国良",
+      "confidence": "high for directly observed events; causal/transferable interpretations provisional",
+      "status": "candidate_correction_pending_independent_review",
+      "visibility": "author_visible",
+      "evidence_map": {
+        "initial": [
+          360,
+          384
+        ],
+        "meeting": [
+          386,
+          410
+        ],
+        "identification": [
+          412,
+          426
+        ],
+        "local_assignment": [
+          430,
+          450
+        ]
+      },
+      "claim_limits": [
+        "未打开物件，不能提前写入第6章的读取尝试或专家结论。",
+        "不能把第6章工作群及群体反应提前。",
+        "交付人说法和主角猜测均保留为尚未证实的主张。"
+      ],
+      "prior_card_path": "candidates/FQ_7646327973087300670/chapter_cards/FQ_7646327973087300670_CH_0005.json",
+      "prior_card_commit": "69e1018fa2e6a3d49cb7ac23f9a952570a0b109f",
+      "qa_commit": "f3f55045d63801f43f5a716c7bdd50fd2f4d445e"
+    }
+  ]
+}
