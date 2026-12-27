@@ -1,0 +1,89 @@
+{
+  "book_id": "FQ_7654593151348247614",
+  "analysis_mode": "structure_heuristic_v1",
+  "raw_text_saved": false,
+  "entities": [
+    {
+      "entity_id": "CHAR_LIN_EN",
+      "name": "林恩",
+      "entity_type": "protagonist",
+      "role": "濒危伪神/玩家系统核心",
+      "desire": "延续存在并建立可持续的信仰与行动空间",
+      "fear_or_pressure": "神格消散、外部诡异威胁、资源与规则失控",
+      "decision_pattern_candidates": [
+        "利用规则与信息差",
+        "通过玩家行动解决外部威胁",
+        "在表面威严与内部焦虑间切换"
+      ],
+      "source_refs": [
+        "FQ_7654593151348247614_CH_0001"
+      ],
+      "confidence": 0.72,
+      "status": "candidate_needs_review"
+    },
+    {
+      "entity_id": "CHAR_XI_WEI_ER",
+      "name": "希维尔",
+      "entity_type": "character",
+      "role": "早期本地信仰/求助者角色",
+      "desire": "在诡异威胁中获得保护和安全",
+      "decision_pattern_candidates": [
+        "以祈祷/信仰寻求解决方案"
+      ],
+      "source_refs": [
+        "FQ_7654593151348247614_CH_0001"
+      ],
+      "confidence": 0.62,
+      "status": "candidate_needs_review"
+    },
+    {
+      "entity_id": "FACTION_PLAYERS",
+      "name": "玩家群体",
+      "entity_type": "faction",
+      "role": "外部召唤者/行动放大器",
+      "desire": "探索、通关、获取新奇反馈与奖励",
+      "decision_pattern_candidates": [
+        "把恐怖威胁游戏化",
+        "利用规则漏洞/环境互动",
+        "以群体协作放大行动"
+      ],
+      "source_refs": [
+        "FQ_7654593151348247614_CH_0001",
+        "FQ_7654593151348247614_CH_0010"
+      ],
+      "confidence": 0.8,
+      "status": "candidate_needs_review"
+    },
+    {
+      "entity_id": "FACTION_LOCAL",
+      "name": "本地信徒与居民",
+      "entity_type": "faction",
+      "role": "信仰来源与世界反馈",
+      "desire": "生存、理解并依赖超自然秩序",
+      "decision_pattern_candidates": [
+        "在威胁下寻求神明/组织庇护"
+      ],
+      "source_refs": [
+        "FQ_7654593151348247614_CH_0001"
+      ],
+      "confidence": 0.58,
+      "status": "candidate_needs_review"
+    },
+    {
+      "entity_id": "FACTION_CHURCH",
+      "name": "教廷/宗教组织",
+      "entity_type": "faction",
+      "role": "潜在制度性阻力与高层阵营",
+      "desire": "维持权威、解释异常、控制信仰秩序",
+      "decision_pattern_candidates": [
+        "调查、审判、控制或竞争"
+      ],
+      "source_refs": [
+        "FQ_7654593151348247614_CH_0522"
+      ],
+      "confidence": 0.48,
+      "status": "candidate_needs_review"
+    }
+  ],
+  "note": "实体清单为启发式候选；未将未经确认的角色事实写入正典。"
+}
