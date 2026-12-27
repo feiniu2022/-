@@ -15,12 +15,12 @@
   "source_chars": 4012975,
   "declared_chapters": 1761,
   "parsed_chapters": 1764,
-  "processed_chapters": 60,
+  "processed_chapters": 75,
   "failed_chapters": 0,
   "skipped_chapters": 0,
   "stage_size": 15,
-  "stage_count": 4,
-  "source_coverage": 0.034013605442176874,
+  "stage_count": 5,
+  "source_coverage": 0.04251700680272109,
   "metadata_conflicts": [
     "catalog_chapter_count_outdated",
     "source_header_title_alias"
@@ -34,7 +34,7 @@
   "prompt_version": "gpt-6.2-astra-ultra-structural-v1",
   "notes": [
     "仅保留抽象结构，不复制正文。",
-    "第1批1–15章、第2批16–30章、第3批31–45章、第4批46–60章；尚未完成整书。",
+    "第1批1–15、第2批16–30、第3批31–45、第4批46–60、第5批61–75；尚未完成整书。",
     "现有metadata_audit记录1764章已处理，但当前分支未发现对应章节卡；本批从源文件重新落盘。"
   ]
 }
