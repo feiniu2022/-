@@ -1,0 +1,68 @@
+{
+  "schema_version": "semantic_chapter_card.v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_1733",
+  "chapter_no": 1733,
+  "source_refs": [
+    {
+      "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+      "source_blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+      "start_line": 144607,
+      "end_line": 144683,
+      "read_scope": "full_nonblank_lines"
+    }
+  ],
+  "source_read_scope": "all_nonblank_lines",
+  "review_mode": "primary_source_evidence_audit",
+  "title": "越是没什么，越是愿意讲什么",
+  "chapter_goal": "向张五星解释周晋入股退出的原因并在乡里掌握新的纪律信息",
+  "protagonist_desire": "让新股东理解项目交易是风险处置而非算计，同时确认教育系统腐败线索的进展",
+  "protagonist_choice": "如实说明周晋高价囤煤和债务压力，带张五星看项目，午饭后把工作交给团队并听董跃汇报张茂林被纪委带走",
+  "obstacle": "周晋的私事涉及亲戚体面，张五星和项目团队想知道内情，张茂林调查又处于未明状态",
+  "opposing_force": "股东对交易原因的追问与地方纪律风险",
+  "actions": [
+    "解释周晋囤积焦煤、行情下跌和银行欠款造成的资金短缺",
+    "说明张五星持股百分之四十并安排其参与公司后续管理",
+    "听董跃转述张茂林在廉政会议后被纪委带走"
+  ],
+  "reactions": [
+    "张五星承认自己曾动过囤煤念头并庆幸没有冒险",
+    "董跃把张茂林称为被带走的人，李修远判断调查并不意外"
+  ],
+  "turning_point": "交易从股权入场扩展到县教育局局长被查的纪律环境",
+  "gain": "张五星理解项目长期价值并获得管理预期，李修远掌握张茂林调查消息",
+  "cost": "新股东会带来人员和管理调整，张茂林案后续可能牵连关系",
+  "relationship_changes": [
+    "李修远与张五星由交易关系进入共同经营",
+    "李修远与董跃围绕教育系统形成信息互通"
+  ],
+  "information_changes": [
+    "张五星持股百分之四十、周晋百分之二十五、陈广大和王永华合计百分之三十五",
+    "张茂林在主持党风廉政会议后被纪委带走调查"
+  ],
+  "character_state_changes": [
+    "李修远对项目管理保持距离，把执行交给团队",
+    "张五星从煤炭投机风险中吸取教训"
+  ],
+  "foreshadowing_created": [
+    "农旅公司需要因新股东而调整人员和资料",
+    "张茂林调查结果可能影响县教育系统"
+  ],
+  "foreshadowing_resolved": [
+    "周晋退出部分股份的真实原因被张五星知晓"
+  ],
+  "world_rules_used": [
+    [
+      "地方项目的交易与干部纪律都通过公开程序和后续责任落地"
+    ]
+  ],
+  "ending_change": "李修远回到办公室接待董跃，获得张茂林被查的消息",
+  "next_pressure": "张茂林调查和新股东管理调整将成为后续背景压力",
+  "semantic_review_status": "candidate_primary_source_evidence_v2",
+  "independent_review": "pending",
+  "human_approved": false,
+  "training_eligible": false,
+  "confidence": 0.86,
+  "status": "candidate_first_pass",
+  "notes": "完整非空正文首轮候选；全部非空正文逐章读取，不是抽样；不是独立二审，不进入正式训练库。非空正文行37，含标题非空总行数38。"
+}

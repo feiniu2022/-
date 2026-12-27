@@ -1,0 +1,68 @@
+{
+  "schema_version": "semantic_chapter_card.v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_1736",
+  "chapter_no": 1736,
+  "source_refs": [
+    {
+      "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+      "source_blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+      "start_line": 144842,
+      "end_line": 144920,
+      "read_scope": "full_nonblank_lines"
+    }
+  ],
+  "source_read_scope": "all_nonblank_lines",
+  "review_mode": "primary_source_evidence_audit",
+  "title": "个别比较远的乡镇",
+  "chapter_goal": "在大雪迟到的情况下进入县级煤炭会议并保持领导对龙挂沟乡的支持",
+  "protagonist_desire": "安全到会、不给云彦昌和谷凡蕾添麻烦，同时不因迟到显得轻慢",
+  "protagonist_choice": "提前出发但不在路上冒险加速，到县政府后跑步从后门入场并请庞志峰代为说明",
+  "obstacle": "积雪和车辙让平时一小时的路程变成一个半小时，会议不等人",
+  "opposing_force": "恶劣道路与县级会议纪律",
+  "actions": [
+    "与王万禾驾驶猎豹穿越积雪道路前往县城",
+    "接到电话后请庞志峰向两位县领导说明已进城",
+    "到会后用跑步和认真记笔记表现重视"
+  ],
+  "reactions": [
+    "谷凡蕾主动替远乡镇寻找迟到理由并要求询问位置",
+    "云彦昌决定先开会，认为内容与龙挂沟乡关系不大"
+  ],
+  "turning_point": "迟到没有变成责难，反而显出书记县长对李修远的信任",
+  "gain": "安全到会并确认县委县政府对自己的支持增强",
+  "cost": "迟到暴露交通劣势，王万禾承受赶路焦虑",
+  "relationship_changes": [
+    "李修远与谷凡蕾、云彦昌的信任继续加深",
+    "李修远与王万禾形成雪天出行配合"
+  ],
+  "information_changes": [
+    "会议八点半开始，龙挂沟乡因积雪迟到",
+    "县委书记和县长都愿意为其解释并等待说明"
+  ],
+  "character_state_changes": [
+    "李修远在压力下仍把安全放在表态前面",
+    "王万禾更加意识到县级领导对龙挂沟乡的关注"
+  ],
+  "foreshadowing_created": [
+    "煤炭兼并重组会议即将宣读省市文件",
+    "云彦昌对煤炭改革的支持信号增强"
+  ],
+  "foreshadowing_resolved": [
+    "龙挂沟乡迟到是否会被追责被暂时化解"
+  ],
+  "world_rules_used": [
+    [
+      "基层执行既要服从会议纪律，也要根据天气和安全承担现实约束"
+    ]
+  ],
+  "ending_change": "李修远进入会议室，煤炭兼并重组文件开始宣读",
+  "next_pressure": "县里将把煤矿整合从口号推进为量化任务",
+  "semantic_review_status": "candidate_primary_source_evidence_v2",
+  "independent_review": "pending",
+  "human_approved": false,
+  "training_eligible": false,
+  "confidence": 0.86,
+  "status": "candidate_first_pass",
+  "notes": "完整非空正文首轮候选；全部非空正文逐章读取，不是抽样；不是独立二审，不进入正式训练库。非空正文行38，含标题非空总行数39。"
+}

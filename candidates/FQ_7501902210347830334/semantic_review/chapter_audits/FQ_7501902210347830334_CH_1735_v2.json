@@ -1,0 +1,68 @@
+{
+  "schema_version": "semantic_chapter_card.v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_1735",
+  "chapter_no": 1735,
+  "source_refs": [
+    {
+      "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+      "source_blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+      "start_line": 144767,
+      "end_line": 144841,
+      "read_scope": "full_nonblank_lines"
+    }
+  ],
+  "source_read_scope": "all_nonblank_lines",
+  "review_mode": "primary_source_evidence_audit",
+  "title": "下雪了",
+  "chapter_goal": "把捐煤承诺落地并在大雪中维持乡镇项目和会议运转",
+  "protagonist_desire": "让困难家庭和学校先获得取暖煤，同时不因冬停工和天气影响明年项目准备",
+  "protagonist_choice": "接受两车煤但把大部分给学校、留半车给乡里，安排王万禾统计名单、存放地点和村级运输",
+  "obstacle": "乡里缺少存煤场地和车辆，大雪封路，会议与项目推进仍有硬性要求",
+  "opposing_force": "冬季天气、贫困群众取暖和农旅项目的执行负担",
+  "actions": [
+    "将张五星连夜送来的煤优先分给中小学和乡政府",
+    "安排各村准备车辆、名单和存放点，落实每户两吨煤",
+    "在大雪中主持土地流转和明年基础项目会议"
+  ],
+  "reactions": [
+    "张五星继续主动增加乡里煤炭支持",
+    "王万禾被要求承担清单、堆放、运输等具体执行"
+  ],
+  "turning_point": "雪季到来使捐煤从口头承诺变成必须马上执行的民生工程",
+  "gain": "乡政府、学校和困难家庭获得取暖保障，项目计划未停摆",
+  "cost": "基层人员和村级组织承担分发、运输及雪天安全成本",
+  "relationship_changes": [
+    "李修远与张五星合作从入股延伸到民生执行",
+    "李修远与王万禾形成任务分工"
+  ],
+  "information_changes": [
+    "两车煤先送学校并留半车给乡里，后续按名单分配",
+    "大雪节气后项目工地停工但土地流转和基础项目准备继续"
+  ],
+  "character_state_changes": [
+    "李修远把群众和学生取暖排在干部享受之前",
+    "王万禾从被动跟随转为负责落实民生任务"
+  ],
+  "foreshadowing_created": [
+    "县里明天要求党委书记参加煤炭会议",
+    "煤炭行业回暖与周晋的期待形成反差"
+  ],
+  "foreshadowing_resolved": [
+    "张五星捐煤的承诺开始落地"
+  ],
+  "world_rules_used": [
+    [
+      "基层治理在极端天气下仍要保持民生供给和发展准备"
+    ]
+  ],
+  "ending_change": "雪下厚后，李修远面对县里要求参加的会议",
+  "next_pressure": "雪天赴县开会与煤炭整合政策将直接考验乡镇执行",
+  "semantic_review_status": "candidate_primary_source_evidence_v2",
+  "independent_review": "pending",
+  "human_approved": false,
+  "training_eligible": false,
+  "confidence": 0.86,
+  "status": "candidate_first_pass",
+  "notes": "完整非空正文首轮候选；全部非空正文逐章读取，不是抽样；不是独立二审，不进入正式训练库。非空正文行36，含标题非空总行数37。"
+}

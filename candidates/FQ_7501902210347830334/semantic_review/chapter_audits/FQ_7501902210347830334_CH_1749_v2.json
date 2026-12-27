@@ -1,0 +1,68 @@
+{
+  "schema_version": "semantic_chapter_card.v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_1749",
+  "chapter_no": 1749,
+  "source_refs": [
+    {
+      "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+      "source_blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+      "start_line": 145853,
+      "end_line": 145929,
+      "read_scope": "full_nonblank_lines"
+    }
+  ],
+  "source_read_scope": "all_nonblank_lines",
+  "review_mode": "primary_source_evidence_audit",
+  "title": "冬至",
+  "chapter_goal": "收束张五星求情并把注意力转回家庭拜访与乡里稳定",
+  "protagonist_desire": "不让煤矿说情拖累云彦昌改革，同时推进见苏家长辈的安排并守住家庭信息边界",
+  "protagonist_choice": "拒绝替张五星疏通关系，准备让中心镇支持改革；对家人不谈内部政策，正式宣布将拜访苏子莹父母",
+  "obstacle": "张五星舍不得出售或投入整改，家人和姐夫又不断追问煤矿停产",
+  "opposing_force": "煤矿政策带来的资产焦虑与婚事家庭期待",
+  "actions": [
+    "在车上判断张五星只能出售、整改或等待名单，不能帮其走后门",
+    "提醒自己以后要找张兴东让中心镇做表率",
+    "对母亲承诺寒假送苏子莹回家拜访，拒绝向姐夫透露政策细节"
+  ],
+  "reactions": [
+    "张五星收回六十万后陷入卖矿、整改还是赌名单的痛苦权衡",
+    "张秋荷听到拜访女方父母后兴奋，家人开始期待婚事"
+  ],
+  "turning_point": "张五星明白李修远只能保证公平，李修远则把个人生活推进到见家长",
+  "gain": "避免卷入煤矿说情，获得家庭对婚事的正式预期",
+  "cost": "改革压力仍会影响项目股东，李修远的政治选择与婚事资源被绑定",
+  "relationship_changes": [
+    "李修远与张五星保持合作但不再承担救矿责任",
+    "李修远与苏子莹关系进入双方父母接触阶段"
+  ],
+  "information_changes": [
+    "张五星认为小矿很难与大矿竞争，出售是可能的止损",
+    "李修远计划元旦去省城准备钢笔和围巾，春节前拜访苏家"
+  ],
+  "character_state_changes": [
+    "李修远把职业廉政和家庭承诺同时落地",
+    "张五星开始面对煤炭主业可能结束"
+  ],
+  "foreshadowing_created": [
+    "中心镇将在明年整合中承担表率角色",
+    "省城礼物采购与拜访将进入日程"
+  ],
+  "foreshadowing_resolved": [
+    "张五星是否能要求李修远暗中保矿被拒绝"
+  ],
+  "world_rules_used": [
+    [
+      "权力边界需要在亲戚、股东和家庭关系中反复守住"
+    ]
+  ],
+  "ending_change": "冬至后李修远与苏子莹回龙挂沟乡，准备元旦去省城",
+  "next_pressure": "煤矿整合风波继续，家庭拜访和礼物安排即将执行",
+  "semantic_review_status": "candidate_primary_source_evidence_v2",
+  "independent_review": "pending",
+  "human_approved": false,
+  "training_eligible": false,
+  "confidence": 0.86,
+  "status": "candidate_first_pass",
+  "notes": "完整非空正文首轮候选；全部非空正文逐章读取，不是抽样；不是独立二审，不进入正式训练库。非空正文行37，含标题非空总行数38。"
+}

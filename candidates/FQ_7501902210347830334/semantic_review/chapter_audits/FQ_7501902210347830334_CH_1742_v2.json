@@ -1,0 +1,68 @@
+{
+  "schema_version": "semantic_chapter_card.v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_1742",
+  "chapter_no": 1742,
+  "source_refs": [
+    {
+      "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+      "source_blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+      "start_line": 145316,
+      "end_line": 145374,
+      "read_scope": "full_nonblank_lines"
+    }
+  ],
+  "source_read_scope": "all_nonblank_lines",
+  "review_mode": "primary_source_evidence_audit",
+  "title": "条件成熟了",
+  "chapter_goal": "让李修远理解煤矿改革的安全底线并接受云彦昌的最终决心",
+  "protagonist_desire": "证明改革不是冲动，而是为事故受害家庭和县域长期安全承担责任",
+  "protagonist_choice": "回顾煤矿事故、违规作业和监管乱象，宣布借省级政策窗口系统清理不合规矿井",
+  "obstacle": "煤炭是县支柱产业，改革会触及矿主、工人、地方财政和领导自身的政治安全",
+  "opposing_force": "云彦昌对生命安全和长期治理的价值判断",
+  "actions": [
+    "指出透水、瓦斯、塌方、爆破事故背后的违规生产",
+    "以8.16金鑫煤矿透水事故和救援困难说明小矿乱象",
+    "明确不合规、证照不全、设备落后和管理混乱者关停或被兼并"
+  ],
+  "reactions": [
+    "李修远从劝说转为沉默，承认身边事故家庭的真实代价",
+    "云彦昌把三年任期经验和省市县支持视为天时地利人和"
+  ],
+  "turning_point": "云彦昌说出‘条件已经成熟’，将改革从任务变成个人政治使命",
+  "gain": "李修远理解改革正当性并放弃继续劝阻",
+  "cost": "改革一旦失误，云彦昌可能承担巨大政治代价",
+  "relationship_changes": [
+    "李修远与云彦昌从关系支持上升到价值共识",
+    "云彦昌与煤炭既得利益者的对立不可逆"
+  ],
+  "information_changes": [
+    "8.16透水事故涉及十二条人命，违规图纸和无证爆破造成长期风险",
+    "改革目标是整顿安全和产业秩序而非机械一刀切"
+  ],
+  "character_state_changes": [
+    "云彦昌将生命安全置于短期经济收益之上",
+    "李修远由担心改革转为敬佩改革者"
+  ],
+  "foreshadowing_created": [
+    "李修远将用行动而非劝阻支持云彦昌",
+    "明年兼并重组的具体谈判将成为主战场"
+  ],
+  "foreshadowing_resolved": [
+    "云彦昌是否因冲动推进被否定，转为有充分经验和动机"
+  ],
+  "world_rules_used": [
+    [
+      "重大公共安全改革以事故代价、制度漏洞和长期责任证明必要性"
+    ]
+  ],
+  "ending_change": "云彦昌确认条件成熟，李修远无法再劝",
+  "next_pressure": "改革将在矿主和工人反弹中进入执行阶段",
+  "semantic_review_status": "candidate_primary_source_evidence_v2",
+  "independent_review": "pending",
+  "human_approved": false,
+  "training_eligible": false,
+  "confidence": 0.86,
+  "status": "candidate_first_pass",
+  "notes": "完整非空正文首轮候选；全部非空正文逐章读取，不是抽样；不是独立二审，不进入正式训练库。非空正文行28，含标题非空总行数29。"
+}

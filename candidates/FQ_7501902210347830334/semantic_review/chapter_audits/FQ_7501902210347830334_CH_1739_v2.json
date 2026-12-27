@@ -1,0 +1,68 @@
+{
+  "schema_version": "semantic_chapter_card.v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_1739",
+  "chapter_no": 1739,
+  "source_refs": [
+    {
+      "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+      "source_blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+      "start_line": 145061,
+      "end_line": 145159,
+      "read_scope": "full_nonblank_lines"
+    }
+  ],
+  "source_read_scope": "all_nonblank_lines",
+  "review_mode": "primary_source_evidence_audit",
+  "title": "约球",
+  "chapter_goal": "借私下接触判断云彦昌的改革压力并维持领导关系",
+  "protagonist_desire": "劝云彦昌谨慎但不冒犯其决心，先确认乡里民生和自身能提供的帮助",
+  "protagonist_choice": "先向云彦昌汇报乡里取暖保障，欲谈整合时接受工作日下午打羽毛球的邀请并安排场地",
+  "obstacle": "云彦昌眉头紧锁、改革压力很大，李修远无法直接知道其最后决策",
+  "opposing_force": "领导的沉重压力与下属不便直劝的沟通边界",
+  "actions": [
+    "到云彦昌办公室汇报乡里困难户和学校取暖情况",
+    "准备谈煤炭整合时被云彦昌改约下午打球、晚饭再谈",
+    "联系体育局毛勇安排体育馆场地"
+  ],
+  "reactions": [
+    "云彦昌听到乡里民生已安排好后放松，并主动邀请私下相处",
+    "李修远从工作日约球判断云彦昌压力非同寻常"
+  ],
+  "turning_point": "云彦昌把正式政策讨论转为私下打球，关系沟通进入更个人化层面",
+  "gain": "获得与云彦昌单独谈话的机会并确认其压力",
+  "cost": "李修远需在运动和晚饭中谨慎处理劝说",
+  "relationship_changes": [
+    "李修远与云彦昌恢复秘书时期的亲近互动",
+    "李修远与毛勇重新建立可见的工作联系"
+  ],
+  "information_changes": [
+    "乡里困难户、学校冬季取暖已得到煤炭保障",
+    "云彦昌下午三点半在工作日约羽毛球并安排晚饭"
+  ],
+  "character_state_changes": [
+    "李修远把领导情绪和关系信号纳入判断",
+    "云彦昌在压力下仍把李修远视为可倾诉对象"
+  ],
+  "foreshadowing_created": [
+    "晚饭中云彦昌将直接询问李修远来意",
+    "毛勇意识到个人能力之外还要经营关系"
+  ],
+  "foreshadowing_resolved": [
+    "云彦昌是否愿意私下谈改革暂时延后而非拒绝"
+  ],
+  "world_rules_used": [
+    [
+      "体制内关键沟通常通过私下相处建立信任，再进入正式决策"
+    ]
+  ],
+  "ending_change": "李修远到小康食府，准备与邢泽林等人吃午饭后赴约",
+  "next_pressure": "下午的球场和晚饭将成为改革路线摊牌场合",
+  "semantic_review_status": "candidate_primary_source_evidence_v2",
+  "independent_review": "pending",
+  "human_approved": false,
+  "training_eligible": false,
+  "confidence": 0.86,
+  "status": "candidate_first_pass",
+  "notes": "完整非空正文首轮候选；全部非空正文逐章读取，不是抽样；不是独立二审，不进入正式训练库。非空正文行48，含标题非空总行数49。"
+}

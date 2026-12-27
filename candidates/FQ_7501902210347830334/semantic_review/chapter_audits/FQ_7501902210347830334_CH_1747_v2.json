@@ -1,0 +1,68 @@
+{
+  "schema_version": "semantic_chapter_card.v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_1747",
+  "chapter_no": 1747,
+  "source_refs": [
+    {
+      "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+      "source_blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+      "start_line": 145701,
+      "end_line": 145775,
+      "read_scope": "full_nonblank_lines"
+    }
+  ],
+  "source_read_scope": "all_nonblank_lines",
+  "review_mode": "primary_source_evidence_audit",
+  "title": "保证给你一个公平公正",
+  "chapter_goal": "把张五星的求情诉求锁定在合法公平程序内并阻断其特殊保留要求",
+  "protagonist_desire": "让张五星只能接受同标准评估，不让项目股东关系变成干预煤矿名单的工具",
+  "protagonist_choice": "承诺若遭遇他人关系挤压就帮其争取公平，却不承诺矿井一定保留，继续追问其合规前提",
+  "obstacle": "张五星反复强调自己合法合规，实际却害怕小矿被关停并准备亮出底牌",
+  "opposing_force": "张五星试图把‘公平’偷换成‘留下’",
+  "actions": [
+    "指出尚未下达五星煤矿关停通知，要求他先相信合规评估",
+    "承诺不允许别人靠关系把他挤进名单，强调可从镇到县反映不公",
+    "把张五星的特殊要求架高成公开、公平、公正的程序问题"
+  ],
+  "reactions": [
+    "张五星被话术堵住，只能感谢并准备拿出手提箱",
+    "李修远看穿其真正担忧是自身不够正规而不是被人挤压"
+  ],
+  "turning_point": "李修远用‘公平公正’让张五星无法直接索要特权",
+  "gain": "把谈判从保矿承诺转为程序保障，逼出下一步行贿尝试",
+  "cost": "张五星仍不死心，双方即将面对现金和廉政风险",
+  "relationship_changes": [
+    "李修远与张五星从股东合作转为制度谈判",
+    "张五星对李修远既敬畏又寄望"
+  ],
+  "information_changes": [
+    "五星煤矿规模小，安全生产记录尚可但难称完全正规",
+    "张五星担心关系户排挤，实际希望获得不公平的保留"
+  ],
+  "character_state_changes": [
+    "李修远用语言框定对方选择空间",
+    "张五星从诉苦者转为准备行贿者"
+  ],
+  "foreshadowing_created": [
+    "黑色手提箱和六十万现金即将出现",
+    "李修远将明确拒绝茶水费"
+  ],
+  "foreshadowing_resolved": [
+    "张五星要求李修远‘指条明路’被转为公平程序承诺"
+  ],
+  "world_rules_used": [
+    [
+      "公平承诺只能保证程序与不受不当挤压，不能保证个体获得特殊结果"
+    ]
+  ],
+  "ending_change": "张五星拿出装有六十万现金的黑色手提箱",
+  "next_pressure": "拒绝现金并给出合法出路将成为下一章核心",
+  "semantic_review_status": "candidate_primary_source_evidence_v2",
+  "independent_review": "pending",
+  "human_approved": false,
+  "training_eligible": false,
+  "confidence": 0.86,
+  "status": "candidate_first_pass",
+  "notes": "完整非空正文首轮候选；全部非空正文逐章读取，不是抽样；不是独立二审，不进入正式训练库。非空正文行36，含标题非空总行数37。"
+}

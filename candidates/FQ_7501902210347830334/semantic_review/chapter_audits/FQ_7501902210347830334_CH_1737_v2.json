@@ -1,0 +1,68 @@
+{
+  "schema_version": "semantic_chapter_card.v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_1737",
+  "chapter_no": 1737,
+  "source_refs": [
+    {
+      "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+      "source_blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+      "start_line": 144921,
+      "end_line": 144995,
+      "read_scope": "full_nonblank_lines"
+    }
+  ],
+  "source_read_scope": "all_nonblank_lines",
+  "review_mode": "primary_source_evidence_audit",
+  "title": "兼并重组",
+  "chapter_goal": "了解县里煤炭兼并重组的政策框架并判断其对熟人矿主的冲击",
+  "protagonist_desire": "在不直接负责煤炭工作的情况下掌握云彦昌和谷凡蕾的真实决心",
+  "protagonist_choice": "入场后认真做记录、观察各乡镇反应，并以熟悉的周晋和张五星推演政策阻力",
+  "obstacle": "龙挂沟乡没有煤矿但县里煤炭行业利益盘根错节，改革会触及矿主和工人饭碗",
+  "opposing_force": "省市县层层推进的煤炭整合政策",
+  "actions": [
+    "听取省市县关于兼并重组、安全监管和运力保障的文件",
+    "观察谷凡蕾把金融危机和小矿困境定义为整合窗口",
+    "判断周晋、张五星等矿主不会轻易接受被兼并"
+  ],
+  "reactions": [
+    "会场众人听到严厉政策后压力上升",
+    "李修远表面记笔记，实际把政策要求与县内利益关系对应起来"
+  ],
+  "turning_point": "煤炭整合从一般倡议变成有省市政策和县级执行要求的硬任务",
+  "gain": "掌握兼并重组、安监和运力保障的政策依据",
+  "cost": "县内矿主、工人和乡镇干部将进入长期不稳定期",
+  "relationship_changes": [
+    "李修远与中心镇煤炭治理的间接联系重新激活",
+    "李修远开始为云彦昌的改革承压担忧"
+  ],
+  "information_changes": [
+    "兼并重组企业享受扶持、运力保障，违规操作将追责",
+    "煤炭行情下跌和金融危机已经传导至小矿"
+  ],
+  "character_state_changes": [
+    "李修远以旁观者身份审慎评估政策",
+    "谷凡蕾和云彦昌的改革态度明确而强硬"
+  ],
+  "foreshadowing_created": [
+    "云彦昌将给出关停一半矿井、企业减至十家的量化目标",
+    "李修远会私下找云彦昌沟通"
+  ],
+  "foreshadowing_resolved": [
+    "省市县文件是否要求整合得到明确答案"
+  ],
+  "world_rules_used": [
+    [
+      "产业改革需由政策扶持、地方清单和安全责任共同落地"
+    ]
+  ],
+  "ending_change": "谷凡蕾开始说明黄塬县的具体执行态度",
+  "next_pressure": "具体关停比例将把改革阻力推向矿主和工人",
+  "semantic_review_status": "candidate_primary_source_evidence_v2",
+  "independent_review": "pending",
+  "human_approved": false,
+  "training_eligible": false,
+  "confidence": 0.86,
+  "status": "candidate_first_pass",
+  "notes": "完整非空正文首轮候选；全部非空正文逐章读取，不是抽样；不是独立二审，不进入正式训练库。非空正文行36，含标题非空总行数37。"
+}

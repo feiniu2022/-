@@ -1,0 +1,69 @@
+{
+  "schema_version": "semantic_chapter_card.v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_1740",
+  "chapter_no": 1740,
+  "source_refs": [
+    {
+      "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+      "source_blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+      "start_line": 145160,
+      "end_line": 145244,
+      "read_scope": "full_nonblank_lines"
+    }
+  ],
+  "source_read_scope": "all_nonblank_lines",
+  "review_mode": "primary_source_evidence_audit",
+  "title": "不学习能行吗？",
+  "chapter_goal": "在公开饭局上守住煤炭改革信息边界并完成陪领导沟通的铺垫",
+  "protagonist_desire": "不泄露云彦昌未公开的真实打算，同时通过陪球维持领导信任",
+  "protagonist_choice": "对邢泽林只承认整合是大势并模糊时间，对毛勇和云彦昌按礼节陪同、避免过度表现",
+  "obstacle": "邢泽林想打听县里是否真动真格，云彦昌心不在焉，毛勇又把陪球视为晋身机会",
+  "opposing_force": "煤炭整合的政治敏感性和上下级关系表演",
+  "actions": [
+    "用整改减负、大势所趋回应邢泽林的试探",
+    "饭后拒绝酒醉，午休后洗澡赴体育馆",
+    "在门口等云彦昌并陪其打球，听毛勇从经历中反思关系与学习"
+  ],
+  "reactions": [
+    "邢泽林未能套出具体信息，只能接受明年可能启动",
+    "云彦昌批评李修远在寒风中等候但内心欣慰",
+    "毛勇意识到陪领导重要的是信任而非单纯球技"
+  ],
+  "turning_point": "毛勇从‘球打得好就能靠近领导’转向认识到学习和关系才是关键",
+  "gain": "李修远完成午间信息保密并为晚饭谈话保留信任",
+  "cost": "邢泽林对改革仍不安，李修远继续承受领导期待",
+  "relationship_changes": [
+    "李修远与邢泽林保持有界限的同僚关系",
+    "李修远与云彦昌通过陪球恢复亲近"
+  ],
+  "information_changes": [
+    "邢泽林所在中心镇将首当其冲，正式整合可能在明年启动",
+    "云彦昌工作日打球显示其压力和决心"
+  ],
+  "character_state_changes": [
+    "李修远在敏感事项上选择含糊而非泄密",
+    "毛勇认识到个人成长不能只靠单一技能"
+  ],
+  "foreshadowing_created": [
+    "晚饭将进入云彦昌与李修远的真正谈话",
+    "中心镇会成为整合工作表率"
+  ],
+  "foreshadowing_resolved": [
+    "邢泽林试探李修远具体消息未成功"
+  ],
+  "world_rules_used": [
+    [
+      "敏感政策信息需按关系和场合控制，表忠心也要保持分寸"
+    ]
+  ],
+  "ending_change": "李修远与云彦昌打球后进入晚饭环节",
+  "next_pressure": "云彦昌将直接确认李修远是否想劝阻改革",
+  "semantic_review_status": "candidate_primary_source_evidence_v2",
+  "independent_review": "pending",
+  "human_approved": false,
+  "training_eligible": false,
+  "confidence": 0.86,
+  "status": "candidate_first_pass",
+  "notes": "完整非空正文首轮候选；全部非空正文逐章读取，不是抽样；不是独立二审，不进入正式训练库。非空正文行41，含标题非空总行数42。"
+}

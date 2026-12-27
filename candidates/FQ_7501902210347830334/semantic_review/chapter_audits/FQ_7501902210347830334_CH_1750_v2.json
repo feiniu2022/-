@@ -1,0 +1,68 @@
+{
+  "schema_version": "semantic_chapter_card.v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_1750",
+  "chapter_no": 1750,
+  "source_refs": [
+    {
+      "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+      "source_blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+      "start_line": 145930,
+      "end_line": 146008,
+      "read_scope": "full_nonblank_lines"
+    }
+  ],
+  "source_read_scope": "all_nonblank_lines",
+  "review_mode": "primary_source_evidence_audit",
+  "title": "朱笔",
+  "chapter_goal": "完成集中投资并选定得体的见家长礼物，推进婚姻关系",
+  "protagonist_desire": "在不显得行贿或炫耀的情况下给苏启宏、朱晓琳准备合适礼物，同时把剩余资金投入看好的股票",
+  "protagonist_choice": "让苏子莹以每股一百一十五元买入两万六千股茅台，选择五千三百元派克红色钢笔和约六千元鄂尔多斯米色羊绒围巾",
+  "obstacle": "三百万集中投资几乎耗尽现金，礼物价格和体制内分寸难拿捏",
+  "opposing_force": "市场投资风险与未来岳父母的身份、廉政敏感性",
+  "actions": [
+    "确认苏子莹完成二百九十万九千元茅台买入",
+    "在省城专柜选择玛瑙红派克钢笔，借‘朱笔’寓意权力但不刻字",
+    "为朱晓琳选购价格相当、低调精致的米色水波纹羊绒围巾"
+  ],
+  "reactions": [
+    "苏子莹首次代为操作大额交易后心惊肉跳",
+    "两人通过比较品牌和价格把礼物控制在体面且不过界"
+  ],
+  "turning_point": "投资和礼物都完成，李修远把婚事从口头计划推进为可执行行程",
+  "gain": "获得茅台持仓和见家长礼物，元旦拜访苏家条件成熟",
+  "cost": "证券账户几乎只剩一千元，资金集中和未来流动性风险上升",
+  "relationship_changes": [
+    "李修远与苏子莹形成共同投资、共同准备婚事的伙伴关系",
+    "李修远对苏启宏、朱晓琳的尊重通过分寸感表达"
+  ],
+  "information_changes": [
+    "两万六千股按115元买入，账户剩约一千元",
+    "钢笔约5300元，围巾选择约6000元的鄂尔多斯1436米色款"
+  ],
+  "character_state_changes": [
+    "李修远把财富、婚事和政治礼节同时规划",
+    "苏子莹从旁观者转为财务与家庭事务参与者"
+  ],
+  "foreshadowing_created": [
+    "元旦两人将前往省城见苏家或准备正式拜访",
+    "茅台投资的长期收益将影响未来财富"
+  ],
+  "foreshadowing_resolved": [
+    "股票是否买入、礼物是否选择得到执行"
+  ],
+  "world_rules_used": [
+    [
+      "体制内婚姻礼节既要表达尊重，也要避免把礼物变成权力交换信号"
+    ]
+  ],
+  "ending_change": "李修远与苏子莹买完礼物，见家长行程进入现实",
+  "next_pressure": "元旦拜访苏家，李修远需面对未来岳父母的正式评价",
+  "semantic_review_status": "candidate_primary_source_evidence_v2",
+  "independent_review": "pending",
+  "human_approved": false,
+  "training_eligible": false,
+  "confidence": 0.86,
+  "status": "candidate_first_pass",
+  "notes": "完整非空正文首轮候选；全部非空正文逐章读取，不是抽样；不是独立二审，不进入正式训练库。非空正文行38，含标题非空总行数39。"
+}

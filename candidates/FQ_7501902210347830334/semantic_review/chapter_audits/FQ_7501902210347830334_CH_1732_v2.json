@@ -1,0 +1,68 @@
+{
+  "schema_version": "semantic_chapter_card.v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_1732",
+  "chapter_no": 1732,
+  "source_refs": [
+    {
+      "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+      "source_blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+      "start_line": 144534,
+      "end_line": 144606,
+      "read_scope": "full_nonblank_lines"
+    }
+  ],
+  "source_read_scope": "all_nonblank_lines",
+  "review_mode": "primary_source_evidence_audit",
+  "title": "每户两吨煤",
+  "chapter_goal": "把企业提供的便利转化为困难群众冬季取暖保障并展示项目现金流前景",
+  "protagonist_desire": "不接受企业车辆作为公务便利，优先让五保户、低保户和困难户过暖冬",
+  "protagonist_choice": "拒绝张五星把商务车留给乡里，改为要求每户一吨煤，最终接受其主动增加到每户两吨",
+  "obstacle": "乡里交通和公务车辆条件差，困难家庭缺煤，企业捐赠又可能被误解为利益输送",
+  "opposing_force": "冬季取暖需求与乡政府廉政、形象边界",
+  "actions": [
+    "指出企业车辆不能作为乡政府公务用车",
+    "把捐赠方向从领导用车改为困难群众冬季煤炭",
+    "带张五星考察农旅项目并讲解高铁站、南北街和长期现金流"
+  ],
+  "reactions": [
+    "张五星将煤炭捐赠翻倍并接受项目的长期回报逻辑",
+    "王万禾从只顾自己出行转为反思干部应先考虑群众"
+  ],
+  "turning_point": "企业的车辆心意被改造成每户两吨煤的公共福利",
+  "gain": "五保、低保和困难户获得过冬煤炭，张五星对项目稳定性更有信心",
+  "cost": "乡里需要承担统计、堆放、运输和分发等执行工作",
+  "relationship_changes": [
+    "李修远与张五星形成以公共责任换取企业信任的合作",
+    "王万禾对李修远的领导方式产生认同"
+  ],
+  "information_changes": [
+    "龙挂沟乡困难户约数百户，煤炭运输成本和存放安排需解决",
+    "农旅项目靠高铁站、南北街和持续现金流形成长期回报"
+  ],
+  "character_state_changes": [
+    "李修远将企业资源导向民生而非个人待遇",
+    "张五星从投资者转为主动履行地方责任"
+  ],
+  "foreshadowing_created": [
+    "煤炭分发需要村级名单、车辆和存放地点",
+    "张五星会继续以行动支持乡里"
+  ],
+  "foreshadowing_resolved": [
+    "商务车留作公务车的提议被明确拒绝"
+  ],
+  "world_rules_used": [
+    [
+      "基层干部接受企业帮助时必须避开个人享受并优先转化为公共服务"
+    ]
+  ],
+  "ending_change": "众人抵达东大地村并继续考察项目",
+  "next_pressure": "企业捐煤落地和项目股东管理都要在乡里持续推进",
+  "semantic_review_status": "candidate_primary_source_evidence_v2",
+  "independent_review": "pending",
+  "human_approved": false,
+  "training_eligible": false,
+  "confidence": 0.86,
+  "status": "candidate_first_pass",
+  "notes": "完整非空正文首轮候选；全部非空正文逐章读取，不是抽样；不是独立二审，不进入正式训练库。非空正文行35，含标题非空总行数36。"
+}

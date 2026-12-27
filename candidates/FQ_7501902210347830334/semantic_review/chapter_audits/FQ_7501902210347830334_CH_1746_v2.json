@@ -1,0 +1,68 @@
+{
+  "schema_version": "semantic_chapter_card.v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_1746",
+  "chapter_no": 1746,
+  "source_refs": [
+    {
+      "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+      "source_blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+      "start_line": 145626,
+      "end_line": 145700,
+      "read_scope": "full_nonblank_lines"
+    }
+  ],
+  "source_read_scope": "all_nonblank_lines",
+  "review_mode": "primary_source_evidence_audit",
+  "title": "能不能指点指点我",
+  "chapter_goal": "听取张五星关于煤矿去留的请求并把对话限定在政策分析",
+  "protagonist_desire": "保留股东关系但不承诺保矿，让张五星自己面对合规与市场选择",
+  "protagonist_choice": "让苏子莹按计划买入两万六千股茅台，赴宴后只答应分析政策、不承诺找关系",
+  "obstacle": "张五星因全县关停目标恐慌，煤矿小且无法证明完全合规，可能提出利益交换",
+  "opposing_force": "矿主求生本能和李修远的廉政、政策边界",
+  "actions": [
+    "将三百万大部分资金交给苏子莹买入茅台",
+    "接受张五星在寒夜门口迎接并听其诉说矿井困境",
+    "说明可以分析政策，但不能把‘指点’等同于提供出路"
+  ],
+  "reactions": [
+    "苏子莹首次代为操作三百万投资而忐忑",
+    "张五星把李修远视为可能救矿的最后关系渠道"
+  ],
+  "turning_point": "张五星从泛泛诉苦转为正式询问怎样找出路",
+  "gain": "李修远取得张五星的真实诉求和矿井自述",
+  "cost": "股东关系让李修远承受拒绝压力，资金也暂时集中在高风险股票",
+  "relationship_changes": [
+    "李修远与苏子莹共享财务决策",
+    "李修远与张五星进入政策求助关系"
+  ],
+  "information_changes": [
+    "两万六千股茅台按一百多元买入的计划已交给苏子莹执行",
+    "张五星声称五星煤矿合规合法且担心被挤进关停名单"
+  ],
+  "character_state_changes": [
+    "李修远用解释和边界控制谈判节奏",
+    "张五星从焦虑转为低姿态求助"
+  ],
+  "foreshadowing_created": [
+    "张五星会以公平公正为名试探保矿",
+    "李修远将用‘合规就不必担心’反制"
+  ],
+  "foreshadowing_resolved": [
+    "张五星是否只是吃饭叙旧被正式求助取代"
+  ],
+  "world_rules_used": [
+    [
+      "面对政策求助，先区分事实、程序和个人关系，不能直接许诺结果"
+    ]
+  ],
+  "ending_change": "张五星说出关停一半、企业留十家的数字，等待李修远指点",
+  "next_pressure": "张五星可能拿出茶水费换取特殊照顾",
+  "semantic_review_status": "candidate_primary_source_evidence_v2",
+  "independent_review": "pending",
+  "human_approved": false,
+  "training_eligible": false,
+  "confidence": 0.86,
+  "status": "candidate_first_pass",
+  "notes": "完整非空正文首轮候选；全部非空正文逐章读取，不是抽样；不是独立二审，不进入正式训练库。非空正文行36，含标题非空总行数37。"
+}

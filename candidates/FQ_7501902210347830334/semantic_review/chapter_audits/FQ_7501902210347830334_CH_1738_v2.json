@@ -1,0 +1,68 @@
+{
+  "schema_version": "semantic_chapter_card.v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_1738",
+  "chapter_no": 1738,
+  "source_refs": [
+    {
+      "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+      "source_blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+      "start_line": 144996,
+      "end_line": 145060,
+      "read_scope": "full_nonblank_lines"
+    }
+  ],
+  "source_read_scope": "all_nonblank_lines",
+  "review_mode": "primary_source_evidence_audit",
+  "title": "关停一半",
+  "chapter_goal": "理解云彦昌的量化煤炭改革目标及其社会风险",
+  "protagonist_desire": "判断云彦昌是否会真正动手，并思考自己能否在不蹚浑水的情况下提供支持",
+  "protagonist_choice": "听完关停和整合目标后不急于表态，评估矿主、工人、地方收益和廉政风险",
+  "obstacle": "四十五处矿井至少关闭一半、二十五家企业缩至十家，涉及老板、股东、矿工和地方经济",
+  "opposing_force": "云彦昌以安全和产业集中度为核心的改革方案",
+  "actions": [
+    "听取云彦昌提出摸底、清单、整合方向、安全稳定和纪律要求",
+    "分析关闭矿井对工人就业和矿主收益的冲击",
+    "注意龙挂沟乡没有煤矿，直接压力相对较小"
+  ],
+  "reactions": [
+    "会场因量化目标和风险条款陷入沉重",
+    "李修远感到自己虽无直接压力，却担心云彦昌承担政治风险"
+  ],
+  "turning_point": "云彦昌公开提出至少关停一半矿井、企业只留十家的底线",
+  "gain": "获得改革范围、程序和风险的完整判断",
+  "cost": "县域经济和就业可能震荡，云彦昌面临失败或问责风险",
+  "relationship_changes": [
+    "李修远对云彦昌的支持由工作追随转为政治担忧",
+    "煤炭企业与县级领导的利益冲突全面显形"
+  ],
+  "information_changes": [
+    "县有四十五座矿井、二十五家企业，目标为关停至少一半、剩十家",
+    "摸底将区分整合、整改和依法关闭矿井，所有流程需阳光操作"
+  ],
+  "character_state_changes": [
+    "李修远把自己定位为改革的知情支持者而非执行者",
+    "云彦昌将安全事故和产业乱象置于经济惯性之上"
+  ],
+  "foreshadowing_created": [
+    "李修远准备私下劝云彦昌控制节奏",
+    "张五星等小矿主将寻找关系和出路"
+  ],
+  "foreshadowing_resolved": [
+    "改革是否只是雷声大雨点小的疑问被云彦昌的量化指标打消"
+  ],
+  "world_rules_used": [
+    [
+      "重大产业改革必须同时处理安全、就业、财政收益、程序和廉政"
+    ]
+  ],
+  "ending_change": "会议结束，李修远决定去见云彦昌",
+  "next_pressure": "煤矿整合将引发矿主求情、工人失业和廉政风险",
+  "semantic_review_status": "candidate_primary_source_evidence_v2",
+  "independent_review": "pending",
+  "human_approved": false,
+  "training_eligible": false,
+  "confidence": 0.86,
+  "status": "candidate_first_pass",
+  "notes": "完整非空正文首轮候选；全部非空正文逐章读取，不是抽样；不是独立二审，不进入正式训练库。非空正文行31，含标题非空总行数32。"
+}

@@ -1,0 +1,68 @@
+{
+  "schema_version": "semantic_chapter_card.v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_1741",
+  "chapter_no": 1741,
+  "source_refs": [
+    {
+      "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+      "source_blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+      "start_line": 145245,
+      "end_line": 145315,
+      "read_scope": "full_nonblank_lines"
+    }
+  ],
+  "source_read_scope": "all_nonblank_lines",
+  "review_mode": "primary_source_evidence_audit",
+  "title": "只想尽份力",
+  "chapter_goal": "在晚饭中向云彦昌表达支持而非居高临下地劝阻",
+  "protagonist_desire": "帮助云彦昌承担煤炭整合压力，同时保住龙挂沟乡的发展主动权",
+  "protagonist_choice": "否认自己来劝谨慎，改称想了解重点、看看能否尽力，并接受不参与整合的安排",
+  "obstacle": "云彦昌预判李修远要劝自己，李修远既担心改革又不愿离开龙挂沟乡",
+  "opposing_force": "领导对下属意见的敏感与李修远的双重角色",
+  "actions": [
+    "打球后先吃饭，再回应云彦昌对来意的直接询问",
+    "把忠告改写成请教和提供帮助，避免否定领导判断",
+    "接受云彦昌让其留在龙挂沟乡做好规划的决定"
+  ],
+  "reactions": [
+    "云彦昌因李修远仍站在自己一边而动容",
+    "李修远表面表示愿意回来，内心更愿留在龙挂沟乡"
+  ],
+  "turning_point": "沟通从‘劝领导慢一点’转成‘我只想尽一份力’，云彦昌确认忠诚",
+  "gain": "恢复秘书时期的信任，明确李修远不被调回负责整合",
+  "cost": "李修远失去直接参与县级改革的机会并继续承担旁观焦虑",
+  "relationship_changes": [
+    "李修远与云彦昌的上下级关系重新建立情感连接",
+    "龙挂沟乡的发展被云彦昌明确视为不可牺牲的成果"
+  ],
+  "information_changes": [
+    "云彦昌承认若李修远仍在中心镇会调回县里，但现在不能拆动龙挂沟乡",
+    "整合工作不会让李修远参与核心执行"
+  ],
+  "character_state_changes": [
+    "李修远学会把逆耳意见包装为可接受的支持",
+    "云彦昌把李修远当成有能力但需保护的下属"
+  ],
+  "foreshadowing_created": [
+    "云彦昌会解释自己坚持改革的安全动机",
+    "李修远将继续以间接方式支持县里"
+  ],
+  "foreshadowing_resolved": [
+    "李修远是否要劝云彦昌被其重新确认并转化"
+  ],
+  "world_rules_used": [
+    [
+      "体制内劝谏需要先维护领导的尊严和决策权，再传递真实意见"
+    ]
+  ],
+  "ending_change": "云彦昌明确要求李修远留在龙挂沟乡",
+  "next_pressure": "改革风险仍在，李修远只能在外围等待可帮助的机会",
+  "semantic_review_status": "candidate_primary_source_evidence_v2",
+  "independent_review": "pending",
+  "human_approved": false,
+  "training_eligible": false,
+  "confidence": 0.86,
+  "status": "candidate_first_pass",
+  "notes": "完整非空正文首轮候选；全部非空正文逐章读取，不是抽样；不是独立二审，不进入正式训练库。非空正文行34，含标题非空总行数35。"
+}

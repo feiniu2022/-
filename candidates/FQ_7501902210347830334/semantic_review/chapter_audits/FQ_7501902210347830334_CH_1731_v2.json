@@ -1,0 +1,68 @@
+{
+  "schema_version": "semantic_chapter_card.v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_1731",
+  "chapter_no": 1731,
+  "source_refs": [
+    {
+      "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+      "source_blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+      "start_line": 144457,
+      "end_line": 144533,
+      "read_scope": "full_nonblank_lines"
+    }
+  ],
+  "source_read_scope": "all_nonblank_lines",
+  "review_mode": "primary_source_evidence_audit",
+  "title": "我该羞愧",
+  "chapter_goal": "完成股权调整并让周晋退出现场，同时保留亲戚关系的最低体面",
+  "protagonist_desire": "守住农旅项目资金和新股东安排，也让周晋意识到不能把对自己的怨气牵连苏子莹",
+  "protagonist_choice": "完成张五星入股的一千五百万转账，亲自送周晋下楼并提醒他处理煤炭债务、联系苏子莹",
+  "obstacle": "周晋拿到现金后仍对李修远不满，沉没成本和面子阻碍他接受止损建议",
+  "opposing_force": "周晋的私人债务与对李修远的怨恨",
+  "actions": [
+    "以吸纳资金和资源的名义完成股权结构调整",
+    "送周晋离开并再次劝其尽快处理焦煤、保留剩余股份",
+    "点出周晋因迁怒自己而疏远苏子莹的问题，随后带新股东考察项目"
+  ],
+  "reactions": [
+    "周晋收款后不愿留下考察项目，面对劝告只敢沉默",
+    "张五星与项目团队接受股权变动，李修远转而推进现场考察"
+  ],
+  "turning_point": "周晋从大股东转为仅持百分之二十五股份且必须求李修远处理后续",
+  "gain": "一千五百万进入项目并完成新股东加入，项目资金边界得到缓解",
+  "cost": "亲戚关系进一步尴尬，周晋的怨恨和债务并未消失",
+  "relationship_changes": [
+    "李修远与周晋从控制冲突转为有限合作",
+    "张五星正式成为项目第一大股东"
+  ],
+  "information_changes": [
+    "张五星持股百分之四十，周晋剩百分之二十五",
+    "周晋仍需处理囤煤、债务和与苏子莹的关系"
+  ],
+  "character_state_changes": [
+    "李修远在利益谈判中保持制度与亲情双重边界",
+    "周晋因失去控制权而被迫收敛"
+  ],
+  "foreshadowing_created": [
+    "周晋可能继续以股份或亲情寻求帮助",
+    "张五星将参与项目现场与后续管理"
+  ],
+  "foreshadowing_resolved": [
+    "周晋索要项目资金的谈判以股权转让替代"
+  ],
+  "world_rules_used": [
+    [
+      "基层项目以股权和合同兑现投入，私人债务不能转化为公共资金责任"
+    ]
+  ],
+  "ending_change": "周晋离开龙挂沟乡，李修远带张五星等人前往东大地村考察",
+  "next_pressure": "新股东需要了解项目，周晋的煤炭困局还可能反复",
+  "semantic_review_status": "candidate_primary_source_evidence_v2",
+  "independent_review": "pending",
+  "human_approved": false,
+  "training_eligible": false,
+  "confidence": 0.86,
+  "status": "candidate_first_pass",
+  "notes": "完整非空正文首轮候选；全部非空正文逐章读取，不是抽样；不是独立二审，不进入正式训练库。非空正文行37，含标题非空总行数38。"
+}

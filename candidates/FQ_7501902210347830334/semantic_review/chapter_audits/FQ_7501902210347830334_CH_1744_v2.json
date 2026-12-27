@@ -1,0 +1,68 @@
+{
+  "schema_version": "semantic_chapter_card.v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_1744",
+  "chapter_no": 1744,
+  "source_refs": [
+    {
+      "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+      "source_blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+      "start_line": 145454,
+      "end_line": 145536,
+      "read_scope": "full_nonblank_lines"
+    }
+  ],
+  "source_read_scope": "all_nonblank_lines",
+  "review_mode": "primary_source_evidence_audit",
+  "title": "人人自危",
+  "chapter_goal": "在煤炭改革扩散为全县焦虑时守住乡里项目并避免卷入说情",
+  "protagonist_desire": "保持对县级政策的谨慎距离，不让龙挂沟乡和自己成为煤矿老板的关系通道",
+  "protagonist_choice": "对群众只说不了解县里政策，对张五星的求助先接受吃饭邀约而不作任何承诺",
+  "obstacle": "关停一半矿井和企业缩减至十家使矿主、工人及家属恐慌，张五星可能被列入关停名单",
+  "opposing_force": "煤炭行业利益链与熟人求情压力",
+  "actions": [
+    "听到饭馆和邻里讨论后拒绝解释县里真实政策",
+    "确认整合传言已扩散到普通工人和家庭",
+    "接受张五星约饭，准备听他说明矿井困境"
+  ],
+  "reactions": [
+    "普通群众只能议论和等待，矿主开始四处找关系",
+    "张五星因关系无人敢保证而焦头烂额，最终找上李修远"
+  ],
+  "turning_point": "李修远从旁观改革转为被小矿主请求影响名单",
+  "gain": "提前识别张五星的真实求助并保留拒绝空间",
+  "cost": "项目股东关系与县级改革边界发生冲突",
+  "relationship_changes": [
+    "李修远与张五星的项目合作被煤矿利益重新牵连",
+    "李修远与普通乡亲保持信息克制"
+  ],
+  "information_changes": [
+    "县里要求四十五处矿井关停一半以上、二十五家企业减至十家",
+    "张五星煤矿规模小、虽称合规却可能被关停，关系渠道不给准话"
+  ],
+  "character_state_changes": [
+    "李修远把不插手改革作为底线",
+    "张五星从项目投资者转为焦虑求生的矿主"
+  ],
+  "foreshadowing_created": [
+    "张五星将以吃饭为名请求李修远保矿",
+    "现金和人情交易风险即将出现"
+  ],
+  "foreshadowing_resolved": [
+    "改革是否只是传言被全县普遍恐慌证实"
+  ],
+  "world_rules_used": [
+    [
+      "重大政策一旦触及就业和生计，会从行业层迅速扩散为社会心理压力"
+    ]
+  ],
+  "ending_change": "张五星在冬至前约李修远到金鑫饭店",
+  "next_pressure": "李修远将面对保矿说情、制度公平和潜在行贿",
+  "semantic_review_status": "candidate_primary_source_evidence_v2",
+  "independent_review": "pending",
+  "human_approved": false,
+  "training_eligible": false,
+  "confidence": 0.86,
+  "status": "candidate_first_pass",
+  "notes": "完整非空正文首轮候选；全部非空正文逐章读取，不是抽样；不是独立二审，不进入正式训练库。非空正文行40，含标题非空总行数41。"
+}

@@ -1,0 +1,68 @@
+{
+  "schema_version": "semantic_chapter_card.v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_1745",
+  "chapter_no": 1745,
+  "source_refs": [
+    {
+      "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+      "source_blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+      "start_line": 145537,
+      "end_line": 145625,
+      "read_scope": "full_nonblank_lines"
+    }
+  ],
+  "source_read_scope": "all_nonblank_lines",
+  "review_mode": "primary_source_evidence_audit",
+  "title": "一支笔",
+  "chapter_goal": "在接受张五星晚宴前保持关系体面，同时准备见苏家长辈和重新投资",
+  "protagonist_desire": "给项目股东面子但不提前承诺保矿，并在拜访苏家前把礼物、资金和家庭计划安排妥当",
+  "protagonist_choice": "答应第二晚赴金鑫饭店，和苏子莹商定钢笔、围巾等礼物，把三百二十万与装修资金纳入计划",
+  "obstacle": "张五星将提出敏感请求，第一次拜访未来岳父母需分寸，股市投资也带来集中风险",
+  "opposing_force": "股东关系、婚事礼节与个人财富安排",
+  "actions": [
+    "接受张五星邀约但不让其在办公室提前施压",
+    "与苏子莹规划春节前拜访苏家和礼物选择",
+    "决定保留装修钱，其余资金准备买入茅台股票"
+  ],
+  "reactions": [
+    "张五星因邀约被接受而放松",
+    "苏子莹重视的不是钱而是李修远把她当成共同家庭成员"
+  ],
+  "turning_point": "李修远将职业关系、婚姻关系和投资决策放到同一段时间表中",
+  "gain": "保留处理张五星请求的空间，明确拜访苏家和投资方向",
+  "cost": "三百万将集中投入单只股票，礼物和装修消耗现金",
+  "relationship_changes": [
+    "李修远与苏子莹的婚事进入见父母阶段",
+    "李修远与张五星维持股东层面的礼貌关系"
+  ],
+  "information_changes": [
+    "李修远手中还剩三百二十万，计划留十几万装修",
+    "拟送苏启宏钢笔、朱晓琳围巾，烟酒茶和营养品作常规礼物"
+  ],
+  "character_state_changes": [
+    "李修远将苏子莹纳入财务和家庭决策",
+    "张五星把饭局当作求生渠道"
+  ],
+  "foreshadowing_created": [
+    "张五星将请求李修远帮助五星煤矿",
+    "茅台股票买入和省城购礼即将执行"
+  ],
+  "foreshadowing_resolved": [
+    "是否要立刻逼张五星说出请求被延后到饭局"
+  ],
+  "world_rules_used": [
+    [
+      "关系维护可以给面子，但不能用礼节替代对敏感事项的事实判断"
+    ]
+  ],
+  "ending_change": "周六两人查看股市，李修远准备买入茅台",
+  "next_pressure": "张五星可能带钱求情，李修远需守住廉政边界",
+  "semantic_review_status": "candidate_primary_source_evidence_v2",
+  "independent_review": "pending",
+  "human_approved": false,
+  "training_eligible": false,
+  "confidence": 0.86,
+  "status": "candidate_first_pass",
+  "notes": "完整非空正文首轮候选；全部非空正文逐章读取，不是抽样；不是独立二审，不进入正式训练库。非空正文行43，含标题非空总行数44。"
+}

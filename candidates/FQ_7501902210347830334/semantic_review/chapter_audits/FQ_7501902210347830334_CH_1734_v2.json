@@ -1,0 +1,68 @@
+{
+  "schema_version": "semantic_chapter_card.v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_1734",
+  "chapter_no": 1734,
+  "source_refs": [
+    {
+      "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+      "source_blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+      "start_line": 144684,
+      "end_line": 144766,
+      "read_scope": "full_nonblank_lines"
+    }
+  ],
+  "source_read_scope": "all_nonblank_lines",
+  "review_mode": "primary_source_evidence_audit",
+  "title": "合并了？",
+  "chapter_goal": "承接黎瑶升任界岭乡书记并把跨县乡镇的合作影响固定下来",
+  "protagonist_desire": "让黎瑶在新职位上继续执行高铁站合作，同时避免自己公开越权插手另一个县的乡镇",
+  "protagonist_choice": "接受黎瑶来感谢和邀请指导，但拒绝参加界岭乡领导班子聚餐，只保留必要工作协调",
+  "obstacle": "黎瑶升任书记后需要表忠心，跨县平级关系容易引发外界对李修远越权的猜疑",
+  "opposing_force": "黎瑶对李修远的政治依附与界岭乡自身的组织边界",
+  "actions": [
+    "黎瑶汇报从乡长升为乡党委书记并感谢李修远",
+    "李修远认可她的表态但拒绝参加界岭乡班子聚餐",
+    "王万禾送黎瑶出门，张五星等人由此误以为两乡已合并"
+  ],
+  "reactions": [
+    "赵小军转变为主动靠近龙挂沟乡寻求往来",
+    "张五星对李修远能够影响西燕县界岭乡感到震惊"
+  ],
+  "turning_point": "黎瑶上任即来汇报，权力影响延伸到界岭乡却没有形式上的合并",
+  "gain": "界岭乡书记明确站在合作一边，高铁站项目的跨乡协调更稳",
+  "cost": "外界容易把这种影响误读为李修远的越权或两乡合并",
+  "relationship_changes": [
+    "李修远与黎瑶由工作协作转为政治上的上下呼应",
+    "张五星开始重新评估李修远的县域影响力"
+  ],
+  "information_changes": [
+    "黎瑶任界岭乡党委书记，刘书记调县物价局",
+    "界岭乡属西燕县，李修远不能公开代行其职权"
+  ],
+  "character_state_changes": [
+    "李修远懂得收敛公开动作以保护合作关系",
+    "黎瑶把新职位首先用于巩固与李修远的合作"
+  ],
+  "foreshadowing_created": [
+    "界岭乡会在高铁站和相关项目上更积极配合",
+    "赵小军开始主动经营两乡往来"
+  ],
+  "foreshadowing_resolved": [
+    "黎瑶是否会在升任后继续支持李修远得到确认"
+  ],
+  "world_rules_used": [
+    [
+      "地方协作依靠人事信任和项目利益，不等同于行政区划合并"
+    ]
+  ],
+  "ending_change": "张五星疑惑龙挂沟乡是否把界岭乡合并",
+  "next_pressure": "跨县合作的实际权力边界需在后续项目中持续拿捏",
+  "semantic_review_status": "candidate_primary_source_evidence_v2",
+  "independent_review": "pending",
+  "human_approved": false,
+  "training_eligible": false,
+  "confidence": 0.86,
+  "status": "candidate_first_pass",
+  "notes": "完整非空正文首轮候选；全部非空正文逐章读取，不是抽样；不是独立二审，不进入正式训练库。非空正文行40，含标题非空总行数41。"
+}

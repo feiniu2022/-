@@ -1,0 +1,68 @@
+{
+  "schema_version": "semantic_chapter_card.v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_1743",
+  "chapter_no": 1743,
+  "source_refs": [
+    {
+      "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+      "source_blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+      "start_line": 145375,
+      "end_line": 145453,
+      "read_scope": "full_nonblank_lines"
+    }
+  ],
+  "source_read_scope": "all_nonblank_lines",
+  "review_mode": "primary_source_evidence_audit",
+  "title": "真正的勇气",
+  "chapter_goal": "在认同云彦昌改革正当性的同时保留可操作的缓冲空间",
+  "protagonist_desire": "不阻拦云彦昌，又希望为其争取分阶段推进和未来政治资源支持",
+  "protagonist_choice": "敬酒认可改革，隐晦建议把时间拉长，回乡后关注清雪、工地和乡里安全",
+  "obstacle": "云彦昌已下定决心，李修远暂时没有足够政治资源改变其节奏",
+  "opposing_force": "改革的道义勇气与执行时机冲突",
+  "actions": [
+    "用不带奉承的敬酒确认云彦昌选择值得支持",
+    "暗示本届班子可慢慢完成，不必把所有目标一次做完",
+    "回乡安排除雪和停工工地防范，接受苏子莹对雪天安全的提醒"
+  ],
+  "reactions": [
+    "云彦昌听懂缓推进建议但没有改变计划",
+    "苏子莹责怪李修远雪天赶路，显示家庭牵挂"
+  ],
+  "turning_point": "李修远承认无法阻止云彦昌，只能把支持转为尽力帮忙",
+  "gain": "形成改革价值共识并保留未来介入可能",
+  "cost": "李修远继续担心云彦昌承担风险，家庭也担心其雪天奔波",
+  "relationship_changes": [
+    "李修远与云彦昌建立不靠马屁的政治互信",
+    "李修远与苏子莹的共同生活和安全牵挂加深"
+  ],
+  "information_changes": [
+    "今年只是摸底，正式兼并重组预计明年推进",
+    "云彦昌不愿因等待未来关系资源而延缓行动"
+  ],
+  "character_state_changes": [
+    "李修远从劝阻者转为外围支持者",
+    "云彦昌对政治风险有清醒预期仍选择前进"
+  ],
+  "foreshadowing_created": [
+    "李修远计划年底拜访苏部长家，积累未来支持",
+    "乡里除雪和停工工地防范成为当前任务"
+  ],
+  "foreshadowing_resolved": [
+    "改革是否会因李修远劝阻而暂停被否定"
+  ],
+  "world_rules_used": [
+    [
+      "真正的政治支持不是替领导做决定，而是在认同价值后承担可承担的辅助责任"
+    ]
+  ],
+  "ending_change": "李修远回到乡里，开始处理雪后日常工作",
+  "next_pressure": "煤炭改革尚未正式落地，冬季基层安全与明年项目准备并行",
+  "semantic_review_status": "candidate_primary_source_evidence_v2",
+  "independent_review": "pending",
+  "human_approved": false,
+  "training_eligible": false,
+  "confidence": 0.86,
+  "status": "candidate_first_pass",
+  "notes": "完整非空正文首轮候选；全部非空正文逐章读取，不是抽样；不是独立二审，不进入正式训练库。非空正文行38，含标题非空总行数39。"
+}

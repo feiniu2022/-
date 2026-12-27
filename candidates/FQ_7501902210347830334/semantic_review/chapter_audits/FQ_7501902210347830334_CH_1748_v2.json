@@ -1,0 +1,68 @@
+{
+  "schema_version": "semantic_chapter_card.v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_1748",
+  "chapter_no": 1748,
+  "source_refs": [
+    {
+      "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+      "source_blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+      "start_line": 145776,
+      "end_line": 145852,
+      "read_scope": "full_nonblank_lines"
+    }
+  ],
+  "source_read_scope": "all_nonblank_lines",
+  "review_mode": "primary_source_evidence_audit",
+  "title": "早做决定",
+  "chapter_goal": "拒收张五星现金并给出合规整改、寻找买家或接受关停的现实选项",
+  "protagonist_desire": "维护自己和云彦昌改革的廉政边界，让张五星尽早作出不依赖关系的选择",
+  "protagonist_choice": "把六十万手提箱推回，明确能办的便利不收费、不能办的事多少钱都办不了，并建议整改或出售",
+  "obstacle": "现金诱惑、张五星误以为钱少和李修远可能收受，煤矿投资去留又难判断",
+  "opposing_force": "行贿交易与县级整合政策的制度压力",
+  "actions": [
+    "拒绝六十万并警告不要再用茶水费试探",
+    "说明公平不等于保留，提醒云彦昌亲自盯着整合工作",
+    "提出上设备控安全、寻找下家或等待名单的三条选择"
+  ],
+  "reactions": [
+    "张五星从试探收钱转为慌张认错并收回现金",
+    "张五星面对整改成本、出售损失和关停风险陷入两难"
+  ],
+  "turning_point": "李修远将现金交易转化为公开的合规决策清单",
+  "gain": "廉政边界清晰，张五星获得可执行但不保证结果的出路",
+  "cost": "李修远不能再用关系给张五星兜底，张五星必须独自承担选择",
+  "relationship_changes": [
+    "李修远与张五星关系保留但特殊照顾可能性被切断",
+    "云彦昌的改革权威成为谈判中的硬约束"
+  ],
+  "information_changes": [
+    "六十万现金只是‘茶水费’，事成后还承诺重谢",
+    "当前仍在摸底阶段，整改投入不能保证矿井最终保留"
+  ],
+  "character_state_changes": [
+    "李修远坚定拒绝金钱腐蚀并坚持程序",
+    "张五星由求特权转为被迫评估资产处置"
+  ],
+  "foreshadowing_created": [
+    "张五星会在门外比较出售、整改和等待的代价",
+    "五星煤矿去留将成为改革的个案压力"
+  ],
+  "foreshadowing_resolved": [
+    "张五星是否能用现金换特殊安排被彻底否定"
+  ],
+  "world_rules_used": [
+    [
+      "廉政边界的关键不是金额高低，而是是否以权力交换结果"
+    ]
+  ],
+  "ending_change": "李修远离席并劝张五星早下决心",
+  "next_pressure": "张五星必须在名单公布前决定卖矿、整改或赌一把",
+  "semantic_review_status": "candidate_primary_source_evidence_v2",
+  "independent_review": "pending",
+  "human_approved": false,
+  "training_eligible": false,
+  "confidence": 0.86,
+  "status": "candidate_first_pass",
+  "notes": "完整非空正文首轮候选；全部非空正文逐章读取，不是抽样；不是独立二审，不进入正式训练库。非空正文行37，含标题非空总行数38。"
+}
