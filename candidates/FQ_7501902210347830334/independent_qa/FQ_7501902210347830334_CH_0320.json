@@ -1,0 +1,98 @@
+{
+  "qa_type": "independent_qa",
+  "qa_version": "independent_qa_v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0320",
+  "chapter_no": 320,
+  "chapter_title": "第320章 效率",
+  "status": "needs_revision",
+  "training_eligible": false,
+  "original_card_untouched": true,
+  "source": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "line_range": [
+      29438,
+      29526
+    ],
+    "source_refs_boundary": {
+      "status": "verified",
+      "evidence": "章节首行=29438、末行=29526；与授权源main blob一致，范围未跨章。"
+    }
+  },
+  "compared_records": {
+    "candidate_card_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0320.json",
+    "candidate_card_baseline_commit": "82266daaec39b7c485336137d59fae60a742d790",
+    "primary_audit_path": "candidates/FQ_7501902210347830334/semantic_review/chapter_audits/FQ_7501902210347830334_CH_0320.json",
+    "primary_audit_status": "primary_source_evidence_audit",
+    "primary_audit_semantic_match": "supported_by_source_context",
+    "primary_audit_commit": "82266daaec39b7c485336137d59fae60a742d790"
+  },
+  "field_evidence": {
+    "perspective_or_decision_owner": {
+      "status": "supported",
+      "evidence": "李修远／张兴国／李博阳"
+    },
+    "protagonist_and_action": {
+      "status": "supported",
+      "evidence": "李修远快速收下商调函、把张兴国带去见云彦昌，并把综合科评优小事交还李博阳决定。"
+    },
+    "obstacle_or_resistance": {
+      "status": "supported",
+      "evidence": "王志涛调动仍需组织、人事手续；综合科缺员，且主角若事事插手会削弱科长权威。"
+    },
+    "action_reaction": {
+      "status": "supported",
+      "evidence": "李修远快速收下商调函、把张兴国带去见云彦昌，并把综合科评优小事交还李博阳决定。"
+    },
+    "gain_cost": {
+      "status": "supported",
+      "evidence": "张兴国完成县长检讨并暂时过关，李修远的办事效率和影响力上升；代价是综合科人手短缺和继续承担协调责任。"
+    },
+    "relationship_change": {
+      "status": "supported",
+      "evidence": "张兴国对李修远感激并确认其影响力；李博阳获得真实管理空间；王志涛调动进入程序。"
+    },
+    "information_change": {
+      "status": "supported",
+      "evidence": "商调函已到但流程仍需签字；评优名单由各科室自行拟定，县级最终批准未发生。"
+    },
+    "ending_change": {
+      "status": "supported",
+      "evidence": "张兴国离开，李博阳带着综合科名额问题来请示；下一压力是补员、名单上报和王志涛手续。"
+    },
+    "next_pressure": {
+      "status": "supported",
+      "evidence": "张兴国离开，李博阳带着综合科名额问题来请示；下一压力是补员、名单上报和王志涛手续。"
+    },
+    "character_knowledge_scope": {
+      "status": "supported",
+      "evidence": "李修远知道检讨结果和内部授权边界；张兴国知道自己被带见县长；李博阳只知道本部门管理授权，不知所有政治交换。"
+    },
+    "future_information_leakage": {
+      "status": "none_detected",
+      "evidence": "复核完整正文及相邻章边界；候选卡虽为泛化占位，但未把具体未发生结果写入本章。"
+    },
+    "reversal_or_out_of_order": {
+      "status": "none_detected",
+      "evidence": "章节首行=29438、末行=29526；与授权源main blob一致，范围未跨章。"
+    },
+    "source_refs_boundary": {
+      "status": "verified",
+      "evidence": "章节首行=29438、末行=29526；与授权源main blob一致，范围未跨章。"
+    }
+  },
+  "candidate_card_gaps": [
+    "首轮chapter_card主要由章名和通用模板占位，未准确记录本章主动选择/行动反应、具体阻力、收益与代价、关系和信息变化、章末状态、下一压力、角色知情边界。"
+  ],
+  "primary_audit_notes": [
+    "‘效率’不是无程序任命，primary audit正确保留了组织、人事流程。"
+  ],
+  "decision": {
+    "reason": "授权源行范围与candidate source_refs一致且章节边界闭合；但首轮结构卡仍是章名驱动的泛化占位，未覆盖本次要求的完整字段，因此标记needs_revision，不修改原卡，不进入训练库。",
+    "source_conflict": false,
+    "failure": false
+  }
+}
