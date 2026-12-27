@@ -14,21 +14,22 @@
       "31-60",
       "61-90",
       "91-120",
-      "121-150"
+      "121-150",
+      "151-180"
     ],
-    "total_reviewed": 150
+    "total_reviewed": 180
   },
   "review": {
-    "semantic_cards_written": 150,
+    "semantic_cards_written": 180,
     "semantic_review_status": "completed",
     "reviewer": "subagent semantic review pass",
     "model_identity": "not_asserted",
     "independent_second_model_review": "pending",
     "raw_text_copied": false,
-    "model_review_status": "completed_first150"
+    "model_review_status": "completed_first180"
   },
   "audit": {
-    "structural_cards_with_semantic_audit": 150,
+    "structural_cards_with_semantic_audit": 180,
     "structural_fidelity": "low_to_medium",
     "common_defects": [
       "generic template beats",
@@ -58,17 +59,21 @@
       "121-128道路真相、书记问责与干部任用",
       "129-135组织考验、承包商利益和假男友边界",
       "136-145夜店/酒后照护、酒店性侵误会与家庭压力",
-      "146-150财政卡款、民政腐败、亮化工程和程序表决"
+      "146-150财政卡款、民政腐败、亮化工程和程序表决",
+      "151-160亮化工程腐败、砸窗报复与截留修路款",
+      "161-166老人被打、群体围堵与谈判安全",
+      "169-176纪委调查、伪造证据和程序权利",
+      "177-180酒后关系、挖机破坏与暴力冲突"
     ]
   },
   "coverage": {
-    "reviewed": 150,
+    "reviewed": 180,
     "failed": 0,
-    "remaining_chapters": 3482
+    "remaining_chapters": 3452
   },
-  "status": "partial_semantic_review_first150_completed",
+  "status": "partial_semantic_review_first180_completed",
   "next_step": "Continue semantic review in bounded batches and run independent second-model or human quality check before marking book semantic_complete.",
-  "updated_at": "2026-12-27T16:47:02.742Z",
+  "updated_at": "2026-12-27T16:48:06.786Z",
   "model_review_status": "completed_first30",
   "batches": [
     {
@@ -138,6 +143,23 @@
         "129-135组织考验、承包商利益和假男友边界",
         "136-145夜店/酒后照护、酒店性侵误会与家庭压力",
         "146-150财政卡款、民政腐败、亮化工程和程序表决"
+      ],
+      "status": "completed_needs_independent_second_pass"
+    },
+    {
+      "batch": "151-180",
+      "reviewed": 30,
+      "failed": 0,
+      "model_review_status": "completed",
+      "model_identity": "not_asserted",
+      "independent_review": "pending",
+      "structural_cards_reused": true,
+      "semantic_cards_regenerated": false,
+      "high_priority_flags": [
+        "151-160亮化工程腐败、砸窗报复与截留修路款",
+        "161-166老人被打、群体围堵与谈判安全",
+        "169-176纪委调查、伪造证据和程序权利",
+        "177-180酒后关系、挖机破坏与暴力冲突"
       ],
       "status": "completed_needs_independent_second_pass"
     }
