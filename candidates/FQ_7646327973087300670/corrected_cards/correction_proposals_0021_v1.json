@@ -1,0 +1,113 @@
+{
+  "format": "book_scoped_chapter_card_correction_v1",
+  "book_id": "FQ_7646327973087300670",
+  "source_repository": "feiniu2022/fanqie-novel-fulltext",
+  "source_path": "fulltext/read_urban_daily_都市日常/01_公安局长之扫黑风暴_7646327973087300670.txt",
+  "source_blob_sha": "c45a71e46dbcfff232a982d3c4ac9e68f0df0418",
+  "source_completion": "serial_snapshot",
+  "scope": {
+    "chapter": 21,
+    "reason": "prior card contains chapter22 material",
+    "original_card_preserved": true,
+    "training_eligible": false
+  },
+  "status": "candidate_only",
+  "method": "source-grounded correction of chapter boundary and cross-chapter contamination",
+  "limitations": [
+    "仅纠正第21章；第22–30章在canonical分支缺少旧章节卡，不能伪造比较。",
+    "不复制原文长段，未覆盖旧卡，未进训练库。"
+  ],
+  "records": [
+    {
+      "book_id": "FQ_7646327973087300670",
+      "chapter_id": "FQ_7646327973087300670_CH_0021",
+      "chapter_no": 21,
+      "chapter_title": "坐不住了",
+      "source_refs": [
+        {
+          "repository": "feiniu2022/fanqie-novel-fulltext",
+          "path": "fulltext/read_urban_daily_都市日常/01_公安局长之扫黑风暴_7646327973087300670.txt",
+          "blob_sha": "c45a71e46dbcfff232a982d3c4ac9e68f0df0418",
+          "lines_inclusive": [
+            1766,
+            1848
+          ]
+        }
+      ],
+      "prior_card_path": "candidates/FQ_7646327973087300670/chapter_cards/FQ_7646327973087300670_CH_0021.json",
+      "prior_card_commit": "2259b83e06b6f1a85aa7adc28043513487564c14",
+      "chapter_goal": "展示高兰案引发的灭证命令如何压到王大龙身上，并让他在清理证据与保护亲属之间作出取舍。",
+      "protagonist_desire": "王大龙希望在马国良的压力下清除与高兰案有关的人和物证，同时保住自己的集团和弟弟阿虎。",
+      "protagonist_choice": "王大龙接受清理阿狗等相关人员、让阿虎外逃的安排，却拒绝立即刺杀林英，先因她的省级任命和军转背景保持克制。",
+      "obstacle": "马国良要求清理全部人证物证，孙平可能供出关系；王大龙又无法轻易牺牲亲弟弟，且林英背后有省级和军方背景。",
+      "opposing_force": "马国良的灭证压力、孙平的潜在供述和林英的政治背景。",
+      "actions": [
+        "马国良向王大龙强调高兰事件已造成全县危机，要求清理相关人和物证。",
+        "王大龙确认孙平可能供出涉案人员，接受让其永远闭嘴的暗示。",
+        "他让阿虎安排阿狗离开，并要求阿虎本人外出躲避、切断联系。",
+        "阿虎提出直接处理林英，王大龙与手下讨论后因林英背景暂不行动。",
+        "王大龙向手下说明林英兼任多个职务、来自省级安排且有特种部队背景。"
+      ],
+      "reactions": [
+        "王大龙意识到高兰案的政治后果，态度从自信转为紧张。",
+        "阿虎对被要求外逃和不动林英感到震惊。",
+        "赵九等人听到林英背景后明显恐惧。"
+      ],
+      "turning_point": "林英的省级任命和军转背景让王大龙暂缓直接攻击，但他同时加快对其他证据和相关人员的清理。",
+      "gain": "旧势力的灭证链、内部关系和对林英的顾忌被明确暴露，后续调查获得了可追查的方向。",
+      "cost": "王大龙必须牺牲阿狗、让阿虎外逃并承受孙平可能被处理的风险；清理行为也会扩大暴露面。",
+      "relationship_changes": [
+        "马国良对王大龙从合作转为施压和威胁。",
+        "王大龙与阿虎的兄弟关系受到灭证命令冲击。",
+        "王大龙与林英从间接试探转为暂时克制的敌对关系。"
+      ],
+      "information_changes": [
+        "王大龙知道林英是省级安排的公安局长兼代理县长兼县委副书记。",
+        "王大龙和手下知道林英是军转大校、特种部队出身。",
+        "孙平被视为可能供出关系的关键人员。"
+      ],
+      "character_state_changes": [
+        "王大龙从嚣张转为谨慎，并开始执行内部清理。",
+        "阿虎从主动提议攻击转为被要求外逃。"
+      ],
+      "foreshadowing_created": [
+        "孙平是否会被转移或灭口。",
+        "阿虎外逃后是否仍会介入。",
+        "王大龙是否会绕开马国良对林英动手。"
+      ],
+      "foreshadowing_resolved": [],
+      "world_rules_used": [
+        "当地方利益网络面对省级介入时，会优先清理证据和中间人，并区分可牺牲对象与不可轻动的目标。"
+      ],
+      "ending_change": "王大龙一方暂不直接动林英，却开始清理与高兰案有关的人和物证。",
+      "next_pressure": "林英需要在旧势力清理证据前找到孙平和其他知情人。",
+      "unresolved_questions": [
+        "孙平被关在哪里",
+        "阿虎和阿狗会如何处理",
+        "马国良是否会继续逼迫王大龙"
+      ],
+      "confidence": 0.94,
+      "status": "candidate_correction_pending_independent_review",
+      "visibility": "author_visible",
+      "evidence_map": {
+        "pressure": [
+          1768,
+          1792
+        ],
+        "cleanup": [
+          1794,
+          1806
+        ],
+        "lin_background": [
+          1808,
+          1844
+        ]
+      },
+      "claim_limits": [
+        "本章没有林英办公室监听或段飞反侦察；这些情节在第22章。",
+        "本章只写出清理意图和安排，未呈现孙平、阿狗或阿虎处理结果。",
+        "林英背景由王大龙一侧获知，不等于林英已知道他们的计划。"
+      ]
+    }
+  ]
+}
