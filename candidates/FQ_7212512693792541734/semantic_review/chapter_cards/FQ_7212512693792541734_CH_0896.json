@@ -1,0 +1,36 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_0896",
+  "chapter_no": 896,
+  "chapter_key": "chapter_896",
+  "title": "第896章 今晚留在这",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 73158,
+    "end_line": 73232
+  },
+  "version": "book06.semantic.v2",
+  "visibility": "author_visible",
+  "confidence": "moderate_pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "在恢复期医院安排中辨明权力边界。只允许主管医生查房，把其他人挡在外面。医疗秩序被保留，陆文杰因被拒而离开。",
+  "protagonist_goal": "在恢复期医院安排中辨明权力边界",
+  "protagonist_choice": "只允许主管医生查房，把其他人挡在外面",
+  "obstacle": "院方希望围绕领导表现，家属和医生都要顾及",
+  "causal_chain": [
+    "院方希望围绕领导表现，家属和医生都要顾及",
+    "只允许主管医生查房，把其他人挡在外面",
+    "医疗秩序被保留，陆文杰因被拒而离开"
+  ],
+  "ending_change": "医疗秩序被保留，陆文杰因被拒而离开",
+  "cost_or_constraint": "会议责任和私人名义可能混淆",
+  "next_pressure": "领导会否要求带病工作",
+  "generalizable_rule_candidate": "保护病人也要防止借照护争取政治资本",
+  "not_for_training": true
+}

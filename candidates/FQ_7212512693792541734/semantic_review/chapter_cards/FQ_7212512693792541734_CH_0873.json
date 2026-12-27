@@ -1,0 +1,36 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_0873",
+  "chapter_no": 873,
+  "chapter_key": "chapter_873",
+  "title": "第873章 较量的工具",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 71509,
+    "end_line": 71575
+  },
+  "version": "book06.semantic.v2",
+  "visibility": "author_visible",
+  "confidence": "moderate_pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "用坦然面对审查反制内部挑衅。主动请求组织审查并拒绝收受礼金的暗示。秘书长收回扩大处理的打算，双方关系彻底转冷。",
+  "protagonist_goal": "用坦然面对审查反制内部挑衅",
+  "protagonist_choice": "主动请求组织审查并拒绝收受礼金的暗示",
+  "obstacle": "秘书长可能借举报信逼领导换秘书，主角处于被动",
+  "causal_chain": [
+    "秘书长可能借举报信逼领导换秘书，主角处于被动",
+    "主动请求组织审查并拒绝收受礼金的暗示",
+    "秘书长收回扩大处理的打算，双方关系彻底转冷"
+  ],
+  "ending_change": "秘书长收回扩大处理的打算，双方关系彻底转冷",
+  "cost_or_constraint": "举报双方关系转冷，主角需要外部判断",
+  "next_pressure": "是否搬离招待所避免继续被监视",
+  "generalizable_rule_candidate": "面对权力压力时，主动透明可以改变对手成本",
+  "not_for_training": true
+}

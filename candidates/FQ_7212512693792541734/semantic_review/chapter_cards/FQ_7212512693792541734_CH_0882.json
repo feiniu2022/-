@@ -1,0 +1,36 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_0882",
+  "chapter_no": 882,
+  "chapter_key": "chapter_882",
+  "title": "第882章 到底是什么病？",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 72100,
+    "end_line": 72184
+  },
+  "version": "book06.semantic.v2",
+  "visibility": "author_visible",
+  "confidence": "moderate_pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "在等待诊断时维持家属与组织情绪。守在抢救室外，安抚周茜并等待医生初步结果。确认暂时无生命危险，但诊断仍待完善。",
+  "protagonist_goal": "在等待诊断时维持家属与组织情绪",
+  "protagonist_choice": "守在抢救室外，安抚周茜并等待医生初步结果",
+  "obstacle": "专家会诊未完成，秘书长要求政治保密，家属焦急",
+  "causal_chain": [
+    "专家会诊未完成，秘书长要求政治保密，家属焦急",
+    "守在抢救室外，安抚周茜并等待医生初步结果",
+    "确认暂时无生命危险，但诊断仍待完善"
+  ],
+  "ending_change": "确认暂时无生命危险，但诊断仍待完善",
+  "cost_or_constraint": "心理危机仍未解决且没有专业确认",
+  "next_pressure": "许仁贵对病情和责任会如何处理",
+  "generalizable_rule_candidate": "不要用未知病因安慰成确定结论",
+  "not_for_training": true
+}

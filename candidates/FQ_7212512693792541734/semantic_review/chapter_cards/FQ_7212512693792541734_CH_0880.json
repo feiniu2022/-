@@ -1,0 +1,36 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_0880",
+  "chapter_no": 880,
+  "chapter_key": "chapter_880",
+  "title": "第880章 我爸晕倒了",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 71958,
+    "end_line": 72026
+  },
+  "version": "book06.semantic.v2",
+  "visibility": "author_visible",
+  "confidence": "moderate_pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "在安置新居后回应旧关系的召唤。中断饭局立即赶医院，留下钥匙让朋友暂住。个人生活再次被政治责任打断，病情成为下一条主线。",
+  "protagonist_goal": "在安置新居后回应旧关系的召唤",
+  "protagonist_choice": "中断饭局立即赶医院，留下钥匙让朋友暂住",
+  "obstacle": "朋友来访打扫房子，领导家人突然告知晕倒",
+  "causal_chain": [
+    "朋友来访打扫房子，领导家人突然告知晕倒",
+    "中断饭局立即赶医院，留下钥匙让朋友暂住",
+    "个人生活再次被政治责任打断，病情成为下一条主线"
+  ],
+  "ending_change": "个人生活再次被政治责任打断，病情成为下一条主线",
+  "cost_or_constraint": "饮食和休息被医院危机打断",
+  "next_pressure": "如何在信息不全时调度医疗资源",
+  "generalizable_rule_candidate": "关键突发事件检验人物优先级",
+  "not_for_training": true
+}

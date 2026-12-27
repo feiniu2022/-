@@ -1,0 +1,36 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_0892",
+  "chapter_no": 892,
+  "chapter_key": "chapter_892",
+  "title": "第892章 晚上有空吗？",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 72820,
+    "end_line": 72900
+  },
+  "version": "book06.semantic.v2",
+  "visibility": "author_visible",
+  "confidence": "moderate_pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "接受专车和联络权限并应对私人邀约。接受备案车辆，婉拒立即社交但对家人邀约保留时间。主角获得行动能力，私人关系和家庭求助同时出现。",
+  "protagonist_goal": "接受专车和联络权限并应对私人邀约",
+  "protagonist_choice": "接受备案车辆，婉拒立即社交但对家人邀约保留时间",
+  "obstacle": "指挥部进出受限，特殊车辆带来便利也带来身份暴露",
+  "causal_chain": [
+    "指挥部进出受限，特殊车辆带来便利也带来身份暴露",
+    "接受备案车辆，婉拒立即社交但对家人邀约保留时间",
+    "主角获得行动能力，私人关系和家庭求助同时出现"
+  ],
+  "ending_change": "主角获得行动能力，私人关系和家庭求助同时出现",
+  "cost_or_constraint": "多个邀约互相冲突，承诺需兑现",
+  "next_pressure": "今晚多个约会如何取舍",
+  "generalizable_rule_candidate": "权限便利必须对应明确工作职责，不当作个人特权",
+  "not_for_training": true
+}

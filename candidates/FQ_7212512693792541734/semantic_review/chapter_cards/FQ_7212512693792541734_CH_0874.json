@@ -1,0 +1,36 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_0874",
+  "chapter_no": 874,
+  "chapter_key": "chapter_874",
+  "title": "第874章 列席常委会",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 71576,
+    "end_line": 71648
+  },
+  "version": "book06.semantic.v2",
+  "visibility": "author_visible",
+  "confidence": "moderate_pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "列席常委会并观察决策中心。拒绝暧昧邀约，按领导安排列席并保持旁听身份。首次看到常委会人事流程，得知自己正式任免及旧人升迁。",
+  "protagonist_goal": "列席常委会并观察决策中心",
+  "protagonist_choice": "拒绝暧昧邀约，按领导安排列席并保持旁听身份",
+  "obstacle": "私人邀约和工作诱惑并存，主角本无资格进入常委会",
+  "causal_chain": [
+    "私人邀约和工作诱惑并存，主角本无资格进入常委会",
+    "拒绝暧昧邀约，按领导安排列席并保持旁听身份",
+    "首次看到常委会人事流程，得知自己正式任免及旧人升迁"
+  ],
+  "ending_change": "首次看到常委会人事流程，得知自己正式任免及旧人升迁",
+  "cost_or_constraint": "演习和生活线被强行改变，谣言仍未消失",
+  "next_pressure": "为何两名执行负责人突然列席",
+  "generalizable_rule_candidate": "旁听者通过位置和流程理解权力，不抢发言",
+  "not_for_training": true
+}

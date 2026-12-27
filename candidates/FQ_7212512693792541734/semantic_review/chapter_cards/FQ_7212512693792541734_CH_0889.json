@@ -1,0 +1,36 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_0889",
+  "chapter_no": 889,
+  "chapter_key": "chapter_889",
+  "title": "第889章 医院看望",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 72625,
+    "end_line": 72699
+  },
+  "version": "book06.semantic.v2",
+  "visibility": "author_visible",
+  "confidence": "moderate_pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "在病房安静与工作积压之间做选择。提醒风险后按领导意志挑重要文件，接受后续联络任务。主角得到车辆和工作安排，继续承担照护。",
+  "protagonist_goal": "在病房安静与工作积压之间做选择",
+  "protagonist_choice": "提醒风险后按领导意志挑重要文件，接受后续联络任务",
+  "obstacle": "领导已稳定却要求带病批文件，医生建议静养",
+  "causal_chain": [
+    "领导已稳定却要求带病批文件，医生建议静养",
+    "提醒风险后按领导意志挑重要文件，接受后续联络任务",
+    "主角得到车辆和工作安排，继续承担照护"
+  ],
+  "ending_change": "主角得到车辆和工作安排，继续承担照护",
+  "cost_or_constraint": "领导带病工作可能反复发病",
+  "next_pressure": "出院日期与工作节奏能否协调",
+  "generalizable_rule_candidate": "适度服从不等于无条件放任，保留提醒和筛选",
+  "not_for_training": true
+}

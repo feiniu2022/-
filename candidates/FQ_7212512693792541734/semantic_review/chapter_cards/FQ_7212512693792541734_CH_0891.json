@@ -1,0 +1,36 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_0891",
+  "chapter_no": 891,
+  "chapter_key": "chapter_891",
+  "title": "第891章 二号任务",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 72777,
+    "end_line": 72819
+  },
+  "version": "book06.semantic.v2",
+  "visibility": "author_visible",
+  "confidence": "moderate_pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "确认演习掩护下的二号任务。听取两条秘密专案组的调查方式，承诺只做联络和汇报。主角成为少数知情人，行动进入高度保密阶段。",
+  "protagonist_goal": "确认演习掩护下的二号任务",
+  "protagonist_choice": "听取两条秘密专案组的调查方式，承诺只做联络和汇报",
+  "obstacle": "黄龙县黑恶势力及保护伞需要同时由纪委和公安处理",
+  "causal_chain": [
+    "黄龙县黑恶势力及保护伞需要同时由纪委和公安处理",
+    "听取两条秘密专案组的调查方式，承诺只做联络和汇报",
+    "主角成为少数知情人，行动进入高度保密阶段"
+  ],
+  "ending_change": "主角成为少数知情人，行动进入高度保密阶段",
+  "cost_or_constraint": "车证和紧急权限有滥用风险",
+  "next_pressure": "调查证据能否支撑一网打尽",
+  "generalizable_rule_candidate": "把公开演习与秘密调查严格分层",
+  "not_for_training": true
+}

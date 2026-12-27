@@ -1,0 +1,36 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_0888",
+  "chapter_no": 888,
+  "chapter_key": "chapter_888",
+  "title": "第888章 洪月不在",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 72540,
+    "end_line": 72624
+  },
+  "version": "book06.semantic.v2",
+  "visibility": "author_visible",
+  "confidence": "moderate_pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "在领导转普通病房后继续承担对外联络。汇报病情、安排探视顺序并让医院完成转房。大批探望者被有序送走，主角再次成为联络节点。",
+  "protagonist_goal": "在领导转普通病房后继续承担对外联络",
+  "protagonist_choice": "汇报病情、安排探视顺序并让医院完成转房",
+  "obstacle": "主角疲惫回家又折返，市长和常委相继要求探望",
+  "causal_chain": [
+    "主角疲惫回家又折返，市长和常委相继要求探望",
+    "汇报病情、安排探视顺序并让医院完成转房",
+    "大批探望者被有序送走，主角再次成为联络节点"
+  ],
+  "ending_change": "大批探望者被有序送走，主角再次成为联络节点",
+  "cost_or_constraint": "外部探望会耗费主角体力和注意力",
+  "next_pressure": "领导是否会继续办公",
+  "generalizable_rule_candidate": "把高层探望当成信息与秩序管理",
+  "not_for_training": true
+}

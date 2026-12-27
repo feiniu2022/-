@@ -1,0 +1,36 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_0900",
+  "chapter_no": 900,
+  "chapter_key": "chapter_900",
+  "title": "第900章 我给你递报告",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 73448,
+    "end_line": 73504
+  },
+  "version": "book06.semantic.v2",
+  "visibility": "author_visible",
+  "confidence": "moderate_pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "拒绝借病房接近领导并留下正式通道。拒绝直接通报，要求先写有实质内容的报告再递交。礼物未被当场接受，见领导请求转为正式文件。",
+  "protagonist_goal": "拒绝借病房接近领导并留下正式通道",
+  "protagonist_choice": "拒绝直接通报，要求先写有实质内容的报告再递交",
+  "obstacle": "医院院长借区域医疗中心报告和药袋现金求见领导",
+  "causal_chain": [
+    "医院院长借区域医疗中心报告和药袋现金求见领导",
+    "拒绝直接通报，要求先写有实质内容的报告再递交",
+    "礼物未被当场接受，见领导请求转为正式文件"
+  ],
+  "ending_change": "礼物未被当场接受，见领导请求转为正式文件",
+  "cost_or_constraint": "现金礼袋和院长请求留下合规疑云",
+  "next_pressure": "报告能否真的有价值",
+  "generalizable_rule_candidate": "把私人输送改成公开流程，保留拒绝和审阅门槛",
+  "not_for_training": true
+}

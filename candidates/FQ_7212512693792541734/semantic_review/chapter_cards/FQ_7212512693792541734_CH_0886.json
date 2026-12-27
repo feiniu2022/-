@@ -1,0 +1,36 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_0886",
+  "chapter_no": 886,
+  "chapter_key": "chapter_886",
+  "title": "第886章 这是我应该做的",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 72372,
+    "end_line": 72454
+  },
+  "version": "book06.semantic.v2",
+  "visibility": "author_visible",
+  "confidence": "moderate_pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "在病房探视中恢复父女与上下级两种关系。协助周茜探视并以家属身份回应周启明，接受隐秘任务要求。得知领导要公开病情边界并派他去指挥部。",
+  "protagonist_goal": "在病房探视中恢复父女与上下级两种关系",
+  "protagonist_choice": "协助周茜探视并以家属身份回应周启明，接受隐秘任务要求",
+  "obstacle": "深夜进入ICU需特殊安排，领导仍关心工作",
+  "causal_chain": [
+    "深夜进入ICU需特殊安排，领导仍关心工作",
+    "协助周茜探视并以家属身份回应周启明，接受隐秘任务要求",
+    "得知领导要公开病情边界并派他去指挥部"
+  ],
+  "ending_change": "得知领导要公开病情边界并派他去指挥部",
+  "cost_or_constraint": "周启明的病情仍需观察，主角不能代替医生",
+  "next_pressure": "病后工作会不会加重病情",
+  "generalizable_rule_candidate": "私人情感和工作联络需明确切换",
+  "not_for_training": true
+}

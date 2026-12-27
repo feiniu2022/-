@@ -1,0 +1,36 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_0887",
+  "chapter_no": 887,
+  "chapter_key": "chapter_887",
+  "title": "第887章 睡在腿上",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 72455,
+    "end_line": 72539
+  },
+  "version": "book06.semantic.v2",
+  "visibility": "author_visible",
+  "confidence": "moderate_pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "在病房外陪伴旧爱并守住边界。让周茜枕腿休息，拒绝评论她的婚恋安排。一夜守候后关系短暂靠近，次日家庭冲突再起。",
+  "protagonist_goal": "在病房外陪伴旧爱并守住边界",
+  "protagonist_choice": "让周茜枕腿休息，拒绝评论她的婚恋安排",
+  "obstacle": "周茜困倦且担忧，陆文杰与谢凤敏再次制造尴尬",
+  "causal_chain": [
+    "周茜困倦且担忧，陆文杰与谢凤敏再次制造尴尬",
+    "让周茜枕腿休息，拒绝评论她的婚恋安排",
+    "一夜守候后关系短暂靠近，次日家庭冲突再起"
+  ],
+  "ending_change": "一夜守候后关系短暂靠近，次日家庭冲突再起",
+  "cost_or_constraint": "关系靠近可能被外人误读",
+  "next_pressure": "医院看望者是否会继续挤入",
+  "generalizable_rule_candidate": "照顾不是复合承诺，行为含义要留白",
+  "not_for_training": true
+}

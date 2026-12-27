@@ -1,0 +1,36 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_0879",
+  "chapter_no": 879,
+  "chapter_key": "chapter_879",
+  "title": "第879章 搬家",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 71883,
+    "end_line": 71957
+  },
+  "version": "book06.semantic.v2",
+  "visibility": "author_visible",
+  "confidence": "moderate_pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "让受助家庭自己决定居住方案。让孕妇亲自比较户型后接受购房，并明确以后慢慢偿还。主角完成一次实质援助，回到自己的隐蔽住处。",
+  "protagonist_goal": "让受助家庭自己决定居住方案",
+  "protagonist_choice": "让孕妇亲自比较户型后接受购房，并明确以后慢慢偿还",
+  "obstacle": "买房既涉及健康也涉及家庭负担，受助者容易感到亏欠",
+  "causal_chain": [
+    "买房既涉及健康也涉及家庭负担，受助者容易感到亏欠",
+    "让孕妇亲自比较户型后接受购房，并明确以后慢慢偿还",
+    "主角完成一次实质援助，回到自己的隐蔽住处"
+  ],
+  "ending_change": "主角完成一次实质援助，回到自己的隐蔽住处",
+  "cost_or_constraint": "主角现金流与旧部还款压力增加",
+  "next_pressure": "长期生活是否会因欠债改变",
+  "generalizable_rule_candidate": "把援助落到选择权和可承受的后果",
+  "not_for_training": true
+}

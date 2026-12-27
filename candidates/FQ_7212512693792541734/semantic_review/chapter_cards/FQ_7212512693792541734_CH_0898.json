@@ -1,0 +1,36 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_0898",
+  "chapter_no": 898,
+  "chapter_key": "chapter_898",
+  "title": "第898章 提前出院",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 73292,
+    "end_line": 73366
+  },
+  "version": "book06.semantic.v2",
+  "visibility": "author_visible",
+  "confidence": "moderate_pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "以保密口径传递二号任务进展。关门汇报专案进展，接受多预案和突然性要求。周启明明确行动标准，主角继续跑医院与指挥部。",
+  "protagonist_goal": "以保密口径传递二号任务进展",
+  "protagonist_choice": "关门汇报专案进展，接受多预案和突然性要求",
+  "obstacle": "领导病房里仍处理工作，隐藏行动需要极高保密",
+  "causal_chain": [
+    "领导病房里仍处理工作，隐藏行动需要极高保密",
+    "关门汇报专案进展，接受多预案和突然性要求",
+    "周启明明确行动标准，主角继续跑医院与指挥部"
+  ],
+  "ending_change": "周启明明确行动标准，主角继续跑医院与指挥部",
+  "cost_or_constraint": "提前出院增加复发风险",
+  "next_pressure": "提前出院是否会影响治疗",
+  "generalizable_rule_candidate": "病中决策要区分必须事项和可延后事项",
+  "not_for_training": true
+}

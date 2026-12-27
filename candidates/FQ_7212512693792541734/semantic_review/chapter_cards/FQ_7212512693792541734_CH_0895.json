@@ -1,0 +1,36 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_0895",
+  "chapter_no": 895,
+  "chapter_key": "chapter_895",
+  "title": "第895章 我不喜欢被骗",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 73057,
+    "end_line": 73157
+  },
+  "version": "book06.semantic.v2",
+  "visibility": "author_visible",
+  "confidence": "moderate_pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "在担忧与异性关系之间保持清醒。没有马上接受邀约，继续处理家属担忧。私人关系未推进，危机线索仍未解决。",
+  "protagonist_goal": "在担忧与异性关系之间保持清醒",
+  "protagonist_choice": "没有马上接受邀约，继续处理家属担忧",
+  "obstacle": "生日照片和浪漫邀请制造诱惑，主角又担心谢思敏",
+  "causal_chain": [
+    "生日照片和浪漫邀请制造诱惑，主角又担心谢思敏",
+    "没有马上接受邀约，继续处理家属担忧",
+    "私人关系未推进，危机线索仍未解决"
+  ],
+  "ending_change": "私人关系未推进，危机线索仍未解决",
+  "cost_or_constraint": "医疗决定必须服从专业评估",
+  "next_pressure": "生日饭局是否会成为新负担",
+  "generalizable_rule_candidate": "情欲和责任可以同时存在，但不能互相掩盖",
+  "not_for_training": true
+}

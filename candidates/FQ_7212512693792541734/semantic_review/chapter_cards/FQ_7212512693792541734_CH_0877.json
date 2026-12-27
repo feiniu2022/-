@@ -1,0 +1,36 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_0877",
+  "chapter_no": 877,
+  "chapter_key": "chapter_877",
+  "title": "第877章 售楼部",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 71743,
+    "end_line": 71815
+  },
+  "version": "book06.semantic.v2",
+  "visibility": "author_visible",
+  "confidence": "moderate_pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "把搬家从安全需求落实为生活选择。搬进老旧但隐蔽的单位房，并让旧部家庭参与选房。获得稳定住处，随后引导朋友选择优惠房源。",
+  "protagonist_goal": "把搬家从安全需求落实为生活选择",
+  "protagonist_choice": "搬进老旧但隐蔽的单位房，并让旧部家庭参与选房",
+  "obstacle": "招待所流言和匿名举报让住处成为监视点",
+  "causal_chain": [
+    "招待所流言和匿名举报让住处成为监视点",
+    "搬进老旧但隐蔽的单位房，并让旧部家庭参与选房",
+    "获得稳定住处，随后引导朋友选择优惠房源"
+  ],
+  "ending_change": "获得稳定住处，随后引导朋友选择优惠房源",
+  "cost_or_constraint": "新住处仍未完全建立，利益输送疑虑存在",
+  "next_pressure": "优惠购房会不会被误解为利益输送",
+  "generalizable_rule_candidate": "安全不是豪宅，而是可控、低调和少人知晓",
+  "not_for_training": true
+}

@@ -1,0 +1,36 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_0881",
+  "chapter_no": 881,
+  "chapter_key": "chapter_881",
+  "title": "第881章 十万火急",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 72027,
+    "end_line": 72099
+  },
+  "version": "book06.semantic.v2",
+  "visibility": "author_visible",
+  "confidence": "moderate_pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "在十万火急中组织跨部门医疗转运。联系卫生局、医院院长并要求保密和全科准备。病人转入第一人民医院抢救，主角成为现场协调中心。",
+  "protagonist_goal": "在十万火急中组织跨部门医疗转运",
+  "protagonist_choice": "联系卫生局、医院院长并要求保密和全科准备",
+  "obstacle": "救护车去向不明，市委书记病情未知",
+  "causal_chain": [
+    "救护车去向不明，市委书记病情未知",
+    "联系卫生局、医院院长并要求保密和全科准备",
+    "病人转入第一人民医院抢救，主角成为现场协调中心"
+  ],
+  "ending_change": "病人转入第一人民医院抢救，主角成为现场协调中心",
+  "cost_or_constraint": "公安演习的隐蔽目标尚未公开",
+  "next_pressure": "病因是否严重",
+  "generalizable_rule_candidate": "危机时只传递必要事实并建立责任链",
+  "not_for_training": true
+}

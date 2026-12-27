@@ -1,0 +1,36 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_0890",
+  "chapter_no": 890,
+  "chapter_key": "chapter_890",
+  "title": "第890章 隐藏任务",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 72700,
+    "end_line": 72776
+  },
+  "version": "book06.semantic.v2",
+  "visibility": "author_visible",
+  "confidence": "moderate_pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "进入演习指挥部并发现公开任务之外的异常。与两位执行负责人核对进度，接受进入保密办公室。首次得知公安大演习下面还有隐藏任务。",
+  "protagonist_goal": "进入演习指挥部并发现公开任务之外的异常",
+  "protagonist_choice": "与两位执行负责人核对进度，接受进入保密办公室",
+  "obstacle": "指挥部安保严格，主角只被授权做联络员",
+  "causal_chain": [
+    "指挥部安保严格，主角只被授权做联络员",
+    "与两位执行负责人核对进度，接受进入保密办公室",
+    "首次得知公安大演习下面还有隐藏任务"
+  ],
+  "ending_change": "首次得知公安大演习下面还有隐藏任务",
+  "cost_or_constraint": "秘密任务暴露将影响整场行动",
+  "next_pressure": "隐藏任务与黄龙县有何关系",
+  "generalizable_rule_candidate": "联络员要先看全局，再接受更小的信息圈",
+  "not_for_training": true
+}
