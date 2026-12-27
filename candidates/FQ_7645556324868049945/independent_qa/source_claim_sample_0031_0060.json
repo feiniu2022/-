@@ -1,0 +1,654 @@
+{
+  "schema_version": "independent_qa.semantic_sample_0031_0060.v1",
+  "book_id": "FQ_7645556324868049945",
+  "branch": "semantic-review-book07-20261228",
+  "source": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "path": "fulltext/read_urban_daily_都市日常/07_穿书反派，把阴湿女主养成病娇了_7645556324868049945.txt",
+    "ref": "main",
+    "blob_sha": "55ff33f1770bdabaa2d2eb546428e0de4b9931f5",
+    "line_convention": "1-based inclusive"
+  },
+  "candidate_sources": [
+    {
+      "path": "candidates/FQ_7645556324868049945/semantic_review/chunk_0031_0060.jsonl",
+      "blob_sha": "cfc0ddbe5a05696fae2824cade400e98e185abad"
+    },
+    {
+      "path": "candidates/FQ_7645556324868049945/semantic_review/chunk_0053_0060.jsonl",
+      "blob_sha": "9bc4bd87442fcddcde306594db2a718ac3dd2836"
+    }
+  ],
+  "scope": {
+    "chapters_requested": [
+      31,
+      60
+    ],
+    "chapters_reviewed": 30,
+    "fully_supported": 25,
+    "partially_supported": 1,
+    "unsupported": 4,
+    "unsupported_chapters": [
+      49,
+      50,
+      51,
+      52
+    ],
+    "partial_chapters": [
+      45
+    ],
+    "source_headers_checked": 30,
+    "original_files_overwritten": 0,
+    "training_promotion": false,
+    "full_book_verified": false
+  },
+  "method": "对物理31–60逐章回到授权源TXT的source_range核对标题、关键行动、收益/代价和时间边界；抽象证据只保留行号，不复制原文。此为独立抽样QA，不是逐字段文学终审。",
+  "results": [
+    {
+      "physical_seq": 31,
+      "chapter_id": "FQ_7645556324868049945_CH_0031",
+      "title": "你好美",
+      "source_range": [
+        6043,
+        6231
+      ],
+      "candidate_summary": "晚会当天，祁南为夏柠柒准备演出服和鞋子，她以分期偿还为条件接受；妆扮后的互相评价让亲密感上升，也暴露祁南对她身体的占有式注视。",
+      "verdict": "supported",
+      "source_evidence": [
+        6047,
+        6139,
+        6151,
+        6169
+      ],
+      "source_finding": "晚会化妆、分期偿付舞台服装/鞋子及外貌评价均在本章；身体化评价为可识别的审计解释。",
+      "action": "no_correction"
+    },
+    {
+      "physical_seq": 32,
+      "chapter_id": "FQ_7645556324868049945_CH_0032",
+      "title": "晚会开始",
+      "source_range": [
+        6232,
+        6390
+      ],
+      "candidate_summary": "祁南承认自己对夏柠柒的穿着有嫉妒和保护欲，随后在后台观看林小小的表演；两位女生的竞争被外貌和观众目光框定。",
+      "verdict": "supported",
+      "source_evidence": [
+        6238,
+        6240,
+        6242,
+        6246,
+        6294,
+        6308,
+        6346
+      ],
+      "source_finding": "祁南明确表达不愿他人观看并承认无权干涉；后台有林小小表演与外貌支持者对照。",
+      "action": "no_correction"
+    },
+    {
+      "physical_seq": 33,
+      "chapter_id": "FQ_7645556324868049945_CH_0033",
+      "title": "出场",
+      "source_range": [
+        6391,
+        6605
+      ],
+      "candidate_summary": "两人赶赴后台，祁南背着穿高跟鞋不适的夏柠柒入场；身体照顾让她短暂依赖，但她追问关心的真正理由。",
+      "verdict": "supported",
+      "source_evidence": [
+        6403,
+        6406,
+        6420,
+        6428
+      ],
+      "source_finding": "高跟鞋不适导致背负入场，女方追问关心理由。",
+      "action": "no_correction"
+    },
+    {
+      "physical_seq": 34,
+      "chapter_id": "FQ_7645556324868049945_CH_0034",
+      "title": "黑马",
+      "source_range": [
+        6606,
+        6802
+      ],
+      "candidate_summary": "祁南与夏柠柒完成舞台合唱，默契和观众反馈都明显优于预期；林小小的比较心理升级，演出成为关系和校园声望的共同转折。",
+      "verdict": "supported",
+      "source_evidence": [
+        6608,
+        6632,
+        6638,
+        6648,
+        6666
+      ],
+      "source_finding": "合唱舞台、观众掌声和黑马评价均可定位。",
+      "action": "no_correction"
+    },
+    {
+      "physical_seq": 35,
+      "chapter_id": "FQ_7645556324868049945_CH_0035",
+      "title": "怪人",
+      "source_range": [
+        6803,
+        6991
+      ],
+      "candidate_summary": "演出后，配角叶安苒主动接近夏柠柒并以金钱、暧昧和强势社交制造新关系；祁南在旁观察，夏柠柒保持谨慎。",
+      "verdict": "supported",
+      "source_evidence": [
+        6804,
+        6806,
+        6816,
+        6818,
+        6825
+      ],
+      "source_finding": "叶安苒以金钱和暧昧言语接近，提出持续吃饭并建立朋友关系。",
+      "action": "no_correction"
+    },
+    {
+      "physical_seq": 36,
+      "chapter_id": "FQ_7645556324868049945_CH_0036",
+      "title": "只能我欺负",
+      "source_range": [
+        6992,
+        7198
+      ],
+      "candidate_summary": "晚会外，夏柠柒被陌生男生骚扰并因高跟鞋失衡，祁南赶到阻止并以“只有我能欺负她”的逻辑反击。",
+      "verdict": "supported",
+      "source_evidence": [
+        6994,
+        7000,
+        7010,
+        7023,
+        7050,
+        7052
+      ],
+      "source_finding": "骚扰、介入驱赶及占有式保护话语连续发生。",
+      "action": "no_correction"
+    },
+    {
+      "physical_seq": 37,
+      "chapter_id": "FQ_7645556324868049945_CH_0037",
+      "title": "变态",
+      "source_range": [
+        7199,
+        7391
+      ],
+      "candidate_summary": "晚会视频和女主外貌曝光让夏家确认她可能是失散的女儿；与此同时，她只把注意力放在与祁南的夜市日常，形成身份巨变前的平静。",
+      "verdict": "supported",
+      "source_evidence": [
+        7213,
+        7215,
+        7221,
+        7259
+      ],
+      "source_finding": "视频、胎记调查与女主夜市日常并列存在。",
+      "action": "no_correction"
+    },
+    {
+      "physical_seq": 38,
+      "chapter_id": "FQ_7645556324868049945_CH_0038",
+      "title": "撩拨",
+      "source_range": [
+        7392,
+        7526
+      ],
+      "candidate_summary": "林小小因名声、投资和生活降级陷入挫败，叶凡的项目又被竞争者压制；她试图从叶凡那里得到解释和情感补偿。",
+      "verdict": "supported",
+      "source_evidence": [
+        7402,
+        7406,
+        7408,
+        7428
+      ],
+      "source_finding": "名声下跌、投资困难、叶凡解释与林小小成本上升有原文依据。",
+      "action": "no_correction"
+    },
+    {
+      "physical_seq": 39,
+      "chapter_id": "FQ_7645556324868049945_CH_0039",
+      "title": "课间交谈",
+      "source_range": [
+        7527,
+        7661
+      ],
+      "candidate_summary": "祁南在课间与叶安苒相识更深，帮助她接近夏柠柒，同时继续把自己定位为隐身的改命者。",
+      "verdict": "supported",
+      "source_evidence": [
+        7541,
+        7545,
+        7627,
+        7647
+      ],
+      "source_finding": "叶安苒主动找夏柠柒，祁南明确提出帮助两人成为朋友并交换联系方式。",
+      "action": "no_correction"
+    },
+    {
+      "physical_seq": 40,
+      "chapter_id": "FQ_7645556324868049945_CH_0040",
+      "title": "不吃压力之人",
+      "source_range": [
+        7662,
+        7810
+      ],
+      "candidate_summary": "林小小主动宣称仍在乎祁南并试图复合，祁南用家境和互惠标准拒绝；夏柠柒在旁听见后担心关系回到过去。",
+      "verdict": "supported",
+      "source_evidence": [
+        7684,
+        7700,
+        7718,
+        7774
+      ],
+      "source_finding": "林小小试图复合，祁南以资源与家境比较拒绝；叶安苒线引发旁观担忧。",
+      "action": "no_correction"
+    },
+    {
+      "physical_seq": 41,
+      "chapter_id": "FQ_7645556324868049945_CH_0041",
+      "title": "助攻",
+      "source_range": [
+        7811,
+        7963
+      ],
+      "candidate_summary": "祁南撮合夏柠柒与叶安苒吃饭，四人火锅场景展示叶安苒和秦时雨的主从矛盾；夏柠柒首次在新朋友面前放松。",
+      "verdict": "supported",
+      "source_evidence": [
+        7811,
+        7829,
+        7873,
+        7875
+      ],
+      "source_finding": "火锅新友谊场景成立，叶安苒与秦时雨关系及夏柠柒放松均有证据。",
+      "action": "no_correction"
+    },
+    {
+      "physical_seq": 42,
+      "chapter_id": "FQ_7645556324868049945_CH_0042",
+      "title": "下雨了",
+      "source_range": [
+        7964,
+        8118
+      ],
+      "candidate_summary": "夏家完成调查并准备认亲；祁南的二手平台上线回本，出现竞品。事业线和身份线同步升级。",
+      "verdict": "supported",
+      "source_evidence": [
+        7966,
+        8008,
+        8012
+      ],
+      "source_finding": "夏家调查、平台上线回本与竞品并行出现。",
+      "action": "no_correction"
+    },
+    {
+      "physical_seq": 43,
+      "chapter_id": "FQ_7645556324868049945_CH_0043",
+      "title": "讨厌骗子！",
+      "source_range": [
+        8119,
+        8325
+      ],
+      "candidate_summary": "祁南在雨中接女主回家，却在叶凡出现后主动让位；夏柠柒把这一退让理解为被丢下，随后淋雨回家生病。",
+      "verdict": "supported",
+      "source_evidence": [
+        8123,
+        8159,
+        8185,
+        8201,
+        8303
+      ],
+      "source_finding": "雨中相遇后祁南让位，夏柠柒淋雨，后文说明请假生病。",
+      "action": "no_correction"
+    },
+    {
+      "physical_seq": 44,
+      "chapter_id": "FQ_7645556324868049945_CH_0044",
+      "title": "不要你管！",
+      "source_range": [
+        8326,
+        8506
+      ],
+      "candidate_summary": "夏柠柒因淋雨和生理不适拒绝祁南，祁南以联系阿嫲施压开门，强行进入并在慌乱中按倒、握住她脖子；随后买药道歉。",
+      "verdict": "supported",
+      "source_evidence": [
+        8368,
+        8410,
+        8418,
+        8434,
+        8452,
+        8458
+      ],
+      "source_finding": "以阿嫲施压入内、按倒握颈、买药道歉均真实发生。",
+      "action": "no_correction"
+    },
+    {
+      "physical_seq": 45,
+      "chapter_id": "FQ_7645556324868049945_CH_0045",
+      "title": "相认",
+      "source_range": [
+        8507,
+        8673
+      ],
+      "candidate_summary": "祁南留下药物并让夏柠柒确认安全；夏家随后上门认亲，以胎记和口琴完成身份确认。",
+      "verdict": "partial",
+      "source_evidence": [
+        8509,
+        8553,
+        8561,
+        8621,
+        8631
+      ],
+      "source_finding": "药物照料和胎记/口琴作为认亲证据均在本章；DNA最终确认在第46章，因此不能写成本章已完成身份确认。",
+      "action": "revise_temporal_boundary"
+    },
+    {
+      "physical_seq": 46,
+      "chapter_id": "FQ_7645556324868049945_CH_0046",
+      "title": "完了，大事不妙",
+      "source_range": [
+        8674,
+        8836
+      ],
+      "candidate_summary": "夏家在公寓撞见祁南，祁南因预知结局逃避；半个月后DNA确认，夏柠柒进入豪门并坚持保留原名和原住处。",
+      "verdict": "supported",
+      "source_evidence": [
+        8683,
+        8713,
+        8715,
+        8716,
+        8717,
+        8738
+      ],
+      "source_finding": "预知恐惧、寻找青龙帮、半月后DNA确认及保留原名/住所均可定位。",
+      "action": "no_correction"
+    },
+    {
+      "physical_seq": 47,
+      "chapter_id": "FQ_7645556324868049945_CH_0047",
+      "title": "不一样的生活",
+      "source_range": [
+        8837,
+        8995
+      ],
+      "candidate_summary": "祁南为逃避夏家和校园生活投向青龙帮，接受玲雅带他体验夜场和外貌改造；故事从救赎转为逃避式自我放纵。",
+      "verdict": "supported",
+      "source_evidence": [
+        8839,
+        8847,
+        8862,
+        8892,
+        8893
+      ],
+      "source_finding": "逃避式转投青龙帮，玲雅带其改造并进入夜场。",
+      "action": "no_correction"
+    },
+    {
+      "physical_seq": 48,
+      "chapter_id": "FQ_7645556324868049945_CH_0048",
+      "title": "纸醉金迷",
+      "source_range": [
+        8996,
+        9160
+      ],
+      "candidate_summary": "祁南在酒吧尝试抽烟喝酒并由玲雅保护，听到她的生存经历；随后用半个月昼夜颠倒逃课，玲雅成为安全的倾诉对象。",
+      "verdict": "supported",
+      "source_evidence": [
+        8997,
+        9009,
+        9016,
+        9021,
+        9037,
+        9045
+      ],
+      "source_finding": "抽烟喝酒、夜场倾诉、昼夜颠倒逃课与半月缺课均有证据。",
+      "action": "no_correction"
+    },
+    {
+      "physical_seq": 49,
+      "chapter_id": "FQ_7645556324868049945_CH_0049",
+      "title": "不开心",
+      "source_range": [
+        9161,
+        9337
+      ],
+      "candidate_summary": "祁南在山路和夕阳中与玲雅交心，承认她的生活选择不应被羞辱；玲雅首次表达旅行愿望和被尊重的需要。",
+      "verdict": "unsupported",
+      "source_evidence": [
+        9166,
+        9170,
+        9180,
+        9190,
+        9224,
+        9293
+      ],
+      "source_finding": "本章实际是返校后躲避/解释冲突、祁家遭夏家商业反击、叶安苒成为女主好友；没有山路夕阳和玲雅交心。",
+      "action": "replace_misaligned_summary"
+    },
+    {
+      "physical_seq": 50,
+      "chapter_id": "FQ_7645556324868049945_CH_0050",
+      "title": "误会",
+      "source_range": [
+        9338,
+        9524
+      ],
+      "candidate_summary": "夏柠柒与叶安苒看电影、做美甲并谈恋爱，女主否认对祁南的感情；回公寓遇到染黑头发的祁南，她在闻到陌生香水后产生嫉妒。",
+      "verdict": "unsupported",
+      "source_evidence": [
+        9339,
+        9353,
+        9361,
+        9372,
+        9394,
+        9399,
+        9544
+      ],
+      "source_finding": "本章实际是祁家危机与酒馆谈判，夏柠柒提出染回黑发及禁止恋爱等条件；非电影美甲主线。",
+      "action": "replace_misaligned_summary"
+    },
+    {
+      "physical_seq": 51,
+      "chapter_id": "FQ_7645556324868049945_CH_0051",
+      "title": "麻烦的家伙",
+      "source_range": [
+        9525,
+        9695
+      ],
+      "candidate_summary": "夏柠柒撞见祁南半裸取衣并责骂其暴露，二人隔墙洗衣、听音乐，日常空间重新形成轻微亲密。",
+      "verdict": "unsupported",
+      "source_evidence": [
+        9526,
+        9534,
+        9544,
+        9557,
+        9595,
+        9597
+      ],
+      "source_finding": "本章实际是酒馆条件、醉酒与夏柠柒带祁南回家；没有半裸取衣、隔壁洗衣或音乐场景。",
+      "action": "replace_misaligned_summary"
+    },
+    {
+      "physical_seq": 52,
+      "chapter_id": "FQ_7645556324868049945_CH_0052",
+      "title": "照顾",
+      "source_range": [
+        9696,
+        9890
+      ],
+      "candidate_summary": "叶凡以早餐和直白表白加快攻略，祁南故意鼓励夏柠柒接受；她把早餐反塞给祁南并要求他承担，拒绝被安排成男女主的中介。",
+      "verdict": "unsupported",
+      "source_evidence": [
+        9698,
+        9710,
+        9723,
+        9764,
+        9769
+      ],
+      "source_finding": "本章实际是照料醉酒祁南、为他冲剂并请求母亲暂停制裁；没有叶凡早餐表白或早餐反塞情节。",
+      "action": "replace_misaligned_summary"
+    },
+    {
+      "physical_seq": 53,
+      "chapter_id": "FQ_7645556324868049945_CH_0053",
+      "title": "突然来访",
+      "source_range": [
+        9891,
+        10085
+      ],
+      "candidate_summary": "祁南酒后被夏柠柒带回公寓并睡在她的床上；她替他躲过母亲沈婉萍的突然来访，母亲从侧面确认女儿对祁南已有情绪。",
+      "verdict": "supported",
+      "source_evidence": [
+        9891,
+        9943,
+        9957,
+        9969,
+        10017,
+        10041
+      ],
+      "source_finding": "醉酒留宿夏柠柒房间及沈婉萍来访、探问邻居并察觉女儿情绪均有依据。",
+      "action": "no_correction"
+    },
+    {
+      "physical_seq": 54,
+      "chapter_id": "FQ_7645556324868049945_CH_0054",
+      "title": "临时父母?",
+      "source_range": [
+        10086,
+        10264
+      ],
+      "candidate_summary": "祁南从衣柜跌出并被苏晴撞见尴尬场面，儿童玩笑放大性误会；苏晴请求二人假扮父母参加运动会，夏柠柒答应，祁家也收到夏家暂停制裁的消息。",
+      "verdict": "supported",
+      "source_evidence": [
+        10092,
+        10106,
+        10131,
+        10141,
+        10165
+      ],
+      "source_finding": "衣柜误会、苏晴撞见、假扮父母运动会请求及家族制裁解除消息均在本章。",
+      "action": "no_correction"
+    },
+    {
+      "physical_seq": 55,
+      "chapter_id": "FQ_7645556324868049945_CH_0055",
+      "title": "染回黑发",
+      "source_range": [
+        10265,
+        10393
+      ],
+      "candidate_summary": "叶凡的二手平台失败且无法偿还林小小投资，林小小拒绝低成本跨年；祁南回发廊履行染黑头发的承诺，玲雅则暴露对他的依恋。",
+      "verdict": "supported",
+      "source_evidence": [
+        10271,
+        10297,
+        10343,
+        10349,
+        10381
+      ],
+      "source_finding": "叶凡项目失败/欠款、祁南履行染回黑发承诺与玲雅依恋线均有证据。",
+      "action": "no_correction"
+    },
+    {
+      "physical_seq": 56,
+      "chapter_id": "FQ_7645556324868049945_CH_0056",
+      "title": "戴好头盔准备起飞",
+      "source_range": [
+        10394,
+        10550
+      ],
+      "candidate_summary": "祁南染回黑发，玲雅把他带上机车并要求抱紧；二人关系带有暧昧和逃避色彩，祁南仍担心夏柠柒误会。",
+      "verdict": "supported",
+      "source_evidence": [
+        10402,
+        10405,
+        10432,
+        10450,
+        10464,
+        10466
+      ],
+      "source_finding": "染回黑发、玲雅带机车、头盔和抱紧要求均连续出现。",
+      "action": "no_correction"
+    },
+    {
+      "physical_seq": 57,
+      "chapter_id": "FQ_7645556324868049945_CH_0057",
+      "title": "交心",
+      "source_range": [
+        10551,
+        10671
+      ],
+      "candidate_summary": "玲雅带祁南登山看夕阳并讲述夜场、家庭和前任创伤；祁南肯定她的生存与旅行愿望，形成一次非交易性的互相倾诉。",
+      "verdict": "supported",
+      "source_evidence": [
+        10559,
+        10567,
+        10585,
+        10603,
+        10615,
+        10625
+      ],
+      "source_finding": "登山夕阳和玲雅讲述夜场/前任创伤及旅行愿望真实存在。",
+      "action": "no_correction"
+    },
+    {
+      "physical_seq": 58,
+      "chapter_id": "FQ_7645556324868049945_CH_0058",
+      "title": "好看的美甲",
+      "source_range": [
+        10672,
+        10850
+      ],
+      "candidate_summary": "夏柠柒与叶安苒以电影、美甲和恋爱话题建立友谊；她否认喜欢祁南，却在见到染黑头发的祁南时明显在意他的评价。",
+      "verdict": "supported",
+      "source_evidence": [
+        10674,
+        10676,
+        10698,
+        10716,
+        10720
+      ],
+      "source_finding": "电影、美甲、恋爱话题与女主观察祁南构成友谊/情绪线。",
+      "action": "no_correction"
+    },
+    {
+      "physical_seq": 59,
+      "chapter_id": "FQ_7645556324868049945_CH_0059",
+      "title": "你个暴露狂！",
+      "source_range": [
+        10851,
+        11029
+      ],
+      "candidate_summary": "夏柠柒看见祁南半裸取衣并责骂他，随后二人在隔壁阳台洗衣、听歌，日常共同空间重新恢复；她仍没有追问他消失期间发生的事。",
+      "verdict": "supported",
+      "source_evidence": [
+        10879,
+        10887,
+        10891,
+        10919,
+        10927
+      ],
+      "source_finding": "半裸取衣、阳台洗衣、音乐与隔壁空间恢复均在本章。",
+      "action": "no_correction"
+    },
+    {
+      "physical_seq": 60,
+      "chapter_id": "FQ_7645556324868049945_CH_0060",
+      "title": "喜欢吃就多吃",
+      "source_range": [
+        11030,
+        11180
+      ],
+      "candidate_summary": "叶凡向夏柠柒送早餐并表白，祁南为了撮合男女主替她接受；夏柠柒把早餐全塞回祁南手里，拒绝被他当作剧情筹码，林小小又试探元旦同房。",
+      "verdict": "supported",
+      "source_evidence": [
+        11062,
+        11074,
+        11120,
+        11138,
+        11148
+      ],
+      "source_finding": "早餐表白、祁南撮合失败、女主反投喂以及林小小元旦试探均可定位.",
+      "action": "no_correction"
+    }
+  ],
+  "status": "candidate_needs_revision",
+  "critical_note": "章节49–52的既有语义摘要与source_range错配，分别混入了第57、58、59、60章的内容；必须在合并阶段修正，不能直接进入正式训练库。第45章需将‘身份完成确认’改为‘身份核验线启动，DNA于第46章完成’。"
+}
