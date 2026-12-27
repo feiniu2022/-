@@ -1,0 +1,54 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_2153",
+  "chapter_no": 2153,
+  "chapter_key": "chapter_2153",
+  "title": "让我跟他在一起",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 168303,
+    "end_line": 168371
+  },
+  "version": "book06.semantic.v2.full_coverage",
+  "visibility": "author_visible",
+  "confidence": "pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "张盈盈明确要与主角继续在一起，甚至接受地下关系；周茜拒绝替她决定，也拒绝被威胁。",
+  "protagonist_goal": "判断感情诉求是否能在不伤害他人的前提下存在",
+  "protagonist_choice": "周茜把决定归还给主角并指出关系事实",
+  "obstacle": "婚姻未复合、旧关系和公开身份互相冲突",
+  "causal_chain": [
+    "婚姻未复合、旧关系和公开身份互相冲突",
+    "周茜把决定归还给主角并指出关系事实",
+    "张盈盈把舆论和举报当作最后筹码"
+  ],
+  "ending_change": "张盈盈把舆论和举报当作最后筹码",
+  "cost_or_constraint": "本批完整读取正文首轮；抽象卡不复制原文，仍待独立二审。",
+  "next_pressure": "后续情节需验证本章选择的关系和治理后果。",
+  "generalizable_rule_candidate": "以威胁换关系的策略应被识别为越界而非浪漫",
+  "coverage_method": "full_source_chapter_read_first_pass",
+  "source_read_coverage": 1,
+  "source_lines_read": 69,
+  "source_chars_read": 2237,
+  "source_blocks": [
+    {
+      "start_line": 168303,
+      "end_line": 168371,
+      "status": "read_and_analyzed_first_pass"
+    }
+  ],
+  "evidence_refs": [
+    {
+      "start_line": 168303,
+      "end_line": 168371,
+      "abstract_evidence": "完整章节正文已读取；本卡依据章节全段的状态变化、选择和结果抽象。"
+    }
+  ],
+  "not_for_training": true
+}

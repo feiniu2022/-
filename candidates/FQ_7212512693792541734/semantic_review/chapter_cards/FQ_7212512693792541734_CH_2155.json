@@ -1,0 +1,54 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_2155",
+  "chapter_no": 2155,
+  "chapter_key": "chapter_2155",
+  "title": "吴志涛来访",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 168463,
+    "end_line": 168553
+  },
+  "version": "book06.semantic.v2.full_coverage",
+  "visibility": "author_visible",
+  "confidence": "pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "项目承包方到办公室请求追加费用和工程款，主角以程序化语言拖延并要求重新核验。",
+  "protagonist_goal": "守住公共项目审批边界，不让关系替代审核",
+  "protagonist_choice": "只承诺查阅和落实，不直接批准",
+  "obstacle": "追加费用理由可能被编造，资金紧张又制造压力",
+  "causal_chain": [
+    "追加费用理由可能被编造，资金紧张又制造压力",
+    "只承诺查阅和落实，不直接批准",
+    "请托被留在程序层，承包方不满但无法当场推进"
+  ],
+  "ending_change": "请托被留在程序层，承包方不满但无法当场推进",
+  "cost_or_constraint": "本批完整读取正文首轮；抽象卡不复制原文，仍待独立二审。",
+  "next_pressure": "后续情节需验证本章选择的关系和治理后果。",
+  "generalizable_rule_candidate": "对高风险项目采用有限承诺和可审计流程",
+  "coverage_method": "full_source_chapter_read_first_pass",
+  "source_read_coverage": 1,
+  "source_lines_read": 91,
+  "source_chars_read": 2271,
+  "source_blocks": [
+    {
+      "start_line": 168463,
+      "end_line": 168553,
+      "status": "read_and_analyzed_first_pass"
+    }
+  ],
+  "evidence_refs": [
+    {
+      "start_line": 168463,
+      "end_line": 168553,
+      "abstract_evidence": "完整章节正文已读取；本卡依据章节全段的状态变化、选择和结果抽象。"
+    }
+  ],
+  "not_for_training": true
+}

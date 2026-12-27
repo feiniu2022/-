@@ -1,0 +1,54 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_2157",
+  "chapter_no": 2157,
+  "chapter_key": "chapter_2157",
+  "title": "麻烦来了",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 168621,
+    "end_line": 168699
+  },
+  "version": "book06.semantic.v2.full_coverage",
+  "visibility": "author_visible",
+  "confidence": "pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "喝酒后主角在家门口遇到张盈盈，她等待许久并要求一个答案。",
+  "protagonist_goal": "在酒后情绪和安全边界下处理突然来访",
+  "protagonist_choice": "先确认来访事实与边界，再让对话进入室内",
+  "obstacle": "对方没有其他联系方式，等待和情感压力形成强迫性情境",
+  "causal_chain": [
+    "对方没有其他联系方式，等待和情感压力形成强迫性情境",
+    "先确认来访事实与边界，再让对话进入室内",
+    "秘密关系再次逼近，主角的判断受酒精影响"
+  ],
+  "ending_change": "秘密关系再次逼近，主角的判断受酒精影响",
+  "cost_or_constraint": "本批完整读取正文首轮；抽象卡不复制原文，仍待独立二审。",
+  "next_pressure": "后续情节需验证本章选择的关系和治理后果。",
+  "generalizable_rule_candidate": "高压情感场景要记录清醒度、同意和边界",
+  "coverage_method": "full_source_chapter_read_first_pass",
+  "source_read_coverage": 1,
+  "source_lines_read": 79,
+  "source_chars_read": 2265,
+  "source_blocks": [
+    {
+      "start_line": 168621,
+      "end_line": 168699,
+      "status": "read_and_analyzed_first_pass"
+    }
+  ],
+  "evidence_refs": [
+    {
+      "start_line": 168621,
+      "end_line": 168699,
+      "abstract_evidence": "完整章节正文已读取；本卡依据章节全段的状态变化、选择和结果抽象。"
+    }
+  ],
+  "not_for_training": true
+}

@@ -1,0 +1,54 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_2152",
+  "chapter_no": 2152,
+  "chapter_key": "chapter_2152",
+  "title": "背后的女人",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 168198,
+    "end_line": 168302
+  },
+  "version": "book06.semantic.v2.full_coverage",
+  "visibility": "author_visible",
+  "confidence": "pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "周茜安排家乡修缮后回公司工作，主角回西泉与旧部团聚；她的老同事张盈盈来访，双方首次正面接触。",
+  "protagonist_goal": "维持家庭日常与旧关系的公开边界",
+  "protagonist_choice": "周茜选择礼貌接待并让对话进入主题",
+  "obstacle": "张盈盈以旧同事身份绕过预约，秘密关系被周茜掌握",
+  "causal_chain": [
+    "张盈盈以旧同事身份绕过预约，秘密关系被周茜掌握",
+    "周茜选择礼貌接待并让对话进入主题",
+    "秘密关系从个人隐瞒进入两个女性的正面谈判"
+  ],
+  "ending_change": "秘密关系从个人隐瞒进入两个女性的正面谈判",
+  "cost_or_constraint": "本批完整读取正文首轮；抽象卡不复制原文，仍待独立二审。",
+  "next_pressure": "后续情节需验证本章选择的关系和治理后果。",
+  "generalizable_rule_candidate": "隐秘关系曝光后，场景必须转向主体性和边界而非误会",
+  "coverage_method": "full_source_chapter_read_first_pass",
+  "source_read_coverage": 1,
+  "source_lines_read": 105,
+  "source_chars_read": 2325,
+  "source_blocks": [
+    {
+      "start_line": 168198,
+      "end_line": 168302,
+      "status": "read_and_analyzed_first_pass"
+    }
+  ],
+  "evidence_refs": [
+    {
+      "start_line": 168198,
+      "end_line": 168302,
+      "abstract_evidence": "完整章节正文已读取；本卡依据章节全段的状态变化、选择和结果抽象。"
+    }
+  ],
+  "not_for_training": true
+}

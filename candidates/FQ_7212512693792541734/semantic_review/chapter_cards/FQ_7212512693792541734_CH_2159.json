@@ -1,0 +1,54 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_2159",
+  "chapter_no": 2159,
+  "chapter_key": "chapter_2159",
+  "title": "门口的女人",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 168775,
+    "end_line": 168873
+  },
+  "version": "book06.semantic.v2.full_coverage",
+  "visibility": "author_visible",
+  "confidence": "pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "张盈盈在门口等待并表达无法放弃，主角在醉酒后与她对话，最终她提出只求最后一次共同回忆。",
+  "protagonist_goal": "处理双方告别与可能的胁迫性情绪",
+  "protagonist_choice": "主角应明确不将情绪压力当作同意依据并保持安全边界",
+  "obstacle": "等待、依赖和关系权力差使选择不对等",
+  "causal_chain": [
+    "等待、依赖和关系权力差使选择不对等",
+    "主角应明确不将情绪压力当作同意依据并保持安全边界",
+    "关系终局被推到不可逆阶段"
+  ],
+  "ending_change": "关系终局被推到不可逆阶段",
+  "cost_or_constraint": "本批完整读取正文首轮；抽象卡不复制原文，仍待独立二审。",
+  "next_pressure": "后续情节需验证本章选择的关系和治理后果。",
+  "generalizable_rule_candidate": "对亲密终局必须优先记录自主同意和安全，不美化压力",
+  "coverage_method": "full_source_chapter_read_first_pass",
+  "source_read_coverage": 1,
+  "source_lines_read": 99,
+  "source_chars_read": 2300,
+  "source_blocks": [
+    {
+      "start_line": 168775,
+      "end_line": 168873,
+      "status": "read_and_analyzed_first_pass"
+    }
+  ],
+  "evidence_refs": [
+    {
+      "start_line": 168775,
+      "end_line": 168873,
+      "abstract_evidence": "完整章节正文已读取；本卡依据章节全段的状态变化、选择和结果抽象。"
+    }
+  ],
+  "not_for_training": true
+}

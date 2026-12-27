@@ -1,0 +1,134 @@
+{
+  "schema_version": "batch_review_report.v2",
+  "book_id": "FQ_7212512693792541734",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 168101,
+    "end_line": 168960
+  },
+  "chapter_range": [
+    2151,
+    2160
+  ],
+  "candidate_cards": 10,
+  "failed_this_batch": 0,
+  "independently_verified_this_batch": 0,
+  "human_verified_this_batch": 0,
+  "training_eligible": false,
+  "raw_text_copied": false,
+  "coverage_method": "full_source_chapter_read_first_pass",
+  "coverage_basis": "All 860 source lines across 10 contiguous chapters were fetched and read; each chapter has exact boundaries and a full-source evidence reference. No independent second pass or training approval.",
+  "source_read_coverage": 1,
+  "source_blocks": [
+    {
+      "start_line": 168101,
+      "end_line": 168960,
+      "lines": 860,
+      "status": "read_and_analyzed_first_pass"
+    }
+  ],
+  "chapter_coverage": [
+    {
+      "chapter_no": 2151,
+      "start_line": 168101,
+      "end_line": 168197,
+      "source_lines_read": 97,
+      "source_chars_read": 2349,
+      "source_read_coverage": 1
+    },
+    {
+      "chapter_no": 2152,
+      "start_line": 168198,
+      "end_line": 168302,
+      "source_lines_read": 105,
+      "source_chars_read": 2325,
+      "source_read_coverage": 1
+    },
+    {
+      "chapter_no": 2153,
+      "start_line": 168303,
+      "end_line": 168371,
+      "source_lines_read": 69,
+      "source_chars_read": 2237,
+      "source_read_coverage": 1
+    },
+    {
+      "chapter_no": 2154,
+      "start_line": 168372,
+      "end_line": 168462,
+      "source_lines_read": 91,
+      "source_chars_read": 2296,
+      "source_read_coverage": 1
+    },
+    {
+      "chapter_no": 2155,
+      "start_line": 168463,
+      "end_line": 168553,
+      "source_lines_read": 91,
+      "source_chars_read": 2271,
+      "source_read_coverage": 1
+    },
+    {
+      "chapter_no": 2156,
+      "start_line": 168554,
+      "end_line": 168620,
+      "source_lines_read": 67,
+      "source_chars_read": 2230,
+      "source_read_coverage": 1
+    },
+    {
+      "chapter_no": 2157,
+      "start_line": 168621,
+      "end_line": 168699,
+      "source_lines_read": 79,
+      "source_chars_read": 2265,
+      "source_read_coverage": 1
+    },
+    {
+      "chapter_no": 2158,
+      "start_line": 168700,
+      "end_line": 168774,
+      "source_lines_read": 75,
+      "source_chars_read": 2266,
+      "source_read_coverage": 1
+    },
+    {
+      "chapter_no": 2159,
+      "start_line": 168775,
+      "end_line": 168873,
+      "source_lines_read": 99,
+      "source_chars_read": 2300,
+      "source_read_coverage": 1
+    },
+    {
+      "chapter_no": 2160,
+      "start_line": 168874,
+      "end_line": 168960,
+      "source_lines_read": 87,
+      "source_chars_read": 2304,
+      "source_read_coverage": 1
+    }
+  ],
+  "prior_file_inventory": {
+    "candidate_scope_end": 2150,
+    "coverage_note": "Earlier batches mixed/sampled; this batch does not retroactively establish full-source coverage."
+  },
+  "new_cards": [
+    "candidates/FQ_7212512693792541734/semantic_review/chapter_cards/FQ_7212512693792541734_CH_2151.json",
+    "candidates/FQ_7212512693792541734/semantic_review/chapter_cards/FQ_7212512693792541734_CH_2152.json",
+    "candidates/FQ_7212512693792541734/semantic_review/chapter_cards/FQ_7212512693792541734_CH_2153.json",
+    "candidates/FQ_7212512693792541734/semantic_review/chapter_cards/FQ_7212512693792541734_CH_2154.json",
+    "candidates/FQ_7212512693792541734/semantic_review/chapter_cards/FQ_7212512693792541734_CH_2155.json",
+    "candidates/FQ_7212512693792541734/semantic_review/chapter_cards/FQ_7212512693792541734_CH_2156.json",
+    "candidates/FQ_7212512693792541734/semantic_review/chapter_cards/FQ_7212512693792541734_CH_2157.json",
+    "candidates/FQ_7212512693792541734/semantic_review/chapter_cards/FQ_7212512693792541734_CH_2158.json",
+    "candidates/FQ_7212512693792541734/semantic_review/chapter_cards/FQ_7212512693792541734_CH_2159.json",
+    "candidates/FQ_7212512693792541734/semantic_review/chapter_cards/FQ_7212512693792541734_CH_2160.json"
+  ],
+  "batch_cards_path": "candidates/FQ_7212512693792541734/semantic_review/chapters2151_2160_semantic_cards.jsonl",
+  "report_path": "candidates/FQ_7212512693792541734/semantic_review/batches/2151_2160_audit.json",
+  "status": "candidate_pending_independent_review"
+}

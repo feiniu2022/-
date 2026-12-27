@@ -1,0 +1,54 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_2158",
+  "chapter_no": 2158,
+  "chapter_key": "chapter_2158",
+  "title": "敷衍",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 168700,
+    "end_line": 168774
+  },
+  "version": "book06.semantic.v2.full_coverage",
+  "visibility": "author_visible",
+  "confidence": "pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "张盈盈进入主角家，询问周茜是否逼他分手并要求确认仍被爱；主角承认感情但拒绝继续混乱。",
+  "protagonist_goal": "说清情感事实并避免再次用拖延伤害双方",
+  "protagonist_choice": "承认喜欢但明确爱与生活选择不同",
+  "obstacle": "旧情、婚姻和公开举报风险叠加",
+  "causal_chain": [
+    "旧情、婚姻和公开举报风险叠加",
+    "承认喜欢但明确爱与生活选择不同",
+    "关系进入最后一次谈判"
+  ],
+  "ending_change": "关系进入最后一次谈判",
+  "cost_or_constraint": "本批完整读取正文首轮；抽象卡不复制原文，仍待独立二审。",
+  "next_pressure": "后续情节需验证本章选择的关系和治理后果。",
+  "generalizable_rule_candidate": "情感诚实不等于继续关系，必须连同后果一起表达",
+  "coverage_method": "full_source_chapter_read_first_pass",
+  "source_read_coverage": 1,
+  "source_lines_read": 75,
+  "source_chars_read": 2266,
+  "source_blocks": [
+    {
+      "start_line": 168700,
+      "end_line": 168774,
+      "status": "read_and_analyzed_first_pass"
+    }
+  ],
+  "evidence_refs": [
+    {
+      "start_line": 168700,
+      "end_line": 168774,
+      "abstract_evidence": "完整章节正文已读取；本卡依据章节全段的状态变化、选择和结果抽象。"
+    }
+  ],
+  "not_for_training": true
+}
