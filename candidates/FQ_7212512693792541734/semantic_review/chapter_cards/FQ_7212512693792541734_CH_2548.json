@@ -1,0 +1,55 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_2548",
+  "chapter_no": 2548,
+  "title": "出尔反尔",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 203186,
+    "end_line": 203256
+  },
+  "version": "book06.semantic.v2.full_coverage",
+  "visibility": "author_visible",
+  "confidence": "pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "完整读取后的结构候选，抽象本章行动、阻力和后果。",
+  "protagonist_goal": "在破案与稳定之间设定调查边界并保留反制证据",
+  "protagonist_choice": "明确先把刘家村案办成铁案，同时秘密保存涉及立新集团的线索，另查匿名人",
+  "obstacle": "江龙军可能要求停止扩展调查，立新集团仍以舆论和稳定施压",
+  "opposing_force": "市委稳定诉求与秦峰的调查正义",
+  "causal_chain": [
+    "秦峰要求姜云鹏优先固定刘家村证据",
+    "允许秘密搜集集团相关线索但限制外泄",
+    "要求调查匿名信息来源",
+    "江龙军电话即将提出稳定条件"
+  ],
+  "ending_change": "秦峰准备在表面收敛和暗中保留之间寻找平衡",
+  "cost_or_constraint": "调查边界不清会让盟友误判，也可能触发更强政治压力",
+  "next_pressure": "秦峰需回应江龙军对常云兵、嫌疑人与学校会议的要求",
+  "generalizable_rule_candidate": "在政治压力下分层保存证据，比立即全面公开更能保留后手",
+  "coverage_method": "full_source_chapter_read_first_pass",
+  "source_read_coverage": 1,
+  "source_lines_read": 71,
+  "source_chars_read": 2311,
+  "source_blocks": [
+    {
+      "start_line": 203186,
+      "end_line": 203256,
+      "status": "read_and_analyzed_first_pass"
+    }
+  ],
+  "evidence_refs": [
+    {
+      "start_line": 203186,
+      "end_line": 203256,
+      "abstract_evidence": "完整正文已读取并抽象。"
+    }
+  ],
+  "not_for_training": true
+}

@@ -1,0 +1,55 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_2543",
+  "chapter_no": 2543,
+  "title": "进去抢人",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 202735,
+    "end_line": 202829
+  },
+  "version": "book06.semantic.v2.full_coverage",
+  "visibility": "author_visible",
+  "confidence": "pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "完整读取后的结构候选，抽象本章行动、阻力和后果。",
+  "protagonist_goal": "在常云兵准备硬闯时保持嫌疑人和办案人员安全",
+  "protagonist_choice": "拒绝无手续放行，命令内部人员保留现场证据，并以组织身份对抗强闯",
+  "obstacle": "常云兵威胁拿人，何玉平带队冲击办公楼，警员之间可能发生冲突",
+  "opposing_force": "常云兵直属力量与平顺公安的组织忠诚",
+  "causal_chain": [
+    "姜云鹏明确要求无手续不得进入",
+    "常云兵把强行带人说成执行市委命令",
+    "何玉平带人推搡冲门，双方刻意降低冲突烈度",
+    "枪响和冯长俊到场使现场暂时停手"
+  ],
+  "ending_change": "冯长俊以公安局长身份要求撤回市局人员，常云兵的现场控制力被打破",
+  "cost_or_constraint": "警察对峙一旦失控会造成武装冲突和政治灾难",
+  "next_pressure": "纪委到场后会核查常云兵的越权、调警和冲门行为",
+  "generalizable_rule_candidate": "对抗强权时要把现场冲突控制在可记录、可问责的范围",
+  "coverage_method": "full_source_chapter_read_first_pass",
+  "source_read_coverage": 1,
+  "source_lines_read": 95,
+  "source_chars_read": 2321,
+  "source_blocks": [
+    {
+      "start_line": 202735,
+      "end_line": 202829,
+      "status": "read_and_analyzed_first_pass"
+    }
+  ],
+  "evidence_refs": [
+    {
+      "start_line": 202735,
+      "end_line": 202829,
+      "abstract_evidence": "完整正文已读取并抽象。"
+    }
+  ],
+  "not_for_training": true
+}

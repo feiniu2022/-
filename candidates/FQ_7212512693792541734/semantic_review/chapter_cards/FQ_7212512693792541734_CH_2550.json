@@ -1,0 +1,55 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_2550",
+  "chapter_no": 2550,
+  "title": "江龙军过河拆桥",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 203332,
+    "end_line": 203408
+  },
+  "version": "book06.semantic.v2.full_coverage",
+  "visibility": "author_visible",
+  "confidence": "pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "完整读取后的结构候选，抽象本章行动、阻力和后果。",
+  "protagonist_goal": "决定是否接受江龙军在胜局后的限制并保护自身行动空间",
+  "protagonist_choice": "先不答复，继续开市一中会议并让审讯推进，同时分析江龙军反悔的利益动机",
+  "obstacle": "江龙军想重新掌控公安局、避免集团爆雷，秦峰缺乏直接背景且仍需市委支持",
+  "opposing_force": "江龙军的权力回收与立新集团的利益交换",
+  "causal_chain": [
+    "秦峰判断江龙军不愿交出公安控制权",
+    "他推测杨志杰以利益和舆论换取市委限制",
+    "决定不立即停止会议或审讯",
+    "接到唐泽言秘书来访安排"
+  ],
+  "ending_change": "秦峰暂缓投降并迎来新的市委层面谈判者",
+  "cost_or_constraint": "继续推进可能失去江龙军支持，但退让会丧失已抓取的筹码",
+  "next_pressure": "唐泽言将带来新的政治压力或交易条件",
+  "generalizable_rule_candidate": "权力合作结束后，原盟友会回收授权；主角必须用新筹码保持谈判能力",
+  "coverage_method": "full_source_chapter_read_first_pass",
+  "source_read_coverage": 1,
+  "source_lines_read": 77,
+  "source_chars_read": 2209,
+  "source_blocks": [
+    {
+      "start_line": 203332,
+      "end_line": 203408,
+      "status": "read_and_analyzed_first_pass"
+    }
+  ],
+  "evidence_refs": [
+    {
+      "start_line": 203332,
+      "end_line": 203408,
+      "abstract_evidence": "完整正文已读取并抽象。"
+    }
+  ],
+  "not_for_training": true
+}

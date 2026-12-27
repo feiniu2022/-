@@ -1,0 +1,55 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_2547",
+  "chapter_no": 2547,
+  "title": "爱莫能助",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 203089,
+    "end_line": 203185
+  },
+  "version": "book06.semantic.v2.full_coverage",
+  "visibility": "author_visible",
+  "confidence": "pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "完整读取后的结构候选，抽象本章行动、阻力和后果。",
+  "protagonist_goal": "在不公开介入的情况下保护杨家并继续观察秦峰",
+  "protagonist_choice": "杨雨欣明确拒绝为立新集团善后，同时让杨志杰自行承担后果",
+  "obstacle": "集团旧案、舆论和公安清查可能牵连杨家；弟弟持续要求她动用省级关系",
+  "opposing_force": "杨雨欣的家族切割策略与杨志杰的求生压力",
+  "causal_chain": [
+    "杨雨欣以家族分工拒绝援助",
+    "杨志杰转向给唐泽言送礼并寻求江龙军",
+    "秦峰在酒店等待并继续掌握抓捕成果",
+    "次日姜云鹏确认刘家村案口供和侦查进展"
+  ],
+  "ending_change": "杨雨欣保持旁观，杨志杰只能通过市委关系寻求止损",
+  "cost_or_constraint": "外部救援不确定，杨家内部的责任切割加速",
+  "next_pressure": "江龙军会代表立新集团向秦峰施压限制调查范围",
+  "generalizable_rule_candidate": "拒绝善后本身也是一种策略，它迫使对方暴露真正依赖对象",
+  "coverage_method": "full_source_chapter_read_first_pass",
+  "source_read_coverage": 1,
+  "source_lines_read": 97,
+  "source_chars_read": 2263,
+  "source_blocks": [
+    {
+      "start_line": 203089,
+      "end_line": 203185,
+      "status": "read_and_analyzed_first_pass"
+    }
+  ],
+  "evidence_refs": [
+    {
+      "start_line": 203089,
+      "end_line": 203185,
+      "abstract_evidence": "完整正文已读取并抽象。"
+    }
+  ],
+  "not_for_training": true
+}

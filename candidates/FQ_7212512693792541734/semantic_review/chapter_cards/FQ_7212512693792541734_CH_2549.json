@@ -1,0 +1,55 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_2549",
+  "chapter_no": 2549,
+  "title": "逼着我投降",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 203257,
+    "end_line": 203331
+  },
+  "version": "book06.semantic.v2.full_coverage",
+  "visibility": "author_visible",
+  "confidence": "pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "完整读取后的结构候选，抽象本章行动、阻力和后果。",
+  "protagonist_goal": "回应江龙军要求放人、停查和取消学校会议的施压",
+  "protagonist_choice": "拒绝释放涉案人员，要求先评估条件并指出这相当于逼迫自己投降",
+  "obstacle": "江龙军强调稳定和舆论风险，立新集团要求保常云兵并限制调查，秦峰缺少独立政治后盾",
+  "opposing_force": "市委与立新集团对秦峰的联合政治压力",
+  "causal_chain": [
+    "江龙军要求调查适可而止并让常云兵回避追责",
+    "提出嫌疑人依法处理但限制范围",
+    "要求取消市一中搬迁会议",
+    "秦峰指出条件实质是投降并拒绝立即答复"
+  ],
+  "ending_change": "秦峰拒绝当场服从，进入与市委讨价还价的阶段",
+  "cost_or_constraint": "他必须在不失去江龙军支持和不牺牲司法公道间取舍",
+  "next_pressure": "杨志杰将继续通过市委施压，秦峰需要提出反条件",
+  "generalizable_rule_candidate": "当盟友改变承诺时，要把代价与风险明确写回谈判条件",
+  "coverage_method": "full_source_chapter_read_first_pass",
+  "source_read_coverage": 1,
+  "source_lines_read": 75,
+  "source_chars_read": 2276,
+  "source_blocks": [
+    {
+      "start_line": 203257,
+      "end_line": 203331,
+      "status": "read_and_analyzed_first_pass"
+    }
+  ],
+  "evidence_refs": [
+    {
+      "start_line": 203257,
+      "end_line": 203331,
+      "abstract_evidence": "完整正文已读取并抽象。"
+    }
+  ],
+  "not_for_training": true
+}
