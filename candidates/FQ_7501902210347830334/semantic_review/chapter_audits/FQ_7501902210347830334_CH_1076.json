@@ -1,0 +1,57 @@
+{
+  "schema_version": "semantic_chapter_card.v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_1076",
+  "chapter_no": 1076,
+  "chapter_title": "排队敬酒",
+  "source_refs": [
+    {
+      "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+      "source_blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+      "start_line": 92924,
+      "end_line": 92988,
+      "read_scope": "full_nonblank_lines"
+    }
+  ],
+  "chapter_goal": "完成调研总结并在晚宴上维持与高层的联系",
+  "protagonist_desire": "借公开场合争取与梁泽群单独交流的机会",
+  "protagonist_choice": "参加晚宴并等待合适时机进入敬酒队伍",
+  "obstacle": "主桌席位有限，级别差距使副科干部容易被淹没",
+  "opposing_force": "官场座次、敬酒秩序和林海洲的嫉妒",
+  "actions": [
+    "与苏子莹通话确认晚间安排",
+    "跟随张景辉入席",
+    "观察主桌和敬酒队伍"
+  ],
+  "reactions": [
+    "林海洲因功劳旁落而不满",
+    "县领导按级别排队向梁泽群敬酒"
+  ],
+  "turning_point": "黄塬县队伍开始向主桌敬酒，李修远排在最后",
+  "gain": "获得留在高层视线中的机会",
+  "cost": "长时间应酬、饮酒和同僚敌意上升",
+  "relationship_changes": [
+    "与苏子莹的联系继续，为后续关系推进铺垫"
+  ],
+  "information_changes": [
+    "李修远暂时只是敬酒队伍末端，能否被看见尚未确定"
+  ],
+  "character_state_changes": [
+    "李修远的政治可见度、资源和责任随本章推进而变化"
+  ],
+  "foreshadowing_created": [
+    "争取被梁泽群识别并进入主桌交流"
+  ],
+  "foreshadowing_resolved": [],
+  "world_rules_used": [
+    "体制内礼序、宣传、任职年限与人情关系规则"
+  ],
+  "ending_change": "黄塬县队伍开始向主桌敬酒，李修远排在最后",
+  "next_pressure": "争取被梁泽群识别并进入主桌交流",
+  "confidence": 0.9,
+  "status": "candidate_first_pass",
+  "independent_review": "pending",
+  "human_approved": false,
+  "training_eligible": false,
+  "notes": "完整非空正文首轮候选；不是独立二审，不进入正式训练库。"
+}
