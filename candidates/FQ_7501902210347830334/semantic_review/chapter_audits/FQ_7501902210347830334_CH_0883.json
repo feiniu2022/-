@@ -1,0 +1,38 @@
+{
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0883",
+  "physical_sequence": 883,
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "chapter_first_line": 78143,
+    "chapter_last_line": 78215,
+    "evidence_lines": [
+      78145,
+      78161,
+      78179,
+      78210,
+      78214
+    ]
+  },
+  "comparison": {
+    "candidate_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0883.json",
+    "candidate_commit": "09248c2d04ca62967d23967b92de1a0ca5a36271",
+    "baseline_status": "candidate_needs_model_review"
+  },
+  "observed": {
+    "perspective_or_decision_owner": "李修远建议张兴国引导侯鹏向市委组织部常副处长求调，借郑钱旧关系让侯鹏把希望寄托在市里；张兴国看出一石二鸟。",
+    "choice_and_obstacle": "主角选择把对抗外包为侯鹏自救，并保持可否认距离；阻力是常副处长未必愿意付出代价。",
+    "consequence_or_change": "侯鹏可能转移注意力，常副处长与郑钱的关系也被置于风险中。"
+  },
+  "interpretation": {
+    "certainty_boundary_or_cost": "这只是谋划，不证明两人存在违法关系。",
+    "possible_writing_rule": "设计一条对手主动选择的出口，让出口本身成为约束。"
+  },
+  "verification_scope": "本批按完整章节范围和实际标题行定位来源证据；语义判断是有来源的初审，不是逐句独立二审，也不是外部模型结论。",
+  "review_status": "primary_source_evidence_audit",
+  "independent_review": "pending",
+  "training_eligible": false,
+  "human_approved": false
+}

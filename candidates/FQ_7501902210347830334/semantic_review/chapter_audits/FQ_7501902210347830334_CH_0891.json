@@ -1,0 +1,38 @@
+{
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0891",
+  "physical_sequence": 891,
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "chapter_first_line": 78797,
+    "chapter_last_line": 78881,
+    "evidence_lines": [
+      78799,
+      78818,
+      78839,
+      78876,
+      78880
+    ]
+  },
+  "comparison": {
+    "candidate_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0891.json",
+    "candidate_commit": "09248c2d04ca62967d23967b92de1a0ca5a36271",
+    "baseline_status": "candidate_needs_model_review"
+  },
+  "observed": {
+    "perspective_or_decision_owner": "侯鹏要求把湿地公园和煤渣山两百多万工程给正大建筑，作为离开中心镇条件；李修远拒绝并以工程公共利益反击。",
+    "choice_and_obstacle": "主角选择把招标原则置于个人进步，明确拒绝私相授受；阻力是侯鹏以离开要挟并可能上告。",
+    "consequence_or_change": "侯鹏扬言向县里申请调离，双方冲突公开化；举报底牌被李修远点出。"
+  },
+  "interpretation": {
+    "certainty_boundary_or_cost": "侯鹏的工程交易要求来自对话，正大公司资质/问题仍需按程序核验。",
+    "possible_writing_rule": "在关键利益面前让主角做不可逆的原则选择。"
+  },
+  "verification_scope": "本批按完整章节范围和实际标题行定位来源证据；语义判断是有来源的初审，不是逐句独立二审，也不是外部模型结论。",
+  "review_status": "primary_source_evidence_audit",
+  "independent_review": "pending",
+  "training_eligible": false,
+  "human_approved": false
+}

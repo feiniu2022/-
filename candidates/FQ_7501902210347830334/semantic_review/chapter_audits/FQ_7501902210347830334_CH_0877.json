@@ -1,0 +1,38 @@
+{
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0877",
+  "physical_sequence": 877,
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "chapter_first_line": 77645,
+    "chapter_last_line": 77719,
+    "evidence_lines": [
+      77647,
+      77663,
+      77682,
+      77714,
+      77718
+    ]
+  },
+  "comparison": {
+    "candidate_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0877.json",
+    "candidate_commit": "09248c2d04ca62967d23967b92de1a0ca5a36271",
+    "baseline_status": "candidate_needs_model_review"
+  },
+  "observed": {
+    "perspective_or_decision_owner": "李修远为陈芊芊安排高规格送别饭局，用“闺蜜关系”解释排场；陈芊芊称赞他优秀但指出家庭条件普通。",
+    "choice_and_obstacle": "主角选择把花费包装成感情热情而非身份攀附；阻力是小县城资源有限和闺蜜的现实评价。",
+    "consequence_or_change": "陈芊芊暂时认可恋爱质量，苏家门第问题继续埋伏。"
+  },
+  "interpretation": {
+    "certainty_boundary_or_cost": "陈芊芊不知道苏家真实背景，评价范围有限。",
+    "possible_writing_rule": "把资源投入转译为情感诚意，同时让旁观者留下现实保留。"
+  },
+  "verification_scope": "本批按完整章节范围和实际标题行定位来源证据；语义判断是有来源的初审，不是逐句独立二审，也不是外部模型结论。",
+  "review_status": "primary_source_evidence_audit",
+  "independent_review": "pending",
+  "training_eligible": false,
+  "human_approved": false
+}

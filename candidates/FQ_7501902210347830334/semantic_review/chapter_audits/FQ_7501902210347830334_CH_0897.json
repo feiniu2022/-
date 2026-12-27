@@ -1,0 +1,38 @@
+{
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0897",
+  "physical_sequence": 897,
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "chapter_first_line": 79317,
+    "chapter_last_line": 79413,
+    "evidence_lines": [
+      79319,
+      79341,
+      79365,
+      79408,
+      79412
+    ]
+  },
+  "comparison": {
+    "candidate_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0897.json",
+    "candidate_commit": "09248c2d04ca62967d23967b92de1a0ca5a36271",
+    "baseline_status": "candidate_needs_model_review"
+  },
+  "observed": {
+    "perspective_or_decision_owner": "苏子莹次日发现亲密推进过快；李修远购买衣物和生活用品，准备让县城住处成为共同生活的备用空间。",
+    "choice_and_obstacle": "主角选择用日用品把偶发留宿转成可持续安排；阻力是苏子莹担心过快及家庭电话可能撞见。",
+    "consequence_or_change": "关系更进一步，生活共同体雏形出现。"
+  },
+  "interpretation": {
+    "certainty_boundary_or_cost": "具体亲密程度是人物叙述，不宜外推；家庭尚不知情。",
+    "possible_writing_rule": "用生活用品和空间安排呈现关系制度化。"
+  },
+  "verification_scope": "本批按完整章节范围和实际标题行定位来源证据；语义判断是有来源的初审，不是逐句独立二审，也不是外部模型结论。",
+  "review_status": "primary_source_evidence_audit",
+  "independent_review": "pending",
+  "training_eligible": false,
+  "human_approved": false
+}

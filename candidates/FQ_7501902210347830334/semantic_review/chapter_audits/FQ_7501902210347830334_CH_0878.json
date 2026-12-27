@@ -1,0 +1,38 @@
+{
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0878",
+  "physical_sequence": 878,
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "chapter_first_line": 77720,
+    "chapter_last_line": 77796,
+    "evidence_lines": [
+      77722,
+      77739,
+      77758,
+      77791,
+      77795
+    ]
+  },
+  "comparison": {
+    "candidate_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0878.json",
+    "candidate_commit": "09248c2d04ca62967d23967b92de1a0ca5a36271",
+    "baseline_status": "candidate_needs_model_review"
+  },
+  "observed": {
+    "perspective_or_decision_owner": "陈芊芊离开后，苏子莹开始担心父亲、亲戚和家庭地位会成为两人障碍；李修远把钥匙交给她，关系进一步互信。",
+    "choice_and_obstacle": "苏子莹选择暂不说明家庭真相；阻力是身份大山与未来家人态度。",
+    "consequence_or_change": "苏子莹的隐瞒获得明确心理动机，情侣私域进一步开放。"
+  },
+  "interpretation": {
+    "certainty_boundary_or_cost": "她的担忧是预判，不是家人已经反对。",
+    "possible_writing_rule": "让隐藏信息给隐瞒者本身造成压力，而不是只服务悬念。"
+  },
+  "verification_scope": "本批按完整章节范围和实际标题行定位来源证据；语义判断是有来源的初审，不是逐句独立二审，也不是外部模型结论。",
+  "review_status": "primary_source_evidence_audit",
+  "independent_review": "pending",
+  "training_eligible": false,
+  "human_approved": false
+}

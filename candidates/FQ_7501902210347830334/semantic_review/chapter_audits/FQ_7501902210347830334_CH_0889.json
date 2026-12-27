@@ -1,0 +1,38 @@
+{
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0889",
+  "physical_sequence": 889,
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "chapter_first_line": 78637,
+    "chapter_last_line": 78707,
+    "evidence_lines": [
+      78639,
+      78654,
+      78672,
+      78702,
+      78706
+    ]
+  },
+  "comparison": {
+    "candidate_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0889.json",
+    "candidate_commit": "09248c2d04ca62967d23967b92de1a0ca5a36271",
+    "baseline_status": "candidate_needs_model_review"
+  },
+  "observed": {
+    "perspective_or_decision_owner": "李修远带王志涛巡查防火，敲打曾亲近侯鹏的王家庄；同时安排三期招标，并暂缓滴灌公告以找专业公司。",
+    "choice_and_obstacle": "主角选择以工作巡查重新分配关系，并让招标按项目特性分步推进；阻力是村庄旧关系和专业供应不足。",
+    "consequence_or_change": "村干部转向李修远，三期招标时间表明确。"
+  },
+  "interpretation": {
+    "certainty_boundary_or_cost": "王家庄与侯鹏的关系被主角调侃，不等于正式站队。",
+    "possible_writing_rule": "把关系清理嵌进正当工作检查，降低私人报复观感。"
+  },
+  "verification_scope": "本批按完整章节范围和实际标题行定位来源证据；语义判断是有来源的初审，不是逐句独立二审，也不是外部模型结论。",
+  "review_status": "primary_source_evidence_audit",
+  "independent_review": "pending",
+  "training_eligible": false,
+  "human_approved": false
+}

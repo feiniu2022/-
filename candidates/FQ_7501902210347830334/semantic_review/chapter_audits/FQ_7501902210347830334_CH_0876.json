@@ -1,0 +1,38 @@
+{
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0876",
+  "physical_sequence": 876,
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "chapter_first_line": 77548,
+    "chapter_last_line": 77644,
+    "evidence_lines": [
+      77550,
+      77572,
+      77596,
+      77639,
+      77643
+    ]
+  },
+  "comparison": {
+    "candidate_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0876.json",
+    "candidate_commit": "09248c2d04ca62967d23967b92de1a0ca5a36271",
+    "baseline_status": "candidate_needs_model_review"
+  },
+  "observed": {
+    "perspective_or_decision_owner": "李修远主动替陈芊芊拿行李、安排住宿和饭局，给闺蜜留出私聊空间；陈芊芊认可他的稳重，苏子莹分享恋爱细节。",
+    "choice_and_obstacle": "主角选择克制热情、用分寸感建立第一印象；阻力是闺蜜的观察和自己家庭背景的隐瞒。",
+    "consequence_or_change": "陈芊芊对李修远总体满意，苏子莹更确信关系，但家庭真相仍未公开。"
+  },
+  "interpretation": {
+    "certainty_boundary_or_cost": "陈芊芊的认可只代表初印象，不代表接受婚姻。",
+    "possible_writing_rule": "用礼貌距离而非过度讨好赢得关键旁观者。"
+  },
+  "verification_scope": "本批按完整章节范围和实际标题行定位来源证据；语义判断是有来源的初审，不是逐句独立二审，也不是外部模型结论。",
+  "review_status": "primary_source_evidence_audit",
+  "independent_review": "pending",
+  "training_eligible": false,
+  "human_approved": false
+}

@@ -1,0 +1,38 @@
+{
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0900",
+  "physical_sequence": 900,
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "chapter_first_line": 79576,
+    "chapter_last_line": 79658,
+    "evidence_lines": [
+      79578,
+      79596,
+      79617,
+      79653,
+      79657
+    ]
+  },
+  "comparison": {
+    "candidate_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0900.json",
+    "candidate_commit": "09248c2d04ca62967d23967b92de1a0ca5a36271",
+    "baseline_status": "candidate_needs_model_review"
+  },
+  "observed": {
+    "perspective_or_decision_owner": "三期评标后广大建筑中标，李修远要求质量和提前准备；县里下发科级学习班，李修远建议让侯鹏去市里培训，给其调动创造空间。",
+    "choice_and_obstacle": "主角选择用公开评标和培训安排同时推进项目与对手退出；阻力是侯鹏可能拒绝、人员空缺和年底工作。",
+    "consequence_or_change": "工程推进、侯鹏离开路径、培训时间表相互连接，年底人事窗口被打开。"
+  },
+  "interpretation": {
+    "certainty_boundary_or_cost": "中标不等于项目质量已验证，培训也不等于调动成功。",
+    "possible_writing_rule": "把项目治理和人员调整放在同一时间窗口，形成连锁因果。"
+  },
+  "verification_scope": "本批按完整章节范围和实际标题行定位来源证据；语义判断是有来源的初审，不是逐句独立二审，也不是外部模型结论。",
+  "review_status": "primary_source_evidence_audit",
+  "independent_review": "pending",
+  "training_eligible": false,
+  "human_approved": false
+}

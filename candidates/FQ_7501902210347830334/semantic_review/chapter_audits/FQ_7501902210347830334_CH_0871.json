@@ -1,0 +1,38 @@
+{
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0871",
+  "physical_sequence": 871,
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "chapter_first_line": 77109,
+    "chapter_last_line": 77189,
+    "evidence_lines": [
+      77111,
+      77129,
+      77149,
+      77184,
+      77188
+    ]
+  },
+  "comparison": {
+    "candidate_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0871.json",
+    "candidate_commit": "09248c2d04ca62967d23967b92de1a0ca5a36271",
+    "baseline_status": "candidate_needs_model_review"
+  },
+  "observed": {
+    "perspective_or_decision_owner": "关系确认后，李修远复盘表白，明确苏家背景会抬高感情与仕途的门槛，并把梅林村三期成果视为正科规划的一部分。",
+    "choice_and_obstacle": "主角选择把感情和职业目标并置规划；阻力是门第差距、未来家庭反对与职位天花板。",
+    "consequence_or_change": "关系进入第二关：需要用持续政绩争取认同。"
+  },
+  "interpretation": {
+    "certainty_boundary_or_cost": "仕途上限是主角推演，不是已获晋升；苏家态度尚未出现。",
+    "possible_writing_rule": "让重大关系选择同时改变人物的职业目标与风险评估。"
+  },
+  "verification_scope": "本批按完整章节范围和实际标题行定位来源证据；语义判断是有来源的初审，不是逐句独立二审，也不是外部模型结论。",
+  "review_status": "primary_source_evidence_audit",
+  "independent_review": "pending",
+  "training_eligible": false,
+  "human_approved": false
+}

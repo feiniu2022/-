@@ -1,0 +1,38 @@
+{
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0882",
+  "physical_sequence": 882,
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "chapter_first_line": 78064,
+    "chapter_last_line": 78142,
+    "evidence_lines": [
+      78066,
+      78083,
+      78103,
+      78137,
+      78141
+    ]
+  },
+  "comparison": {
+    "candidate_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0882.json",
+    "candidate_commit": "09248c2d04ca62967d23967b92de1a0ca5a36271",
+    "baseline_status": "candidate_needs_model_review"
+  },
+  "observed": {
+    "perspective_or_decision_owner": "李修远向张兴国强调侯鹏在防火会上的态度可能造成责任风险，并提醒镇长可能被追责；要求考虑不能留侯鹏。",
+    "choice_and_obstacle": "主角用制度责任而非私人恩怨说服书记；阻力是张兴国不愿承担处理侯鹏的政治风险。",
+    "consequence_or_change": "张兴国被迫把侯鹏视为共同风险，开始动摇。"
+  },
+  "interpretation": {
+    "certainty_boundary_or_cost": "风险仍是推演，未发生事故。",
+    "possible_writing_rule": "把私人对手转化为组织安全问题，扩大决策联盟。"
+  },
+  "verification_scope": "本批按完整章节范围和实际标题行定位来源证据；语义判断是有来源的初审，不是逐句独立二审，也不是外部模型结论。",
+  "review_status": "primary_source_evidence_audit",
+  "independent_review": "pending",
+  "training_eligible": false,
+  "human_approved": false
+}

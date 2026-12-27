@@ -1,0 +1,38 @@
+{
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0896",
+  "physical_sequence": 896,
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "chapter_first_line": 79224,
+    "chapter_last_line": 79316,
+    "evidence_lines": [
+      79226,
+      79247,
+      79270,
+      79311,
+      79315
+    ]
+  },
+  "comparison": {
+    "candidate_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0896.json",
+    "candidate_commit": "09248c2d04ca62967d23967b92de1a0ca5a36271",
+    "baseline_status": "candidate_needs_model_review"
+  },
+  "observed": {
+    "perspective_or_decision_owner": "李修远带苏子莹进入县政府家属院宿舍，解释为工作宿舍；苏子莹探索其私密空间，两人亲密升级。",
+    "choice_and_obstacle": "主角选择在安全私域里分享生活空间；阻力是苏子莹的紧张和双方对速度的边界。",
+    "consequence_or_change": "私人空间成为关系新场景，情感承诺加深。"
+  },
+  "interpretation": {
+    "certainty_boundary_or_cost": "本章在亲密开始处结束，不能断言已经发生更进一步行为。",
+    "possible_writing_rule": "让空间开放成为信任升级的可见证据。"
+  },
+  "verification_scope": "本批按完整章节范围和实际标题行定位来源证据；语义判断是有来源的初审，不是逐句独立二审，也不是外部模型结论。",
+  "review_status": "primary_source_evidence_audit",
+  "independent_review": "pending",
+  "training_eligible": false,
+  "human_approved": false
+}

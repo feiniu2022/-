@@ -1,0 +1,38 @@
+{
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0875",
+  "physical_sequence": 875,
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "chapter_first_line": 77455,
+    "chapter_last_line": 77547,
+    "evidence_lines": [
+      77457,
+      77478,
+      77501,
+      77542,
+      77546
+    ]
+  },
+  "comparison": {
+    "candidate_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0875.json",
+    "candidate_commit": "09248c2d04ca62967d23967b92de1a0ca5a36271",
+    "baseline_status": "candidate_needs_model_review"
+  },
+  "observed": {
+    "perspective_or_decision_owner": "苏子莹因初吻经验问题不安，李修远用“相遇时机”和成熟度解释过去；二人去车站接陈芊芊。",
+    "choice_and_obstacle": "主角把可能的个人责任重新框定为客观时机，并用未来感情承诺安抚；阻力是经验差异与信任敏感。",
+    "consequence_or_change": "苏子莹接受解释，陈芊芊正式见到李修远，关系接受测试。"
+  },
+  "interpretation": {
+    "certainty_boundary_or_cost": "“客观因素”是主角的修辞处理，不能当成事实免责。",
+    "possible_writing_rule": "让人物用叙事重构化解冲突，同时保留其算计痕迹。"
+  },
+  "verification_scope": "本批按完整章节范围和实际标题行定位来源证据；语义判断是有来源的初审，不是逐句独立二审，也不是外部模型结论。",
+  "review_status": "primary_source_evidence_audit",
+  "independent_review": "pending",
+  "training_eligible": false,
+  "human_approved": false
+}

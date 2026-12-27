@@ -1,0 +1,38 @@
+{
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0874",
+  "physical_sequence": 874,
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "chapter_first_line": 77360,
+    "chapter_last_line": 77454,
+    "evidence_lines": [
+      77362,
+      77383,
+      77407,
+      77449,
+      77453
+    ]
+  },
+  "comparison": {
+    "candidate_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0874.json",
+    "candidate_commit": "09248c2d04ca62967d23967b92de1a0ca5a36271",
+    "baseline_status": "candidate_needs_model_review"
+  },
+  "observed": {
+    "perspective_or_decision_owner": "李修远带苏子莹与核心朋友正式见面，李博阳等人讨论门当户对的风险；恋人回宿舍后亲密升级。",
+    "choice_and_obstacle": "主角用“闺蜜可能不认可你”既夸赞苏子莹又预先建立心理防线；阻力是朋友对关系的价值判断。",
+    "consequence_or_change": "苏子莹被纳入核心圈，朋友内部形成支持与担忧两种声音。"
+  },
+  "interpretation": {
+    "certainty_boundary_or_cost": "朋友的担忧是意见，不等于事实证明这段关系错误。",
+    "possible_writing_rule": "一句话同时完成情感安抚和预期管理，制造双层信息。"
+  },
+  "verification_scope": "本批按完整章节范围和实际标题行定位来源证据；语义判断是有来源的初审，不是逐句独立二审，也不是外部模型结论。",
+  "review_status": "primary_source_evidence_audit",
+  "independent_review": "pending",
+  "training_eligible": false,
+  "human_approved": false
+}
