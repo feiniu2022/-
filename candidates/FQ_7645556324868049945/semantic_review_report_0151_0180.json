@@ -7,7 +7,8 @@
     "requested_chapters": 30,
     "covered_chapters": 30,
     "source_ref": "main",
-    "source_blob_sha": "55ff33f1770bdabaa2d2eb546428e0de4b9931f5"
+    "source_blob_sha": "55ff33f1770bdabaa2d2eb546428e0de4b9931f5",
+    "note": "151-180 continuous after chapter 180 appended."
   },
   "status": "completed_with_revision_notes",
   "method": "chapter-level semantic contract audit by reading source ranges and preparse cards; abstract-only output",
@@ -19,7 +20,7 @@
     "severity_counts": {
       "critical": 0,
       "high": 1,
-      "medium": 17,
+      "medium": 18,
       "low": 11
     }
   },
