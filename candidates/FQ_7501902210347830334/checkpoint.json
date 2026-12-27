@@ -1689,26 +1689,26 @@
     "source_header_title_alias"
   ],
   "verification_note": "第1–1764章均有章节卡与独立源边界核验，结构覆盖100%；第91–1764章结构字段为预解析，semantic_review_required，不能标completed。",
-  "semantic_primary_audited_through": 1470,
-  "semantic_primary_audited_count": 1380,
-  "semantic_primary_remaining": 294,
+  "semantic_primary_audited_through": 1490,
+  "semantic_primary_audited_count": 1400,
+  "semantic_primary_remaining": 274,
   "semantic_primary_failed": 0,
-  "last_semantic_batch": "1451-1470",
-  "last_semantic_commit": "8ba7802df34d01298bc0abe769ef6aca3863db9e",
+  "last_semantic_batch": "1471-1490",
+  "last_semantic_commit": "777b9f1b67c561a3d5d674fc7fd098a7e12473c3",
   "semantic_review_status": "primary_source_evidence_audit_partial",
   "independent_review": "pending",
-  "last_semantic_source_read_scope": "1451–1470：逐章读取全部非空正文；0空正文；含标题的非空总行数792，其中正文772；不是抽样。",
+  "last_semantic_source_read_scope": "1471–1490：逐章读取全部非空正文；0空正文；含标题的非空总行数792，其中正文772；不是抽样。",
   "training_eligible": false,
   "human_approved": false,
   "updated_at": "2026-12-28T00:00:00Z",
-  "last_semantic_card_path": "candidates/FQ_7501902210347830334/semantic_review/chapters1451_1470_semantic_cards_v2.jsonl",
-  "last_semantic_batch_path": "candidates/FQ_7501902210347830334/semantic_review/batch_1451_1470.json",
+  "last_semantic_card_path": "candidates/FQ_7501902210347830334/semantic_review/chapters1471_1490_semantic_cards_v2.jsonl",
+  "last_semantic_batch_path": "candidates/FQ_7501902210347830334/semantic_review/batch_1471_1490.json",
   "last_semantic_nonblank_line_total": 792,
-  "last_semantic_source_line_range": "121723-123325",
+  "last_semantic_source_line_range": "123327-124929",
   "last_semantic_failed_chapters": [],
   "unreviewed_in_preparse_range_after_this_batch": {
-    "first": 1471,
+    "first": 1491,
     "last": 1764,
-    "count": 294
+    "count": 274
   }
 }
