@@ -1,0 +1,55 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_2589",
+  "chapter_no": 2589,
+  "title": "危不危险？",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 206869,
+    "end_line": 206967
+  },
+  "version": "book06.semantic.v2.full_coverage",
+  "visibility": "author_visible",
+  "confidence": "pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "完整读取后的结构候选，抽象本章行动、阻力和后果。",
+  "protagonist_goal": "控制实名举报危机并判断背后操纵者",
+  "protagonist_choice": "命令公安鉴定视频、寻找刘小楠、清理传播，同时拒绝立即下结论",
+  "obstacle": "视频真实录制但发布异常，刘小楠失联，舆情已扩散，秦峰缺乏直接解释空间",
+  "opposing_force": "个人名誉危机、失踪关键证人与网络传播",
+  "causal_chain": [
+    "陈国华确认视频已传播",
+    "秦峰发布三项处置命令",
+    "杨雨欣判断视频不可信并询问危机影响",
+    "公安汇报视频真实且刘小楠失踪"
+  ],
+  "ending_change": "秦峰确认危机并非简单合成，关键证人失联使局势进一步恶化",
+  "cost_or_constraint": "任何强制寻找都可能被解读为灭口，舆情控制也可能失败",
+  "next_pressure": "秦峰必须在保护刘小楠和防止视频发酵之间争取主动",
+  "generalizable_rule_candidate": "危机中的第一判断应区分内容真伪与传播动机，二者可同时成立",
+  "coverage_method": "full_source_chapter_read_first_pass",
+  "source_read_coverage": 1,
+  "source_lines_read": 99,
+  "source_chars_read": 2380,
+  "source_blocks": [
+    {
+      "start_line": 206869,
+      "end_line": 206967,
+      "status": "read_and_analyzed_first_pass"
+    }
+  ],
+  "evidence_refs": [
+    {
+      "start_line": 206869,
+      "end_line": 206967,
+      "abstract_evidence": "完整正文已读取并抽象。"
+    }
+  ],
+  "not_for_training": true
+}

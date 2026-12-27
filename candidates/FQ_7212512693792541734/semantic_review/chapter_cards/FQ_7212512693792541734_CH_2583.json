@@ -1,0 +1,55 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_2583",
+  "chapter_no": 2583,
+  "title": "消息闭塞",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 206251,
+    "end_line": 206347
+  },
+  "version": "book06.semantic.v2.full_coverage",
+  "visibility": "author_visible",
+  "confidence": "pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "完整读取后的结构候选，抽象本章行动、阻力和后果。",
+  "protagonist_goal": "把露营经历收束并确认省级信息渠道的价值",
+  "protagonist_choice": "与杨雨欣约定补偿衣物后返回工作，转而推进市政府整顿和省级视察",
+  "obstacle": "个人关系消耗时间，沙洲治理与省级消息闭塞同时压在秦峰身上",
+  "opposing_force": "私人关系、政府整顿与省级政治信息缺口",
+  "causal_chain": [
+    "秦峰陪杨雨欣买衣服并结束露营",
+    "开始密集视察下属区县和整顿政府",
+    "意识到自己缺少省里消息渠道",
+    "决定借西都会议打探高层调整"
+  ],
+  "ending_change": "秦峰从私人情感回到政治攻势，省级副书记调整成为新的战略变量",
+  "cost_or_constraint": "关系和工作互相挤压，消息不对称会让秦峰在关键人事上被动",
+  "next_pressure": "他将通过驻省办和熟人网络打探省委调整",
+  "generalizable_rule_candidate": "政治行动不仅靠执行力，也靠及时获得上级格局信息",
+  "coverage_method": "full_source_chapter_read_first_pass",
+  "source_read_coverage": 1,
+  "source_lines_read": 97,
+  "source_chars_read": 2380,
+  "source_blocks": [
+    {
+      "start_line": 206251,
+      "end_line": 206347,
+      "status": "read_and_analyzed_first_pass"
+    }
+  ],
+  "evidence_refs": [
+    {
+      "start_line": 206251,
+      "end_line": 206347,
+      "abstract_evidence": "完整正文已读取并抽象。"
+    }
+  ],
+  "not_for_training": true
+}

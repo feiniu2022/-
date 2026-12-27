@@ -1,0 +1,55 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_2588",
+  "chapter_no": 2588,
+  "title": "以小人之心度君子之腹",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 206754,
+    "end_line": 206868
+  },
+  "version": "book06.semantic.v2.full_coverage",
+  "visibility": "author_visible",
+  "confidence": "pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "完整读取后的结构候选，抽象本章行动、阻力和后果。",
+  "protagonist_goal": "在突发实名举报前判断视频是否真实并保护自身政治安全",
+  "protagonist_choice": "接到视频后立即要求鉴定、找人、控舆情，先把刘小楠作为关键证人而非直接定罪",
+  "obstacle": "举报内容直指市长且已传播，真假未明，刘小楠失联，网络扩散难控制",
+  "opposing_force": "有组织舆论攻击与对秦峰个人的性侵指控",
+  "causal_chain": [
+    "秦峰看到刘小楠实名视频",
+    "下令技术鉴定视频、寻找刘小楠和控制传播",
+    "认为视频无论真假都将造成重大政治伤害",
+    "与杨雨欣分开返酒店处理危机"
+  ],
+  "ending_change": "秦峰个人生死级别的政治危机突然爆发，处置从私生活转入危机管理",
+  "cost_or_constraint": "若视频是真实或失联证人遭控制，秦峰可能无法自证；若是伪造，扩散仍会毁掉名誉",
+  "next_pressure": "公安需要尽快找到刘小楠并核实其是否被胁迫",
+  "generalizable_rule_candidate": "面对针对领导的指控，先保护证人和固定真伪证据，不能被愤怒带偏",
+  "coverage_method": "full_source_chapter_read_first_pass",
+  "source_read_coverage": 1,
+  "source_lines_read": 115,
+  "source_chars_read": 2440,
+  "source_blocks": [
+    {
+      "start_line": 206754,
+      "end_line": 206868,
+      "status": "read_and_analyzed_first_pass"
+    }
+  ],
+  "evidence_refs": [
+    {
+      "start_line": 206754,
+      "end_line": 206868,
+      "abstract_evidence": "完整正文已读取并抽象。"
+    }
+  ],
+  "not_for_training": true
+}

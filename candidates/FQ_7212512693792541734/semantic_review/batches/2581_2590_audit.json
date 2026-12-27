@@ -1,0 +1,47 @@
+{
+  "schema_version": "semantic_review_batch_audit.v1",
+  "book_id": "FQ_7212512693792541734",
+  "batch": "2581-2590",
+  "reviewed": 10,
+  "failed": 0,
+  "model_review_status": "first_pass_only",
+  "model_identity": "not_asserted",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "structural_cards_reused": false,
+  "semantic_cards_regenerated": true,
+  "coverage_method": "full_source_chapter_read_first_pass",
+  "source_coverage": 1,
+  "source_lines_read": 988,
+  "source_chars_read": 20865,
+  "source_line_ranges": [
+    [
+      206081,
+      206968
+    ]
+  ],
+  "chapter_ids": [
+    "FQ_7212512693792541734_CH_2581",
+    "FQ_7212512693792541734_CH_2582",
+    "FQ_7212512693792541734_CH_2583",
+    "FQ_7212512693792541734_CH_2584",
+    "FQ_7212512693792541734_CH_2585",
+    "FQ_7212512693792541734_CH_2586",
+    "FQ_7212512693792541734_CH_2587",
+    "FQ_7212512693792541734_CH_2588",
+    "FQ_7212512693792541734_CH_2589"
+  ],
+  "card_paths": [
+    "candidates/FQ_7212512693792541734/semantic_review/chapter_cards/FQ_7212512693792541734_CH_2581.json",
+    "candidates/FQ_7212512693792541734/semantic_review/chapter_cards/FQ_7212512693792541734_CH_2582.json",
+    "candidates/FQ_7212512693792541734/semantic_review/chapter_cards/FQ_7212512693792541734_CH_2583.json",
+    "candidates/FQ_7212512693792541734/semantic_review/chapter_cards/FQ_7212512693792541734_CH_2584.json",
+    "candidates/FQ_7212512693792541734/semantic_review/chapter_cards/FQ_7212512693792541734_CH_2585.json",
+    "candidates/FQ_7212512693792541734/semantic_review/chapter_cards/FQ_7212512693792541734_CH_2586.json",
+    "candidates/FQ_7212512693792541734/semantic_review/chapter_cards/FQ_7212512693792541734_CH_2587.json",
+    "candidates/FQ_7212512693792541734/semantic_review/chapter_cards/FQ_7212512693792541734_CH_2588.json",
+    "candidates/FQ_7212512693792541734/semantic_review/chapter_cards/FQ_7212512693792541734_CH_2589.json"
+  ],
+  "status": "completed_needs_independent_second_pass",
+  "note": "本批为完整源文首轮覆盖候选；不可视为独立二审、人工验收或正式训练数据。"
+}

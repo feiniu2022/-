@@ -1,0 +1,55 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_2586",
+  "chapter_no": 2586,
+  "title": "杨雨欣来了",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 206536,
+    "end_line": 206638
+  },
+  "version": "book06.semantic.v2.full_coverage",
+  "visibility": "author_visible",
+  "confidence": "pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "完整读取后的结构候选，抽象本章行动、阻力和后果。",
+  "protagonist_goal": "确认杨雨欣来西都的真实原因并恢复相互信任",
+  "protagonist_choice": "先质问她久等，再接受胃病复查解释，陪她买衣服和吃夜宵补偿",
+  "obstacle": "秦峰先入为主怀疑追随，杨雨欣却以体检和体贴化解误会",
+  "opposing_force": "误会、愧疚与情感依赖",
+  "causal_chain": [
+    "秦峰敲门久等后发火",
+    "杨雨欣出示病历说明复查",
+    "秦峰意识到自己以小人之心度君子之腹",
+    "两人夜宵中关系缓和"
+  ],
+  "ending_change": "秦峰的怀疑被羞愧替代，杨雨欣继续保持善解人意的形象",
+  "cost_or_constraint": "反复误会会加深依赖和控制，秦峰更难保持距离",
+  "next_pressure": "政治危机电话即将在夜宵时打破缓和",
+  "generalizable_rule_candidate": "善解人意的对手或伴侣可能让主角更难判断真实动机",
+  "coverage_method": "full_source_chapter_read_first_pass",
+  "source_read_coverage": 1,
+  "source_lines_read": 103,
+  "source_chars_read": 2430,
+  "source_blocks": [
+    {
+      "start_line": 206536,
+      "end_line": 206638,
+      "status": "read_and_analyzed_first_pass"
+    }
+  ],
+  "evidence_refs": [
+    {
+      "start_line": 206536,
+      "end_line": 206638,
+      "abstract_evidence": "完整正文已读取并抽象。"
+    }
+  ],
+  "not_for_training": true
+}

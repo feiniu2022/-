@@ -1,0 +1,55 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_2582",
+  "chapter_no": 2582,
+  "title": "伤我自尊",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 206134,
+    "end_line": 206250
+  },
+  "version": "book06.semantic.v2.full_coverage",
+  "visibility": "author_visible",
+  "confidence": "pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "完整读取后的结构候选，抽象本章行动、阻力和后果。",
+  "protagonist_goal": "在露营后守住婚姻和公职边界",
+  "protagonist_choice": "在情欲升级时主动停下，拒绝完成关系越界并承担尴尬",
+  "obstacle": "两人独处、酒精和创伤谈话放大亲密感，杨雨欣把主动权交给秦峰",
+  "opposing_force": "个人欲望、婚姻伦理与杨雨欣的情感试探",
+  "causal_chain": [
+    "两人发生亲密接触并差点越界",
+    "秦峰在最后关头恢复理智并推开",
+    "他为撕坏衣服和伤害自尊道歉",
+    "杨雨欣用玩笑掩饰失落并维持表面轻松"
+  ],
+  "ending_change": "秦峰避免了实质性背叛，但两人的关系已经越过普通朋友的安全距离",
+  "cost_or_constraint": "杨雨欣可能把拒绝理解为伤害，秦峰也开始承受自责",
+  "next_pressure": "两人将返城并需要重新定义关系和补偿",
+  "generalizable_rule_candidate": "真正的边界选择应在最具诱惑的时刻发生，并承担即时情绪后果",
+  "coverage_method": "full_source_chapter_read_first_pass",
+  "source_read_coverage": 1,
+  "source_lines_read": 117,
+  "source_chars_read": 2500,
+  "source_blocks": [
+    {
+      "start_line": 206134,
+      "end_line": 206250,
+      "status": "read_and_analyzed_first_pass"
+    }
+  ],
+  "evidence_refs": [
+    {
+      "start_line": 206134,
+      "end_line": 206250,
+      "abstract_evidence": "完整正文已读取并抽象。"
+    }
+  ],
+  "not_for_training": true
+}

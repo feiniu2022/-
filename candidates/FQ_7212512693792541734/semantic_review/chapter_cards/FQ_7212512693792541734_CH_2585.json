@@ -1,0 +1,55 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_2585",
+  "chapter_no": 2585,
+  "title": "不正常男女关系",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 206439,
+    "end_line": 206535
+  },
+  "version": "book06.semantic.v2.full_coverage",
+  "visibility": "author_visible",
+  "confidence": "pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "完整读取后的结构候选，抽象本章行动、阻力和后果。",
+  "protagonist_goal": "通过省级关系补齐调整信息并处理杨雨欣在西都的出现",
+  "protagonist_choice": "宴请省委副秘书长获取外调和政法委书记调整线索，同时接受杨雨欣可能同住驻省办酒店",
+  "obstacle": "省级消息不完整，酒局需要控制边界，杨雨欣会放大秦峰的私生活风险",
+  "opposing_force": "高层人事机密与男女关系的公开风险",
+  "causal_chain": [
+    "秦峰从副秘书长处确认新副书记和政法委书记外调",
+    "得知新任人选仍未公布",
+    "发现杨雨欣在同一酒店并收到她房卡信息",
+    "酒局结束后准备私下见她"
+  ],
+  "ending_change": "秦峰获得关键人事信息并让私人关系进入高风险酒店场景",
+  "cost_or_constraint": "已婚领导与未婚女性夜间见面可能引发作风舆论，酒精降低判断力",
+  "next_pressure": "秦峰要在见面时解释误会并避免留下证据",
+  "generalizable_rule_candidate": "政治信息和私生活风险同时出现时，任何不透明接触都可能成为对手筹码",
+  "coverage_method": "full_source_chapter_read_first_pass",
+  "source_read_coverage": 1,
+  "source_lines_read": 97,
+  "source_chars_read": 2420,
+  "source_blocks": [
+    {
+      "start_line": 206439,
+      "end_line": 206535,
+      "status": "read_and_analyzed_first_pass"
+    }
+  ],
+  "evidence_refs": [
+    {
+      "start_line": 206439,
+      "end_line": 206535,
+      "abstract_evidence": "完整正文已读取并抽象。"
+    }
+  ],
+  "not_for_training": true
+}
