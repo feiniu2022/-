@@ -1,0 +1,54 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_2334",
+  "chapter_no": 2334,
+  "chapter_key": "chapter_2334",
+  "title": "立新集团杨总",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 184020,
+    "end_line": 184106
+  },
+  "version": "book06.semantic.v2.full_coverage",
+  "visibility": "author_visible",
+  "confidence": "pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "主角得知省级支持不足后仍按程序接触驻省办和立新集团关系人；地方把企业利益与沙洲权力网络相连，主角只能先收集信息。",
+  "protagonist_goal": "在正式上任前识别企业集团和地方关系网络",
+  "protagonist_choice": "听取形式性汇报并暂不与企业代表单独交往，保留判断空间",
+  "obstacle": "省级冷淡、立新集团背景和地方干部对新市长的试探",
+  "causal_chain": [
+    "省级冷淡、立新集团背景和地方干部对新市长的试探",
+    "听取形式性汇报并暂不与企业代表单独交往，保留判断空间",
+    "主角确认沙洲不是普通换届，而是被利益集团和旧案包围的高风险岗位"
+  ],
+  "ending_change": "主角确认沙洲不是普通换届，而是被利益集团和旧案包围的高风险岗位",
+  "cost_or_constraint": "本批已完整读取章节源文首轮；抽象卡不复制原文，仍待独立二审与人工复核。",
+  "next_pressure": "企业代表会通过接待试探他是否愿意合作",
+  "generalizable_rule_candidate": "初到陌生城市先建立信息地图，再决定公开冲突",
+  "coverage_method": "full_source_chapter_read_first_pass",
+  "source_read_coverage": 1,
+  "source_lines_read": 87,
+  "source_chars_read": 2269,
+  "source_blocks": [
+    {
+      "start_line": 184020,
+      "end_line": 184106,
+      "status": "read_and_analyzed_first_pass"
+    }
+  ],
+  "evidence_refs": [
+    {
+      "start_line": 184020,
+      "end_line": 184106,
+      "abstract_evidence": "完整章节正文已读取；本卡依据章节全段的起始状态、行动选择、对抗反应与结束状态抽象。"
+    }
+  ],
+  "not_for_training": true
+}

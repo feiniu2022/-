@@ -1,0 +1,54 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_2338",
+  "chapter_no": 2338,
+  "chapter_key": "chapter_2338",
+  "title": "敲打敲打",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 184436,
+    "end_line": 184524
+  },
+  "version": "book06.semantic.v2.full_coverage",
+  "visibility": "author_visible",
+  "confidence": "pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "主角解释拒绝企业饭局是为了避免让沙洲干部产生偏见，随后乘车前往沙洲；漫长路程给他时间整理班子和利益网络信息。",
+  "protagonist_goal": "在到任前把廉政选择转为公开可解释的程序立场",
+  "protagonist_choice": "向秘书长说明理由并保持礼貌，不把拒绝变成公开指控",
+  "obstacle": "地方人情、企业接待和主角的廉政边界冲突",
+  "causal_chain": [
+    "地方人情、企业接待和主角的廉政边界冲突",
+    "向秘书长说明理由并保持礼貌，不把拒绝变成公开指控",
+    "主角保住了公开身份的独立性，沙洲上任从一开始就带有观察和防御色彩"
+  ],
+  "ending_change": "主角保住了公开身份的独立性，沙洲上任从一开始就带有观察和防御色彩",
+  "cost_or_constraint": "本批已完整读取章节源文首轮；抽象卡不复制原文，仍待独立二审与人工复核。",
+  "next_pressure": "迎接他的班子将以冷淡或敌意测试他",
+  "generalizable_rule_candidate": "程序化解释能减少拒绝礼遇带来的无谓冲突",
+  "coverage_method": "full_source_chapter_read_first_pass",
+  "source_read_coverage": 1,
+  "source_lines_read": 89,
+  "source_chars_read": 2273,
+  "source_blocks": [
+    {
+      "start_line": 184436,
+      "end_line": 184524,
+      "status": "read_and_analyzed_first_pass"
+    }
+  ],
+  "evidence_refs": [
+    {
+      "start_line": 184436,
+      "end_line": 184524,
+      "abstract_evidence": "完整章节正文已读取；本卡依据章节全段的起始状态、行动选择、对抗反应与结束状态抽象。"
+    }
+  ],
+  "not_for_training": true
+}
