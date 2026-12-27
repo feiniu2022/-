@@ -1,0 +1,83 @@
+{
+  "qa_type": "independent_qa_summary",
+  "qa_version": "independent_qa_v1",
+  "book_id": "FQ_7501902210347830334",
+  "range": [
+    171,
+    190
+  ],
+  "chapters_expected": 20,
+  "chapters_reviewed": 20,
+  "branch": "distill-book02-20261228",
+  "qa_base_commit": "80fd0e301e38223fdc1b2b4ed0858b3e95b1d9e8",
+  "source": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a"
+  },
+  "compared_audit_batch": "candidates/FQ_7501902210347830334/semantic_review/batch_0151_0180.json",
+  "status_counts": {
+    "verified": 0,
+    "needs_revision": 19,
+    "source_conflict": 1,
+    "failed": 0
+  },
+  "source_refs_verified": 19,
+  "source_conflict_chapters": [
+    180
+  ],
+  "semantic_audits_supported": 20,
+  "training_eligible": false,
+  "original_cards_modified": false,
+  "failed_chapters": [],
+  "needs_revision_chapters": [
+    171,
+    172,
+    173,
+    174,
+    175,
+    176,
+    177,
+    178,
+    179,
+    181,
+    182,
+    183,
+    184,
+    185,
+    186,
+    187,
+    188,
+    189
+  ],
+  "notes": [
+    "CH171–190逐章读取授权源main blob并对照首轮chapter_card与primary audit；除CH180外，source_refs行范围均精确且未跨章。",
+    "CH180原chapter_card source_refs为16278–16277（倒置）；正文与primary audit实际范围为16278–16378，独立核验保留source_conflict并未修卡。",
+    "20章primary audit的事件方向均得到正文上下文支持；原卡均未覆盖完整的主动选择、阻力、收益/代价、关系/信息变化、章末/下一压力、知情边界字段。",
+    "CH171–190仅写抽象结构与审计证据，不复制长原文；本目录不进入正式训练库。"
+  ],
+  "files": [
+    "candidates/FQ_7501902210347830334/independent_qa/FQ_7501902210347830334_CH_0171.json",
+    "candidates/FQ_7501902210347830334/independent_qa/FQ_7501902210347830334_CH_0172.json",
+    "candidates/FQ_7501902210347830334/independent_qa/FQ_7501902210347830334_CH_0173.json",
+    "candidates/FQ_7501902210347830334/independent_qa/FQ_7501902210347830334_CH_0174.json",
+    "candidates/FQ_7501902210347830334/independent_qa/FQ_7501902210347830334_CH_0175.json",
+    "candidates/FQ_7501902210347830334/independent_qa/FQ_7501902210347830334_CH_0176.json",
+    "candidates/FQ_7501902210347830334/independent_qa/FQ_7501902210347830334_CH_0177.json",
+    "candidates/FQ_7501902210347830334/independent_qa/FQ_7501902210347830334_CH_0178.json",
+    "candidates/FQ_7501902210347830334/independent_qa/FQ_7501902210347830334_CH_0179.json",
+    "candidates/FQ_7501902210347830334/independent_qa/FQ_7501902210347830334_CH_0180.json",
+    "candidates/FQ_7501902210347830334/independent_qa/FQ_7501902210347830334_CH_0181.json",
+    "candidates/FQ_7501902210347830334/independent_qa/FQ_7501902210347830334_CH_0182.json",
+    "candidates/FQ_7501902210347830334/independent_qa/FQ_7501902210347830334_CH_0183.json",
+    "candidates/FQ_7501902210347830334/independent_qa/FQ_7501902210347830334_CH_0184.json",
+    "candidates/FQ_7501902210347830334/independent_qa/FQ_7501902210347830334_CH_0185.json",
+    "candidates/FQ_7501902210347830334/independent_qa/FQ_7501902210347830334_CH_0186.json",
+    "candidates/FQ_7501902210347830334/independent_qa/FQ_7501902210347830334_CH_0187.json",
+    "candidates/FQ_7501902210347830334/independent_qa/FQ_7501902210347830334_CH_0188.json",
+    "candidates/FQ_7501902210347830334/independent_qa/FQ_7501902210347830334_CH_0189.json",
+    "candidates/FQ_7501902210347830334/independent_qa/FQ_7501902210347830334_CH_0190.json",
+    "candidates/FQ_7501902210347830334/independent_qa/summary_0171_0190.json"
+  ]
+}
