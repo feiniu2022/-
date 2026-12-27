@@ -11,21 +11,22 @@
     "structural_cards_regenerated": false,
     "reviewed_ranges": [
       "1-30",
-      "31-60"
+      "31-60",
+      "61-90"
     ],
-    "total_reviewed": 60
+    "total_reviewed": 90
   },
   "review": {
-    "semantic_cards_written": 60,
+    "semantic_cards_written": 90,
     "semantic_review_status": "completed",
     "reviewer": "subagent semantic review pass",
     "model_identity": "not_asserted",
     "independent_second_model_review": "pending",
     "raw_text_copied": false,
-    "model_review_status": "completed_first60"
+    "model_review_status": "completed_first90"
   },
   "audit": {
-    "structural_cards_with_semantic_audit": 60,
+    "structural_cards_with_semantic_audit": 90,
     "structural_fidelity": "low_to_medium",
     "common_defects": [
       "generic template beats",
@@ -41,17 +42,22 @@
       "34-38专项资金与行政合规",
       "41-45被安排婚姻/权力压力",
       "46-49医疗借款与关系边界",
-      "56-60火灾安全、疑似纵火与停职责任"
+      "56-60火灾安全、疑似纵火与停职责任",
+      "61-65处分/纵火证据与媒体伦理",
+      "68-72破格任命/修路民生责任",
+      "75-79关系权力差、秘密亲密与离别",
+      "81-88记者偷拍、强迫留宿和采访交换",
+      "89-90班子洗牌、权力交易与项目阻断"
     ]
   },
   "coverage": {
-    "reviewed": 60,
+    "reviewed": 90,
     "failed": 0,
-    "remaining_chapters": 3572
+    "remaining_chapters": 3542
   },
-  "status": "partial_semantic_review_first60_completed",
+  "status": "partial_semantic_review_first90_completed",
   "next_step": "Continue semantic review in bounded batches and run independent second-model or human quality check before marking book semantic_complete.",
-  "updated_at": "2026-12-27T16:38:22.568Z",
+  "updated_at": "2026-12-27T16:43:36.160Z",
   "model_review_status": "completed_first30",
   "batches": [
     {
@@ -68,6 +74,24 @@
         "41-45被安排婚姻/权力压力",
         "46-49医疗借款与关系边界",
         "56-60火灾安全、疑似纵火与停职责任"
+      ],
+      "status": "completed_needs_independent_second_pass"
+    },
+    {
+      "batch": "61-90",
+      "reviewed": 30,
+      "failed": 0,
+      "model_review_status": "completed",
+      "model_identity": "not_asserted",
+      "independent_review": "pending",
+      "structural_cards_reused": true,
+      "semantic_cards_regenerated": false,
+      "high_priority_flags": [
+        "61-65处分/纵火证据与媒体伦理",
+        "68-72破格任命/修路民生责任",
+        "75-79关系权力差、秘密亲密与离别",
+        "81-88记者偷拍、强迫留宿和采访交换",
+        "89-90班子洗牌、权力交易与项目阻断"
       ],
       "status": "completed_needs_independent_second_pass"
     }
