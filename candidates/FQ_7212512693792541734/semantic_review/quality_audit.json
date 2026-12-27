@@ -21,21 +21,22 @@
       "241-270",
       "271-300",
       "301-330",
-      "331-360"
+      "331-360",
+      "361-390"
     ],
-    "total_reviewed": 360
+    "total_reviewed": 390
   },
   "review": {
-    "semantic_cards_written": 360,
+    "semantic_cards_written": 390,
     "semantic_review_status": "completed",
     "reviewer": "subagent semantic review pass",
     "model_identity": "not_asserted",
     "independent_second_model_review": "pending",
     "raw_text_copied": false,
-    "model_review_status": "completed_first360"
+    "model_review_status": "completed_first390"
   },
   "audit": {
-    "structural_cards_with_semantic_audit": 360,
+    "structural_cards_with_semantic_audit": 390,
     "structural_fidelity": "low_to_medium",
     "common_defects": [
       "generic template beats",
@@ -100,18 +101,23 @@
       "331-338矿难现场、七人死亡、暴力阻挡、封矿与证据保全",
       "339-346家庭财产冲突、停职后救灾、黄玉杰阻挠与证据转交",
       "347-350联合调查、旧手机视频、公安内鬼怀疑、情感边界与证人保护",
-      "351-360刺杀、旧手机被夺、伤后隔离、联合调查和组织保护"
+      "351-360刺杀、旧手机被夺、伤后隔离、联合调查和组织保护",
+      "361-365收网复职、大清洗、方凯与王金龙落网、机构重建",
+      "366-370恢复信心、梅塘危房、视频证据、升迁与情感断联",
+      "371-375常态化治理、五人小组、资源协调、人事推荐与黄越视察",
+      "376-380拆危房引发的群众责任、项目资金、钓鱼缓和关系和人事暗线",
+      "381-390县级权力重组、政治关系经营、矿山代理风险、春节孤独与谢家情感边界"
     ]
   },
   "coverage": {
-    "reviewed": 360,
+    "reviewed": 390,
     "failed": 0,
-    "remaining_chapters": 3272
+    "remaining_chapters": 3242
   },
-  "status": "partial_semantic_review_first360_completed",
+  "status": "partial_semantic_review_first390_completed",
   "next_step": "Continue semantic review in bounded batches and run independent second-model or human quality check before marking book semantic_complete.",
-  "updated_at": "2026-12-28T00:00:00.000Z",
-  "model_review_status": "completed_first360",
+  "updated_at": "2026-12-28T00:30:00.000Z",
+  "model_review_status": "completed_first390",
   "batches": [
     {
       "batch": "31-60",
@@ -306,6 +312,24 @@
         "339-346家庭财产冲突、停职后救灾、黄玉杰阻挠与证据转交",
         "347-350联合调查、旧手机视频、公安内鬼怀疑、情感边界与证人保护",
         "351-360刺杀、旧手机被夺、伤后隔离、联合调查和组织保护"
+      ],
+      "status": "completed_needs_independent_second_pass"
+    },
+    {
+      "batch": "361-390",
+      "reviewed": 30,
+      "failed": 0,
+      "model_review_status": "completed",
+      "model_identity": "not_asserted",
+      "independent_review": "pending",
+      "structural_cards_reused": true,
+      "semantic_cards_regenerated": false,
+      "high_priority_flags": [
+        "361-365收网复职、大清洗、方凯与王金龙落网、机构重建",
+        "366-370恢复信心、梅塘危房、视频证据、升迁与情感断联",
+        "371-375常态化治理、五人小组、资源协调、人事推荐与黄越视察",
+        "376-380拆危房引发的群众责任、项目资金、钓鱼缓和关系和人事暗线",
+        "381-390县级权力重组、政治关系经营、矿山代理风险、春节孤独与谢家情感边界"
       ],
       "status": "completed_needs_independent_second_pass"
     }
