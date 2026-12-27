@@ -1,0 +1,37 @@
+{
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0561",
+  "physical_sequence": 561,
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "chapter_first_line": 50967,
+    "chapter_last_line": 51057,
+    "evidence_lines": [
+      50977,
+      50997,
+      51017,
+      51053
+    ]
+  },
+  "comparison": {
+    "candidate_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0561.json",
+    "candidate_commit": "09248c2d04ca62967d23967b92de1a0ca5a36271",
+    "baseline_status": "candidate_needs_model_review"
+  },
+  "observed": {
+    "perspective_or_decision_owner": "李修远／苏启宏／苏子莹",
+    "choice_and_obstacle": "李修远在档案袋照片中认出苏启宏与苏子莹的相貌关联，确认其为省委组织部常务副部长之女；他没有立刻对苏子莹表白或透露调查。",
+    "consequence_or_change": "主角的婚恋选择获得巨大政治收益可能，也增加被高层家庭拒绝或压制的风险。"
+  },
+  "interpretation": {
+    "certainty_boundary_or_cost": "苏启宏对女儿伴侣的态度未知，不能把高干背景等同于支持。",
+    "possible_writing_rule": "让证据确认同时提高收益和风险，而非单向升级。"
+  },
+  "verification_scope": "本批按完整章节范围定位来源证据；语义判断是有来源的初审，不是逐句独立二审。",
+  "review_status": "primary_source_evidence_audit",
+  "independent_review": "pending",
+  "training_eligible": false,
+  "human_approved": false
+}
