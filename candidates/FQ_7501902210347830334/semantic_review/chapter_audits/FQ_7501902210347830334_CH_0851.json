@@ -1,0 +1,38 @@
+{
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0851",
+  "physical_sequence": 851,
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "chapter_first_line": 75453,
+    "chapter_last_line": 75535,
+    "evidence_lines": [
+      75455,
+      75473,
+      75494,
+      75530,
+      75534
+    ]
+  },
+  "comparison": {
+    "candidate_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0851.json",
+    "candidate_commit": "09248c2d04ca62967d23967b92de1a0ca5a36271",
+    "baseline_status": "candidate_needs_model_review"
+  },
+  "observed": {
+    "perspective_or_decision_owner": "李修远向苏子莹解释自己在省城等了两天，随后回镇里部署煤林村二期竣工仪式，要求十月二十日完工、二十一日举行仪式。",
+    "choice_and_obstacle": "主角选择把私人惊喜和公共项目同时推进；阻力是工程截止日期与感情安排竞争时间。",
+    "consequence_or_change": "苏子莹的阴霾消散，工程进入最后倒计时。"
+  },
+  "interpretation": {
+    "certainty_boundary_or_cost": "工程能否按时完成仍是承诺，不是已经验收的结果。",
+    "possible_writing_rule": "让私人关系的推进与公共目标共享时间压力。"
+  },
+  "verification_scope": "本批按完整章节范围和实际标题行定位来源证据；语义判断是有来源的初审，不是逐句独立二审，也不是外部模型结论。",
+  "review_status": "primary_source_evidence_audit",
+  "independent_review": "pending",
+  "training_eligible": false,
+  "human_approved": false
+}

@@ -1,0 +1,38 @@
+{
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0849",
+  "physical_sequence": 849,
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "chapter_first_line": 75263,
+    "chapter_last_line": 75355,
+    "evidence_lines": [
+      75265,
+      75286,
+      75309,
+      75350,
+      75354
+    ]
+  },
+  "comparison": {
+    "candidate_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0849.json",
+    "candidate_commit": "09248c2d04ca62967d23967b92de1a0ca5a36271",
+    "baseline_status": "candidate_needs_model_review"
+  },
+  "observed": {
+    "perspective_or_decision_owner": "陈芊芊指出互相喜欢却不表白的矛盾，并猜测李修远可能顾虑仕途",
+    "choice_and_obstacle": "苏子莹选择相信李修远而不透露自己的家庭背景；阻力是“门当户对/利用关系”的猜疑。",
+    "consequence_or_change": "怀疑没有被彻底解决，但接站行动给出新的事实检验机会。"
+  },
+  "interpretation": {
+    "certainty_boundary_or_cost": "苏子莹的信任是主观判断，不能当作李修远动机已被证实。",
+    "possible_writing_rule": "把价值质疑放在行动之前，让下一章的行动承担证明功能。"
+  },
+  "verification_scope": "本批按完整章节范围和实际标题行定位来源证据；语义判断是有来源的初审，不是逐句独立二审，也不是外部模型结论。",
+  "review_status": "primary_source_evidence_audit",
+  "independent_review": "pending",
+  "training_eligible": false,
+  "human_approved": false
+}

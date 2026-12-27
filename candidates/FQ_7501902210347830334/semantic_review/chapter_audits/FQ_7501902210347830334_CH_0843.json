@@ -1,0 +1,38 @@
+{
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0843",
+  "physical_sequence": 843,
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "chapter_first_line": 74725,
+    "chapter_last_line": 74819,
+    "evidence_lines": [
+      74727,
+      74748,
+      74772,
+      74814,
+      74818
+    ]
+  },
+  "comparison": {
+    "candidate_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0843.json",
+    "candidate_commit": "09248c2d04ca62967d23967b92de1a0ca5a36271",
+    "baseline_status": "candidate_needs_model_review"
+  },
+  "observed": {
+    "perspective_or_decision_owner": "国庆期间李修远持续关注梅林村工程，约见财政、工商系统朋友并给云彦昌夫妇送中秋礼",
+    "choice_and_obstacle": "主角主动错峰拜访、控制进入顺序并用隐晦措辞表达亲近；阻力是领导家宾客拥挤和拜访礼节。",
+    "consequence_or_change": "云彦昌夫妇对李修远的态度明显亲近，李博阳感到待遇差距。"
+  },
+  "interpretation": {
+    "certainty_boundary_or_cost": "礼物表达的是关系信号，不等于已获得正式职务承诺。",
+    "possible_writing_rule": "让资源经营通过时间、措辞和场面顺序体现，而非只写送礼结果。"
+  },
+  "verification_scope": "本批按完整章节范围和实际标题行定位来源证据；语义判断是有来源的初审，不是逐句独立二审，也不是外部模型结论。",
+  "review_status": "primary_source_evidence_audit",
+  "independent_review": "pending",
+  "training_eligible": false,
+  "human_approved": false
+}

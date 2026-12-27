@@ -1,0 +1,38 @@
+{
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0848",
+  "physical_sequence": 848,
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "chapter_first_line": 75176,
+    "chapter_last_line": 75262,
+    "evidence_lines": [
+      75178,
+      75197,
+      75219,
+      75257,
+      75261
+    ]
+  },
+  "comparison": {
+    "candidate_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0848.json",
+    "candidate_commit": "09248c2d04ca62967d23967b92de1a0ca5a36271",
+    "baseline_status": "candidate_needs_model_review"
+  },
+  "observed": {
+    "perspective_or_decision_owner": "苏子莹离开父母准备返程，与闺蜜陈芊芊吃饭",
+    "choice_and_obstacle": "苏子莹选择暂时隐瞒关系并准备继续观察；阻力是闺蜜的追问和家庭团聚后的离别情绪。",
+    "consequence_or_change": "她的期待被明确为“想见李修远”，但关系仍未正式命名。"
+  },
+  "interpretation": {
+    "certainty_boundary_or_cost": "闺蜜关于李修远的评价只是提出疑问，不是故事事实。",
+    "possible_writing_rule": "让旁观者的追问暴露主角不愿说出口的情绪。"
+  },
+  "verification_scope": "本批按完整章节范围和实际标题行定位来源证据；语义判断是有来源的初审，不是逐句独立二审，也不是外部模型结论。",
+  "review_status": "primary_source_evidence_audit",
+  "independent_review": "pending",
+  "training_eligible": false,
+  "human_approved": false
+}

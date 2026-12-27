@@ -1,0 +1,38 @@
+{
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0852",
+  "physical_sequence": 852,
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "chapter_first_line": 75536,
+    "chapter_last_line": 75616,
+    "evidence_lines": [
+      75538,
+      75556,
+      75576,
+      75611,
+      75615
+    ]
+  },
+  "comparison": {
+    "candidate_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0852.json",
+    "candidate_commit": "09248c2d04ca62967d23967b92de1a0ca5a36271",
+    "baseline_status": "candidate_needs_model_review"
+  },
+  "observed": {
+    "perspective_or_decision_owner": "李修远向张兴国汇报竣工方案并得到支持，回梅林村核对新房、粉刷和搬迁进度，确定十九、二十日搬家。",
+    "choice_and_obstacle": "主角主动把方案转成工地节点并亲自盯进度；阻力是十余天工期、交付和竣工仪式并行。",
+    "consequence_or_change": "村民搬迁和外墙粉刷进入可量化阶段，二期工程接近收尾。"
+  },
+  "interpretation": {
+    "certainty_boundary_or_cost": "周建中的进度判断是现场估计，仍需后续竣工验证。",
+    "possible_writing_rule": "把大目标拆成日期、房屋、搬迁等可核验节点。"
+  },
+  "verification_scope": "本批按完整章节范围和实际标题行定位来源证据；语义判断是有来源的初审，不是逐句独立二审，也不是外部模型结论。",
+  "review_status": "primary_source_evidence_audit",
+  "independent_review": "pending",
+  "training_eligible": false,
+  "human_approved": false
+}

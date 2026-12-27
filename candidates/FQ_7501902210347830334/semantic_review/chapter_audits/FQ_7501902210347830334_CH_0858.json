@@ -1,0 +1,38 @@
+{
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0858",
+  "physical_sequence": 858,
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "chapter_first_line": 76010,
+    "chapter_last_line": 76108,
+    "evidence_lines": [
+      76012,
+      76034,
+      76059,
+      76103,
+      76107
+    ]
+  },
+  "comparison": {
+    "candidate_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0858.json",
+    "candidate_commit": "09248c2d04ca62967d23967b92de1a0ca5a36271",
+    "baseline_status": "candidate_needs_model_review"
+  },
+  "observed": {
+    "perspective_or_decision_owner": "李修远带领导走访新居，准备米油红包和村民接待",
+    "choice_and_obstacle": "主角把物资、话术和群众动线一起设计；阻力是领导走访的尴尬与现场秩序。",
+    "consequence_or_change": "领导满意，媒体拍下热烈场面，竣工仪式的公共叙事达到高潮。"
+  },
+  "interpretation": {
+    "certainty_boundary_or_cost": "群众热情既有真实参与也有安排成分，不能全部当自发民意。",
+    "possible_writing_rule": "区分自发反应与组织动员，保留两者叠加产生的效果。"
+  },
+  "verification_scope": "本批按完整章节范围和实际标题行定位来源证据；语义判断是有来源的初审，不是逐句独立二审，也不是外部模型结论。",
+  "review_status": "primary_source_evidence_audit",
+  "independent_review": "pending",
+  "training_eligible": false,
+  "human_approved": false
+}

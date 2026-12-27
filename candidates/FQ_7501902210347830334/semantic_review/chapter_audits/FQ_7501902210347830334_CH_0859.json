@@ -1,0 +1,38 @@
+{
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0859",
+  "physical_sequence": 859,
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "chapter_first_line": 76109,
+    "chapter_last_line": 76185,
+    "evidence_lines": [
+      76111,
+      76128,
+      76147,
+      76180,
+      76184
+    ]
+  },
+  "comparison": {
+    "candidate_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0859.json",
+    "candidate_commit": "09248c2d04ca62967d23967b92de1a0ca5a36271",
+    "baseline_status": "candidate_needs_model_review"
+  },
+  "observed": {
+    "perspective_or_decision_owner": "李修远把梅林村历史、生态方向与二期竣工绑定，组织村民大会将“煤林村”恢复为“梅林村”，现场全票通过。",
+    "choice_and_obstacle": "主角选择用历史文脉为项目收束并推动正式表决；阻力是旧称沿用、法定程序和到会人数。",
+    "consequence_or_change": "村名全票更改，公共工程获得身份与价值上的新终点。"
+  },
+  "interpretation": {
+    "certainty_boundary_or_cost": "章节只写现场表决通过，后续行政备案流程仍未完成。",
+    "possible_writing_rule": "让阶段高潮同时改变物理环境和集体身份。"
+  },
+  "verification_scope": "本批按完整章节范围和实际标题行定位来源证据；语义判断是有来源的初审，不是逐句独立二审，也不是外部模型结论。",
+  "review_status": "primary_source_evidence_audit",
+  "independent_review": "pending",
+  "training_eligible": false,
+  "human_approved": false
+}

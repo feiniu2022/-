@@ -1,0 +1,38 @@
+{
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0866",
+  "physical_sequence": 866,
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "chapter_first_line": 76674,
+    "chapter_last_line": 76758,
+    "evidence_lines": [
+      76676,
+      76695,
+      76716,
+      76753,
+      76757
+    ]
+  },
+  "comparison": {
+    "candidate_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0866.json",
+    "candidate_commit": "09248c2d04ca62967d23967b92de1a0ca5a36271",
+    "baseline_status": "candidate_needs_model_review"
+  },
+  "observed": {
+    "perspective_or_decision_owner": "李修远主持二期工程总结和善后，安排改名报送、取暖、物资分配、托人回馈与领导植树维护，随后赶赴县里准备晚餐。",
+    "choice_and_obstacle": "主角把成功仪式转成可复盘、可收尾的任务清单；阻力是项目后续手续和私人约会时间冲突。",
+    "consequence_or_change": "二期工程的公共叙事和实际收尾被分开处理，表白晚餐仍待执行。"
+  },
+  "interpretation": {
+    "certainty_boundary_or_cost": "“托人”是安排群众气氛的叙事信息，不代表所有群众反应都是虚假。",
+    "possible_writing_rule": "成功后立刻处理善后，避免爽点无后果地结束。"
+  },
+  "verification_scope": "本批按完整章节范围和实际标题行定位来源证据；语义判断是有来源的初审，不是逐句独立二审，也不是外部模型结论。",
+  "review_status": "primary_source_evidence_audit",
+  "independent_review": "pending",
+  "training_eligible": false,
+  "human_approved": false
+}

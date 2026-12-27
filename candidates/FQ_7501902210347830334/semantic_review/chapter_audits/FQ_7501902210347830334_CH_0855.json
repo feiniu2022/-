@@ -1,0 +1,38 @@
+{
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0855",
+  "physical_sequence": 855,
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "chapter_first_line": 75781,
+    "chapter_last_line": 75863,
+    "evidence_lines": [
+      75783,
+      75801,
+      75822,
+      75858,
+      75862
+    ]
+  },
+  "comparison": {
+    "candidate_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0855.json",
+    "candidate_commit": "09248c2d04ca62967d23967b92de1a0ca5a36271",
+    "baseline_status": "candidate_needs_model_review"
+  },
+  "observed": {
+    "perspective_or_decision_owner": "县领导车队到达，李修远提前分配迎接站位并把握开门、称呼等礼节",
+    "choice_and_obstacle": "主角选择用细节和信息排序避免迎接混乱；阻力是多位领导同时到场、位置和礼节容易冲突。",
+    "consequence_or_change": "接待顺利，李修远获得领导对其辛苦和项目的正面预期。"
+  },
+  "interpretation": {
+    "certainty_boundary_or_cost": "车上评价是领导印象，不等于正式考核结论。",
+    "possible_writing_rule": "把权力场面的推进写成动作顺序和礼节选择。"
+  },
+  "verification_scope": "本批按完整章节范围和实际标题行定位来源证据；语义判断是有来源的初审，不是逐句独立二审，也不是外部模型结论。",
+  "review_status": "primary_source_evidence_audit",
+  "independent_review": "pending",
+  "training_eligible": false,
+  "human_approved": false
+}

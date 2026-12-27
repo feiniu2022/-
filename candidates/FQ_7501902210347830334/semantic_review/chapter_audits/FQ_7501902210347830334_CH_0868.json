@@ -1,0 +1,38 @@
+{
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0868",
+  "physical_sequence": 868,
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "chapter_first_line": 76848,
+    "chapter_last_line": 76922,
+    "evidence_lines": [
+      76850,
+      76866,
+      76885,
+      76917,
+      76921
+    ]
+  },
+  "comparison": {
+    "candidate_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0868.json",
+    "candidate_commit": "09248c2d04ca62967d23967b92de1a0ca5a36271",
+    "baseline_status": "candidate_needs_model_review"
+  },
+  "observed": {
+    "perspective_or_decision_owner": "苏子莹在黑暗中走向幸福河，看见心形蜡烛",
+    "choice_and_obstacle": "主角选择用精确时间和共同记忆解释感情，而不是直接用一见钟情；阻力是表白前的紧张与苏子莹的疑问。",
+    "consequence_or_change": "苏子莹从失落转为期待，关系进入公开表白的临界点。"
+  },
+  "interpretation": {
+    "certainty_boundary_or_cost": "相识天数与回忆是主角叙述，仍需由双方共同确认。",
+    "possible_writing_rule": "用可验证的共同时间线提高情感承诺的可信度。"
+  },
+  "verification_scope": "本批按完整章节范围和实际标题行定位来源证据；语义判断是有来源的初审，不是逐句独立二审，也不是外部模型结论。",
+  "review_status": "primary_source_evidence_audit",
+  "independent_review": "pending",
+  "training_eligible": false,
+  "human_approved": false
+}

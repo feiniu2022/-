@@ -1,0 +1,38 @@
+{
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0867",
+  "physical_sequence": 867,
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "chapter_first_line": 76759,
+    "chapter_last_line": 76847,
+    "evidence_lines": [
+      76761,
+      76781,
+      76803,
+      76842,
+      76846
+    ]
+  },
+  "comparison": {
+    "candidate_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0867.json",
+    "candidate_commit": "09248c2d04ca62967d23967b92de1a0ca5a36271",
+    "baseline_status": "candidate_needs_model_review"
+  },
+  "observed": {
+    "perspective_or_decision_owner": "李修远否定王志涛的花哨装饰，改用玫瑰、气球、生日字样和彩灯，并安排停电和亮灯节点",
+    "choice_and_obstacle": "主角主动修正执行者审美并承担布置责任；阻力是时间、天气、停电和苏子莹误以为被忽视。",
+    "consequence_or_change": "表白场地完成，但苏子莹情绪先降到低点，形成释放前的反差。"
+  },
+  "interpretation": {
+    "certainty_boundary_or_cost": "停电/亮灯是主角与供电安排共同造成的场景条件。",
+    "possible_writing_rule": "在高潮前先制造等待和误解，再用可见场景反转情绪。"
+  },
+  "verification_scope": "本批按完整章节范围和实际标题行定位来源证据；语义判断是有来源的初审，不是逐句独立二审，也不是外部模型结论。",
+  "review_status": "primary_source_evidence_audit",
+  "independent_review": "pending",
+  "training_eligible": false,
+  "human_approved": false
+}

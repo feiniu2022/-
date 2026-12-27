@@ -1,0 +1,38 @@
+{
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0850",
+  "physical_sequence": 850,
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "chapter_first_line": 75356,
+    "chapter_last_line": 75452,
+    "evidence_lines": [
+      75358,
+      75380,
+      75404,
+      75447,
+      75451
+    ]
+  },
+  "comparison": {
+    "candidate_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0850.json",
+    "candidate_commit": "09248c2d04ca62967d23967b92de1a0ca5a36271",
+    "baseline_status": "candidate_needs_model_review"
+  },
+  "observed": {
+    "perspective_or_decision_owner": "李修远提前在车站等候，假扮拉客司机用黄塬县路线制造惊喜，接走苏子莹并牵手上车。",
+    "choice_and_obstacle": "主角主动把等待变成现场戏剧性行动；阻力是车站人流和苏子莹可能错过他。",
+    "consequence_or_change": "苏子莹由惊讶转为亲密，前章的猜疑被一次可见投入暂时化解。"
+  },
+  "interpretation": {
+    "certainty_boundary_or_cost": "惊喜缓解的是感情疑虑，不等于所有家庭阻力消失。",
+    "possible_writing_rule": "用可验证行动兑现前章承诺，而不是靠解释打消疑虑。"
+  },
+  "verification_scope": "本批按完整章节范围和实际标题行定位来源证据；语义判断是有来源的初审，不是逐句独立二审，也不是外部模型结论。",
+  "review_status": "primary_source_evidence_audit",
+  "independent_review": "pending",
+  "training_eligible": false,
+  "human_approved": false
+}

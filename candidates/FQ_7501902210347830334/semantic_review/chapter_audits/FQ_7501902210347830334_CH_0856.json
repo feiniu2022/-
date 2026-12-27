@@ -1,0 +1,38 @@
+{
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0856",
+  "physical_sequence": 856,
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "chapter_first_line": 75864,
+    "chapter_last_line": 75942,
+    "evidence_lines": [
+      75866,
+      75883,
+      75903,
+      75937,
+      75941
+    ]
+  },
+  "comparison": {
+    "candidate_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0856.json",
+    "candidate_commit": "09248c2d04ca62967d23967b92de1a0ca5a36271",
+    "baseline_status": "candidate_needs_model_review"
+  },
+  "observed": {
+    "perspective_or_decision_owner": "侯鹏扑空没有接到云彦昌，李修远带领导按三处路线参观并得到俞宏宇称赞",
+    "choice_and_obstacle": "主角利用出发信息优势安排接待和导览；阻力是侯鹏的权力反弹及多方领导的注意力。",
+    "consequence_or_change": "李修远成为公开导览者，侯鹏的边缘化被现场所有人看见。"
+  },
+  "interpretation": {
+    "certainty_boundary_or_cost": "侯鹏被羞辱的主观感受不能直接证明李修远故意陷害。",
+    "possible_writing_rule": "用信息差造成可见的权力位置变化，而非只写口头冲突。"
+  },
+  "verification_scope": "本批按完整章节范围和实际标题行定位来源证据；语义判断是有来源的初审，不是逐句独立二审，也不是外部模型结论。",
+  "review_status": "primary_source_evidence_audit",
+  "independent_review": "pending",
+  "training_eligible": false,
+  "human_approved": false
+}

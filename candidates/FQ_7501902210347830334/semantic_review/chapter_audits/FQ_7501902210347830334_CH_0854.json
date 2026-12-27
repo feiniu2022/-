@@ -1,0 +1,38 @@
+{
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0854",
+  "physical_sequence": 854,
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "chapter_first_line": 75694,
+    "chapter_last_line": 75780,
+    "evidence_lines": [
+      75696,
+      75715,
+      75737,
+      75775,
+      75779
+    ]
+  },
+  "comparison": {
+    "candidate_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0854.json",
+    "candidate_commit": "09248c2d04ca62967d23967b92de1a0ca5a36271",
+    "baseline_status": "candidate_needs_model_review"
+  },
+  "observed": {
+    "perspective_or_decision_owner": "李修远召集指导小组和村干部细化竣工仪式，安排领导走访、物品、流程和现场清理，并故意把路灯亮灯延后到表白夜。",
+    "choice_and_obstacle": "主角用极细的清单控制公共叙事，同时把项目设施转为感情场景；阻力是流程复杂、领导到场和苏子莹的期待。",
+    "consequence_or_change": "竣工仪式准备完毕，表白夜的灯光条件被保留；侯鹏的敌意仍未处理。"
+  },
+  "interpretation": {
+    "certainty_boundary_or_cost": "延后亮灯是主角安排，不是自然停电；侯鹏威胁仍属于主角判断。",
+    "possible_writing_rule": "把同一资源在公共成果和私人情感中建立因果连接。"
+  },
+  "verification_scope": "本批按完整章节范围和实际标题行定位来源证据；语义判断是有来源的初审，不是逐句独立二审，也不是外部模型结论。",
+  "review_status": "primary_source_evidence_audit",
+  "independent_review": "pending",
+  "training_eligible": false,
+  "human_approved": false
+}
