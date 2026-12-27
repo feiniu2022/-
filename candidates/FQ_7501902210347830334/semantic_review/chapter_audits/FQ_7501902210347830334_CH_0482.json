@@ -1,0 +1,37 @@
+{
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0482",
+  "physical_sequence": 482,
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "chapter_first_line": 44490,
+    "chapter_last_line": 44578,
+    "evidence_lines": [
+      44500,
+      44520,
+      44540,
+      44574
+    ]
+  },
+  "comparison": {
+    "candidate_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0482.json",
+    "candidate_commit": "09248c2d04ca62967d23967b92de1a0ca5a36271",
+    "baseline_status": "candidate_needs_model_review"
+  },
+  "observed": {
+    "perspective_or_decision_owner": "李修远／王志涛／卢婷",
+    "choice_and_obstacle": "李修远坚持把相亲包装成生活事务，王志涛据此赴约；同时他在心里把卢振海是否会因女儿关系转向支持纳入盘算。",
+    "consequence_or_change": "王志涛与卢婷形成初步好感，李修远获得等待卢振海态度变化的潜在关系杠杆；煤林村工程仍由周建中汇报。"
+  },
+  "interpretation": {
+    "certainty_boundary_or_cost": "王志涛是否真与卢婷发展尚未确定；李修远“主观无利用”与客观政治收益并存，是叙事解释而非可核事实。",
+    "possible_writing_rule": "让角色的道德自我解释与客观后果错位，制造人情世故张力。"
+  },
+  "verification_scope": "本批按完整章节范围定位来源证据；语义判断是有来源的初审，不是逐句独立二审。",
+  "review_status": "primary_source_evidence_audit",
+  "independent_review": "pending",
+  "training_eligible": false,
+  "human_approved": false
+}
