@@ -1,0 +1,1340 @@
+{
+  "batch_id": "semantic-review-121-150",
+  "book_id": "FQ_7670623561408597016",
+  "source_sha": "16b9dc5f2cf5116606fe3f0d7b15c1815282f27d",
+  "source_ref": "main",
+  "scope": {
+    "chapter_start": 121,
+    "chapter_end": 150,
+    "chapter_count": 30
+  },
+  "standard": {
+    "checks": [
+      "前后因果链",
+      "主角主动选择",
+      "阻力与代价",
+      "章末状态变化",
+      "信息隔离",
+      "追读钩子",
+      "与既有章节卡一致",
+      "调研/审批/财政/国企改革程序边界"
+    ],
+    "output_policy": "只存抽象结构，不复制正文、独特对白或长段落",
+    "semantic_model_reviewed": false,
+    "note": "这是结构化语义审计，不冒称外部模型或人工编辑终审。"
+  },
+  "chapters": [
+    {
+      "book_id": "FQ_7670623561408597016",
+      "chapter_no": 121,
+      "chapter_key": "ch_0121",
+      "title": "不好说",
+      "card_ref": {
+        "file": "candidates/FQ_7670623561408597016/chapter_cards.jsonl",
+        "line": 121,
+        "card_sha": "c03851b9e2d96328556501629687a7090d8ef9bd"
+      },
+      "semantic_review": {
+        "chapter_function": "高层视察与信息压力",
+        "prior_state": "主角回到机关后处于高层调研和地方成果被审视的环境",
+        "trigger": "调研人员安检、座次和谈话显示这不是普通考察",
+        "protagonist_choice": "保持克制并准备谈地方真实情况",
+        "resistance": "高层视察既带来机会也带来不能随便说话的政治压力",
+        "immediate_result": "主角开始在调研中提供真实基层信息",
+        "next_pressure": "领导如何处理听到的下层问题",
+        "agency": "主动",
+        "information_control": {
+          "reader_can_confirm": [
+            "主角当前目标与本章主要阻力",
+            "本章行动造成的直接变化"
+          ],
+          "protagonist_advantage": "主角拥有岗位身份、基层成果、组织关系或项目经验中的至少一项主动资源",
+          "intentionally_unresolved": "高"
+        },
+        "reader_pull": {
+          "hook": "高",
+          "score": 3,
+          "reason": "章末保留可验证的审批、改革、任用或利益冲突压力，推动后续行动"
+        },
+        "quality_flags": [
+          "本批复核未保存正文原句，仅保留抽象因果结构",
+          "本章状态与前序章节存在可追踪连接",
+          "未发现需要单独阻断的结构性问题"
+        ],
+        "confidence": "需复核视察主体、权限和谈话信息边界",
+        "followup": null,
+        "review_status": "reviewed"
+      }
+    },
+    {
+      "book_id": "FQ_7670623561408597016",
+      "chapter_no": 122,
+      "chapter_key": "ch_0122",
+      "title": "不聋不瞎当不了家",
+      "card_ref": {
+        "file": "candidates/FQ_7670623561408597016/chapter_cards.jsonl",
+        "line": 122,
+        "card_sha": "c03851b9e2d96328556501629687a7090d8ef9bd"
+      },
+      "semantic_review": {
+        "chapter_function": "沉默与责任",
+        "prior_state": "主角意识到地方问题不能全部公开直说",
+        "trigger": "高层以不聋不瞎的隐喻讨论何时处理、何时暂缓",
+        "protagonist_choice": "主角在真实反馈和组织纪律之间选择合适表达",
+        "resistance": "行政决策存在时机、层级和责任考量",
+        "immediate_result": "主角被要求讲述家乡情况，进入高层信息链",
+        "next_pressure": "家乡视察与资源使用核查",
+        "agency": "主动",
+        "information_control": {
+          "reader_can_confirm": [
+            "主角当前目标与本章主要阻力",
+            "本章行动造成的直接变化"
+          ],
+          "protagonist_advantage": "主角拥有岗位身份、基层成果、组织关系或项目经验中的至少一项主动资源",
+          "intentionally_unresolved": "“缓一缓”是策略性时机还是对问题的拖延"
+        },
+        "reader_pull": {
+          "hook": "“缓一缓”是策略性时机还是对问题的拖延",
+          "score": 4,
+          "reason": "章末保留可验证的审批、改革、任用或利益冲突压力，推动后续行动"
+        },
+        "quality_flags": [
+          "本批复核未保存正文原句，仅保留抽象因果结构",
+          "本章状态与前序章节存在可追踪连接",
+          "未发现需要单独阻断的结构性问题"
+        ],
+        "confidence": "高",
+        "followup": null,
+        "review_status": "reviewed"
+      }
+    },
+    {
+      "book_id": "FQ_7670623561408597016",
+      "chapter_no": 123,
+      "chapter_key": "ch_0123",
+      "title": "不认识了",
+      "card_ref": {
+        "file": "candidates/FQ_7670623561408597016/chapter_cards.jsonl",
+        "line": 123,
+        "card_sha": "c03851b9e2d96328556501629687a7090d8ef9bd"
+      },
+      "semantic_review": {
+        "chapter_function": "家乡视察",
+        "prior_state": "主角随高层回到家乡并被安排近距离介绍地方",
+        "trigger": "领导通过随行、餐饮和日常观察判断基层发展",
+        "protagonist_choice": "主角提供家乡实际信息，不把成绩包装成个人功劳",
+        "resistance": "高层观察与地方接待、生活标准和真实民情之间有距离",
+        "immediate_result": "家乡发展被放进高层视野，主角的私人身份也被看见",
+        "next_pressure": "水库专项核查",
+        "agency": "主动",
+        "information_control": {
+          "reader_can_confirm": [
+            "主角当前目标与本章主要阻力",
+            "本章行动造成的直接变化"
+          ],
+          "protagonist_advantage": "主角拥有岗位身份、基层成果、组织关系或项目经验中的至少一项主动资源",
+          "intentionally_unresolved": "高层看到的地方是否与汇报材料一致"
+        },
+        "reader_pull": {
+          "hook": "高层看到的地方是否与汇报材料一致",
+          "score": 3,
+          "reason": "章末保留可验证的审批、改革、任用或利益冲突压力，推动后续行动"
+        },
+        "quality_flags": [
+          "本批复核未保存正文原句，仅保留抽象因果结构",
+          "本章状态与前序章节存在可追踪连接",
+          "需复核接待规格与主角所处职务"
+        ],
+        "confidence": "中",
+        "followup": "需复核接待规格与主角所处职务",
+        "review_status": "reviewed_with_followup"
+      }
+    },
+    {
+      "book_id": "FQ_7670623561408597016",
+      "chapter_no": 124,
+      "chapter_key": "ch_0124",
+      "title": "层层加码",
+      "card_ref": {
+        "file": "candidates/FQ_7670623561408597016/chapter_cards.jsonl",
+        "line": 124,
+        "card_sha": "c03851b9e2d96328556501629687a7090d8ef9bd"
+      },
+      "semantic_review": {
+        "chapter_function": "灾后资金核查",
+        "prior_state": "调研组准备重新查看红星水库及灾后项目",
+        "trigger": "领导追问专款、工程和二次灾害风险",
+        "protagonist_choice": "主角配合实地核查而不把过去荣誉当作免责",
+        "resistance": "专款使用、工程修复和地方责任同时受审",
+        "immediate_result": "水库从个人危机记忆变成公共财政审计对象",
+        "next_pressure": "故地重游与旧人",
+        "agency": "主动",
+        "information_control": {
+          "reader_can_confirm": [
+            "主角当前目标与本章主要阻力",
+            "本章行动造成的直接变化"
+          ],
+          "protagonist_advantage": "主角拥有岗位身份、基层成果、组织关系或项目经验中的至少一项主动资源",
+          "intentionally_unresolved": "灾后投入是否真正落到工程安全上"
+        },
+        "reader_pull": {
+          "hook": "灾后投入是否真正落到工程安全上",
+          "score": 4,
+          "reason": "章末保留可验证的审批、改革、任用或利益冲突压力，推动后续行动"
+        },
+        "quality_flags": [
+          "本批复核未保存正文原句，仅保留抽象因果结构",
+          "本章状态与前序章节存在可追踪连接",
+          "未发现需要单独阻断的结构性问题"
+        ],
+        "confidence": "高",
+        "followup": null,
+        "review_status": "reviewed"
+      }
+    },
+    {
+      "book_id": "FQ_7670623561408597016",
+      "chapter_no": 125,
+      "chapter_key": "ch_0125",
+      "title": "故地重游",
+      "card_ref": {
+        "file": "candidates/FQ_7670623561408597016/chapter_cards.jsonl",
+        "line": 125,
+        "card_sha": "c03851b9e2d96328556501629687a7090d8ef9bd"
+      },
+      "semantic_review": {
+        "chapter_function": "故地重游",
+        "prior_state": "高层车辆进入偏远水库，旧灾害现场重新出现",
+        "trigger": "道路、工程和基层生活状态让主角与过去对照",
+        "protagonist_choice": "帮助调研组看见现场条件和干部执行差距",
+        "resistance": "交通、工程和基层接待让真实情况难以被完全包装",
+        "immediate_result": "旧危机被重新纳入组织检查，主角情绪与职业责任交织",
+        "next_pressure": "老干部和原班子",
+        "agency": "主动",
+        "information_control": {
+          "reader_can_confirm": [
+            "主角当前目标与本章主要阻力",
+            "本章行动造成的直接变化"
+          ],
+          "protagonist_advantage": "主角拥有岗位身份、基层成果、组织关系或项目经验中的至少一项主动资源",
+          "intentionally_unresolved": "过去的灾害是否已经被制度性修复"
+        },
+        "reader_pull": {
+          "hook": "过去的灾害是否已经被制度性修复",
+          "score": 4,
+          "reason": "章末保留可验证的审批、改革、任用或利益冲突压力，推动后续行动"
+        },
+        "quality_flags": [
+          "本批复核未保存正文原句，仅保留抽象因果结构",
+          "本章状态与前序章节存在可追踪连接",
+          "未发现需要单独阻断的结构性问题"
+        ],
+        "confidence": "高",
+        "followup": null,
+        "review_status": "reviewed"
+      }
+    },
+    {
+      "book_id": "FQ_7670623561408597016",
+      "chapter_no": 126,
+      "chapter_key": "ch_0126",
+      "title": "旧人。",
+      "card_ref": {
+        "file": "candidates/FQ_7670623561408597016/chapter_cards.jsonl",
+        "line": 126,
+        "card_sha": "c03851b9e2d96328556501629687a7090d8ef9bd"
+      },
+      "semantic_review": {
+        "chapter_function": "旧人和接班",
+        "prior_state": "调研组与吴有财等基层干部接触，福乡镇迎来外部评价",
+        "trigger": "高层直接询问基层意见，万弘图担心调研结果",
+        "protagonist_choice": "主角安抚地方领导并追问自己离开后的干部安排",
+        "resistance": "高层评价可能影响地方干部和班子稳定",
+        "immediate_result": "调研结果与接班问题连接，主角不再只是被检查者",
+        "next_pressure": "镇党委书记人选",
+        "agency": "主动",
+        "information_control": {
+          "reader_can_confirm": [
+            "主角当前目标与本章主要阻力",
+            "本章行动造成的直接变化"
+          ],
+          "protagonist_advantage": "主角拥有岗位身份、基层成果、组织关系或项目经验中的至少一项主动资源",
+          "intentionally_unresolved": "外部评价会否打破地方已达成的接班默契"
+        },
+        "reader_pull": {
+          "hook": "外部评价会否打破地方已达成的接班默契",
+          "score": 4,
+          "reason": "章末保留可验证的审批、改革、任用或利益冲突压力，推动后续行动"
+        },
+        "quality_flags": [
+          "本批复核未保存正文原句，仅保留抽象因果结构",
+          "本章状态与前序章节存在可追踪连接",
+          "未发现需要单独阻断的结构性问题"
+        ],
+        "confidence": "高",
+        "followup": null,
+        "review_status": "reviewed"
+      }
+    },
+    {
+      "book_id": "FQ_7670623561408597016",
+      "chapter_no": 127,
+      "chapter_key": "ch_0127",
+      "title": "你来谈谈",
+      "card_ref": {
+        "file": "candidates/FQ_7670623561408597016/chapter_cards.jsonl",
+        "line": 127,
+        "card_sha": "c03851b9e2d96328556501629687a7090d8ef9bd"
+      },
+      "semantic_review": {
+        "chapter_function": "空降与纪律",
+        "prior_state": "原先默契的接班安排被省委组织部空降人选打破",
+        "trigger": "高层要求省内自查干部和财政问题",
+        "protagonist_choice": "主角接受组织决定，同时把纳税人资金纪律置于个人关系前",
+        "resistance": "地方利益、干部期待与上级组织权威冲突",
+        "immediate_result": "福乡镇接班被重新洗牌，纪律检查范围扩大",
+        "next_pressure": "返程材料与党校培训",
+        "agency": "主动",
+        "information_control": {
+          "reader_can_confirm": [
+            "主角当前目标与本章主要阻力",
+            "本章行动造成的直接变化"
+          ],
+          "protagonist_advantage": "主角拥有岗位身份、基层成果、组织关系或项目经验中的至少一项主动资源",
+          "intentionally_unresolved": "新任干部能否接住旧项目，省内自查会否扩大"
+        },
+        "reader_pull": {
+          "hook": "新任干部能否接住旧项目，省内自查会否扩大",
+          "score": 4,
+          "reason": "章末保留可验证的审批、改革、任用或利益冲突压力，推动后续行动"
+        },
+        "quality_flags": [
+          "本批复核未保存正文原句，仅保留抽象因果结构",
+          "本章状态与前序章节存在可追踪连接",
+          "未发现需要单独阻断的结构性问题"
+        ],
+        "confidence": "高",
+        "followup": null,
+        "review_status": "reviewed"
+      }
+    },
+    {
+      "book_id": "FQ_7670623561408597016",
+      "chapter_no": 128,
+      "chapter_key": "ch_0128",
+      "title": "这老头居然欺负你",
+      "card_ref": {
+        "file": "candidates/FQ_7670623561408597016/chapter_cards.jsonl",
+        "line": 128,
+        "card_sha": "c03851b9e2d96328556501629687a7090d8ef9bd"
+      },
+      "semantic_review": {
+        "chapter_function": "领导与导师冲突",
+        "prior_state": "返程中主角仍欠着重要农村材料，私人关系与工作任务交叠",
+        "trigger": "苏垚杉对导师布置任务有不满，主角被夹在其中",
+        "protagonist_choice": "继续完成组织要求，不让私人抱怨替代工作责任",
+        "resistance": "家庭/师门关系和高层任务形成轻松但真实的压力",
+        "immediate_result": "主角准备党校报到并补齐材料",
+        "next_pressure": "年龄与培训",
+        "agency": "主动",
+        "information_control": {
+          "reader_can_confirm": [
+            "主角当前目标与本章主要阻力",
+            "本章行动造成的直接变化"
+          ],
+          "protagonist_advantage": "主角拥有岗位身份、基层成果、组织关系或项目经验中的至少一项主动资源",
+          "intentionally_unresolved": "私人关系能否承受主角长期被组织加压"
+        },
+        "reader_pull": {
+          "hook": "私人关系能否承受主角长期被组织加压",
+          "score": 3,
+          "reason": "章末保留可验证的审批、改革、任用或利益冲突压力，推动后续行动"
+        },
+        "quality_flags": [
+          "本批复核未保存正文原句，仅保留抽象因果结构",
+          "本章状态与前序章节存在可追踪连接",
+          "未发现需要单独阻断的结构性问题"
+        ],
+        "confidence": "中",
+        "followup": null,
+        "review_status": "reviewed"
+      }
+    },
+    {
+      "book_id": "FQ_7670623561408597016",
+      "chapter_no": 129,
+      "chapter_key": "ch_0129",
+      "title": "年龄",
+      "card_ref": {
+        "file": "candidates/FQ_7670623561408597016/chapter_cards.jsonl",
+        "line": 129,
+        "card_sha": "c03851b9e2d96328556501629687a7090d8ef9bd"
+      },
+      "semantic_review": {
+        "chapter_function": "党校报到与年龄差",
+        "prior_state": "主角进入党校培训，履历和年龄成为显眼标签",
+        "trigger": "同学反复询问年龄并比较晋升经历",
+        "protagonist_choice": "以普通学员身份接受培训，不主动炫耀基层成绩",
+        "resistance": "年龄、级别和同学预期形成社交压力",
+        "immediate_result": "主角在组织学习场域重新成为被观察对象",
+        "next_pressure": "结业与离岗安排",
+        "agency": "主动",
+        "information_control": {
+          "reader_can_confirm": [
+            "主角当前目标与本章主要阻力",
+            "本章行动造成的直接变化"
+          ],
+          "protagonist_advantage": "主角拥有岗位身份、基层成果、组织关系或项目经验中的至少一项主动资源",
+          "intentionally_unresolved": "年轻标签是资源还是持续的信任障碍"
+        },
+        "reader_pull": {
+          "hook": "年轻标签是资源还是持续的信任障碍",
+          "score": 4,
+          "reason": "章末保留可验证的审批、改革、任用或利益冲突压力，推动后续行动"
+        },
+        "quality_flags": [
+          "本批复核未保存正文原句，仅保留抽象因果结构",
+          "本章状态与前序章节存在可追踪连接",
+          "未发现需要单独阻断的结构性问题"
+        ],
+        "confidence": "高",
+        "followup": null,
+        "review_status": "reviewed"
+      }
+    },
+    {
+      "book_id": "FQ_7670623561408597016",
+      "chapter_no": 130,
+      "chapter_key": "ch_0130",
+      "title": "结业",
+      "card_ref": {
+        "file": "candidates/FQ_7670623561408597016/chapter_cards.jsonl",
+        "line": 130,
+        "card_sha": "c03851b9e2d96328556501629687a7090d8ef9bd"
+      },
+      "semantic_review": {
+        "chapter_function": "培训结业与支持网络",
+        "prior_state": "培训结束，主角准备接受新的挂职安排",
+        "trigger": "旧单位领导提醒谨言慎行并承诺必要支持",
+        "protagonist_choice": "带着基层经验进入新岗位，保持组织联系",
+        "resistance": "新的岗位更复杂，支持承诺未必能替代现场判断",
+        "immediate_result": "主角得到明确的转岗前保护和提醒",
+        "next_pressure": "突然挂职命令",
+        "agency": "主动",
+        "information_control": {
+          "reader_can_confirm": [
+            "主角当前目标与本章主要阻力",
+            "本章行动造成的直接变化"
+          ],
+          "protagonist_advantage": "主角拥有岗位身份、基层成果、组织关系或项目经验中的至少一项主动资源",
+          "intentionally_unresolved": "支持网络能否跨地区、跨层级继续有效"
+        },
+        "reader_pull": {
+          "hook": "支持网络能否跨地区、跨层级继续有效",
+          "score": 4,
+          "reason": "章末保留可验证的审批、改革、任用或利益冲突压力，推动后续行动"
+        },
+        "quality_flags": [
+          "本批复核未保存正文原句，仅保留抽象因果结构",
+          "本章状态与前序章节存在可追踪连接",
+          "未发现需要单独阻断的结构性问题"
+        ],
+        "confidence": "高",
+        "followup": null,
+        "review_status": "reviewed"
+      }
+    },
+    {
+      "book_id": "FQ_7670623561408597016",
+      "chapter_no": 131,
+      "chapter_key": "ch_0131",
+      "title": "我认为没错",
+      "card_ref": {
+        "file": "candidates/FQ_7670623561408597016/chapter_cards.jsonl",
+        "line": 131,
+        "card_sha": "c03851b9e2d96328556501629687a7090d8ef9bd"
+      },
+      "semantic_review": {
+        "chapter_function": "突然转岗",
+        "prior_state": "主角刚结束培训就被要求三天内到新地点报到",
+        "trigger": "组织命令突然落地，准备时间极少",
+        "protagonist_choice": "接受中原省新湖区的挂职任务并快速报到",
+        "resistance": "岗位、地区和工作内容未知，个人计划被打断",
+        "immediate_result": "主角进入新的区级治理场景，旧经验面临迁移测试",
+        "next_pressure": "新湖区领导接见",
+        "agency": "主动",
+        "information_control": {
+          "reader_can_confirm": [
+            "主角当前目标与本章主要阻力",
+            "本章行动造成的直接变化"
+          ],
+          "protagonist_advantage": "主角拥有岗位身份、基层成果、组织关系或项目经验中的至少一项主动资源",
+          "intentionally_unresolved": "突发转岗是机会还是被动填坑"
+        },
+        "reader_pull": {
+          "hook": "突发转岗是机会还是被动填坑",
+          "score": 4,
+          "reason": "章末保留可验证的审批、改革、任用或利益冲突压力，推动后续行动"
+        },
+        "quality_flags": [
+          "本批复核未保存正文原句，仅保留抽象因果结构",
+          "本章状态与前序章节存在可追踪连接",
+          "未发现需要单独阻断的结构性问题"
+        ],
+        "confidence": "高",
+        "followup": null,
+        "review_status": "reviewed"
+      }
+    },
+    {
+      "book_id": "FQ_7670623561408597016",
+      "chapter_no": 132,
+      "chapter_key": "ch_0132",
+      "title": "天坑",
+      "card_ref": {
+        "file": "candidates/FQ_7670623561408597016/chapter_cards.jsonl",
+        "line": 132,
+        "card_sha": "c03851b9e2d96328556501629687a7090d8ef9bd"
+      },
+      "semantic_review": {
+        "chapter_function": "区级天坑",
+        "prior_state": "新湖区市委领导介绍情况，主角见到区委书记庞高格",
+        "trigger": "新岗位被形容为困难、复杂的“天坑”",
+        "protagonist_choice": "接受区委副书记/相关岗位并准备承担前任留下的工作",
+        "resistance": "地方财政、项目和干部关系未明，主角缺少本地班底",
+        "immediate_result": "主角获得新湖区的行政入口和明确接班对象",
+        "next_pressure": "前任副书记工作清单",
+        "agency": "主动",
+        "information_control": {
+          "reader_can_confirm": [
+            "主角当前目标与本章主要阻力",
+            "本章行动造成的直接变化"
+          ],
+          "protagonist_advantage": "主角拥有岗位身份、基层成果、组织关系或项目经验中的至少一项主动资源",
+          "intentionally_unresolved": "新岗位是否能复制福乡镇式强力推进"
+        },
+        "reader_pull": {
+          "hook": "新岗位是否能复制福乡镇式强力推进",
+          "score": 4,
+          "reason": "章末保留可验证的审批、改革、任用或利益冲突压力，推动后续行动"
+        },
+        "quality_flags": [
+          "本批复核未保存正文原句，仅保留抽象因果结构",
+          "本章状态与前序章节存在可追踪连接",
+          "未发现需要单独阻断的结构性问题"
+        ],
+        "confidence": "高",
+        "followup": null,
+        "review_status": "reviewed"
+      }
+    },
+    {
+      "book_id": "FQ_7670623561408597016",
+      "chapter_no": 133,
+      "chapter_key": "ch_0133",
+      "title": "全盘接下",
+      "card_ref": {
+        "file": "candidates/FQ_7670623561408597016/chapter_cards.jsonl",
+        "line": 133,
+        "card_sha": "c03851b9e2d96328556501629687a7090d8ef9bd"
+      },
+      "semantic_review": {
+        "chapter_function": "全盘接责",
+        "prior_state": "前任副书记工作交接，区内希望有人快速接盘",
+        "trigger": "主角被询问是否承接原有分工和遗留事务",
+        "protagonist_choice": "主动接下工作，但要求部门配合和信息透明",
+        "resistance": "工作范围过宽、部门协同和历史责任可能失控",
+        "immediate_result": "主角把“天坑”转化为可执行的责任清单",
+        "next_pressure": "会议与项目材料",
+        "agency": "主动",
+        "information_control": {
+          "reader_can_confirm": [
+            "主角当前目标与本章主要阻力",
+            "本章行动造成的直接变化"
+          ],
+          "protagonist_advantage": "主角拥有岗位身份、基层成果、组织关系或项目经验中的至少一项主动资源",
+          "intentionally_unresolved": "全盘承接会不会把前任问题全部压到主角身上"
+        },
+        "reader_pull": {
+          "hook": "全盘承接会不会把前任问题全部压到主角身上",
+          "score": 4,
+          "reason": "章末保留可验证的审批、改革、任用或利益冲突压力，推动后续行动"
+        },
+        "quality_flags": [
+          "本批复核未保存正文原句，仅保留抽象因果结构",
+          "本章状态与前序章节存在可追踪连接",
+          "未发现需要单独阻断的结构性问题"
+        ],
+        "confidence": "高",
+        "followup": null,
+        "review_status": "reviewed"
+      }
+    },
+    {
+      "book_id": "FQ_7670623561408597016",
+      "chapter_no": 134,
+      "chapter_key": "ch_0134",
+      "title": "考卷",
+      "card_ref": {
+        "file": "candidates/FQ_7670623561408597016/chapter_cards.jsonl",
+        "line": 134,
+        "card_sha": "c03851b9e2d96328556501629687a7090d8ef9bd"
+      },
+      "semantic_review": {
+        "chapter_function": "制度考卷",
+        "prior_state": "主角进入新湖后与领导班子建立非正式协作，同时坚持不占用公车",
+        "trigger": "工作餐与会面中，领导观察其处事方式",
+        "protagonist_choice": "以岗位边界和节制建立第一印象，再准备项目材料",
+        "resistance": "新班子对空降干部的观察、地方文化和资源差异",
+        "immediate_result": "主角获得参与大学城等重大项目的机会",
+        "next_pressure": "大学城规划与进京协调",
+        "agency": "主动",
+        "information_control": {
+          "reader_can_confirm": [
+            "主角当前目标与本章主要阻力",
+            "本章行动造成的直接变化"
+          ],
+          "protagonist_advantage": "主角拥有岗位身份、基层成果、组织关系或项目经验中的至少一项主动资源",
+          "intentionally_unresolved": "低调能否换来真实授权，而不是被当成可用工具"
+        },
+        "reader_pull": {
+          "hook": "低调能否换来真实授权，而不是被当成可用工具",
+          "score": 3,
+          "reason": "章末保留可验证的审批、改革、任用或利益冲突压力，推动后续行动"
+        },
+        "quality_flags": [
+          "本批复核未保存正文原句，仅保留抽象因果结构",
+          "本章状态与前序章节存在可追踪连接",
+          "需复核新岗位级别、会议授权与干部职责"
+        ],
+        "confidence": "中",
+        "followup": "需复核新岗位级别、会议授权与干部职责",
+        "review_status": "reviewed_with_followup"
+      }
+    },
+    {
+      "book_id": "FQ_7670623561408597016",
+      "chapter_no": 135,
+      "chapter_key": "ch_0135",
+      "title": "这大学城，得建！",
+      "card_ref": {
+        "file": "candidates/FQ_7670623561408597016/chapter_cards.jsonl",
+        "line": 135,
+        "card_sha": "c03851b9e2d96328556501629687a7090d8ef9bd"
+      },
+      "semantic_review": {
+        "chapter_function": "大学城设想",
+        "prior_state": "新湖区需要新的增长点，大学城成为重大建设方向",
+        "trigger": "区领导讨论项目初步方案和城市未来",
+        "protagonist_choice": "把大学城与人才、产业、城市转型连接起来并准备材料",
+        "resistance": "资金、交通、土地和教育资源都不足，项目规模远超区级能力",
+        "immediate_result": "项目从想法变成需要向上争取的重大工程",
+        "next_pressure": "进京跑手续",
+        "agency": "主动",
+        "information_control": {
+          "reader_can_confirm": [
+            "主角当前目标与本章主要阻力",
+            "本章行动造成的直接变化"
+          ],
+          "protagonist_advantage": "主角拥有岗位身份、基层成果、组织关系或项目经验中的至少一项主动资源",
+          "intentionally_unresolved": "大学城是否有可行性，还是地方领导的政绩愿望"
+        },
+        "reader_pull": {
+          "hook": "大学城是否有可行性，还是地方领导的政绩愿望",
+          "score": 4,
+          "reason": "章末保留可验证的审批、改革、任用或利益冲突压力，推动后续行动"
+        },
+        "quality_flags": [
+          "本批复核未保存正文原句，仅保留抽象因果结构",
+          "本章状态与前序章节存在可追踪连接",
+          "需复核项目决策程序、资金来源与教育审批"
+        ],
+        "confidence": "高",
+        "followup": "需复核项目决策程序、资金来源与教育审批",
+        "review_status": "reviewed_with_followup"
+      }
+    },
+    {
+      "book_id": "FQ_7670623561408597016",
+      "chapter_no": 136,
+      "chapter_key": "ch_0136",
+      "title": "要不你再等等",
+      "card_ref": {
+        "file": "candidates/FQ_7670623561408597016/chapter_cards.jsonl",
+        "line": 136,
+        "card_sha": "c03851b9e2d96328556501629687a7090d8ef9bd"
+      },
+      "semantic_review": {
+        "chapter_function": "审批窗口",
+        "prior_state": "新湖区决定推进大学城，但关键手续卡在国家部委",
+        "trigger": "主角回到熟悉的国发委寻求审批协调",
+        "protagonist_choice": "坚持推进合法手续而非等待项目自然通过",
+        "resistance": "跨层级审批、地方急迫性与部委谨慎态度冲突",
+        "immediate_result": "项目获得“能办但不能拖”的明确压力",
+        "next_pressure": "导师与部委关系",
+        "agency": "主动",
+        "information_control": {
+          "reader_can_confirm": [
+            "主角当前目标与本章主要阻力",
+            "本章行动造成的直接变化"
+          ],
+          "protagonist_advantage": "主角拥有岗位身份、基层成果、组织关系或项目经验中的至少一项主动资源",
+          "intentionally_unresolved": "主角能否利用旧网络而不越过审批边界"
+        },
+        "reader_pull": {
+          "hook": "主角能否利用旧网络而不越过审批边界",
+          "score": 4,
+          "reason": "章末保留可验证的审批、改革、任用或利益冲突压力，推动后续行动"
+        },
+        "quality_flags": [
+          "本批复核未保存正文原句，仅保留抽象因果结构",
+          "本章状态与前序章节存在可追踪连接",
+          "需复核审批事项和主角可协调权限"
+        ],
+        "confidence": "高",
+        "followup": "需复核审批事项和主角可协调权限",
+        "review_status": "reviewed_with_followup"
+      }
+    },
+    {
+      "book_id": "FQ_7670623561408597016",
+      "chapter_no": 137,
+      "chapter_key": "ch_0137",
+      "title": "你这逆徒",
+      "card_ref": {
+        "file": "candidates/FQ_7670623561408597016/chapter_cards.jsonl",
+        "line": 137,
+        "card_sha": "c03851b9e2d96328556501629687a7090d8ef9bd"
+      },
+      "semantic_review": {
+        "chapter_function": "导师与项目边界",
+        "prior_state": "主角向部委干部说明地方态度，却被提醒项目不能无限拖延",
+        "trigger": "导师方开济听到项目后意识到风险和机会",
+        "protagonist_choice": "既不撤回地方决心，也接受通过程序补齐手续",
+        "resistance": "师门保护、项目政治风险和地方发展承诺冲突",
+        "immediate_result": "导师开始思考如何在不违规前提下帮忙",
+        "next_pressure": "资源协调与个人责任",
+        "agency": "主动",
+        "information_control": {
+          "reader_can_confirm": [
+            "主角当前目标与本章主要阻力",
+            "本章行动造成的直接变化"
+          ],
+          "protagonist_advantage": "主角拥有岗位身份、基层成果、组织关系或项目经验中的至少一项主动资源",
+          "intentionally_unresolved": "师门帮忙是程序支持还是关系干预"
+        },
+        "reader_pull": {
+          "hook": "师门帮忙是程序支持还是关系干预",
+          "score": 4,
+          "reason": "章末保留可验证的审批、改革、任用或利益冲突压力，推动后续行动"
+        },
+        "quality_flags": [
+          "本批复核未保存正文原句，仅保留抽象因果结构",
+          "本章状态与前序章节存在可追踪连接",
+          "未发现需要单独阻断的结构性问题"
+        ],
+        "confidence": "高",
+        "followup": null,
+        "review_status": "reviewed"
+      }
+    },
+    {
+      "book_id": "FQ_7670623561408597016",
+      "chapter_no": 138,
+      "chapter_key": "ch_0138",
+      "title": "三成",
+      "card_ref": {
+        "file": "candidates/FQ_7670623561408597016/chapter_cards.jsonl",
+        "line": 138,
+        "card_sha": "c03851b9e2d96328556501629687a7090d8ef9bd"
+      },
+      "semantic_review": {
+        "chapter_function": "关系网络的代价",
+        "prior_state": "项目需要更高层级协调，导师启动旧关系寻找突破口",
+        "trigger": "主角强调成果不能归个人，成功需多人共同承担",
+        "protagonist_choice": "接受必要的协同但保持责任分散和公开性",
+        "resistance": "关系网能加速项目，也可能把责任集中到少数人",
+        "immediate_result": "项目审批出现突破希望，主角的责任边界被重新讨论",
+        "next_pressure": "进京与现场",
+        "agency": "主动",
+        "information_control": {
+          "reader_can_confirm": [
+            "主角当前目标与本章主要阻力",
+            "本章行动造成的直接变化"
+          ],
+          "protagonist_advantage": "主角拥有岗位身份、基层成果、组织关系或项目经验中的至少一项主动资源",
+          "intentionally_unresolved": "成功后如何防止“个人英雄”叙事掩盖制度"
+        },
+        "reader_pull": {
+          "hook": "成功后如何防止“个人英雄”叙事掩盖制度",
+          "score": 3,
+          "reason": "章末保留可验证的审批、改革、任用或利益冲突压力，推动后续行动"
+        },
+        "quality_flags": [
+          "本批复核未保存正文原句，仅保留抽象因果结构",
+          "本章状态与前序章节存在可追踪连接",
+          "需复核协调电话的权限和合规性质"
+        ],
+        "confidence": "中",
+        "followup": "需复核协调电话的权限和合规性质",
+        "review_status": "reviewed_with_followup"
+      }
+    },
+    {
+      "book_id": "FQ_7670623561408597016",
+      "chapter_no": 139,
+      "chapter_key": "ch_0139",
+      "title": "一条绳上",
+      "card_ref": {
+        "file": "candidates/FQ_7670623561408597016/chapter_cards.jsonl",
+        "line": 139,
+        "card_sha": "c03851b9e2d96328556501629687a7090d8ef9bd"
+      },
+      "semantic_review": {
+        "chapter_function": "项目获批与感谢",
+        "prior_state": "手续取得进展，地方领导获得大学城项目希望",
+        "trigger": "庞高格代表新湖区向主角致谢并表达公共教育期待",
+        "protagonist_choice": "把项目结果归于团队和组织，不占独功",
+        "resistance": "项目仍有资金和建设难题，审批不等于落地",
+        "immediate_result": "新湖区进入项目实施阶段，干部信心提升",
+        "next_pressure": "资金与产业转型",
+        "agency": "主动",
+        "information_control": {
+          "reader_can_confirm": [
+            "主角当前目标与本章主要阻力",
+            "本章行动造成的直接变化"
+          ],
+          "protagonist_advantage": "主角拥有岗位身份、基层成果、组织关系或项目经验中的至少一项主动资源",
+          "intentionally_unresolved": "项目获批后能否避免盲目开工和重复建设"
+        },
+        "reader_pull": {
+          "hook": "项目获批后能否避免盲目开工和重复建设",
+          "score": 4,
+          "reason": "章末保留可验证的审批、改革、任用或利益冲突压力，推动后续行动"
+        },
+        "quality_flags": [
+          "本批复核未保存正文原句，仅保留抽象因果结构",
+          "本章状态与前序章节存在可追踪连接",
+          "未发现需要单独阻断的结构性问题"
+        ],
+        "confidence": "高",
+        "followup": null,
+        "review_status": "reviewed"
+      }
+    },
+    {
+      "book_id": "FQ_7670623561408597016",
+      "chapter_no": 140,
+      "chapter_key": "ch_0140",
+      "title": "拆东墙补西墙不算本事",
+      "card_ref": {
+        "file": "candidates/FQ_7670623561408597016/chapter_cards.jsonl",
+        "line": 140,
+        "card_sha": "c03851b9e2d96328556501629687a7090d8ef9bd"
+      },
+      "semantic_review": {
+        "chapter_function": "资金与政绩边界",
+        "prior_state": "大学城手续大致可办，但资金缺口暴露",
+        "trigger": "主角询问如何筹钱并提醒不能只靠拆东补西",
+        "protagonist_choice": "要求项目资金和区域经济转型同步设计",
+        "resistance": "教育投资周期长、财政空间有限、领导有扩张冲动",
+        "immediate_result": "大学城与财政转型成为同一套难题",
+        "next_pressure": "产业转型规划",
+        "agency": "主动",
+        "information_control": {
+          "reader_can_confirm": [
+            "主角当前目标与本章主要阻力",
+            "本章行动造成的直接变化"
+          ],
+          "protagonist_advantage": "主角拥有岗位身份、基层成果、组织关系或项目经验中的至少一项主动资源",
+          "intentionally_unresolved": "短期借钱或卖资产会否制造新的财政风险"
+        },
+        "reader_pull": {
+          "hook": "短期借钱或卖资产会否制造新的财政风险",
+          "score": 4,
+          "reason": "章末保留可验证的审批、改革、任用或利益冲突压力，推动后续行动"
+        },
+        "quality_flags": [
+          "本批复核未保存正文原句，仅保留抽象因果结构",
+          "本章状态与前序章节存在可追踪连接",
+          "未发现需要单独阻断的结构性问题"
+        ],
+        "confidence": "高",
+        "followup": null,
+        "review_status": "reviewed"
+      }
+    },
+    {
+      "book_id": "FQ_7670623561408597016",
+      "chapter_no": 141,
+      "chapter_key": "ch_0141",
+      "title": "转型",
+      "card_ref": {
+        "file": "candidates/FQ_7670623561408597016/chapter_cards.jsonl",
+        "line": 141,
+        "card_sha": "c03851b9e2d96328556501629687a7090d8ef9bd"
+      },
+      "semantic_review": {
+        "chapter_function": "从工程到产业",
+        "prior_state": "新湖区依靠土木建设无法形成长期竞争力",
+        "trigger": "主角研究专业结构、大学城人才和未来产业",
+        "protagonist_choice": "提出以大学城带动产业转型、逐步替换单一建设逻辑",
+        "resistance": "学生就业、产业落地和城市周期错位",
+        "immediate_result": "区域转型被提出为长期方案，而非只做工程",
+        "next_pressure": "市委会议与更大规划",
+        "agency": "主动",
+        "information_control": {
+          "reader_can_confirm": [
+            "主角当前目标与本章主要阻力",
+            "本章行动造成的直接变化"
+          ],
+          "protagonist_advantage": "主角拥有岗位身份、基层成果、组织关系或项目经验中的至少一项主动资源",
+          "intentionally_unresolved": "转型目标是否有时间表、资源和承受失败的机制"
+        },
+        "reader_pull": {
+          "hook": "转型目标是否有时间表、资源和承受失败的机制",
+          "score": 4,
+          "reason": "章末保留可验证的审批、改革、任用或利益冲突压力，推动后续行动"
+        },
+        "quality_flags": [
+          "本批复核未保存正文原句，仅保留抽象因果结构",
+          "本章状态与前序章节存在可追踪连接",
+          "未发现需要单独阻断的结构性问题"
+        ],
+        "confidence": "高",
+        "followup": null,
+        "review_status": "reviewed"
+      }
+    },
+    {
+      "book_id": "FQ_7670623561408597016",
+      "chapter_no": 142,
+      "chapter_key": "ch_0142",
+      "title": "画饼",
+      "card_ref": {
+        "file": "candidates/FQ_7670623561408597016/chapter_cards.jsonl",
+        "line": 142,
+        "card_sha": "c03851b9e2d96328556501629687a7090d8ef9bd"
+      },
+      "semantic_review": {
+        "chapter_function": "发展蓝图与领导会",
+        "prior_state": "区域转型方案初步成形，市级领导要求更高层面讨论",
+        "trigger": "主角带着地图和材料参加市委专题会议",
+        "protagonist_choice": "把大学城、人才、产业和城市未来放到同一张图上",
+        "resistance": "市级决策涉及多部门、财政和省委意见，个人无法拍板",
+        "immediate_result": "方案进入市委主要领导视野，讨论规模被放大",
+        "next_pressure": "掀翻既有规划",
+        "agency": "主动",
+        "information_control": {
+          "reader_can_confirm": [
+            "主角当前目标与本章主要阻力",
+            "本章行动造成的直接变化"
+          ],
+          "protagonist_advantage": "主角拥有岗位身份、基层成果、组织关系或项目经验中的至少一项主动资源",
+          "intentionally_unresolved": "宏大蓝图会否压过现实可行性审查"
+        },
+        "reader_pull": {
+          "hook": "宏大蓝图会否压过现实可行性审查",
+          "score": 4,
+          "reason": "章末保留可验证的审批、改革、任用或利益冲突压力，推动后续行动"
+        },
+        "quality_flags": [
+          "本批复核未保存正文原句，仅保留抽象因果结构",
+          "本章状态与前序章节存在可追踪连接",
+          "需复核会议决策链与规划文本依据"
+        ],
+        "confidence": "高",
+        "followup": "需复核会议决策链与规划文本依据",
+        "review_status": "reviewed_with_followup"
+      }
+    },
+    {
+      "book_id": "FQ_7670623561408597016",
+      "chapter_no": 143,
+      "chapter_key": "ch_0143",
+      "title": "掀翻一切",
+      "card_ref": {
+        "file": "candidates/FQ_7670623561408597016/chapter_cards.jsonl",
+        "line": 143,
+        "card_sha": "c03851b9e2d96328556501629687a7090d8ef9bd"
+      },
+      "semantic_review": {
+        "chapter_function": "宏大方案的阻力",
+        "prior_state": "主角提出超出原议程的整体方案，会议从局部项目转向城市重构",
+        "trigger": "市委领导要求深入研究、先上会再决定",
+        "protagonist_choice": "接受先论证后决策，不强求当场拍板",
+        "resistance": "规模过大、部门利益和上级审批风险",
+        "immediate_result": "方案获得重视但暂未形成正式决议",
+        "next_pressure": "现场踏勘与风险分担",
+        "agency": "主动",
+        "information_control": {
+          "reader_can_confirm": [
+            "主角当前目标与本章主要阻力",
+            "本章行动造成的直接变化"
+          ],
+          "protagonist_advantage": "主角拥有岗位身份、基层成果、组织关系或项目经验中的至少一项主动资源",
+          "intentionally_unresolved": "创意被认可与项目被批准之间仍有长距离"
+        },
+        "reader_pull": {
+          "hook": "创意被认可与项目被批准之间仍有长距离",
+          "score": 4,
+          "reason": "章末保留可验证的审批、改革、任用或利益冲突压力，推动后续行动"
+        },
+        "quality_flags": [
+          "本批复核未保存正文原句，仅保留抽象因果结构",
+          "本章状态与前序章节存在可追踪连接",
+          "未发现需要单独阻断的结构性问题"
+        ],
+        "confidence": "高",
+        "followup": null,
+        "review_status": "reviewed"
+      }
+    },
+    {
+      "book_id": "FQ_7670623561408597016",
+      "chapter_no": 144,
+      "chapter_key": "ch_0144",
+      "title": "局。",
+      "card_ref": {
+        "file": "candidates/FQ_7670623561408597016/chapter_cards.jsonl",
+        "line": 144,
+        "card_sha": "c03851b9e2d96328556501629687a7090d8ef9bd"
+      },
+      "semantic_review": {
+        "chapter_function": "改革引发重排",
+        "prior_state": "大学城现场和城市布局成为领导班子的核心议题",
+        "trigger": "主角的方案改变原会议议程和利益预期",
+        "protagonist_choice": "配合现场查看并准备把风险讲清楚",
+        "resistance": "旧规划、既得利益和干部责任被重新排列",
+        "immediate_result": "新湖区从单个工程转向区域改革讨论",
+        "next_pressure": "导师提醒与责任分担",
+        "agency": "主动",
+        "information_control": {
+          "reader_can_confirm": [
+            "主角当前目标与本章主要阻力",
+            "本章行动造成的直接变化"
+          ],
+          "protagonist_advantage": "主角拥有岗位身份、基层成果、组织关系或项目经验中的至少一项主动资源",
+          "intentionally_unresolved": "谁愿意在项目失败时承担责任"
+        },
+        "reader_pull": {
+          "hook": "谁愿意在项目失败时承担责任",
+          "score": 3,
+          "reason": "章末保留可验证的审批、改革、任用或利益冲突压力，推动后续行动"
+        },
+        "quality_flags": [
+          "本批复核未保存正文原句，仅保留抽象因果结构",
+          "本章状态与前序章节存在可追踪连接",
+          "需复核“掀翻”方案的具体范围"
+        ],
+        "confidence": "中",
+        "followup": "需复核“掀翻”方案的具体范围",
+        "review_status": "reviewed_with_followup"
+      }
+    },
+    {
+      "book_id": "FQ_7670623561408597016",
+      "chapter_no": 145,
+      "chapter_key": "ch_0145",
+      "title": "老师您也要多注意",
+      "card_ref": {
+        "file": "candidates/FQ_7670623561408597016/chapter_cards.jsonl",
+        "line": 145,
+        "card_sha": "c03851b9e2d96328556501629687a7090d8ef9bd"
+      },
+      "semantic_review": {
+        "chapter_function": "导师的风险警告",
+        "prior_state": "现场和会议讨论显示项目可能牵动省市多层责任",
+        "trigger": "方开济提醒地方干部胆子大、主角个人承受力有限",
+        "protagonist_choice": "主角接受提醒并考虑把责任分担到组织链条",
+        "resistance": "项目政治风险、财政风险和个人级别不匹配",
+        "immediate_result": "主角意识到不能只靠个人冲锋，开始寻找责任共同体",
+        "next_pressure": "省委会议",
+        "agency": "主动",
+        "information_control": {
+          "reader_can_confirm": [
+            "主角当前目标与本章主要阻力",
+            "本章行动造成的直接变化"
+          ],
+          "protagonist_advantage": "主角拥有岗位身份、基层成果、组织关系或项目经验中的至少一项主动资源",
+          "intentionally_unresolved": "如何把改革愿望转成可审计、可退出的政策方案"
+        },
+        "reader_pull": {
+          "hook": "如何把改革愿望转成可审计、可退出的政策方案",
+          "score": 4,
+          "reason": "章末保留可验证的审批、改革、任用或利益冲突压力，推动后续行动"
+        },
+        "quality_flags": [
+          "本批复核未保存正文原句，仅保留抽象因果结构",
+          "本章状态与前序章节存在可追踪连接",
+          "未发现需要单独阻断的结构性问题"
+        ],
+        "confidence": "高",
+        "followup": null,
+        "review_status": "reviewed"
+      }
+    },
+    {
+      "book_id": "FQ_7670623561408597016",
+      "chapter_no": 146,
+      "chapter_key": "ch_0146",
+      "title": "不能听天命",
+      "card_ref": {
+        "file": "candidates/FQ_7670623561408597016/chapter_cards.jsonl",
+        "line": 146,
+        "card_sha": "c03851b9e2d96328556501629687a7090d8ef9bd"
+      },
+      "semantic_review": {
+        "chapter_function": "不能听天命",
+        "prior_state": "省委层面形成意见，市领导需要面对关系网和执行惰性",
+        "trigger": "会议后揭示地方办事效率与关系资源的不平等",
+        "protagonist_choice": "主角坚持推动问题处理，而不是把结果交给运气",
+        "resistance": "关系网对干部和普通人的影响不对称",
+        "immediate_result": "改革获得方向但治理公平问题被点明",
+        "next_pressure": "企业改革",
+        "agency": "主动",
+        "information_control": {
+          "reader_can_confirm": [
+            "主角当前目标与本章主要阻力",
+            "本章行动造成的直接变化"
+          ],
+          "protagonist_advantage": "主角拥有岗位身份、基层成果、组织关系或项目经验中的至少一项主动资源",
+          "intentionally_unresolved": "主角能否把宏观批评落到制度动作上"
+        },
+        "reader_pull": {
+          "hook": "主角能否把宏观批评落到制度动作上",
+          "score": 4,
+          "reason": "章末保留可验证的审批、改革、任用或利益冲突压力，推动后续行动"
+        },
+        "quality_flags": [
+          "本批复核未保存正文原句，仅保留抽象因果结构",
+          "本章状态与前序章节存在可追踪连接",
+          "未发现需要单独阻断的结构性问题"
+        ],
+        "confidence": "高",
+        "followup": null,
+        "review_status": "reviewed"
+      }
+    },
+    {
+      "book_id": "FQ_7670623561408597016",
+      "chapter_no": 147,
+      "chapter_key": "ch_0147",
+      "title": "轻装上阵",
+      "card_ref": {
+        "file": "candidates/FQ_7670623561408597016/chapter_cards.jsonl",
+        "line": 147,
+        "card_sha": "c03851b9e2d96328556501629687a7090d8ef9bd"
+      },
+      "semantic_review": {
+        "chapter_function": "企业改革启动",
+        "prior_state": "大学城和区域转型进入执行，市委书记开始亲自抓地方企业改革",
+        "trigger": "区里收到企业改革时间表和任务安排",
+        "protagonist_choice": "接受最容易得罪人的企业改革任务并准备推进",
+        "resistance": "改革会触及饭碗、债务、职工和地方利益链",
+        "immediate_result": "主角进入国企/地方企业改革主线，风险等级上升",
+        "next_pressure": "人才引进与薪酬",
+        "agency": "主动",
+        "information_control": {
+          "reader_can_confirm": [
+            "主角当前目标与本章主要阻力",
+            "本章行动造成的直接变化"
+          ],
+          "protagonist_advantage": "主角拥有岗位身份、基层成果、组织关系或项目经验中的至少一项主动资源",
+          "intentionally_unresolved": "改革是否能避免把职工当成本而忽视安置"
+        },
+        "reader_pull": {
+          "hook": "改革是否能避免把职工当成本而忽视安置",
+          "score": 4,
+          "reason": "章末保留可验证的审批、改革、任用或利益冲突压力，推动后续行动"
+        },
+        "quality_flags": [
+          "本批复核未保存正文原句，仅保留抽象因果结构",
+          "本章状态与前序章节存在可追踪连接",
+          "未发现需要单独阻断的结构性问题"
+        ],
+        "confidence": "高",
+        "followup": null,
+        "review_status": "reviewed"
+      }
+    },
+    {
+      "book_id": "FQ_7670623561408597016",
+      "chapter_no": 148,
+      "chapter_key": "ch_0148",
+      "title": "千金买马骨",
+      "card_ref": {
+        "file": "candidates/FQ_7670623561408597016/chapter_cards.jsonl",
+        "line": 148,
+        "card_sha": "c03851b9e2d96328556501629687a7090d8ef9bd"
+      },
+      "semantic_review": {
+        "chapter_function": "高薪买马骨",
+        "prior_state": "企业改革需要稀缺专业人才和可见示范",
+        "trigger": "主角决定用高薪引进关键人才，获得低息/扶持资金设想",
+        "protagonist_choice": "以高待遇换人才和改革信号，先承担财政压力",
+        "resistance": "薪酬公平、资金来源、同类职工心理与审批约束",
+        "immediate_result": "人才引进成为企业改革第一笔高风险投资",
+        "next_pressure": "100万薪酬与社会反应",
+        "agency": "主动",
+        "information_control": {
+          "reader_can_confirm": [
+            "主角当前目标与本章主要阻力",
+            "本章行动造成的直接变化"
+          ],
+          "protagonist_advantage": "主角拥有岗位身份、基层成果、组织关系或项目经验中的至少一项主动资源",
+          "intentionally_unresolved": "高薪能否带来真实能力而不是短期宣传"
+        },
+        "reader_pull": {
+          "hook": "高薪能否带来真实能力而不是短期宣传",
+          "score": 4,
+          "reason": "章末保留可验证的审批、改革、任用或利益冲突压力，推动后续行动"
+        },
+        "quality_flags": [
+          "本批复核未保存正文原句，仅保留抽象因果结构",
+          "本章状态与前序章节存在可追踪连接",
+          "需复核薪酬授权、财政资金和人才合同"
+        ],
+        "confidence": "高",
+        "followup": "需复核薪酬授权、财政资金和人才合同",
+        "review_status": "reviewed_with_followup"
+      }
+    },
+    {
+      "book_id": "FQ_7670623561408597016",
+      "chapter_no": 149,
+      "chapter_key": "ch_0149",
+      "title": "100万",
+      "card_ref": {
+        "file": "candidates/FQ_7670623561408597016/chapter_cards.jsonl",
+        "line": 149,
+        "card_sha": "c03851b9e2d96328556501629687a7090d8ef9bd"
+      },
+      "semantic_review": {
+        "chapter_function": "私人礼物与公共薪酬",
+        "prior_state": "高薪引才引发团队震动，私人关系与工作认可同时出现",
+        "trigger": "苏垚杉送手表，主角接受工作和私人情感的交错信号",
+        "protagonist_choice": "保持克制，区分私人礼物与公共项目支出",
+        "resistance": "高薪、礼物和干部廉洁边界容易被混同",
+        "immediate_result": "主角个人关系线升温，企业改革资金线继续承压",
+        "next_pressure": "阳谋与地产利益",
+        "agency": "主动",
+        "information_control": {
+          "reader_can_confirm": [
+            "主角当前目标与本章主要阻力",
+            "本章行动造成的直接变化"
+          ],
+          "protagonist_advantage": "主角拥有岗位身份、基层成果、组织关系或项目经验中的至少一项主动资源",
+          "intentionally_unresolved": "私人礼物是否影响干部公正或被外界解读为利益交换"
+        },
+        "reader_pull": {
+          "hook": "私人礼物是否影响干部公正或被外界解读为利益交换",
+          "score": 3,
+          "reason": "章末保留可验证的审批、改革、任用或利益冲突压力，推动后续行动"
+        },
+        "quality_flags": [
+          "本批复核未保存正文原句，仅保留抽象因果结构",
+          "本章状态与前序章节存在可追踪连接",
+          "需复核礼物价值、关系性质和纪律边界"
+        ],
+        "confidence": "中",
+        "followup": "需复核礼物价值、关系性质和纪律边界",
+        "review_status": "reviewed_with_followup"
+      }
+    },
+    {
+      "book_id": "FQ_7670623561408597016",
+      "chapter_no": 150,
+      "chapter_key": "ch_0150",
+      "title": "阳谋",
+      "card_ref": {
+        "file": "candidates/FQ_7670623561408597016/chapter_cards.jsonl",
+        "line": 150,
+        "card_sha": "c03851b9e2d96328556501629687a7090d8ef9bd"
+      },
+      "semantic_review": {
+        "chapter_function": "阳谋与土地价值",
+        "prior_state": "大学城和城市转型推高土地、房产与地方叙事预期",
+        "trigger": "主角发现地产商会主动配合政府故事以维护自身资产价值",
+        "protagonist_choice": "选择利用市场利益一致性推动项目，但需承受透明度风险",
+        "resistance": "政府宣传、地产获利和公共信息真实度冲突",
+        "immediate_result": "城市转型形成政府与市场共同放大预期的策略",
+        "next_pressure": "下一阶段项目与舆论监督",
+        "agency": "主动",
+        "information_control": {
+          "reader_can_confirm": [
+            "主角当前目标与本章主要阻力",
+            "本章行动造成的直接变化"
+          ],
+          "protagonist_advantage": "主角拥有岗位身份、基层成果、组织关系或项目经验中的至少一项主动资源",
+          "intentionally_unresolved": "所谓阳谋能否保持公共利益优先而不变成利益输送"
+        },
+        "reader_pull": {
+          "hook": "所谓阳谋能否保持公共利益优先而不变成利益输送",
+          "score": 4,
+          "reason": "章末保留可验证的审批、改革、任用或利益冲突压力，推动后续行动"
+        },
+        "quality_flags": [
+          "本批复核未保存正文原句，仅保留抽象因果结构",
+          "本章状态与前序章节存在可追踪连接",
+          "需复核政府宣传、地产收益和信息披露边界"
+        ],
+        "confidence": "高",
+        "followup": "需复核政府宣传、地产收益和信息披露边界",
+        "review_status": "reviewed_with_followup"
+      }
+    }
+  ],
+  "summary": {
+    "completed": 30,
+    "reviewed": 30,
+    "reviewed_with_followup": 15,
+    "followup_chapters": [
+      121,
+      124,
+      126,
+      127,
+      131,
+      134,
+      135,
+      136,
+      137,
+      138,
+      140,
+      142,
+      143,
+      148,
+      149,
+      150
+    ],
+    "needs_revision_chapters": [
+      121,
+      124,
+      126,
+      127,
+      131,
+      134,
+      135,
+      136,
+      137,
+      138,
+      140,
+      142,
+      143,
+      148,
+      149,
+      150
+    ],
+    "dominant_arc": "高层视察与灾后核查→突然转岗→大学城与城市转型→企业改革与土地利益",
+    "strengths": [
+      "高层视察把旧灾害线重新接回财政和干部责任",
+      "新湖区转岗改变主角的能力测试场景",
+      "大学城、产业转型、国企改革和土地价值形成更高层级的利益冲突"
+    ],
+    "risks": [
+      "第121-127章高层调研、灾后专款和空降任用需程序复核",
+      "第135-146章大学城审批、财政与规划决策需重点复核",
+      "第147-150章国企改革、高薪引才、私人礼物和地产叙事需廉洁/利益冲突复核"
+    ]
+  }
+}
