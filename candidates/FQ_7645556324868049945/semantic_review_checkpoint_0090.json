@@ -1,0 +1,48 @@
+{
+  "schema_version": "semantic_review.checkpoint.v1",
+  "book_id": "FQ_7645556324868049945",
+  "review_branch": "semantic-review-book07-20261228",
+  "scope": {
+    "physical_start": 1,
+    "physical_end": 90,
+    "latest_batch_start": 61,
+    "latest_batch_end": 90
+  },
+  "source_blob_sha": "55ff33f1770bdabaa2d2eb546428e0de4b9931f5",
+  "existing_structure_cards": "reused_only",
+  "covered_chapters": 90,
+  "latest_batch_covered": 30,
+  "failed_chapters": [],
+  "needs_revision_chapters": [
+    13,
+    44,
+    85
+  ],
+  "latest_batch_needs_revision_chapters": [
+    85
+  ],
+  "high_priority_revision_chapters": [
+    36,
+    43,
+    54,
+    60,
+    66,
+    67,
+    73,
+    74,
+    75,
+    80,
+    81,
+    83,
+    84,
+    86
+  ],
+  "pass_with_notes_chapters": 87,
+  "status": "semantic_review_completed_with_revision_notes",
+  "method": "abstract semantic audit; does not replace structural cards or claim final literary quality",
+  "next_scope": "91-120",
+  "batch_files": [
+    "semantic_review/chunk_0061_0090.jsonl"
+  ],
+  "note": "Critical chapters remain 13,44,85. High-priority chapters are recorded separately; they remain pass_with_notes."
+}
