@@ -1,0 +1,98 @@
+{
+  "qa_type": "independent_qa",
+  "qa_version": "independent_qa_v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0341",
+  "chapter_no": 341,
+  "chapter_title": "第341章 新人",
+  "status": "needs_revision",
+  "training_eligible": false,
+  "original_card_untouched": true,
+  "source": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "line_range": [
+      31347,
+      31437
+    ],
+    "source_refs_boundary": {
+      "status": "verified",
+      "evidence": "章节首行=31347、末行=31437；与授权源main blob一致，范围未跨章。"
+    }
+  },
+  "compared_records": {
+    "candidate_card_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0341.json",
+    "candidate_card_baseline_commit": "82266daaec39b7c485336137d59fae60a742d790",
+    "primary_audit_path": "candidates/FQ_7501902210347830334/semantic_review/chapter_audits/FQ_7501902210347830334_CH_0341.json",
+    "primary_audit_status": "primary_source_evidence_audit",
+    "primary_audit_semantic_match": "supported_by_source_context",
+    "primary_audit_commit": "82266daaec39b7c485336137d59fae60a742d790"
+  },
+  "field_evidence": {
+    "perspective_or_decision_owner": {
+      "status": "supported",
+      "evidence": "李修远"
+    },
+    "protagonist_and_action": {
+      "status": "supported",
+      "evidence": "到综合科迎接四名新人，逐一握手并用‘一家人、要团结’的委婉话定下纪律；听李博阳报告朱威已和谷凡蕾吃饭，决定找吴依依打听。"
+    },
+    "obstacle_or_resistance": {
+      "status": "supported",
+      "evidence": "新人中有金启文、段致远等背景复杂或不服气者；朱威绕开云彦昌转投常务副县长谷凡蕾，李修远没有直接权力压住这条线。"
+    },
+    "action_reaction": {
+      "status": "supported",
+      "evidence": "李修远完成新人见面和软性立规矩，随后把朱威赴谷凡蕾饭局视为竞争升级，暂不行动而准备向吴依依了解细节。"
+    },
+    "gain_cost": {
+      "status": "supported",
+      "evidence": "收益是暂时稳住综合科人员并获得朱威换路的情报；代价是只能借力、需要面对常务副县长的影响力，不能直接决定人事。"
+    },
+    "relationship_change": {
+      "status": "supported",
+      "evidence": "新人对李修远敬畏；段致远不服但暂时低头；李博阳成为信息汇报人；朱威与谷凡蕾的关系开始形成潜在联盟。"
+    },
+    "information_change": {
+      "status": "supported",
+      "evidence": "李修远知道朱威曾与谷凡蕾吃饭，但不知道具体态度；谷凡蕾具有让云彦昌顾忌的常委影响力。"
+    },
+    "ending_change": {
+      "status": "supported",
+      "evidence": "李修远准备联系吴依依，朱威的谷凡蕾路线尚未查清。"
+    },
+    "next_pressure": {
+      "status": "supported",
+      "evidence": "吴依依将透露谷凡蕾对朱威的态度，李修远需重新评估竞争策略。"
+    },
+    "character_knowledge_scope": {
+      "status": "supported",
+      "evidence": "李博阳知道饭局事实；李修远知道其政治含义；新人只知道综合科纪律；朱威知道自己在另找支持但不知李修远已获报。"
+    },
+    "future_information_leakage": {
+      "status": "none_detected",
+      "evidence": "复核该章完整授权源及相邻章节边界；未把后续结果当成本章已发生事实。"
+    },
+    "reversal_or_out_of_order": {
+      "status": "none_detected",
+      "evidence": "章节首行=31347、末行=31437；章节边界闭合，无倒置或跨章拼接。"
+    },
+    "source_refs_boundary": {
+      "status": "verified",
+      "evidence": "章节首行=31347、末行=31437；与授权源main blob一致，范围未跨章。"
+    }
+  },
+  "candidate_card_gaps": [
+    "首轮chapter_card主要由章名和通用模板占位，未准确记录本章主动选择/行动反应、具体阻力、收益与代价、关系和信息变化、章末状态、下一压力、角色知情边界。"
+  ],
+  "primary_audit_notes": [
+    "不能把‘新人成为自己的人’或‘朱威已获谷凡蕾支持’写成完成事实，章内均未定。"
+  ],
+  "decision": {
+    "reason": "授权源行范围与candidate source_refs一致且章节边界闭合；首轮结构卡仍是章名驱动的泛化占位，未覆盖本次要求的完整字段，因此标记needs_revision，不修改原卡，不进入训练库。",
+    "source_conflict": false,
+    "failure": false
+  }
+}
