@@ -1,0 +1,214 @@
+{
+  "format": "book_scoped_patch_independent_qa_v1",
+  "book_id": "FQ_7646327973087300670",
+  "source_repository": "feiniu2022/fanqie-novel-fulltext",
+  "source_path": "fulltext/read_urban_daily_都市日常/01_公安局长之扫黑风暴_7646327973087300670.txt",
+  "source_blob_sha": "c45a71e46dbcfff232a982d3c4ac9e68f0df0418",
+  "patch_commit": "13331de0c70a09ff4c02b4e76a41c945cad05968",
+  "scope": {
+    "patch_records_checked": 10,
+    "pass": 10,
+    "needs_revision": 0,
+    "whole_cards_reverified": 0,
+    "old_cards_overwritten": 0,
+    "human_approved": 0,
+    "training_eligible": false
+  },
+  "method": "independent source check of patch field only; no promotion",
+  "limitations": [
+    "只核验 protagonist_choice 补丁，不代表对应整张修正版已经通过。",
+    "仍需对整张候选卡做独立替代审查。"
+  ],
+  "records": [
+    {
+      "book_id": "FQ_7646327973087300670",
+      "chapter_id": "FQ_7646327973087300670_CH_0008",
+      "chapter_no": 8,
+      "patch_field": "protagonist_choice",
+      "source_ref": {
+        "repository": "feiniu2022/fanqie-novel-fulltext",
+        "path": "fulltext/read_urban_daily_都市日常/01_公安局长之扫黑风暴_7646327973087300670.txt",
+        "blob_sha": "c45a71e46dbcfff232a982d3c4ac9e68f0df0418",
+        "lines_inclusive": [
+          709,
+          721
+        ]
+      },
+      "source_supported": "卢秀娟将报告公开作为反制条件，未接受单方面交付。",
+      "verdict": "pass",
+      "notes": "补丁字段与所引源文一致；本次只核验补丁字段，不重审整张卡。",
+      "training_eligible": false
+    },
+    {
+      "book_id": "FQ_7646327973087300670",
+      "chapter_id": "FQ_7646327973087300670_CH_0009",
+      "chapter_no": 9,
+      "patch_field": "protagonist_choice",
+      "source_ref": {
+        "repository": "feiniu2022/fanqie-novel-fulltext",
+        "path": "fulltext/read_urban_daily_都市日常/01_公安局长之扫黑风暴_7646327973087300670.txt",
+        "blob_sha": "c45a71e46dbcfff232a982d3c4ac9e68f0df0418",
+        "lines_inclusive": [
+          762,
+          812
+        ]
+      },
+      "source_supported": "卢秀娟从假交换转向联系陈正阳求援，并说明证据与人质。",
+      "verdict": "pass",
+      "notes": "补丁字段与所引源文一致；本次只核验补丁字段，不重审整张卡。",
+      "training_eligible": false
+    },
+    {
+      "book_id": "FQ_7646327973087300670",
+      "chapter_id": "FQ_7646327973087300670_CH_0010",
+      "chapter_no": 10,
+      "patch_field": "protagonist_choice",
+      "source_ref": {
+        "repository": "feiniu2022/fanqie-novel-fulltext",
+        "path": "fulltext/read_urban_daily_都市日常/01_公安局长之扫黑风暴_7646327973087300670.txt",
+        "blob_sha": "c45a71e46dbcfff232a982d3c4ac9e68f0df0418",
+        "lines_inclusive": [
+          871,
+          907
+        ]
+      },
+      "source_supported": "林英收到消息后布置段飞救援并向政工室下达体能抽查命令。",
+      "verdict": "pass",
+      "notes": "补丁字段与所引源文一致；本次只核验补丁字段，不重审整张卡。",
+      "training_eligible": false
+    },
+    {
+      "book_id": "FQ_7646327973087300670",
+      "chapter_id": "FQ_7646327973087300670_CH_0014",
+      "chapter_no": 14,
+      "patch_field": "protagonist_choice",
+      "source_ref": {
+        "repository": "feiniu2022/fanqie-novel-fulltext",
+        "path": "fulltext/read_urban_daily_都市日常/01_公安局长之扫黑风暴_7646327973087300670.txt",
+        "blob_sha": "c45a71e46dbcfff232a982d3c4ac9e68f0df0418",
+        "lines_inclusive": [
+          1175,
+          1251
+        ]
+      },
+      "source_supported": "刘义雄调动大龙、暂缓向马国良报告，并在末尾由林英拨号承接。",
+      "verdict": "pass",
+      "notes": "补丁字段与所引源文一致；本次只核验补丁字段，不重审整张卡。",
+      "training_eligible": false
+    },
+    {
+      "book_id": "FQ_7646327973087300670",
+      "chapter_id": "FQ_7646327973087300670_CH_0015",
+      "chapter_no": 15,
+      "patch_field": "protagonist_choice",
+      "source_ref": {
+        "repository": "feiniu2022/fanqie-novel-fulltext",
+        "path": "fulltext/read_urban_daily_都市日常/01_公安局长之扫黑风暴_7646327973087300670.txt",
+        "blob_sha": "c45a71e46dbcfff232a982d3c4ac9e68f0df0418",
+        "lines_inclusive": [
+          1258,
+          1294
+        ]
+      },
+      "source_supported": "林英向孟建国报告并接受安全与等待支援的边界。",
+      "verdict": "pass",
+      "notes": "补丁字段与所引源文一致；本次只核验补丁字段，不重审整张卡。",
+      "training_eligible": false
+    },
+    {
+      "book_id": "FQ_7646327973087300670",
+      "chapter_id": "FQ_7646327973087300670_CH_0016",
+      "chapter_no": 16,
+      "patch_field": "protagonist_choice",
+      "source_ref": {
+        "repository": "feiniu2022/fanqie-novel-fulltext",
+        "path": "fulltext/read_urban_daily_都市日常/01_公安局长之扫黑风暴_7646327973087300670.txt",
+        "blob_sha": "c45a71e46dbcfff232a982d3c4ac9e68f0df0418",
+        "lines_inclusive": [
+          1411,
+          1437
+        ]
+      },
+      "source_supported": "林英根据U盘和监视迹象选择回警局查案。",
+      "verdict": "pass",
+      "notes": "补丁字段与所引源文一致；本次只核验补丁字段，不重审整张卡。",
+      "training_eligible": false
+    },
+    {
+      "book_id": "FQ_7646327973087300670",
+      "chapter_id": "FQ_7646327973087300670_CH_0017",
+      "chapter_no": 17,
+      "patch_field": "protagonist_choice",
+      "source_ref": {
+        "repository": "feiniu2022/fanqie-novel-fulltext",
+        "path": "fulltext/read_urban_daily_都市日常/01_公安局长之扫黑风暴_7646327973087300670.txt",
+        "blob_sha": "c45a71e46dbcfff232a982d3c4ac9e68f0df0418",
+        "lines_inclusive": [
+          1444,
+          1526
+        ]
+      },
+      "source_supported": "林英带队进入、当众自报职务并接受公开迎接。",
+      "verdict": "pass",
+      "notes": "补丁字段与所引源文一致；本次只核验补丁字段，不重审整张卡。",
+      "training_eligible": false
+    },
+    {
+      "book_id": "FQ_7646327973087300670",
+      "chapter_id": "FQ_7646327973087300670_CH_0018",
+      "chapter_no": 18,
+      "patch_field": "protagonist_choice",
+      "source_ref": {
+        "repository": "feiniu2022/fanqie-novel-fulltext",
+        "path": "fulltext/read_urban_daily_都市日常/01_公安局长之扫黑风暴_7646327973087300670.txt",
+        "blob_sha": "c45a71e46dbcfff232a982d3c4ac9e68f0df0418",
+        "lines_inclusive": [
+          1533,
+          1585
+        ]
+      },
+      "source_supported": "刘义雄以结案和接风拖延，林英保持观察而未抢卷。",
+      "verdict": "pass",
+      "notes": "补丁字段与所引源文一致；本次只核验补丁字段，不重审整张卡。",
+      "training_eligible": false
+    },
+    {
+      "book_id": "FQ_7646327973087300670",
+      "chapter_id": "FQ_7646327973087300670_CH_0019",
+      "chapter_no": 19,
+      "patch_field": "protagonist_choice",
+      "source_ref": {
+        "repository": "feiniu2022/fanqie-novel-fulltext",
+        "path": "fulltext/read_urban_daily_都市日常/01_公安局长之扫黑风暴_7646327973087300670.txt",
+        "blob_sha": "c45a71e46dbcfff232a982d3c4ac9e68f0df0418",
+        "lines_inclusive": [
+          1604,
+          1681
+        ]
+      },
+      "source_supported": "林英以调阅令取得518案卷并宣布亲自调查。",
+      "verdict": "pass",
+      "notes": "补丁字段与所引源文一致；本次只核验补丁字段，不重审整张卡。",
+      "training_eligible": false
+    },
+    {
+      "book_id": "FQ_7646327973087300670",
+      "chapter_id": "FQ_7646327973087300670_CH_0020",
+      "chapter_no": 20,
+      "patch_field": "protagonist_choice",
+      "source_ref": {
+        "repository": "feiniu2022/fanqie-novel-fulltext",
+        "path": "fulltext/read_urban_daily_都市日常/01_公安局长之扫黑风暴_7646327973087300670.txt",
+        "blob_sha": "c45a71e46dbcfff232a982d3c4ac9e68f0df0418",
+        "lines_inclusive": [
+          1687,
+          1705
+        ]
+      },
+      "source_supported": "林英取出现金交纪委并拒绝王大龙收买。",
+      "verdict": "pass",
+      "notes": "补丁字段与所引源文一致；本次只核验补丁字段，不重审整张卡。",
+      "training_eligible": false
+    }
+  ]
+}
