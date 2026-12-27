@@ -1,0 +1,36 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_1914",
+  "chapter_no": 1914,
+  "chapter_key": "chapter_1914",
+  "title": "无能为力",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 146172,
+    "end_line": 146280
+  },
+  "version": "book06.semantic.v2",
+  "visibility": "author_visible",
+  "confidence": "limited_pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "项目现场出现神秘年轻关系人，借家庭背景试探主角的态度",
+  "protagonist_goal": "保持礼貌但不提前表态，先确认其身份与诉求",
+  "protagonist_choice": "以观察和核实代替迎合或直接冲突",
+  "obstacle": "重大工程和权力背景交织，信息不透明",
+  "causal_chain": [
+    "重大工程和权力背景交织，信息不透明",
+    "以观察和核实代替迎合或直接冲突",
+    "工程线出现更高层级的隐性利益，主角判断空间缩小"
+  ],
+  "ending_change": "工程线出现更高层级的隐性利益，主角判断空间缩小",
+  "cost_or_constraint": "本批按代表段落抽样，仅记录可由抽样支持的结构约束；完整语义仍待独立核验。",
+  "next_pressure": "陌生权力介入时先建立信息优势，不让人物凭空全知",
+  "generalizable_rule_candidate": "陌生权力介入时先建立信息优势，不让人物凭空全知",
+  "not_for_training": true
+}

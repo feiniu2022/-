@@ -1,0 +1,36 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_1905",
+  "chapter_no": 1905,
+  "chapter_key": "chapter_1905",
+  "title": "听听你的意见",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 145395,
+    "end_line": 145469
+  },
+  "version": "book06.semantic.v2",
+  "visibility": "author_visible",
+  "confidence": "limited_pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "基层干部汇报合作社项目进展，主角强调群众信任是发展基础",
+  "protagonist_goal": "肯定可持续的基层动员，并提醒干部用成果回应信任",
+  "protagonist_choice": "以长期信任作为考核标准，要求干部给出结果",
+  "obstacle": "政策项目容易被短期政绩和形式主义消耗",
+  "causal_chain": [
+    "政策项目容易被短期政绩和形式主义消耗",
+    "以长期信任作为考核标准，要求干部给出结果",
+    "项目推进获得正向反馈，但严查行动的副作用仍待平衡"
+  ],
+  "ending_change": "项目推进获得正向反馈，但严查行动的副作用仍待平衡",
+  "cost_or_constraint": "本批按代表段落抽样，仅记录可由抽样支持的结构约束；完整语义仍待独立核验。",
+  "next_pressure": "把群众信任设为可复用的价值指标，连接发展与治理",
+  "generalizable_rule_candidate": "把群众信任设为可复用的价值指标，连接发展与治理",
+  "not_for_training": true
+}

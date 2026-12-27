@@ -1,0 +1,36 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_1896",
+  "chapter_no": 1896,
+  "chapter_key": "chapter_1896",
+  "title": "她现在需要你",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 144574,
+    "end_line": 144672
+  },
+  "version": "book06.semantic.v2",
+  "visibility": "author_visible",
+  "confidence": "limited_pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "主角接洪月回家，却遭她家人以照护遗属为由挽留",
+  "protagonist_goal": "尊重洪月选择，同时表达自己对她安全和生活安排的需要",
+  "protagonist_choice": "把争夺从命令改为协商，让洪月拥有决定权",
+  "obstacle": "家庭成员各有利益和情感诉求",
+  "causal_chain": [
+    "家庭成员各有利益和情感诉求",
+    "把争夺从命令改为协商，让洪月拥有决定权",
+    "洪月的去留成为亲属关系与婚姻边界的显性冲突"
+  ],
+  "ending_change": "洪月的去留成为亲属关系与婚姻边界的显性冲突",
+  "cost_or_constraint": "本批按代表段落抽样，仅记录可由抽样支持的结构约束；完整语义仍待独立核验。",
+  "next_pressure": "让核心人物拥有选择，避免家庭线只围绕主角转",
+  "generalizable_rule_candidate": "让核心人物拥有选择，避免家庭线只围绕主角转",
+  "not_for_training": true
+}

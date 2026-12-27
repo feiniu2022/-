@@ -1,0 +1,36 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_1901",
+  "chapter_no": 1901,
+  "chapter_key": "chapter_1901",
+  "title": "班子要团结",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 145063,
+    "end_line": 145147
+  },
+  "version": "book06.semantic.v2",
+  "visibility": "author_visible",
+  "confidence": "limited_pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "县长与纪委书记在反腐尺度上分歧扩大，副书记出面调解",
+  "protagonist_goal": "查清冲突背后的真实关系，不被表面争论牵着走",
+  "protagonist_choice": "分别听取各方并判断谁在借制度议题发力",
+  "obstacle": "反腐立场可能掩盖班子之间更深的权力矛盾",
+  "causal_chain": [
+    "反腐立场可能掩盖班子之间更深的权力矛盾",
+    "分别听取各方并判断谁在借制度议题发力",
+    "主角确认班子团结已触及红线，需进行干预"
+  ],
+  "ending_change": "主角确认班子团结已触及红线，需进行干预",
+  "cost_or_constraint": "本批按代表段落抽样，仅记录可由抽样支持的结构约束；完整语义仍待独立核验。",
+  "next_pressure": "先区分表面议题和根本矛盾，冲突才能升级得有层次",
+  "generalizable_rule_candidate": "先区分表面议题和根本矛盾，冲突才能升级得有层次",
+  "not_for_training": true
+}

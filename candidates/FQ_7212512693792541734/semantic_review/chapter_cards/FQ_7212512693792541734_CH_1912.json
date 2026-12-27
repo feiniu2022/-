@@ -1,0 +1,36 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_1912",
+  "chapter_no": 1912,
+  "chapter_key": "chapter_1912",
+  "title": "神秘邓公子",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 146002,
+    "end_line": 146088
+  },
+  "version": "book06.semantic.v2",
+  "visibility": "author_visible",
+  "confidence": "limited_pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "组织部长收到似乎有利的安排，却意识到它可能带来派系反弹",
+  "protagonist_goal": "权衡个人机会与组织关系，不急于接受“好处”",
+  "protagonist_choice": "把机会改写为责任和风险的组合",
+  "obstacle": "职位空缺让任何跨派系任命都可能被视为站队",
+  "causal_chain": [
+    "职位空缺让任何跨派系任命都可能被视为站队",
+    "把机会改写为责任和风险的组合",
+    "组织部长成为新的关键中间人，下一步选择会影响班子平衡"
+  ],
+  "ending_change": "组织部长成为新的关键中间人，下一步选择会影响班子平衡",
+  "cost_or_constraint": "本批按代表段落抽样，仅记录可由抽样支持的结构约束；完整语义仍待独立核验。",
+  "next_pressure": "好处越大，代价和关系风险越要同步出现",
+  "generalizable_rule_candidate": "好处越大，代价和关系风险越要同步出现",
+  "not_for_training": true
+}

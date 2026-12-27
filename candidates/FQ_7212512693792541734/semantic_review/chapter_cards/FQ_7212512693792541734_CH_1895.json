@@ -1,0 +1,36 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_1895",
+  "chapter_no": 1895,
+  "chapter_key": "chapter_1895",
+  "title": "生活的恶心",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 144459,
+    "end_line": 144573
+  },
+  "version": "book06.semantic.v2",
+  "visibility": "author_visible",
+  "confidence": "limited_pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "主角意识到自己因忙于丧事忽略了洪月，产生迟来的愧疚",
+  "protagonist_goal": "补上沟通并承认自己无法同时照顾所有关系",
+  "protagonist_choice": "以坦诚而非辩解修复联系",
+  "obstacle": "多条家庭线互相争夺注意力，信息被遗漏",
+  "causal_chain": [
+    "多条家庭线互相争夺注意力，信息被遗漏",
+    "以坦诚而非辩解修复联系",
+    "洪月理解主角但亲属热情带来新的复杂性"
+  ],
+  "ending_change": "洪月理解主角但亲属热情带来新的复杂性",
+  "cost_or_constraint": "本批按代表段落抽样，仅记录可由抽样支持的结构约束；完整语义仍待独立核验。",
+  "next_pressure": "失误应来自真实负荷，并通过补救改变关系",
+  "generalizable_rule_candidate": "失误应来自真实负荷，并通过补救改变关系",
+  "not_for_training": true
+}

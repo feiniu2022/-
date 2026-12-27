@@ -1,0 +1,36 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_1906",
+  "chapter_no": 1906,
+  "chapter_key": "chapter_1906",
+  "title": "你们恋爱了吗？",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 145470,
+    "end_line": 145570
+  },
+  "version": "book06.semantic.v2",
+  "visibility": "author_visible",
+  "confidence": "limited_pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "基层负责人报告严查行动有效但造成恐惧，主角获得一份不偏不倚的现场判断",
+  "protagonist_goal": "接受反腐与效率并存的复杂结论，不立即极端化处理",
+  "protagonist_choice": "让政策调整建立在不同来源的实际反馈上",
+  "obstacle": "基层既怕被查也需要稳定的工作节奏",
+  "causal_chain": [
+    "基层既怕被查也需要稳定的工作节奏",
+    "让政策调整建立在不同来源的实际反馈上",
+    "主角的下一步可以针对监督方式而非放松底线"
+  ],
+  "ending_change": "主角的下一步可以针对监督方式而非放松底线",
+  "cost_or_constraint": "本批按代表段落抽样，仅记录可由抽样支持的结构约束；完整语义仍待独立核验。",
+  "next_pressure": "可靠判断来自多方证据，不来自单一派系汇报",
+  "generalizable_rule_candidate": "可靠判断来自多方证据，不来自单一派系汇报",
+  "not_for_training": true
+}

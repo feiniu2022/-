@@ -1,0 +1,36 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_1916",
+  "chapter_no": 1916,
+  "chapter_key": "chapter_1916",
+  "title": "副局长陈力明",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 146366,
+    "end_line": 146452
+  },
+  "version": "book06.semantic.v2",
+  "visibility": "author_visible",
+  "confidence": "limited_pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "主角发现工程可能牵涉高层关系，意识到个人权力有限",
+  "protagonist_goal": "暂不硬掀盖子，先保存判断并避免无谓正面冲突",
+  "protagonist_choice": "在限制条件下选择可行的监督位置",
+  "obstacle": "市长、常务副市长和省级关系共同构成保护网",
+  "causal_chain": [
+    "市长、常务副市长和省级关系共同构成保护网",
+    "在限制条件下选择可行的监督位置",
+    "主角从主动反击转为风险控制，心理代价上升"
+  ],
+  "ending_change": "主角从主动反击转为风险控制，心理代价上升",
+  "cost_or_constraint": "本批按代表段落抽样，仅记录可由抽样支持的结构约束；完整语义仍待独立核验。",
+  "next_pressure": "承认权力边界能让主角的克制更真实，不削弱其原则",
+  "generalizable_rule_candidate": "承认权力边界能让主角的克制更真实，不削弱其原则",
+  "not_for_training": true
+}

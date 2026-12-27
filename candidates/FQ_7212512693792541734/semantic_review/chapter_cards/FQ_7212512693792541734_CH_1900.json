@@ -1,0 +1,36 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_1900",
+  "chapter_no": 1900,
+  "chapter_key": "chapter_1900",
+  "title": "两人有矛盾",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 144984,
+    "end_line": 145062
+  },
+  "version": "book06.semantic.v2",
+  "visibility": "author_visible",
+  "confidence": "limited_pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "关键岗位空缺影响县域运行，班子提出人事调整但不愿公开争权",
+  "protagonist_goal": "主持人事议题并让各方提出可解释的候选人",
+  "protagonist_choice": "用公开程序替代私下交易，保留最终裁量",
+  "obstacle": "班子成员既想掌握岗位又怕被视为夺权",
+  "causal_chain": [
+    "班子成员既想掌握岗位又怕被视为夺权",
+    "用公开程序替代私下交易，保留最终裁量",
+    "人事调整成为检验班子关系的下一主线"
+  ],
+  "ending_change": "人事调整成为检验班子关系的下一主线",
+  "cost_or_constraint": "本批按代表段落抽样，仅记录可由抽样支持的结构约束；完整语义仍待独立核验。",
+  "next_pressure": "职位竞争要通过信息不对称和程序表达，而不是直接摊牌",
+  "generalizable_rule_candidate": "职位竞争要通过信息不对称和程序表达，而不是直接摊牌",
+  "not_for_training": true
+}

@@ -1,0 +1,36 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_1903",
+  "chapter_no": 1903,
+  "chapter_key": "chapter_1903",
+  "title": "让他去上河镇",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 145217,
+    "end_line": 145295
+  },
+  "version": "book06.semantic.v2",
+  "visibility": "author_visible",
+  "confidence": "limited_pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "两个重要职位成为派系争夺中心，主角暂时不公开个人偏好",
+  "protagonist_goal": "提出一个倾向性人选但要求保密，先验证其是否适任",
+  "protagonist_choice": "把个人判断放入集体酝酿流程，不立刻定案",
+  "obstacle": "岗位推荐权和组织部考察权交织",
+  "causal_chain": [
+    "岗位推荐权和组织部考察权交织",
+    "把个人判断放入集体酝酿流程，不立刻定案",
+    "上河镇职位出现方向，民政局职位保留悬念"
+  ],
+  "ending_change": "上河镇职位出现方向，民政局职位保留悬念",
+  "cost_or_constraint": "本批按代表段落抽样，仅记录可由抽样支持的结构约束；完整语义仍待独立核验。",
+  "next_pressure": "关键人事决策可用延迟公开制造张力，同时保护程序",
+  "generalizable_rule_candidate": "关键人事决策可用延迟公开制造张力，同时保护程序",
+  "not_for_training": true
+}

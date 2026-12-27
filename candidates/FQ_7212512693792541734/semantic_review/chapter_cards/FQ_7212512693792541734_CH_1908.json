@@ -1,0 +1,36 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_1908",
+  "chapter_no": 1908,
+  "chapter_key": "chapter_1908",
+  "title": "你要挟我？",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 145658,
+    "end_line": 145766
+  },
+  "version": "book06.semantic.v2",
+  "visibility": "author_visible",
+  "confidence": "limited_pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "下属接受举办旅游发展大会的任务，主角把任务当作能力考验",
+  "protagonist_goal": "让她独立协调部门和领导，只提供原则性支持",
+  "protagonist_choice": "撤出具体操盘，把成长压力交给执行者",
+  "obstacle": "新任务同时考察创意、组织能力和关系协作",
+  "causal_chain": [
+    "新任务同时考察创意、组织能力和关系协作",
+    "撤出具体操盘，把成长压力交给执行者",
+    "她获得展示价值的机会，主角与她的关系也更清晰"
+  ],
+  "ending_change": "她获得展示价值的机会，主角与她的关系也更清晰",
+  "cost_or_constraint": "本批按代表段落抽样，仅记录可由抽样支持的结构约束；完整语义仍待独立核验。",
+  "next_pressure": "培养人物要通过放权和可衡量任务，而不是口头鼓励",
+  "generalizable_rule_candidate": "培养人物要通过放权和可衡量任务，而不是口头鼓励",
+  "not_for_training": true
+}

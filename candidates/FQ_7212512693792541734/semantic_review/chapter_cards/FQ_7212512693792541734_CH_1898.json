@@ -1,0 +1,36 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_1898",
+  "chapter_no": 1898,
+  "chapter_key": "chapter_1898",
+  "title": "故意挑衅",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 144804,
+    "end_line": 144904
+  },
+  "version": "book06.semantic.v2",
+  "visibility": "author_visible",
+  "confidence": "limited_pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "主角在中江照顾周茜后返回工作，发现文旅项目出现反常推进",
+  "protagonist_goal": "让县里说明项目背景并判断是否存在针对性报复",
+  "protagonist_choice": "把个人冲突转译为可调查的项目问题",
+  "obstacle": "部门负责人可能因既有冲突故意制造执行障碍",
+  "causal_chain": [
+    "部门负责人可能因既有冲突故意制造执行障碍",
+    "把个人冲突转译为可调查的项目问题",
+    "治理线从哀悼过渡到行政摩擦，主角必须重新上阵"
+  ],
+  "ending_change": "治理线从哀悼过渡到行政摩擦，主角必须重新上阵",
+  "cost_or_constraint": "本批按代表段落抽样，仅记录可由抽样支持的结构约束；完整语义仍待独立核验。",
+  "next_pressure": "情绪段落后的第一个行动应承接旧线索，保持因果",
+  "generalizable_rule_candidate": "情绪段落后的第一个行动应承接旧线索，保持因果",
+  "not_for_training": true
+}
