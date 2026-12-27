@@ -1,0 +1,36 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_2013",
+  "chapter_no": 2013,
+  "chapter_key": "chapter_2013",
+  "title": "让我心安",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 155451,
+    "end_line": 155531
+  },
+  "version": "book06.semantic.v2",
+  "visibility": "author_visible",
+  "confidence": "limited_pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "商人承诺照顾残障学校生活，主角接受其协助但要求与自己切割",
+  "protagonist_goal": "保护家属尊严并确保照护不以主角名义进行",
+  "protagonist_choice": "让学校和公司承担公开责任",
+  "obstacle": "商业捐赠可能被视为交换",
+  "causal_chain": [
+    "商业捐赠可能被视为交换",
+    "让学校和公司承担公开责任",
+    "照护方案成形，主角与商人的关系更复杂"
+  ],
+  "ending_change": "照护方案成形，主角与商人的关系更复杂",
+  "cost_or_constraint": "本批按代表段落抽样，仅记录可由抽样支持的结构约束；完整语义仍待独立核验。",
+  "next_pressure": "帮助要能脱离主角个人权力独立成立",
+  "generalizable_rule_candidate": "帮助要能脱离主角个人权力独立成立",
+  "not_for_training": true
+}

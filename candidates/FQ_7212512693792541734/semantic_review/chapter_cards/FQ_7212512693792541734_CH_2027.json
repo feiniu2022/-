@@ -1,0 +1,36 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_2027",
+  "chapter_no": 2027,
+  "chapter_key": "chapter_2027",
+  "title": "宜安出事了",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 156849,
+    "end_line": 156933
+  },
+  "version": "book06.semantic.v2",
+  "visibility": "author_visible",
+  "confidence": "limited_pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "主角收到原县发生旅游安全事故的视频，立即中断私事",
+  "protagonist_goal": "回县掌握事实并召开班子会议",
+  "protagonist_choice": "不接受口头安抚，要求当场准备报告",
+  "obstacle": "事故已经发酵，舆论和责任同时到来",
+  "causal_chain": [
+    "事故已经发酵，舆论和责任同时到来",
+    "不接受口头安抚，要求当场准备报告",
+    "主角重新进入危机治理模式"
+  ],
+  "ending_change": "主角重新进入危机治理模式",
+  "cost_or_constraint": "本批按代表段落抽样，仅记录可由抽样支持的结构约束；完整语义仍待独立核验。",
+  "next_pressure": "危机打断私人线时，行动优先级要明确",
+  "generalizable_rule_candidate": "危机打断私人线时，行动优先级要明确",
+  "not_for_training": true
+}

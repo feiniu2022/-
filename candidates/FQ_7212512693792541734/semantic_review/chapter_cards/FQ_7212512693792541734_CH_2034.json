@@ -1,0 +1,36 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_2034",
+  "chapter_no": 2034,
+  "chapter_key": "chapter_2034",
+  "title": "举报有奖",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 157388,
+    "end_line": 157456
+  },
+  "version": "book06.semantic.v2",
+  "visibility": "author_visible",
+  "confidence": "limited_pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "省纪委组队调查主角，家庭亲属又来政府冒认关系",
+  "protagonist_goal": "拒绝把亲属身份作为特权，并让门卫按程序处理",
+  "protagonist_choice": "公开否认关系并支持正常处置",
+  "obstacle": "亲属闹事会加重外界对权力寻租的猜疑",
+  "causal_chain": [
+    "亲属闹事会加重外界对权力寻租的猜疑",
+    "公开否认关系并支持正常处置",
+    "私人关系与调查压力同时爆炸"
+  ],
+  "ending_change": "私人关系与调查压力同时爆炸",
+  "cost_or_constraint": "本批按代表段落抽样，仅记录可由抽样支持的结构约束；完整语义仍待独立核验。",
+  "next_pressure": "越被调查越要避免亲属越权",
+  "generalizable_rule_candidate": "越被调查越要避免亲属越权",
+  "not_for_training": true
+}

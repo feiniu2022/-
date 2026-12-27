@@ -1,0 +1,36 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_2033",
+  "chapter_no": 2033,
+  "chapter_key": "chapter_2033",
+  "title": "要权",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 157301,
+    "end_line": 157387
+  },
+  "version": "book06.semantic.v2",
+  "visibility": "author_visible",
+  "confidence": "limited_pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "主角要求建立便捷匿名举报和重奖机制，试图恢复旅游市场信心",
+  "protagonist_goal": "让游客和居民都拥有可用的反馈通道",
+  "protagonist_choice": "以核实为前提并建立保护机制",
+  "obstacle": "奖励成本高、举报可能被滥用",
+  "causal_chain": [
+    "奖励成本高、举报可能被滥用",
+    "以核实为前提并建立保护机制",
+    "治理工具成为宣传与监督双重信号"
+  ],
+  "ending_change": "治理工具成为宣传与监督双重信号",
+  "cost_or_constraint": "本批按代表段落抽样，仅记录可由抽样支持的结构约束；完整语义仍待独立核验。",
+  "next_pressure": "举报制度须同时考虑真实性和财政约束",
+  "generalizable_rule_candidate": "举报制度须同时考虑真实性和财政约束",
+  "not_for_training": true
+}

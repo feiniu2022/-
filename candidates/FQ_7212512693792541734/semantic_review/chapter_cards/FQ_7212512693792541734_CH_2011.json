@@ -1,0 +1,36 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_2011",
+  "chapter_no": 2011,
+  "chapter_key": "chapter_2011",
+  "title": "合伙开发",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 155261,
+    "end_line": 155375
+  },
+  "version": "book06.semantic.v2",
+  "visibility": "author_visible",
+  "confidence": "limited_pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "商业伙伴说明与本地企业合作的理由，投资目标从宜安扩展到西泉",
+  "protagonist_goal": "让合作在整体规划和地方关系中可持续",
+  "protagonist_choice": "接受合作但保留县政府审核条件",
+  "obstacle": "陌生市场与本地人脉会影响商业地产",
+  "causal_chain": [
+    "陌生市场与本地人脉会影响商业地产",
+    "接受合作但保留县政府审核条件",
+    "投资获得本地协作入口"
+  ],
+  "ending_change": "投资获得本地协作入口",
+  "cost_or_constraint": "本批按代表段落抽样，仅记录可由抽样支持的结构约束；完整语义仍待独立核验。",
+  "next_pressure": "商业合作要同时写能力和关系成本",
+  "generalizable_rule_candidate": "商业合作要同时写能力和关系成本",
+  "not_for_training": true
+}

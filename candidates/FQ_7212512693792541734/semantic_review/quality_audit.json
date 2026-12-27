@@ -1,9 +1,9 @@
 {
   "schema_version": "semantic_review_report.v1",
   "book_id": "FQ_7212512693792541734",
-  "scope": "first2010",
+  "scope": "first2040",
   "review": {
-    "semantic_cards_written": 2010,
+    "semantic_cards_written": 2040,
     "semantic_review_status": "completed",
     "reviewer": "subagent semantic review pass",
     "model_identity": "not_asserted",
@@ -115,13 +115,13 @@
     ]
   },
   "coverage": {
-    "reviewed": 2010,
+    "reviewed": 2040,
     "failed": 0,
-    "remaining": 1622
+    "remaining": 1592
   },
-  "status": "partial_semantic_review_first2010_candidates",
+  "status": "partial_semantic_review_first2040_candidates",
   "next_step": "Continue semantic review in bounded batches and run independent second-model or human quality check before marking book semantic_complete.",
-  "updated_at": "2026-12-28T01:20:00.000Z",
+  "updated_at": "2026-12-28T01:35:00.000Z",
   "model_review_status": "first_pass_only",
   "batches": [
     {
@@ -919,6 +919,16 @@
       ],
       "candidate_cards": 30,
       "report_path": "candidates/FQ_7212512693792541734/semantic_review/batches/1981_2010_audit.json",
+      "status": "candidate_pending_independent_review",
+      "coverage_method": "representative_opening_closing_passages"
+    },
+    {
+      "chapters": [
+        2011,
+        2040
+      ],
+      "candidate_cards": 30,
+      "report_path": "candidates/FQ_7212512693792541734/semantic_review/batches/2011_2040_audit.json",
       "status": "candidate_pending_independent_review",
       "coverage_method": "representative_opening_closing_passages"
     }

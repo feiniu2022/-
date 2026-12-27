@@ -1,0 +1,36 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_2028",
+  "chapter_no": 2028,
+  "chapter_key": "chapter_2028",
+  "title": "请求组织处分",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 156934,
+    "end_line": 157016
+  },
+  "version": "book06.semantic.v2",
+  "visibility": "author_visible",
+  "confidence": "limited_pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "班子成员相继请求处分，主角要求先区分责任与修复目标",
+  "protagonist_goal": "把检讨转为对旅游形象和公众信任的实际方案",
+  "protagonist_choice": "要求责任、信息和公共修复同步进行",
+  "obstacle": "单纯处分不能修复市场信任",
+  "causal_chain": [
+    "单纯处分不能修复市场信任",
+    "要求责任、信息和公共修复同步进行",
+    "危机处理从内部问责转向外部形象"
+  ],
+  "ending_change": "危机处理从内部问责转向外部形象",
+  "cost_or_constraint": "本批按代表段落抽样，仅记录可由抽样支持的结构约束；完整语义仍待独立核验。",
+  "next_pressure": "公共危机要关注受众如何重新判断地方",
+  "generalizable_rule_candidate": "公共危机要关注受众如何重新判断地方",
+  "not_for_training": true
+}

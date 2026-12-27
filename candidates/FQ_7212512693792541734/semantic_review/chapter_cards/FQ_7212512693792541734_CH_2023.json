@@ -1,0 +1,36 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_2023",
+  "chapter_no": 2023,
+  "chapter_key": "chapter_2023",
+  "title": "最穷的副市长",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 156427,
+    "end_line": 156547
+  },
+  "version": "book06.semantic.v2",
+  "visibility": "author_visible",
+  "confidence": "limited_pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "乡亲以热烈礼遇迎接主角，日常关系与官职形成张力",
+  "protagonist_goal": "接受情感认可但不把它转为特权",
+  "protagonist_choice": "以平等交流回应欢迎",
+  "obstacle": "基层对高位干部的期待过高",
+  "causal_chain": [
+    "基层对高位干部的期待过高",
+    "以平等交流回应欢迎",
+    "主角获得情绪补给，家庭线出现健康异常征兆"
+  ],
+  "ending_change": "主角获得情绪补给，家庭线出现健康异常征兆",
+  "cost_or_constraint": "本批按代表段落抽样，仅记录可由抽样支持的结构约束；完整语义仍待独立核验。",
+  "next_pressure": "权力人物回乡要同时有温度和不适",
+  "generalizable_rule_candidate": "权力人物回乡要同时有温度和不适",
+  "not_for_training": true
+}

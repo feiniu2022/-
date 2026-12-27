@@ -1,0 +1,36 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_2017",
+  "chapter_no": 2017,
+  "chapter_key": "chapter_2017",
+  "title": "早晚见丈母娘",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 155845,
+    "end_line": 155933
+  },
+  "version": "book06.semantic.v2",
+  "visibility": "author_visible",
+  "confidence": "limited_pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "主角把优秀基层干部带去见意中人的家人，制造正式接触",
+  "protagonist_goal": "让关系在真实家庭场景中接受考验",
+  "protagonist_choice": "通过见面而非替他求婚推动关系",
+  "obstacle": "干部在工作和私人场合角色不同",
+  "causal_chain": [
+    "干部在工作和私人场合角色不同",
+    "通过见面而非替他求婚推动关系",
+    "亲密关系线进入公开化阶段"
+  ],
+  "ending_change": "亲密关系线进入公开化阶段",
+  "cost_or_constraint": "本批按代表段落抽样，仅记录可由抽样支持的结构约束；完整语义仍待独立核验。",
+  "next_pressure": "人物成长可由家庭场景验证",
+  "generalizable_rule_candidate": "人物成长可由家庭场景验证",
+  "not_for_training": true
+}

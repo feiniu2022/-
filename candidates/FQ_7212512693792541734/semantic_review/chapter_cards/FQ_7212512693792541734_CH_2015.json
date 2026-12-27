@@ -1,0 +1,36 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_2015",
+  "chapter_no": 2015,
+  "chapter_key": "chapter_2015",
+  "title": "秦峰不满意",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 155631,
+    "end_line": 155735
+  },
+  "version": "book06.semantic.v2",
+  "visibility": "author_visible",
+  "confidence": "limited_pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "主角对投资方绕过自己请托不满，要求县长重新汇报",
+  "protagonist_goal": "让招商回到集体程序而非私人宴请",
+  "protagonist_choice": "用正式汇报替代私下游说",
+  "obstacle": "熟人投资与地方项目交织",
+  "causal_chain": [
+    "熟人投资与地方项目交织",
+    "用正式汇报替代私下游说",
+    "县长意识到主角正在审查合作方式"
+  ],
+  "ending_change": "县长意识到主角正在审查合作方式",
+  "cost_or_constraint": "本批按代表段落抽样，仅记录可由抽样支持的结构约束；完整语义仍待独立核验。",
+  "next_pressure": "公共项目不能只靠熟人信用",
+  "generalizable_rule_candidate": "公共项目不能只靠熟人信用",
+  "not_for_training": true
+}
