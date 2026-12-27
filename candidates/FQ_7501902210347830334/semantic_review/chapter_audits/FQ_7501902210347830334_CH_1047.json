@@ -1,0 +1,51 @@
+{
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_1047",
+  "physical_sequence": 1047,
+  "chapter_title": "我检讨",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "chapter_first_line": 90865,
+    "chapter_last_line": 90951,
+    "evidence_lines": [
+      90865,
+      90904,
+      90937
+    ]
+  },
+  "source_refs": [
+    {
+      "repository": "feiniu2022/fanqie-novel-fulltext",
+      "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+      "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+      "chapter_first_line": 90865,
+      "chapter_last_line": 90951,
+      "evidence_lines": [
+        90865,
+        90904,
+        90937
+      ]
+    }
+  ],
+  "observed": {
+    "perspective_or_decision_owner": "林海洲、庞志峰、黄克明",
+    "choice_and_obstacle": "林海洲携材料向市长汇报并强调县级准备，市长发现省级材料更完整，开始追问主角来源",
+    "consequence_or_change": "林海洲的宣传抢功受到反转，材料真实性与归属成为新冲突"
+  },
+  "interpretation": {
+    "certainty_boundary_or_cost": "市长态度和“谁先上报”是故事情节，不应给现实汇报策略",
+    "possible_writing_rule": "让对手准备的材料在更高层面被已有证据超越，形成反向打脸"
+  },
+  "comparison": {
+    "structural_candidate_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_1047.json",
+    "structural_baseline_commit": "09248c2d04ca62967d23967b92de1a0ca5a36271",
+    "comparison_note": "来源证据补充与因果初审，非替代结构卡。"
+  },
+  "review_status": "primary_source_evidence_audit",
+  "independent_review": "pending",
+  "training_eligible": false,
+  "human_approved": false,
+  "verification_scope": "逐章完整非空正文已读取，本批无空正文章；不是抽样替代，不含独立二审、人工审核或外部模型结论。"
+}

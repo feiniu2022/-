@@ -1,0 +1,51 @@
+{
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_1050",
+  "physical_sequence": 1050,
+  "chapter_title": "竹篮打水一场空",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "chapter_first_line": 91096,
+    "chapter_last_line": 91160,
+    "evidence_lines": [
+      91096,
+      91132,
+      91152
+    ]
+  },
+  "source_refs": [
+    {
+      "repository": "feiniu2022/fanqie-novel-fulltext",
+      "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+      "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+      "chapter_first_line": 91096,
+      "chapter_last_line": 91160,
+      "evidence_lines": [
+        91096,
+        91132,
+        91152
+      ]
+    }
+  ],
+  "observed": {
+    "perspective_or_decision_owner": "林海洲、庞志峰、县领导",
+    "choice_and_obstacle": "地方准备、抢功和宣传投入最终被省级报道定调，林海洲难以独占成果",
+    "consequence_or_change": "前期争夺线阶段性结算，主角的基层劳动通过权威传播获得归属"
+  },
+  "interpretation": {
+    "certainty_boundary_or_cost": "权威报道只是小说中的裁决，不保证现实公平；不能把结果推广为现实规则",
+    "possible_writing_rule": "让多章累积的隐性劳动在一个外部文件里完成可验证的叙事兑现"
+  },
+  "comparison": {
+    "structural_candidate_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_1050.json",
+    "structural_baseline_commit": "09248c2d04ca62967d23967b92de1a0ca5a36271",
+    "comparison_note": "来源证据补充与因果初审，非替代结构卡。"
+  },
+  "review_status": "primary_source_evidence_audit",
+  "independent_review": "pending",
+  "training_eligible": false,
+  "human_approved": false,
+  "verification_scope": "逐章完整非空正文已读取，本批无空正文章；不是抽样替代，不含独立二审、人工审核或外部模型结论。"
+}

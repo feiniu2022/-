@@ -1,0 +1,51 @@
+{
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_1045",
+  "physical_sequence": 1045,
+  "chapter_title": "小姑父是谁？",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "chapter_first_line": 90715,
+    "chapter_last_line": 90793,
+    "evidence_lines": [
+      90715,
+      90745,
+      90777
+    ]
+  },
+  "source_refs": [
+    {
+      "repository": "feiniu2022/fanqie-novel-fulltext",
+      "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+      "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+      "chapter_first_line": 90715,
+      "chapter_last_line": 90793,
+      "evidence_lines": [
+        90715,
+        90745,
+        90777
+      ]
+    }
+  ],
+  "observed": {
+    "perspective_or_decision_owner": "吕景行、黄克明、苏子莹",
+    "choice_and_obstacle": "市级领导得知省级报道越过地方先行发布，既惊讶又要维持对上级宣传的接受姿态；苏子莹透露长辈身份",
+    "consequence_or_change": "地方权力开始被省级关注牵动，恋人家庭的真实层级对主角开放"
+  },
+  "interpretation": {
+    "certainty_boundary_or_cost": "越级发布与领导情绪是小说冲突，不提供现实越级沟通建议",
+    "possible_writing_rule": "用上级先看到成果造成下级被动，推动权力链重新排序"
+  },
+  "comparison": {
+    "structural_candidate_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_1045.json",
+    "structural_baseline_commit": "09248c2d04ca62967d23967b92de1a0ca5a36271",
+    "comparison_note": "来源证据补充与因果初审，非替代结构卡。"
+  },
+  "review_status": "primary_source_evidence_audit",
+  "independent_review": "pending",
+  "training_eligible": false,
+  "human_approved": false,
+  "verification_scope": "逐章完整非空正文已读取，本批无空正文章；不是抽样替代，不含独立二审、人工审核或外部模型结论。"
+}

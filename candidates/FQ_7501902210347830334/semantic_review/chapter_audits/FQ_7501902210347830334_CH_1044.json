@@ -1,0 +1,51 @@
+{
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_1044",
+  "physical_sequence": 1044,
+  "chapter_title": "已经知道了？",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "chapter_first_line": 90640,
+    "chapter_last_line": 90714,
+    "evidence_lines": [
+      90640,
+      90669,
+      90699
+    ]
+  },
+  "source_refs": [
+    {
+      "repository": "feiniu2022/fanqie-novel-fulltext",
+      "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+      "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+      "chapter_first_line": 90640,
+      "chapter_last_line": 90714,
+      "evidence_lines": [
+        90640,
+        90669,
+        90699
+      ]
+    }
+  ],
+  "observed": {
+    "perspective_or_decision_owner": "梁泽群、吕景行、省委相关部门",
+    "choice_and_obstacle": "梁泽群安排省级媒体和农业部门调研，吕景行补充主角早期救援经历",
+    "consequence_or_change": "调查与宣传从项目本身扩大到主角履历，主角被塑造成连续成绩的代表"
+  },
+  "interpretation": {
+    "certainty_boundary_or_cost": "调研安排和干部评价仍是故事内计划，不能推断现实晋升",
+    "possible_writing_rule": "把新成绩与旧功绩并联，形成“不是偶然”的人物证明链"
+  },
+  "comparison": {
+    "structural_candidate_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_1044.json",
+    "structural_baseline_commit": "09248c2d04ca62967d23967b92de1a0ca5a36271",
+    "comparison_note": "来源证据补充与因果初审，非替代结构卡。"
+  },
+  "review_status": "primary_source_evidence_audit",
+  "independent_review": "pending",
+  "training_eligible": false,
+  "human_approved": false,
+  "verification_scope": "逐章完整非空正文已读取，本批无空正文章；不是抽样替代，不含独立二审、人工审核或外部模型结论。"
+}

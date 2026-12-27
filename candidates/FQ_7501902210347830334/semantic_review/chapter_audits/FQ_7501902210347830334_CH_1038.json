@@ -1,0 +1,51 @@
+{
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_1038",
+  "physical_sequence": 1038,
+  "chapter_title": "三杯酒",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "chapter_first_line": 90222,
+    "chapter_last_line": 90284,
+    "evidence_lines": [
+      90222,
+      90250,
+      90276
+    ]
+  },
+  "source_refs": [
+    {
+      "repository": "feiniu2022/fanqie-novel-fulltext",
+      "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+      "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+      "chapter_first_line": 90222,
+      "chapter_last_line": 90284,
+      "evidence_lines": [
+        90222,
+        90250,
+        90276
+      ]
+    }
+  ],
+  "observed": {
+    "perspective_or_decision_owner": "郭立军、李修远、康宇轩",
+    "choice_and_obstacle": "郭立军翻看日记后以文章和酒表达认可，三人把私人感谢与传播承诺连在一起",
+    "consequence_or_change": "来访者的认同得到情绪兑现，宣传合作从口头进入具体写作状态"
+  },
+  "interpretation": {
+    "certainty_boundary_or_cost": "饮酒场面不作为现实社交建议，文章承诺仍待兑现",
+    "possible_writing_rule": "用一个重复仪式收束考察日，让外部评价变成关系回报"
+  },
+  "comparison": {
+    "structural_candidate_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_1038.json",
+    "structural_baseline_commit": "09248c2d04ca62967d23967b92de1a0ca5a36271",
+    "comparison_note": "来源证据补充与因果初审，非替代结构卡。"
+  },
+  "review_status": "primary_source_evidence_audit",
+  "independent_review": "pending",
+  "training_eligible": false,
+  "human_approved": false,
+  "verification_scope": "逐章完整非空正文已读取，本批无空正文章；不是抽样替代，不含独立二审、人工审核或外部模型结论。"
+}

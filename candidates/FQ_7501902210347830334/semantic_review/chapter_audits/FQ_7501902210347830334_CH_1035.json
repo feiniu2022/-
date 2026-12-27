@@ -1,0 +1,51 @@
+{
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_1035",
+  "physical_sequence": 1035,
+  "chapter_title": "有理想有抱负",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "chapter_first_line": 90031,
+    "chapter_last_line": 90101,
+    "evidence_lines": [
+      90031,
+      90062,
+      90094
+    ]
+  },
+  "source_refs": [
+    {
+      "repository": "feiniu2022/fanqie-novel-fulltext",
+      "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+      "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+      "chapter_first_line": 90031,
+      "chapter_last_line": 90101,
+      "evidence_lines": [
+        90031,
+        90062,
+        90094
+      ]
+    }
+  ],
+  "observed": {
+    "perspective_or_decision_owner": "郭立军、李修远",
+    "choice_and_obstacle": "郭立军从教育改善、现代农业和项目细节判断主角抱负，决定把文章刊登在重要位置",
+    "consequence_or_change": "外部评价转成明确传播承诺，主角获得阶段性声誉回报"
+  },
+  "interpretation": {
+    "certainty_boundary_or_cost": "刊登承诺不是既成事实，也不能归因于单一人格标签",
+    "possible_writing_rule": "让旁观者先发现隐藏价值，再由其主动提高传播级别"
+  },
+  "comparison": {
+    "structural_candidate_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_1035.json",
+    "structural_baseline_commit": "09248c2d04ca62967d23967b92de1a0ca5a36271",
+    "comparison_note": "来源证据补充与因果初审，非替代结构卡。"
+  },
+  "review_status": "primary_source_evidence_audit",
+  "independent_review": "pending",
+  "training_eligible": false,
+  "human_approved": false,
+  "verification_scope": "逐章完整非空正文已读取，本批无空正文章；不是抽样替代，不含独立二审、人工审核或外部模型结论。"
+}

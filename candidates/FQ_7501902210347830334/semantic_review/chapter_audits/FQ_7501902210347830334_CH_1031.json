@@ -1,0 +1,51 @@
+{
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_1031",
+  "physical_sequence": 1031,
+  "chapter_title": "麦霸",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "chapter_first_line": 89773,
+    "chapter_last_line": 89841,
+    "evidence_lines": [
+      89773,
+      89803,
+      89831
+    ]
+  },
+  "source_refs": [
+    {
+      "repository": "feiniu2022/fanqie-novel-fulltext",
+      "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+      "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+      "chapter_first_line": 89773,
+      "chapter_last_line": 89841,
+      "evidence_lines": [
+        89773,
+        89803,
+        89831
+      ]
+    }
+  ],
+  "observed": {
+    "perspective_or_decision_owner": "李修远、康宇轩、郭立军",
+    "choice_and_obstacle": "李修远以夸奖和歌唱承担接待压力，把两位外来朋友重新拉进自己的关系节奏",
+    "consequence_or_change": "宴席从应酬转成情感拉近，来访者虽疲惫仍被纳入后续宣传合作"
+  },
+  "interpretation": {
+    "certainty_boundary_or_cost": "宴席礼节与喝酒不应当作为现实关系经营建议；来访者的承诺仍待检验",
+    "possible_writing_rule": "用夸张的主动表演缓和客人疲惫，让人物把压力转成可见情绪"
+  },
+  "comparison": {
+    "structural_candidate_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_1031.json",
+    "structural_baseline_commit": "09248c2d04ca62967d23967b92de1a0ca5a36271",
+    "comparison_note": "来源证据补充与因果初审，非替代结构卡。"
+  },
+  "review_status": "primary_source_evidence_audit",
+  "independent_review": "pending",
+  "training_eligible": false,
+  "human_approved": false,
+  "verification_scope": "逐章完整非空正文已读取，本批无空正文章；不是抽样替代，不含独立二审、人工审核或外部模型结论。"
+}

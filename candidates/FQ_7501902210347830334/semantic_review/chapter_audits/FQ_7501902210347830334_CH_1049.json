@@ -1,0 +1,51 @@
+{
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_1049",
+  "physical_sequence": 1049,
+  "chapter_title": "错哪了？",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "chapter_first_line": 91027,
+    "chapter_last_line": 91095,
+    "evidence_lines": [
+      91027,
+      91058,
+      91078
+    ]
+  },
+  "source_refs": [
+    {
+      "repository": "feiniu2022/fanqie-novel-fulltext",
+      "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+      "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+      "chapter_first_line": 91027,
+      "chapter_last_line": 91095,
+      "evidence_lines": [
+        91027,
+        91058,
+        91078
+      ]
+    }
+  ],
+  "observed": {
+    "perspective_or_decision_owner": "林海洲、庞志峰",
+    "choice_and_obstacle": "林海洲把挫败情绪转向庞志峰，庞志峰无意中触发旧记忆并努力承受",
+    "consequence_or_change": "权力压力向下传导，旁观者既看出荒谬又不敢直接反驳"
+  },
+  "interpretation": {
+    "certainty_boundary_or_cost": "这是人物压迫场景，不应作为现实职场应对建议",
+    "possible_writing_rule": "让反派受挫后的代价落在组织链条上，形成二次冲突"
+  },
+  "comparison": {
+    "structural_candidate_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_1049.json",
+    "structural_baseline_commit": "09248c2d04ca62967d23967b92de1a0ca5a36271",
+    "comparison_note": "来源证据补充与因果初审，非替代结构卡。"
+  },
+  "review_status": "primary_source_evidence_audit",
+  "independent_review": "pending",
+  "training_eligible": false,
+  "human_approved": false,
+  "verification_scope": "逐章完整非空正文已读取，本批无空正文章；不是抽样替代，不含独立二审、人工审核或外部模型结论。"
+}

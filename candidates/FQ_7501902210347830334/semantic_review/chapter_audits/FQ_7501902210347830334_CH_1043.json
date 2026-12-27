@@ -1,0 +1,51 @@
+{
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_1043",
+  "physical_sequence": 1043,
+  "chapter_title": "一个美丽的误会",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "chapter_first_line": 90573,
+    "chapter_last_line": 90639,
+    "evidence_lines": [
+      90573,
+      90599,
+      90624
+    ]
+  },
+  "source_refs": [
+    {
+      "repository": "feiniu2022/fanqie-novel-fulltext",
+      "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+      "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+      "chapter_first_line": 90573,
+      "chapter_last_line": 90639,
+      "evidence_lines": [
+        90573,
+        90599,
+        90624
+      ]
+    }
+  ],
+  "observed": {
+    "perspective_or_decision_owner": "梁泽群、苏子莹、云彦昌",
+    "choice_and_obstacle": "梁泽群通过侄女确认项目细节，云彦昌又顺势说明自己早已关注并赞许",
+    "consequence_or_change": "信息核实转化为上级认可，主角的基层形象被纳入更大的政治叙事"
+  },
+  "interpretation": {
+    "certainty_boundary_or_cost": "长辈之间的互相表态含有维护自身判断的成分，不能当独立事实",
+    "possible_writing_rule": "让不同高层角色争相表明“早已关注”，形成权力层的微妙竞争"
+  },
+  "comparison": {
+    "structural_candidate_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_1043.json",
+    "structural_baseline_commit": "09248c2d04ca62967d23967b92de1a0ca5a36271",
+    "comparison_note": "来源证据补充与因果初审，非替代结构卡。"
+  },
+  "review_status": "primary_source_evidence_audit",
+  "independent_review": "pending",
+  "training_eligible": false,
+  "human_approved": false,
+  "verification_scope": "逐章完整非空正文已读取，本批无空正文章；不是抽样替代，不含独立二审、人工审核或外部模型结论。"
+}

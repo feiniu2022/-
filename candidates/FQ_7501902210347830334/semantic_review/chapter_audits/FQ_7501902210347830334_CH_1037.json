@@ -1,0 +1,51 @@
+{
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_1037",
+  "physical_sequence": 1037,
+  "chapter_title": "工作日记",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "chapter_first_line": 90153,
+    "chapter_last_line": 90221,
+    "evidence_lines": [
+      90153,
+      90179,
+      90210
+    ]
+  },
+  "source_refs": [
+    {
+      "repository": "feiniu2022/fanqie-novel-fulltext",
+      "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+      "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+      "chapter_first_line": 90153,
+      "chapter_last_line": 90221,
+      "evidence_lines": [
+        90153,
+        90179,
+        90210
+      ]
+    }
+  ],
+  "observed": {
+    "perspective_or_decision_owner": "李修远、郭立军、康宇轩",
+    "choice_and_obstacle": "主角带朋友进入办公室，工作日记暴露长期规划、挫折和村民责任，意外失手缓和庄重气氛",
+    "consequence_or_change": "外部写作者获得可写的个人证据，主角的完美形象出现生活裂缝"
+  },
+  "interpretation": {
+    "certainty_boundary_or_cost": "日记内容和主角形象是小说设定，不能当成真实工作记录",
+    "possible_writing_rule": "在高光材料中加入笨拙小失误，让人物从宣传对象变成可感知的人"
+  },
+  "comparison": {
+    "structural_candidate_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_1037.json",
+    "structural_baseline_commit": "09248c2d04ca62967d23967b92de1a0ca5a36271",
+    "comparison_note": "来源证据补充与因果初审，非替代结构卡。"
+  },
+  "review_status": "primary_source_evidence_audit",
+  "independent_review": "pending",
+  "training_eligible": false,
+  "human_approved": false,
+  "verification_scope": "逐章完整非空正文已读取，本批无空正文章；不是抽样替代，不含独立二审、人工审核或外部模型结论。"
+}

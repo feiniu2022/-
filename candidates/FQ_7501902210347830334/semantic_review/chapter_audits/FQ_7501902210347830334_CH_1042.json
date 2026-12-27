@@ -1,0 +1,51 @@
+{
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_1042",
+  "physical_sequence": 1042,
+  "chapter_title": "你知道李修远吗？",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "chapter_first_line": 90516,
+    "chapter_last_line": 90572,
+    "evidence_lines": [
+      90516,
+      90538,
+      90559
+    ]
+  },
+  "source_refs": [
+    {
+      "repository": "feiniu2022/fanqie-novel-fulltext",
+      "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+      "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+      "chapter_first_line": 90516,
+      "chapter_last_line": 90572,
+      "evidence_lines": [
+        90516,
+        90538,
+        90559
+      ]
+    }
+  ],
+  "observed": {
+    "perspective_or_decision_owner": "梁泽群、省委工作人员",
+    "choice_and_obstacle": "梁泽群看到内参后认可项目潜力，却要求核实报道中的年轻干部是否被过度包装",
+    "consequence_or_change": "项目声誉越高，事实核验压力越大，主角名字进入更高层视野"
+  },
+  "interpretation": {
+    "certainty_boundary_or_cost": "内参内容与核验结论均在叙事中，不能当作现实媒体审查流程",
+    "possible_writing_rule": "让高层关注伴随怀疑，避免宣传一出现就被全盘接受"
+  },
+  "comparison": {
+    "structural_candidate_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_1042.json",
+    "structural_baseline_commit": "09248c2d04ca62967d23967b92de1a0ca5a36271",
+    "comparison_note": "来源证据补充与因果初审，非替代结构卡。"
+  },
+  "review_status": "primary_source_evidence_audit",
+  "independent_review": "pending",
+  "training_eligible": false,
+  "human_approved": false,
+  "verification_scope": "逐章完整非空正文已读取，本批无空正文章；不是抽样替代，不含独立二审、人工审核或外部模型结论。"
+}

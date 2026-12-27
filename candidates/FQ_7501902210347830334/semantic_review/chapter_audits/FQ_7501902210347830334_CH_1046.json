@@ -1,0 +1,51 @@
+{
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_1046",
+  "physical_sequence": 1046,
+  "chapter_title": "误闯天家",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "chapter_first_line": 90794,
+    "chapter_last_line": 90864,
+    "evidence_lines": [
+      90794,
+      90822,
+      90848
+    ]
+  },
+  "source_refs": [
+    {
+      "repository": "feiniu2022/fanqie-novel-fulltext",
+      "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+      "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+      "chapter_first_line": 90794,
+      "chapter_last_line": 90864,
+      "evidence_lines": [
+        90794,
+        90822,
+        90848
+      ]
+    }
+  ],
+  "observed": {
+    "perspective_or_decision_owner": "李修远、苏子莹、林海洲",
+    "choice_and_obstacle": "苏子莹解释家族身份与长辈夸奖，林海洲同时准备将项目材料重新上报市级",
+    "consequence_or_change": "主角获得潜在高层背书，却担心关系改变恋爱与工作边界；对手试图重新掌握材料链"
+  },
+  "interpretation": {
+    "certainty_boundary_or_cost": "家族关系和宣传材料不是主角可直接控制的资源，不能当成现实捷径",
+    "possible_writing_rule": "把身份揭露安排在宣传已启动之后，避免金手指替代前期努力"
+  },
+  "comparison": {
+    "structural_candidate_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_1046.json",
+    "structural_baseline_commit": "09248c2d04ca62967d23967b92de1a0ca5a36271",
+    "comparison_note": "来源证据补充与因果初审，非替代结构卡。"
+  },
+  "review_status": "primary_source_evidence_audit",
+  "independent_review": "pending",
+  "training_eligible": false,
+  "human_approved": false,
+  "verification_scope": "逐章完整非空正文已读取，本批无空正文章；不是抽样替代，不含独立二审、人工审核或外部模型结论。"
+}
