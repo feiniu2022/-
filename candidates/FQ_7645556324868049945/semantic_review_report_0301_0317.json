@@ -1,0 +1,56 @@
+{
+  "schema_version": "semantic_review.report.v1",
+  "book_id": "FQ_7645556324868049945",
+  "review_scope": {
+    "physical_start": 301,
+    "physical_end": 317,
+    "requested_chapters": 17,
+    "covered_chapters": 17,
+    "source_ref": "main",
+    "source_blob_sha": "55ff33f1770bdabaa2d2eb546428e0de4b9931f5"
+  },
+  "status": "completed_with_revision_notes",
+  "method": "chapter-level semantic contract audit by reading source ranges and preparse cards; abstract-only output",
+  "counts": {
+    "covered": 17,
+    "failed": 0,
+    "needs_revision": 0,
+    "pass_with_notes": 17,
+    "severity_counts": {
+      "critical": 0,
+      "high": 0,
+      "medium": 4,
+      "low": 13
+    }
+  },
+  "global_findings": [
+    {
+      "severity": "medium",
+      "code": "marriage_responsibility",
+      "chapters": [
+        301,
+        307,
+        312,
+        317
+      ],
+      "finding": "复合、婚礼准备和完结婚礼应交代财务、家庭、职业与长期责任。 "
+    },
+    {
+      "severity": "low",
+      "code": "closure_callbacks",
+      "chapters": [
+        301,
+        302,
+        306,
+        311
+      ],
+      "finding": "蜜月、回京和日常回调能收束前期关系线，需确保配角和事业线不被突然遗忘。 "
+    }
+  ],
+  "strengths": [
+    "301至305章把复合和蜜月安排作为关系收束。",
+    "306至311章将回京、婚礼日期、事业和日常连接起来。",
+    "312至317章以婚礼完成主线闭环，配角和家庭成员获得共同见证。"
+  ],
+  "next_action": "补复合后的边界和责任、婚礼筹备的财务/家庭安排，并给事业和配角线留出明确收束。"
+}
