@@ -1,0 +1,98 @@
+{
+  "qa_type": "independent_qa",
+  "qa_version": "independent_qa_v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0316",
+  "chapter_no": 316,
+  "chapter_title": "第316章 你考虑吧",
+  "status": "needs_revision",
+  "training_eligible": false,
+  "original_card_untouched": true,
+  "source": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "line_range": [
+      29026,
+      29134
+    ],
+    "source_refs_boundary": {
+      "status": "verified",
+      "evidence": "章节首行=29026、末行=29134；与授权源main blob一致，范围未跨章。"
+    }
+  },
+  "compared_records": {
+    "candidate_card_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0316.json",
+    "candidate_card_baseline_commit": "82266daaec39b7c485336137d59fae60a742d790",
+    "primary_audit_path": "candidates/FQ_7501902210347830334/semantic_review/chapter_audits/FQ_7501902210347830334_CH_0316.json",
+    "primary_audit_status": "primary_source_evidence_audit",
+    "primary_audit_semantic_match": "supported_by_source_context",
+    "primary_audit_commit": "82266daaec39b7c485336137d59fae60a742d790"
+  },
+  "field_evidence": {
+    "perspective_or_decision_owner": {
+      "status": "supported",
+      "evidence": "李修远／庞志峰／王志涛"
+    },
+    "protagonist_and_action": {
+      "status": "supported",
+      "evidence": "李修远向庞志峰通报王志涛调动，先争优秀公务员名额，再把自己的潜在外放和中心镇监督人选抛作交换，最后留下‘你考虑吧’。"
+    },
+    "obstacle_or_resistance": {
+      "status": "supported",
+      "evidence": "庞志峰担心被架空、拒绝非领导指示的提前沟通，并试图利用李修远与赵慧兰矛盾。"
+    },
+    "action_reaction": {
+      "status": "supported",
+      "evidence": "李修远向庞志峰通报王志涛调动，先争优秀公务员名额，再把自己的潜在外放和中心镇监督人选抛作交换，最后留下‘你考虑吧’。"
+    },
+    "gain_cost": {
+      "status": "supported",
+      "evidence": "李修远把人事奖项和自身去留变成谈判筹码，逼出庞志峰对其外放可能性的重视；代价是正面撕破与主任的权力矛盾，奖项尚未落定。"
+    },
+    "relationship_change": {
+      "status": "supported",
+      "evidence": "庞志峰从防备李修远转为认真评估送走他的价值；王志涛被当作筹码但不在场。"
+    },
+    "information_change": {
+      "status": "supported",
+      "evidence": "庞志峰得知王志涛调动及李修远可能外放；李修远仍不能确定云彦昌是否真有外放意图。"
+    },
+    "ending_change": {
+      "status": "supported",
+      "evidence": "李修远离开，庞志峰独自权衡；下一压力是会议表决和庞志峰是否接受交换。"
+    },
+    "next_pressure": {
+      "status": "supported",
+      "evidence": "李修远离开，庞志峰独自权衡；下一压力是会议表决和庞志峰是否接受交换。"
+    },
+    "character_knowledge_scope": {
+      "status": "supported",
+      "evidence": "李修远知道自己的真实筹码；庞志峰只能推断外放可能；王志涛不知道被纳入谈判条件。"
+    },
+    "future_information_leakage": {
+      "status": "none_detected",
+      "evidence": "复核完整正文及相邻章边界；候选卡虽为泛化占位，但未把具体未发生结果写入本章。"
+    },
+    "reversal_or_out_of_order": {
+      "status": "none_detected",
+      "evidence": "章节首行=29026、末行=29134；与授权源main blob一致，范围未跨章。"
+    },
+    "source_refs_boundary": {
+      "status": "verified",
+      "evidence": "章节首行=29026、末行=29134；与授权源main blob一致，范围未跨章。"
+    }
+  },
+  "candidate_card_gaps": [
+    "首轮chapter_card主要由章名和通用模板占位，未准确记录本章主动选择/行动反应、具体阻力、收益与代价、关系和信息变化、章末状态、下一压力、角色知情边界。"
+  ],
+  "primary_audit_notes": [
+    "本章没有最终同意优秀公务员或外放；‘你考虑吧’必须保留未决边界。"
+  ],
+  "decision": {
+    "reason": "授权源行范围与candidate source_refs一致且章节边界闭合；但首轮结构卡仍是章名驱动的泛化占位，未覆盖本次要求的完整字段，因此标记needs_revision，不修改原卡，不进入训练库。",
+    "source_conflict": false,
+    "failure": false
+  }
+}
