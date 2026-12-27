@@ -1,0 +1,54 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_2269",
+  "chapter_no": 2269,
+  "chapter_key": "chapter_2269",
+  "title": "上飞机的刘小平",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 177725,
+    "end_line": 177815
+  },
+  "version": "book06.semantic.v2.full_coverage",
+  "visibility": "author_visible",
+  "confidence": "pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "纪律机关根据正式决定确认市长行踪并准备处置，市长秘书开始意识到旧有保护网络未必可靠；秘书的恐惧暴露了核心权力链的脆弱。",
+  "protagonist_goal": "确保正式程序能落到市长本人并防止权力网络继续遮蔽责任",
+  "protagonist_choice": "依照授权核对市长位置并准备合法处置，不依赖个人猜测",
+  "obstacle": "市长的潜在离开、秘书知情和纪律机关的时间压力",
+  "causal_chain": [
+    "市长的潜在离开、秘书知情和纪律机关的时间压力",
+    "依照授权核对市长位置并准备合法处置，不依赖个人猜测",
+    "市长的出行不再是普通公务，而成为权力网络即将断裂的信号"
+  ],
+  "ending_change": "市长的出行不再是普通公务，而成为权力网络即将断裂的信号",
+  "cost_or_constraint": "本批已完整读取章节源文首轮；抽象卡不复制原文，仍待独立二审与人工复核。",
+  "next_pressure": "处置行动将把市长和秘书的责任链同时摆上台面",
+  "generalizable_rule_candidate": "程序执行需要事实定位和授权边界，避免把追查变成私人追逐",
+  "coverage_method": "full_source_chapter_read_first_pass",
+  "source_read_coverage": 1,
+  "source_lines_read": 91,
+  "source_chars_read": 2444,
+  "source_blocks": [
+    {
+      "start_line": 177725,
+      "end_line": 177815,
+      "status": "read_and_analyzed_first_pass"
+    }
+  ],
+  "evidence_refs": [
+    {
+      "start_line": 177725,
+      "end_line": 177815,
+      "abstract_evidence": "完整章节正文已读取；本卡依据章节全段的起始状态、行动选择、对抗反应与结束状态抽象。"
+    }
+  ],
+  "not_for_training": true
+}

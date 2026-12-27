@@ -1,0 +1,54 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_2266",
+  "chapter_no": 2266,
+  "chapter_key": "chapter_2266",
+  "title": "这个女人是谁？",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 177464,
+    "end_line": 177548
+  },
+  "version": "book06.semantic.v2.full_coverage",
+  "visibility": "author_visible",
+  "confidence": "pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "市长提出替组织找到关键人物，书记不立即接受承诺；省级纪委方面则展示另一名干部的隐私与利益线索作为压力，迫使其面对自身关系网络。",
+  "protagonist_goal": "识别政治承诺背后的交换条件并保护调查证据的独立性",
+  "protagonist_choice": "不立即答应市长的条件，同时让省级线索继续按程序核验",
+  "obstacle": "市长的求生承诺、隐私线索和高层调查压力交织",
+  "causal_chain": [
+    "市长的求生承诺、隐私线索和高层调查压力交织",
+    "不立即答应市长的条件，同时让省级线索继续按程序核验",
+    "市长的政治安全开始依赖其能否证明掌握的线索，调查博弈进入交换与反交换"
+  ],
+  "ending_change": "市长的政治安全开始依赖其能否证明掌握的线索，调查博弈进入交换与反交换",
+  "cost_or_constraint": "本批已完整读取章节源文首轮；抽象卡不复制原文，仍待独立二审与人工复核。",
+  "next_pressure": "关键线索的真实性及其与主角案件的关系需要被分别核验",
+  "generalizable_rule_candidate": "以私人关系线索施压时要隔离隐私、证据与公共责任",
+  "coverage_method": "full_source_chapter_read_first_pass",
+  "source_read_coverage": 1,
+  "source_lines_read": 85,
+  "source_chars_read": 2356,
+  "source_blocks": [
+    {
+      "start_line": 177464,
+      "end_line": 177548,
+      "status": "read_and_analyzed_first_pass"
+    }
+  ],
+  "evidence_refs": [
+    {
+      "start_line": 177464,
+      "end_line": 177548,
+      "abstract_evidence": "完整章节正文已读取；本卡依据章节全段的起始状态、行动选择、对抗反应与结束状态抽象。"
+    }
+  ],
+  "not_for_training": true
+}

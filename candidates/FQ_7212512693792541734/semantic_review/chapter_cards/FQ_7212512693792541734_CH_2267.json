@@ -1,0 +1,54 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_2267",
+  "chapter_no": 2267,
+  "chapter_key": "chapter_2267",
+  "title": "一道前菜",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 177549,
+    "end_line": 177641
+  },
+  "version": "book06.semantic.v2.full_coverage",
+  "visibility": "author_visible",
+  "confidence": "pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "针对市长关键关系的证据持续增加，市委与省级调查力量把它当作一张牵制牌；市长携带重要材料并明显改变日常行为，显示其压力加剧。",
+  "protagonist_goal": "判断反制材料是否足以改变市长的政治选择",
+  "protagonist_choice": "观察市长的应对和证据链，不提前把隐私材料等同于违法结论",
+  "obstacle": "私人关系证据、纪律调查和市长的自保动机",
+  "causal_chain": [
+    "私人关系证据、纪律调查和市长的自保动机",
+    "观察市长的应对和证据链，不提前把隐私材料等同于违法结论",
+    "市长从自信转为高度谨慎，权力网络进入随时断裂状态"
+  ],
+  "ending_change": "市长从自信转为高度谨慎，权力网络进入随时断裂状态",
+  "cost_or_constraint": "本批已完整读取章节源文首轮；抽象卡不复制原文，仍待独立二审与人工复核。",
+  "next_pressure": "省级紧急会议可能把市长案件从暗线提到公开处理",
+  "generalizable_rule_candidate": "私人材料只有在关联违法证据时才改变公共责任判断",
+  "coverage_method": "full_source_chapter_read_first_pass",
+  "source_read_coverage": 1,
+  "source_lines_read": 93,
+  "source_chars_read": 2334,
+  "source_blocks": [
+    {
+      "start_line": 177549,
+      "end_line": 177641,
+      "status": "read_and_analyzed_first_pass"
+    }
+  ],
+  "evidence_refs": [
+    {
+      "start_line": 177549,
+      "end_line": 177641,
+      "abstract_evidence": "完整章节正文已读取；本卡依据章节全段的起始状态、行动选择、对抗反应与结束状态抽象。"
+    }
+  ],
+  "not_for_training": true
+}

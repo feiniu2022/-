@@ -1,0 +1,54 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_2264",
+  "chapter_no": 2264,
+  "chapter_key": "chapter_2264",
+  "title": "刘小平的死穴",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 177328,
+    "end_line": 177390
+  },
+  "version": "book06.semantic.v2.full_coverage",
+  "visibility": "author_visible",
+  "confidence": "pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "新负责人让主角获得较为正常的审查待遇；与此同时，市长意识到对手没有直接争夺主角案，而是转向他最在意的旧关系和利益节点。",
+  "protagonist_goal": "判断反制力量为何绕开主角而攻击市长的关键支点",
+  "protagonist_choice": "继续配合审查，同时把外部压力转向调查市长利益网络的证据",
+  "obstacle": "市长的核心人脉、旧关系节点和省级纪委调查之间的牵制",
+  "causal_chain": [
+    "市长的核心人脉、旧关系节点和省级纪委调查之间的牵制",
+    "继续配合审查，同时把外部压力转向调查市长利益网络的证据",
+    "主角案件的压力被转移到市长另一条责任链，市长开始主动联系市委书记"
+  ],
+  "ending_change": "主角案件的压力被转移到市长另一条责任链，市长开始主动联系市委书记",
+  "cost_or_constraint": "本批已完整读取章节源文首轮；抽象卡不复制原文，仍待独立二审与人工复核。",
+  "next_pressure": "调查战场从主角本人扩展到市长的关键支点",
+  "generalizable_rule_candidate": "政治反制往往先打击权力网络的依赖点，而非正面碰撞",
+  "coverage_method": "full_source_chapter_read_first_pass",
+  "source_read_coverage": 1,
+  "source_lines_read": 63,
+  "source_chars_read": 2254,
+  "source_blocks": [
+    {
+      "start_line": 177328,
+      "end_line": 177390,
+      "status": "read_and_analyzed_first_pass"
+    }
+  ],
+  "evidence_refs": [
+    {
+      "start_line": 177328,
+      "end_line": 177390,
+      "abstract_evidence": "完整章节正文已读取；本卡依据章节全段的起始状态、行动选择、对抗反应与结束状态抽象。"
+    }
+  ],
+  "not_for_training": true
+}
