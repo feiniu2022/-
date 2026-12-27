@@ -1,0 +1,359 @@
+{
+  "format": "book_scoped_source_comparison_v1",
+  "book_id": "FQ_7646327973087300670",
+  "source_repository": "feiniu2022/fanqie-novel-fulltext",
+  "source_path": "fulltext/read_urban_daily_都市日常/01_公安局长之扫黑风暴_7646327973087300670.txt",
+  "source_blob_sha": "c45a71e46dbcfff232a982d3c4ac9e68f0df0418",
+  "source_completion": "serial_snapshot",
+  "comparison_base": "69e1018fa2e6a3d49cb7ac23f9a952570a0b109f",
+  "prior_qa_commit": "f3f55045d63801f43f5a716c7bdd50fd2f4d445e",
+  "mode": "independent second reading vs existing candidate; correction proposals not verified replacements",
+  "scope": {
+    "chapter_cards_preexisting": 412,
+    "verification_files_preexisting": 412,
+    "checkpoint_claim_verified": 412,
+    "raw_batch_verification_statuses": [
+      "verified",
+      "verified",
+      "verified",
+      "verified",
+      "verified",
+      "verified",
+      "verified",
+      "verified"
+    ],
+    "semantic_candidates_new": 0,
+    "semantic_reviews_this_batch": 8,
+    "needs_revision_this_batch": 8,
+    "pass_with_note_this_batch": 0,
+    "cumulative_semantic_reviews": 15,
+    "cumulative_needs_revision": 14,
+    "cumulative_pass_with_note": 1,
+    "human_approved": 0,
+    "eligible_for_training": false
+  },
+  "limitations": [
+    "核验文件存在与旧文件状态为verified并不证明真正语义通过。",
+    "原始章节卡与旧核验记录仍保留；新文件仅供待审纠偏。",
+    "此书为连载快照。章末压力属预测，与已发生事实分开。",
+    "未将角色原话、作品段落写入候选；可迁移规则是编辑推断。"
+  ],
+  "records": [
+    {
+      "book_id": "FQ_7646327973087300670",
+      "seq": 8,
+      "chapter_id": "FQ_7646327973087300670_CH_0008",
+      "source_ref": {
+        "blob": "c45a71e46dbcfff232a982d3c4ac9e68f0df0418",
+        "lines_inclusive": [
+          629,
+          725
+        ],
+        "evidence_lines_inclusive": [
+          [
+            631,
+            653
+          ],
+          [
+            659,
+            673
+          ],
+          [
+            679,
+            721
+          ]
+        ]
+      },
+      "old_verification_status": "verified",
+      "decision": "needs_revision",
+      "checked_fields": [
+        "actions",
+        "relationship_changes",
+        "ending_change",
+        "chapter_boundary"
+      ],
+      "source_supported_account": "隐秘证据被发现留有打印记录，幕后者判断其威胁加重。新负责人已要求提供人员名册。证人逃离追捕后得知母亲遭控制，拒绝单向服从，借上交证据的可能性争取母亲安全。",
+      "unsupported_or_out_of_scope": "此章最后是胁迫双方僵持。证人联系同事、同事将警方身份与事件相联等进展发生在第9章；本章并未建立合作关系。",
+      "transferable_writing_observation": "把危机做成两种价值的冲突：保存证据与保护具体的人。弱势角色的选择可以改变谈判局面，而不必立即取得结果。",
+      "visibility": "author_visible",
+      "confidence": "high_for_cited_events; interpretive_rule_not_validated"
+    },
+    {
+      "book_id": "FQ_7646327973087300670",
+      "seq": 9,
+      "chapter_id": "FQ_7646327973087300670_CH_0009",
+      "source_ref": {
+        "blob": "c45a71e46dbcfff232a982d3c4ac9e68f0df0418",
+        "lines_inclusive": [
+          726,
+          816
+        ],
+        "evidence_lines_inclusive": [
+          [
+            728,
+            770
+          ],
+          [
+            776,
+            788
+          ],
+          [
+            790,
+            812
+          ]
+        ]
+      },
+      "old_verification_status": "verified",
+      "decision": "needs_revision",
+      "checked_fields": [
+        "actions",
+        "protagonist_choice",
+        "gain",
+        "information_changes",
+        "next_pressure"
+      ],
+      "source_supported_account": "谈判看似取得交换承诺，但证人并不认为兑现有保证。她主动找一个长期受到排挤但仍坚持原则的同事，告诉他自己掌握疑点与母亲被控制的事实，并提供对来电者身份的判断。",
+      "unsupported_or_out_of_scope": "此章只到同事得知追捕来自体系内部；新负责人联系方式、同事离开办公地、匿名提醒和联络成功均在第10章。不要把来电者身份判断无条件升格成经司法证实的结论。",
+      "transferable_writing_observation": "一个暂时达成的约定可以同时增加角色的不安；通过明确有限的消息交接，让盟友和读者的知情范围自然变化。",
+      "visibility": "author_visible",
+      "confidence": "high_for_cited_events; interpretive_rule_not_validated"
+    },
+    {
+      "book_id": "FQ_7646327973087300670",
+      "seq": 10,
+      "chapter_id": "FQ_7646327973087300670_CH_0010",
+      "source_ref": {
+        "blob": "c45a71e46dbcfff232a982d3c4ac9e68f0df0418",
+        "lines_inclusive": [
+          817,
+          911
+        ],
+        "evidence_lines_inclusive": [
+          [
+            819,
+            849
+          ],
+          [
+            851,
+            879
+          ],
+          [
+            881,
+            907
+          ]
+        ]
+      },
+      "old_verification_status": "verified",
+      "decision": "needs_revision",
+      "checked_fields": [
+        "actions",
+        "obstacle",
+        "information_changes",
+        "chapter_boundary"
+      ],
+      "source_supported_account": "同事先承认自己能力有限，再建议寻找新负责人，通过私人亲缘提供的旧关系建立安全联系；匿名提醒使他警觉。负责人获得求助信息后要求本地团队介入，同时对组织内部发出考核命令，执行负责人感到职位受威胁。",
+      "unsupported_or_out_of_scope": "匿名提醒确实出现，但监视者的真实身份和是否存在系统性监控仍不明。关于外勤干部缺席的正式争执发生在第11章；考核目的此时还未被直接说明，不应当作确定事实。",
+      "transferable_writing_observation": "辅助人物不是万能工具。让他承认能力缺口，并为找到另一个可用资源作出选择；平行展示正式职权给另一组人带来的实际压力。",
+      "visibility": "author_visible",
+      "confidence": "high_for_cited_events; interpretive_rule_not_validated"
+    },
+    {
+      "book_id": "FQ_7646327973087300670",
+      "seq": 11,
+      "chapter_id": "FQ_7646327973087300670_CH_0011",
+      "source_ref": {
+        "blob": "c45a71e46dbcfff232a982d3c4ac9e68f0df0418",
+        "lines_inclusive": [
+          912,
+          994
+        ],
+        "evidence_lines_inclusive": [
+          [
+            914,
+            946
+          ],
+          [
+            948,
+            978
+          ],
+          [
+            980,
+            990
+          ]
+        ]
+      },
+      "old_verification_status": "verified",
+      "decision": "needs_revision",
+      "checked_fields": [
+        "cost",
+        "information_scope",
+        "chapter_contract"
+      ],
+      "source_supported_account": "旧负责人在命令的成本与暂时不翻脸之间权衡并同意人员返回。证人仍不确信新渠道可靠，到达临时会面地点后听到母亲已有援助安排，并第一次获得暂时照顾。章末她仍在判断是否值得托付。",
+      "unsupported_or_out_of_scope": "旧卡的主要转折成立；但没有证据证明对手在本章得知新负责人已组织局外援助。证人尚未移交证据，救援只是承诺；既不能写成母亲已经安全，也不能写成她已经完全相信对方。",
+      "transferable_writing_observation": "把稳定的援助动作与尚未建立完全信任并列。小的生理需求得到照顾，比反复宣告角色正义更具说服力；信任要有具体成本或验收节点。",
+      "visibility": "author_visible",
+      "confidence": "high_for_cited_events; interpretive_rule_not_validated"
+    },
+    {
+      "book_id": "FQ_7646327973087300670",
+      "seq": 12,
+      "chapter_id": "FQ_7646327973087300670_CH_0012",
+      "source_ref": {
+        "blob": "c45a71e46dbcfff232a982d3c4ac9e68f0df0418",
+        "lines_inclusive": [
+          995,
+          1087
+        ],
+        "evidence_lines_inclusive": [
+          [
+            997,
+            1029
+          ],
+          [
+            1033,
+            1065
+          ],
+          [
+            1067,
+            1083
+          ]
+        ]
+      },
+      "old_verification_status": "verified",
+      "decision": "needs_revision",
+      "checked_fields": [
+        "information_scope",
+        "protagonist_desire",
+        "foreshadowing",
+        "claim_status"
+      ],
+      "source_supported_account": "证人担心孤立的一份报告难以确认真伪；主角以案卷和履历中的不合常理之处提出另一解释，没有迫使她立即提供材料。另一线通过照片相似性产生焦虑，主角自己也对过往身世有疑问。",
+      "unsupported_or_out_of_scope": "案件另一解释是角色判断，仍需事实验证。外貌相似并不证明血缘或替身，更不等于主角已决定私下复仇。证人的决定与实际交付应分章，交付发生在第13章。",
+      "transferable_writing_observation": "先建立两种可竞争解释及各自的信息依据，再把同一新信息分别投给不同角色，产生不同压力；伏笔答案不得直接写进当前知情事实。",
+      "visibility": "author_visible",
+      "confidence": "high_for_cited_events; interpretive_rule_not_validated"
+    },
+    {
+      "book_id": "FQ_7646327973087300670",
+      "seq": 13,
+      "chapter_id": "FQ_7646327973087300670_CH_0013",
+      "source_ref": {
+        "blob": "c45a71e46dbcfff232a982d3c4ac9e68f0df0418",
+        "lines_inclusive": [
+          1088,
+          1172
+        ],
+        "evidence_lines_inclusive": [
+          [
+            1090,
+            1126
+          ],
+          [
+            1130,
+            1154
+          ],
+          [
+            1156,
+            1168
+          ]
+        ]
+      },
+      "old_verification_status": "verified",
+      "decision": "needs_revision",
+      "checked_fields": [
+        "gain",
+        "information_changes",
+        "ending_change",
+        "evidence_status"
+      ],
+      "source_supported_account": "目击相关专业检查的证人主动移交一份报告复印件并说明被迫签署另一报告的经历。主角压住情绪后继续了解情况；亲人获救让承诺兑现，获助者决定配合安排。证人说原件另藏，负责人优先安顿人而未立即取回。",
+      "unsupported_or_out_of_scope": "交付的是复印件而非原件或完整司法证明；叙事支持的是证人陈述和检查记录，不是所有涉案指控已经定案。末尾提示警局起乱，失去控制的详情到第14章展开。",
+      "transferable_writing_observation": "把回报落在真实可见的变化而非称赞：此前许下的救助兑现时，证人的信任与合作行为发生变化。将证据获得与证据达到证明标准分开。",
+      "visibility": "author_visible",
+      "confidence": "high_for_cited_events; interpretive_rule_not_validated"
+    },
+    {
+      "book_id": "FQ_7646327973087300670",
+      "seq": 14,
+      "chapter_id": "FQ_7646327973087300670_CH_0014",
+      "source_ref": {
+        "blob": "c45a71e46dbcfff232a982d3c4ac9e68f0df0418",
+        "lines_inclusive": [
+          1173,
+          1255
+        ],
+        "evidence_lines_inclusive": [
+          [
+            1175,
+            1209
+          ],
+          [
+            1213,
+            1229
+          ],
+          [
+            1231,
+            1251
+          ]
+        ]
+      },
+      "old_verification_status": "verified",
+      "decision": "needs_revision",
+      "checked_fields": [
+        "gain",
+        "relationship_changes",
+        "information_changes",
+        "chapter_boundary"
+      ],
+      "source_supported_account": "旧负责人得知抓住的亲属失去控制，迫于新命令收回部分人员，同时向另一个利益合作者求助。他从两个任务受阻推断新任者可能在针对自己，选择暂不向原支持者报告；随后询问私下物品的情况。主角在最后拨出电话。",
+      "unsupported_or_out_of_scope": "本章没有接通上级后汇报的内容，不存在已取得省级支援的可见事实。前期跨部门名单和省级介入尚未在本章揭示。隐藏物品内容未知；对新任者布局的猜测不可作为已知事实记录。",
+      "transferable_writing_observation": "主角一次选择带来的连锁利益变化，能够迫使对手更换合作对象。一个新动作同时造成多个现实阻力比直接写对手感到害怕更可检验。",
+      "visibility": "author_visible",
+      "confidence": "high_for_cited_events; interpretive_rule_not_validated"
+    },
+    {
+      "book_id": "FQ_7646327973087300670",
+      "seq": 15,
+      "chapter_id": "FQ_7646327973087300670_CH_0015",
+      "source_ref": {
+        "blob": "c45a71e46dbcfff232a982d3c4ac9e68f0df0418",
+        "lines_inclusive": [
+          1256,
+          1346
+        ],
+        "evidence_lines_inclusive": [
+          [
+            1258,
+            1276
+          ],
+          [
+            1278,
+            1294
+          ],
+          [
+            1296,
+            1308
+          ],
+          [
+            1316,
+            1342
+          ]
+        ]
+      },
+      "old_verification_status": "verified",
+      "decision": "needs_revision",
+      "checked_fields": [
+        "gain",
+        "information_scope",
+        "cost",
+        "ending_change"
+      ],
+      "source_supported_account": "主角向上级转交案情信息，同时收到安全约束、不宜在缺证据时提前行动的要求和支援承诺。读者从另一视角看到上级有独立的个人关系和情感理由，而跨部门行动立刻影响地方项目。面对停拨消息，地方负责人尝试询问原因却未得到说明。",
+      "unsupported_or_out_of_scope": "支援组尚未到达且不是公开社会背书；对相关组织的判断有条件，不能从角色所说的可能直接认定罪行。上级与受害者旧关系对读者可见，但主角并不知道细节。章末另一通电话的内容未揭晓。",
+      "transferable_writing_observation": "一个消息能同时改变情绪、资源和关系。以外部限制落地表现层级变化，同时保留较高权限者与主角之间的信息差；不要用多报一个等级代替可见代价。",
+      "visibility": "author_visible",
+      "confidence": "high_for_cited_events; interpretive_rule_not_validated"
+    }
+  ]
+}
