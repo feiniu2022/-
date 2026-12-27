@@ -1,0 +1,78 @@
+{
+  "qa_type": "independent_qa",
+  "qa_version": "independent_qa_v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0173",
+  "chapter_no": 173,
+  "chapter_title": "第173章 煤渣堆里种花园",
+  "status": "needs_revision",
+  "training_eligible": false,
+  "original_card_untouched": true,
+  "source": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "line_range": [
+      15675,
+      15739
+    ],
+    "source_refs_boundary": {
+      "status": "verified",
+      "evidence": "章节首行=15675、末行=15739；与授权源blob一致，范围未跨章。"
+    }
+  },
+  "compared_records": {
+    "candidate_card_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0173.json",
+    "candidate_card_baseline_commit": "c51828cbda6b5513272b48309f87f7b7203b8911",
+    "primary_audit_path": "candidates/FQ_7501902210347830334/semantic_review/chapter_audits/FQ_7501902210347830334_CH_0173.json",
+    "primary_audit_status": "primary_source_evidence_audit",
+    "primary_audit_semantic_match": "supported_by_source_context"
+  },
+  "field_evidence": {
+    "protagonist_and_action": {
+      "status": "supported",
+      "evidence": "云彦昌从质疑改动幅度转为认真阅读，李修远的“黑金反哺三农”和矿村案例使他继续看完整稿件。"
+    },
+    "obstacle_or_resistance": {
+      "status": "supported",
+      "evidence": "改稿与原稿差异很大，领导可随时否定越界建议；方案仍缺实施验证。"
+    },
+    "gain_cost": {
+      "status": "supported",
+      "evidence": "讲话稿从冒险重写变成领导认可、可共同打磨的表达，基层观察获得工作价值。 代价：认可只针对稿件质量，三年改造目标尚未落实，主角仍承担越权风险。"
+    },
+    "relationship_change": {
+      "status": "supported",
+      "evidence": "云彦昌对李修远的专业信任上升，关系从单纯秘书执行转向政策讨论。"
+    },
+    "information_change": {
+      "status": "supported",
+      "evidence": "云彦昌在阅读中逐步了解方案；煤矿、乡村和其他干部尚不知道其内容。"
+    },
+    "ending_change": {
+      "status": "supported",
+      "evidence": "领导看到第三点矿村案例并投入阅读，稿件得到阶段性认可但未定稿。"
+    },
+    "next_pressure": {
+      "status": "supported",
+      "evidence": "需继续讨论可执行措施并由云彦昌决定最终措辞。"
+    },
+    "character_knowledge_scope": {
+      "status": "supported",
+      "evidence": "把领导阅读反应作为证据，不把认可等同政策已实施或三年目标已实现。"
+    },
+    "future_information_leakage": {
+      "status": "none_detected",
+      "evidence": "没有把下一章及更后续任命、调查结论、项目成败或人物最终态度提前写入本章事实。"
+    }
+  },
+  "candidate_card_gaps": [
+    "首轮chapter_card主要由章名和通用模板占位，未准确记录本章主动选择、具体阻力、收益/代价、关系与信息变化、章末状态、下一压力及角色知情边界。"
+  ],
+  "decision": {
+    "reason": "授权源行范围、首轮primary audit与本次独立语义复核一致；但原结构卡仍是章名驱动的泛化占位，未覆盖本次要求的完整字段，因此标记needs_revision，不修改原卡，不进入训练库。",
+    "source_conflict": false,
+    "failure": false
+  }
+}
