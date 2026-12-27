@@ -1,0 +1,36 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_1092",
+  "chapter_no": 1092,
+  "chapter_key": "chapter_1092",
+  "title": "东阳市一中",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 86268,
+    "end_line": 86332
+  },
+  "version": "book06.semantic.v2",
+  "visibility": "author_visible",
+  "confidence": "moderate_pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "在陪同周启明视察教育项目时观察新的城市发展线。跟随周启明低调视察学校，记录教育资源和城市规划的联系；教育副中心构想开始成为市委新议题，秦峰进入前期协调。",
+  "protagonist_goal": "在陪同周启明视察教育项目时观察新的城市发展线",
+  "protagonist_choice": "跟随周启明低调视察学校，记录教育资源和城市规划的联系",
+  "obstacle": "东阳一中老旧但影响力大，教育资源和周边房价高度集中",
+  "causal_chain": [
+    "东阳一中老旧但影响力大，教育资源和周边房价高度集中",
+    "跟随周启明低调视察学校，记录教育资源和城市规划的联系",
+    "教育副中心构想开始成为市委新议题，秦峰进入前期协调"
+  ],
+  "ending_change": "教育副中心构想开始成为市委新议题，秦峰进入前期协调",
+  "cost_or_constraint": "学校周边的生活现象可以暴露城市发展结构",
+  "next_pressure": "教育项目会不会成为新的资源争夺点",
+  "generalizable_rule_candidate": "公共项目要从群众需求和土地利益两端同时评估",
+  "not_for_training": true
+}

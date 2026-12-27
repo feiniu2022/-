@@ -1,0 +1,36 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_1086",
+  "chapter_no": 1086,
+  "chapter_key": "chapter_1086",
+  "title": "措手不及",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 85862,
+    "end_line": 85912
+  },
+  "version": "book06.semantic.v2",
+  "visibility": "author_visible",
+  "confidence": "moderate_pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "应对周启明突然把黄龙人事放到桌面上。记录不同阵营意见，不在会议中代替周启明发言；周启明获得议题主动权，马宏宇从预设方案转入被动防守。",
+  "protagonist_goal": "应对周启明突然把黄龙人事放到桌面上",
+  "protagonist_choice": "记录不同阵营意见，不在会议中代替周启明发言",
+  "obstacle": "刘洪昌公开推荐胡佳芸，罗楚强调省级通过，马宏宇准备不足",
+  "causal_chain": [
+    "刘洪昌公开推荐胡佳芸，罗楚强调省级通过，马宏宇准备不足",
+    "记录不同阵营意见，不在会议中代替周启明发言",
+    "周启明获得议题主动权，马宏宇从预设方案转入被动防守"
+  ],
+  "ending_change": "周启明获得议题主动权，马宏宇从预设方案转入被动防守",
+  "cost_or_constraint": "人事博弈的主动权常来自信息公开时机",
+  "next_pressure": "马宏宇会用什么人事交换来反击",
+  "generalizable_rule_candidate": "抢先公开关键事实会改变谈判位置",
+  "not_for_training": true
+}

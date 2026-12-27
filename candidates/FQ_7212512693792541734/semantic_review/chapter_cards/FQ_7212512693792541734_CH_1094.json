@@ -1,0 +1,36 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_1094",
+  "chapter_no": 1094,
+  "chapter_key": "chapter_1094",
+  "title": "这事太大了",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 86394,
+    "end_line": 86468
+  },
+  "version": "book06.semantic.v2",
+  "visibility": "author_visible",
+  "confidence": "moderate_pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "把陆通地产风险及时交给周启明判断。洗掉酒局痕迹后向周启明说明暴雷规模和政治后果；周启明把问题列入年后处理，秦峰不再私自行动。",
+  "protagonist_goal": "把陆通地产风险及时交给周启明判断",
+  "protagonist_choice": "洗掉酒局痕迹后向周启明说明暴雷规模和政治后果",
+  "obstacle": "六个楼盘有大量预售和抵押，资金断裂会波及购房者、银行和政府",
+  "causal_chain": [
+    "六个楼盘有大量预售和抵押，资金断裂会波及购房者、银行和政府",
+    "洗掉酒局痕迹后向周启明说明暴雷规模和政治后果",
+    "周启明把问题列入年后处理，秦峰不再私自行动"
+  ],
+  "ending_change": "周启明把问题列入年后处理，秦峰不再私自行动",
+  "cost_or_constraint": "私人商业危机达到公共规模后就不再是家事",
+  "next_pressure": "陆文杰的身份曝光会否牵连周茜和市委",
+  "generalizable_rule_candidate": "涉及大量民众的企业风险必须由组织统一处理",
+  "not_for_training": true
+}

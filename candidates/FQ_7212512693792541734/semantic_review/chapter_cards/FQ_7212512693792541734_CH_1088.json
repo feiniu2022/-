@@ -1,0 +1,36 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_1088",
+  "chapter_no": 1088,
+  "chapter_key": "chapter_1088",
+  "title": "心里忐忑",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 85970,
+    "end_line": 86040
+  },
+  "version": "book06.semantic.v2",
+  "visibility": "author_visible",
+  "confidence": "moderate_pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "安抚胡佳芸面对黄龙高风险任命的心理压力。告诉她周启明不会拿黄龙开玩笑，并让她先向周启明谈具体条件；胡佳芸带着忐忑进入周启明办公室，秦峰承担联络与支持角色。",
+  "protagonist_goal": "安抚胡佳芸面对黄龙高风险任命的心理压力",
+  "protagonist_choice": "告诉她周启明不会拿黄龙开玩笑，并让她先向周启明谈具体条件",
+  "obstacle": "胡佳芸没有主政县区经验，黄龙又刚经历窝案和自杀",
+  "causal_chain": [
+    "胡佳芸没有主政县区经验，黄龙又刚经历窝案和自杀",
+    "告诉她周启明不会拿黄龙开玩笑，并让她先向周启明谈具体条件",
+    "胡佳芸带着忐忑进入周启明办公室，秦峰承担联络与支持角色"
+  ],
+  "ending_change": "胡佳芸带着忐忑进入周启明办公室，秦峰承担联络与支持角色",
+  "cost_or_constraint": "候选人的恐惧是真实信息，不应被忠诚口号压掉",
+  "next_pressure": "她会否把个人安全与组织责任放在一起考虑",
+  "generalizable_rule_candidate": "高风险岗位需要先沟通支持条件，再谈接受与否",
+  "not_for_training": true
+}

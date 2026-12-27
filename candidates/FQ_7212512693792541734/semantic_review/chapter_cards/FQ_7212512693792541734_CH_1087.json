@@ -1,0 +1,36 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_1087",
+  "chapter_no": 1087,
+  "chapter_key": "chapter_1087",
+  "title": "拍板",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 85913,
+    "end_line": 85969
+  },
+  "version": "book06.semantic.v2",
+  "visibility": "author_visible",
+  "confidence": "moderate_pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "在五人小组中确认胡佳芸作为黄龙书记候选。支持周启明让各方表决，并等待罗楚表态后完成确认；胡佳芸人选通过，下一步进入常委会和省委程序。",
+  "protagonist_goal": "在五人小组中确认胡佳芸作为黄龙书记候选",
+  "protagonist_choice": "支持周启明让各方表决，并等待罗楚表态后完成确认",
+  "obstacle": "马宏宇反对但无法提出更强理由，罗楚的立场发生转向",
+  "causal_chain": [
+    "马宏宇反对但无法提出更强理由，罗楚的立场发生转向",
+    "支持周启明让各方表决，并等待罗楚表态后完成确认",
+    "胡佳芸人选通过，下一步进入常委会和省委程序"
+  ],
+  "ending_change": "胡佳芸人选通过，下一步进入常委会和省委程序",
+  "cost_or_constraint": "中间派的转向往往决定方案能否落地",
+  "next_pressure": "罗楚的支持是否稳定，马宏宇会否在其他议题索价",
+  "generalizable_rule_candidate": "正式拍板前要争取中间派而不是只靠一票否决",
+  "not_for_training": true
+}

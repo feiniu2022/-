@@ -1,0 +1,36 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_1096",
+  "chapter_no": 1096,
+  "chapter_key": "chapter_1096",
+  "title": "当了局长",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 86550,
+    "end_line": 86640
+  },
+  "version": "book06.semantic.v2",
+  "visibility": "author_visible",
+  "confidence": "moderate_pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "在山南饭局中识别洪海峰升职背后的关系交易。保持礼貌但不承认自己参与任命，观察王涛真正目的；秦峰确认洪海峰的职位带着讨好和试探，家庭关系被用作政治通道。",
+  "protagonist_goal": "在山南饭局中识别洪海峰升职背后的关系交易",
+  "protagonist_choice": "保持礼貌但不承认自己参与任命，观察王涛真正目的",
+  "obstacle": "洪海峰突然升任局长，王涛携刘小兵道贺，并借洪月关系向秦峰示好",
+  "causal_chain": [
+    "洪海峰突然升任局长，王涛携刘小兵道贺，并借洪月关系向秦峰示好",
+    "保持礼貌但不承认自己参与任命，观察王涛真正目的",
+    "秦峰确认洪海峰的职位带着讨好和试探，家庭关系被用作政治通道"
+  ],
+  "ending_change": "秦峰确认洪海峰的职位带着讨好和试探，家庭关系被用作政治通道",
+  "cost_or_constraint": "礼貌饭局可能是对权力关系的公开试探",
+  "next_pressure": "洪海峰会不会继续用妹妹和秦峰的关系求资源",
+  "generalizable_rule_candidate": "亲属关系一旦变成职位交换，主角要主动设边界",
+  "not_for_training": true
+}

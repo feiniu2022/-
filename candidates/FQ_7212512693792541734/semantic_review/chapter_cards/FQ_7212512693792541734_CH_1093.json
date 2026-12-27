@@ -1,0 +1,36 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_1093",
+  "chapter_no": 1093,
+  "chapter_key": "chapter_1093",
+  "title": "教育副中心",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 86333,
+    "end_line": 86393
+  },
+  "version": "book06.semantic.v2",
+  "visibility": "author_visible",
+  "confidence": "moderate_pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "理解东阳教育副中心计划的政治与民生意义。陪同视察并参与饭局沟通，不提前替周启明承诺细节；副中心计划开始聚集地方支持和资源诉求。",
+  "protagonist_goal": "理解东阳教育副中心计划的政治与民生意义",
+  "protagonist_choice": "陪同视察并参与饭局沟通，不提前替周启明承诺细节",
+  "obstacle": "项目需要多部门协作，地方领导既想要政绩也想要土地增值",
+  "causal_chain": [
+    "项目需要多部门协作，地方领导既想要政绩也想要土地增值",
+    "陪同视察并参与饭局沟通，不提前替周启明承诺细节",
+    "副中心计划开始聚集地方支持和资源诉求"
+  ],
+  "ending_change": "副中心计划开始聚集地方支持和资源诉求",
+  "cost_or_constraint": "教育资源升级会同时创造公共收益和地产诱惑",
+  "next_pressure": "谁会把教育项目变成新的利益交换入口",
+  "generalizable_rule_candidate": "重大民生项目要先明确公共目标，再防止被土地逻辑绑架",
+  "not_for_training": true
+}

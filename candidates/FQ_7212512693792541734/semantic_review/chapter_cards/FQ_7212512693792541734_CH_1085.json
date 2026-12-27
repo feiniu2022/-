@@ -1,0 +1,36 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_1085",
+  "chapter_no": 1085,
+  "chapter_key": "chapter_1085",
+  "title": "市委五人小组会议",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 85801,
+    "end_line": 85861
+  },
+  "version": "book06.semantic.v2",
+  "visibility": "author_visible",
+  "confidence": "moderate_pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "在正式人事会议中推进黄龙书记人选。列席并观察各方对纪检干部、地方干部的推荐理由；会议把胡佳芸作为主要候选，马宏宇的反应显露派系阻力。",
+  "protagonist_goal": "在正式人事会议中推进黄龙书记人选",
+  "protagonist_choice": "列席并观察各方对纪检干部、地方干部的推荐理由",
+  "obstacle": "黄龙重建需要反腐背景，候选人选择会触动马宏宇和罗楚",
+  "causal_chain": [
+    "黄龙重建需要反腐背景，候选人选择会触动马宏宇和罗楚",
+    "列席并观察各方对纪检干部、地方干部的推荐理由",
+    "会议把胡佳芸作为主要候选，马宏宇的反应显露派系阻力"
+  ],
+  "ending_change": "会议把胡佳芸作为主要候选，马宏宇的反应显露派系阻力",
+  "cost_or_constraint": "候选人要同时满足问题需要和政治可通过性",
+  "next_pressure": "谁能在常委会前形成足够共识",
+  "generalizable_rule_candidate": "人事会议先争取理由合法性，再争取票数",
+  "not_for_training": true
+}

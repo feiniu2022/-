@@ -1,0 +1,36 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_1106",
+  "chapter_no": 1106,
+  "chapter_key": "chapter_1106",
+  "title": "消停一点",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 87392,
+    "end_line": 87478
+  },
+  "version": "book06.semantic.v2",
+  "visibility": "author_visible",
+  "confidence": "moderate_pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "在春节后接收山南县老锁厂问题重新浮出水面的信号。听取谢志国询问并承认自己掌握有限信息，不马上承诺介入；旧锁厂问题从地方纠纷重新进入市级视线，秦峰需要重新评估时机。",
+  "protagonist_goal": "在春节后接收山南县老锁厂问题重新浮出水面的信号",
+  "protagonist_choice": "听取谢志国询问并承认自己掌握有限信息，不马上承诺介入",
+  "obstacle": "谢志国从肖汉文处得知工人和土地问题，秦峰不愿在黄龙刚稳时再引爆山南",
+  "causal_chain": [
+    "谢志国从肖汉文处得知工人和土地问题，秦峰不愿在黄龙刚稳时再引爆山南",
+    "听取谢志国询问并承认自己掌握有限信息，不马上承诺介入",
+    "旧锁厂问题从地方纠纷重新进入市级视线，秦峰需要重新评估时机"
+  ],
+  "ending_change": "旧锁厂问题从地方纠纷重新进入市级视线，秦峰需要重新评估时机",
+  "cost_or_constraint": "历史遗留问题会在主线危机结束后重新回潮",
+  "next_pressure": "谁会把老锁厂冲突推向不可收拾",
+  "generalizable_rule_candidate": "延后不是否认问题，而是先识别风险和责任链",
+  "not_for_training": true
+}

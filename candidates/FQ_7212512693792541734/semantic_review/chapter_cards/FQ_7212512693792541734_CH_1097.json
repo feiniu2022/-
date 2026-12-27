@@ -1,0 +1,36 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_1097",
+  "chapter_no": 1097,
+  "chapter_key": "chapter_1097",
+  "title": "心机颇深",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 86641,
+    "end_line": 86701
+  },
+  "version": "book06.semantic.v2",
+  "visibility": "author_visible",
+  "confidence": "moderate_pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "在王涛的恭维与洪海峰的感谢中保持事实口径。只承认市委统一行动和个人有限角色，不接受秘书长一手指挥叙事；秦峰拒绝被包装成权力中介，但洪海峰的权力欲重新升温。",
+  "protagonist_goal": "在王涛的恭维与洪海峰的感谢中保持事实口径",
+  "protagonist_choice": "只承认市委统一行动和个人有限角色，不接受秘书长一手指挥叙事",
+  "obstacle": "王涛夸大秦峰功劳，洪海峰暗示职位得益于秦峰，刘小兵则保持沉默",
+  "causal_chain": [
+    "王涛夸大秦峰功劳，洪海峰暗示职位得益于秦峰，刘小兵则保持沉默",
+    "只承认市委统一行动和个人有限角色，不接受秘书长一手指挥叙事",
+    "秦峰拒绝被包装成权力中介，但洪海峰的权力欲重新升温"
+  ],
+  "ending_change": "秦峰拒绝被包装成权力中介，但洪海峰的权力欲重新升温",
+  "cost_or_constraint": "被捧高本身就是新的风险，主角必须主动降温",
+  "next_pressure": "洪海峰会不会把一次升职当成持续索取的起点",
+  "generalizable_rule_candidate": "面对拍马和归功要把功劳还给组织",
+  "not_for_training": true
+}

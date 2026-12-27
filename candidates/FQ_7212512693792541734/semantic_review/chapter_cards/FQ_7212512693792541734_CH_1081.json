@@ -1,0 +1,36 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_1081",
+  "chapter_no": 1081,
+  "chapter_key": "chapter_1081",
+  "title": "去黄龙县看看",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 85515,
+    "end_line": 85583
+  },
+  "version": "book06.semantic.v2",
+  "visibility": "author_visible",
+  "confidence": "moderate_pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "评估丁军能否在黄龙承担新书记之外的实际稳定任务。按周启明要求私下到黄龙走访，不做正式检查而观察丁军的组织能力；丁军调动县级班子和公安力量接待，秦峰看见其在本地的影响网络。",
+  "protagonist_goal": "评估丁军能否在黄龙承担新书记之外的实际稳定任务",
+  "protagonist_choice": "按周启明要求私下到黄龙走访，不做正式检查而观察丁军的组织能力",
+  "obstacle": "贺新平坚持向周启明汇报，丁军需要借接待阵仗证明自己有地方基础",
+  "causal_chain": [
+    "贺新平坚持向周启明汇报，丁军需要借接待阵仗证明自己有地方基础",
+    "按周启明要求私下到黄龙走访，不做正式检查而观察丁军的组织能力",
+    "丁军调动县级班子和公安力量接待，秦峰看见其在本地的影响网络"
+  ],
+  "ending_change": "丁军调动县级班子和公安力量接待，秦峰看见其在本地的影响网络",
+  "cost_or_constraint": "非正式视察成为人事任命前的现场验收",
+  "next_pressure": "丁军到底适合书记还是更适合过渡县长",
+  "generalizable_rule_candidate": "观察候选人要看能否让不同部门共同执行，而不是看个人表态",
+  "not_for_training": true
+}

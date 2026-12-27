@@ -1,0 +1,36 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_1084",
+  "chapter_no": 1084,
+  "chapter_key": "chapter_1084",
+  "title": "周书记发火了",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 85744,
+    "end_line": 85800
+  },
+  "version": "book06.semantic.v2",
+  "visibility": "author_visible",
+  "confidence": "moderate_pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "在饭局和麻将社交后传达周启明对逃犯结案的硬要求。拒收彭伟准备的输款，并明确要求公安年底前找到范子龙；秦峰把私人关系和组织任务分开，林兴志承诺已有线索。",
+  "protagonist_goal": "在饭局和麻将社交后传达周启明对逃犯结案的硬要求",
+  "protagonist_choice": "拒收彭伟准备的输款，并明确要求公安年底前找到范子龙",
+  "obstacle": "应酬场上出现现金和人情安排，林兴志仍未抓到范子龙",
+  "causal_chain": [
+    "应酬场上出现现金和人情安排，林兴志仍未抓到范子龙",
+    "拒收彭伟准备的输款，并明确要求公安年底前找到范子龙",
+    "秦峰把私人关系和组织任务分开，林兴志承诺已有线索"
+  ],
+  "ending_change": "秦峰把私人关系和组织任务分开，林兴志承诺已有线索",
+  "cost_or_constraint": "主角要在地方人情和上级硬指标之间保持清醒",
+  "next_pressure": "林兴志的线索是真突破还是安抚话术",
+  "generalizable_rule_candidate": "社交场合的利益安排不能替代任务结果",
+  "not_for_training": true
+}

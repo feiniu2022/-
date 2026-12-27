@@ -1,0 +1,36 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_1108",
+  "chapter_no": 1108,
+  "chapter_key": "chapter_1108",
+  "title": "王副县长来了",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 87530,
+    "end_line": 87606
+  },
+  "version": "book06.semantic.v2",
+  "visibility": "author_visible",
+  "confidence": "moderate_pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "在乡村满月酒中识别王涛突然示好的真实目的。保持乡亲场合的自然态度，不主动问王涛请求；王涛无法立即提出条件，但其恭敬和陪同人员暴露了政治依赖。",
+  "protagonist_goal": "在乡村满月酒中识别王涛突然示好的真实目的",
+  "protagonist_choice": "保持乡亲场合的自然态度，不主动问王涛请求",
+  "obstacle": "王涛携刘小兵到场并称来拜年，实际想借秦峰在场传递关系",
+  "causal_chain": [
+    "王涛携刘小兵到场并称来拜年，实际想借秦峰在场传递关系",
+    "保持乡亲场合的自然态度，不主动问王涛请求",
+    "王涛无法立即提出条件，但其恭敬和陪同人员暴露了政治依赖"
+  ],
+  "ending_change": "王涛无法立即提出条件，但其恭敬和陪同人员暴露了政治依赖",
+  "cost_or_constraint": "被动接待可以观察对方，而不必主动给资源",
+  "next_pressure": "王涛准备拿什么项目或人情换取秦峰的态度",
+  "generalizable_rule_candidate": "地方人情场合看似热闹，真正意图常在主动权之外",
+  "not_for_training": true
+}

@@ -1,0 +1,36 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_1099",
+  "chapter_no": 1099,
+  "chapter_key": "chapter_1099",
+  "title": "下了血本",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 86781,
+    "end_line": 86867
+  },
+  "version": "book06.semantic.v2",
+  "visibility": "author_visible",
+  "confidence": "moderate_pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "阻止萧建安用高价礼物换取周启明接见。明确表示不带礼物就不安排见面，要求把诉求留在项目和人品层面；萧建安被迫放弃最直接的送礼路径，准备以过往整改行为争取信任。",
+  "protagonist_goal": "阻止萧建安用高价礼物换取周启明接见",
+  "protagonist_choice": "明确表示不带礼物就不安排见面，要求把诉求留在项目和人品层面",
+  "obstacle": "萧建安准备价值极高的文房四宝和收藏品，认为投入越大回报越大",
+  "causal_chain": [
+    "萧建安准备价值极高的文房四宝和收藏品，认为投入越大回报越大",
+    "明确表示不带礼物就不安排见面，要求把诉求留在项目和人品层面",
+    "萧建安被迫放弃最直接的送礼路径，准备以过往整改行为争取信任"
+  ],
+  "ending_change": "萧建安被迫放弃最直接的送礼路径，准备以过往整改行为争取信任",
+  "cost_or_constraint": "真正可持续的政商合作不能从礼物开始",
+  "next_pressure": "商人能否接受不以礼物作为通行证",
+  "generalizable_rule_candidate": "拒绝高价值礼物是保护主角和领导关系的第一道门",
+  "not_for_training": true
+}

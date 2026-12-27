@@ -1,0 +1,36 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_1104",
+  "chapter_no": 1104,
+  "chapter_key": "chapter_1104",
+  "title": "他不爱我",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 87170,
+    "end_line": 87274
+  },
+  "version": "book06.semantic.v2",
+  "visibility": "author_visible",
+  "confidence": "moderate_pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "让洪月和李静在年节相处中说出对秦峰关系的真实判断。不插手两人的谈话，让她们自己表达和互相理解；洪月的关系不确定性浮出水面，秦峰的沉默成为情感成本。",
+  "protagonist_goal": "让洪月和李静在年节相处中说出对秦峰关系的真实判断",
+  "protagonist_choice": "不插手两人的谈话，让她们自己表达和互相理解",
+  "obstacle": "洪月认为秦峰对她是愧疚和照顾而非爱情，李静有过往比较经验",
+  "causal_chain": [
+    "洪月认为秦峰对她是愧疚和照顾而非爱情，李静有过往比较经验",
+    "不插手两人的谈话，让她们自己表达和互相理解",
+    "洪月的关系不确定性浮出水面，秦峰的沉默成为情感成本"
+  ],
+  "ending_change": "洪月的关系不确定性浮出水面，秦峰的沉默成为情感成本",
+  "cost_or_constraint": "亲密关系里不表态本身也是一种选择",
+  "next_pressure": "秦峰是否愿意面对自己不能给出婚姻的事实",
+  "generalizable_rule_candidate": "主角的逃避会让身边人替他定义关系",
+  "not_for_training": true
+}

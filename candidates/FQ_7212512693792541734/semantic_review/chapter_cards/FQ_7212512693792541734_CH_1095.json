@@ -1,0 +1,36 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_1095",
+  "chapter_no": 1095,
+  "chapter_key": "chapter_1095",
+  "title": "我见见他",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 86469,
+    "end_line": 86549
+  },
+  "version": "book06.semantic.v2",
+  "visibility": "author_visible",
+  "confidence": "moderate_pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "让周启明掌握陆文杰犯罪证据并决定是否接触萧建安。提交资料与住建等部门旁证，建议先保密并年后处理；周启明确认证据可信，决定以后见萧建安而暂不惊动陆文杰。",
+  "protagonist_goal": "让周启明掌握陆文杰犯罪证据并决定是否接触萧建安",
+  "protagonist_choice": "提交资料与住建等部门旁证，建议先保密并年后处理",
+  "obstacle": "证据来源是商人私下获取，且陆文杰可能在暴雷前逃跑",
+  "causal_chain": [
+    "证据来源是商人私下获取，且陆文杰可能在暴雷前逃跑",
+    "提交资料与住建等部门旁证，建议先保密并年后处理",
+    "周启明确认证据可信，决定以后见萧建安而暂不惊动陆文杰"
+  ],
+  "ending_change": "周启明确认证据可信，决定以后见萧建安而暂不惊动陆文杰",
+  "cost_or_constraint": "关键材料的价值取决于能否安全保存到行动时点",
+  "next_pressure": "如何在不打草惊蛇下防止资产转移",
+  "generalizable_rule_candidate": "调查高风险商人要先固定证据和控制节奏",
+  "not_for_training": true
+}

@@ -1,0 +1,36 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_1082",
+  "chapter_no": 1082,
+  "chapter_key": "chapter_1082",
+  "title": "一波三折",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 85584,
+    "end_line": 85666
+  },
+  "version": "book06.semantic.v2",
+  "visibility": "author_visible",
+  "confidence": "moderate_pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "向丁军解释职位调整背后的稳定逻辑并测试其承受力。直说黄龙书记风险过高并询问他是否坐得稳，不替周启明遮掩；丁军承认书记位置可能害了自己，接受从县长做起的现实。",
+  "protagonist_goal": "向丁军解释职位调整背后的稳定逻辑并测试其承受力",
+  "protagonist_choice": "直说黄龙书记风险过高并询问他是否坐得稳，不替周启明遮掩",
+  "obstacle": "丁军原本以为自己会接书记，突然可能只任县长，心理落差明显",
+  "causal_chain": [
+    "丁军原本以为自己会接书记，突然可能只任县长，心理落差明显",
+    "直说黄龙书记风险过高并询问他是否坐得稳，不替周启明遮掩",
+    "丁军承认书记位置可能害了自己，接受从县长做起的现实"
+  ],
+  "ending_change": "丁军承认书记位置可能害了自己，接受从县长做起的现实",
+  "cost_or_constraint": "看似降职的安排可能是保护和培养",
+  "next_pressure": "丁军会不会因落差而转向或消极执行",
+  "generalizable_rule_candidate": "让候选人理解代价后再谈任用，避免只给职位诱惑",
+  "not_for_training": true
+}

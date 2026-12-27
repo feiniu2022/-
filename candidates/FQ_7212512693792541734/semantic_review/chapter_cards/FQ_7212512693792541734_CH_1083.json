@@ -1,0 +1,36 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_1083",
+  "chapter_no": 1083,
+  "chapter_key": "chapter_1083",
+  "title": "你坐的稳吗？",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 85667,
+    "end_line": 85743
+  },
+  "version": "book06.semantic.v2",
+  "visibility": "author_visible",
+  "confidence": "moderate_pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "让丁军明白胡佳芸接任书记是整体解法而非个人排斥。指出胡佳芸的特殊支持和丁军的地方根基互补，建议他承担县长；丁军接受分工并继续组织接待，林兴志等人通过饭局维持关系。",
+  "protagonist_goal": "让丁军明白胡佳芸接任书记是整体解法而非个人排斥",
+  "protagonist_choice": "指出胡佳芸的特殊支持和丁军的地方根基互补，建议他承担县长",
+  "obstacle": "丁军担心失去机会，秦峰需要说明省级背景与黄龙重建难度",
+  "causal_chain": [
+    "丁军担心失去机会，秦峰需要说明省级背景与黄龙重建难度",
+    "指出胡佳芸的特殊支持和丁军的地方根基互补，建议他承担县长",
+    "丁军接受分工并继续组织接待，林兴志等人通过饭局维持关系"
+  ],
+  "ending_change": "丁军接受分工并继续组织接待，林兴志等人通过饭局维持关系",
+  "cost_or_constraint": "候选人是否坐得稳比是否喜欢职位更关键",
+  "next_pressure": "丁军能否把失落转为合作",
+  "generalizable_rule_candidate": "人事安排要把谁当主官和谁能落地拆开",
+  "not_for_training": true
+}
