@@ -1,0 +1,54 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_2252",
+  "chapter_no": 2252,
+  "chapter_key": "chapter_2252",
+  "title": "无解的死局",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 176354,
+    "end_line": 176442
+  },
+  "version": "book06.semantic.v2.full_coverage",
+  "visibility": "author_visible",
+  "confidence": "pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "周茜寻找多个政府关系无果后向胡佳芸求助，得知审查材料被认为证据充分且有更高层监督；家属救援空间被压缩。",
+  "protagonist_goal": "在信息不完整和高层监督存在时寻找合法支持",
+  "protagonist_choice": "通过亲友了解程序边界，不把关系求助当作直接干预审查",
+  "obstacle": "证据保密、家属焦虑和高层监督造成的无力感",
+  "causal_chain": [
+    "证据保密、家属焦虑和高层监督造成的无力感",
+    "通过亲友了解程序边界，不把关系求助当作直接干预审查",
+    "周茜确认不能靠普通关系立即救人，必须等待更高层级的程序性转机"
+  ],
+  "ending_change": "周茜确认不能靠普通关系立即救人，必须等待更高层级的程序性转机",
+  "cost_or_constraint": "本批已完整读取章节源文首轮；抽象卡不复制原文，仍待独立二审与人工复核。",
+  "next_pressure": "她将直接向胡光祥陈述主角长期为民的事实",
+  "generalizable_rule_candidate": "家属求助要区分程序询问、政治陈情和直接干预",
+  "coverage_method": "full_source_chapter_read_first_pass",
+  "source_read_coverage": 1,
+  "source_lines_read": 89,
+  "source_chars_read": 2252,
+  "source_blocks": [
+    {
+      "start_line": 176354,
+      "end_line": 176442,
+      "status": "read_and_analyzed_first_pass"
+    }
+  ],
+  "evidence_refs": [
+    {
+      "start_line": 176354,
+      "end_line": 176442,
+      "abstract_evidence": "完整章节正文已读取；本卡依据章节全段的起始状态、行动选择、对抗反应与结束状态抽象。"
+    }
+  ],
+  "not_for_training": true
+}

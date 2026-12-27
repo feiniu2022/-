@@ -1,0 +1,54 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_2260",
+  "chapter_no": 2260,
+  "chapter_key": "chapter_2260",
+  "title": "手段高明的胡光祥",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 177028,
+    "end_line": 177102
+  },
+  "version": "book06.semantic.v2.full_coverage",
+  "visibility": "author_visible",
+  "confidence": "pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "省级纪律机关说明已掌握另一名干部的违法线索并希望地方配合，胡光祥借此为主角案件争取更完整的调查空间；谢志国需要权衡配合与保护。",
+  "protagonist_goal": "在不干扰主角案件程序的前提下利用新的线索恢复组织平衡",
+  "protagonist_choice": "评估配合省级调查的权限、证据和风险，不急于做交换承诺",
+  "obstacle": "省级调查的新线索、地方协作责任和主角审查的政治牵连",
+  "causal_chain": [
+    "省级调查的新线索、地方协作责任和主角审查的政治牵连",
+    "评估配合省级调查的权限、证据和风险，不急于做交换承诺",
+    "调查格局从单点审查转为多案并行，地方获得有限的协作主动权"
+  ],
+  "ending_change": "调查格局从单点审查转为多案并行，地方获得有限的协作主动权",
+  "cost_or_constraint": "本批已完整读取章节源文首轮；抽象卡不复制原文，仍待独立二审与人工复核。",
+  "next_pressure": "后续需要证明新线索与主角案件无关，并明确各自程序边界",
+  "generalizable_rule_candidate": "多案并行时必须隔离证据和权限，避免以交换掩盖事实",
+  "coverage_method": "full_source_chapter_read_first_pass",
+  "source_read_coverage": 1,
+  "source_lines_read": 75,
+  "source_chars_read": 2295,
+  "source_blocks": [
+    {
+      "start_line": 177028,
+      "end_line": 177102,
+      "status": "read_and_analyzed_first_pass"
+    }
+  ],
+  "evidence_refs": [
+    {
+      "start_line": 177028,
+      "end_line": 177102,
+      "abstract_evidence": "完整章节正文已读取；本卡依据章节全段的起始状态、行动选择、对抗反应与结束状态抽象。"
+    }
+  ],
+  "not_for_training": true
+}

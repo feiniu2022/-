@@ -1,0 +1,54 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_2251",
+  "chapter_no": 2251,
+  "chapter_key": "chapter_2251",
+  "title": "解散调查组",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 176289,
+    "end_line": 176353
+  },
+  "version": "book06.semantic.v2.full_coverage",
+  "visibility": "author_visible",
+  "confidence": "pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "市委决定在主角被省级纪律审查期间暂停调查组工作，并暂时调整他负责的事务；主角缺席使市级调查陷入悬置。",
+  "protagonist_goal": "在主角缺席时防止调查成果被仓促终止或责任被重新包装",
+  "protagonist_choice": "由市委以暂停而非解散的方式保留调查组，等待审查结论",
+  "obstacle": "主角被审查、调查组依赖个人领导和市政府试图控制影响",
+  "causal_chain": [
+    "主角被审查、调查组依赖个人领导和市政府试图控制影响",
+    "由市委以暂停而非解散的方式保留调查组，等待审查结论",
+    "调查被暂时冻结但没有正式结束，主角的调查成果和市级责任仍待确认"
+  ],
+  "ending_change": "调查被暂时冻结但没有正式结束，主角的调查成果和市级责任仍待确认",
+  "cost_or_constraint": "本批已完整读取章节源文首轮；抽象卡不复制原文，仍待独立二审与人工复核。",
+  "next_pressure": "省级审查是否持续以及市委能否保留原调查方向将决定下一步",
+  "generalizable_rule_candidate": "在关键负责人缺席时，用暂停保留调查连续性比仓促收尾更稳妥",
+  "coverage_method": "full_source_chapter_read_first_pass",
+  "source_read_coverage": 1,
+  "source_lines_read": 65,
+  "source_chars_read": 2229,
+  "source_blocks": [
+    {
+      "start_line": 176289,
+      "end_line": 176353,
+      "status": "read_and_analyzed_first_pass"
+    }
+  ],
+  "evidence_refs": [
+    {
+      "start_line": 176289,
+      "end_line": 176353,
+      "abstract_evidence": "完整章节正文已读取；本卡依据章节全段的起始状态、行动选择、对抗反应与结束状态抽象。"
+    }
+  ],
+  "not_for_training": true
+}

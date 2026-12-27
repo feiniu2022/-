@@ -1,0 +1,54 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_2257",
+  "chapter_no": 2257,
+  "chapter_key": "chapter_2257",
+  "title": "机会渺茫",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 176773,
+    "end_line": 176869
+  },
+  "version": "book06.semantic.v2.full_coverage",
+  "visibility": "author_visible",
+  "confidence": "pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "谢志国与周茜、胡佳芸等围绕审查事实和调查突破讨论，确认主角被带走很可能与触及核心利益有关；支持网络开始形成但机会仍有限。",
+  "protagonist_goal": "判断审查与调查成果之间的时间关联是否值得组织性回应",
+  "protagonist_choice": "向更高层说明调查进度和主角履历，请求在程序上保持公正",
+  "obstacle": "高层监督、调查触及核心和地方书记的有限权限",
+  "causal_chain": [
+    "高层监督、调查触及核心和地方书记的有限权限",
+    "向更高层说明调查进度和主角履历，请求在程序上保持公正",
+    "谢志国从等待通知转为主动表达信任，但不能直接命令省级审查结束"
+  ],
+  "ending_change": "谢志国从等待通知转为主动表达信任，但不能直接命令省级审查结束",
+  "cost_or_constraint": "本批已完整读取章节源文首轮；抽象卡不复制原文，仍待独立二审与人工复核。",
+  "next_pressure": "必须找到既能保护主角又不破坏组织秩序的证据与协作方案",
+  "generalizable_rule_candidate": "时间关联可触发复核请求，但不能直接替代案件证据",
+  "coverage_method": "full_source_chapter_read_first_pass",
+  "source_read_coverage": 1,
+  "source_lines_read": 97,
+  "source_chars_read": 2301,
+  "source_blocks": [
+    {
+      "start_line": 176773,
+      "end_line": 176869,
+      "status": "read_and_analyzed_first_pass"
+    }
+  ],
+  "evidence_refs": [
+    {
+      "start_line": 176773,
+      "end_line": 176869,
+      "abstract_evidence": "完整章节正文已读取；本卡依据章节全段的起始状态、行动选择、对抗反应与结束状态抽象。"
+    }
+  ],
+  "not_for_training": true
+}
