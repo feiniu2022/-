@@ -1,0 +1,54 @@
+{
+  "schema_version": "semantic_chapter_card.v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_1053",
+  "chapter_no": 1053,
+  "chapter_title": "谁在针对我？",
+  "source_refs": [
+    {
+      "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+      "source_blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+      "start_line": 91301,
+      "end_line": 91381,
+      "read_scope": "full_nonblank_lines"
+    }
+  ],
+  "chapter_goal": "在临时会议中保持位置分寸",
+  "protagonist_desire": "在临时会议中保持位置分寸",
+  "protagonist_choice": "把身份牌异常先解释为摆放失误，暂不公开追查",
+  "obstacle": "本章现场任务与政治/时间压力",
+  "opposing_force": "会议、上级核验、级别差距或现场突发风险",
+  "actions": [
+    "用玩笑化解主桌身份牌带来的尴尬"
+  ],
+  "reactions": [
+    "相关领导、同僚或协作者对主角行动作出反应"
+  ],
+  "turning_point": "用玩笑化解主桌身份牌带来的尴尬",
+  "gain": "保留调查空间并避免失态",
+  "cost": "被迫接受更高可见度",
+  "relationship_changes": [
+    "主角与相关领导或协作者的关系按本章行动发生变化"
+  ],
+  "information_changes": [
+    "本章任务、领导态度或项目状态出现新信息"
+  ],
+  "character_state_changes": [
+    "主角的可见度、责任或风险状态发生变化"
+  ],
+  "foreshadowing_created": [
+    "会议将公开宣布调研任务"
+  ],
+  "foreshadowing_resolved": [],
+  "world_rules_used": [
+    "体制内的公开礼序、责任边界与项目核验规则"
+  ],
+  "ending_change": "保留调查空间并避免失态",
+  "next_pressure": "会议将公开宣布调研任务",
+  "confidence": 0.88,
+  "status": "candidate_first_pass",
+  "independent_review": "pending",
+  "human_approved": false,
+  "training_eligible": false,
+  "notes": "完整非空正文首轮候选；不是独立二审，不进入正式训练库。"
+}
