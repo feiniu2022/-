@@ -1,0 +1,36 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_1198",
+  "chapter_no": 1198,
+  "chapter_key": "chapter_1198",
+  "title": "你得帮帮我",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 93600,
+    "end_line": 93666
+  },
+  "version": "book06.semantic.v2",
+  "visibility": "author_visible",
+  "confidence": "moderate_pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "面对罗学民请求把重大问题大事化小。拒绝保证结果，说明调查报告要交给上级和多部门；罗学民失去把秦峰变成保护伞的希望。",
+  "protagonist_goal": "面对罗学民请求把重大问题大事化小",
+  "protagonist_choice": "拒绝保证结果，说明调查报告要交给上级和多部门",
+  "obstacle": "他承认有过错但要求秦峰帮助压下调查",
+  "causal_chain": [
+    "他承认有过错但要求秦峰帮助压下调查",
+    "拒绝保证结果，说明调查报告要交给上级和多部门",
+    "罗学民失去把秦峰变成保护伞的希望"
+  ],
+  "ending_change": "罗学民失去把秦峰变成保护伞的希望",
+  "cost_or_constraint": "求情是对调查独立性的直接测试",
+  "next_pressure": "地方会否继续用洪海峰或其他关系施压",
+  "generalizable_rule_candidate": "调查组长要保持公正并记录求情",
+  "not_for_training": true
+}

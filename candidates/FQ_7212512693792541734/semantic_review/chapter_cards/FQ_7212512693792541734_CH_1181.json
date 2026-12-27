@@ -1,0 +1,36 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_1181",
+  "chapter_no": 1181,
+  "chapter_key": "chapter_1181",
+  "title": "新联县的反腐行动",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 92511,
+    "end_line": 92557
+  },
+  "version": "book06.semantic.v2",
+  "visibility": "author_visible",
+  "confidence": "moderate_pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "把陆通接盘与资金窟窿转成政府可处理的方案。让专案组估算资金、资产和交付风险，要求企业接盘与保交楼并行；陆通案进入资产处置而非单纯抓捕阶段。",
+  "protagonist_goal": "把陆通接盘与资金窟窿转成政府可处理的方案",
+  "protagonist_choice": "让专案组估算资金、资产和交付风险，要求企业接盘与保交楼并行",
+  "obstacle": "境外资金未追回，萧建安接盘仍可能承担巨大缺口",
+  "causal_chain": [
+    "境外资金未追回，萧建安接盘仍可能承担巨大缺口",
+    "让专案组估算资金、资产和交付风险，要求企业接盘与保交楼并行",
+    "陆通案进入资产处置而非单纯抓捕阶段"
+  ],
+  "ending_change": "陆通案进入资产处置而非单纯抓捕阶段",
+  "cost_or_constraint": "破案后仍有民生与财政难题",
+  "next_pressure": "谁来填补转移资金造成的窟窿",
+  "generalizable_rule_candidate": "企业善后要把资产、债务和群众交付同时纳入",
+  "not_for_training": true
+}

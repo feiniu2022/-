@@ -1,0 +1,36 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_1187",
+  "chapter_no": 1187,
+  "chapter_key": "chapter_1187",
+  "title": "说点真心话",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 92875,
+    "end_line": 92957
+  },
+  "version": "book06.semantic.v2",
+  "visibility": "author_visible",
+  "confidence": "moderate_pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "判断于娜请饭背后的组织压力和群众诉求。拒绝承诺压制消息，直接指出网络时代无法封住正当诉求；于娜承认地方要压但秦峰不愿背书。",
+  "protagonist_goal": "判断于娜请饭背后的组织压力和群众诉求",
+  "protagonist_choice": "拒绝承诺压制消息，直接指出网络时代无法封住正当诉求",
+  "obstacle": "山南县要求压下事故，死者家属和下岗职工可能要公开讨公道",
+  "causal_chain": [
+    "山南县要求压下事故，死者家属和下岗职工可能要公开讨公道",
+    "拒绝承诺压制消息，直接指出网络时代无法封住正当诉求",
+    "于娜承认地方要压但秦峰不愿背书"
+  ],
+  "ending_change": "于娜承认地方要压但秦峰不愿背书",
+  "cost_or_constraint": "拒绝帮忙本身也是政治选择",
+  "next_pressure": "山南会否把他视为阻力",
+  "generalizable_rule_candidate": "真实谈话先把风险说透，不让对方误判支持",
+  "not_for_training": true
+}

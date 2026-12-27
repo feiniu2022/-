@@ -1,0 +1,36 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_1188",
+  "chapter_no": 1188,
+  "chapter_key": "chapter_1188",
+  "title": "大舅哥来了",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 92958,
+    "end_line": 93030
+  },
+  "version": "book06.semantic.v2",
+  "visibility": "author_visible",
+  "confidence": "moderate_pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "处理洪海峰带人上门求情的家庭压力。安抚洪月，不在家宴公开承诺，准备另找合适人选；家庭空间被政治请求侵入，秦峰拒绝把婚姻当筹码。",
+  "protagonist_goal": "处理洪海峰带人上门求情的家庭压力",
+  "protagonist_choice": "安抚洪月，不在家宴公开承诺，准备另找合适人选",
+  "obstacle": "洪海峰借洪月关系把山南旧厂问题带入秦峰家",
+  "causal_chain": [
+    "洪海峰借洪月关系把山南旧厂问题带入秦峰家",
+    "安抚洪月，不在家宴公开承诺，准备另找合适人选",
+    "家庭空间被政治请求侵入，秦峰拒绝把婚姻当筹码"
+  ],
+  "ending_change": "家庭空间被政治请求侵入，秦峰拒绝把婚姻当筹码",
+  "cost_or_constraint": "主角要保护婚姻边界不被职务吞掉",
+  "next_pressure": "洪海峰会不会继续用亲属关系逼迫",
+  "generalizable_rule_candidate": "家人是关系缓冲也是风险入口",
+  "not_for_training": true
+}

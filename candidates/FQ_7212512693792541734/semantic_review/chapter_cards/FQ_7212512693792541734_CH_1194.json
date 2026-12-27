@@ -1,0 +1,36 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_1194",
+  "chapter_no": 1194,
+  "chapter_key": "chapter_1194",
+  "title": "应付调查组",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 93350,
+    "end_line": 93412
+  },
+  "version": "book06.semantic.v2",
+  "visibility": "author_visible",
+  "confidence": "moderate_pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "识破山南班子对调查的表面配合与暗中求情。不接受口头求情，直接把地方汇报转给周启明；地方试图让周启明先听他们解释，秦峰把门槛抬高。",
+  "protagonist_goal": "识破山南班子对调查的表面配合与暗中求情",
+  "protagonist_choice": "不接受口头求情，直接把地方汇报转给周启明",
+  "obstacle": "罗学民想用洪海峰的升职交换秦峰不追查",
+  "causal_chain": [
+    "罗学民想用洪海峰的升职交换秦峰不追查",
+    "不接受口头求情，直接把地方汇报转给周启明",
+    "地方试图让周启明先听他们解释，秦峰把门槛抬高"
+  ],
+  "ending_change": "地方试图让周启明先听他们解释，秦峰把门槛抬高",
+  "cost_or_constraint": "求情越早出现，越说明调查触到核心",
+  "next_pressure": "山南会否伪造事故和土地材料",
+  "generalizable_rule_candidate": "对地方解释要先核验再采纳",
+  "not_for_training": true
+}

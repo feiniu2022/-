@@ -1,0 +1,36 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_1186",
+  "chapter_no": 1186,
+  "chapter_key": "chapter_1186",
+  "title": "提前排雷",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 92810,
+    "end_line": 92874
+  },
+  "version": "book06.semantic.v2",
+  "visibility": "author_visible",
+  "confidence": "moderate_pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "在黄龙山整改和山南旧厂之间提前识别下一颗雷。答应帮胡佳芸联系主播，同时接受陈武宁要提前排雷的任务；秦峰同时背负旅游复苏和山南调查两条线。",
+  "protagonist_goal": "在黄龙山整改和山南旧厂之间提前识别下一颗雷",
+  "protagonist_choice": "答应帮胡佳芸联系主播，同时接受陈武宁要提前排雷的任务",
+  "obstacle": "胡佳芸需要旅游主播再次宣传，陈武宁又要求处理山南风险",
+  "causal_chain": [
+    "胡佳芸需要旅游主播再次宣传，陈武宁又要求处理山南风险",
+    "答应帮胡佳芸联系主播，同时接受陈武宁要提前排雷的任务",
+    "秦峰同时背负旅游复苏和山南调查两条线"
+  ],
+  "ending_change": "秦峰同时背负旅游复苏和山南调查两条线",
+  "cost_or_constraint": "前期排雷能避免第二次舆情爆炸",
+  "next_pressure": "哪条线会先爆发",
+  "generalizable_rule_candidate": "多线任务要按风险而非便利排优先级",
+  "not_for_training": true
+}

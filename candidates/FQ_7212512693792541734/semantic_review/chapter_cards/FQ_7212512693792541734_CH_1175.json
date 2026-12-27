@@ -1,0 +1,36 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_1175",
+  "chapter_no": 1175,
+  "chapter_key": "chapter_1175",
+  "title": "日子越来越好",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 92105,
+    "end_line": 92167
+  },
+  "version": "book06.semantic.v2",
+  "visibility": "author_visible",
+  "confidence": "moderate_pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "在朋友聚餐中处理李静过去与新生活。建议李静考虑个人生活，安排王军与她合作买下项目；朋友们的生活和事业出现稳定迹象，秦峰获得短暂轻松。",
+  "protagonist_goal": "在朋友聚餐中处理李静过去与新生活",
+  "protagonist_choice": "建议李静考虑个人生活，安排王军与她合作买下项目",
+  "obstacle": "李静事业好转但仍有旧伤，秦峰希望她重新开始",
+  "causal_chain": [
+    "李静事业好转但仍有旧伤，秦峰希望她重新开始",
+    "建议李静考虑个人生活，安排王军与她合作买下项目",
+    "朋友们的生活和事业出现稳定迹象，秦峰获得短暂轻松"
+  ],
+  "ending_change": "朋友们的生活和事业出现稳定迹象，秦峰获得短暂轻松",
+  "cost_or_constraint": "生活流中的小收益能缓冲主线压力",
+  "next_pressure": "李静能否真正放下过去",
+  "generalizable_rule_candidate": "帮助朋友要尊重其自主选择",
+  "not_for_training": true
+}

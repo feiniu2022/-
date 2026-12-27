@@ -1,0 +1,36 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_1185",
+  "chapter_no": 1185,
+  "chapter_key": "chapter_1185",
+  "title": "死人了",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 92733,
+    "end_line": 92809
+  },
+  "version": "book06.semantic.v2",
+  "visibility": "author_visible",
+  "confidence": "moderate_pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "确认老锁厂阻工致死是否被地方压下。要求林晓燕尽快讲清事实，不接受县政府压制消息；旧厂矛盾从补偿争议升级为人命和舆情危机。",
+  "protagonist_goal": "确认老锁厂阻工致死是否被地方压下",
+  "protagonist_choice": "要求林晓燕尽快讲清事实，不接受县政府压制消息",
+  "obstacle": "下岗职工阻工，老人被挖机压死，尸体和人员被控制",
+  "causal_chain": [
+    "下岗职工阻工，老人被挖机压死，尸体和人员被控制",
+    "要求林晓燕尽快讲清事实，不接受县政府压制消息",
+    "旧厂矛盾从补偿争议升级为人命和舆情危机"
+  ],
+  "ending_change": "旧厂矛盾从补偿争议升级为人命和舆情危机",
+  "cost_or_constraint": "群众冲突的爆点会让旧账无法再压",
+  "next_pressure": "死者责任和现场证据会不会被篡改",
+  "generalizable_rule_candidate": "涉及死亡先保全现场和证人",
+  "not_for_training": true
+}

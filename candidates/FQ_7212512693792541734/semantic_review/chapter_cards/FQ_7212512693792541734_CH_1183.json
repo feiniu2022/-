@@ -1,0 +1,36 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_1183",
+  "chapter_no": 1183,
+  "chapter_key": "chapter_1183",
+  "title": "顶格奖励",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 92631,
+    "end_line": 92673
+  },
+  "version": "book06.semantic.v2",
+  "visibility": "author_visible",
+  "confidence": "moderate_pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "完成资金回流与陆通接盘的利益安排。把合作条件限定为资金回流、群众交付和公司接盘；陆通平稳过渡，萧建安获得收益，陆文杰进入刑责程序。",
+  "protagonist_goal": "完成资金回流与陆通接盘的利益安排",
+  "protagonist_choice": "把合作条件限定为资金回流、群众交付和公司接盘",
+  "obstacle": "陆文杰需要协助追回资金，萧建安需要承接资产和债务",
+  "causal_chain": [
+    "陆文杰需要协助追回资金，萧建安需要承接资产和债务",
+    "把合作条件限定为资金回流、群众交付和公司接盘",
+    "陆通平稳过渡，萧建安获得收益，陆文杰进入刑责程序"
+  ],
+  "ending_change": "陆通平稳过渡，萧建安获得收益，陆文杰进入刑责程序",
+  "cost_or_constraint": "结局稳定不等于过程无风险",
+  "next_pressure": "幕后交易会否留下新的追责风险",
+  "generalizable_rule_candidate": "危机收尾要同步记录功劳和边界",
+  "not_for_training": true
+}

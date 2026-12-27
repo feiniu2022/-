@@ -1,0 +1,36 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_1173",
+  "chapter_no": 1173,
+  "chapter_key": "chapter_1173",
+  "title": "挑拨关系",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 91989,
+    "end_line": 92049
+  },
+  "version": "book06.semantic.v2",
+  "visibility": "author_visible",
+  "confidence": "moderate_pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "用可核验事实说明陆文杰的品行与犯罪嫌疑。指出陆文杰过往案件和周茜关系，不强迫谢凤敏立刻接受；谢凤敏第一次面对陆文杰可能的真实面目。",
+  "protagonist_goal": "用可核验事实说明陆文杰的品行与犯罪嫌疑",
+  "protagonist_choice": "指出陆文杰过往案件和周茜关系，不强迫谢凤敏立刻接受",
+  "obstacle": "谢凤敏拒绝相信，秦峰拿出旧案和资金线索",
+  "causal_chain": [
+    "谢凤敏拒绝相信，秦峰拿出旧案和资金线索",
+    "指出陆文杰过往案件和周茜关系，不强迫谢凤敏立刻接受",
+    "谢凤敏第一次面对陆文杰可能的真实面目"
+  ],
+  "ending_change": "谢凤敏第一次面对陆文杰可能的真实面目",
+  "cost_or_constraint": "家人护短也是对手的保护层",
+  "next_pressure": "她会否继续替陆文杰辩护",
+  "generalizable_rule_candidate": "先给证据再谈立场",
+  "not_for_training": true
+}

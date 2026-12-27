@@ -1,0 +1,36 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_1178",
+  "chapter_no": 1178,
+  "chapter_key": "chapter_1178",
+  "title": "我要见谢阿姨",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 92316,
+    "end_line": 92404
+  },
+  "version": "book06.semantic.v2",
+  "visibility": "author_visible",
+  "confidence": "moderate_pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "让陆文杰在审讯中暴露隐藏资产而非借谢凤敏脱身。拒绝先替他传话，要求先证明资金和诚意；陆文杰从强硬转为交易，秦峰掌握主动。",
+  "protagonist_goal": "让陆文杰在审讯中暴露隐藏资产而非借谢凤敏脱身",
+  "protagonist_choice": "拒绝先替他传话，要求先证明资金和诚意",
+  "obstacle": "他不交代境外资金，只要求见谢凤敏并承诺支付一千万",
+  "causal_chain": [
+    "他不交代境外资金，只要求见谢凤敏并承诺支付一千万",
+    "拒绝先替他传话，要求先证明资金和诚意",
+    "陆文杰从强硬转为交易，秦峰掌握主动"
+  ],
+  "ending_change": "陆文杰从强硬转为交易，秦峰掌握主动",
+  "cost_or_constraint": "绝境会迫使人暴露真正筹码",
+  "next_pressure": "他究竟转移了多少资产",
+  "generalizable_rule_candidate": "审讯中的交易要坚持先验真再谈交换",
+  "not_for_training": true
+}

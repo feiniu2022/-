@@ -1,0 +1,36 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_1176",
+  "chapter_no": 1176,
+  "chapter_key": "chapter_1176",
+  "title": "陆文杰被抓",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 92168,
+    "end_line": 92252
+  },
+  "version": "book06.semantic.v2",
+  "visibility": "author_visible",
+  "confidence": "moderate_pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "在朋友聚餐后处理陆文杰被捕与婚礼资金。拒绝婚前拿洪月的钱，承认会后再谈家庭财务；陆通案进入正式拘捕，秦峰与洪月婚姻边界更明确。",
+  "protagonist_goal": "在朋友聚餐后处理陆文杰被捕与婚礼资金",
+  "protagonist_choice": "拒绝婚前拿洪月的钱，承认会后再谈家庭财务",
+  "obstacle": "陆文杰被抓，洪月又拿出二十万支持秦峰",
+  "causal_chain": [
+    "陆文杰被抓，洪月又拿出二十万支持秦峰",
+    "拒绝婚前拿洪月的钱，承认会后再谈家庭财务",
+    "陆通案进入正式拘捕，秦峰与洪月婚姻边界更明确"
+  ],
+  "ending_change": "陆通案进入正式拘捕，秦峰与洪月婚姻边界更明确",
+  "cost_or_constraint": "财务问题是婚姻的现实考验",
+  "next_pressure": "陆文杰会否交出转移资产",
+  "generalizable_rule_candidate": "亲密关系中的支持要有自愿和边界",
+  "not_for_training": true
+}

@@ -1,0 +1,36 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_1196",
+  "chapter_no": 1196,
+  "chapter_key": "chapter_1196",
+  "title": "避重就轻",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 93496,
+    "end_line": 93548
+  },
+  "version": "book06.semantic.v2",
+  "visibility": "author_visible",
+  "confidence": "moderate_pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "让地方解释老锁厂群体事件而非只讲补偿。要求说明阻工冲突、补偿依据和政府处置记录；地方责任链被迫浮出，但仍试图把矛盾归给工人。",
+  "protagonist_goal": "让地方解释老锁厂群体事件而非只讲补偿",
+  "protagonist_choice": "要求说明阻工冲突、补偿依据和政府处置记录",
+  "obstacle": "罗学民声称工人被挑唆、政府已拿出钱，忽略低价和安置责任",
+  "causal_chain": [
+    "罗学民声称工人被挑唆、政府已拿出钱，忽略低价和安置责任",
+    "要求说明阻工冲突、补偿依据和政府处置记录",
+    "地方责任链被迫浮出，但仍试图把矛盾归给工人"
+  ],
+  "ending_change": "地方责任链被迫浮出，但仍试图把矛盾归给工人",
+  "cost_or_constraint": "群众激化不代表地方责任消失",
+  "next_pressure": "施工现场和死亡事故谁负主要责任",
+  "generalizable_rule_candidate": "调查要把历史补偿与现场行为同时还原",
+  "not_for_training": true
+}

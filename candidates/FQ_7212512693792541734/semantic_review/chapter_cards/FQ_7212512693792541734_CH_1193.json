@@ -1,0 +1,36 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_1193",
+  "chapter_no": 1193,
+  "chapter_key": "chapter_1193",
+  "title": "调查组组长",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 93291,
+    "end_line": 93349
+  },
+  "version": "book06.semantic.v2",
+  "visibility": "author_visible",
+  "confidence": "moderate_pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "建立跨部门调查分工并面对地方阻挠。主持分组并明确公正监督、证据和期限；秦峰成为地方最难绕开的调查接口。",
+  "protagonist_goal": "建立跨部门调查分工并面对地方阻挠",
+  "protagonist_choice": "主持分组并明确公正监督、证据和期限",
+  "obstacle": "调查组成员来自公安、纪委、国土等，山南干部已在想办法拉关系",
+  "causal_chain": [
+    "调查组成员来自公安、纪委、国土等，山南干部已在想办法拉关系",
+    "主持分组并明确公正监督、证据和期限",
+    "秦峰成为地方最难绕开的调查接口"
+  ],
+  "ending_change": "秦峰成为地方最难绕开的调查接口",
+  "cost_or_constraint": "组长不等于可以替所有部门作决定",
+  "next_pressure": "罗学民等人会用谁来接触秦峰",
+  "generalizable_rule_candidate": "调查权越集中越要留下分工和监督",
+  "not_for_training": true
+}
