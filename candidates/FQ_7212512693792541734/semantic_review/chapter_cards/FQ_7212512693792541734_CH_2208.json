@@ -1,0 +1,54 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_2208",
+  "chapter_no": 2208,
+  "chapter_key": "chapter_2208",
+  "title": "畏罪自杀",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 172926,
+    "end_line": 173018
+  },
+  "version": "book06.semantic.v2.full_coverage",
+  "visibility": "author_visible",
+  "confidence": "pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "调查负责人明示自杀背后可能有更多原因，主角选择维持目前官方死因，随后转而了解泰安县长期被边缘化的干部和失衡的权力结构。",
+  "protagonist_goal": "在没有充分公开证据时维持可操作的官方结论并摸清地方人事结构",
+  "protagonist_choice": "暂不扩大死因结论，转向谈话和组织观察收集背景",
+  "obstacle": "潜在的刑事责任、证据封存和地方干部的政治自保",
+  "causal_chain": [
+    "潜在的刑事责任、证据封存和地方干部的政治自保",
+    "暂不扩大死因结论，转向谈话和组织观察收集背景",
+    "案件表面被定性，但主角开始从人事边缘化中识别腐败生态"
+  ],
+  "ending_change": "案件表面被定性，但主角开始从人事边缘化中识别腐败生态",
+  "cost_or_constraint": "本批已完整读取章节源文首轮；抽象卡不复制原文，仍待独立二审与人工复核。",
+  "next_pressure": "后续常委会将通过更强硬的政治定性推动清理",
+  "generalizable_rule_candidate": "避免把未证实的死因推断写成事实，同时推进结构性调查",
+  "coverage_method": "full_source_chapter_read_first_pass",
+  "source_read_coverage": 1,
+  "source_lines_read": 93,
+  "source_chars_read": 2271,
+  "source_blocks": [
+    {
+      "start_line": 172926,
+      "end_line": 173018,
+      "status": "read_and_analyzed_first_pass"
+    }
+  ],
+  "evidence_refs": [
+    {
+      "start_line": 172926,
+      "end_line": 173018,
+      "abstract_evidence": "完整章节正文已读取；本卡依据章节全段的起始状态、行动选择、对抗反应与结束状态抽象。"
+    }
+  ],
+  "not_for_training": true
+}

@@ -1,0 +1,54 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_2201",
+  "chapter_no": 2201,
+  "chapter_key": "chapter_2201",
+  "title": "管好你儿子",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 172323,
+    "end_line": 172405
+  },
+  "version": "book06.semantic.v2.full_coverage",
+  "visibility": "author_visible",
+  "confidence": "pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "主角通过高层关系和家人协作确认女儿平安，随后承受自己未尽父责的自责；家人把安全危机解释为职业选择的代价。",
+  "protagonist_goal": "把女儿安全确认和家庭情绪安置在同一场危机中完成",
+  "protagonist_choice": "确认孩子回到家人身边，接受长辈安慰并准备回到周茜身边",
+  "obstacle": "政治报复阴影、家庭恐慌和主角长期缺席造成的父女亏欠",
+  "causal_chain": [
+    "政治报复阴影、家庭恐慌和主角长期缺席造成的父女亏欠",
+    "确认孩子回到家人身边，接受长辈安慰并准备回到周茜身边",
+    "女儿危机暂时解除，但主角的父亲身份和职业代价被重新摆到台面"
+  ],
+  "ending_change": "女儿危机暂时解除，但主角的父亲身份和职业代价被重新摆到台面",
+  "cost_or_constraint": "本批已完整读取章节源文首轮；抽象卡不复制原文，仍待独立二审与人工复核。",
+  "next_pressure": "邓氏家族的政治责任与泰安项目将继续牵动家庭安全",
+  "generalizable_rule_candidate": "家庭危机结束后应留下角色责任感变化，而不是只恢复原状",
+  "coverage_method": "full_source_chapter_read_first_pass",
+  "source_read_coverage": 1,
+  "source_lines_read": 83,
+  "source_chars_read": 2291,
+  "source_blocks": [
+    {
+      "start_line": 172323,
+      "end_line": 172405,
+      "status": "read_and_analyzed_first_pass"
+    }
+  ],
+  "evidence_refs": [
+    {
+      "start_line": 172323,
+      "end_line": 172405,
+      "abstract_evidence": "完整章节正文已读取；本卡依据章节全段的起始状态、行动选择、对抗反应与结束状态抽象。"
+    }
+  ],
+  "not_for_training": true
+}

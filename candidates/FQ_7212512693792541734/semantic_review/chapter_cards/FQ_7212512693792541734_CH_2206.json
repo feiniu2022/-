@@ -1,0 +1,54 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_2206",
+  "chapter_no": 2206,
+  "chapter_key": "chapter_2206",
+  "title": "颜县长这么开心？",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 172758,
+    "end_line": 172840
+  },
+  "version": "book06.semantic.v2.full_coverage",
+  "visibility": "author_visible",
+  "confidence": "pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "主角说明女儿曾被带走以迫使他在项目上让步，省级长辈介入后危机解除；市委据此把泰安和项目调查交给他，他到任时面对县级官员的刻意讨好。",
+  "protagonist_goal": "把个人遭遇转化为调查泰安项目和权力链的正当理由",
+  "protagonist_choice": "向市委如实说明家庭威胁，并接受全权调查任务后进入泰安",
+  "obstacle": "儿童安全威胁、项目利益、上级关系和县级官员的恐惧",
+  "causal_chain": [
+    "儿童安全威胁、项目利益、上级关系和县级官员的恐惧",
+    "向市委如实说明家庭威胁，并接受全权调查任务后进入泰安",
+    "主角获得公开授权，泰安班子开始以礼遇和讨好回应他的到来"
+  ],
+  "ending_change": "主角获得公开授权，泰安班子开始以礼遇和讨好回应他的到来",
+  "cost_or_constraint": "本批已完整读取章节源文首轮；抽象卡不复制原文，仍待独立二审与人工复核。",
+  "next_pressure": "他需要区分真正配合与为了自保的表面服从",
+  "generalizable_rule_candidate": "个人受害可成为调查动机，但调查仍要靠可核验证据",
+  "coverage_method": "full_source_chapter_read_first_pass",
+  "source_read_coverage": 1,
+  "source_lines_read": 83,
+  "source_chars_read": 2318,
+  "source_blocks": [
+    {
+      "start_line": 172758,
+      "end_line": 172840,
+      "status": "read_and_analyzed_first_pass"
+    }
+  ],
+  "evidence_refs": [
+    {
+      "start_line": 172758,
+      "end_line": 172840,
+      "abstract_evidence": "完整章节正文已读取；本卡依据章节全段的起始状态、行动选择、对抗反应与结束状态抽象。"
+    }
+  ],
+  "not_for_training": true
+}

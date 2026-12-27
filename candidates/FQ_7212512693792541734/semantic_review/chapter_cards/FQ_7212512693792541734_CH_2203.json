@@ -1,0 +1,54 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_2203",
+  "chapter_no": 2203,
+  "chapter_key": "chapter_2203",
+  "title": "女儿回来了",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 172489,
+    "end_line": 172587
+  },
+  "version": "book06.semantic.v2.full_coverage",
+  "visibility": "author_visible",
+  "confidence": "pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "主角回到周茜家与女儿团聚，家人情绪尚未平复；紧接着市委来电告知吴志涛死亡，家庭危机与政治清算线重新接上。",
+  "protagonist_goal": "在女儿归来后迅速切换到更大的政治责任",
+  "protagonist_choice": "先确认孩子和家人安全，再赶往市委了解吴志涛死亡情况",
+  "obstacle": "家庭创伤尚未消退、县级书记死亡和省级调查同时发生",
+  "causal_chain": [
+    "家庭创伤尚未消退、县级书记死亡和省级调查同时发生",
+    "先确认孩子和家人安全，再赶往市委了解吴志涛死亡情况",
+    "主角从私人救援者转回被组织召集的危机处置者"
+  ],
+  "ending_change": "主角从私人救援者转回被组织召集的危机处置者",
+  "cost_or_constraint": "本批已完整读取章节源文首轮；抽象卡不复制原文，仍待独立二审与人工复核。",
+  "next_pressure": "吴志涛的死因和杨岗项目调查将成为下一章核心",
+  "generalizable_rule_candidate": "重大私人危机后的公共任务切换要保留情绪余波",
+  "coverage_method": "full_source_chapter_read_first_pass",
+  "source_read_coverage": 1,
+  "source_lines_read": 99,
+  "source_chars_read": 2255,
+  "source_blocks": [
+    {
+      "start_line": 172489,
+      "end_line": 172587,
+      "status": "read_and_analyzed_first_pass"
+    }
+  ],
+  "evidence_refs": [
+    {
+      "start_line": 172489,
+      "end_line": 172587,
+      "abstract_evidence": "完整章节正文已读取；本卡依据章节全段的起始状态、行动选择、对抗反应与结束状态抽象。"
+    }
+  ],
+  "not_for_training": true
+}

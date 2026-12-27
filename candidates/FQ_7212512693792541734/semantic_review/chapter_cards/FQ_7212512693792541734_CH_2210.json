@@ -1,0 +1,54 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_2210",
+  "chapter_no": 2210,
+  "chapter_key": "chapter_2210",
+  "title": "彻底肃清",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 173092,
+    "end_line": 173156
+  },
+  "version": "book06.semantic.v2.full_coverage",
+  "visibility": "author_visible",
+  "confidence": "pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "主角要求泰安全面配合省调查、不得阻挠，并提出整顿与防止责任人逃避的措施；他在市委授权下把泰安清理作为长期任务。",
+  "protagonist_goal": "确保调查组能进入现场并防止地方权力阻碍或转移责任",
+  "protagonist_choice": "公开传达无条件配合命令，同时要求组织力量稳定现场并保留追责空间",
+  "obstacle": "地方班子恐慌、调查受阻风险和腐败网络的逃避动机",
+  "causal_chain": [
+    "地方班子恐慌、调查受阻风险和腐败网络的逃避动机",
+    "公开传达无条件配合命令，同时要求组织力量稳定现场并保留追责空间",
+    "泰安由地方自保转入接受外部调查和组织清理，主角承担了执行和监督责任"
+  ],
+  "ending_change": "泰安由地方自保转入接受外部调查和组织清理，主角承担了执行和监督责任",
+  "cost_or_constraint": "本批已完整读取章节源文首轮；抽象卡不复制原文，仍待独立二审与人工复核。",
+  "next_pressure": "后续将出现个体求情、逃避或对抗，主角要继续区分证据与政治压力",
+  "generalizable_rule_candidate": "反腐清理阶段先锁定调查通道和责任边界，再处理具体人员",
+  "coverage_method": "full_source_chapter_read_first_pass",
+  "source_read_coverage": 1,
+  "source_lines_read": 65,
+  "source_chars_read": 2266,
+  "source_blocks": [
+    {
+      "start_line": 173092,
+      "end_line": 173156,
+      "status": "read_and_analyzed_first_pass"
+    }
+  ],
+  "evidence_refs": [
+    {
+      "start_line": 173092,
+      "end_line": 173156,
+      "abstract_evidence": "完整章节正文已读取；本卡依据章节全段的起始状态、行动选择、对抗反应与结束状态抽象。"
+    }
+  ],
+  "not_for_training": true
+}

@@ -1,0 +1,54 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_2207",
+  "chapter_no": 2207,
+  "chapter_key": "chapter_2207",
+  "title": "自杀的背后",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 172841,
+    "end_line": 172925
+  },
+  "version": "book06.semantic.v2.full_coverage",
+  "visibility": "author_visible",
+  "confidence": "pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "泰安县长因担心吴志涛死亡和省调查而极力讨好主角；调查负责人透露官方只确认自杀、但关键材料被封存，暗示是否继续追查取决于主角。",
+  "protagonist_goal": "判断是否沿着死因疑点继续调查并处理县级恐慌",
+  "protagonist_choice": "先听取调查现状和证据边界，不立即把暗示当成定论",
+  "obstacle": "地方官员自保、封存材料和潜在的更深责任链",
+  "causal_chain": [
+    "地方官员自保、封存材料和潜在的更深责任链",
+    "先听取调查现状和证据边界，不立即把暗示当成定论",
+    "主角掌握了继续调查的选择权，颜易彬的恐惧暴露了旧网络的脆弱"
+  ],
+  "ending_change": "主角掌握了继续调查的选择权，颜易彬的恐惧暴露了旧网络的脆弱",
+  "cost_or_constraint": "本批已完整读取章节源文首轮；抽象卡不复制原文，仍待独立二审与人工复核。",
+  "next_pressure": "他必须决定要不要打开封存材料并把调查扩大",
+  "generalizable_rule_candidate": "对隐性证据保持可审计边界，不能把暗示直接写成事实",
+  "coverage_method": "full_source_chapter_read_first_pass",
+  "source_read_coverage": 1,
+  "source_lines_read": 85,
+  "source_chars_read": 2296,
+  "source_blocks": [
+    {
+      "start_line": 172841,
+      "end_line": 172925,
+      "status": "read_and_analyzed_first_pass"
+    }
+  ],
+  "evidence_refs": [
+    {
+      "start_line": 172841,
+      "end_line": 172925,
+      "abstract_evidence": "完整章节正文已读取；本卡依据章节全段的起始状态、行动选择、对抗反应与结束状态抽象。"
+    }
+  ],
+  "not_for_training": true
+}
