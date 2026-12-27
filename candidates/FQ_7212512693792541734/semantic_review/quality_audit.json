@@ -1,10 +1,10 @@
 {
   "schema_version": "semantic_review_report.v1",
   "book_id": "FQ_7212512693792541734",
-  "scope": "first2160",
+  "scope": "first2170",
   "review": {
-    "semantic_cards_written": 2160,
-    "semantic_review_status": "completed",
+    "semantic_cards_written": 2170,
+    "semantic_review_status": "partial",
     "reviewer": "subagent semantic review pass",
     "model_identity": "not_asserted",
     "independent_second_model_review": "pending",
@@ -115,10 +115,10 @@
     ]
   },
   "coverage": {
-    "reviewed": 2160,
+    "reviewed": 2170,
     "failed": 0,
-    "remaining": 1472,
-    "full_source_candidate_chapters_confirmed_this_method": 30,
+    "remaining": 1462,
+    "full_source_candidate_chapters_confirmed_this_method": 40,
     "full_source_candidate_ranges": [
       [
         2131,
@@ -131,13 +131,17 @@
       [
         2151,
         2160
+      ],
+      [
+        2161,
+        2170
       ]
     ],
     "prior_candidate_coverage_note": "Chapters 1–2130 are pre-existing mixed/sampled scope; full-text evidence coverage not established."
   },
-  "status": "partial_semantic_review_first2160_candidates",
+  "status": "partial_semantic_review_first2170_candidates",
   "next_step": "Continue complete source coverage; independently audit legacy sample-only candidates before marking semantic_complete.",
-  "updated_at": "2026-12-27T20:31:05.437Z",
+  "updated_at": "2026-12-27T20:32:40.945Z",
   "model_review_status": "first_pass_only",
   "batches": [
     {
@@ -1013,6 +1017,21 @@
       "coverage_method": "full_source_chapter_read_first_pass",
       "source_read_coverage": 1,
       "independently_verified": 0
+    },
+    {
+      "batch": "2161-2170",
+      "reviewed": 10,
+      "failed": 0,
+      "model_review_status": "first_pass_only",
+      "model_identity": "not_asserted",
+      "independent_review": "pending",
+      "structural_cards_reused": false,
+      "semantic_cards_regenerated": true,
+      "coverage_method": "full_source_chapter_read_first_pass",
+      "source_coverage": 1,
+      "source_lines_read": 794,
+      "source_chars_read": 22740,
+      "status": "completed_needs_independent_second_pass"
     }
   ]
 }

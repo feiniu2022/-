@@ -1,0 +1,54 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_2162",
+  "chapter_no": 2162,
+  "chapter_key": "chapter_2162",
+  "title": "“直爽”的邓小刚",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 169050,
+    "end_line": 169128
+  },
+  "version": "book06.semantic.v2.full_coverage",
+  "visibility": "author_visible",
+  "confidence": "pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "对手把现金、贵重物品和陪侍安排直接作为交换条件，主角让相关人员离场，明确区分应拨工程款与不应追加的费用，并把决定绑定到公共利益和责任风险。",
+  "protagonist_goal": "拆开合法工程款、违规追加款与私人诱导的边界",
+  "protagonist_choice": "拒绝私人诱导，提出先视察、再按实际情况处理工程款",
+  "obstacle": "对手用资源和人情迫使主角立即表态",
+  "causal_chain": [
+    "对手用资源和人情迫使主角立即表态",
+    "拒绝私人诱导，提出先视察、再按实际情况处理工程款",
+    "主角给出条件化妥协，对手的直接贿赂没有换来额外批款"
+  ],
+  "ending_change": "主角给出条件化妥协，对手的直接贿赂没有换来额外批款",
+  "cost_or_constraint": "本批已完整读取章节源文首轮；抽象卡不复制原文，仍待独立二审与人工复核。",
+  "next_pressure": "省级关系将通过市政府继续施压",
+  "generalizable_rule_candidate": "把对手的利益诉求转译为可审计的公共项目条件",
+  "coverage_method": "full_source_chapter_read_first_pass",
+  "source_read_coverage": 1,
+  "source_lines_read": 79,
+  "source_chars_read": 2249,
+  "source_blocks": [
+    {
+      "start_line": 169050,
+      "end_line": 169128,
+      "status": "read_and_analyzed_first_pass"
+    }
+  ],
+  "evidence_refs": [
+    {
+      "start_line": 169050,
+      "end_line": 169128,
+      "abstract_evidence": "完整章节正文已读取；本卡依据章节全段的起始状态、行动选择、对抗反应与结束状态抽象。"
+    }
+  ],
+  "not_for_training": true
+}

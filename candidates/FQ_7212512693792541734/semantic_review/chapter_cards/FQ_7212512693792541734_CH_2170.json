@@ -1,0 +1,54 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_2170",
+  "chapter_no": 2170,
+  "chapter_key": "chapter_2170",
+  "title": "救援现场",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 169660,
+    "end_line": 169754
+  },
+  "version": "book06.semantic.v2.full_coverage",
+  "visibility": "author_visible",
+  "confidence": "pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "现场领导因坍塌风险和责任问题迟疑，主角要求疏散无关人员、请专业消防判断并立即组织逐屋搜救，同时明确由自己承担决策责任；救援链条由等待批准转为行动。",
+  "protagonist_goal": "在楼体可能继续坍塌的情况下尽快救出被困群众",
+  "protagonist_choice": "在专业队伍参与和安全隔离前提下授权立即搜救，并公开承担决策责任",
+  "obstacle": "二次坍塌风险、专业判断未齐和地方干部的责任恐惧",
+  "causal_chain": [
+    "二次坍塌风险、专业判断未齐和地方干部的责任恐惧",
+    "在专业队伍参与和安全隔离前提下授权立即搜救，并公开承担决策责任",
+    "消防和党员队伍进入搜救，现场从观望转入高风险救援阶段"
+  ],
+  "ending_change": "消防和党员队伍进入搜救，现场从观望转入高风险救援阶段",
+  "cost_or_constraint": "本批已完整读取章节源文首轮；抽象卡不复制原文，仍待独立二审与人工复核。",
+  "next_pressure": "救援进展、被困人员和责任后果将决定本次危机的政治与人道结果",
+  "generalizable_rule_candidate": "危机决策要同时建立专业边界、行动授权和责任归属",
+  "coverage_method": "full_source_chapter_read_first_pass",
+  "source_read_coverage": 1,
+  "source_lines_read": 95,
+  "source_chars_read": 2285,
+  "source_blocks": [
+    {
+      "start_line": 169660,
+      "end_line": 169754,
+      "status": "read_and_analyzed_first_pass"
+    }
+  ],
+  "evidence_refs": [
+    {
+      "start_line": 169660,
+      "end_line": 169754,
+      "abstract_evidence": "完整章节正文已读取；本卡依据章节全段的起始状态、行动选择、对抗反应与结束状态抽象。"
+    }
+  ],
+  "not_for_training": true
+}

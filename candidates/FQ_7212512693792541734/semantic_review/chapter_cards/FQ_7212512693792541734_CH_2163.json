@@ -1,0 +1,54 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_2163",
+  "chapter_no": 2163,
+  "chapter_key": "chapter_2163",
+  "title": "一定要把事做绝？",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 169129,
+    "end_line": 169201
+  },
+  "version": "book06.semantic.v2.full_coverage",
+  "visibility": "author_visible",
+  "confidence": "pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "主角提出整改和现场视察作为拨款前提，明确拒绝不合理追加款；对手把拒绝理解成断财路并出言挑衅，主角离席后得知市政府承受着更高层的间接压力。",
+  "protagonist_goal": "在给项目留出整改机会的同时守住财政和民生底线",
+  "protagonist_choice": "允许合规工程款在核验后处理，但不批准高风险追加款",
+  "obstacle": "对手的威胁以及副省级关系对地方决策的施压",
+  "causal_chain": [
+    "对手的威胁以及副省级关系对地方决策的施压",
+    "允许合规工程款在核验后处理，但不批准高风险追加款",
+    "冲突由饭局对抗转为公开的行政决策压力"
+  ],
+  "ending_change": "冲突由饭局对抗转为公开的行政决策压力",
+  "cost_or_constraint": "本批已完整读取章节源文首轮；抽象卡不复制原文，仍待独立二审与人工复核。",
+  "next_pressure": "市长会要求主角表态，项目方也会加速制造整改表象",
+  "generalizable_rule_candidate": "让原则性拒绝与可执行的整改通道同时存在",
+  "coverage_method": "full_source_chapter_read_first_pass",
+  "source_read_coverage": 1,
+  "source_lines_read": 73,
+  "source_chars_read": 2272,
+  "source_blocks": [
+    {
+      "start_line": 169129,
+      "end_line": 169201,
+      "status": "read_and_analyzed_first_pass"
+    }
+  ],
+  "evidence_refs": [
+    {
+      "start_line": 169129,
+      "end_line": 169201,
+      "abstract_evidence": "完整章节正文已读取；本卡依据章节全段的起始状态、行动选择、对抗反应与结束状态抽象。"
+    }
+  ],
+  "not_for_training": true
+}
