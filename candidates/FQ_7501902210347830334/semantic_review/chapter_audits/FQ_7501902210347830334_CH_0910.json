@@ -1,0 +1,38 @@
+{
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0910",
+  "physical_sequence": 910,
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "chapter_first_line": 80454,
+    "chapter_last_line": 80536,
+    "evidence_lines": [
+      80456,
+      80474,
+      80495,
+      80531,
+      80535
+    ]
+  },
+  "comparison": {
+    "candidate_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0910.json",
+    "candidate_commit": "09248c2d04ca62967d23967b92de1a0ca5a36271",
+    "baseline_status": "candidate_needs_model_review"
+  },
+  "observed": {
+    "perspective_or_decision_owner": "侯鹏在市委党校学习班报到，李修远主持例会并部署取暖、纠纷和经济任务，随后赴五星煤矿检查。",
+    "choice_and_obstacle": "主角选择把侯鹏缺席转为制度化接管，并把冬季民生问题纳入例会。",
+    "consequence_or_change": "镇政府日常运转无缝接续，五星煤矿面对正式安全检查。"
+  },
+  "interpretation": {
+    "certainty_boundary_or_cost": "侯鹏仍是名义镇长，权力状态需与学习班区分。",
+    "possible_writing_rule": "把人事空缺转成日常治理责任。"
+  },
+  "verification_scope": "本批按完整章节范围和实际标题行定位来源证据；语义判断是有来源的初审，不是逐句独立二审，也不是外部模型结论。",
+  "review_status": "primary_source_evidence_audit",
+  "independent_review": "pending",
+  "training_eligible": false,
+  "human_approved": false
+}

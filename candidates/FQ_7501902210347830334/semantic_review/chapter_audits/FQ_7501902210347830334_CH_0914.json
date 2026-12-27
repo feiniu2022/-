@@ -1,0 +1,38 @@
+{
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0914",
+  "physical_sequence": 914,
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "chapter_first_line": 80792,
+    "chapter_last_line": 80882,
+    "evidence_lines": [
+      80794,
+      80814,
+      80837,
+      80877,
+      80881
+    ]
+  },
+  "comparison": {
+    "candidate_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0914.json",
+    "candidate_commit": "09248c2d04ca62967d23967b92de1a0ca5a36271",
+    "baseline_status": "candidate_needs_model_review"
+  },
+  "observed": {
+    "perspective_or_decision_owner": "王诗诗被姑姑劝主动接近李修远；李修远在梅林村思考项目、家庭与王诗诗电话，并继续按同学礼节回应。",
+    "choice_and_obstacle": "主角选择给同学面子但不主动暧昧；阻力是王诗诗主动追求和同学关系的模糊空间。",
+    "consequence_or_change": "王诗诗决定继续制造见面机会，李修远保持可退距离。"
+  },
+  "interpretation": {
+    "certainty_boundary_or_cost": "王诗诗是否真正喜欢仍属行为推断。",
+    "possible_writing_rule": "用“同学情”提供暧昧借口，同时让主角保持边界。"
+  },
+  "verification_scope": "本批按完整章节范围和实际标题行定位来源证据；语义判断是有来源的初审，不是逐句独立二审，也不是外部模型结论。",
+  "review_status": "primary_source_evidence_audit",
+  "independent_review": "pending",
+  "training_eligible": false,
+  "human_approved": false
+}

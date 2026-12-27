@@ -1,0 +1,38 @@
+{
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0928",
+  "physical_sequence": 928,
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "chapter_first_line": 82008,
+    "chapter_last_line": 82080,
+    "evidence_lines": [
+      82010,
+      82026,
+      82044,
+      82075,
+      82079
+    ]
+  },
+  "comparison": {
+    "candidate_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0928.json",
+    "candidate_commit": "09248c2d04ca62967d23967b92de1a0ca5a36271",
+    "baseline_status": "candidate_needs_model_review"
+  },
+  "observed": {
+    "perspective_or_decision_owner": "李修远回到家属院与苏子莹看《新结婚时代》，担心“凤凰男”影射自己并转台；两人谈及李家印象。",
+    "choice_and_obstacle": "主角选择用轻松话题回避阶层映射；阻力是电视剧直接触发现实焦虑。",
+    "consequence_or_change": "苏子莹看出李修远掩饰，要求真实反馈。"
+  },
+  "interpretation": {
+    "certainty_boundary_or_cost": "电视剧联想是主角主观反应，不是苏子莹指控。",
+    "possible_writing_rule": "让外部文化文本成为人物自我审判镜子。"
+  },
+  "verification_scope": "本批按完整章节范围和实际标题行定位来源证据；语义判断是有来源的初审，不是逐句独立二审，也不是外部模型结论。",
+  "review_status": "primary_source_evidence_audit",
+  "independent_review": "pending",
+  "training_eligible": false,
+  "human_approved": false
+}

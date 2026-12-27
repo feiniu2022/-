@@ -1,0 +1,38 @@
+{
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0905",
+  "physical_sequence": 905,
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "chapter_first_line": 79993,
+    "chapter_last_line": 80087,
+    "evidence_lines": [
+      79995,
+      80016,
+      80040,
+      80082,
+      80086
+    ]
+  },
+  "comparison": {
+    "candidate_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0905.json",
+    "candidate_commit": "09248c2d04ca62967d23967b92de1a0ca5a36271",
+    "baseline_status": "candidate_needs_model_review"
+  },
+  "observed": {
+    "perspective_or_decision_owner": "庞志峰通过交警队查到侯鹏酒驾并拍摄证据，王海要求通知李修远处理；侯鹏试图阻止流程扩大。",
+    "choice_and_obstacle": "主角被迫接入脏活处置，侯鹏选择求助而非硬抗；阻力是程序、曝光和镇政府声誉。",
+    "consequence_or_change": "侯鹏酒驾证据形成，李修远获得迫使其报名培训的机会。"
+  },
+  "interpretation": {
+    "certainty_boundary_or_cost": "本章只记录酒驾查获和证据固定，后续处罚尚未发生。",
+    "possible_writing_rule": "让外部事件提供不可逆的谈判筹码。"
+  },
+  "verification_scope": "本批按完整章节范围和实际标题行定位来源证据；语义判断是有来源的初审，不是逐句独立二审，也不是外部模型结论。",
+  "review_status": "primary_source_evidence_audit",
+  "independent_review": "pending",
+  "training_eligible": false,
+  "human_approved": false
+}

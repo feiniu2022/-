@@ -1,0 +1,38 @@
+{
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0923",
+  "physical_sequence": 923,
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "chapter_first_line": 81553,
+    "chapter_last_line": 81633,
+    "evidence_lines": [
+      81555,
+      81573,
+      81593,
+      81628,
+      81632
+    ]
+  },
+  "comparison": {
+    "candidate_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0923.json",
+    "candidate_commit": "09248c2d04ca62967d23967b92de1a0ca5a36271",
+    "baseline_status": "candidate_needs_model_review"
+  },
+  "observed": {
+    "perspective_or_decision_owner": "李修远安排元旦值班，带苏子莹在县城跨年并亲自下厨，把参与感放在恋爱场景。",
+    "choice_and_obstacle": "主角选择把工作值班与私人节日分开安排；阻力是年底应酬、家庭和陪伴时间。",
+    "consequence_or_change": "苏子莹的失落被消解，两人形成共同节日记忆。"
+  },
+  "interpretation": {
+    "certainty_boundary_or_cost": "值班安排仍需执行，不等于工作完全暂停。",
+    "possible_writing_rule": "把“共同做事”作为亲密感而非单向照顾。"
+  },
+  "verification_scope": "本批按完整章节范围和实际标题行定位来源证据；语义判断是有来源的初审，不是逐句独立二审，也不是外部模型结论。",
+  "review_status": "primary_source_evidence_audit",
+  "independent_review": "pending",
+  "training_eligible": false,
+  "human_approved": false
+}

@@ -1,0 +1,38 @@
+{
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0913",
+  "physical_sequence": 913,
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "chapter_first_line": 80703,
+    "chapter_last_line": 80791,
+    "evidence_lines": [
+      80705,
+      80725,
+      80747,
+      80786,
+      80790
+    ]
+  },
+  "comparison": {
+    "candidate_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0913.json",
+    "candidate_commit": "09248c2d04ca62967d23967b92de1a0ca5a36271",
+    "baseline_status": "candidate_needs_model_review"
+  },
+  "observed": {
+    "perspective_or_decision_owner": "煤矿饭局上王诗诗索要联系方式，张五星想送土特产被李修远拒绝；李修远提醒王志涛不要羡慕企业豪车。",
+    "choice_and_obstacle": "主角选择收下关系而拒绝物质，公开讲清羡慕与眼红边界；阻力是企业示好和下属心态。",
+    "consequence_or_change": "监管形象保持干净，王诗诗得到联系方式并被安排整改材料。"
+  },
+  "interpretation": {
+    "certainty_boundary_or_cost": "拒礼不等于企业没有继续送礼意图。",
+    "possible_writing_rule": "把廉洁边界落到具体礼物和下属欲望上。"
+  },
+  "verification_scope": "本批按完整章节范围和实际标题行定位来源证据；语义判断是有来源的初审，不是逐句独立二审，也不是外部模型结论。",
+  "review_status": "primary_source_evidence_audit",
+  "independent_review": "pending",
+  "training_eligible": false,
+  "human_approved": false
+}

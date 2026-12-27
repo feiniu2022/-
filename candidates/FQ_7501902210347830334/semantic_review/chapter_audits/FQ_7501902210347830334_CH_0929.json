@@ -1,0 +1,38 @@
+{
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0929",
+  "physical_sequence": 929,
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "chapter_first_line": 82081,
+    "chapter_last_line": 82161,
+    "evidence_lines": [
+      82083,
+      82101,
+      82121,
+      82156,
+      82160
+    ]
+  },
+  "comparison": {
+    "candidate_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0929.json",
+    "candidate_commit": "09248c2d04ca62967d23967b92de1a0ca5a36271",
+    "baseline_status": "candidate_needs_model_review"
+  },
+  "observed": {
+    "perspective_or_decision_owner": "苏子莹逼问李家真实顾虑，李修远坦诚异地与门第问题，并承诺可调省城、辞职或重建生活；苏子莹被感动。",
+    "choice_and_obstacle": "主角选择给出明确可行的迁移方案而不是泛泛安慰；阻力是双方父母和职业代价。",
+    "consequence_or_change": "苏子莹确认李修远的长期态度，关系得到更强承诺。"
+  },
+  "interpretation": {
+    "certainty_boundary_or_cost": "调动是否成功未知，辞职方案只是备选。",
+    "possible_writing_rule": "用具体牺牲方案把“爱你”转成可验证计划。"
+  },
+  "verification_scope": "本批按完整章节范围和实际标题行定位来源证据；语义判断是有来源的初审，不是逐句独立二审，也不是外部模型结论。",
+  "review_status": "primary_source_evidence_audit",
+  "independent_review": "pending",
+  "training_eligible": false,
+  "human_approved": false
+}
