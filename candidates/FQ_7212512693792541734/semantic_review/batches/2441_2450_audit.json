@@ -1,0 +1,171 @@
+{
+  "schema_version": "semantic_review_batch_audit.v2",
+  "book_id": "FQ_7212512693792541734",
+  "batch": "2441-2450",
+  "source": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 193791,
+    "end_line": 194698,
+    "total_source_lines": 908,
+    "total_source_chars": 22873
+  },
+  "coverage_method": "full_source_chapter_read_first_pass",
+  "source_coverage": 1,
+  "chapters": [
+    {
+      "chapter_id": "FQ_7212512693792541734_CH_2441",
+      "chapter_no": 2441,
+      "start_line": 193791,
+      "end_line": 193883,
+      "source_lines_read": 93,
+      "source_read_coverage": 1,
+      "evidence_refs": [
+        {
+          "start_line": 193791,
+          "end_line": 193883,
+          "abstract_evidence": "完整正文已读取并抽象。"
+        }
+      ]
+    },
+    {
+      "chapter_id": "FQ_7212512693792541734_CH_2442",
+      "chapter_no": 2442,
+      "start_line": 193884,
+      "end_line": 193974,
+      "source_lines_read": 91,
+      "source_read_coverage": 1,
+      "evidence_refs": [
+        {
+          "start_line": 193884,
+          "end_line": 193974,
+          "abstract_evidence": "完整正文已读取并抽象。"
+        }
+      ]
+    },
+    {
+      "chapter_id": "FQ_7212512693792541734_CH_2443",
+      "chapter_no": 2443,
+      "start_line": 193975,
+      "end_line": 194061,
+      "source_lines_read": 87,
+      "source_read_coverage": 1,
+      "evidence_refs": [
+        {
+          "start_line": 193975,
+          "end_line": 194061,
+          "abstract_evidence": "完整正文已读取并抽象。"
+        }
+      ]
+    },
+    {
+      "chapter_id": "FQ_7212512693792541734_CH_2444",
+      "chapter_no": 2444,
+      "start_line": 194062,
+      "end_line": 194164,
+      "source_lines_read": 103,
+      "source_read_coverage": 1,
+      "evidence_refs": [
+        {
+          "start_line": 194062,
+          "end_line": 194164,
+          "abstract_evidence": "完整正文已读取并抽象。"
+        }
+      ]
+    },
+    {
+      "chapter_id": "FQ_7212512693792541734_CH_2445",
+      "chapter_no": 2445,
+      "start_line": 194165,
+      "end_line": 194259,
+      "source_lines_read": 95,
+      "source_read_coverage": 1,
+      "evidence_refs": [
+        {
+          "start_line": 194165,
+          "end_line": 194259,
+          "abstract_evidence": "完整正文已读取并抽象。"
+        }
+      ]
+    },
+    {
+      "chapter_id": "FQ_7212512693792541734_CH_2446",
+      "chapter_no": 2446,
+      "start_line": 194260,
+      "end_line": 194336,
+      "source_lines_read": 77,
+      "source_read_coverage": 1,
+      "evidence_refs": [
+        {
+          "start_line": 194260,
+          "end_line": 194336,
+          "abstract_evidence": "完整正文已读取并抽象。"
+        }
+      ]
+    },
+    {
+      "chapter_id": "FQ_7212512693792541734_CH_2447",
+      "chapter_no": 2447,
+      "start_line": 194337,
+      "end_line": 194431,
+      "source_lines_read": 95,
+      "source_read_coverage": 1,
+      "evidence_refs": [
+        {
+          "start_line": 194337,
+          "end_line": 194431,
+          "abstract_evidence": "完整正文已读取并抽象。"
+        }
+      ]
+    },
+    {
+      "chapter_id": "FQ_7212512693792541734_CH_2448",
+      "chapter_no": 2448,
+      "start_line": 194432,
+      "end_line": 194526,
+      "source_lines_read": 95,
+      "source_read_coverage": 1,
+      "evidence_refs": [
+        {
+          "start_line": 194432,
+          "end_line": 194526,
+          "abstract_evidence": "完整正文已读取并抽象。"
+        }
+      ]
+    },
+    {
+      "chapter_id": "FQ_7212512693792541734_CH_2449",
+      "chapter_no": 2449,
+      "start_line": 194527,
+      "end_line": 194613,
+      "source_lines_read": 87,
+      "source_read_coverage": 1,
+      "evidence_refs": [
+        {
+          "start_line": 194527,
+          "end_line": 194613,
+          "abstract_evidence": "完整正文已读取并抽象。"
+        }
+      ]
+    },
+    {
+      "chapter_id": "FQ_7212512693792541734_CH_2450",
+      "chapter_no": 2450,
+      "start_line": 194614,
+      "end_line": 194698,
+      "source_lines_read": 85,
+      "source_read_coverage": 1,
+      "evidence_refs": [
+        {
+          "start_line": 194614,
+          "end_line": 194698,
+          "abstract_evidence": "完整正文已读取并抽象。"
+        }
+      ]
+    }
+  ],
+  "candidate_cards": 10,
+  "not_for_training": true
+}
