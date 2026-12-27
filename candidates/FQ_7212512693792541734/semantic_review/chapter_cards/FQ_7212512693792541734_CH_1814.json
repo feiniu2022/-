@@ -1,0 +1,36 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_1814",
+  "chapter_no": 1814,
+  "chapter_key": "chapter_1814",
+  "title": "这不是儿戏",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 137908,
+    "end_line": 137972
+  },
+  "version": "book06.semantic.v2",
+  "visibility": "author_visible",
+  "confidence": "limited_pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "秦峰解释必须提前准备，谢思敏的任性可能影响市委视察。",
+  "protagonist_goal": "处理“这不是儿戏”对应的新市委布局、项目资源或家庭边界",
+  "protagonist_choice": "展示宜安困难并争取新市委资源",
+  "obstacle": "秦峰解释必须提前准备",
+  "causal_chain": [
+    "秦峰解释必须提前准备",
+    "展示宜安困难并争取新市委资源",
+    "谢思敏的任性可能影响市委视察"
+  ],
+  "ending_change": "谢思敏的任性可能影响市委视察",
+  "cost_or_constraint": "本章选择带来组织、资源或家庭关系代价，需以后续证据核验",
+  "next_pressure": "下一章继续处理新市委格局、项目资源和关系边界",
+  "generalizable_rule_candidate": "让组织布局和私人选择互相牵动，同时保持公共决策可审计",
+  "not_for_training": true
+}
