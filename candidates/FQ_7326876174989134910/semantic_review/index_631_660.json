@@ -1,0 +1,22 @@
+{
+  "review_version": "book05.semantic-review-index.v1",
+  "book_id": "FQ_7326876174989134910",
+  "batch_id": "631_660",
+  "sequence_start": 631,
+  "sequence_end": 660,
+  "attempted": 30,
+  "semantic_pass": 30,
+  "failed": 0,
+  "needs_followup": 30,
+  "review_status": "candidate",
+  "source_blob_sha": "59a79317c8915975cebf2ab32b670b4b6b1e5018",
+  "file": "semantic_review/semantic_review_631_660.jsonl",
+  "risk_flag_counts": {
+    "pseudoscience": 30,
+    "medical_misinformation": 30
+  },
+  "notes": [
+    "本批30章全部完成独立语义候选",
+    "保留前批sequence223空正文失败记录"
+  ]
+}
