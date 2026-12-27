@@ -1,0 +1,98 @@
+{
+  "qa_type": "independent_qa",
+  "qa_version": "independent_qa_v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0312",
+  "chapter_no": 312,
+  "chapter_title": "第312章 扶你上马送一程",
+  "status": "needs_revision",
+  "training_eligible": false,
+  "original_card_untouched": true,
+  "source": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "line_range": [
+      28636,
+      28732
+    ],
+    "source_refs_boundary": {
+      "status": "verified",
+      "evidence": "章节首行=28636、末行=28732；与授权源main blob一致，范围未跨章。"
+    }
+  },
+  "compared_records": {
+    "candidate_card_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0312.json",
+    "candidate_card_baseline_commit": "82266daaec39b7c485336137d59fae60a742d790",
+    "primary_audit_path": "candidates/FQ_7501902210347830334/semantic_review/chapter_audits/FQ_7501902210347830334_CH_0312.json",
+    "primary_audit_status": "primary_source_evidence_audit",
+    "primary_audit_semantic_match": "supported_by_source_context",
+    "primary_audit_commit": "82266daaec39b7c485336137d59fae60a742d790"
+  },
+  "field_evidence": {
+    "perspective_or_decision_owner": {
+      "status": "supported",
+      "evidence": "李修远／王志涛／张兴国／黄伟"
+    },
+    "protagonist_and_action": {
+      "status": "supported",
+      "evidence": "李修远评估经发办与煤林村项目的匹配，借张兴国抬高王志涛、要求照顾，默许职位口头敲定并送王志涛回家。"
+    },
+    "obstacle_or_resistance": {
+      "status": "supported",
+      "evidence": "职位层级与项目利益是交换阻力；王志涛对权力运作和人情回报的理解发生冲击。"
+    },
+    "action_reaction": {
+      "status": "supported",
+      "evidence": "李修远评估经发办与煤林村项目的匹配，借张兴国抬高王志涛、要求照顾，默许职位口头敲定并送王志涛回家。"
+    },
+    "gain_cost": {
+      "status": "supported",
+      "evidence": "王志涛从副股级改为正股级经发办主任的口头安排，李修远获得乡镇项目情报节点；代价是把朋友关系和个人布局绑定。"
+    },
+    "relationship_change": {
+      "status": "supported",
+      "evidence": "王志涛由普通同事转为李修远的可用自己人，黄伟与王志涛消除部分隔阂；张兴国暂时与李修远达成交易。"
+    },
+    "information_change": {
+      "status": "supported",
+      "evidence": "李修远明确既为情义也为项目情报布局；正式调动手续和云彦昌态度仍在后续。"
+    },
+    "ending_change": {
+      "status": "supported",
+      "evidence": "饭局后王志涛感谢并形成‘跟着李秘’的共识；下一压力是调动流程、县长会面与项目监督。"
+    },
+    "next_pressure": {
+      "status": "supported",
+      "evidence": "饭局后王志涛感谢并形成‘跟着李秘’的共识；下一压力是调动流程、县长会面与项目监督。"
+    },
+    "character_knowledge_scope": {
+      "status": "supported",
+      "evidence": "李修远知道自己的双重动机；王志涛只知道获职和感恩，不知完整布局；张兴国知道交易条件。"
+    },
+    "future_information_leakage": {
+      "status": "none_detected",
+      "evidence": "复核完整正文及相邻章边界；候选卡虽为泛化占位，但未把具体未发生结果写入本章。"
+    },
+    "reversal_or_out_of_order": {
+      "status": "none_detected",
+      "evidence": "章节首行=28636、末行=28732；与授权源main blob一致，范围未跨章。"
+    },
+    "source_refs_boundary": {
+      "status": "verified",
+      "evidence": "章节首行=28636、末行=28732；与授权源main blob一致，范围未跨章。"
+    }
+  },
+  "candidate_card_gaps": [
+    "首轮chapter_card主要由章名和通用模板占位，未准确记录本章主动选择/行动反应、具体阻力、收益与代价、关系和信息变化、章末状态、下一压力、角色知情边界。"
+  ],
+  "primary_audit_notes": [
+    "口头敲定不等于组织手续完成；‘扶你上马’是关系和安排的阶段性结果。"
+  ],
+  "decision": {
+    "reason": "授权源行范围与candidate source_refs一致且章节边界闭合；但首轮结构卡仍是章名驱动的泛化占位，未覆盖本次要求的完整字段，因此标记needs_revision，不修改原卡，不进入训练库。",
+    "source_conflict": false,
+    "failure": false
+  }
+}
