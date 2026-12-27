@@ -1,0 +1,37 @@
+{
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0544",
+  "physical_sequence": 544,
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "chapter_first_line": 49628,
+    "chapter_last_line": 49704,
+    "evidence_lines": [
+      49638,
+      49658,
+      49678,
+      49700
+    ]
+  },
+  "comparison": {
+    "candidate_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0544.json",
+    "candidate_commit": "09248c2d04ca62967d23967b92de1a0ca5a36271",
+    "baseline_status": "candidate_needs_model_review"
+  },
+  "observed": {
+    "perspective_or_decision_owner": "李修远／苏子莹／煤林村工地",
+    "choice_and_obstacle": "李修远意识到苏子莹气质和家庭可能不普通，仍决定不直接追问；在工地安排春耕期间轮换用工，强调每天保持一百人和工期。",
+    "consequence_or_change": "村民春耕与施工的冲突被纳入计划，李修远保持私人关系边界；苏子莹与父母的接触继续。"
+  },
+  "interpretation": {
+    "certainty_boundary_or_cost": "家庭背景只是主角观察和推测；轮换方案尚未执行。",
+    "possible_writing_rule": "把恋爱线的身份顾虑与工程线的用工调度并置，形成双重压力。"
+  },
+  "verification_scope": "本批按完整章节范围定位来源证据；语义判断是有来源的初审，不是逐句独立二审。",
+  "review_status": "primary_source_evidence_audit",
+  "independent_review": "pending",
+  "training_eligible": false,
+  "human_approved": false
+}
