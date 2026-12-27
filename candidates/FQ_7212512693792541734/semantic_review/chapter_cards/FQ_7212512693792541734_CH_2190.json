@@ -1,0 +1,54 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_2190",
+  "chapter_no": 2190,
+  "chapter_key": "chapter_2190",
+  "title": "就这么算了",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 171400,
+    "end_line": 171466
+  },
+  "version": "book06.semantic.v2.full_coverage",
+  "visibility": "author_visible",
+  "confidence": "pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "主角同意暂不把袭击案扩大为公开政治冲突，以保住西泉物流和产业项目，但明确不能把事件当作从未发生；同事指出这一选择替市委书记缓冲了压力。",
+  "protagonist_goal": "在个人尊严与城市公共利益之间做出有限度的克制回应",
+  "protagonist_choice": "不深究公开层面的案件升级，同时保留后续追责和安全底线",
+  "obstacle": "人身安全事件、上级关系和重大物流项目的公共利益冲突",
+  "causal_chain": [
+    "人身安全事件、上级关系和重大物流项目的公共利益冲突",
+    "不深究公开层面的案件升级，同时保留后续追责和安全底线",
+    "主角以克制换取项目落地空间，但把问题转为隐性后果和未完成责任"
+  ],
+  "ending_change": "主角以克制换取项目落地空间，但把问题转为隐性后果和未完成责任",
+  "cost_or_constraint": "本批已完整读取章节源文首轮；抽象卡不复制原文，仍待独立二审与人工复核。",
+  "next_pressure": "后续需要验证所谓不升级是否真正保护了安全与制度边界",
+  "generalizable_rule_candidate": "克制应附带明确底线和后续责任，而不是无条件放弃追查",
+  "coverage_method": "full_source_chapter_read_first_pass",
+  "source_read_coverage": 1,
+  "source_lines_read": 67,
+  "source_chars_read": 2189,
+  "source_blocks": [
+    {
+      "start_line": 171400,
+      "end_line": 171466,
+      "status": "read_and_analyzed_first_pass"
+    }
+  ],
+  "evidence_refs": [
+    {
+      "start_line": 171400,
+      "end_line": 171466,
+      "abstract_evidence": "完整章节正文已读取；本卡依据章节全段的起始状态、行动选择、对抗反应与结束状态抽象。"
+    }
+  ],
+  "not_for_training": true
+}

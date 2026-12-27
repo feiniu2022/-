@@ -1,0 +1,54 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_2182",
+  "chapter_no": 2182,
+  "chapter_key": "chapter_2182",
+  "title": "长的像你",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 170692,
+    "end_line": 170776
+  },
+  "version": "book06.semantic.v2.full_coverage",
+  "visibility": "author_visible",
+  "confidence": "pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "李静想见刚出生的孩子，主角代为抱来并陪她确认母子联系；随后市长以省级权力和市政工作受阻为理由继续劝主角妥协。",
+  "protagonist_goal": "在私人情感与地方行政压力同时出现时保持决策边界",
+  "protagonist_choice": "先完成朋友的产后照护，再听取市长关于项目和省级关系的劝说",
+  "obstacle": "新生儿带来的亲密感、项目责任与省级权力压力叠加",
+  "causal_chain": [
+    "新生儿带来的亲密感、项目责任与省级权力压力叠加",
+    "先完成朋友的产后照护，再听取市长关于项目和省级关系的劝说",
+    "私人场景被政治说服打断，主角更清楚地看到签字会影响整个市政府运作"
+  ],
+  "ending_change": "私人场景被政治说服打断，主角更清楚地看到签字会影响整个市政府运作",
+  "cost_or_constraint": "本批已完整读取章节源文首轮；抽象卡不复制原文，仍待独立二审与人工复核。",
+  "next_pressure": "主角必须明确是否以个人安全和项目推进换取对不合规项目的让步",
+  "generalizable_rule_candidate": "让私人亲密场景被制度性压力打断，强化两条线的同时推进",
+  "coverage_method": "full_source_chapter_read_first_pass",
+  "source_read_coverage": 1,
+  "source_lines_read": 85,
+  "source_chars_read": 2265,
+  "source_blocks": [
+    {
+      "start_line": 170692,
+      "end_line": 170776,
+      "status": "read_and_analyzed_first_pass"
+    }
+  ],
+  "evidence_refs": [
+    {
+      "start_line": 170692,
+      "end_line": 170776,
+      "abstract_evidence": "完整章节正文已读取；本卡依据章节全段的起始状态、行动选择、对抗反应与结束状态抽象。"
+    }
+  ],
+  "not_for_training": true
+}

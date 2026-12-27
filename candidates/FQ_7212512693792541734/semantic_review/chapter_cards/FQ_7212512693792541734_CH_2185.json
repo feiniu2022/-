@@ -1,0 +1,54 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_2185",
+  "chapter_no": 2185,
+  "chapter_key": "chapter_2185",
+  "title": "你只是副市长",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 170937,
+    "end_line": 171021
+  },
+  "version": "book06.semantic.v2.full_coverage",
+  "visibility": "author_visible",
+  "confidence": "pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "饭局上市长要求主角给面子，项目方以关系和身份轻视他；市长解释主角虽是副市长却掌握扶贫和项目核验权，绕开他会让项目彻底失控。",
+  "protagonist_goal": "在被要求妥协时确认自己的制度权限和实际责任",
+  "protagonist_choice": "明确说明不能绕开负责项目的常务副市长，迫使项目方正视程序",
+  "obstacle": "市长的调和、对手的身份优越感与主角的签字责任",
+  "causal_chain": [
+    "市长的调和、对手的身份优越感与主角的签字责任",
+    "明确说明不能绕开负责项目的常务副市长，迫使项目方正视程序",
+    "主角的权限被公开化，项目方无法仅靠省级背景绕过他"
+  ],
+  "ending_change": "主角的权限被公开化，项目方无法仅靠省级背景绕过他",
+  "cost_or_constraint": "本批已完整读取章节源文首轮；抽象卡不复制原文，仍待独立二审与人工复核。",
+  "next_pressure": "对手可能以更激烈的方式施压，地方重大项目也会成为筹码",
+  "generalizable_rule_candidate": "把角色权力写成具体程序责任，而不是抽象官职比较",
+  "coverage_method": "full_source_chapter_read_first_pass",
+  "source_read_coverage": 1,
+  "source_lines_read": 85,
+  "source_chars_read": 2414,
+  "source_blocks": [
+    {
+      "start_line": 170937,
+      "end_line": 171021,
+      "status": "read_and_analyzed_first_pass"
+    }
+  ],
+  "evidence_refs": [
+    {
+      "start_line": 170937,
+      "end_line": 171021,
+      "abstract_evidence": "完整章节正文已读取；本卡依据章节全段的起始状态、行动选择、对抗反应与结束状态抽象。"
+    }
+  ],
+  "not_for_training": true
+}

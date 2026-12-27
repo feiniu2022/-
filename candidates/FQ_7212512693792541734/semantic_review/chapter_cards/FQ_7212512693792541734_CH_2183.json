@@ -1,0 +1,54 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_2183",
+  "chapter_no": 2183,
+  "chapter_key": "chapter_2183",
+  "title": "刘小平的“思想工作”",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 170777,
+    "end_line": 170841
+  },
+  "version": "book06.semantic.v2.full_coverage",
+  "visibility": "author_visible",
+  "confidence": "pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "市长直说得罪省级关系会拖累西泉工作，主角回应项目存在严重问题而不能签字；办公室外的强制带离行动又显示房地产利益与行政权力相连。",
+  "protagonist_goal": "在城市发展压力下守住项目核验和签字责任",
+  "protagonist_choice": "拒绝用个人政治判断替代现场核验，并要求先看项目真实问题",
+  "obstacle": "省级权力、房地产利益和市政府对稳定的依赖",
+  "causal_chain": [
+    "省级权力、房地产利益和市政府对稳定的依赖",
+    "拒绝用个人政治判断替代现场核验，并要求先看项目真实问题",
+    "主角坚持不签字，但看到地方权力网络可能通过强制手段压制质疑"
+  ],
+  "ending_change": "主角坚持不签字，但看到地方权力网络可能通过强制手段压制质疑",
+  "cost_or_constraint": "本批已完整读取章节源文首轮；抽象卡不复制原文，仍待独立二审与人工复核。",
+  "next_pressure": "项目方会尝试用道歉、饭局或关系交换来解除僵局",
+  "generalizable_rule_candidate": "当程序责任与城市发展冲突时，保留可核验的拒签理由",
+  "coverage_method": "full_source_chapter_read_first_pass",
+  "source_read_coverage": 1,
+  "source_lines_read": 65,
+  "source_chars_read": 2232,
+  "source_blocks": [
+    {
+      "start_line": 170777,
+      "end_line": 170841,
+      "status": "read_and_analyzed_first_pass"
+    }
+  ],
+  "evidence_refs": [
+    {
+      "start_line": 170777,
+      "end_line": 170841,
+      "abstract_evidence": "完整章节正文已读取；本卡依据章节全段的起始状态、行动选择、对抗反应与结束状态抽象。"
+    }
+  ],
+  "not_for_training": true
+}

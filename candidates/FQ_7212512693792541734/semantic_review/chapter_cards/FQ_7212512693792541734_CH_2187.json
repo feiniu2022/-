@@ -1,0 +1,54 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_2187",
+  "chapter_no": 2187,
+  "chapter_key": "chapter_2187",
+  "title": "车子中弹",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 171109,
+    "end_line": 171227
+  },
+  "version": "book06.semantic.v2.full_coverage",
+  "visibility": "author_visible",
+  "confidence": "pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "主角的车辆遭到疑似枪击后，身边人确认他没有受伤；他将事件与房地产利益链和此前的强制行动联系起来，市长表现出真实恐惧并要求单独谈话。",
+  "protagonist_goal": "在遭遇针对人身安全的升级信号后确认威胁来源并保护组织运转",
+  "protagonist_choice": "先确保现场安全、暂不公开扩大冲突，并听取市长的私下解释",
+  "obstacle": "官商勾连的潜在反弹、个人安全风险和市长的政治牵连",
+  "causal_chain": [
+    "官商勾连的潜在反弹、个人安全风险和市长的政治牵连",
+    "先确保现场安全、暂不公开扩大冲突，并听取市长的私下解释",
+    "冲突从项目和程序升级为人身安全事件，市长的立场开始松动"
+  ],
+  "ending_change": "冲突从项目和程序升级为人身安全事件，市长的立场开始松动",
+  "cost_or_constraint": "本批已完整读取章节源文首轮；抽象卡不复制原文，仍待独立二审与人工复核。",
+  "next_pressure": "主角必须在追究袭击与保护全市发展项目之间取舍",
+  "generalizable_rule_candidate": "高风险威胁出现时先转入安全和证据评估，不急于情绪性报复",
+  "coverage_method": "full_source_chapter_read_first_pass",
+  "source_read_coverage": 1,
+  "source_lines_read": 119,
+  "source_chars_read": 2394,
+  "source_blocks": [
+    {
+      "start_line": 171109,
+      "end_line": 171227,
+      "status": "read_and_analyzed_first_pass"
+    }
+  ],
+  "evidence_refs": [
+    {
+      "start_line": 171109,
+      "end_line": 171227,
+      "abstract_evidence": "完整章节正文已读取；本卡依据章节全段的起始状态、行动选择、对抗反应与结束状态抽象。"
+    }
+  ],
+  "not_for_training": true
+}

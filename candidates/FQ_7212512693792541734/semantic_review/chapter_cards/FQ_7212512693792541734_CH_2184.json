@@ -1,0 +1,54 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_2184",
+  "chapter_no": 2184,
+  "chapter_key": "chapter_2184",
+  "title": "邓小刚赔礼道歉",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 170842,
+    "end_line": 170936
+  },
+  "version": "book06.semantic.v2.full_coverage",
+  "visibility": "author_visible",
+  "confidence": "pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "围绕被带离的集会者和房地产项目压力，主角在办公秩序中得知相关行动；随后项目方以赔礼和饭局降低冲突表面温度，但权力不对等并未消失。",
+  "protagonist_goal": "判断对手的道歉是真正调整还是为继续推进利益交换",
+  "protagonist_choice": "接受会面并观察道歉背后的条件，不把礼貌表态视为问题解决",
+  "obstacle": "被压制的集会、项目利益和省级关系共同制造的谈判压力",
+  "causal_chain": [
+    "被压制的集会、项目利益和省级关系共同制造的谈判压力",
+    "接受会面并观察道歉背后的条件，不把礼貌表态视为问题解决",
+    "表面冲突被转成饭局协调，但核心项目风险仍未被处理"
+  ],
+  "ending_change": "表面冲突被转成饭局协调，但核心项目风险仍未被处理",
+  "cost_or_constraint": "本批已完整读取章节源文首轮；抽象卡不复制原文，仍待独立二审与人工复核。",
+  "next_pressure": "饭局上的权力排序会逼主角接受更多政治解释",
+  "generalizable_rule_candidate": "道歉场景应保留条件与未解决风险，避免把礼貌等同于和解",
+  "coverage_method": "full_source_chapter_read_first_pass",
+  "source_read_coverage": 1,
+  "source_lines_read": 95,
+  "source_chars_read": 2273,
+  "source_blocks": [
+    {
+      "start_line": 170842,
+      "end_line": 170936,
+      "status": "read_and_analyzed_first_pass"
+    }
+  ],
+  "evidence_refs": [
+    {
+      "start_line": 170842,
+      "end_line": 170936,
+      "abstract_evidence": "完整章节正文已读取；本卡依据章节全段的起始状态、行动选择、对抗反应与结束状态抽象。"
+    }
+  ],
+  "not_for_training": true
+}
