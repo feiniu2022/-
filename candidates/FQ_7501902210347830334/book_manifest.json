@@ -1,0 +1,40 @@
+{
+  "schema_version": "book_manifest.v1",
+  "book_id": "FQ_7501902210347830334",
+  "title": "公考逆袭：从面试开始一路攀登",
+  "source_title": "她上岸提分手，我转身成领导秘书",
+  "title_alias_conflict": true,
+  "author": "元明小阳",
+  "category": "都市日常",
+  "tags": [
+    "重生"
+  ],
+  "source_path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+  "source_ref": "main",
+  "source_blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+  "source_chars": 4012975,
+  "declared_chapters": 1761,
+  "parsed_chapters": 1764,
+  "processed_chapters": 15,
+  "failed_chapters": 0,
+  "skipped_chapters": 0,
+  "stage_size": 15,
+  "stage_count": 1,
+  "source_coverage": 0.008503401360544218,
+  "metadata_conflicts": [
+    "catalog_chapter_count_outdated",
+    "source_header_title_alias"
+  ],
+  "source_completion": "unknown",
+  "training_eligible": false,
+  "semantic_review_required": true,
+  "raw_text_saved": false,
+  "status": "partial",
+  "distillation_version": "v1.0-structure-model",
+  "prompt_version": "gpt-6.2-astra-ultra-structural-v1",
+  "notes": [
+    "仅保留抽象结构，不复制正文。",
+    "第1批覆盖第1–15章，尚未完成整书。",
+    "现有metadata_audit记录1764章已处理，但当前分支未发现对应章节卡；本批从源文件重新落盘。"
+  ]
+}
