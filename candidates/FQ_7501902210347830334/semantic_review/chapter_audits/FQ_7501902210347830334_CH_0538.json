@@ -1,0 +1,37 @@
+{
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0538",
+  "physical_sequence": 538,
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "chapter_first_line": 49158,
+    "chapter_last_line": 49238,
+    "evidence_lines": [
+      49168,
+      49188,
+      49208,
+      49234
+    ]
+  },
+  "comparison": {
+    "candidate_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0538.json",
+    "candidate_commit": "09248c2d04ca62967d23967b92de1a0ca5a36271",
+    "baseline_status": "candidate_needs_model_review"
+  },
+  "observed": {
+    "perspective_or_decision_owner": "李修远／刘永华／李立军",
+    "choice_and_obstacle": "刘永华认出李修远并主动攀谈、提出宴请，李修远礼貌交换联系方式但以迎检为由婉拒；村长才知道本家出了副镇长。",
+    "consequence_or_change": "李修远获得一个跨乡镇的潜在关系节点，同时避免在迎检期间过度应酬；村长产生结交意愿。"
+  },
+  "interpretation": {
+    "certainty_boundary_or_cost": "刘永华的热情主要来自职务预期，关系是否实际使用未知。",
+    "possible_writing_rule": "用故乡偶遇展示旧职务网络如何追到新岗位，同时保留边界。"
+  },
+  "verification_scope": "本批按完整章节范围定位来源证据；语义判断是有来源的初审，不是逐句独立二审。",
+  "review_status": "primary_source_evidence_audit",
+  "independent_review": "pending",
+  "training_eligible": false,
+  "human_approved": false
+}
