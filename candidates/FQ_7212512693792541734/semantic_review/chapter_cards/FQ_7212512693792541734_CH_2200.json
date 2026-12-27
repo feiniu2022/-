@@ -1,0 +1,54 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_2200",
+  "chapter_no": 2200,
+  "chapter_key": "chapter_2200",
+  "title": "我要女儿绝对安全",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 172232,
+    "end_line": 172322
+  },
+  "version": "book06.semantic.v2.full_coverage",
+  "visibility": "author_visible",
+  "confidence": "pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "主角与家人确认女儿失踪后的责任分工，寻求更高层的安全支持；家中长辈保持克制并启动关系网络，危机从家庭内部扩展到省级权力沟通。",
+  "protagonist_goal": "为女儿建立跨部门、跨层级的安全响应并控制家庭恐慌",
+  "protagonist_choice": "接受长辈协调并联系省级关系，明确目标是女儿绝对安全而非情绪报复",
+  "obstacle": "家庭安全、地方政治关系与潜在报复动机同时存在",
+  "causal_chain": [
+    "家庭安全、地方政治关系与潜在报复动机同时存在",
+    "接受长辈协调并联系省级关系，明确目标是女儿绝对安全而非情绪报复",
+    "案件获得更高层级关注，主角的个人身份与公共权力被迫合流"
+  ],
+  "ending_change": "案件获得更高层级关注，主角的个人身份与公共权力被迫合流",
+  "cost_or_constraint": "本批已完整读取章节源文首轮；抽象卡不复制原文，仍待独立二审与人工复核。",
+  "next_pressure": "下一步需要在不伤害孩子的前提下确认对方诉求和救援路径",
+  "generalizable_rule_candidate": "家庭危机的升级应体现协作网络和保护目标，而不是单人逞强",
+  "coverage_method": "full_source_chapter_read_first_pass",
+  "source_read_coverage": 1,
+  "source_lines_read": 91,
+  "source_chars_read": 2285,
+  "source_blocks": [
+    {
+      "start_line": 172232,
+      "end_line": 172322,
+      "status": "read_and_analyzed_first_pass"
+    }
+  ],
+  "evidence_refs": [
+    {
+      "start_line": 172232,
+      "end_line": 172322,
+      "abstract_evidence": "完整章节正文已读取；本卡依据章节全段的起始状态、行动选择、对抗反应与结束状态抽象。"
+    }
+  ],
+  "not_for_training": true
+}

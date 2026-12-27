@@ -1,0 +1,54 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_2198",
+  "chapter_no": 2198,
+  "chapter_key": "chapter_2198",
+  "title": "女儿不见了",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 172030,
+    "end_line": 172126
+  },
+  "version": "book06.semantic.v2.full_coverage",
+  "visibility": "author_visible",
+  "confidence": "pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "洪月对复婚消息表示祝福，主角在酒后返回途中接到女儿失踪的消息，情绪从葬礼与关系告别骤然转为家庭危机。",
+  "protagonist_goal": "在关系告别后迅速响应女儿安全危机",
+  "protagonist_choice": "中断返程、确认消息并立即赶回处理女儿失踪",
+  "obstacle": "葬礼后的情绪耗竭、距离和突发家庭安全事件",
+  "causal_chain": [
+    "葬礼后的情绪耗竭、距离和突发家庭安全事件",
+    "中断返程、确认消息并立即赶回处理女儿失踪",
+    "主角的私生活被更高优先级的家庭危机重新占据，前一章的平静被打破"
+  ],
+  "ending_change": "主角的私生活被更高优先级的家庭危机重新占据，前一章的平静被打破",
+  "cost_or_constraint": "本批已完整读取章节源文首轮；抽象卡不复制原文，仍待独立二审与人工复核。",
+  "next_pressure": "失踪是否与此前利益冲突有关将成为高压疑问",
+  "generalizable_rule_candidate": "用不可预期的家庭事件打断情绪收束，重新建立追读压力",
+  "coverage_method": "full_source_chapter_read_first_pass",
+  "source_read_coverage": 1,
+  "source_lines_read": 97,
+  "source_chars_read": 2329,
+  "source_blocks": [
+    {
+      "start_line": 172030,
+      "end_line": 172126,
+      "status": "read_and_analyzed_first_pass"
+    }
+  ],
+  "evidence_refs": [
+    {
+      "start_line": 172030,
+      "end_line": 172126,
+      "abstract_evidence": "完整章节正文已读取；本卡依据章节全段的起始状态、行动选择、对抗反应与结束状态抽象。"
+    }
+  ],
+  "not_for_training": true
+}

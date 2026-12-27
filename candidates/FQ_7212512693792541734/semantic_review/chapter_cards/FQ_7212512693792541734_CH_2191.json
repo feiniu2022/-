@@ -1,0 +1,54 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_2191",
+  "chapter_no": 2191,
+  "chapter_key": "chapter_2191",
+  "title": "政治高度",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 171467,
+    "end_line": 171551
+  },
+  "version": "book06.semantic.v2.full_coverage",
+  "visibility": "author_visible",
+  "confidence": "pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "主角意识到不升级枪击案能为市委书记和全市项目争取空间，但新的政治指示要求把案件放在全省全市的大局下处理，个人受害被重新包装为政治事件。",
+  "protagonist_goal": "在个人安全事件与城市发展大局之间保留可执行的处理边界",
+  "protagonist_choice": "接受组织支持但要求明确事件的政治责任和后续处理范围",
+  "obstacle": "省级压力、个人安全受损与地方重大项目的相互牵制",
+  "causal_chain": [
+    "省级压力、个人安全受损与地方重大项目的相互牵制",
+    "接受组织支持但要求明确事件的政治责任和后续处理范围",
+    "枪击事件从个人遭遇转成组织层面的政治议题，主角需要等待更具体的处置安排"
+  ],
+  "ending_change": "枪击事件从个人遭遇转成组织层面的政治议题，主角需要等待更具体的处置安排",
+  "cost_or_constraint": "本批已完整读取章节源文首轮；抽象卡不复制原文，仍待独立二审与人工复核。",
+  "next_pressure": "上级可能要求快速结案并限制追查范围",
+  "generalizable_rule_candidate": "当私人伤害被政治化时，区分公共大局与事实责任",
+  "coverage_method": "full_source_chapter_read_first_pass",
+  "source_read_coverage": 1,
+  "source_lines_read": 85,
+  "source_chars_read": 2301,
+  "source_blocks": [
+    {
+      "start_line": 171467,
+      "end_line": 171551,
+      "status": "read_and_analyzed_first_pass"
+    }
+  ],
+  "evidence_refs": [
+    {
+      "start_line": 171467,
+      "end_line": 171551,
+      "abstract_evidence": "完整章节正文已读取；本卡依据章节全段的起始状态、行动选择、对抗反应与结束状态抽象。"
+    }
+  ],
+  "not_for_training": true
+}

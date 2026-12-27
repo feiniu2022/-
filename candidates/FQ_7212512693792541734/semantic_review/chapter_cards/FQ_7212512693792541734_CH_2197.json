@@ -1,0 +1,54 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_2197",
+  "chapter_no": 2197,
+  "chapter_key": "chapter_2197",
+  "title": "活着的意义",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 171943,
+    "end_line": 172029
+  },
+  "version": "book06.semantic.v2.full_coverage",
+  "visibility": "author_visible",
+  "confidence": "pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "葬礼现场洪月承担主要孝礼，主角面对她的创伤并告知将与周茜复婚；洪月表面祝福，关系进入必须承认的分岔。",
+  "protagonist_goal": "在葬礼和旧情交叠的时刻诚实说明婚姻决定",
+  "protagonist_choice": "选择在复婚前告知洪月，并承担她可能的情绪反应",
+  "obstacle": "丧亲、长期照护关系和主角重新选择婚姻的冲突",
+  "causal_chain": [
+    "丧亲、长期照护关系和主角重新选择婚姻的冲突",
+    "选择在复婚前告知洪月，并承担她可能的情绪反应",
+    "洪月得到明确消息，主角结束含混但也加深了双方的失落"
+  ],
+  "ending_change": "洪月得到明确消息，主角结束含混但也加深了双方的失落",
+  "cost_or_constraint": "本批已完整读取章节源文首轮；抽象卡不复制原文，仍待独立二审与人工复核。",
+  "next_pressure": "洪月如何理解并调整生活目标仍未解决",
+  "generalizable_rule_candidate": "重要关系的转折需要当面告知和可见反应，不能只靠隐瞒",
+  "coverage_method": "full_source_chapter_read_first_pass",
+  "source_read_coverage": 1,
+  "source_lines_read": 87,
+  "source_chars_read": 2245,
+  "source_blocks": [
+    {
+      "start_line": 171943,
+      "end_line": 172029,
+      "status": "read_and_analyzed_first_pass"
+    }
+  ],
+  "evidence_refs": [
+    {
+      "start_line": 171943,
+      "end_line": 172029,
+      "abstract_evidence": "完整章节正文已读取；本卡依据章节全段的起始状态、行动选择、对抗反应与结束状态抽象。"
+    }
+  ],
+  "not_for_training": true
+}
