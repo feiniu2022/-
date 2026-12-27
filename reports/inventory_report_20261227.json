@@ -1,0 +1,18 @@
+{
+  "inventory_stage": "complete",
+  "repository": "feiniu2022/fanqie-novel-fulltext",
+  "source_commit": "b8df13025654b4c6e04647af88a2e3888a90b658",
+  "total_txt": 302,
+  "fanqie_txt": 200,
+  "qidian_txt": 100,
+  "duplicate_blob_groups": 0,
+  "duplicate_file_count": 0,
+  "readable_files": "not_tested_in_inventory",
+  "unreadable_files": "not_tested_in_inventory",
+  "chapter_parse_failed": "not_started",
+  "existing_distillation_results": 3,
+  "not_started": 302,
+  "failed": 0,
+  "identity_conflicts": "not_tested_in_inventory",
+  "notes": "Inventory only. No model distillation started. Manifest is based on Git tree metadata; headers and chapter counts are not yet read."
+}
