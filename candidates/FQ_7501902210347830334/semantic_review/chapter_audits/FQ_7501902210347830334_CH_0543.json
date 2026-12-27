@@ -1,0 +1,37 @@
+{
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0543",
+  "physical_sequence": 543,
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "chapter_first_line": 49543,
+    "chapter_last_line": 49627,
+    "evidence_lines": [
+      49553,
+      49573,
+      49593,
+      49623
+    ]
+  },
+  "comparison": {
+    "candidate_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0543.json",
+    "candidate_commit": "09248c2d04ca62967d23967b92de1a0ca5a36271",
+    "baseline_status": "candidate_needs_model_review"
+  },
+  "observed": {
+    "perspective_or_decision_owner": "李修远／苏子莹父母",
+    "choice_and_obstacle": "李修远判断奥迪车可能与调研队伍有关，但选择不向县里报告，直到确认苏子莹父母进入学校才收回行动。",
+    "consequence_or_change": "避免了因误报造成的政治风险，同时确认这次到访是私人探亲；苏子莹家庭背景悬念被保留。"
+  },
+  "interpretation": {
+    "certainty_boundary_or_cost": "李修远对领导暗访的判断是推测，未获得名单或官方证据。",
+    "possible_writing_rule": "让主角以克制行动体现政治敏感，而不是靠冒险制造功劳。"
+  },
+  "verification_scope": "本批按完整章节范围定位来源证据；语义判断是有来源的初审，不是逐句独立二审。",
+  "review_status": "primary_source_evidence_audit",
+  "independent_review": "pending",
+  "training_eligible": false,
+  "human_approved": false
+}
