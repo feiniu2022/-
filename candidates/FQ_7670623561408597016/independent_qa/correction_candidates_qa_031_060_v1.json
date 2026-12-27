@@ -1,0 +1,302 @@
+{
+  "book_id": "FQ_7670623561408597016",
+  "branch": "semantic-review-book04-20261228",
+  "qa_type": "independent_verification_of_correction_candidates",
+  "status": "verified_candidate_level_only",
+  "source": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "path": "fulltext/read_urban_daily_都市日常/04_放弃顶级选调，你说想要去乡镇？_7670623561408597016.txt",
+    "ref": "main",
+    "blob": "16b9dc5f2cf5116606fe3f0d7b15c1815282f27d",
+    "line_convention": "1-based inclusive physical lines"
+  },
+  "input": {
+    "path": "candidates/FQ_7670623561408597016/independent_qa/correction_candidates_031_060_v1.json",
+    "blob": "1eb36ec242747c1559b2cbdc2feea384b9f9979e",
+    "commit": "bf1961eded0d25c2fbfe4438862819bcd46e3b96"
+  },
+  "method": [
+    "Rechecked each of the 10 correction records and all 54 proposed field changes against its cited source ranges.",
+    "The negative-agency corrections are accepted only as chapter-scope evidence statements, not global claims about the character.",
+    "No raw source prose was copied; no correction was applied to formal chapter cards or training memory."
+  ],
+  "coverage": {
+    "chapters": [
+      31,
+      32,
+      34,
+      42,
+      43,
+      48,
+      49,
+      50,
+      52,
+      55
+    ],
+    "chapter_records_checked": 10,
+    "field_proposals_checked": 54,
+    "range_errors": [],
+    "all_ranges_in_chapter_scope": true
+  },
+  "counts": {
+    "candidates_checked": 10,
+    "candidates_supported": 10,
+    "candidates_unsupported": 0,
+    "field_proposals_checked": 54,
+    "field_proposals_supported": 54,
+    "field_proposals_unsupported": 0,
+    "whole_chapters_accepted": 0,
+    "training_promotions": 0
+  },
+  "findings": [
+    {
+      "chapter": 31,
+      "source_verdict": "insufficient",
+      "verdict": "supported_as_source_anchored_candidate",
+      "checked_fields": [
+        "chapter_function",
+        "trigger",
+        "protagonist_choice",
+        "agency",
+        "immediate_result",
+        "next_pressure"
+      ],
+      "evidence_line_ranges": [
+        [
+          5536,
+          5604
+        ],
+        [
+          5692,
+          5722
+        ]
+      ],
+      "field_count": 6,
+      "scope_note": "所有修订与本章救援、机关调查启动相符；‘未观察到主角新选择’严格限于本章，不能推断全书。"
+    },
+    {
+      "chapter": 32,
+      "source_verdict": "insufficient",
+      "verdict": "supported_as_source_anchored_candidate",
+      "checked_fields": [
+        "chapter_function",
+        "trigger",
+        "protagonist_choice",
+        "agency",
+        "immediate_result",
+        "next_pressure"
+      ],
+      "evidence_line_ranges": [
+        [
+          5737,
+          5765
+        ],
+        [
+          5787,
+          5791
+        ],
+        [
+          5909,
+          5917
+        ]
+      ],
+      "field_count": 6,
+      "scope_note": "调查组成立、专项调查和医院状态均有据；机构行动与主角行动已经分离。"
+    },
+    {
+      "chapter": 34,
+      "source_verdict": "revise",
+      "verdict": "supported_as_source_anchored_candidate",
+      "checked_fields": [
+        "chapter_function",
+        "protagonist_choice",
+        "immediate_result",
+        "agency",
+        "next_pressure"
+      ],
+      "evidence_line_ranges": [
+        [
+          6103,
+          6125
+        ],
+        [
+          6191,
+          6201
+        ],
+        [
+          6293,
+          6297
+        ]
+      ],
+      "field_count": 5,
+      "scope_note": "证据交接和一等功上报有据；删除未被原文证明的功利动机。"
+    },
+    {
+      "chapter": 42,
+      "source_verdict": "insufficient",
+      "verdict": "supported_as_source_anchored_candidate",
+      "checked_fields": [
+        "chapter_function",
+        "trigger",
+        "protagonist_choice",
+        "agency",
+        "immediate_result",
+        "next_pressure"
+      ],
+      "evidence_line_ranges": [
+        [
+          7603,
+          7635
+        ],
+        [
+          7749,
+          7787
+        ]
+      ],
+      "field_count": 6,
+      "scope_note": "产业说明、县委支持、缺编反馈和破格提拔讨论均有据；升迁讨论不归因于主角主动迎合或拒绝。"
+    },
+    {
+      "chapter": 43,
+      "source_verdict": "insufficient",
+      "verdict": "supported_as_source_anchored_candidate",
+      "checked_fields": [
+        "chapter_function",
+        "protagonist_choice",
+        "agency",
+        "immediate_result",
+        "next_pressure"
+      ],
+      "evidence_line_ranges": [
+        [
+          7794,
+          7798
+        ],
+        [
+          7894,
+          8018
+        ]
+      ],
+      "field_count": 5,
+      "scope_note": "本章以外部议论和打听为主；未把沉默误写成主角以项目回应。"
+    },
+    {
+      "chapter": 48,
+      "source_verdict": "insufficient",
+      "verdict": "supported_as_source_anchored_candidate",
+      "checked_fields": [
+        "chapter_function",
+        "trigger",
+        "protagonist_choice",
+        "immediate_result",
+        "next_pressure"
+      ],
+      "evidence_line_ranges": [
+        [
+          8751,
+          8769
+        ],
+        [
+          8887,
+          8909
+        ]
+      ],
+      "field_count": 5,
+      "scope_note": "扫黑问责与科技方向讨论均有据；未把方向讨论升级成已完成的合法产业方案。"
+    },
+    {
+      "chapter": 49,
+      "source_verdict": "revise",
+      "verdict": "supported_as_source_anchored_candidate",
+      "checked_fields": [
+        "chapter_function",
+        "protagonist_choice",
+        "immediate_result",
+        "next_pressure"
+      ],
+      "evidence_line_ranges": [
+        [
+          9084,
+          9112
+        ]
+      ],
+      "field_count": 4,
+      "scope_note": "辞职建议有据；未把建议、正式离职和长期合作混为同一状态。"
+    },
+    {
+      "chapter": 50,
+      "source_verdict": "insufficient",
+      "verdict": "supported_as_source_anchored_candidate",
+      "checked_fields": [
+        "chapter_function",
+        "trigger",
+        "protagonist_choice",
+        "agency",
+        "immediate_result",
+        "next_pressure"
+      ],
+      "evidence_line_ranges": [
+        [
+          9253,
+          9275
+        ],
+        [
+          9305,
+          9317
+        ]
+      ],
+      "field_count": 6,
+      "scope_note": "通知万弘图是主角可见动作；市级调动由万弘图、宋为民完成。"
+    },
+    {
+      "chapter": 52,
+      "source_verdict": "insufficient",
+      "verdict": "supported_as_source_anchored_candidate",
+      "checked_fields": [
+        "chapter_function",
+        "trigger",
+        "protagonist_choice",
+        "agency",
+        "immediate_result",
+        "next_pressure"
+      ],
+      "evidence_line_ranges": [
+        [
+          9551,
+          9555
+        ],
+        [
+          9643,
+          9669
+        ]
+      ],
+      "field_count": 6,
+      "scope_note": "抓捕、审讯、责任表态和主角反思有据；反思不等于向他人提出命令。"
+    },
+    {
+      "chapter": 55,
+      "source_verdict": "revise",
+      "verdict": "supported_as_source_anchored_candidate",
+      "checked_fields": [
+        "chapter_function",
+        "protagonist_choice",
+        "immediate_result",
+        "next_pressure",
+        "agency"
+      ],
+      "evidence_line_ranges": [
+        [
+          10122,
+          10132
+        ],
+        [
+          10168,
+          10204
+        ]
+      ],
+      "field_count": 5,
+      "scope_note": "石伟茂研究候选、主角设定资格与河堤监督要求有据；修正动机为授权与班子延续，而非凭空断言反任人唯亲。"
+    }
+  ],
+  "decision": "All 10 correction records and 54 field-level proposals are source-supported as candidate corrections; 0 unsupported. They remain un-applied and unpromoted pending later review."
+}
