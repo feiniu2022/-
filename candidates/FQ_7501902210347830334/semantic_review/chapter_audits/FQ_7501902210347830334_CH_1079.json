@@ -1,0 +1,57 @@
+{
+  "schema_version": "semantic_chapter_card.v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_1079",
+  "chapter_no": 1079,
+  "chapter_title": "您说的话，我可是听进去了",
+  "source_refs": [
+    {
+      "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+      "source_blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+      "start_line": 93129,
+      "end_line": 93203,
+      "read_scope": "full_nonblank_lines"
+    }
+  ],
+  "chapter_goal": "安全回应婚姻追问并完成梁泽群送行",
+  "protagonist_desire": "隐藏真实关系，同时把领导关于成家立业的话转为未来承诺",
+  "protagonist_choice": "坦言未婚并顺势接受成家立业的劝告",
+  "obstacle": "梁泽群正是苏子莹的姑父，回答失误会暴露关系",
+  "opposing_force": "梁泽群的个人关心、饭局礼序和苏子莹即将到来",
+  "actions": [
+    "回答未婚并接受婚姻建议",
+    "随众送梁泽群至宴会厅门口",
+    "识别省城牌照车辆可能接苏子莹"
+  ],
+  "reactions": [
+    "梁泽群叮嘱继续努力并期待下次见面",
+    "苏子莹乘车到酒店准备见姑父"
+  ],
+  "turning_point": "苏子莹被接到梁泽群住宿楼栋，李修远回到宴会厅",
+  "gain": "获得继续往来的正面承诺，并确认苏子莹可见梁泽群",
+  "cost": "秘密关系仍处于高风险状态，继续承担应酬压力",
+  "relationship_changes": [
+    "李修远与梁泽群的私人关联更接近但未明说"
+  ],
+  "information_changes": [
+    "梁泽群明天回省，苏子莹已到酒店"
+  ],
+  "character_state_changes": [
+    "李修远的政治可见度、资源和责任随本章推进而变化"
+  ],
+  "foreshadowing_created": [
+    "苏子莹与梁泽群私下谈支教去留"
+  ],
+  "foreshadowing_resolved": [],
+  "world_rules_used": [
+    "体制内礼序、宣传、任职年限与人情关系规则"
+  ],
+  "ending_change": "苏子莹被接到梁泽群住宿楼栋，李修远回到宴会厅",
+  "next_pressure": "苏子莹与梁泽群私下谈支教去留",
+  "confidence": 0.9,
+  "status": "candidate_first_pass",
+  "independent_review": "pending",
+  "human_approved": false,
+  "training_eligible": false,
+  "notes": "完整非空正文首轮候选；不是独立二审，不进入正式训练库。"
+}
