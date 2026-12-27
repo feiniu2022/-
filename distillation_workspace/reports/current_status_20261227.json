@@ -39,8 +39,12 @@
       "supported": 14,
       "needs_revision": 12,
       "insufficient": 4,
-      "commit": "a37111b4de469848c8342430ea6b6ddaf38c155f",
-      "correction_batch": "pending confirmation"
+      "commit": "b87fe8928bc5b5e41b3edc640978b8e6727841a0",
+      "correction_batch": "completed",
+      "correction_chapters": 16,
+      "field_proposals": 152,
+      "accepted_chapters": 0,
+      "training_promoted": 0
     },
     {
       "id": "FQ_7326876174989134910",
@@ -84,5 +88,6 @@
     "windows": "online_not_attached",
     "persistence": "GitHub candidate branches"
   },
-  "note": "Candidate files are not accepted training data. No external model or formal training acceptance claimed; no original long passages stored."
+  "note": "Candidate files are not accepted training data. No external model or formal training acceptance claimed; no original long passages stored.",
+  "updated_at": "2026-12-28T03:10:30+08:00"
 }
