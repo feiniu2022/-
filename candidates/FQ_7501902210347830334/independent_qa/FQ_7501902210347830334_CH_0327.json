@@ -1,0 +1,98 @@
+{
+  "qa_type": "independent_qa",
+  "qa_version": "independent_qa_v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0327",
+  "chapter_no": 327,
+  "chapter_title": "第327章 聚是一团火，散做满天星！",
+  "status": "needs_revision",
+  "training_eligible": false,
+  "original_card_untouched": true,
+  "source": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "line_range": [
+      30083,
+      30179
+    ],
+    "source_refs_boundary": {
+      "status": "verified",
+      "evidence": "章节首行=30083、末行=30179；与授权源main blob一致，范围未跨章。"
+    }
+  },
+  "compared_records": {
+    "candidate_card_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0327.json",
+    "candidate_card_baseline_commit": "82266daaec39b7c485336137d59fae60a742d790",
+    "primary_audit_path": "candidates/FQ_7501902210347830334/semantic_review/chapter_audits/FQ_7501902210347830334_CH_0327.json",
+    "primary_audit_status": "primary_source_evidence_audit",
+    "primary_audit_semantic_match": "supported_by_source_context",
+    "primary_audit_commit": "82266daaec39b7c485336137d59fae60a742d790"
+  },
+  "field_evidence": {
+    "perspective_or_decision_owner": {
+      "status": "supported",
+      "evidence": "李修远／综合科成员／王志涛"
+    },
+    "protagonist_and_action": {
+      "status": "supported",
+      "evidence": "李修远在送行宴上发表阶段总结，要求成员互相扶持、保持综合科情义；王志涛按提醒向领导敬酒后向同事告别。"
+    },
+    "obstacle_or_resistance": {
+      "status": "supported",
+      "evidence": "层级礼数、老同志不适和人员即将分散使团队凝聚面临考验。"
+    },
+    "action_reaction": {
+      "status": "supported",
+      "evidence": "李修远在送行宴上发表阶段总结，要求成员互相扶持、保持综合科情义；王志涛按提醒向领导敬酒后向同事告别。"
+    },
+    "gain_cost": {
+      "status": "supported",
+      "evidence": "把固定科室关系转成跨岗位人脉承诺，营造共同身份；代价是承诺需未来行动兑现，且形成以李修远为核心的派系观感。"
+    },
+    "relationship_change": {
+      "status": "supported",
+      "evidence": "成员公开响应‘聚是一团火’，王志涛与李修远确认朋友关系；庞志峰、罗毅、钱慧提前离席，年轻团队留下。"
+    },
+    "information_change": {
+      "status": "supported",
+      "evidence": "在场者知道半年变化和团队口号；外部机构和未来岗位关系尚未验证。"
+    },
+    "ending_change": {
+      "status": "supported",
+      "evidence": "宴会结束后次日王志涛将去中心镇报到（该结果在章末叙述中发生于下一段开头）；下一压力是新岗位执行和县长工作安排。"
+    },
+    "next_pressure": {
+      "status": "supported",
+      "evidence": "宴会结束后次日王志涛将去中心镇报到（该结果在章末叙述中发生于下一段开头）；下一压力是新岗位执行和县长工作安排。"
+    },
+    "character_knowledge_scope": {
+      "status": "supported",
+      "evidence": "在场成员共享口号与情义；庞志峰观察到派系但不参与后半段讲话；未来执行效果未知。"
+    },
+    "future_information_leakage": {
+      "status": "none_detected",
+      "evidence": "复核完整正文及相邻章边界；候选卡虽为泛化占位，但未把具体未发生结果写入本章。"
+    },
+    "reversal_or_out_of_order": {
+      "status": "none_detected",
+      "evidence": "章节首行=30083、末行=30179；与授权源main blob一致，范围未跨章。"
+    },
+    "source_refs_boundary": {
+      "status": "verified",
+      "evidence": "章节首行=30083、末行=30179；与授权源main blob一致，范围未跨章。"
+    }
+  },
+  "candidate_card_gaps": [
+    "首轮chapter_card主要由章名和通用模板占位，未准确记录本章主动选择/行动反应、具体阻力、收益与代价、关系和信息变化、章末状态、下一压力、角色知情边界。"
+  ],
+  "primary_audit_notes": [
+    "章尾与下一章首段相接，报到属于下一章事件，不应当作为本章已完成行动写入卡。"
+  ],
+  "decision": {
+    "reason": "授权源行范围与candidate source_refs一致且章节边界闭合；但首轮结构卡仍是章名驱动的泛化占位，未覆盖本次要求的完整字段，因此标记needs_revision，不修改原卡，不进入训练库。",
+    "source_conflict": false,
+    "failure": false
+  }
+}
