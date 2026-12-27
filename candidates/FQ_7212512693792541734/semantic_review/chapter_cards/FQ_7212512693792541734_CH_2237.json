@@ -1,0 +1,54 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_2237",
+  "chapter_no": 2237,
+  "chapter_key": "chapter_2237",
+  "title": "没有睡好",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 175215,
+    "end_line": 175297
+  },
+  "version": "book06.semantic.v2.full_coverage",
+  "visibility": "author_visible",
+  "confidence": "pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "调查连夜推进，主角留在办公室应对突发情况并等待各部门汇报；他把休息让位于确保信息不断线。",
+  "protagonist_goal": "保持调查首夜的连续指挥和信息完整",
+  "protagonist_choice": "留守协调、要求分批汇报并在次日先听取关键负责人情况",
+  "obstacle": "夜间信息滞后、部门暗中行动和重大责任事件的紧迫性",
+  "causal_chain": [
+    "夜间信息滞后、部门暗中行动和重大责任事件的紧迫性",
+    "留守协调、要求分批汇报并在次日先听取关键负责人情况",
+    "主角掌握了第一轮调查节奏，但个人疲劳与政治压力叠加"
+  ],
+  "ending_change": "主角掌握了第一轮调查节奏，但个人疲劳与政治压力叠加",
+  "cost_or_constraint": "本批已完整读取章节源文首轮；抽象卡不复制原文，仍待独立二审与人工复核。",
+  "next_pressure": "早晨的跨部门汇报将决定第一批责任和证据如何落地",
+  "generalizable_rule_candidate": "高压调查可以用连续值守强化节奏，但要留下可核验记录",
+  "coverage_method": "full_source_chapter_read_first_pass",
+  "source_read_coverage": 1,
+  "source_lines_read": 83,
+  "source_chars_read": 2226,
+  "source_blocks": [
+    {
+      "start_line": 175215,
+      "end_line": 175297,
+      "status": "read_and_analyzed_first_pass"
+    }
+  ],
+  "evidence_refs": [
+    {
+      "start_line": 175215,
+      "end_line": 175297,
+      "abstract_evidence": "完整章节正文已读取；本卡依据章节全段的起始状态、行动选择、对抗反应与结束状态抽象。"
+    }
+  ],
+  "not_for_training": true
+}

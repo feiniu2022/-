@@ -1,0 +1,54 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_2232",
+  "chapter_no": 2232,
+  "chapter_key": "chapter_2232",
+  "title": "谢志国的强势",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 174884,
+    "end_line": 174950
+  },
+  "version": "book06.semantic.v2.full_coverage",
+  "visibility": "author_visible",
+  "confidence": "pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "市委书记公开质疑市长的避重就轻，并要求把事件放在群众权益和政治责任上处理；常委们意识到不严肃处理会留下长期污点。",
+  "protagonist_goal": "推动常委会接受更高强度的事实调查和责任处理",
+  "protagonist_choice": "支持书记强调事件严重性，并等待统一调查方案而不提前定罪",
+  "obstacle": "市长的风险控制、书记的政治判断和常委前途压力冲突",
+  "causal_chain": [
+    "市长的风险控制、书记的政治判断和常委前途压力冲突",
+    "支持书记强调事件严重性，并等待统一调查方案而不提前定罪",
+    "处理方向从压低影响转向严肃面对，市委获得启动调查的政治共识"
+  ],
+  "ending_change": "处理方向从压低影响转向严肃面对，市委获得启动调查的政治共识",
+  "cost_or_constraint": "本批已完整读取章节源文首轮；抽象卡不复制原文，仍待独立二审与人工复核。",
+  "next_pressure": "调查级别和牵头部门仍需在会议上落定",
+  "generalizable_rule_candidate": "高位冲突应通过责任标准和组织共识转向制度行动",
+  "coverage_method": "full_source_chapter_read_first_pass",
+  "source_read_coverage": 1,
+  "source_lines_read": 67,
+  "source_chars_read": 2243,
+  "source_blocks": [
+    {
+      "start_line": 174884,
+      "end_line": 174950,
+      "status": "read_and_analyzed_first_pass"
+    }
+  ],
+  "evidence_refs": [
+    {
+      "start_line": 174884,
+      "end_line": 174950,
+      "abstract_evidence": "完整章节正文已读取；本卡依据章节全段的起始状态、行动选择、对抗反应与结束状态抽象。"
+    }
+  ],
+  "not_for_training": true
+}
