@@ -1,0 +1,148 @@
+{
+  "schema_version": "source_evidence_audit.v1",
+  "book_id": "FQ_7501902210347830334",
+  "source_blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+  "source_path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+  "version": "source_evidence_audit_v1",
+  "status": "partial",
+  "stage": "semantic_primary_pass",
+  "first": 1051,
+  "last": 1070,
+  "headings_matched": 20,
+  "distinct_source_grounded_semantic_audits": 20,
+  "failed_in_this_batch": 0,
+  "independent_semantic_reviewed_in_this_batch": 0,
+  "human_reviewed_in_this_batch": 0,
+  "source_read_scope": "1051–1070逐章读取全部非空正文行；不是章节抽样。",
+  "chapter_refs": [
+    "FQ_7501902210347830334_CH_1051",
+    "FQ_7501902210347830334_CH_1052",
+    "FQ_7501902210347830334_CH_1053",
+    "FQ_7501902210347830334_CH_1054",
+    "FQ_7501902210347830334_CH_1055",
+    "FQ_7501902210347830334_CH_1056",
+    "FQ_7501902210347830334_CH_1057",
+    "FQ_7501902210347830334_CH_1058",
+    "FQ_7501902210347830334_CH_1059",
+    "FQ_7501902210347830334_CH_1060",
+    "FQ_7501902210347830334_CH_1061",
+    "FQ_7501902210347830334_CH_1062",
+    "FQ_7501902210347830334_CH_1063",
+    "FQ_7501902210347830334_CH_1064",
+    "FQ_7501902210347830334_CH_1065",
+    "FQ_7501902210347830334_CH_1066",
+    "FQ_7501902210347830334_CH_1067",
+    "FQ_7501902210347830334_CH_1068",
+    "FQ_7501902210347830334_CH_1069",
+    "FQ_7501902210347830334_CH_1070"
+  ],
+  "line_ranges": [
+    {
+      "chapter_no": 1051,
+      "start_line": 91161,
+      "end_line": 91233
+    },
+    {
+      "chapter_no": 1052,
+      "start_line": 91234,
+      "end_line": 91300
+    },
+    {
+      "chapter_no": 1053,
+      "start_line": 91301,
+      "end_line": 91381
+    },
+    {
+      "chapter_no": 1054,
+      "start_line": 91382,
+      "end_line": 91452
+    },
+    {
+      "chapter_no": 1055,
+      "start_line": 91453,
+      "end_line": 91525
+    },
+    {
+      "chapter_no": 1056,
+      "start_line": 91526,
+      "end_line": 91596
+    },
+    {
+      "chapter_no": 1057,
+      "start_line": 91597,
+      "end_line": 91675
+    },
+    {
+      "chapter_no": 1058,
+      "start_line": 91676,
+      "end_line": 91740
+    },
+    {
+      "chapter_no": 1059,
+      "start_line": 91741,
+      "end_line": 91819
+    },
+    {
+      "chapter_no": 1060,
+      "start_line": 91820,
+      "end_line": 91892
+    },
+    {
+      "chapter_no": 1061,
+      "start_line": 91893,
+      "end_line": 91951
+    },
+    {
+      "chapter_no": 1062,
+      "start_line": 91952,
+      "end_line": 92018
+    },
+    {
+      "chapter_no": 1063,
+      "start_line": 92019,
+      "end_line": 92085
+    },
+    {
+      "chapter_no": 1064,
+      "start_line": 92086,
+      "end_line": 92158
+    },
+    {
+      "chapter_no": 1065,
+      "start_line": 92159,
+      "end_line": 92233
+    },
+    {
+      "chapter_no": 1066,
+      "start_line": 92234,
+      "end_line": 92290
+    },
+    {
+      "chapter_no": 1067,
+      "start_line": 92291,
+      "end_line": 92359
+    },
+    {
+      "chapter_no": 1068,
+      "start_line": 92360,
+      "end_line": 92420
+    },
+    {
+      "chapter_no": 1069,
+      "start_line": 92421,
+      "end_line": 92485
+    },
+    {
+      "chapter_no": 1070,
+      "start_line": 92486,
+      "end_line": 92552
+    }
+  ],
+  "training_eligible": false,
+  "independent_review": "pending",
+  "human_approved": false,
+  "notes": [
+    "仅保存抽象结构字段，不保存长段原文。",
+    "后续需独立二审和人工准入。"
+  ]
+}
