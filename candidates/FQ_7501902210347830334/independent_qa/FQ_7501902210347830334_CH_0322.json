@@ -1,0 +1,98 @@
+{
+  "qa_type": "independent_qa",
+  "qa_version": "independent_qa_v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0322",
+  "chapter_no": 322,
+  "chapter_title": "第322章 相亲",
+  "status": "needs_revision",
+  "training_eligible": false,
+  "original_card_untouched": true,
+  "source": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "line_range": [
+      29624,
+      29720
+    ],
+    "source_refs_boundary": {
+      "status": "verified",
+      "evidence": "章节首行=29624、末行=29720；与授权源main blob一致，范围未跨章。"
+    }
+  },
+  "compared_records": {
+    "candidate_card_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0322.json",
+    "candidate_card_baseline_commit": "82266daaec39b7c485336137d59fae60a742d790",
+    "primary_audit_path": "candidates/FQ_7501902210347830334/semantic_review/chapter_audits/FQ_7501902210347830334_CH_0322.json",
+    "primary_audit_status": "primary_source_evidence_audit",
+    "primary_audit_semantic_match": "supported_by_source_context",
+    "primary_audit_commit": "82266daaec39b7c485336137d59fae60a742d790"
+  },
+  "field_evidence": {
+    "perspective_or_decision_owner": {
+      "status": "supported",
+      "evidence": "李修远／家人／王怡"
+    },
+    "protagonist_and_action": {
+      "status": "supported",
+      "evidence": "李修远为顾及大姑和父母，答应当晚相亲并接受王怡资料；王怡在母亲压力下勉强答应赴约。"
+    },
+    "obstacle_or_resistance": {
+      "status": "supported",
+      "evidence": "李修远不想牺牲周末陪家人，王怡已有异地男友且父母反对远嫁。"
+    },
+    "action_reaction": {
+      "status": "supported",
+      "evidence": "李修远为顾及大姑和父母，答应当晚相亲并接受王怡资料；王怡在母亲压力下勉强答应赴约。"
+    },
+    "gain_cost": {
+      "status": "supported",
+      "evidence": "双方确定晚间见面，主角维护亲情面子；代价是被动占用时间、潜在情感误会。"
+    },
+    "relationship_change": {
+      "status": "supported",
+      "evidence": "李修远与大姑维持亲情；王怡与母亲形成婚恋选择冲突；两位相亲者尚未见面。"
+    },
+    "information_change": {
+      "status": "supported",
+      "evidence": "王怡有男友及远嫁矛盾只在她与母亲之间；李修远只知道相亲对象基本背景，不知她有男友。"
+    },
+    "ending_change": {
+      "status": "supported",
+      "evidence": "晚间相亲已约定但未发生；下一压力是见面时如何处理双方隐情。"
+    },
+    "next_pressure": {
+      "status": "supported",
+      "evidence": "晚间相亲已约定但未发生；下一压力是见面时如何处理双方隐情。"
+    },
+    "character_knowledge_scope": {
+      "status": "supported",
+      "evidence": "王怡和母亲知道异地恋；李修远、其父母和大姑不知道她已有男友，不能提前泄漏。"
+    },
+    "future_information_leakage": {
+      "status": "none_detected",
+      "evidence": "复核完整正文及相邻章边界；候选卡虽为泛化占位，但未把具体未发生结果写入本章。"
+    },
+    "reversal_or_out_of_order": {
+      "status": "none_detected",
+      "evidence": "章节首行=29624、末行=29720；与授权源main blob一致，范围未跨章。"
+    },
+    "source_refs_boundary": {
+      "status": "verified",
+      "evidence": "章节首行=29624、末行=29720；与授权源main blob一致，范围未跨章。"
+    }
+  },
+  "candidate_card_gaps": [
+    "首轮chapter_card主要由章名和通用模板占位，未准确记录本章主动选择/行动反应、具体阻力、收益与代价、关系和信息变化、章末状态、下一压力、角色知情边界。"
+  ],
+  "primary_audit_notes": [
+    "不能把‘答应见面’写成情感发展或已知女方秘密。"
+  ],
+  "decision": {
+    "reason": "授权源行范围与candidate source_refs一致且章节边界闭合；但首轮结构卡仍是章名驱动的泛化占位，未覆盖本次要求的完整字段，因此标记needs_revision，不修改原卡，不进入训练库。",
+    "source_conflict": false,
+    "failure": false
+  }
+}
