@@ -1,0 +1,36 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_2069",
+  "chapter_no": 2069,
+  "chapter_key": "chapter_2069",
+  "title": "是个人才",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 160671,
+    "end_line": 160751
+  },
+  "version": "book06.semantic.v2",
+  "visibility": "author_visible",
+  "confidence": "limited_pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "宜安成功后主角离开",
+  "protagonist_goal": "交接成果",
+  "protagonist_choice": "接受安排",
+  "obstacle": "情感不舍",
+  "causal_chain": [
+    "情感不舍",
+    "接受安排",
+    "阶段收束"
+  ],
+  "ending_change": "阶段收束",
+  "cost_or_constraint": "本批按代表段落抽样，仅记录可由抽样支持的结构约束；完整语义仍待独立核验。",
+  "next_pressure": "成果与离别并存",
+  "generalizable_rule_candidate": "成果与离别并存",
+  "not_for_training": true
+}

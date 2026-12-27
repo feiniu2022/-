@@ -1,0 +1,36 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_2052",
+  "chapter_no": 2052,
+  "chapter_key": "chapter_2052",
+  "title": "我只关心你",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 159116,
+    "end_line": 159194
+  },
+  "version": "book06.semantic.v2",
+  "visibility": "author_visible",
+  "confidence": "limited_pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "主角解释项目赌局争取帮助",
+  "protagonist_goal": "公开责任",
+  "protagonist_choice": "说明赌注",
+  "obstacle": "投入决定前途",
+  "causal_chain": [
+    "投入决定前途",
+    "说明赌注",
+    "关键资源可能到位"
+  ],
+  "ending_change": "关键资源可能到位",
+  "cost_or_constraint": "本批按代表段落抽样，仅记录可由抽样支持的结构约束；完整语义仍待独立核验。",
+  "next_pressure": "私人叙述改变他人",
+  "generalizable_rule_candidate": "私人叙述改变他人",
+  "not_for_training": true
+}
