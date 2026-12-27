@@ -1,0 +1,56 @@
+{
+  "schema_version": "semantic_chapter_card.v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_1533",
+  "chapter_no": 1533,
+  "chapter_title": "第1533章 不为难",
+  "source_refs": [
+    {
+      "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+      "source_blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+      "start_line": 128381,
+      "end_line": 128453,
+      "read_scope": "full_nonblank_lines"
+    }
+  ],
+  "chapter_goal": "把家庭压力延后并利用征地公告把十五户村民组织到同一场谈判中",
+  "protagonist_desire": "让苏子莹相信自己愿意承担关系，同时确保征地会议不被个人情绪拖慢",
+  "protagonist_choice": "口头答应五一陪苏子莹回家并以“为她着想”暂缓正式见父母；公告送达后亲自到会议室，以灾后重建、修路和争取高铁站的成绩说服村民",
+  "obstacle": "苏子莹期待公开关系，东大地村民又将失去土地，签约可能被利益预期阻滞",
+  "opposing_force": "家庭门槛和征地后失地的不安全感",
+  "actions": [
+    "用坚定表态安抚苏子莹，却把见父母的时间继续推后",
+    "公告送达后召集十五户村民、村干部和工作人员到乡里集中开会",
+    "先讲龙挂沟乡既往建设和高铁站争取过程，建立自己替群众办事的可信度"
+  ],
+  "reactions": [
+    "苏子莹被安抚并放弃继续追问五一安排；村民安静听讲，准备提出补偿诉求"
+  ],
+  "turning_point": "征地会议从家庭恋情的私密压力转为李修远必须公开承担的群众利益谈判",
+  "gain": "把十五户村民集中到统一场合并取得开场的道义主动权",
+  "cost": "先前承诺五一回家提高了苏子莹期待，会议中也必须兑现“为大家争取”的形象",
+  "relationship_changes": [
+    "李修远与苏子莹关系暂时稳定；李修远在东大地村民面前建立功劳叙事"
+  ],
+  "information_changes": [
+    "正式征地公告已发布；十五户村民全部到场；补偿标准尚未在会上展开"
+  ],
+  "character_state_changes": [
+    "李修远从幕后加速征地转为以个人威信公开主持利益分配"
+  ],
+  "foreshadowing_created": [
+    "村民会比较八倍与九倍土地补偿费；李修远需要给出最终方案"
+  ],
+  "foreshadowing_resolved": [],
+  "world_rules_used": [
+    "基层征地谈判先由领导的既有政绩建立信任，再进入具体补偿争议"
+  ],
+  "ending_change": "李修远以既往成绩开场，把十五户村民带入愿意听取方案但仍保留利益要求的状态",
+  "next_pressure": "回应村民关于补偿倍数和公平的质疑",
+  "confidence": 0.86,
+  "status": "candidate_first_pass",
+  "independent_review": "pending",
+  "human_approved": false,
+  "training_eligible": false,
+  "notes": "完整非空正文首轮候选；本章正文非空行35（含章节分隔线，标题行另计为36）；不是独立二审，不进入正式训练库。"
+}

@@ -1,0 +1,58 @@
+{
+  "schema_version": "semantic_chapter_card.v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_1536",
+  "chapter_no": 1536,
+  "chapter_title": "第1536章 这个事情你就不要参与了",
+  "source_refs": [
+    {
+      "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+      "source_blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+      "start_line": 128618,
+      "end_line": 128680,
+      "read_scope": "full_nonblank_lines"
+    }
+  ],
+  "chapter_goal": "用三年规划激发周晋的投资欲，同时把他暂时锁在高铁站配套投标上",
+  "protagonist_desire": "让周晋相信龙挂沟乡有巨大机会，却不让他过早进入自己真正要掌控的项目",
+  "protagonist_choice": "在饭局上描绘高铁站带动乡村旅游、特色农业和北方第一乡镇的蓝图；当周晋主动要求投资时，反而劝他专心做西燕县高铁站配套项目",
+  "obstacle": "周晋资金充足、急于参与大项目，可能把亲属关系变成直接投资通道",
+  "opposing_force": "周晋的自信和家族背景与公开项目程序之间的冲突",
+  "actions": [
+    "用政策文件、旅游数据和具体村庄命名把三年规划讲得可信而宏大",
+    "故意称赞周晋的参与意愿，却说乡里项目尚未成形、让他先做配套工程",
+    "在周晋追问资金能力时继续含糊其辞，维持欲擒故纵"
+  ],
+  "reactions": [
+    "苏子莹和周晋都相信李修远的规划；周晋被拒后更想靠近，认为自己迟早会被照顾"
+  ],
+  "turning_point": "李修远把周晋的主动投资请求引回一个他自以为十拿九稳的高铁配套标，形成反向隔离",
+  "gain": "让周晋对龙挂沟乡产生持续投资兴趣却暂不获得项目承诺",
+  "cost": "周晋可能把“回头再说”当成亲属默认，后续落标时会产生反弹",
+  "relationship_changes": [
+    "李修远与周晋形成一方设局、一方自信的投资关系；苏子莹成为周晋说服链条中的亲属节点"
+  ],
+  "information_changes": [
+    "龙挂沟乡规划包括搬迁、商业街、特色农业、旅游和红色文化；高铁配套项目尚未开标"
+  ],
+  "character_state_changes": [
+    "李修远从单纯拒绝关系户转为主动管理关系户的期待和资金"
+  ],
+  "foreshadowing_created": [
+    "周晋会考察梅林村并继续要求投资；高铁配套招标结果可能迫使他转向乡里"
+  ],
+  "foreshadowing_resolved": [
+    "上一章盘算周晋两千万资金得到具体的引导方向"
+  ],
+  "world_rules_used": [
+    "基层招商既靠政策叙事，也靠控制信息和让投资者自愿暴露动机"
+  ],
+  "ending_change": "周晋被李修远的宏大规划撩起投资欲，却只得到先做高铁配套项目的回绝",
+  "next_pressure": "苏子莹为周晋求情，周晋实地考察梅林村和龙挂沟乡",
+  "confidence": 0.86,
+  "status": "candidate_first_pass",
+  "independent_review": "pending",
+  "human_approved": false,
+  "training_eligible": false,
+  "notes": "完整非空正文首轮候选；本章正文非空行30（含章节分隔线，标题行另计为31）；不是独立二审，不进入正式训练库。"
+}

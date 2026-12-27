@@ -1,0 +1,58 @@
+{
+  "schema_version": "semantic_chapter_card.v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_1548",
+  "chapter_no": 1548,
+  "chapter_title": "第1548章 资源",
+  "source_refs": [
+    {
+      "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+      "source_blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+      "start_line": 129556,
+      "end_line": 129620,
+      "read_scope": "full_nonblank_lines"
+    }
+  ],
+  "chapter_goal": "把龙挂沟乡的治理模式讲清楚并换取黄胜利可兑现的政治资源",
+  "protagonist_desire": "获得一个在关键时刻愿意明确支持自己的市级关系，同时不让黄景轩继续敌视",
+  "protagonist_choice": "向黄胜利解释政府引导、企业主导、村民逐步和合作参与；接受黄胜利提供向秀杰等市级资源的承诺；主动与黄景轩敬酒",
+  "obstacle": "黄家对规划的支持必须从欣赏转为可使用的人脉，黄景轩又因被比较而不满",
+  "opposing_force": "政治资源需要明确人情交换，家庭内部的嫉妒可能削弱合作",
+  "actions": [
+    "用油菜花、合作社和风险分担说明村民不能被强制投资",
+    "谦称高铁站是“一”、规划是“零”，把功劳归给黄老以维持尊重",
+    "接受黄胜利愿为其联系向秀杰并在体制经验上提供支持"
+  ],
+  "reactions": [
+    "黄胜利认定李修远是可投资的人才并主动给出资源；黄景轩仍冷淡但接受敬酒"
+  ],
+  "turning_point": "黄胜利把对李修远的欣赏转为愿意承担人情成本的政治支持",
+  "gain": "获得市级领导向秀杰的潜在支持和黄胜利长期指导",
+  "cost": "接受政治资源意味着将来可能需要回报人情，且黄家对其发展期待更高",
+  "relationship_changes": [
+    "李修远与黄胜利形成资源投资关系；黄景轩被排除在比较中心但仍是需要维护的黄家成员"
+  ],
+  "information_changes": [
+    "规划原则为政府引导、企业主导、村民逐步和合作参与；黄胜利熟悉西川市副市长向秀杰"
+  ],
+  "character_state_changes": [
+    "李修远将产业规划转化为可被上层认可的治理方法，并得到政治背书"
+  ],
+  "foreshadowing_created": [
+    "黄胜利会继续考问细节；李修远要先处理黄景轩的情绪再离席"
+  ],
+  "foreshadowing_resolved": [
+    "黄家对三年规划的可行性疑问被完整治理模式回答"
+  ],
+  "world_rules_used": [
+    "体制项目的政治支持建立在方法、能力和人情投资三者同时成立之上"
+  ],
+  "ending_change": "黄胜利公开表示愿意提供市级资源，李修远在黄家获得新的支持接口",
+  "next_pressure": "缓和黄景轩父子矛盾并决定晚间如何安排年轻人活动",
+  "confidence": 0.86,
+  "status": "candidate_first_pass",
+  "independent_review": "pending",
+  "human_approved": false,
+  "training_eligible": false,
+  "notes": "完整非空正文首轮候选；本章正文非空行31（含章节分隔线，标题行另计为32）；不是独立二审，不进入正式训练库。"
+}

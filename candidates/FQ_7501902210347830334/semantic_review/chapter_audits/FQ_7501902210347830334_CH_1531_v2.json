@@ -1,0 +1,56 @@
+{
+  "schema_version": "semantic_chapter_card.v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_1531",
+  "chapter_no": 1531,
+  "chapter_title": "第1531章 深信不疑",
+  "source_refs": [
+    {
+      "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+      "source_blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+      "start_line": 128201,
+      "end_line": 128287,
+      "read_scope": "full_nonblank_lines"
+    }
+  ],
+  "chapter_goal": "利用征地窗口加快东大地签约，同时维持与周晋的公务边界",
+  "protagonist_desire": "在林海洲可能使绊子的情况下先把征地推进，并避免周晋把亲属关系误读成项目授权",
+  "protagonist_choice": "把黎瑶介绍给周晋并明确配套项目属于西燕县；安排国土局连夜做公告、要求乡里次日集中签约；决定归还借来的霸道车",
+  "obstacle": "周晋把李修远的跨乡调度误判为深厚背景；征地必须抢时间而九倍补偿消息可能外泄",
+  "opposing_force": "林海洲的延迟和周晋对李修远背景的过度想象",
+  "actions": [
+    "将黎瑶推到周晋面前说明高铁站属于西燕县，婉拒替其协调项目",
+    "要求王万禾摸清十五户关系并在公告后集中签约，催国土局加班发公告",
+    "从周晋对霸道车的反应判断不宜继续张扬，决定周末把车还回中心镇"
+  ],
+  "reactions": [
+    "周晋更加相信李修远是政治家族下来镀金的人；王万禾和国土局按其命令加速；李修远开始重新评估公开形象"
+  ],
+  "turning_point": "周晋把李修远对隔壁乡镇和国土局的工作安排当成权力证据，李修远则从其反应中意识到借车已经成为风险",
+  "gain": "取得次日发布征地公告、集中签约的执行节奏",
+  "cost": "周晋对其背景的误判加深，可能把亲属关系和项目资源绑定",
+  "relationship_changes": [
+    "李修远与周晋保持表面热络但实际划清项目边界；李修远与王万禾、国土局形成赶工执行链"
+  ],
+  "information_changes": [
+    "东大地十五户将随公告进入集中签约；周晋带来的建筑公司考察仍与龙挂沟乡无直接关系"
+  ],
+  "character_state_changes": [
+    "李修远由争取项目转为同时管理速度、形象和关系误读"
+  ],
+  "foreshadowing_created": [
+    "霸道车归还、征地公告和周晋晚间饭局将继续改变各方判断"
+  ],
+  "foreshadowing_resolved": [],
+  "world_rules_used": [
+    "基层项目的行政协调容易被外来投资者解读为个人背景；征地窗口期越短越需要先行摸底"
+  ],
+  "ending_change": "周晋带着对李修远深厚背景的确信离开现场，李修远决定低调处理车辆并抢先完成征地",
+  "next_pressure": "送回霸道车、接待周晋并在公告发布后组织十五户签约",
+  "confidence": 0.86,
+  "status": "candidate_first_pass",
+  "independent_review": "pending",
+  "human_approved": false,
+  "training_eligible": false,
+  "notes": "完整非空正文首轮候选；本章正文非空行42（含章节分隔线，标题行另计为43）；不是独立二审，不进入正式训练库。"
+}

@@ -1,0 +1,58 @@
+{
+  "schema_version": "semantic_chapter_card.v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_1543",
+  "chapter_no": 1543,
+  "chapter_title": "第1543章 五千万甚至更多",
+  "source_refs": [
+    {
+      "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+      "source_blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+      "start_line": 129149,
+      "end_line": 129225,
+      "read_scope": "full_nonblank_lines"
+    }
+  ],
+  "chapter_goal": "把三年规划变成企业能够评估的投资包，测试两家熟悉企业是否敢承担主项目",
+  "protagonist_desire": "找到既能施工又能运营的企业，让政府引导和市场投资共同落地",
+  "protagonist_choice": "向陈广大、王永华提前透露乡政府、南北街和特色农业开发的三四千万前期投资及五千万以上总投入",
+  "obstacle": "两家企业过去主要做小工程，缺乏商业运营经验，资金和风险承受力有限",
+  "opposing_force": "项目回报周期长、环节复杂与企业对现金流的担忧",
+  "actions": [
+    "先说明东平村道路质量和工期，敲打企业不要只为抢新项目",
+    "把乡政府大楼、南北街、特色农业和道路等项目拆开说明，给出三四千万初期估算",
+    "把五千万甚至更多的全乡投入和企业主导原则交给两人评估，允许他们提出想法"
+  ],
+  "reactions": [
+    "两家企业从感激变为震惊，意识到这是机会也是可能血本无归的商业开发"
+  ],
+  "turning_point": "李修远第一次向企业公开真实投资规模，企业选择不再是接不接一栋楼，而是是否与乡镇绑定",
+  "gain": "获得两家企业的风险反馈，并为后续融资和项目拆分保留选择",
+  "cost": "提前泄露宏大计划会让企业形成利益期待；若找不到资金，规划信誉会受损",
+  "relationship_changes": [
+    "陈广大和王永华从承包商转为可能的长期开发伙伴；李修远掌握对两人忠诚与能力的测试权"
+  ],
+  "information_changes": [
+    "乡政府大楼至少三百万；南北街和特色农业前期约三四千万；全乡投入五千万甚至更多"
+  ],
+  "character_state_changes": [
+    "李修远将政府规划、企业资本和个人关系正式接上，进入招商和风险分担阶段"
+  ],
+  "foreshadowing_created": [
+    "企业将讨论凑足四千万资金并决定是否跟随；李修远还需引入新的分担风险者"
+  ],
+  "foreshadowing_resolved": [
+    "凹型新区的空间规划被转换为明确的投资项目包"
+  ],
+  "world_rules_used": [
+    "大型乡村开发不能只靠行政命令，必须把建设、运营、资金和风险一起交给市场主体评估"
+  ],
+  "ending_change": "陈广大和王永华面对五千万级计划，在震惊和贪心之间被迫考虑长期绑定",
+  "next_pressure": "两家企业商量资金来源与跟随李修远的代价",
+  "confidence": 0.86,
+  "status": "candidate_first_pass",
+  "independent_review": "pending",
+  "human_approved": false,
+  "training_eligible": false,
+  "notes": "完整非空正文首轮候选；本章正文非空行37（含章节分隔线，标题行另计为38）；不是独立二审，不进入正式训练库。"
+}

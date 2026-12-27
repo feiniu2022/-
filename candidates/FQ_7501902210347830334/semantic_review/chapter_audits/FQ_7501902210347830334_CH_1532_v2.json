@@ -1,0 +1,58 @@
+{
+  "schema_version": "semantic_chapter_card.v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_1532",
+  "chapter_no": 1532,
+  "chapter_title": "第1532章 悬在头上的刀，又没了？",
+  "source_refs": [
+    {
+      "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+      "source_blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+      "start_line": 128288,
+      "end_line": 128380,
+      "read_scope": "full_nonblank_lines"
+    }
+  ],
+  "chapter_goal": "在亲属家庭知情前稳住关系，评估周晋资金对后续项目的可用性",
+  "protagonist_desire": "等苏家电话而不主动暴露恋情，同时摸清周晋的投资能力",
+  "protagonist_choice": "要求归还霸道车并改用乡里面包车；饭局中确认周晋准备两千万；等待苏家电话无果后让苏子莹主动试探",
+  "obstacle": "周晋把李修远的低调解释成更深背景，苏子莹父母却迟迟没有听到恋情",
+  "opposing_force": "亲属误判、家庭知情压力和西燕县项目的不确定性",
+  "actions": [
+    "以廉洁和乡干部形象为由决定周末归还借车",
+    "在饭局上听出周晋虽炒股亏损但仍有两千万前期资金，暂不引导其投资龙挂沟乡",
+    "陪苏子莹等候父母电话，最后接受她主动打电话确认父亲已回家"
+  ],
+  "reactions": [
+    "曲辉和王万禾赞许其清苦形象；周晋更热情并自信能拿到配套项目；苏子莹从期待转为迷茫"
+  ],
+  "turning_point": "苏子莹父母完全不知道两人恋情，悬在李修远头上的家庭压力暂时消失；周晋的两千万又成为潜在资金来源",
+  "gain": "获得周晋资金规模和项目准备情况的第一手信息，暂时避过苏家问责",
+  "cost": "周晋把李修远当成背景深厚的靠山，后续一旦落标可能反噬亲属关系",
+  "relationship_changes": [
+    "李修远与苏子莹共同面对家庭知情推迟；李修远对周晋保持礼貌但开始盘算其资金用途"
+  ],
+  "information_changes": [
+    "周晋准备两千万作为高铁站配套前期资金；苏家尚未知道恋情"
+  ],
+  "character_state_changes": [
+    "李修远在家庭压力暂缓后，把注意力转向如何利用而不承诺周晋的资金"
+  ],
+  "foreshadowing_created": [
+    "苏家迟早会知情；周晋未能中标后可能转向龙挂沟乡项目"
+  ],
+  "foreshadowing_resolved": [
+    "上一章关于归还霸道车的决定落实为具体安排"
+  ],
+  "world_rules_used": [
+    "家庭关系中的沉默可以暂时延后冲突，却不会消除知情后的责任"
+  ],
+  "ending_change": "苏子莹挂断电话后确认家里毫不知情，李修远发现那把刀暂时又消失了",
+  "next_pressure": "处理苏子莹的失落，并在征地公告发布后面对村民的补偿比较",
+  "confidence": 0.86,
+  "status": "candidate_first_pass",
+  "independent_review": "pending",
+  "human_approved": false,
+  "training_eligible": false,
+  "notes": "完整非空正文首轮候选；本章正文非空行45（含章节分隔线，标题行另计为46）；不是独立二审，不进入正式训练库。"
+}

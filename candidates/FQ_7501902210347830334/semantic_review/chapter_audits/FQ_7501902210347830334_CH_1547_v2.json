@@ -1,0 +1,58 @@
+{
+  "schema_version": "semantic_chapter_card.v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_1547",
+  "chapter_no": 1547,
+  "chapter_title": "第1547章 水分不小",
+  "source_refs": [
+    {
+      "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+      "source_blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+      "start_line": 129465,
+      "end_line": 129555,
+      "read_scope": "full_nonblank_lines"
+    }
+  ],
+  "chapter_goal": "把三年规划从个人设想提升为黄家认可的地方发展方案，并顺利进入黄家家庭关系",
+  "protagonist_desire": "获得黄天阔的情感认可与黄胜利的政治支持，同时避免在黄景轩面前显得逞强",
+  "protagonist_choice": "面对黄天阔的赞许保持谦逊，把功劳归于高铁站和黄老；在晚餐前用夸赞和自嘲缓和与黄景轩、温秀琴的初次见面",
+  "obstacle": "黄老把规划评价抬得很高，黄景轩学历和工作含金量有限却又敏感，家庭介绍容易因比较失衡",
+  "opposing_force": "黄家内部的代际期待和李修远需要获得认可的社交压力",
+  "actions": [
+    "接受黄天阔关于全省乡镇干部的夸奖，却提醒他不要把话说得过满",
+    "在介绍黄景轩时先夸科研和农业贡献，发现拍马屁失准后迅速改口给台阶",
+    "用猜中温秀琴大学工作并夸赞其培养孩子的方式拉近关系"
+  ],
+  "reactions": [
+    "黄天阔更欣赏李修远的谨慎和冲劲；黄景轩从不高兴转为稍微顺眼；黄家人接受他进入晚餐关系"
+  ],
+  "turning_point": "黄天阔明确把李修远视为市委书记苗子，并将其介绍给黄家三代成员",
+  "gain": "获得黄家对三年规划的高度评价并进入家庭晚餐场景",
+  "cost": "黄家对他的期望和比较压力上升，黄景轩的嫉妒可能成为新的关系变量",
+  "relationship_changes": [
+    "李修远与黄天阔更亲近；与黄景轩形成表面客气但潜在竞争；与黄胜利、温秀琴建立初次好感"
+  ],
+  "information_changes": [
+    "黄天阔认为高铁站只是支点，真正价值在李修远的能力；黄景轩在省农科院工作"
+  ],
+  "character_state_changes": [
+    "李修远在基层政绩之外开始管理高层家庭的情绪、比较和身份秩序"
+  ],
+  "foreshadowing_created": [
+    "黄胜利将在晚餐中评估规划并决定是否提供政治资源；黄景轩需要被安抚"
+  ],
+  "foreshadowing_resolved": [
+    "黄天阔对规划“能不能行”的疑问转为强烈肯定"
+  ],
+  "world_rules_used": [
+    "高层家庭的社交认可不只看项目，也看晚辈之间的比较、说话分寸和是否给人台阶"
+  ],
+  "ending_change": "李修远被带进黄家晚餐，既获得认可也面对黄景轩的敏感",
+  "next_pressure": "在晚餐中解释政府、企业和村民参与模式并争取黄胜利支持",
+  "confidence": 0.86,
+  "status": "candidate_first_pass",
+  "independent_review": "pending",
+  "human_approved": false,
+  "training_eligible": false,
+  "notes": "完整非空正文首轮候选；本章正文非空行44（含章节分隔线，标题行另计为45）；不是独立二审，不进入正式训练库。"
+}

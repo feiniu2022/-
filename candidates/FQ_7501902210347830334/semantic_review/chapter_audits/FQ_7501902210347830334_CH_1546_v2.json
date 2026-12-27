@@ -1,0 +1,58 @@
+{
+  "schema_version": "semantic_chapter_card.v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_1546",
+  "chapter_no": 1546,
+  "chapter_title": "第1546章 觉悟很高",
+  "source_refs": [
+    {
+      "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+      "source_blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+      "start_line": 129392,
+      "end_line": 129464,
+      "read_scope": "full_nonblank_lines"
+    }
+  ],
+  "chapter_goal": "向黄天阔证明高铁征地顺利并争取其认可乡政府搬迁与产业规划",
+  "protagonist_desire": "把被强力推动完成的征地包装成群众支持，以免黄老为征地后果担心",
+  "protagonist_choice": "以放大规划图和三年规划向黄天阔汇报，称十五户主动签约且群众觉悟很高；详细说明搬迁、商业街、特色农业和红色教育",
+  "obstacle": "黄天阔担忧高铁征地会留下群众埋怨，乡政府搬迁又可能被看成只为占便宜",
+  "opposing_force": "征地合法性、群众利益与黄老对公共影响的审视",
+  "actions": [
+    "先汇报配套征地完成并递上放大的站前规划图",
+    "把十五户签约描述成积极配合，并用高铁便利和经济发展解释群众利益",
+    "以高铁站为支点，说明乡政府搬迁和各村产业链如何互相反哺"
+  ],
+  "reactions": [
+    "黄天阔确认征地无麻烦后露出满意，对规划图和产业逻辑产生兴趣"
+  ],
+  "turning_point": "黄天阔从关心征地是否有怨言转为认真研究乡政府搬迁和三年产业规划",
+  "gain": "取得黄天阔对搬迁和产业规划的初步认可，获得继续说明细节的机会",
+  "cost": "把群众“觉悟很高”说得过满，若后续出现投诉将损伤黄老对其诚信的判断",
+  "relationship_changes": [
+    "李修远与黄天阔的关系从项目求助进入共同讨论发展规划；黄老开始以建设者而非单纯帮忙者看待他"
+  ],
+  "information_changes": [
+    "征地涉及五十亩、十五户；规划强调政府引导、企业投资、特色农业和红色教育"
+  ],
+  "character_state_changes": [
+    "李修远把基层强执行转译为上级可接受的群众发展叙事"
+  ],
+  "foreshadowing_created": [
+    "黄天阔将进一步评价规划可行性，并把李修远介绍给黄家成员"
+  ],
+  "foreshadowing_resolved": [
+    "上一章要向黄老汇报的计划正式展开"
+  ],
+  "world_rules_used": [
+    "向上级汇报既要提供真实项目进展，也会通过叙事选择突出群众收益和政治正当性"
+  ],
+  "ending_change": "黄天阔对规划产生兴趣，李修远获得继续展示三年蓝图的窗口",
+  "next_pressure": "回答黄天阔对规划可行性的判断并参加黄家晚餐",
+  "confidence": 0.86,
+  "status": "candidate_first_pass",
+  "independent_review": "pending",
+  "human_approved": false,
+  "training_eligible": false,
+  "notes": "完整非空正文首轮候选；本章正文非空行35（含章节分隔线，标题行另计为36）；不是独立二审，不进入正式训练库。"
+}

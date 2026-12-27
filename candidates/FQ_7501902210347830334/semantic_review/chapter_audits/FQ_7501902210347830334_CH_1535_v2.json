@@ -1,0 +1,58 @@
+{
+  "schema_version": "semantic_chapter_card.v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_1535",
+  "chapter_no": 1535,
+  "chapter_title": "第1535章 人傻钱多",
+  "source_refs": [
+    {
+      "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+      "source_blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+      "start_line": 128531,
+      "end_line": 128617,
+      "read_scope": "full_nonblank_lines"
+    }
+  ],
+  "chapter_goal": "完成东大地十五户签约并把周晋的资金信心引向龙挂沟乡未来开发",
+  "protagonist_desire": "让少数拒签者不再拖延，同时寻找能承接乡政府搬迁和商业开发的投资人",
+  "protagonist_choice": "对两户拒签者公开要求派出所排查并以立威相威胁；在杨永新求情后让其签字；催问第一批征地款并盘算周晋的资金",
+  "obstacle": "两户拒签可能形成示范效应，周晋又可能把两千万带回省城",
+  "opposing_force": "村民拖延、越级上访风险和林海洲对资金的卡控",
+  "actions": [
+    "借派出所和既往纠纷调查震慑两户拒签者",
+    "接受杨永新带人劝说，表面强硬、实际给两户留出和平签字出口",
+    "确认第一批征地款已到账并开始考虑乡政府搬迁、商业开发和周晋的资金"
+  ],
+  "reactions": [
+    "十三户先签带动羊群效应；两户在压力下服软；杨永新接受李修远以其面子换取村民服从"
+  ],
+  "turning_point": "十五户全部签字，李修远把征地从村民争议转成下一轮规划和资金问题",
+  "gain": "获得完整征地合同、第一批款项进账的预期和一个可继续使用的组织样板",
+  "cost": "以立威和派出所监控为手段，留下行政霸道和村民惧怕的隐患",
+  "relationship_changes": [
+    "李修远与杨永新在征地执行上形成互相配合；周晋从外来投资人变成可被引导的资金来源"
+  ],
+  "information_changes": [
+    "十五户全部签字；第一批征地款已到账；龙挂沟乡搬迁和商业开发需要新投资"
+  ],
+  "character_state_changes": [
+    "李修远把群众工作和项目资本化连接起来，开始把周晋纳入乡镇发展算盘"
+  ],
+  "foreshadowing_created": [
+    "周晋会成为龙挂沟乡投资候选人；西燕县高铁配套招标将给他错误自信"
+  ],
+  "foreshadowing_resolved": [
+    "八倍与九倍差异导致的拒签危机被压下"
+  ],
+  "world_rules_used": [
+    "基层签约既受政策补偿影响，也受带头签字、时间压力和治安权力影响"
+  ],
+  "ending_change": "十五户统一签字，李修远转身思考如何把未来工程和周晋的资金留下",
+  "next_pressure": "招标公告发布后诱导周晋关注龙挂沟乡三年规划",
+  "confidence": 0.86,
+  "status": "candidate_first_pass",
+  "independent_review": "pending",
+  "human_approved": false,
+  "training_eligible": false,
+  "notes": "完整非空正文首轮候选；本章正文非空行42（含章节分隔线，标题行另计为43）；不是独立二审，不进入正式训练库。"
+}

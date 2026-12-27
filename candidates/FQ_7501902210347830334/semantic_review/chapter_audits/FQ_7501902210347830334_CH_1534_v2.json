@@ -1,0 +1,58 @@
+{
+  "schema_version": "semantic_chapter_card.v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_1534",
+  "chapter_no": 1534,
+  "chapter_title": "第1534章 公平",
+  "source_refs": [
+    {
+      "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+      "source_blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+      "start_line": 128454,
+      "end_line": 128530,
+      "read_scope": "full_nonblank_lines"
+    }
+  ],
+  "chapter_goal": "在征地补偿比较被公开后保住高铁站建设和签约大局",
+  "protagonist_desire": "用政策解释与发展前景压住八倍与九倍的差异，同时让村民尽快签字",
+  "protagonist_choice": "承认土地补偿费存在差异，解释土地属于集体并强调自己争取到八倍；以高铁站可能变更和乡镇发展责任施压，最终把村集体留成从百分之二十降到百分之十",
+  "obstacle": "村民拿向阳村九倍补偿作比较，认为同样占地却不公平",
+  "opposing_force": "林海洲制造的差别待遇和村民对失地后生计的担忧",
+  "actions": [
+    "说明土地补偿与安置补助的归属和倍数，拒绝承诺再向西燕县加码",
+    "把高铁站能否落地、龙挂沟乡发展机会和村民利益绑定起来",
+    "现场拍板提高个人分配比例，并要求杨永新和村集体执行"
+  ],
+  "reactions": [
+    "村民从骚动转为害怕高铁站落空，杨永新当场表示服从；反对者失去继续争辩的空间"
+  ],
+  "turning_point": "李修远把八倍土地补偿改为村集体留百分之十、个人得百分之九十，形成最终方案",
+  "gain": "用分配结构让八倍方案具备可接受性并保住征地时限",
+  "cost": "把乡镇发展成败和十五户村民的签约责任公开绑定，后续若项目变化将承担反噬",
+  "relationship_changes": [
+    "李修远与杨永新形成执行同盟；村民从质疑转向被迫接受其最终方案"
+  ],
+  "information_changes": [
+    "八倍土地补偿、五倍安置补助；村集体留成由二成降至一成"
+  ],
+  "character_state_changes": [
+    "李修远从说服群众转为以行政威信、发展叙事和最后让利混合推进签约"
+  ],
+  "foreshadowing_created": [
+    "剩余两户可能拒签；第一批征地款和后续乡政府搬迁征地将检验这套方法"
+  ],
+  "foreshadowing_resolved": [
+    "上一章提出的补偿公平危机得到一个可执行但强硬的解决方案"
+  ],
+  "world_rules_used": [
+    "土地补偿归集体、安置补助归个人的政策区分可以成为基层谈判的杠杆"
+  ],
+  "ending_change": "李修远给出最终分配方案并警告阻碍发展者，十五户村民被推到签字选择前",
+  "next_pressure": "处理带头签字、拒签和第一批征地款到账",
+  "confidence": 0.86,
+  "status": "candidate_first_pass",
+  "independent_review": "pending",
+  "human_approved": false,
+  "training_eligible": false,
+  "notes": "完整非空正文首轮候选；本章正文非空行37（含章节分隔线，标题行另计为38）；不是独立二审，不进入正式训练库。"
+}

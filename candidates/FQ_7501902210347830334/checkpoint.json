@@ -1681,7 +1681,7 @@
   ],
   "source_coverage": "1764/1764",
   "status": "partial",
-  "next_action": "semantic review and arc/story-level consolidation for chapters 1371–1764",
+  "next_action": "semantic review and arc/story-level consolidation for chapters 1551–1764",
   "version": "gpt-6.2-astra-ultra-structural-preparse-v1",
   "last_update": "2026-12-28",
   "metadata_conflicts": [
@@ -1689,26 +1689,26 @@
     "source_header_title_alias"
   ],
   "verification_note": "第1–1764章均有章节卡与独立源边界核验，结构覆盖100%；第91–1764章结构字段为预解析，semantic_review_required，不能标completed。",
-  "semantic_primary_audited_through": 1530,
-  "semantic_primary_audited_count": 1440,
-  "semantic_primary_remaining": 234,
+  "semantic_primary_audited_through": 1550,
+  "semantic_primary_audited_count": 1460,
+  "semantic_primary_remaining": 214,
   "semantic_primary_failed": 0,
-  "last_semantic_batch": "1511-1530",
+  "last_semantic_batch": "1531-1550",
   "last_semantic_commit": "c76501bd067041c266f632b40e2c31304896af6d",
   "semantic_review_status": "primary_source_evidence_audit_partial",
   "independent_review": "pending",
-  "last_semantic_source_read_scope": "1511–1530：逐章读取全部非空正文；0空正文；含标题的非空总行数803，其中正文783；不是抽样。",
+  "last_semantic_source_read_scope": "1531–1550：逐章读取全部非空正文；0空正文；含标题与章节分隔线的非空总行数788，其中正文（按既有统计口径）768；不是抽样。",
   "training_eligible": false,
   "human_approved": false,
   "updated_at": "2026-12-28T00:00:00Z",
-  "last_semantic_card_path": "candidates/FQ_7501902210347830334/semantic_review/chapters1511_1530_semantic_cards_v2.jsonl",
-  "last_semantic_batch_path": "candidates/FQ_7501902210347830334/semantic_review/batch_1511_1530.json",
-  "last_semantic_nonblank_line_total": 803,
-  "last_semantic_source_line_range": "126575-128199",
+  "last_semantic_card_path": "candidates/FQ_7501902210347830334/semantic_review/chapters1531_1550_semantic_cards_v2.jsonl",
+  "last_semantic_batch_path": "candidates/FQ_7501902210347830334/semantic_review/batch_1531_1550.json",
+  "last_semantic_nonblank_line_total": 788,
+  "last_semantic_source_line_range": "128201-129796",
   "last_semantic_failed_chapters": [],
   "unreviewed_in_preparse_range_after_this_batch": {
-    "first": 1531,
+    "first": 1551,
     "last": 1764,
-    "count": 234
+    "count": 214
   }
 }

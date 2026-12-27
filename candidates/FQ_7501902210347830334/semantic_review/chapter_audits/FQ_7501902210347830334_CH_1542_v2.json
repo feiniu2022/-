@@ -1,0 +1,58 @@
+{
+  "schema_version": "semantic_chapter_card.v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_1542",
+  "chapter_no": 1542,
+  "chapter_title": "第1542章 不能让你们难做",
+  "source_refs": [
+    {
+      "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+      "source_blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+      "start_line": 129064,
+      "end_line": 129148,
+      "read_scope": "full_nonblank_lines"
+    }
+  ],
+  "chapter_goal": "为站前新区争取规划手续，同时以归还车辆和维护旧班子名声巩固县内关系",
+  "protagonist_desire": "让旧部不因自己调离而承担越权或公车使用的政治风险",
+  "protagonist_choice": "把霸道车归还中心镇；分别与旧班子和陈广大、王永华吃饭，先谈车辆和关系，再准备透露三年规划工程",
+  "obstacle": "龙挂沟乡离县城远，旧部愿意留车但可能被邢泽林或其他人抓住把柄；新工程又需要可靠企业",
+  "opposing_force": "公车使用的合规压力和旧部对李修远的依赖",
+  "actions": [
+    "坚持把借来的霸道车交回中心镇，说明路已修、继续使用会给张兴东等人留下压力",
+    "和中心镇旧部吃饭，拒绝继续占用车辆并安抚他们的忠诚",
+    "转赴陈广大、王永华饭局，准备听取他们对大项目的承受能力"
+  ],
+  "reactions": [
+    "张兴东等人因李修远替他们考虑而感动；陈广大、王永华恭敬接待并等待新项目消息"
+  ],
+  "turning_point": "李修远把还车从个人低调选择变成保护旧部、避免公车问题的关系动作，并正式转向招募开发企业",
+  "gain": "归还车辆、减少旧班子风险并为三年规划找到两家潜在承包企业",
+  "cost": "失去可靠霸道车的便利，后续往返乡里更辛苦；企业一旦失败会把风险与自己绑定",
+  "relationship_changes": [
+    "李修远与中心镇旧部维持感情但不再占用公共资源；陈广大、王永华把李修远视为下一轮项目来源"
+  ],
+  "information_changes": [
+    "霸道车归还中心镇；乡政府搬迁和商业开发尚未正式立项；陈、王将获知规划"
+  ],
+  "character_state_changes": [
+    "李修远把廉洁形象和关系维护同时纳入项目治理"
+  ],
+  "foreshadowing_created": [
+    "陈广大、王永华将面对三四千万前期投资选择；李修远会用新项目考验两人的忠诚和能力"
+  ],
+  "foreshadowing_resolved": [
+    "上一章决定归还霸道车得到落实"
+  ],
+  "world_rules_used": [
+    "基层干部的公共资源使用不仅是个人问题，也会给原单位和旧部留下可被追责的把柄"
+  ],
+  "ending_change": "李修远把车钥匙交还中心镇，随后进入与两家企业谈未来大项目的饭局",
+  "next_pressure": "向陈广大和王永华披露三年规划的投资规模",
+  "confidence": 0.86,
+  "status": "candidate_first_pass",
+  "independent_review": "pending",
+  "human_approved": false,
+  "training_eligible": false,
+  "notes": "完整非空正文首轮候选；本章正文非空行41（含章节分隔线，标题行另计为42）；不是独立二审，不进入正式训练库。"
+}

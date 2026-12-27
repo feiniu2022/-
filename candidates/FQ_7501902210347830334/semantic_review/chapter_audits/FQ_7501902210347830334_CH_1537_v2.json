@@ -1,0 +1,58 @@
+{
+  "schema_version": "semantic_chapter_card.v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_1537",
+  "chapter_no": 1537,
+  "chapter_title": "第1537章 人好",
+  "source_refs": [
+    {
+      "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+      "source_blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+      "start_line": 128681,
+      "end_line": 128753,
+      "read_scope": "full_nonblank_lines"
+    }
+  ],
+  "chapter_goal": "维持对周晋投资请求的表面善意，并让其通过梅林村实绩自行相信龙挂沟乡前景",
+  "protagonist_desire": "让周晋主动把钱和能力带进来，同时不在苏子莹面前显出设局意图",
+  "protagonist_choice": "向苏子莹解释拒绝是为周晋着想；让周晋先看梅林村；同步为乡里规划争取规划局支持",
+  "obstacle": "苏子莹愿意让表哥投资，周晋却要验证李修远的规划是否只是吹嘘",
+  "opposing_force": "亲属信任、项目风险和周晋对自身能力的错误判断",
+  "actions": [
+    "用投资回报周期和风险为由向苏子莹解释拒绝，留下未来答应的理由",
+    "让周晋去梅林村实地查看，不主动陪同或替他包装成绩",
+    "完成与县规划局、陈广大和王永华的饭局联系，推进未来工程资源"
+  ],
+  "reactions": [
+    "苏子莹认定李修远“人好”并支持表哥投资；村民以李修远的功劳热情接待周晋；周晋看到前后对比后受到震撼"
+  ],
+  "turning_point": "周晋在梅林村看到从污染破败到花香如海的真实变化，开始相信李修远有能力兑现北方第一乡镇的规划",
+  "gain": "获得周晋基于现场实绩的投资信心和县级规划支持的预备关系",
+  "cost": "周晋开始把李修远当成能带他赚钱和提升形象的亲属，期待进一步上升",
+  "relationship_changes": [
+    "苏子莹从支持拒绝转为支持表哥投资；周晋对李修远的崇拜和依赖增加；县规划局对乡里工作表态支持"
+  ],
+  "information_changes": [
+    "梅林村改造有真实荣誉和群众口碑；乡政府搬迁与产业规划仍待正式文件"
+  ],
+  "character_state_changes": [
+    "李修远借已完成的政绩为尚未落地的三年规划背书"
+  ],
+  "foreshadowing_created": [
+    "周晋会以梅林村为证据继续要求投资；三年规划需要实力企业而非只靠关系"
+  ],
+  "foreshadowing_resolved": [
+    "周晋对规划是否吹牛的疑虑被梅林村现场部分消除"
+  ],
+  "world_rules_used": [
+    "已完成的示范项目可以成为基层招商的信用抵押，但不能替代新项目的资金和运营能力"
+  ],
+  "ending_change": "周晋被梅林村的真实成果说服，李修远获得让他继续靠近乡里项目的空间",
+  "next_pressure": "推进全乡特色农业和商业开发，同时应对西燕县财政与林海洲的反应",
+  "confidence": 0.86,
+  "status": "candidate_first_pass",
+  "independent_review": "pending",
+  "human_approved": false,
+  "training_eligible": false,
+  "notes": "完整非空正文首轮候选；本章正文非空行35（含章节分隔线，标题行另计为36）；不是独立二审，不进入正式训练库。"
+}
