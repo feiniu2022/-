@@ -1,0 +1,56 @@
+{
+  "schema_version": "semantic_chapter_card.v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_1507",
+  "chapter_no": 1507,
+  "chapter_title": "一会我亲自打电话",
+  "source_refs": [
+    {
+      "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+      "source_blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+      "start_line": 126257,
+      "end_line": 126327,
+      "read_scope": "full_nonblank_lines"
+    }
+  ],
+  "chapter_goal": "用有故事、有数据的汇报争取县里批准三年规划和资金政策",
+  "protagonist_desire": "让县领导理解龙挂沟乡的贫困根源及高铁带来的窗口",
+  "protagonist_choice": "不只念材料，而是从乡镇困境、两位老同志和高铁站讲起，提出完整产业方案",
+  "obstacle": "方案需要县里资金、政策和西燕县配合，林海洲已明确不愿承担责任",
+  "opposing_force": "龙挂沟乡发展诉求与县域财政、跨县配套的现实矛盾",
+  "actions": [
+    "以交通不便、缺煤和人口困境开场，再讲两位老前辈促成站址的背景",
+    "提出搬迁乡政府、旅游后花园、商业开发反哺产业的完整闭环",
+    "核对本章涉及的人员、手续或现场变化"
+  ],
+  "reactions": [
+    "县领导被叙事和规划吸引，林海洲则抱怨配套合作和张兴国不配合"
+  ],
+  "turning_point": "汇报从一份地方规划升级成全县可见的发展方案",
+  "gain": "县领导愿意继续听并考虑政策资金支持",
+  "cost": "方案一旦获支持，龙挂沟乡必须兑现大量建设承诺",
+  "relationship_changes": [
+    "云彦昌对李修远的欣赏公开化；林海洲防御性增强"
+  ],
+  "information_changes": [
+    "高铁十分钟可达市区、四十五分钟联系省城，旅游客源可扩展"
+  ],
+  "character_state_changes": [
+    "李修远掌握用叙事争取体制资源的主动权"
+  ],
+  "foreshadowing_created": [
+    "县领导将就资金、配套和林海洲态度表决"
+  ],
+  "foreshadowing_resolved": [],
+  "world_rules_used": [
+    "体制内人情、跨县资源争夺与基层财政约束共同决定项目和晋升"
+  ],
+  "ending_change": "汇报从一份地方规划升级成全县可见的发展方案",
+  "next_pressure": "回答县领导质疑并争取形成集体支持",
+  "confidence": 0.86,
+  "status": "candidate_first_pass",
+  "independent_review": "pending",
+  "human_approved": false,
+  "training_eligible": false,
+  "notes": "完整非空正文首轮候选；本章正文非空行34（含标题35）；不是独立二审，不进入正式训练库。"
+}

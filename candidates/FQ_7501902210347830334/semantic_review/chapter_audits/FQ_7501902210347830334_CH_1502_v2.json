@@ -1,0 +1,56 @@
+{
+  "schema_version": "semantic_chapter_card.v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_1502",
+  "chapter_no": 1502,
+  "chapter_title": "都是青年才俊",
+  "source_refs": [
+    {
+      "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+      "source_blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+      "start_line": 125826,
+      "end_line": 125910,
+      "read_scope": "full_nonblank_lines"
+    }
+  ],
+  "chapter_goal": "借县里饭局为乡班子调整寻找支持者",
+  "protagonist_desire": "让王万禾、梁丽等人进入更合适岗位并减少县内阻力",
+  "protagonist_choice": "安排县委办和组织部门饭局，先向沈庆丰、李博阳等人释放人事信号",
+  "obstacle": "副书记等岗位需要县委组织认可，张兴国可能借机掣肘",
+  "opposing_force": "县级人事网络与龙挂沟乡自主用人意愿的碰撞",
+  "actions": [
+    "在饭局中讨论高铁站和龙挂沟乡发展，但不提前摊开全部人事方案",
+    "观察沈庆丰、李博阳和县政府领导对乡里提拔的态度",
+    "核对本章涉及的人员、手续或现场变化"
+  ],
+  "reactions": [
+    "县里几位领导对李修远的安排保持友好，张兴国被边缘化的迹象出现"
+  ],
+  "turning_point": "李修远发现县级支持可通过组织关系和顺水人情逐步凑齐",
+  "gain": "为乡班子补缺争取多方默契",
+  "cost": "人事安排将让张兴国感到被排除并可能反弹",
+  "relationship_changes": [
+    "李修远与县组织部门关系加深；张兴国的政治孤立显现"
+  ],
+  "information_changes": [
+    "王万禾提拔后将空出副书记；梁丽具备组织工作和关系优势"
+  ],
+  "character_state_changes": [
+    "李修远把县级饭局当作正式汇报前的人事准备场"
+  ],
+  "foreshadowing_created": [
+    "梁丽可能主动争取组织委员，沈庆丰将成为关键支持者"
+  ],
+  "foreshadowing_resolved": [],
+  "world_rules_used": [
+    "体制内人情、跨县资源争夺与基层财政约束共同决定项目和晋升"
+  ],
+  "ending_change": "李修远发现县级支持可通过组织关系和顺水人情逐步凑齐",
+  "next_pressure": "在饭局和登门拜访中敲定组织人选",
+  "confidence": 0.86,
+  "status": "candidate_first_pass",
+  "independent_review": "pending",
+  "human_approved": false,
+  "training_eligible": false,
+  "notes": "完整非空正文首轮候选；本章正文非空行41（含标题42）；不是独立二审，不进入正式训练库。"
+}

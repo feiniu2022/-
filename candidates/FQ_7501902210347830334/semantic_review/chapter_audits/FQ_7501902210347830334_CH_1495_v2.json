@@ -1,0 +1,56 @@
+{
+  "schema_version": "semantic_chapter_card.v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_1495",
+  "chapter_no": 1495,
+  "chapter_title": "未来在大家手里",
+  "source_refs": [
+    {
+      "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+      "source_blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+      "start_line": 125245,
+      "end_line": 125321,
+      "read_scope": "full_nonblank_lines"
+    }
+  ],
+  "chapter_goal": "把领导小会形成的共识转化为干部愿意承担的行动承诺",
+  "protagonist_desire": "获得本地干部特别是王万禾的主动投入，并安排未来班子",
+  "protagonist_choice": "延长会议边吃边谈，接受提问后公开认可王万禾的担当并考虑提拔",
+  "obstacle": "建设涉及所有人的生活，只有口号没有本地干部带头会失去执行力",
+  "opposing_force": "本地利益、干部责任和发展机会的共同考验",
+  "actions": [
+    "回应梁丽等人对街道和群众影响的担忧，要求大家把握一次性窗口",
+    "让干部表达对高铁、搬迁和产业发展的看法，观察谁真正愿意承担责任",
+    "核对本章涉及的人员、手续或现场变化"
+  ],
+  "reactions": [
+    "王万禾表态愿为家乡冲锋陷阵，其他本地干部受到感染"
+  ],
+  "turning_point": "王万禾从普通乡长人选变成可代表本地、愿意为发展负责的核心人选",
+  "gain": "获得本地班子主动承担建设的政治资本",
+  "cost": "提拔王万禾会改变乡内权力分配并带来更多期待",
+  "relationship_changes": [
+    "李修远与王万禾形成知己式互信；干部对集体目标认同上升"
+  ],
+  "information_changes": [
+    "发展成败取决于本地干部执行，而不只是规划文本"
+  ],
+  "character_state_changes": [
+    "李修远发现可以用发展承诺完成班子重组"
+  ],
+  "foreshadowing_created": [
+    "王万禾提拔和下午全乡大会成为紧邻行动"
+  ],
+  "foreshadowing_resolved": [],
+  "world_rules_used": [
+    "体制内人情、跨县资源争夺与基层财政约束共同决定项目和晋升"
+  ],
+  "ending_change": "王万禾从普通乡长人选变成可代表本地、愿意为发展负责的核心人选",
+  "next_pressure": "完成全乡动员，并处理西燕县和林海洲的反应",
+  "confidence": 0.86,
+  "status": "candidate_first_pass",
+  "independent_review": "pending",
+  "human_approved": false,
+  "training_eligible": false,
+  "notes": "完整非空正文首轮候选；本章正文非空行37（含标题38）；不是独立二审，不进入正式训练库。"
+}

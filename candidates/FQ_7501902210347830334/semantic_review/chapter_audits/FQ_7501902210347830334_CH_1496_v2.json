@@ -1,0 +1,56 @@
+{
+  "schema_version": "semantic_chapter_card.v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_1496",
+  "chapter_no": 1496,
+  "chapter_title": "问他要不要来参会？",
+  "source_refs": [
+    {
+      "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+      "source_blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+      "start_line": 125322,
+      "end_line": 125416,
+      "read_scope": "full_nonblank_lines"
+    }
+  ],
+  "chapter_goal": "完成全乡动员并将西燕县配套压力纳入后续安排",
+  "protagonist_desire": "让龙挂沟乡先统一行动，同时不被林海洲用跨县协作拖住",
+  "protagonist_choice": "下午主持全乡会议，接听王安电话并以合作姿态反向要求西燕县配合",
+  "obstacle": "西燕县对站址和配套不满，林海洲把怒气转嫁给王安",
+  "opposing_force": "林海洲的县长权力与龙挂沟乡独立推进之间的冲突",
+  "actions": [
+    "在大会上公布三年规划和高铁配套方向，要求各村和站所进入执行状态",
+    "接到王安电话后明确龙挂沟乡将按自身计划推进，要求西燕县做好配合",
+    "核对本章涉及的人员、手续或现场变化"
+  ],
+  "reactions": [
+    "村干部和站所被动员起来；林海洲听取汇报后恼怒并赶到会议现场"
+  ],
+  "turning_point": "西燕县试图以领导压力约束龙挂沟乡，却反而暴露双方执行节奏不一致",
+  "gain": "龙挂沟乡获得先行部署的时间优势",
+  "cost": "与林海洲的公开冲突加深，跨县协作更难",
+  "relationship_changes": [
+    "李修远与林海洲对抗公开化；王安夹在两方之间受压"
+  ],
+  "information_changes": [
+    "龙挂沟乡将同步推进征地、规划和搬迁准备；西燕县需承担配套"
+  ],
+  "character_state_changes": [
+    "李修远从乡内动员者变成跨县项目的主动方"
+  ],
+  "foreshadowing_created": [
+    "西燕县可能以征地和配套资金拖延"
+  ],
+  "foreshadowing_resolved": [],
+  "world_rules_used": [
+    "体制内人情、跨县资源争夺与基层财政约束共同决定项目和晋升"
+  ],
+  "ending_change": "西燕县试图以领导压力约束龙挂沟乡，却反而暴露双方执行节奏不一致",
+  "next_pressure": "用一页式规划向全乡说明冻结、停止和严禁的执行边界",
+  "confidence": 0.86,
+  "status": "candidate_first_pass",
+  "independent_review": "pending",
+  "human_approved": false,
+  "training_eligible": false,
+  "notes": "完整非空正文首轮候选；本章正文非空行46（含标题47）；不是独立二审，不进入正式训练库。"
+}

@@ -1,0 +1,56 @@
+{
+  "schema_version": "semantic_chapter_card.v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_1508",
+  "chapter_no": 1508,
+  "chapter_title": "建了还不如不建，不建还不行",
+  "source_refs": [
+    {
+      "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+      "source_blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+      "start_line": 126328,
+      "end_line": 126402,
+      "read_scope": "full_nonblank_lines"
+    }
+  ],
+  "chapter_goal": "让县领导当场认可搬迁和三年规划，并迫使西燕县接受配套责任",
+  "protagonist_desire": "把高铁站变成龙挂沟乡长期发展的政策和资金支点",
+  "protagonist_choice": "完整说明搬迁、商业、旅游和产业反哺逻辑，接受县领导逐一表态",
+  "obstacle": "西燕县出钱出力却无法获得主要收益，林海洲强烈不满",
+  "opposing_force": "跨县项目收益与成本错配",
+  "actions": [
+    "说明新乡政府和站前配套如何达到标准，并把商业开发资金反哺旅游农业",
+    "强调高铁带来的客流和龙挂沟乡的后花园定位",
+    "核对本章涉及的人员、手续或现场变化"
+  ],
+  "reactions": [
+    "云彦昌、王启东和张景辉公开支持；林海洲被迫承认项目难以拒绝"
+  ],
+  "turning_point": "县领导集体从听方案转为公开表态支持，林海洲陷入建与不建都吃亏的局面",
+  "gain": "取得县级政策、资金和协调支持的共识",
+  "cost": "西燕县怨气无法消除，后续征地和配套谈判更艰难",
+  "relationship_changes": [
+    "李修远与县委县政府形成发展同盟；林海洲在县域博弈中被动"
+  ],
+  "information_changes": [
+    "龙挂沟乡定位为西川市后花园，站前开发可反哺产业"
+  ],
+  "character_state_changes": [
+    "李修远完成从乡内规划者到县域项目主导者的跃迁"
+  ],
+  "foreshadowing_created": [
+    "林海洲会通过张兴国施压或寻求市里干预"
+  ],
+  "foreshadowing_resolved": [],
+  "world_rules_used": [
+    "体制内人情、跨县资源争夺与基层财政约束共同决定项目和晋升"
+  ],
+  "ending_change": "县领导集体从听方案转为公开表态支持，林海洲陷入建与不建都吃亏的局面",
+  "next_pressure": "跟进专题会结果并处理张兴国被排除后的反应",
+  "confidence": 0.86,
+  "status": "candidate_first_pass",
+  "independent_review": "pending",
+  "human_approved": false,
+  "training_eligible": false,
+  "notes": "完整非空正文首轮候选；本章正文非空行36（含标题37）；不是独立二审，不进入正式训练库。"
+}

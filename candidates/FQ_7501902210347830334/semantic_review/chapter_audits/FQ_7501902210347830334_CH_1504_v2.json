@@ -1,0 +1,56 @@
+{
+  "schema_version": "semantic_chapter_card.v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_1504",
+  "chapter_no": 1504,
+  "chapter_title": "思想动态",
+  "source_refs": [
+    {
+      "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+      "source_blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+      "start_line": 126000,
+      "end_line": 126070,
+      "read_scope": "full_nonblank_lines"
+    }
+  ],
+  "chapter_goal": "确认梁丽是否真正愿意承担组织工作并完成候选人筛选",
+  "protagonist_desire": "选择既有能力又能与沈庆丰沟通的人，增强新班子执行力",
+  "protagonist_choice": "主动接待梁丽的思想汇报，暗示组织上将给她加担子",
+  "obstacle": "梁丽需要通过表态证明忠诚，李修远还要在她与张江之间取舍",
+  "opposing_force": "干部政治表态与实际能力、关系背景的综合判断",
+  "actions": [
+    "听梁丽从乡情、发展和组织工作角度汇报思想变化",
+    "结合她与沈庆丰的关系和工作能力，明确组织上会重用她",
+    "核对本章涉及的人员、手续或现场变化"
+  ],
+  "reactions": [
+    "梁丽主动把自己绑定到建设龙挂沟乡的目标，李修远确认她可承担组织岗位"
+  ],
+  "turning_point": "梁丽从普通专职副书记候选人转为组织委员的明确人选",
+  "gain": "得到一个愿意执行并能打通组织部门的干部",
+  "cost": "梁丽的晋升需要消耗沈庆丰的人情资源",
+  "relationship_changes": [
+    "李修远与梁丽形成更直接的政治同盟；沈庆丰的影响进入乡班子"
+  ],
+  "information_changes": [
+    "李修远已与沈庆丰沟通组织安排，梁丽将被加担子"
+  ],
+  "character_state_changes": [
+    "李修远用思想汇报完成对干部忠诚和能力的双重审查"
+  ],
+  "foreshadowing_created": [
+    "组织委员调整将在县委汇报中落地"
+  ],
+  "foreshadowing_resolved": [],
+  "world_rules_used": [
+    "体制内人情、跨县资源争夺与基层财政约束共同决定项目和晋升"
+  ],
+  "ending_change": "梁丽从普通专职副书记候选人转为组织委员的明确人选",
+  "next_pressure": "带王万禾进县委县政府正式汇报三年规划",
+  "confidence": 0.86,
+  "status": "candidate_first_pass",
+  "independent_review": "pending",
+  "human_approved": false,
+  "training_eligible": false,
+  "notes": "完整非空正文首轮候选；本章正文非空行34（含标题35）；不是独立二审，不进入正式训练库。"
+}

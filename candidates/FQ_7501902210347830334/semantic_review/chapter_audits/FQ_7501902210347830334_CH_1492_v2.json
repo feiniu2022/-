@@ -1,0 +1,56 @@
+{
+  "schema_version": "semantic_chapter_card.v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_1492",
+  "chapter_no": 1492,
+  "chapter_title": "三年规划",
+  "source_refs": [
+    {
+      "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+      "source_blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+      "start_line": 125020,
+      "end_line": 125108,
+      "read_scope": "full_nonblank_lines"
+    }
+  ],
+  "chapter_goal": "形成乡党委政府共同认可的政府搬迁和三年发展方案",
+  "protagonist_desire": "让县委书记和乡领导都把高铁站当作龙挂沟乡的长期发展机会",
+  "protagonist_choice": "向黄老、周老和云彦昌汇报，并临时召集乡领导开小会发放规划文件",
+  "obstacle": "规划需要多方协调，王志行回城安排和乡内干部心态尚未稳定",
+  "opposing_force": "乡政府搬迁的程序成本与旧干部利益纠葛",
+  "actions": [
+    "向黄老、周老和云彦昌通报站址结果，约定周一正式汇报",
+    "召开乡党委成员和政府领导小会，发放《乡政府驻地搬迁及三年规划》",
+    "核对本章涉及的人员、手续或现场变化"
+  ],
+  "reactions": [
+    "云彦昌承诺县里全力支持；干部看到搬迁文件后开始重新评估自身位置"
+  ],
+  "turning_point": "规划文件从个人设想变成乡领导集体需要面对的议题",
+  "gain": "取得县委书记的正式汇报时间并启动乡内统一意见",
+  "cost": "干部职位与乡政府搬迁将触动既有利益，王志行回城问题更复杂",
+  "relationship_changes": [
+    "云彦昌从知情转为公开支持；乡领导被纳入共同决策"
+  ],
+  "information_changes": [
+    "规划同时包含驻地搬迁、产业发展和高铁配套"
+  ],
+  "character_state_changes": [
+    "李修远由单线谋划转为组织化推进"
+  ],
+  "foreshadowing_created": [
+    "乡内大会将公布简化版三年规划"
+  ],
+  "foreshadowing_resolved": [],
+  "world_rules_used": [
+    "体制内人情、跨县资源争夺与基层财政约束共同决定项目和晋升"
+  ],
+  "ending_change": "规划文件从个人设想变成乡领导集体需要面对的议题",
+  "next_pressure": "在小会上解释贫困原因、高铁机会和搬迁必要性",
+  "confidence": 0.86,
+  "status": "candidate_first_pass",
+  "independent_review": "pending",
+  "human_approved": false,
+  "training_eligible": false,
+  "notes": "完整非空正文首轮候选；本章正文非空行43（含标题44）；不是独立二审，不进入正式训练库。"
+}

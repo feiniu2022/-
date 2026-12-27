@@ -1,0 +1,56 @@
+{
+  "schema_version": "semantic_chapter_card.v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_1498",
+  "chapter_no": 1498,
+  "chapter_title": "你还担心上他了？",
+  "source_refs": [
+    {
+      "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+      "source_blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+      "start_line": 125506,
+      "end_line": 125588,
+      "read_scope": "full_nonblank_lines"
+    }
+  ],
+  "chapter_goal": "完成乡内动员后准备县级汇报，并稳住西燕县配套责任",
+  "protagonist_desire": "让县委县政府认可龙挂沟乡方案，同时不让林海洲借配套问题反咬",
+  "protagonist_choice": "坚持先开大会统一执行，不因个别意见停下，并安排县级汇报材料",
+  "obstacle": "搬迁和征地会触及地方私利，西燕县又不愿承担配套投入",
+  "opposing_force": "多数发展利益与少数既得利益、跨县财政责任之间的冲突",
+  "actions": [
+    "把上午小会的决定转为全乡动员口径，强调个人利益服从整体发展",
+    "准备周一向县委县政府汇报乡政府搬迁、旅游和商业规划",
+    "核对本章涉及的人员、手续或现场变化"
+  ],
+  "reactions": [
+    "本地干部和群众被王万禾的讲话感染；林海洲对西燕县配套出钱更加抵触"
+  ],
+  "turning_point": "龙挂沟乡内部形成执行共识，外部阻力转向资金和责任分担",
+  "gain": "取得乡内行动一致并明确县级汇报目标",
+  "cost": "林海洲将把配套费用和跨县合作当作新的博弈点",
+  "relationship_changes": [
+    "王万禾成为本地动员核心；林海洲与李修远的政策冲突延伸到财政"
+  ],
+  "information_changes": [
+    "西燕县既要建站又不愿为黄塬县地界配套出钱"
+  ],
+  "character_state_changes": [
+    "李修远把乡内政治整合完成，下一步转向县域谈判"
+  ],
+  "foreshadowing_created": [
+    "县级专题汇报和西燕县资金争议"
+  ],
+  "foreshadowing_resolved": [],
+  "world_rules_used": [
+    "体制内人情、跨县资源争夺与基层财政约束共同决定项目和晋升"
+  ],
+  "ending_change": "龙挂沟乡内部形成执行共识，外部阻力转向资金和责任分担",
+  "next_pressure": "回县城准备汇报并处理干部任用",
+  "confidence": 0.86,
+  "status": "candidate_first_pass",
+  "independent_review": "pending",
+  "human_approved": false,
+  "training_eligible": false,
+  "notes": "完整非空正文首轮候选；本章正文非空行40（含标题41）；不是独立二审，不进入正式训练库。"
+}

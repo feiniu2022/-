@@ -1,0 +1,56 @@
+{
+  "schema_version": "semantic_chapter_card.v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_1503",
+  "chapter_no": 1503,
+  "chapter_title": "登门拜访",
+  "source_refs": [
+    {
+      "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+      "source_blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+      "start_line": 125911,
+      "end_line": 125999,
+      "read_scope": "full_nonblank_lines"
+    }
+  ],
+  "chapter_goal": "敲定乡组织人事安排并让关键县领导愿意放行",
+  "protagonist_desire": "把梁丽或合适人选安排到组织委员位置，保证班子执行力",
+  "protagonist_choice": "分别拜访沈庆丰等人，谈能力、关系与龙挂沟乡发展需要",
+  "obstacle": "组织岗位名额有限，多个候选人和县内关系需要平衡",
+  "opposing_force": "组织部门权力与地方发展用人的交换",
+  "actions": [
+    "向沈庆丰说明龙挂沟乡发展和人事需求，争取其对梁丽的认可",
+    "在饭局中确认县委、县政府几方票数和支持意向",
+    "核对本章涉及的人员、手续或现场变化"
+  ],
+  "reactions": [
+    "沈庆丰对梁丽的组织能力和关系表示认可；县里对李修远方案倾向支持"
+  ],
+  "turning_point": "组织委员人选从内部竞争变成李修远与沈庆丰可共同接受的安排",
+  "gain": "为梁丽进入核心班子取得组织口支持",
+  "cost": "人情交换会增加李修远对县里和相关干部的长期责任",
+  "relationship_changes": [
+    "李修远与沈庆丰形成互相借力；梁丽获得上升通道"
+  ],
+  "information_changes": [
+    "县委常委会的支持票数基本可凑齐"
+  ],
+  "character_state_changes": [
+    "李修远将项目成绩转化为班子人事影响力"
+  ],
+  "foreshadowing_created": [
+    "梁丽将来表态并获得明确加担子信号"
+  ],
+  "foreshadowing_resolved": [],
+  "world_rules_used": [
+    "体制内人情、跨县资源争夺与基层财政约束共同决定项目和晋升"
+  ],
+  "ending_change": "组织委员人选从内部竞争变成李修远与沈庆丰可共同接受的安排",
+  "next_pressure": "听取梁丽思想动态，确认她是否愿意承担组织工作",
+  "confidence": 0.86,
+  "status": "candidate_first_pass",
+  "independent_review": "pending",
+  "human_approved": false,
+  "training_eligible": false,
+  "notes": "完整非空正文首轮候选；本章正文非空行43（含标题44）；不是独立二审，不进入正式训练库。"
+}

@@ -1,0 +1,56 @@
+{
+  "schema_version": "semantic_chapter_card.v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_1501",
+  "chapter_no": 1501,
+  "chapter_title": "不走了",
+  "source_refs": [
+    {
+      "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+      "source_blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+      "start_line": 125743,
+      "end_line": 125825,
+      "read_scope": "full_nonblank_lines"
+    }
+  ],
+  "chapter_goal": "确定王志行去留并避免乡内两个副科岗位失控",
+  "protagonist_desire": "让王志行留下承担大建设，同时不被其回城诉求拖累",
+  "protagonist_choice": "听完王志行说明后接受其留下，带他赴县里饭局并观察张兴国态度",
+  "obstacle": "王志行没有县里关系，回城缺少实职岗位；留下又需重新分配权力",
+  "opposing_force": "干部个人出路与乡镇发展用人需求的矛盾",
+  "actions": [
+    "要求王志行把留下与否说清，确认他愿意为龙挂沟乡建设继续工作",
+    "带王志行参加县里饭局，侧面探听张兴国是否能帮忙",
+    "核对本章涉及的人员、手续或现场变化"
+  ],
+  "reactions": [
+    "王志行决定不走；张兴国对其回城请求推诿，李修远看清其态度"
+  ],
+  "turning_point": "王志行从准备离开转为主动留下，乡内只剩一个副书记岗位可安排",
+  "gain": "保留熟悉乡务的副科干部，减少交接成本",
+  "cost": "原先准备的两岗位人事布局被打乱",
+  "relationship_changes": [
+    "李修远与王志行形成暂时合作；张兴国与李修远的旧怨仍在"
+  ],
+  "information_changes": [
+    "王志行留下并不等于获得提拔；张兴国不愿为其回城出力"
+  ],
+  "character_state_changes": [
+    "李修远从清理旧班底转为按能力保留可用之人"
+  ],
+  "foreshadowing_created": [
+    "副书记岗位和组织委员人选将进入县里协调"
+  ],
+  "foreshadowing_resolved": [],
+  "world_rules_used": [
+    "体制内人情、跨县资源争夺与基层财政约束共同决定项目和晋升"
+  ],
+  "ending_change": "王志行从准备离开转为主动留下，乡内只剩一个副书记岗位可安排",
+  "next_pressure": "利用县里饭局争取沈庆丰支持人事调整",
+  "confidence": 0.86,
+  "status": "candidate_first_pass",
+  "independent_review": "pending",
+  "human_approved": false,
+  "training_eligible": false,
+  "notes": "完整非空正文首轮候选；本章正文非空行40（含标题41）；不是独立二审，不进入正式训练库。"
+}

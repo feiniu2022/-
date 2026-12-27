@@ -1,0 +1,56 @@
+{
+  "schema_version": "semantic_chapter_card.v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_1491",
+  "chapter_no": 1491,
+  "chapter_title": "叫什么名字不重要",
+  "source_refs": [
+    {
+      "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+      "source_blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+      "start_line": 124931,
+      "end_line": 125019,
+      "read_scope": "full_nonblank_lines"
+    }
+  ],
+  "chapter_goal": "把高铁站正式落地转化为龙挂沟乡的建设窗口，并清理乡内阻力",
+  "protagonist_desire": "趁站址确定立即统一乡内队伍、启动政府搬迁与发展规划",
+  "protagonist_choice": "通知全乡下午开会，先单独约谈王志行和林静雅并决定放人",
+  "obstacle": "乡内旧有派系和干部去留会拖慢即将开始的大建设",
+  "opposing_force": "高铁项目落地后的组织整顿与跨县利益冲突",
+  "actions": [
+    "确认省里把站址定在界岭乡向阳村、站名仍叫西燕站，并召集全乡干部准备统一部署",
+    "单独询问王志行、林静雅是否愿意回县，释放清理旧班底和启用新人的信号",
+    "核对本章涉及的人员、手续或现场变化"
+  ],
+  "reactions": [
+    "黄老确认向阳村站址；王志行对被放行又惊又喜；李修远把人事空缺视为发展筹码"
+  ],
+  "turning_point": "省里会议正式确定向阳村，李修远从争取站址转入乡镇建设执行",
+  "gain": "高铁站落地且可借机重组乡领导班子",
+  "cost": "必须在短时间内统一乡内意见并承担跨县配套压力",
+  "relationship_changes": [
+    "王志行、林静雅感到李修远愿意放行；李修远与黄老支持关系进一步确认"
+  ],
+  "information_changes": [
+    "站名采用西燕站；周一县里将听取龙挂沟乡规划"
+  ],
+  "character_state_changes": [
+    "李修远将政治胜利转成组织和发展布局"
+  ],
+  "foreshadowing_created": [
+    "乡政府搬迁与三年规划将进入正式会议"
+  ],
+  "foreshadowing_resolved": [],
+  "world_rules_used": [
+    "体制内人情、跨县资源争夺与基层财政约束共同决定项目和晋升"
+  ],
+  "ending_change": "省里会议正式确定向阳村，李修远从争取站址转入乡镇建设执行",
+  "next_pressure": "在乡党委政府小会上统一三年规划和搬迁方案",
+  "confidence": 0.86,
+  "status": "candidate_first_pass",
+  "independent_review": "pending",
+  "human_approved": false,
+  "training_eligible": false,
+  "notes": "完整非空正文首轮候选；本章正文非空行43（含标题44）；不是独立二审，不进入正式训练库。"
+}

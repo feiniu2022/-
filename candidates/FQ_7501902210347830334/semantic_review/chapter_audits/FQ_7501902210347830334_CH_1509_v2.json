@@ -1,0 +1,56 @@
+{
+  "schema_version": "semantic_chapter_card.v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_1509",
+  "chapter_no": 1509,
+  "chapter_title": "别给我耍滑头",
+  "source_refs": [
+    {
+      "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+      "source_blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+      "start_line": 126403,
+      "end_line": 126493,
+      "read_scope": "full_nonblank_lines"
+    }
+  ],
+  "chapter_goal": "确认县级支持落地并处理张兴国与林海洲的反弹",
+  "protagonist_desire": "让张兴国明白旧日靠山已失势，不再阻挠龙挂沟乡",
+  "protagonist_choice": "结束汇报后不回避张兴国，观察其等候姿态，同时让县领导自行处理其诉求",
+  "obstacle": "张兴国被排除出专题会，林海洲要求他找回面子并阻止县里绕过自己",
+  "opposing_force": "旧派系的失落与新发展同盟的权力重排",
+  "actions": [
+    "在专题会结束后面对等在门外的张兴国，保持不主动解释的姿态",
+    "林海洲电话要求张兴国抗议并承诺向市里反映县里不讲规矩",
+    "核对本章涉及的人员、手续或现场变化"
+  ],
+  "reactions": [
+    "张兴国先向林海洲诉苦，林海洲嘴硬却只能考虑联系云彦昌"
+  ],
+  "turning_point": "张兴国从可借力的副县长变成需要安抚、但无法决定项目方向的边缘力量",
+  "gain": "看清旧派系的实际能力边界",
+  "cost": "张兴国可能把人事和会议争议升级为县域对抗",
+  "relationship_changes": [
+    "林海洲与张兴国互相依赖却都缺乏筹码；李修远与张兴国对立加剧"
+  ],
+  "information_changes": [
+    "专题会获得县领导支持，张兴国未被邀请成为权力信号"
+  ],
+  "character_state_changes": [
+    "李修远的县级支持已经超过林海洲对乡镇的直接控制"
+  ],
+  "foreshadowing_created": [
+    "张兴国将当面向云彦昌汇报，李修远可能被迫在场"
+  ],
+  "foreshadowing_resolved": [],
+  "world_rules_used": [
+    "体制内人情、跨县资源争夺与基层财政约束共同决定项目和晋升"
+  ],
+  "ending_change": "张兴国从可借力的副县长变成需要安抚、但无法决定项目方向的边缘力量",
+  "next_pressure": "在云彦昌办公室处理张兴国的当面汇报",
+  "confidence": 0.86,
+  "status": "candidate_first_pass",
+  "independent_review": "pending",
+  "human_approved": false,
+  "training_eligible": false,
+  "notes": "完整非空正文首轮候选；本章正文非空行44（含标题45）；不是独立二审，不进入正式训练库。"
+}

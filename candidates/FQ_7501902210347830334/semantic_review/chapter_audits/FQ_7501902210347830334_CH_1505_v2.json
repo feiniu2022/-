@@ -1,0 +1,56 @@
+{
+  "schema_version": "semantic_chapter_card.v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_1505",
+  "chapter_no": 1505,
+  "chapter_title": "竞争更激烈了",
+  "source_refs": [
+    {
+      "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+      "source_blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+      "start_line": 126071,
+      "end_line": 126161,
+      "read_scope": "full_nonblank_lines"
+    }
+  ],
+  "chapter_goal": "完成梁丽任用准备并带王万禾参加县级三年规划专题汇报",
+  "protagonist_desire": "让王万禾和梁丽各得其位，同时在县里公开展示龙挂沟乡方案",
+  "protagonist_choice": "明示梁丽会被提拔，安排她顺路送苏子莹，再带王万禾进县政府",
+  "obstacle": "组织委员岗位竞争和县级领导对乡方案的判断同时推进",
+  "opposing_force": "干部竞争、上下级关系和项目汇报的叠加压力",
+  "actions": [
+    "向梁丽明确‘加担子’就是组织重用，要求她做好表态和执行准备",
+    "安排梁丽与苏子莹同行，处理关系与信任细节后带王万禾赴县委",
+    "核对本章涉及的人员、手续或现场变化"
+  ],
+  "reactions": [
+    "梁丽正式表态拥护李修远；王万禾在县政府受到熟人目光和陌生环境压力"
+  ],
+  "turning_point": "乡内人事承诺转成县级正式汇报前的公开行动",
+  "gain": "稳住梁丽并让王万禾进入县领导视野",
+  "cost": "候选竞争更激烈，张兴国等边缘人物的心理反弹加大",
+  "relationship_changes": [
+    "梁丽明确站队；王万禾开始进入县级政治场域"
+  ],
+  "information_changes": [
+    "县级专题汇报由云彦昌、王启东、谷凡蕾、沈庆丰等参加"
+  ],
+  "character_state_changes": [
+    "李修远开始让本地班子成员接受县级检验"
+  ],
+  "foreshadowing_created": [
+    "专题汇报会将决定规划和人事的实际支持力度"
+  ],
+  "foreshadowing_resolved": [],
+  "world_rules_used": [
+    "体制内人情、跨县资源争夺与基层财政约束共同决定项目和晋升"
+  ],
+  "ending_change": "乡内人事承诺转成县级正式汇报前的公开行动",
+  "next_pressure": "在汇报会上以故事和方案争取县领导拍板",
+  "confidence": 0.86,
+  "status": "candidate_first_pass",
+  "independent_review": "pending",
+  "human_approved": false,
+  "training_eligible": false,
+  "notes": "完整非空正文首轮候选；本章正文非空行44（含标题45）；不是独立二审，不进入正式训练库。"
+}

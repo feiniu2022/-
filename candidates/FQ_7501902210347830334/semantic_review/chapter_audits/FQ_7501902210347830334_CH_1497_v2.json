@@ -1,0 +1,56 @@
+{
+  "schema_version": "semantic_chapter_card.v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_1497",
+  "chapter_no": 1497,
+  "chapter_title": "冻结、停止、严禁",
+  "source_refs": [
+    {
+      "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+      "source_blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+      "start_line": 125417,
+      "end_line": 125505,
+      "read_scope": "full_nonblank_lines"
+    }
+  ],
+  "chapter_goal": "以可执行的村级政策锁定高铁配套征地和建设秩序",
+  "protagonist_desire": "防止突击建房、补栽青苗和虚报附着物抬高征地成本",
+  "protagonist_choice": "公布冻结范围、停止违规建设并严禁新增补偿对象，按陆平野普查数据核定",
+  "obstacle": "征地涉及群众利益，若规则不清会引发抢建、争议和执行失控",
+  "opposing_force": "高铁征地的利益诱惑与基层治理的执行压力",
+  "actions": [
+    "向各村公布冻结、停止、严禁的征地纪律和既有普查数据口径",
+    "要求村干部把规则传达给群众并准备应对个别违规者",
+    "核对本章涉及的人员、手续或现场变化"
+  ],
+  "reactions": [
+    "村干部接受统一口径，李修远明确必要时会强硬执法"
+  ],
+  "turning_point": "高铁项目从动员口号进入以数据和禁令保护征地公平的阶段",
+  "gain": "锁定补偿基线并减少临时抢建、抢栽带来的成本风险",
+  "cost": "强硬政策可能损害部分群众短期利益，需要后续解释和安抚",
+  "relationship_changes": [
+    "李修远与陆平野的工作配合被进一步确认；村干部服从度提高"
+  ],
+  "information_changes": [
+    "征地以陆平野前期普查为准，违规新建、改扩建和补栽不计入"
+  ],
+  "character_state_changes": [
+    "李修远将发展愿景落实为可审计的基层规则"
+  ],
+  "foreshadowing_created": [
+    "征地执行中的违规和群众反弹会成为后续矛盾"
+  ],
+  "foreshadowing_resolved": [],
+  "world_rules_used": [
+    "体制内人情、跨县资源争夺与基层财政约束共同决定项目和晋升"
+  ],
+  "ending_change": "高铁项目从动员口号进入以数据和禁令保护征地公平的阶段",
+  "next_pressure": "进入县级三年规划汇报，争取资金和跨县配套支持",
+  "confidence": 0.86,
+  "status": "candidate_first_pass",
+  "independent_review": "pending",
+  "human_approved": false,
+  "training_eligible": false,
+  "notes": "完整非空正文首轮候选；本章正文非空行43（含标题44）；不是独立二审，不进入正式训练库。"
+}

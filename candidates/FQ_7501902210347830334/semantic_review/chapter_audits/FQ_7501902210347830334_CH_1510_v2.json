@@ -1,0 +1,56 @@
+{
+  "schema_version": "semantic_chapter_card.v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_1510",
+  "chapter_no": 1510,
+  "chapter_title": "拿钱办事",
+  "source_refs": [
+    {
+      "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+      "source_blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+      "start_line": 126494,
+      "end_line": 126574,
+      "read_scope": "full_nonblank_lines"
+    }
+  ],
+  "chapter_goal": "在张兴国当面汇报时守住专题会成果并让县委书记掌握真实诉求",
+  "protagonist_desire": "既不替张兴国承担人事委屈，也不让其破坏龙挂沟乡的配套谈判",
+  "protagonist_choice": "留在云彦昌办公室，故意给张兴国表达空间后点明他应拿钱办事、支持项目",
+  "obstacle": "张兴国试图把未被通知参会包装成县里不讲规矩，可能拉低项目协作效率",
+  "opposing_force": "县内人事公平叙事与高铁项目资金责任的冲突",
+  "actions": [
+    "陪云彦昌接待张兴国，先退出又留下，观察其汇报是否越界",
+    "把焦点从个人委屈拉回西燕县应承担的征地、配套和资金责任",
+    "核对本章涉及的人员、手续或现场变化"
+  ],
+  "reactions": [
+    "云彦昌接受张兴国靠拢但要求其在项目上拿钱办事；李修远没有让其把矛盾转成阻挠"
+  ],
+  "turning_point": "张兴国的个人诉求被云彦昌纳入项目责任框架，无法只谈被排除",
+  "gain": "县委书记继续掌控张兴国，同时守住项目资金方向",
+  "cost": "张兴国被迫站到李修远方案一边，私下怨气仍可能存在",
+  "relationship_changes": [
+    "云彦昌与张兴国形成带条件的接纳；李修远保持对张兴国的压制"
+  ],
+  "information_changes": [
+    "高铁站配套涉及两县征地、乡政府搬迁和站前广场使用"
+  ],
+  "character_state_changes": [
+    "李修远学会让县委书记处理人事，而自己专注项目结果"
+  ],
+  "foreshadowing_created": [
+    "西燕县资金、征地和配套规划将成为下一阶段正式谈判"
+  ],
+  "foreshadowing_resolved": [],
+  "world_rules_used": [
+    "体制内人情、跨县资源争夺与基层财政约束共同决定项目和晋升"
+  ],
+  "ending_change": "张兴国的个人诉求被云彦昌纳入项目责任框架，无法只谈被排除",
+  "next_pressure": "进入两县沟通和高铁配套征地执行",
+  "confidence": 0.86,
+  "status": "candidate_first_pass",
+  "independent_review": "pending",
+  "human_approved": false,
+  "training_eligible": false,
+  "notes": "完整非空正文首轮候选；本章正文非空行39（含标题40）；不是独立二审，不进入正式训练库。"
+}

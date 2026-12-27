@@ -1,0 +1,56 @@
+{
+  "schema_version": "semantic_chapter_card.v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_1500",
+  "chapter_no": 1500,
+  "chapter_title": "到时候结婚",
+  "source_refs": [
+    {
+      "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+      "source_blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+      "start_line": 125668,
+      "end_line": 125742,
+      "read_scope": "full_nonblank_lines"
+    }
+  ],
+  "chapter_goal": "处理苏子莹家族来访并判断王志行留下的真实意图",
+  "protagonist_desire": "维持与苏子莹的关系，同时不让私人来访干扰乡里人事布局",
+  "protagonist_choice": "接受周晋到访安排，听取苏子莹介绍后允许王志行上门面谈",
+  "obstacle": "周晋的商业背景与苏家关系需要应对，王志行的回城问题悬而未决",
+  "opposing_force": "私人关系和体制内人事诉求交错",
+  "actions": [
+    "与苏子莹讨论周晋来访、住宿和家庭知情，稳定亲密关系",
+    "同意王志行上来坐坐，准备听清其不愿离开的理由",
+    "核对本章涉及的人员、手续或现场变化"
+  ],
+  "reactions": [
+    "苏子莹支持李修远发展龙挂沟乡；王志行借机提出回城困难"
+  ],
+  "turning_point": "王志行没有直接求调而是表露回城无门，暴露其留下的现实原因",
+  "gain": "保持私人关系稳定并获得王志行的真实诉求",
+  "cost": "李修远需要在不许诺违规安排的前提下处理副科岗位",
+  "relationship_changes": [
+    "苏子莹对李修远的事业更信任；王志行从对立干部转为求助者"
+  ],
+  "information_changes": [
+    "周晋后天到访；王志行回城需解决副科实职空缺"
+  ],
+  "character_state_changes": [
+    "李修远把王志行问题从清理对象重新评估为可留用干部"
+  ],
+  "foreshadowing_created": [
+    "次日王志行将正式说明是否留下"
+  ],
+  "foreshadowing_resolved": [],
+  "world_rules_used": [
+    "体制内人情、跨县资源争夺与基层财政约束共同决定项目和晋升"
+  ],
+  "ending_change": "王志行没有直接求调而是表露回城无门，暴露其留下的现实原因",
+  "next_pressure": "听王志行表态并决定岗位安排",
+  "confidence": 0.86,
+  "status": "candidate_first_pass",
+  "independent_review": "pending",
+  "human_approved": false,
+  "training_eligible": false,
+  "notes": "完整非空正文首轮候选；本章正文非空行36（含标题37）；不是独立二审，不进入正式训练库。"
+}

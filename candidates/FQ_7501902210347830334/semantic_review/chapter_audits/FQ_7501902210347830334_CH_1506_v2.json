@@ -1,0 +1,56 @@
+{
+  "schema_version": "semantic_chapter_card.v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_1506",
+  "chapter_no": 1506,
+  "chapter_title": "没通知你吗？",
+  "source_refs": [
+    {
+      "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+      "source_blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+      "start_line": 126162,
+      "end_line": 126256,
+      "read_scope": "full_nonblank_lines"
+    }
+  ],
+  "chapter_goal": "在县级专题汇报开始前完成材料、人员和会议秩序准备",
+  "protagonist_desire": "让王万禾和规划方案得到县委县政府正式认可，同时观察张兴国的反应",
+  "protagonist_choice": "提前到县委办准备材料，确认参会领导名单并不主动邀请张兴国",
+  "obstacle": "专题会涉及多位县领导，名单本身会释放权力信号，张兴国可能质疑被排除",
+  "opposing_force": "县委书记的会议安排与副县长之间的权力微妙变化",
+  "actions": [
+    "在县委办整理汇报顺序和材料，和熟悉的办公室干部保持沟通",
+    "确认云彦昌、王启东、谷凡蕾、沈庆丰等主要领导参会",
+    "核对本章涉及的人员、手续或现场变化"
+  ],
+  "reactions": [
+    "张兴国得知专题会没有通知自己后敏感不安；李修远保持克制不解释"
+  ],
+  "turning_point": "一场没有张兴国的专题会成为县内权力重新排序的公开信号",
+  "gain": "获得主要领导集中听取方案的机会",
+  "cost": "张兴国被排除后可能向林海洲求助或反弹",
+  "relationship_changes": [
+    "李修远与云彦昌、县委班子靠拢；张兴国疏离感加深"
+  ],
+  "information_changes": [
+    "汇报会由县委县政府主要领导参加，张兴国未列席"
+  ],
+  "character_state_changes": [
+    "李修远从乡镇执行者进入县级议程中心"
+  ],
+  "foreshadowing_created": [
+    "专题会将把规划和跨县配套摆到县领导面前"
+  ],
+  "foreshadowing_resolved": [],
+  "world_rules_used": [
+    "体制内人情、跨县资源争夺与基层财政约束共同决定项目和晋升"
+  ],
+  "ending_change": "一场没有张兴国的专题会成为县内权力重新排序的公开信号",
+  "next_pressure": "在专题会上讲清贫困、站址和发展闭环",
+  "confidence": 0.86,
+  "status": "candidate_first_pass",
+  "independent_review": "pending",
+  "human_approved": false,
+  "training_eligible": false,
+  "notes": "完整非空正文首轮候选；本章正文非空行46（含标题47）；不是独立二审，不进入正式训练库。"
+}
