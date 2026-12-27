@@ -1,0 +1,86 @@
+{
+  "qa_type": "independent_qa",
+  "qa_version": "independent_qa_v1",
+  "book_id": "FQ_7501902210347830334",
+  "status": "needs_revision",
+  "training_eligible": false,
+  "original_card_untouched": true,
+  "source": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "line_range": [
+      18965,
+      19049
+    ],
+    "source_refs_boundary": {
+      "status": "verified",
+      "evidence": "章节首行=18965、末行=19049；与授权源main blob一致，范围未跨章。"
+    }
+  },
+  "compared_records": {
+    "candidate_card_baseline_commit": "42b8a76885731f10ad14dc4461bc70c0fc8d5957",
+    "primary_audit_status": "primary_source_evidence_audit",
+    "primary_audit_semantic_match": "supported_by_source_context",
+    "candidate_card_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0209.json",
+    "primary_audit_path": "candidates/FQ_7501902210347830334/semantic_review/chapter_audits/FQ_7501902210347830334_CH_0209.json"
+  },
+  "candidate_card_gaps": [
+    "首轮chapter_card主要由章名和通用模板占位，未准确记录本章主动选择/行动反应、具体阻力、收益与代价、关系和信息变化、章末状态、下一压力、角色知情边界。"
+  ],
+  "decision": {
+    "reason": "授权源行范围与primary audit一致，正文支持事件方向；但原结构卡仍是章名驱动的泛化占位，未覆盖本次要求的完整字段，因此标记needs_revision，不修改原卡，不进入训练库。",
+    "source_conflict": false,
+    "failure": false
+  },
+  "chapter_id": "FQ_7501902210347830334_CH_0209",
+  "chapter_no": 209,
+  "chapter_title": "第209章 讨论",
+  "field_evidence": {
+    "perspective_or_decision_owner": {
+      "status": "supported",
+      "evidence": "李修远／伍志强／向秀杰及现场领导"
+    },
+    "protagonist_and_action": {
+      "status": "supported",
+      "evidence": "李修远把生命通道拆成定位、敲击通信和钢管输送物资，逐条回应伍志强的专业疑问；伍志强从审慎转为认为思路可行。"
+    },
+    "obstacle_or_resistance": {
+      "status": "supported",
+      "evidence": "井下位置未知、无线通信缺失、输送食物有技术障碍，且专业人员担心外行建议；方案仍未完成安全论证。"
+    },
+    "action_reaction": {
+      "status": "supported",
+      "evidence": "李修远逐项回答，伍志强的反应由质疑转为共同完善；领导们的反应是等待安全性而非盲目拍板。"
+    },
+    "gain_cost": {
+      "status": "supported",
+      "evidence": "经过专业质询，生命通道获得初步可行性和信任，领导开始把它当作救援选项；代价是主角仍承担方案错误的责任，且尚未解决氧气/瓦斯风险。"
+    },
+    "relationship_change": {
+      "status": "supported",
+      "evidence": "李修远与伍志强形成协作讨论关系；领导群体从旁观审查转向认真听取；庞志峰的压制意图继续落空。"
+    },
+    "information_change": {
+      "status": "supported",
+      "evidence": "李修远知道方案各环节的假设，伍志强补充地质监听等专业条件；领导知道可行思路但尚未获得最终安全保障。"
+    },
+    "ending_change": {
+      "status": "supported",
+      "evidence": "伍志强准备支持方案时，李修远突然提出还有一个问题，形成章末转折。"
+    },
+    "next_pressure": {
+      "status": "supported",
+      "evidence": "气体传感器、瓦斯爆炸风险和领导是否授权执行是下一压力。"
+    },
+    "character_knowledge_scope": {
+      "status": "supported",
+      "evidence": "没有写方案已经实施或必然成功，也没有写被困人员状态发生改变。"
+    },
+    "future_information_leakage": {
+      "status": "none_detected",
+      "evidence": "本章没有把下一章或更后续的任命、调查结论、人物最终态度、方案成败等未来信息提前写入本章事实。"
+    }
+  }
+}

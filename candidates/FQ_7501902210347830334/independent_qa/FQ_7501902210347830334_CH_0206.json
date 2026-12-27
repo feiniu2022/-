@@ -1,0 +1,86 @@
+{
+  "qa_type": "independent_qa",
+  "qa_version": "independent_qa_v1",
+  "book_id": "FQ_7501902210347830334",
+  "status": "needs_revision",
+  "training_eligible": false,
+  "original_card_untouched": true,
+  "source": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "line_range": [
+      18690,
+      18784
+    ],
+    "source_refs_boundary": {
+      "status": "verified",
+      "evidence": "章节首行=18690、末行=18784；与授权源main blob一致，范围未跨章。"
+    }
+  },
+  "compared_records": {
+    "candidate_card_baseline_commit": "42b8a76885731f10ad14dc4461bc70c0fc8d5957",
+    "primary_audit_status": "primary_source_evidence_audit",
+    "primary_audit_semantic_match": "supported_by_source_context",
+    "candidate_card_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0206.json",
+    "primary_audit_path": "candidates/FQ_7501902210347830334/semantic_review/chapter_audits/FQ_7501902210347830334_CH_0206.json"
+  },
+  "candidate_card_gaps": [
+    "首轮chapter_card主要由章名和通用模板占位，未准确记录本章主动选择/行动反应、具体阻力、收益与代价、关系和信息变化、章末状态、下一压力、角色知情边界。"
+  ],
+  "decision": {
+    "reason": "授权源行范围与primary audit一致，正文支持事件方向；但原结构卡仍是章名驱动的泛化占位，未覆盖本次要求的完整字段，因此标记needs_revision，不修改原卡，不进入训练库。",
+    "source_conflict": false,
+    "failure": false
+  },
+  "chapter_id": "FQ_7501902210347830334_CH_0206",
+  "chapter_no": 206,
+  "chapter_title": "第206章 救援",
+  "field_evidence": {
+    "perspective_or_decision_owner": {
+      "status": "supported",
+      "evidence": "云彦昌／李修远／苗安／救援队"
+    },
+    "protagonist_and_action": {
+      "status": "supported",
+      "evidence": "两人抵达现场，云彦昌要求只报被困人数和状态；李修远处理茶水和后勤并挤入指挥部听取方案，确认十二人被困、三人位于作业平台有较大生还希望。"
+    },
+    "obstacle_or_resistance": {
+      "status": "supported",
+      "evidence": "现场需要在缺氧、水压、排水和时间窗口中决策，领导陆续到场且信息仍在统计；秘书没有正式指挥席位。"
+    },
+    "action_reaction": {
+      "status": "supported",
+      "evidence": "李修远主动补位服务并进入指挥部，云彦昌反应是持续调度，救援队则提出专业难点。"
+    },
+    "gain_cost": {
+      "status": "supported",
+      "evidence": "救援正式启动并调集医院、消防、专业队，李修远获得现场事实；代价是通宵疲劳、只能间接参与且面对九人状态未知。"
+    },
+    "relationship_change": {
+      "status": "supported",
+      "evidence": "云彦昌、谷凡蕾、张景辉等形成跨部门指挥关系；李修远通过执行后勤获得现场信任而非权力。"
+    },
+    "information_change": {
+      "status": "supported",
+      "evidence": "现场领导知道十二人及三人作业平台情况，李修远知道这些初步数据；其余被困位置和生还状态仍未知。"
+    },
+    "ending_change": {
+      "status": "supported",
+      "evidence": "排水方案确定并持续到天亮，李修远守在现场，救援尚无结果。"
+    },
+    "next_pressure": {
+      "status": "supported",
+      "evidence": "抽水是否有效、透水点和被困人员氧气情况是下一压力。"
+    },
+    "character_knowledge_scope": {
+      "status": "supported",
+      "evidence": "没有把三人“生还希望大”写成已获救，也没有预写其余九人死亡。"
+    },
+    "future_information_leakage": {
+      "status": "none_detected",
+      "evidence": "本章没有把下一章或更后续的任命、调查结论、人物最终态度、方案成败等未来信息提前写入本章事实。"
+    }
+  }
+}

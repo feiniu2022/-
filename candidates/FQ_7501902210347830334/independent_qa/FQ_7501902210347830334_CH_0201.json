@@ -1,0 +1,86 @@
+{
+  "qa_type": "independent_qa",
+  "qa_version": "independent_qa_v1",
+  "book_id": "FQ_7501902210347830334",
+  "status": "needs_revision",
+  "training_eligible": false,
+  "original_card_untouched": true,
+  "source": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "line_range": [
+      18237,
+      18333
+    ],
+    "source_refs_boundary": {
+      "status": "verified",
+      "evidence": "章节首行=18237、末行=18333；与授权源main blob一致，范围未跨章。"
+    }
+  },
+  "compared_records": {
+    "candidate_card_baseline_commit": "42b8a76885731f10ad14dc4461bc70c0fc8d5957",
+    "primary_audit_status": "primary_source_evidence_audit",
+    "primary_audit_semantic_match": "supported_by_source_context",
+    "candidate_card_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0201.json",
+    "primary_audit_path": "candidates/FQ_7501902210347830334/semantic_review/chapter_audits/FQ_7501902210347830334_CH_0201.json"
+  },
+  "candidate_card_gaps": [
+    "首轮chapter_card主要由章名和通用模板占位，未准确记录本章主动选择/行动反应、具体阻力、收益与代价、关系和信息变化、章末状态、下一压力、角色知情边界。"
+  ],
+  "decision": {
+    "reason": "授权源行范围与primary audit一致，正文支持事件方向；但原结构卡仍是章名驱动的泛化占位，未覆盖本次要求的完整字段，因此标记needs_revision，不修改原卡，不进入训练库。",
+    "source_conflict": false,
+    "failure": false
+  },
+  "chapter_id": "FQ_7501902210347830334_CH_0201",
+  "chapter_no": 201,
+  "chapter_title": "第201章 后悔",
+  "field_evidence": {
+    "perspective_or_decision_owner": {
+      "status": "supported",
+      "evidence": "林静雅／黄伟／朱建辉"
+    },
+    "protagonist_and_action": {
+      "status": "supported",
+      "evidence": "林静雅从黄伟处得知李修远递补上岸、发表文章并成为秘书，转而去李家面馆和小区等待；她对朱建辉隐瞒真实地点和情绪。"
+    },
+    "obstacle_or_resistance": {
+      "status": "supported",
+      "evidence": "她既无法直接接触李修远，又要面对已承诺的朱家婚事；旧恋记忆和新身份信息让她的选择动摇。"
+    },
+    "action_reaction": {
+      "status": "supported",
+      "evidence": "林静雅主动追踪并等待，黄伟的反应是提供有限解释，朱建辉的反应是电话关心和宣布见父母。"
+    },
+    "gain_cost": {
+      "status": "supported",
+      "evidence": "她获得关键背景信息，价值判断由“甩掉落榜前任”逆转为后悔；代价是欺骗现任、情绪失控和潜在尾随风险。"
+    },
+    "relationship_change": {
+      "status": "supported",
+      "evidence": "林静雅与李修远仍未直接沟通，但她把主动权从朱建辉关系转向前任；朱建辉察觉她态度不对却不知原因。"
+    },
+    "information_change": {
+      "status": "supported",
+      "evidence": "林静雅现在知道逆袭路径和李修远能力线索，不知道他是否仍有感情；李修远不知道她在小区等候。"
+    },
+    "ending_change": {
+      "status": "supported",
+      "evidence": "她到达李家面馆和小区，准备等主角回家并解释过去，行动目标清晰但未完成。"
+    },
+    "next_pressure": {
+      "status": "supported",
+      "evidence": "主角回家后的拒绝、是否发生邻里可见冲突，以及朱建辉察觉异样是下一压力。"
+    },
+    "character_knowledge_scope": {
+      "status": "supported",
+      "evidence": "没有把李修远仍爱她、一定复合或朱建辉婚事取消提前当事实。"
+    },
+    "future_information_leakage": {
+      "status": "none_detected",
+      "evidence": "本章没有把下一章或更后续的任命、调查结论、人物最终态度、方案成败等未来信息提前写入本章事实。"
+    }
+  }
+}

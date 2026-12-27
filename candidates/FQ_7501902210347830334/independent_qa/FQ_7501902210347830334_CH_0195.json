@@ -1,0 +1,86 @@
+{
+  "qa_type": "independent_qa",
+  "qa_version": "independent_qa_v1",
+  "book_id": "FQ_7501902210347830334",
+  "status": "needs_revision",
+  "training_eligible": false,
+  "original_card_untouched": true,
+  "source": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "line_range": [
+      17659,
+      17753
+    ],
+    "source_refs_boundary": {
+      "status": "verified",
+      "evidence": "章节首行=17659、末行=17753；与授权源main blob一致，范围未跨章。"
+    }
+  },
+  "compared_records": {
+    "candidate_card_baseline_commit": "42b8a76885731f10ad14dc4461bc70c0fc8d5957",
+    "primary_audit_status": "primary_source_evidence_audit",
+    "primary_audit_semantic_match": "supported_by_source_context",
+    "candidate_card_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0195.json",
+    "primary_audit_path": "candidates/FQ_7501902210347830334/semantic_review/chapter_audits/FQ_7501902210347830334_CH_0195.json"
+  },
+  "candidate_card_gaps": [
+    "首轮chapter_card主要由章名和通用模板占位，未准确记录本章主动选择/行动反应、具体阻力、收益与代价、关系和信息变化、章末状态、下一压力、角色知情边界。"
+  ],
+  "decision": {
+    "reason": "授权源行范围与primary audit一致，正文支持事件方向；但原结构卡仍是章名驱动的泛化占位，未覆盖本次要求的完整字段，因此标记needs_revision，不修改原卡，不进入训练库。",
+    "source_conflict": false,
+    "failure": false
+  },
+  "chapter_id": "FQ_7501902210347830334_CH_0195",
+  "chapter_no": 195,
+  "chapter_title": "第195章 张弛有度",
+  "field_evidence": {
+    "perspective_or_decision_owner": {
+      "status": "supported",
+      "evidence": "李修远／黄伟／袁强／万欣欣"
+    },
+    "protagonist_and_action": {
+      "status": "supported",
+      "evidence": "李修远拒绝专车接送后接受黄伟送行，礼貌坐副驾驶；到袁强饭局后主动寒暄却把主位让给袁强，并接受同学敬酒。"
+    },
+    "obstacle_or_resistance": {
+      "status": "supported",
+      "evidence": "需要兼顾领导身份、饭局礼数和外部观感；黄伟服务动机复杂，饭局座次又体现党校与学员层级。"
+    },
+    "action_reaction": {
+      "status": "supported",
+      "evidence": "李修远主动控制礼数和座次，黄伟通过服务示好，袁强以主位和敬酒回应；反应体现资源中心已转向主角。"
+    },
+    "gain_cost": {
+      "status": "supported",
+      "evidence": "他获得黄伟持续服务及袁强、万欣欣等人的好感，第一场饭局建立高质量联系；代价是饮酒、时间和后续人情承诺，且仍要赴第二桌。"
+    },
+    "relationship_change": {
+      "status": "supported",
+      "evidence": "李修远与黄伟形成可继续观察的服务关系；与袁强、万欣欣等关系升温但未变成正式任用或恋爱。"
+    },
+    "information_change": {
+      "status": "supported",
+      "evidence": "李修远知道第二桌同学在等待，袁强和学员知道他的身份与时间压力；万欣欣只知道他单身、得体，不知其完整感情史。"
+    },
+    "ending_change": {
+      "status": "supported",
+      "evidence": "第一场饭局结束在即，田伟提出转赴第二桌，李修远尚未最终答应但已把选择留在手上。"
+    },
+    "next_pressure": {
+      "status": "supported",
+      "evidence": "需决定是否赴第二桌、如何处理被带来的林静雅及多桌人情。"
+    },
+    "character_knowledge_scope": {
+      "status": "supported",
+      "evidence": "没有把黄伟的忠诚、万欣欣的好感或第二桌结果提前确定。"
+    },
+    "future_information_leakage": {
+      "status": "none_detected",
+      "evidence": "本章没有把下一章或更后续的任命、调查结论、人物最终态度、方案成败等未来信息提前写入本章事实。"
+    }
+  }
+}

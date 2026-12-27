@@ -1,0 +1,86 @@
+{
+  "qa_type": "independent_qa",
+  "qa_version": "independent_qa_v1",
+  "book_id": "FQ_7501902210347830334",
+  "status": "needs_revision",
+  "training_eligible": false,
+  "original_card_untouched": true,
+  "source": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "line_range": [
+      17754,
+      17842
+    ],
+    "source_refs_boundary": {
+      "status": "verified",
+      "evidence": "章节首行=17754、末行=17842；与授权源main blob一致，范围未跨章。"
+    }
+  },
+  "compared_records": {
+    "candidate_card_baseline_commit": "42b8a76885731f10ad14dc4461bc70c0fc8d5957",
+    "primary_audit_status": "primary_source_evidence_audit",
+    "primary_audit_semantic_match": "supported_by_source_context",
+    "candidate_card_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0196.json",
+    "primary_audit_path": "candidates/FQ_7501902210347830334/semantic_review/chapter_audits/FQ_7501902210347830334_CH_0196.json"
+  },
+  "candidate_card_gaps": [
+    "首轮chapter_card主要由章名和通用模板占位，未准确记录本章主动选择/行动反应、具体阻力、收益与代价、关系和信息变化、章末状态、下一压力、角色知情边界。"
+  ],
+  "decision": {
+    "reason": "授权源行范围与primary audit一致，正文支持事件方向；但原结构卡仍是章名驱动的泛化占位，未覆盖本次要求的完整字段，因此标记needs_revision，不修改原卡，不进入训练库。",
+    "source_conflict": false,
+    "failure": false
+  },
+  "chapter_id": "FQ_7501902210347830334_CH_0196",
+  "chapter_no": 196,
+  "chapter_title": "第196章 蹭来的饭局",
+  "field_evidence": {
+    "perspective_or_decision_owner": {
+      "status": "supported",
+      "evidence": "李修远／万欣欣／田伟等饭局成员"
+    },
+    "protagonist_and_action": {
+      "status": "supported",
+      "evidence": "李修远在袁强饭局中以互惠话术回应敬酒，并在田伟请他去第二桌时选择暂不承诺，让对方先等待；同时保持与万欣欣的职业距离。"
+    },
+    "obstacle_or_resistance": {
+      "status": "supported",
+      "evidence": "饭局既有酒桌礼数又有资源期待，主角若直接答应会受时间和人情约束，若拒绝又会损失同学圈联系。"
+    },
+    "action_reaction": {
+      "status": "supported",
+      "evidence": "李修远在敬酒后以模糊承诺调度等待，田伟的反应是接受并转发消息，万欣欣则继续试探。"
+    },
+    "gain_cost": {
+      "status": "supported",
+      "evidence": "他完成第一桌社交、保留第二桌选择权，并维持不把万欣欣好感等同恋情的边界；代价是饮酒和继续奔波，第二桌被迫等待。"
+    },
+    "relationship_change": {
+      "status": "supported",
+      "evidence": "袁强等人把李修远视为值得投资的县长秘书；万欣欣对他更感兴趣，但关系仍是同学和资源观察。"
+    },
+    "information_change": {
+      "status": "supported",
+      "evidence": "第一桌知道李修远将考虑第二桌，第二桌只收到“稍等”，双方都不知道林静雅与李修远的旧关系。"
+    },
+    "ending_change": {
+      "status": "supported",
+      "evidence": "第一桌饭局收尾，田伟已发消息通知第二桌准备，李修远随后决定是否过去。"
+    },
+    "next_pressure": {
+      "status": "supported",
+      "evidence": "第二桌的接待、陌生同学的表现和林静雅的越界行为构成下一压力。"
+    },
+    "character_knowledge_scope": {
+      "status": "supported",
+      "evidence": "没有提前写主角一定赴约、第二桌一定欢迎或万欣欣将成为恋爱对象。"
+    },
+    "future_information_leakage": {
+      "status": "none_detected",
+      "evidence": "本章没有把下一章或更后续的任命、调查结论、人物最终态度、方案成败等未来信息提前写入本章事实。"
+    }
+  }
+}

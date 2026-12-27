@@ -1,0 +1,86 @@
+{
+  "qa_type": "independent_qa",
+  "qa_version": "independent_qa_v1",
+  "book_id": "FQ_7501902210347830334",
+  "status": "needs_revision",
+  "training_eligible": false,
+  "original_card_untouched": true,
+  "source": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "line_range": [
+      17489,
+      17569
+    ],
+    "source_refs_boundary": {
+      "status": "verified",
+      "evidence": "章节首行=17489、末行=17569；与授权源main blob一致，范围未跨章。"
+    }
+  },
+  "compared_records": {
+    "candidate_card_baseline_commit": "42b8a76885731f10ad14dc4461bc70c0fc8d5957",
+    "primary_audit_status": "primary_source_evidence_audit",
+    "primary_audit_semantic_match": "supported_by_source_context",
+    "candidate_card_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0193.json",
+    "primary_audit_path": "candidates/FQ_7501902210347830334/semantic_review/chapter_audits/FQ_7501902210347830334_CH_0193.json"
+  },
+  "candidate_card_gaps": [
+    "首轮chapter_card主要由章名和通用模板占位，未准确记录本章主动选择/行动反应、具体阻力、收益与代价、关系和信息变化、章末状态、下一压力、角色知情边界。"
+  ],
+  "decision": {
+    "reason": "授权源行范围与primary audit一致，正文支持事件方向；但原结构卡仍是章名驱动的泛化占位，未覆盖本次要求的完整字段，因此标记needs_revision，不修改原卡，不进入训练库。",
+    "source_conflict": false,
+    "failure": false
+  },
+  "chapter_id": "FQ_7501902210347830334_CH_0193",
+  "chapter_no": 193,
+  "chapter_title": "第193章 拒绝",
+  "field_evidence": {
+    "perspective_or_decision_owner": {
+      "status": "supported",
+      "evidence": "林静雅／田伟／朱建辉"
+    },
+    "protagonist_and_action": {
+      "status": "supported",
+      "evidence": "林静雅先要求加入袁强饭局，再退而求其次要求加入同学小圈子；田伟两次拒绝，她转向男友朱建辉要求动用父亲关系。"
+    },
+    "obstacle_or_resistance": {
+      "status": "supported",
+      "evidence": "正式饭局有明确邀请和资源交换规则，林静雅没有可直接交换的背景；朱建辉也担心为小事消耗父亲人情。"
+    },
+    "action_reaction": {
+      "status": "supported",
+      "evidence": "林静雅连续试探并改换请求，田伟的反应是直接拒绝，朱建辉的反应是迟疑并评估人情成本。"
+    },
+    "gain_cost": {
+      "status": "supported",
+      "evidence": "她未进入饭局，反而暴露对关系资源的依赖；朱建辉被迫面对结婚和请托要求。代价是林静雅遭受当面难堪，朱建辉承担潜在家庭人情成本。"
+    },
+    "relationship_change": {
+      "status": "supported",
+      "evidence": "林静雅与田伟的关系转为明确的拒绝；她以感情施压朱建辉，双方关系从恋爱转为利益与婚姻谈判。"
+    },
+    "information_change": {
+      "status": "supported",
+      "evidence": "林静雅知道田伟不会带她，但不知道男友父亲是否出手；田伟只知道她在索取饭局名额，不知道她后续情感策略。"
+    },
+    "ending_change": {
+      "status": "supported",
+      "evidence": "田伟拒绝结束，朱建辉尚未答应具体饭局，只处于被请求状态。"
+    },
+    "next_pressure": {
+      "status": "supported",
+      "evidence": "朱建辉能否兑现请托、林静雅能否获得替代入口、晚上饭局是否暴露她的越界，成为下一压力。"
+    },
+    "character_knowledge_scope": {
+      "status": "supported",
+      "evidence": "没有把朱建辉父亲的决定、饭局最终名单或李修远身份提前写成事实。"
+    },
+    "future_information_leakage": {
+      "status": "none_detected",
+      "evidence": "本章没有把下一章或更后续的任命、调查结论、人物最终态度、方案成败等未来信息提前写入本章事实。"
+    }
+  }
+}

@@ -1,0 +1,86 @@
+{
+  "qa_type": "independent_qa",
+  "qa_version": "independent_qa_v1",
+  "book_id": "FQ_7501902210347830334",
+  "status": "needs_revision",
+  "training_eligible": false,
+  "original_card_untouched": true,
+  "source": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "line_range": [
+      18785,
+      18877
+    ],
+    "source_refs_boundary": {
+      "status": "verified",
+      "evidence": "章节首行=18785、末行=18877；与授权源main blob一致，范围未跨章。"
+    }
+  },
+  "compared_records": {
+    "candidate_card_baseline_commit": "42b8a76885731f10ad14dc4461bc70c0fc8d5957",
+    "primary_audit_status": "primary_source_evidence_audit",
+    "primary_audit_semantic_match": "supported_by_source_context",
+    "candidate_card_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0207.json",
+    "primary_audit_path": "candidates/FQ_7501902210347830334/semantic_review/chapter_audits/FQ_7501902210347830334_CH_0207.json"
+  },
+  "candidate_card_gaps": [
+    "首轮chapter_card主要由章名和通用模板占位，未准确记录本章主动选择/行动反应、具体阻力、收益与代价、关系和信息变化、章末状态、下一压力、角色知情边界。"
+  ],
+  "decision": {
+    "reason": "授权源行范围与primary audit一致，正文支持事件方向；但原结构卡仍是章名驱动的泛化占位，未覆盖本次要求的完整字段，因此标记needs_revision，不修改原卡，不进入训练库。",
+    "source_conflict": false,
+    "failure": false
+  },
+  "chapter_id": "FQ_7501902210347830334_CH_0207",
+  "chapter_no": 207,
+  "chapter_title": "第207章 我有个不成熟的意见",
+  "field_evidence": {
+    "perspective_or_decision_owner": {
+      "status": "supported",
+      "evidence": "李修远／云彦昌／伍志强／现场领导"
+    },
+    "protagonist_and_action": {
+      "status": "supported",
+      "evidence": "排水达到矿井容积两倍仍无效，李修远回想旧报道，主动提出用钻孔建立生命通道，向井下送氧气、食物和水，并选择公开进入指挥讨论。"
+    },
+    "obstacle_or_resistance": {
+      "status": "supported",
+      "evidence": "方案缺少现场验证且属于越级发言，专业人员和领导可能认为秘书冒失；十二条生命和黄金救援时间形成高压。"
+    },
+    "action_reaction": {
+      "status": "supported",
+      "evidence": "李修远主动出头，云彦昌以制止庞志峰并让他汇报回应，专业人员则进入评估而非立即接受。"
+    },
+    "gain_cost": {
+      "status": "supported",
+      "evidence": "主角把观察转为新救援方向，现场获得第二种思路；代价是承担出风头、技术错误和越级的声誉风险。"
+    },
+    "relationship_change": {
+      "status": "supported",
+      "evidence": "云彦昌尚未否定并默许其发言，伍志强和市县领导成为后续评估者；吴依依等旁观者开始担心他的风险。"
+    },
+    "information_change": {
+      "status": "supported",
+      "evidence": "李修远知道报道中的可能方法但不掌握矿井具体技术参数；现场领导只知道排水失败和新提议，尚不知方案可行性。"
+    },
+    "ending_change": {
+      "status": "supported",
+      "evidence": "新方案在指挥部被提出，章末等待副市长和救援队对其身份、内容与可行性回应。"
+    },
+    "next_pressure": {
+      "status": "supported",
+      "evidence": "身份确认、技术质询、通信和供氧可行性是下一压力。"
+    },
+    "character_knowledge_scope": {
+      "status": "supported",
+      "evidence": "没有写方案已被采纳、人员已获救或救援结论。"
+    },
+    "future_information_leakage": {
+      "status": "none_detected",
+      "evidence": "本章没有把下一章或更后续的任命、调查结论、人物最终态度、方案成败等未来信息提前写入本章事实。"
+    }
+  }
+}

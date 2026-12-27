@@ -1,0 +1,86 @@
+{
+  "qa_type": "independent_qa",
+  "qa_version": "independent_qa_v1",
+  "book_id": "FQ_7501902210347830334",
+  "status": "needs_revision",
+  "training_eligible": false,
+  "original_card_untouched": true,
+  "source": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "line_range": [
+      18878,
+      18964
+    ],
+    "source_refs_boundary": {
+      "status": "verified",
+      "evidence": "章节首行=18878、末行=18964；与授权源main blob一致，范围未跨章。"
+    }
+  },
+  "compared_records": {
+    "candidate_card_baseline_commit": "42b8a76885731f10ad14dc4461bc70c0fc8d5957",
+    "primary_audit_status": "primary_source_evidence_audit",
+    "primary_audit_semantic_match": "supported_by_source_context",
+    "candidate_card_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0208.json",
+    "primary_audit_path": "candidates/FQ_7501902210347830334/semantic_review/chapter_audits/FQ_7501902210347830334_CH_0208.json"
+  },
+  "candidate_card_gaps": [
+    "首轮chapter_card主要由章名和通用模板占位，未准确记录本章主动选择/行动反应、具体阻力、收益与代价、关系和信息变化、章末状态、下一压力、角色知情边界。"
+  ],
+  "decision": {
+    "reason": "授权源行范围与primary audit一致，正文支持事件方向；但原结构卡仍是章名驱动的泛化占位，未覆盖本次要求的完整字段，因此标记needs_revision，不修改原卡，不进入训练库。",
+    "source_conflict": false,
+    "failure": false
+  },
+  "chapter_id": "FQ_7501902210347830334_CH_0208",
+  "chapter_no": 208,
+  "chapter_title": "第208章 汇报",
+  "field_evidence": {
+    "perspective_or_decision_owner": {
+      "status": "supported",
+      "evidence": "李修远／向秀杰／云彦昌／伍志强"
+    },
+    "protagonist_and_action": {
+      "status": "supported",
+      "evidence": "面对越级质疑，李修远说明事故时间、救援时长、排水倍数和黄金救援窗口；云彦昌公开确认其身份并让他向领导汇报。"
+    },
+    "obstacle_or_resistance": {
+      "status": "supported",
+      "evidence": "他必须证明不是外行出风头，同时承受庞志峰当众呵斥和副市长先问身份的权力门槛。"
+    },
+    "action_reaction": {
+      "status": "supported",
+      "evidence": "李修远选择沉着陈述而非退缩，云彦昌的反应是背书放行，庞志峰的反应是阻止，领导群体转为观察。"
+    },
+    "gain_cost": {
+      "status": "supported",
+      "evidence": "李修远获得正式发言通道，把建议转为基于现场数据的汇报；代价是秘书越级风险、若方案失败会连带云彦昌承担声誉压力。"
+    },
+    "relationship_change": {
+      "status": "supported",
+      "evidence": "云彦昌与李修远的信任公开化；庞志峰继续压制，向秀杰从身份审查转向听取内容。"
+    },
+    "information_change": {
+      "status": "supported",
+      "evidence": "现场领导知道事故数据和李修远政府办身份，但仍不知道生命通道细节是否可行；李修远也未掌握全部井下位置。"
+    },
+    "ending_change": {
+      "status": "supported",
+      "evidence": "他开始正式解释方案依据，章末停在等待进一步方案内容和技术回应。"
+    },
+    "next_pressure": {
+      "status": "supported",
+      "evidence": "救援队会否认可、钻孔定位/供氧/通信等细节如何解决是下一压力。"
+    },
+    "character_knowledge_scope": {
+      "status": "supported",
+      "evidence": "没有把向秀杰的支持、方案批准或救援成效提前写入。"
+    },
+    "future_information_leakage": {
+      "status": "none_detected",
+      "evidence": "本章没有把下一章或更后续的任命、调查结论、人物最终态度、方案成败等未来信息提前写入本章事实。"
+    }
+  }
+}

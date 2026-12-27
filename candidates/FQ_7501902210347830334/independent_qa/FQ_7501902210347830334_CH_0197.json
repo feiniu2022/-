@@ -1,0 +1,86 @@
+{
+  "qa_type": "independent_qa",
+  "qa_version": "independent_qa_v1",
+  "book_id": "FQ_7501902210347830334",
+  "status": "needs_revision",
+  "training_eligible": false,
+  "original_card_untouched": true,
+  "source": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "line_range": [
+      17843,
+      17943
+    ],
+    "source_refs_boundary": {
+      "status": "verified",
+      "evidence": "章节首行=17843、末行=17943；与授权源main blob一致，范围未跨章。"
+    }
+  },
+  "compared_records": {
+    "candidate_card_baseline_commit": "42b8a76885731f10ad14dc4461bc70c0fc8d5957",
+    "primary_audit_status": "primary_source_evidence_audit",
+    "primary_audit_semantic_match": "supported_by_source_context",
+    "candidate_card_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0197.json",
+    "primary_audit_path": "candidates/FQ_7501902210347830334/semantic_review/chapter_audits/FQ_7501902210347830334_CH_0197.json"
+  },
+  "candidate_card_gaps": [
+    "首轮chapter_card主要由章名和通用模板占位，未准确记录本章主动选择/行动反应、具体阻力、收益与代价、关系和信息变化、章末状态、下一压力、角色知情边界。"
+  ],
+  "decision": {
+    "reason": "授权源行范围与primary audit一致，正文支持事件方向；但原结构卡仍是章名驱动的泛化占位，未覆盖本次要求的完整字段，因此标记needs_revision，不修改原卡，不进入训练库。",
+    "source_conflict": false,
+    "failure": false
+  },
+  "chapter_id": "FQ_7501902210347830334_CH_0197",
+  "chapter_no": 197,
+  "chapter_title": "第197章 拎不清",
+  "field_evidence": {
+    "perspective_or_decision_owner": {
+      "status": "supported",
+      "evidence": "林静雅／雷阳／李修远"
+    },
+    "protagonist_and_action": {
+      "status": "supported",
+      "evidence": "林静雅试图用一条街道调动消息插入圈内谈话，遭到冷处理；李修远结束第一桌后同意赴第二桌，黄伟接送并由郑志宏陪同。"
+    },
+    "obstacle_or_resistance": {
+      "status": "supported",
+      "evidence": "小圈子按可交换资源划界，林静雅带来的消息不足以换取位置；同时第二桌等待主角到来，所有人都在准备权力中心出现。"
+    },
+    "action_reaction": {
+      "status": "supported",
+      "evidence": "林静雅主动插话，众人反应是沉默和嘲讽；李修远选择赴约，雷阳等人转为等待并准备迎接。"
+    },
+    "gain_cost": {
+      "status": "supported",
+      "evidence": "林静雅被明确定位为圈外人，李修远获得进入第二桌的机会；代价是她公开尴尬，雷阳和其他人要承担带外人入席的风险。"
+    },
+    "relationship_change": {
+      "status": "supported",
+      "evidence": "圈内成员更团结地围绕李修远；黄伟通过持续服务加深与李修远的联系，林静雅与圈子关系恶化。"
+    },
+    "information_change": {
+      "status": "supported",
+      "evidence": "林静雅知道圈内谈论的是综合科旧事但不掌握完整内幕；李修远知道自己被等待，不知道林静雅已在第二桌。"
+    },
+    "ending_change": {
+      "status": "supported",
+      "evidence": "李修远和郑志宏乘黄伟车前往黄塬大饭店，第二桌开始上凉菜和酒，林静雅仍在场。"
+    },
+    "next_pressure": {
+      "status": "supported",
+      "evidence": "主角到场后林静雅是否被认出、雷阳如何解释多出一人，是直接下一压力。"
+    },
+    "character_knowledge_scope": {
+      "status": "supported",
+      "evidence": "没有把主角与林静雅的旧恋情、饭局冲突或驱逐结果提前写入旁观者视角。"
+    },
+    "future_information_leakage": {
+      "status": "none_detected",
+      "evidence": "本章没有把下一章或更后续的任命、调查结论、人物最终态度、方案成败等未来信息提前写入本章事实。"
+    }
+  }
+}

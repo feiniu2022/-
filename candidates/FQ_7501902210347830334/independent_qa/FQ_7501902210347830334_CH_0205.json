@@ -1,0 +1,86 @@
+{
+  "qa_type": "independent_qa",
+  "qa_version": "independent_qa_v1",
+  "book_id": "FQ_7501902210347830334",
+  "status": "needs_revision",
+  "training_eligible": false,
+  "original_card_untouched": true,
+  "source": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "line_range": [
+      18599,
+      18689
+    ],
+    "source_refs_boundary": {
+      "status": "verified",
+      "evidence": "章节首行=18599、末行=18689；与授权源main blob一致，范围未跨章。"
+    }
+  },
+  "compared_records": {
+    "candidate_card_baseline_commit": "42b8a76885731f10ad14dc4461bc70c0fc8d5957",
+    "primary_audit_status": "primary_source_evidence_audit",
+    "primary_audit_semantic_match": "supported_by_source_context",
+    "candidate_card_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0205.json",
+    "primary_audit_path": "candidates/FQ_7501902210347830334/semantic_review/chapter_audits/FQ_7501902210347830334_CH_0205.json"
+  },
+  "candidate_card_gaps": [
+    "首轮chapter_card主要由章名和通用模板占位，未准确记录本章主动选择/行动反应、具体阻力、收益与代价、关系和信息变化、章末状态、下一压力、角色知情边界。"
+  ],
+  "decision": {
+    "reason": "授权源行范围与primary audit一致，正文支持事件方向；但原结构卡仍是章名驱动的泛化占位，未覆盖本次要求的完整字段，因此标记needs_revision，不修改原卡，不进入训练库。",
+    "source_conflict": false,
+    "failure": false
+  },
+  "chapter_id": "FQ_7501902210347830334_CH_0205",
+  "chapter_no": 205,
+  "chapter_title": "第205章 三个问题",
+  "field_evidence": {
+    "perspective_or_decision_owner": {
+      "status": "supported",
+      "evidence": "李修远／云彦昌"
+    },
+    "protagonist_and_action": {
+      "status": "supported",
+      "evidence": "李修远在拨打云彦昌前权衡三个问题：是否打扰、张景辉为何不报、苗安是否隐瞒；最终以生命优先汇报事故和未救援状态，云彦昌决定出发。"
+    },
+    "obstacle_or_resistance": {
+      "status": "supported",
+      "evidence": "县长可能承受煤矿事故政治责任，张景辉存在保全动机，现场人数和生还希望未明；主角也可选择沉默背锅。"
+    },
+    "action_reaction": {
+      "status": "supported",
+      "evidence": "李修远反复权衡后选择汇报，云彦昌的反应是快速清醒、命令行动而非追责。"
+    },
+    "gain_cost": {
+      "status": "supported",
+      "evidence": "云彦昌被正式唤起并命令启动救援，李修远形成可执行的决策链；代价是他将自己置于政治风险和领导关系的交叉点。"
+    },
+    "relationship_change": {
+      "status": "supported",
+      "evidence": "云彦昌对李修远的信任转为共同承担；与张景辉、苗安的间接关系进入责任审视。"
+    },
+    "information_change": {
+      "status": "supported",
+      "evidence": "李修远知道的只有苗安初报和未救援，不能确定张景辉真实意图或井下人数；云彦昌在电话中获得同样有限信息。"
+    },
+    "ending_change": {
+      "status": "supported",
+      "evidence": "县长命令联系苗安、通知司机并赴现场，章末处于出发状态。"
+    },
+    "next_pressure": {
+      "status": "supported",
+      "evidence": "现场核实人数、救援启动、责任边界和领导协调成为下一压力。"
+    },
+    "character_knowledge_scope": {
+      "status": "supported",
+      "evidence": "没有提前写张景辉是否故意遮掩、具体伤亡或救援结果。"
+    },
+    "future_information_leakage": {
+      "status": "none_detected",
+      "evidence": "本章没有把下一章或更后续的任命、调查结论、人物最终态度、方案成败等未来信息提前写入本章事实。"
+    }
+  }
+}

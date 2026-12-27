@@ -1,0 +1,86 @@
+{
+  "qa_type": "independent_qa",
+  "qa_version": "independent_qa_v1",
+  "book_id": "FQ_7501902210347830334",
+  "status": "needs_revision",
+  "training_eligible": false,
+  "original_card_untouched": true,
+  "source": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "line_range": [
+      18334,
+      18420
+    ],
+    "source_refs_boundary": {
+      "status": "verified",
+      "evidence": "章节首行=18334、末行=18420；与授权源main blob一致，范围未跨章。"
+    }
+  },
+  "compared_records": {
+    "candidate_card_baseline_commit": "42b8a76885731f10ad14dc4461bc70c0fc8d5957",
+    "primary_audit_status": "primary_source_evidence_audit",
+    "primary_audit_semantic_match": "supported_by_source_context",
+    "candidate_card_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0202.json",
+    "primary_audit_path": "candidates/FQ_7501902210347830334/semantic_review/chapter_audits/FQ_7501902210347830334_CH_0202.json"
+  },
+  "candidate_card_gaps": [
+    "首轮chapter_card主要由章名和通用模板占位，未准确记录本章主动选择/行动反应、具体阻力、收益与代价、关系和信息变化、章末状态、下一压力、角色知情边界。"
+  ],
+  "decision": {
+    "reason": "授权源行范围与primary audit一致，正文支持事件方向；但原结构卡仍是章名驱动的泛化占位，未覆盖本次要求的完整字段，因此标记needs_revision，不修改原卡，不进入训练库。",
+    "source_conflict": false,
+    "failure": false
+  },
+  "chapter_id": "FQ_7501902210347830334_CH_0202",
+  "chapter_no": 202,
+  "chapter_title": "第202章 你愿为了爱情放弃前途吗？",
+  "field_evidence": {
+    "perspective_or_decision_owner": {
+      "status": "supported",
+      "evidence": "吴依依家庭／李修远／万欣欣"
+    },
+    "protagonist_and_action": {
+      "status": "supported",
+      "evidence": "饭局中万欣欣围绕单身和理想对象试探；吴依依父母讨论女儿与李修远的仕途冲突，方琴雅把问题归结为是否有人愿为爱情放弃前途。"
+    },
+    "obstacle_or_resistance": {
+      "status": "supported",
+      "evidence": "县长秘书与常务副县长秘书的职业路径互相牵制，家庭无法用普通恋爱逻辑解决；万欣欣的主动也给李修远社交压力。"
+    },
+    "action_reaction": {
+      "status": "supported",
+      "evidence": "万欣欣主动提问，李修远保持倾听和未承诺，吴家父母的反应是重新衡量而非强迫女儿。"
+    },
+    "gain_cost": {
+      "status": "supported",
+      "evidence": "感情线获得现实冲突框架：双方家庭承认不能轻易要求对方牺牲；代价是吴依依的情绪长期悬置，李修远的单身状态成为饭局话题。"
+    },
+    "relationship_change": {
+      "status": "supported",
+      "evidence": "吴家父母从误以为吵架转为理解政治冲突；万欣欣与李修远的关系仍在试探阶段，吴依依与他保持隔空牵挂。"
+    },
+    "information_change": {
+      "status": "supported",
+      "evidence": "吴家知道两人前途冲突但没有替女儿决定；饭局众人只知道李修远单身，不知道吴依依家庭讨论。"
+    },
+    "ending_change": {
+      "status": "supported",
+      "evidence": "方琴雅的问题收束本章，李修远尚未回答万欣欣“喜欢什么样的女生”。"
+    },
+    "next_pressure": {
+      "status": "supported",
+      "evidence": "万欣欣会继续追问并提出联系方式，吴依依是否放弃或坚持仍未决定。"
+    },
+    "character_knowledge_scope": {
+      "status": "supported",
+      "evidence": "未把吴依依最终选择、李修远是否放弃前途或万欣欣恋爱结果提前泄漏。"
+    },
+    "future_information_leakage": {
+      "status": "none_detected",
+      "evidence": "本章没有把下一章或更后续的任命、调查结论、人物最终态度、方案成败等未来信息提前写入本章事实。"
+    }
+  }
+}
