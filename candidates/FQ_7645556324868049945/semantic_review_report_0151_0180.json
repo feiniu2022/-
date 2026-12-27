@@ -1,0 +1,63 @@
+{
+  "schema_version": "semantic_review.report.v1",
+  "book_id": "FQ_7645556324868049945",
+  "review_scope": {
+    "physical_start": 151,
+    "physical_end": 180,
+    "requested_chapters": 30,
+    "covered_chapters": 30,
+    "source_ref": "main",
+    "source_blob_sha": "55ff33f1770bdabaa2d2eb546428e0de4b9931f5"
+  },
+  "status": "completed_with_revision_notes",
+  "method": "chapter-level semantic contract audit by reading source ranges and preparse cards; abstract-only output",
+  "counts": {
+    "covered": 30,
+    "failed": 0,
+    "needs_revision": 0,
+    "pass_with_notes": 30,
+    "severity_counts": {
+      "critical": 0,
+      "high": 1,
+      "medium": 17,
+      "low": 11
+    }
+  },
+  "global_findings": [
+    {
+      "severity": "high",
+      "code": "consent_and_relationship_label",
+      "chapters": [
+        169
+      ],
+      "finding": "亲吻和恋爱确认需要明确双方同意与关系定义。 "
+    },
+    {
+      "severity": "medium",
+      "code": "privacy_and_dependency",
+      "chapters": [
+        155,
+        160,
+        165,
+        176
+      ],
+      "finding": "照片、身体照料和公开八卦多次触及隐私与依赖。 "
+    },
+    {
+      "severity": "medium",
+      "code": "foreknowledge_and_capital",
+      "chapters": [
+        173,
+        174,
+        175
+      ],
+      "finding": "原书信息套利应补商业审查、失败成本和资金风险。 "
+    }
+  ],
+  "strengths": [
+    "151至160章把志愿者团队、乡村劳动和女主家庭记忆继续推进。",
+    "161至170章让共同劳动、山路活动和亲密确认形成连续转折。",
+    "173至180章将事业扩张与恋爱公开、婚姻预期并行。"
+  ],
+  "next_action": "处理169章亲吻同意、173–175商业风险、155/160/165/176隐私边界和180婚姻责任讨论。"
+}
