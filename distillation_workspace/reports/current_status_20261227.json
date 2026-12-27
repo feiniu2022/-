@@ -27,11 +27,11 @@
       "id": "FQ_7501902210347830334",
       "branch": "distill-book02-20261228",
       "structural_files": 1764,
-      "latest_candidate_range": "91–930",
-      "new_candidate_chapters": 840,
-      "next_unreviewed": 931,
-      "remaining": 834,
-      "commit": "8f65c83b3e4c94725a6cec4514d47e53bdaeff87"
+      "latest_candidate_range": "91–990",
+      "new_candidate_chapters": 900,
+      "next_unreviewed": 991,
+      "remaining": 774,
+      "commit": "a1405b6b4690a74db14123f7d8ffb27d57cc2228"
     },
     {
       "id": "FQ_7670623561408597016",
@@ -64,16 +64,16 @@
     {
       "id": "FQ_7212512693792541734",
       "branch": "semantic-review-book06-20261228",
-      "candidate_processed": 1590,
+      "candidate_processed": 2130,
       "total": 3632,
       "new_candidates": 60,
-      "remaining": 2042,
+      "remaining": 1502,
       "failed": 0,
       "independent_review": "pending",
-      "commit": "b53151d779b604f69aebd405c7785b2de19d6be8",
+      "commit": "f4aa981058886556a7f27568ea5ade9a06b4ccbb",
       "next": 811,
       "latest_candidate_range": "1–870",
-      "review_scope": "first-pass candidates; 1561–1590 representative head/tail evidence, not exhaustive full-text semantic review"
+      "review_scope": "first pass candidates; 1561–2130 explicitly representative paragraph sampling, not full-depth semantic. Next batch requires full-chapter coverage."
     },
     {
       "id": "FQ_7645556324868049945",
@@ -95,5 +95,5 @@
     "persistence": "GitHub candidate branches"
   },
   "note": "Candidate files are not accepted training data. No external model or formal training acceptance claimed; no original long passages stored.",
-  "updated_at": "2026-12-27T20:06:54.650Z"
+  "updated_at": "2026-12-27T20:26:37.051Z"
 }
