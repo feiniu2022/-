@@ -1,0 +1,33 @@
+{
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_1271",
+  "chapter_no": 1271,
+  "source_refs": [
+    {
+      "source_path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+      "source_blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+      "start_line": 108267,
+      "end_line": 108339,
+      "nonblank_body_lines": 35,
+      "nonblank_including_heading": 36
+    }
+  ],
+  "source_read_scope": "all_nonblank_lines",
+  "review_status": "primary_source_evidence_audit_v2",
+  "independent_review": "pending",
+  "training_eligible": false,
+  "human_approved": false,
+  "card_path": "candidates/FQ_7501902210347830334/semantic_review/chapters1271_1290_semantic_cards_v2.jsonl",
+  "card_jsonl_line": 1,
+  "previous_candidate_card_path": "candidates/FQ_7501902210347830334/semantic_review/chapters1251_1270_semantic_cards_v2.jsonl",
+  "previous_partial_audit": null,
+  "source_heading_verified": true,
+  "ending_state_reviewed": true,
+  "body_nonblank_line_count": 35,
+  "all_nonblank_body_lines_read": true,
+  "distinct_evidence_anchor": {
+    "turning_point": "谷凡蕾签字支持方案，李修远获得进入县政府审批流程的资格。",
+    "ending_change": "谷凡蕾签字后，李修远在林海洲办公室外被要求明天再来。"
+  },
+  "notes": "仅语义初审纠偏候选，全文非空正文已读，未独立二审、人工审核或训练准入。"
+}
