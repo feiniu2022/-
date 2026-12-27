@@ -16,14 +16,12 @@
   "failed_chapters": [],
   "needs_revision_chapters": [
     13,
-    44,
-    54
+    44
   ],
   "latest_batch_needs_revision_chapters": [
-    44,
-    54
+    44
   ],
-  "pass_with_notes_chapters": 57,
+  "pass_with_notes_chapters": 58,
   "status": "semantic_review_completed_with_revision_notes",
   "method": "abstract semantic audit; does not replace structural cards or claim final literary quality",
   "next_scope": "61-90",
@@ -31,5 +29,11 @@
     "semantic_review/chunk_0031_0060.jsonl",
     "semantic_review/chunk_0053_0060.jsonl"
   ],
-  "note": "31-52 and 53-60 are separate non-overlapping files; existing 1-30 reviews remain unchanged."
+  "note": "Critical chapters are 13 and 44. Chapters 36,43,54,60 carry high-priority revision notes but remain pass_with_notes for audit status.",
+  "high_priority_revision_chapters": [
+    36,
+    43,
+    54,
+    60
+  ]
 }
