@@ -1,0 +1,33 @@
+{
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_1161",
+  "chapter_no": 1161,
+  "source_refs": [
+    {
+      "source_path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+      "source_blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+      "start_line": 99401,
+      "end_line": 99479,
+      "nonblank_body_lines": 38,
+      "nonblank_including_heading": 39
+    }
+  ],
+  "source_read_scope": "all_nonblank_lines",
+  "review_status": "primary_source_evidence_audit_v2",
+  "independent_review": "pending",
+  "training_eligible": false,
+  "human_approved": false,
+  "card_path": "candidates/FQ_7501902210347830334/semantic_review/chapters1151_1170_semantic_cards_v2.jsonl",
+  "card_jsonl_line": 11,
+  "previous_candidate_card_path": "candidates/FQ_7501902210347830334/semantic_review/chapters1151_1170_semantic_cards.jsonl",
+  "previous_partial_audit": null,
+  "source_heading_verified": true,
+  "ending_state_reviewed": true,
+  "body_nonblank_line_count": 38,
+  "all_nonblank_body_lines_read": true,
+  "distinct_evidence_anchor": {
+    "turning_point": "四人组明确让李修远成为空架子，王万禾也倾向不配合",
+    "ending_change": "敌对班底完成首次动员，等待组织部车辆"
+  },
+  "notes": "仅语义初审纠偏候选，全文非空正文已读，未独立二审、人工审核或训练准入。"
+}
