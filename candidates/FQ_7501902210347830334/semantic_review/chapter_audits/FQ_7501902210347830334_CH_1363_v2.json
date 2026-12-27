@@ -1,0 +1,54 @@
+{
+  "schema_version": "semantic_chapter_card.v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_1363",
+  "chapter_no": 1363,
+  "chapter_title": "划定范围",
+  "source_refs": [
+    {
+      "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+      "source_blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+      "start_line": 115009,
+      "end_line": 115085,
+      "read_scope": "full_nonblank_lines"
+    }
+  ],
+  "chapter_goal": "为赵慧兰回城后空缺的副乡长建立看似公正的选人范围",
+  "protagonist_desire": "确保本地有能力的股级干部得到提拔并让陆平野接班不显得是私荐",
+  "protagonist_choice": "不直接报陆平野名字，而是建议优先本地符合条件的股级干部",
+  "obstacle": "外调副科不愿来，外单位股级干部可能只把龙挂沟乡当镀金跳板",
+  "opposing_force": "干部流动、地方治理与人事规则",
+  "actions": [
+    "不直接报陆平野名字，而是建议优先本地符合条件的股级干部"
+  ],
+  "reactions": [
+    "云彦昌认可范围并要求乡里推荐，陆平野在既有考核中被隐性锁定"
+  ],
+  "turning_point": "云彦昌同意按本地股级干部范围提拔，李修远获得推荐权",
+  "gain": "云彦昌同意按本地股级干部范围提拔，李修远获得推荐权",
+  "cost": "推荐权扩大也让用人结果归责于李修远",
+  "relationship_changes": [
+    "李修远把个人用人意图包装成组织规则，陆平野进入可执行路径"
+  ],
+  "information_changes": [
+    "正式推荐、任命和乡里班子缺口仍需后续程序"
+  ],
+  "character_state_changes": [
+    "李修远在第1363章的政治可见度、资源与责任随本章选择发生变化"
+  ],
+  "foreshadowing_created": [
+    "赵慧兰回城与陆平野接任形成连贯的人事线"
+  ],
+  "foreshadowing_resolved": [],
+  "world_rules_used": [
+    "体制内用人常通过先定规则再落到具体人选来保持组织正当性"
+  ],
+  "ending_change": "云彦昌同意按本地股级干部范围提拔，李修远获得推荐权",
+  "next_pressure": "赵慧兰回城与陆平野接任形成连贯的人事线",
+  "confidence": 0.9,
+  "status": "candidate_first_pass",
+  "independent_review": "pending",
+  "human_approved": false,
+  "training_eligible": false,
+  "notes": "完整非空正文首轮候选；不是独立二审，不进入正式训练库。"
+}

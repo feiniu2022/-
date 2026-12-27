@@ -1,0 +1,54 @@
+{
+  "schema_version": "semantic_chapter_card.v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_1364",
+  "chapter_no": 1364,
+  "chapter_title": "多了点责任",
+  "source_refs": [
+    {
+      "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+      "source_blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+      "start_line": 115086,
+      "end_line": 115170,
+      "read_scope": "full_nonblank_lines"
+    }
+  ],
+  "chapter_goal": "完成苏子莹与云家关系建立并维持基层人情网络",
+  "protagonist_desire": "让苏子莹得到云家认可，同时探望新生儿并保持王志涛这条关系",
+  "protagonist_choice": "在云家让苏子莹按低调口径介绍家庭，离开后带她拜访王志涛夫妇并送红包",
+  "obstacle": "伴侣家庭背景会影响婚事去留，基层关系需要持续走动和具体礼数",
+  "opposing_force": "婚恋融入、家庭礼序与官场人情",
+  "actions": [
+    "在云家让苏子莹按低调口径介绍家庭，离开后带她拜访王志涛夫妇并送红包"
+  ],
+  "reactions": [
+    "张虹和云彦昌认可苏子莹，王志涛把新生儿理解为多了一点责任"
+  ],
+  "turning_point": "苏子莹获得云家初次认可，王志涛关系得到温和维护",
+  "gain": "苏子莹获得云家初次认可，王志涛关系得到温和维护",
+  "cost": "私人礼数和婚恋期待增加了时间与情感责任",
+  "relationship_changes": [
+    "云家从工作贵人转为家庭认可者，王志涛关系得到温和维护"
+  ],
+  "information_changes": [
+    "婚事、房产和苏家是否接受留在黄塬县仍悬而未决"
+  ],
+  "character_state_changes": [
+    "李修远在第1364章的政治可见度、资源与责任随本章选择发生变化"
+  ],
+  "foreshadowing_created": [
+    "王志涛未来可能成为执行关系节点，苏子莹家庭会继续被询问"
+  ],
+  "foreshadowing_resolved": [],
+  "world_rules_used": [
+    "地方关系网络通过家庭拜访、礼物和公开称呼不断加固"
+  ],
+  "ending_change": "苏子莹获得云家初次认可，王志涛关系得到温和维护",
+  "next_pressure": "王志涛未来可能成为执行关系节点，苏子莹家庭会继续被询问",
+  "confidence": 0.9,
+  "status": "candidate_first_pass",
+  "independent_review": "pending",
+  "human_approved": false,
+  "training_eligible": false,
+  "notes": "完整非空正文首轮候选；不是独立二审，不进入正式训练库。"
+}

@@ -1,0 +1,54 @@
+{
+  "schema_version": "semantic_chapter_card.v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_1361",
+  "chapter_no": 1361,
+  "chapter_title": "以后多关照？",
+  "source_refs": [
+    {
+      "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+      "source_blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+      "start_line": 114853,
+      "end_line": 114923,
+      "read_scope": "full_nonblank_lines"
+    }
+  ],
+  "chapter_goal": "在周玉堂赴市前巩固关系并锁定项目资金与人员安排",
+  "protagonist_desire": "让周玉堂带着教育工程和未来互助承诺离开，同时确保东平村资金落地",
+  "protagonist_choice": "接待周玉堂并承诺互相照应，要求赵慧兰盯住贷款到账并让陆平野接手部分工作",
+  "obstacle": "调任尚未正式公布，资金仍在流程中，乡里副乡长职位将空缺",
+  "opposing_force": "干部调任、资金流程与关系维护",
+  "actions": [
+    "接待周玉堂并承诺互相照应，要求赵慧兰盯住贷款到账并让陆平野接手部分工作"
+  ],
+  "reactions": [
+    "周玉堂承诺推动学校政策和招聘，赵慧兰确认资金月底到账并接受陆平野接班安排"
+  ],
+  "turning_point": "项目承诺、资金时间表和人员交接形成下一阶段行动清单",
+  "gain": "项目承诺、资金时间表和人员交接形成下一阶段行动清单",
+  "cost": "关系绑定带来兑现义务，资金未到账仍不能松懈",
+  "relationship_changes": [
+    "李修远与周玉堂由同级互助转为跨层级长期联盟，赵慧兰的回城预期明确"
+  ],
+  "information_changes": [
+    "周玉堂的市级关系与教育项目支持被锁定，乡里资金有明确时间表"
+  ],
+  "character_state_changes": [
+    "李修远在第1361章的政治可见度、资源与责任随本章选择发生变化"
+  ],
+  "foreshadowing_created": [
+    "周末拜访云彦昌家并准备礼物"
+  ],
+  "foreshadowing_resolved": [],
+  "world_rules_used": [
+    "体制内长期合作靠具体项目承诺和持续跟进维持"
+  ],
+  "ending_change": "项目承诺、资金时间表和人员交接形成下一阶段行动清单",
+  "next_pressure": "周末拜访云彦昌家并准备礼物",
+  "confidence": 0.9,
+  "status": "candidate_first_pass",
+  "independent_review": "pending",
+  "human_approved": false,
+  "training_eligible": false,
+  "notes": "完整非空正文首轮候选；不是独立二审，不进入正式训练库。"
+}

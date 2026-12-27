@@ -1,0 +1,54 @@
+{
+  "schema_version": "semantic_chapter_card.v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_1354",
+  "chapter_no": 1354,
+  "chapter_title": "为您增光添彩",
+  "source_refs": [
+    {
+      "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+      "source_blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+      "start_line": 114354,
+      "end_line": 114434,
+      "read_scope": "full_nonblank_lines"
+    }
+  ],
+  "chapter_goal": "维护姐姐家庭的亲情氛围并完成程峰入班后的权力整合",
+  "protagonist_desire": "给姐姐留下安全感，同时让新任班子成员迅速进入李修远的领导链",
+  "protagonist_choice": "把三十万作为姐姐备用保障；安排欢迎程峰的饭局并把征兵责任交给他",
+  "obstacle": "亲属需要长期保障，程峰初任副科且征兵工作不能出错",
+  "opposing_force": "家庭责任、干部任命与基层执行压力",
+  "actions": [
+    "把三十万作为姐姐备用保障；安排欢迎程峰的饭局并把征兵责任交给他"
+  ],
+  "reactions": [
+    "李清清因父母留款落泪并接受保障；程峰表态听令并承担征兵工作"
+  ],
+  "turning_point": "程峰进入乡党委班子，李修远通过欢迎饭局完成站台",
+  "gain": "程峰进入乡党委班子，李修远通过欢迎饭局完成站台",
+  "cost": "家庭保密与干部推荐责任同时增加",
+  "relationship_changes": [
+    "姐姐感受到父母的退路安排；程峰把提拔恩情转成服从和绩效承诺"
+  ],
+  "information_changes": [
+    "程峰的征兵成绩将检验这次提拔，三十万仍是家庭后手"
+  ],
+  "character_state_changes": [
+    "李修远在第1354章的政治可见度、资源与责任随本章选择发生变化"
+  ],
+  "foreshadowing_created": [
+    "张家寨竣工仪式和新班子表现"
+  ],
+  "foreshadowing_resolved": [],
+  "world_rules_used": [
+    "班子成员的支持通过任命、饭局和可量化工作表现巩固"
+  ],
+  "ending_change": "程峰进入乡党委班子，李修远通过欢迎饭局完成站台",
+  "next_pressure": "张家寨竣工仪式和新班子表现",
+  "confidence": 0.9,
+  "status": "candidate_first_pass",
+  "independent_review": "pending",
+  "human_approved": false,
+  "training_eligible": false,
+  "notes": "完整非空正文首轮候选；不是独立二审，不进入正式训练库。"
+}

@@ -1,0 +1,54 @@
+{
+  "schema_version": "semantic_chapter_card.v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_1365",
+  "chapter_no": 1365,
+  "chapter_title": "当面感谢",
+  "source_refs": [
+    {
+      "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+      "source_blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+      "start_line": 115171,
+      "end_line": 115247,
+      "read_scope": "full_nonblank_lines"
+    }
+  ],
+  "chapter_goal": "承接周玉堂离任前的人事安排并管理受益者的当面致谢",
+  "protagonist_desire": "保持对提拔结果的控制感而不公开居功，让感谢者主动把关系延续到龙挂沟乡",
+  "protagonist_choice": "接受邢伟涛、皮楷的电话和来访安排，强调周玉堂推荐与个人能力，同时同意午餐见面",
+  "obstacle": "新人不懂距离与回报方式，县城请客地点对远在乡里的李修远不便",
+  "opposing_force": "提拔回报、地缘距离与官场礼数",
+  "actions": [
+    "接受邢伟涛、皮楷的电话和来访安排，强调周玉堂推荐与个人能力，同时同意午餐见面"
+  ],
+  "reactions": [
+    "邢伟涛获正股长、皮楷调任县二中校长，邢泽林坚持带侄儿来乡里当面感谢"
+  ],
+  "turning_point": "受益者主动到龙挂沟乡，使李修远获得可见的外部支持网络",
+  "gain": "受益者主动到龙挂沟乡，使李修远获得可见的外部支持网络",
+  "cost": "接受感谢也会增加被观察和被期待的压力",
+  "relationship_changes": [
+    "两个受益者把李修远视为关键贵人，午餐会面确定"
+  ],
+  "information_changes": [
+    "当面感谢涉及饭局、礼物和李修远是否收下回报"
+  ],
+  "character_state_changes": [
+    "李修远在第1365章的政治可见度、资源与责任随本章选择发生变化"
+  ],
+  "foreshadowing_created": [
+    "邢泽林会如何处理年轻人的感谢方式"
+  ],
+  "foreshadowing_resolved": [],
+  "world_rules_used": [
+    "官场感谢要匹配距离、身份和实际行动，电话道谢不足以完成关系维护"
+  ],
+  "ending_change": "受益者主动到龙挂沟乡，使李修远获得可见的外部支持网络",
+  "next_pressure": "邢泽林会如何处理年轻人的感谢方式",
+  "confidence": 0.9,
+  "status": "candidate_first_pass",
+  "independent_review": "pending",
+  "human_approved": false,
+  "training_eligible": false,
+  "notes": "完整非空正文首轮候选；不是独立二审，不进入正式训练库。"
+}

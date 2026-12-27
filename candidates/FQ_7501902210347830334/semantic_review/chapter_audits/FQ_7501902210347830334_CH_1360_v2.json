@@ -1,0 +1,54 @@
+{
+  "schema_version": "semantic_chapter_card.v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_1360",
+  "chapter_no": 1360,
+  "chapter_title": "值得吗？",
+  "source_refs": [
+    {
+      "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+      "source_blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+      "start_line": 114784,
+      "end_line": 114852,
+      "read_scope": "full_nonblank_lines"
+    }
+  ],
+  "chapter_goal": "把龙挂沟乡蛋奶工程争取成全县教育试点并理解政治交换",
+  "protagonist_desire": "守住改善学生营养的初心，同时判断县政府预算和人事支持如何取得",
+  "protagonist_choice": "接受云彦昌以副县长人选争取林海洲支持的现实逻辑，并承诺继续推进",
+  "obstacle": "全县推广需要县财政，林海洲是否配合取决于副县长人事安排",
+  "opposing_force": "公共利益、财政预算与政治交易",
+  "actions": [
+    "接受云彦昌以副县长人选争取林海洲支持的现实逻辑，并承诺继续推进"
+  ],
+  "reactions": [
+    "云彦昌承诺代表县里和市里推动试点，并用应不应该而非值不值提醒李修远"
+  ],
+  "turning_point": "全县试点获得县委书记原则性支持，李修远得到价值观校准",
+  "gain": "全县试点获得县委书记原则性支持，李修远得到价值观校准",
+  "cost": "承担在关系交换中保持初心的长期压力",
+  "relationship_changes": [
+    "李修远从追求政绩转向接受初心与代价并存的领导教诲"
+  ],
+  "information_changes": [
+    "预算和人事交换需要后续推进，林海洲仍是关键变量"
+  ],
+  "character_state_changes": [
+    "李修远在第1360章的政治可见度、资源与责任随本章选择发生变化"
+  ],
+  "foreshadowing_created": [
+    "周玉堂即将赴市教育局，教育系统支持将扩大"
+  ],
+  "foreshadowing_resolved": [],
+  "world_rules_used": [
+    "官场资源交换与公共利益常交织，正确与划算不是同一问题"
+  ],
+  "ending_change": "全县试点获得县委书记原则性支持，李修远得到价值观校准",
+  "next_pressure": "周玉堂即将赴市教育局，教育系统支持将扩大",
+  "confidence": 0.9,
+  "status": "candidate_first_pass",
+  "independent_review": "pending",
+  "human_approved": false,
+  "training_eligible": false,
+  "notes": "完整非空正文首轮候选；不是独立二审，不进入正式训练库。"
+}

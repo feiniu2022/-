@@ -1,0 +1,54 @@
+{
+  "schema_version": "semantic_chapter_card.v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_1355",
+  "chapter_no": 1355,
+  "chapter_title": "说有就有",
+  "source_refs": [
+    {
+      "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+      "source_blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+      "start_line": 114435,
+      "end_line": 114505,
+      "read_scope": "full_nonblank_lines"
+    }
+  ],
+  "chapter_goal": "借张家寨竣工仪式展示治理成果并强化乡党委一把手权威",
+  "protagonist_desire": "在县领导面前把灾后重建做成可见政绩，并稳住新班子",
+  "protagonist_choice": "组织欢迎饭局和竣工仪式，临场提出冬季道路隐患排查计划",
+  "obstacle": "既有道路隐患、领导视察期待和新任班子需要证明能力",
+  "opposing_force": "基层治理资源与政治表现",
+  "actions": [
+    "组织欢迎饭局和竣工仪式，临场提出冬季道路隐患排查计划"
+  ],
+  "reactions": [
+    "县领导抵达并对道路与重建成果满意，云彦昌开始公开关注李修远的工作"
+  ],
+  "turning_point": "临场承诺得到县委书记兴趣和满意，治理成果转为政治资本",
+  "gain": "临场承诺得到县委书记兴趣和满意，治理成果转为政治资本",
+  "cost": "承担公开许诺新工程与持续维护一把手形象的成本",
+  "relationship_changes": [
+    "乡党委班子围绕李修远运转，张家寨重建成为可展示政绩"
+  ],
+  "information_changes": [
+    "承诺被纳入领导评价，后续落实会产生问责压力"
+  ],
+  "character_state_changes": [
+    "李修远在第1355章的政治可见度、资源与责任随本章选择发生变化"
+  ],
+  "foreshadowing_created": [
+    "冬季排查计划要兑现，程峰征兵和竣工活动仍有执行压力"
+  ],
+  "foreshadowing_resolved": [],
+  "world_rules_used": [
+    "基层干部可用现场工作判断和快速承诺换取政治支持，但承诺必须后续落地"
+  ],
+  "ending_change": "临场承诺得到县委书记兴趣和满意，治理成果转为政治资本",
+  "next_pressure": "冬季排查计划要兑现，程峰征兵和竣工活动仍有执行压力",
+  "confidence": 0.9,
+  "status": "candidate_first_pass",
+  "independent_review": "pending",
+  "human_approved": false,
+  "training_eligible": false,
+  "notes": "完整非空正文首轮候选；不是独立二审，不进入正式训练库。"
+}

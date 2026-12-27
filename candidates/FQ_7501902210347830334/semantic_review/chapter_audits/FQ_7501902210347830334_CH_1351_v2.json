@@ -1,0 +1,54 @@
+{
+  "schema_version": "semantic_chapter_card.v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_1351",
+  "chapter_no": 1351,
+  "chapter_title": "多少钱？",
+  "source_refs": [
+    {
+      "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+      "source_blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+      "start_line": 114111,
+      "end_line": 114189,
+      "read_scope": "full_nonblank_lines"
+    }
+  ],
+  "chapter_goal": "向父母揭示股票清仓收益并落实购房、养老与家庭支持安排",
+  "protagonist_desire": "解释四百七十万收益，给苏子莹购房并给父母支配款",
+  "protagonist_choice": "如实说明清仓到账四百七十万，安排一百万给苏子莹购房、五十万给父母自由支配",
+  "obstacle": "父母被巨额数字冲击且担心未婚赠与，家庭收入观念悬殊",
+  "opposing_force": "财富冲击、亲属公平与婚恋礼序",
+  "actions": [
+    "如实说明清仓到账四百七十万，安排一百万给苏子莹购房、五十万给父母自由支配"
+  ],
+  "reactions": [
+    "父母接受分配并准备把部分钱转给女儿，苏子莹正式进入家庭财务场景"
+  ],
+  "turning_point": "父母接受李修远的财富安排，苏子莹在李家获得明确接纳",
+  "gain": "父母接受李修远的财富安排，苏子莹在李家获得明确接纳",
+  "cost": "公开财富并承担长期赡养、购房与亲属支持责任",
+  "relationship_changes": [
+    "苏子莹与李家关系由恋爱承诺转为家庭接纳；父母对李修远的经济能力和责任感确认"
+  ],
+  "information_changes": [
+    "李修远的资金规模、对苏子莹和父母的分配意图"
+  ],
+  "character_state_changes": [
+    "李修远在第1351章的政治可见度、资源与责任随本章选择发生变化"
+  ],
+  "foreshadowing_created": [
+    "购房、婚事误会及父母为女儿保留款项会继续发酵"
+  ],
+  "foreshadowing_resolved": [],
+  "world_rules_used": [
+    "股票收益兑现、家庭成员按新财富重新分配责任"
+  ],
+  "ending_change": "父母接受李修远的财富安排，苏子莹在李家获得明确接纳",
+  "next_pressure": "购房、婚事误会及父母为女儿保留款项会继续发酵",
+  "confidence": 0.9,
+  "status": "candidate_first_pass",
+  "independent_review": "pending",
+  "human_approved": false,
+  "training_eligible": false,
+  "notes": "完整非空正文首轮候选；不是独立二审，不进入正式训练库。"
+}

@@ -1,0 +1,54 @@
+{
+  "schema_version": "semantic_chapter_card.v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_1357",
+  "chapter_no": 1357,
+  "chapter_title": "人声鼎沸",
+  "source_refs": [
+    {
+      "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+      "source_blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+      "start_line": 114577,
+      "end_line": 114647,
+      "read_scope": "full_nonblank_lines"
+    }
+  ],
+  "chapter_goal": "完成张家寨重建仪式并用讲话安排各方功劳",
+  "protagonist_desire": "让群众和县领导看到真实重建成果，同时把个人功劳嵌入集体成绩",
+  "protagonist_choice": "精心挑选群众代表和讲话稿，突出县乡政府与群众，淡化自己的救援功劳",
+  "obstacle": "灾后成绩的归属需要平衡，领导露面和群众真实掌声并不一致",
+  "opposing_force": "宣传叙事、群众感受与股市狂热",
+  "actions": [
+    "精心挑选群众代表和讲话稿，突出县乡政府与群众，淡化自己的救援功劳"
+  ],
+  "reactions": [
+    "群众对实际重建发自内心鼓掌，县领导和沈庆丰连续夸奖，股市同时冲上6124点后回落"
+  ],
+  "turning_point": "重建现场、群众评价和媒体记录共同固化李修远的政绩形象",
+  "gain": "重建现场、群众评价和媒体记录共同固化李修远的政绩形象",
+  "cost": "承担功劳让渡与舆论曝光的代价",
+  "relationship_changes": [
+    "李修远在领导与群众心中的治理形象提升，林海洲被迫公开肯定其选择"
+  ],
+  "information_changes": [
+    "股市高点埋下后续回落，林海洲的表面肯定与内心不满并存"
+  ],
+  "character_state_changes": [
+    "李修远在第1357章的政治可见度、资源与责任随本章选择发生变化"
+  ],
+  "foreshadowing_created": [
+    "林海洲会如何利用县长权力回应这次政治差距"
+  ],
+  "foreshadowing_resolved": [],
+  "world_rules_used": [
+    "基层政绩需要成果、群众感受和领导叙事同时成立"
+  ],
+  "ending_change": "重建现场、群众评价和媒体记录共同固化李修远的政绩形象",
+  "next_pressure": "林海洲会如何利用县长权力回应这次政治差距",
+  "confidence": 0.9,
+  "status": "candidate_first_pass",
+  "independent_review": "pending",
+  "human_approved": false,
+  "training_eligible": false,
+  "notes": "完整非空正文首轮候选；不是独立二审，不进入正式训练库。"
+}

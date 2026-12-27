@@ -1,0 +1,54 @@
+{
+  "schema_version": "semantic_chapter_card.v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_1368",
+  "chapter_no": 1368,
+  "chapter_title": "一个包不值钱",
+  "source_refs": [
+    {
+      "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+      "source_blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+      "start_line": 115398,
+      "end_line": 115486,
+      "read_scope": "full_nonblank_lines"
+    }
+  ],
+  "chapter_goal": "在外部人员场合处理隐性送礼并保持可审计的清白边界",
+  "protagonist_desire": "既接住邢泽林表达的心意，又不让钱成为自身政治隐患",
+  "protagonist_choice": "通过饭店遗落手包的方式收到两万元后，先让曲辉查看并当面电话要求连包带钱取回",
+  "obstacle": "皮楷在场不便直送，邢伟涛担心钱丢失，收取或退回都由李修远选择",
+  "opposing_force": "隐性送礼、见证链与政治风险",
+  "actions": [
+    "通过饭店遗落手包的方式收到两万元后，先让曲辉查看并当面电话要求连包带钱取回"
+  ],
+  "reactions": [
+    "曲辉不拆包先确认失主，李修远明确包内有钱并要求邢泽林返回，邢伟涛如释重负"
+  ],
+  "turning_point": "包和钱被发现，邢泽林调头返回，事件进入可见归还阶段",
+  "gain": "包和钱被发现，邢泽林调头返回，事件进入可见归还阶段",
+  "cost": "拒收两万元，换取长期清白和对方的欠情",
+  "relationship_changes": [
+    "李修远把送礼场景转为可见的失物归还，保住关系同时不留现金"
+  ],
+  "information_changes": [
+    "曲辉获得信任，邢泽林确认李修远理解心意但选择不收"
+  ],
+  "character_state_changes": [
+    "李修远在第1368章的政治可见度、资源与责任随本章选择发生变化"
+  ],
+  "foreshadowing_created": [
+    "归还手包与公开说法将决定事件是否留下痕迹"
+  ],
+  "foreshadowing_resolved": [],
+  "world_rules_used": [
+    "在体制内，礼物可通过失物叙事转弯，但是否收下仍由领导承担后果"
+  ],
+  "ending_change": "包和钱被发现，邢泽林调头返回，事件进入可见归还阶段",
+  "next_pressure": "归还手包与公开说法将决定事件是否留下痕迹",
+  "confidence": 0.9,
+  "status": "candidate_first_pass",
+  "independent_review": "pending",
+  "human_approved": false,
+  "training_eligible": false,
+  "notes": "完整非空正文首轮候选；不是独立二审，不进入正式训练库。"
+}

@@ -1,0 +1,54 @@
+{
+  "schema_version": "semantic_chapter_card.v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_1359",
+  "chapter_no": 1359,
+  "chapter_title": "给我上眼药呢？",
+  "source_refs": [
+    {
+      "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+      "source_blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+      "start_line": 114719,
+      "end_line": 114783,
+      "read_scope": "full_nonblank_lines"
+    }
+  ],
+  "chapter_goal": "陪同云彦昌突击检查并把贫困学校的真实条件转成支持议题",
+  "protagonist_desire": "在不惊动下属的情况下让书记看到真实现场，同时维持对上级的周到",
+  "protagonist_choice": "陪云彦昌去东平村和中学，阻止现场负责人错误请示，并承诺周末带苏子莹登门",
+  "obstacle": "突击检查可能暴露学校伙食差和乡里贫困，负责人按惯例请示反而会惹怒书记",
+  "opposing_force": "无预告检查、基层贫困与领导礼序",
+  "actions": [
+    "陪云彦昌去东平村和中学，阻止现场负责人错误请示，并承诺周末带苏子莹登门"
+  ],
+  "reactions": [
+    "云彦昌看到蛋奶工程和简陋晚餐，提出推动全县试点并邀请苏子莹到家里"
+  ],
+  "turning_point": "突击检查从风险转为政策机会，云彦昌主动提出家庭邀请",
+  "gain": "突击检查从风险转为政策机会，云彦昌主动提出家庭邀请",
+  "cost": "暴露乡里贫困，也暴露教育预算不足和执行责任",
+  "relationship_changes": [
+    "获取云彦昌进一步信任和家庭层面的亲近机会"
+  ],
+  "information_changes": [
+    "云彦昌把教育营养问题纳入县级议程，学校伙食改善需要后续预算"
+  ],
+  "character_state_changes": [
+    "李修远在第1359章的政治可见度、资源与责任随本章选择发生变化"
+  ],
+  "foreshadowing_created": [
+    "周玉堂得知书记视察后的反应"
+  ],
+  "foreshadowing_resolved": [],
+  "world_rules_used": [
+    "突击检查时现场真实状态比精心布置更有说服力"
+  ],
+  "ending_change": "突击检查从风险转为政策机会，云彦昌主动提出家庭邀请",
+  "next_pressure": "周玉堂得知书记视察后的反应",
+  "confidence": 0.9,
+  "status": "candidate_first_pass",
+  "independent_review": "pending",
+  "human_approved": false,
+  "training_eligible": false,
+  "notes": "完整非空正文首轮候选；不是独立二审，不进入正式训练库。"
+}

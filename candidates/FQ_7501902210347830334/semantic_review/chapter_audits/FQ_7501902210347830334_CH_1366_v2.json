@@ -1,0 +1,54 @@
+{
+  "schema_version": "semantic_chapter_card.v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_1366",
+  "chapter_no": 1366,
+  "chapter_title": "八个字",
+  "source_refs": [
+    {
+      "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+      "source_blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+      "start_line": 115248,
+      "end_line": 115324,
+      "read_scope": "full_nonblank_lines"
+    }
+  ],
+  "chapter_goal": "把邢伟涛从被动受益者教成能持续回报的体制新人",
+  "protagonist_desire": "让侄儿懂得跟随、走动和控制言语，以换取未来晋升",
+  "protagonist_choice": "邢泽林准备两万元并教邢伟涛多看多想少说慢做，带他赴龙挂沟乡",
+  "obstacle": "邢伟涛年轻、舍不得花钱且不懂公开场合的感谢分寸",
+  "opposing_force": "利益回报、晋升焦虑与官场教化",
+  "actions": [
+    "邢泽林准备两万元并教邢伟涛多看多想少说慢做，带他赴龙挂沟乡"
+  ],
+  "reactions": [
+    "邢伟涛接受支出和长期走动建议，邢泽林把李修远定义为应紧跟的贵人"
+  ],
+  "turning_point": "邢伟涛带着两万元和八字训诫进入李修远办公室",
+  "gain": "邢伟涛带着两万元和八字训诫进入李修远办公室",
+  "cost": "金钱回报和政治安全发生冲突，年轻人承担伦理与前途压力",
+  "relationship_changes": [
+    "邢伟涛的忠诚由一次提拔扩展为持续关系投资"
+  ],
+  "information_changes": [
+    "黑色手包如何交付、李修远是否收下将测试这套策略"
+  ],
+  "character_state_changes": [
+    "李修远在第1366章的政治可见度、资源与责任随本章选择发生变化"
+  ],
+  "foreshadowing_created": [
+    "邢家带钱到乡里，感谢饭局即将开始"
+  ],
+  "foreshadowing_resolved": [],
+  "world_rules_used": [
+    "官场新人被教导用观察、少言和持续走动换取上升空间"
+  ],
+  "ending_change": "邢伟涛带着两万元和八字训诫进入李修远办公室",
+  "next_pressure": "邢家带钱到乡里，感谢饭局即将开始",
+  "confidence": 0.9,
+  "status": "candidate_first_pass",
+  "independent_review": "pending",
+  "human_approved": false,
+  "training_eligible": false,
+  "notes": "完整非空正文首轮候选；不是独立二审，不进入正式训练库。"
+}

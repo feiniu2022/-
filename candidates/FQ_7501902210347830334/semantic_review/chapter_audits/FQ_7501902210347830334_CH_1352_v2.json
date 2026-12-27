@@ -1,0 +1,54 @@
+{
+  "schema_version": "semantic_chapter_card.v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_1352",
+  "chapter_no": 1352,
+  "chapter_title": "当爹的不能差太多",
+  "source_refs": [
+    {
+      "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+      "source_blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+      "start_line": 114190,
+      "end_line": 114268,
+      "read_scope": "full_nonblank_lines"
+    }
+  ],
+  "chapter_goal": "延后婚事公开以积累基层政绩，并让父母以合适方式补贴女儿",
+  "protagonist_desire": "在龙挂沟乡做出成绩再获苏家认可，同时避免过早被调往省城",
+  "protagonist_choice": "暂不向苏子莹父母正式说明关系；父母决定取二十万给女儿、余款暗中留存",
+  "obstacle": "苏家是高层干部家庭，李修远的物质优势不足以替代政治潜力；父母也面对亲子分家",
+  "opposing_force": "婚恋门槛、家庭边界与财富分配",
+  "actions": [
+    "暂不向苏子莹父母正式说明关系；父母决定取二十万给女儿、余款暗中留存"
+  ],
+  "reactions": [
+    "父母把钱分成公开补贴和私下保障，并因大额取款预约问题求助李修远"
+  ],
+  "turning_point": "父母形成二十万公开补贴、三十万备用的计划，李修远介入取款",
+  "gain": "父母形成二十万公开补贴、三十万备用的计划，李修远介入取款",
+  "cost": "保留财富隐私、延后婚讯并承担调任与婚姻规划的不确定性",
+  "relationship_changes": [
+    "苏子莹接受等待；父母从共同家庭观转向两个家庭的现实安排"
+  ],
+  "information_changes": [
+    "李修远需要两年多基层成绩，父母将把二十万交给姐姐"
+  ],
+  "character_state_changes": [
+    "李修远在第1352章的政治可见度、资源与责任随本章选择发生变化"
+  ],
+  "foreshadowing_created": [
+    "银行预约与现金取款成为下一步家庭事件"
+  ],
+  "foreshadowing_resolved": [],
+  "world_rules_used": [
+    "成年子女成家后亲属关系仍亲密但财务边界重新划分"
+  ],
+  "ending_change": "父母形成二十万公开补贴、三十万备用的计划，李修远介入取款",
+  "next_pressure": "银行预约与现金取款成为下一步家庭事件",
+  "confidence": 0.9,
+  "status": "candidate_first_pass",
+  "independent_review": "pending",
+  "human_approved": false,
+  "training_eligible": false,
+  "notes": "完整非空正文首轮候选；不是独立二审，不进入正式训练库。"
+}

@@ -1,0 +1,54 @@
+{
+  "schema_version": "semantic_chapter_card.v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_1367",
+  "chapter_no": 1367,
+  "chapter_title": "越是人多，效果越好",
+  "source_refs": [
+    {
+      "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+      "source_blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+      "start_line": 115325,
+      "end_line": 115397,
+      "read_scope": "full_nonblank_lines"
+    }
+  ],
+  "chapter_goal": "把多名受益者的感谢组织成公开可见的关系场景",
+  "protagonist_desire": "让感谢不只停留在私下，而是在同业关系和饭局中扩大李修远的影响",
+  "protagonist_choice": "介绍皮楷、邢泽林和邢伟涛，拒绝独占功劳，安排众人一起午餐",
+  "obstacle": "邢伟涛缺乏临场表达，公开多人场合又容易暴露提拔与感谢的真实目的",
+  "opposing_force": "公开关系、官场礼序与人情扩散",
+  "actions": [
+    "介绍皮楷、邢泽林和邢伟涛，拒绝独占功劳，安排众人一起午餐"
+  ],
+  "reactions": [
+    "皮楷和邢泽林代替邢伟涛表达感谢，三人接受李修远安排并进入饭局"
+  ],
+  "turning_point": "感谢从个人对话扩展为多人见证的关系展示，午餐正式开始",
+  "gain": "感谢从个人对话扩展为多人见证的关系展示，午餐正式开始",
+  "cost": "公开聚餐提高影响力，也提高了人情与纪律风险",
+  "relationship_changes": [
+    "李修远把个人推荐转为共同关系资产，曲辉也被纳入接待链"
+  ],
+  "information_changes": [
+    "饭局中邢伟涛仍需完成送礼，公开场景会限制直接操作"
+  ],
+  "character_state_changes": [
+    "李修远在第1367章的政治可见度、资源与责任随本章选择发生变化"
+  ],
+  "foreshadowing_created": [
+    "黑色手包将成为饭局后的隐性行动"
+  ],
+  "foreshadowing_resolved": [],
+  "world_rules_used": [
+    "关系场合越多人，领导的被尊重感和见证效应越强，但隐性交易更需转弯"
+  ],
+  "ending_change": "感谢从个人对话扩展为多人见证的关系展示，午餐正式开始",
+  "next_pressure": "黑色手包将成为饭局后的隐性行动",
+  "confidence": 0.9,
+  "status": "candidate_first_pass",
+  "independent_review": "pending",
+  "human_approved": false,
+  "training_eligible": false,
+  "notes": "完整非空正文首轮候选；不是独立二审，不进入正式训练库。"
+}
