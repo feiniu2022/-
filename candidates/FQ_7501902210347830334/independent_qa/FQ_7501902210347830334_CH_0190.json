@@ -1,0 +1,78 @@
+{
+  "qa_type": "independent_qa",
+  "qa_version": "independent_qa_v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0190",
+  "chapter_no": 190,
+  "chapter_title": "第190章 更改行程",
+  "status": "needs_revision",
+  "training_eligible": false,
+  "original_card_untouched": true,
+  "source": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "line_range": [
+      17210,
+      17300
+    ],
+    "source_refs_boundary": {
+      "status": "verified",
+      "evidence": "章节首行=17210、末行=17300；与授权源blob一致，范围未跨章。"
+    }
+  },
+  "compared_records": {
+    "candidate_card_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0190.json",
+    "candidate_card_baseline_commit": "42b8a76885731f10ad14dc4461bc70c0fc8d5957",
+    "primary_audit_path": "candidates/FQ_7501902210347830334/semantic_review/chapter_audits/FQ_7501902210347830334_CH_0190.json",
+    "primary_audit_status": "primary_source_evidence_audit",
+    "primary_audit_semantic_match": "supported_by_source_context"
+  },
+  "field_evidence": {
+    "protagonist_and_action": {
+      "status": "supported",
+      "evidence": "收到市政府临时食品安全会议通知后，李修远先把通知报给云彦昌，再联系沈庆丰、党校袁强改开班讲话至结业仪式，并安排后续接待。"
+    },
+    "obstacle_or_resistance": {
+      "status": "supported",
+      "evidence": "临时会议与公务员培训开班冲突，需在县、市、党校和访客之间快速传递信息，不能失约。"
+    },
+    "gain_cost": {
+      "status": "supported",
+      "evidence": "行程被重新协调，县长的市级会议和党校安排都得到明确替代方案；李修远展示实际秘书能力。 代价：原定开班仪式取消，需承担请假、改期和党校人情成本，晚间聚会也仍待领导时间确认。"
+    },
+    "relationship_change": {
+      "status": "supported",
+      "evidence": "李修远与沈庆丰/袁强形成可执行协调关系；宣传部新人因秘书身份来建立同批工作联系。"
+    },
+    "information_change": {
+      "status": "supported",
+      "evidence": "李修远知道市会优先级和各方新时间，党校知道改期但不掌握内部决策；访客仅知道秘书已调整安排。"
+    },
+    "ending_change": {
+      "status": "supported",
+      "evidence": "市会替代开班仪式，袁强提出次日晚宴，李修远又接待两名宣传部新人。"
+    },
+    "next_pressure": {
+      "status": "supported",
+      "evidence": "需完成市会相关行程、结业讲话替代安排并维护跨部门人情关系。"
+    },
+    "character_knowledge_scope": {
+      "status": "supported",
+      "evidence": "只写已确认的改期和待确认晚宴，不预写会议结果或宣传部新人未来作用。"
+    },
+    "future_information_leakage": {
+      "status": "none_detected",
+      "evidence": "没有把下一章及更后续任命、调查结论、项目成败或人物最终态度提前写入本章事实。"
+    }
+  },
+  "candidate_card_gaps": [
+    "首轮chapter_card主要由章名和通用模板占位，未准确记录本章主动选择、具体阻力、收益/代价、关系与信息变化、章末状态、下一压力及角色知情边界。"
+  ],
+  "decision": {
+    "reason": "授权源行范围、首轮primary audit与本次独立语义复核一致；但原结构卡仍是章名驱动的泛化占位，未覆盖本次要求的完整字段，因此标记needs_revision，不修改原卡，不进入训练库。",
+    "source_conflict": false,
+    "failure": false
+  }
+}
