@@ -35,5 +35,12 @@
     "semantic_model_reviewed": 0,
     "needs_manual_review": 0
   },
-  "status": "completed_with_metadata_note"
+  "status": "completed_with_metadata_note",
+  "independent_verification": {
+    "file": "candidates/FQ_7670623561408597016/verification_report.json",
+    "result": "pass_structural_with_metadata_note",
+    "rows_verified": 280,
+    "failure_count": 0,
+    "semantic_model_reviewed": 0
+  }
 }
