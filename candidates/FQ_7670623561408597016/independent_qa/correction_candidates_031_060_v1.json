@@ -1,0 +1,500 @@
+{
+  "book_id": "FQ_7670623561408597016",
+  "branch": "semantic-review-book04-20261228",
+  "qa_type": "source_anchored_correction_candidates",
+  "status": "candidate_followup_only",
+  "scope": "Corrected field-level candidates for all 3 revise and 7 insufficient findings in independent QA chapters 31–60. Original QA and semantic batches are preserved.",
+  "source": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "path": "fulltext/read_urban_daily_都市日常/04_放弃顶级选调，你说想要去乡镇？_7670623561408597016.txt",
+    "ref": "main",
+    "blob": "16b9dc5f2cf5116606fe3f0d7b15c1815282f27d",
+    "line_convention": "1-based inclusive physical lines"
+  },
+  "inputs": {
+    "qa": {
+      "path": "candidates/FQ_7670623561408597016/independent_qa/semantic_checks_031_060_v1.json",
+      "blob": "6f67150a6afd68346d8f19adb5ff4695bf2183c6"
+    },
+    "semantic_batch": {
+      "path": "candidates/FQ_7670623561408597016/semantic_review_batch_031_060.json",
+      "blob": "09c0db256e34ebf60b55c5865d702ecb2790578e"
+    }
+  },
+  "method": [
+    "Each non-supported QA finding is converted to a source-anchored field-level candidate.",
+    "Candidates separate observed protagonist action from institutional or opposing-party action.",
+    "No candidate overwrites prior semantic batches, previous QA, or formal chapter cards.",
+    "No candidate is promoted to training automatically."
+  ],
+  "stats": {
+    "candidate_chapters": 10,
+    "from_revise": 3,
+    "from_insufficient": 7,
+    "field_proposals": 54,
+    "whole_chapters_accepted": 0,
+    "training_promotions": 0
+  },
+  "limitations": [
+    "These are proposed corrections, not accepted chapter cards.",
+    "‘Not observed in chapter’ means no supported action was found in the checked source scope; it is not a claim the character never acted elsewhere.",
+    "Chapter 42 and 43 distinguish external promotion/rumor from protagonist agency; chapter 49 does not assert formal resignation within the same chapter.",
+    "All source evidence is represented by line ranges and abstract paraphrase only."
+  ],
+  "correction_candidates": [
+    {
+      "chapter": 31,
+      "chapter_key": "ch_0031",
+      "source_verdict": "insufficient",
+      "evidence_line_ranges": [
+        [
+          5536,
+          5604
+        ],
+        [
+          5692,
+          5722
+        ]
+      ],
+      "changes": [
+        {
+          "field": "chapter_function",
+          "prior": "灾后追责与公道",
+          "proposed": "灾后救援结束后的机关追责启动"
+        },
+        {
+          "field": "trigger",
+          "prior": "上级和外部人员开始追问为何预警没有被采纳",
+          "proposed": "苏鸣受伤并被送救后，机关获知洪灾及预警未被采纳"
+        },
+        {
+          "field": "protagonist_choice",
+          "prior": "主角坚持用记录和事实说明失职链条",
+          "proposed": "本章未观察到新的主角主动选择；主体行动是驾车、落水、被救并失去意识"
+        },
+        {
+          "field": "agency",
+          "prior": "主动",
+          "proposed": "not_observed_in_chapter"
+        },
+        {
+          "field": "immediate_result",
+          "prior": "主角所在机关开始为其遭遇和吹哨行为讨说法",
+          "proposed": "机关人员决定推动调查并为苏鸣讨公道"
+        },
+        {
+          "field": "next_pressure",
+          "prior": "上级调查与组织认定",
+          "proposed": "调查组核实预警、救援与责任链"
+        }
+      ],
+      "status": "correction_candidate_needs_review"
+    },
+    {
+      "chapter": 32,
+      "chapter_key": "ch_0032",
+      "source_verdict": "insufficient",
+      "evidence_line_ranges": [
+        [
+          5737,
+          5765
+        ],
+        [
+          5787,
+          5791
+        ],
+        [
+          5909,
+          5917
+        ]
+      ],
+      "changes": [
+        {
+          "field": "chapter_function",
+          "prior": "灾难成为证据",
+          "proposed": "联合调查启动与责任判断"
+        },
+        {
+          "field": "trigger",
+          "prior": "上级领导获知全县洪涝及预警被忽视的经过",
+          "proposed": "上级获知洪灾后果、苏鸣昏迷及此前预警未被采纳"
+        },
+        {
+          "field": "protagonist_choice",
+          "prior": "主角保持证据链，让现场事实替代地方口径",
+          "proposed": "本章未观察到新的主角主动选择；主角主要处于医院恢复状态"
+        },
+        {
+          "field": "agency",
+          "prior": "主动",
+          "proposed": "institutional_action"
+        },
+        {
+          "field": "immediate_result",
+          "prior": "灾情被转化为对地方治理失灵的公开指控",
+          "proposed": "国办/上级组成联合调查，省级专项调查也已启动，并将核实天灾、人祸与苏鸣责任"
+        },
+        {
+          "field": "next_pressure",
+          "prior": "提级调查",
+          "proposed": "调查组问询、证据核验与责任认定"
+        }
+      ],
+      "status": "correction_candidate_needs_review"
+    },
+    {
+      "chapter": 34,
+      "chapter_key": "ch_0034",
+      "source_verdict": "revise",
+      "evidence_line_ranges": [
+        [
+          6103,
+          6125
+        ],
+        [
+          6191,
+          6201
+        ],
+        [
+          6293,
+          6297
+        ]
+      ],
+      "changes": [
+        {
+          "field": "chapter_function",
+          "prior": "荣誉与被遗忘感",
+          "proposed": "证据交接与表彰程序并行"
+        },
+        {
+          "field": "protagonist_choice",
+          "prior": "选择共享记录而不是把证据当成个人筹码",
+          "proposed": "在问询中配合拷贝并交出电子证据；不推断其隐藏的功利动机"
+        },
+        {
+          "field": "immediate_result",
+          "prior": "证据被保存，表彰建议进入正式流程",
+          "proposed": "证据由调查人员拷贝，机关随后讨论并决定按一等功方向上报"
+        },
+        {
+          "field": "agency",
+          "prior": "主动",
+          "proposed": "主动（证据交接）；表彰由机关推进"
+        },
+        {
+          "field": "next_pressure",
+          "prior": "住院、离岗与后续安排",
+          "proposed": "表彰审批、住院恢复与后续岗位安排"
+        }
+      ],
+      "status": "correction_candidate_needs_review"
+    },
+    {
+      "chapter": 42,
+      "chapter_key": "ch_0042",
+      "source_verdict": "insufficient",
+      "evidence_line_ranges": [
+        [
+          7603,
+          7635
+        ],
+        [
+          7749,
+          7787
+        ]
+      ],
+      "changes": [
+        {
+          "field": "chapter_function",
+          "prior": "晋升传闻与制度错位",
+          "proposed": "产业获县级支持与晋升信号落地"
+        },
+        {
+          "field": "trigger",
+          "prior": "县域领导围绕产品、资源和主角背景形成猜测",
+          "proposed": "县委书记在了解产品与税收后明确支持产业，组织部门收到破格提拔意见"
+        },
+        {
+          "field": "protagonist_choice",
+          "prior": "继续做产业试验而不主动迎合外界传闻",
+          "proposed": "继续推进产业并关注人员配备；未证实‘不迎合升迁传闻’这一心理动机"
+        },
+        {
+          "field": "agency",
+          "prior": "主动",
+          "proposed": "主动（产业推进）；晋升讨论由上级推动"
+        },
+        {
+          "field": "immediate_result",
+          "prior": "主角的晋升与产业线同时被推上舆论/组织台面",
+          "proposed": "县级支持产业并承诺补齐人员；部委开始讨论破格提拔，具体任命尚未落地"
+        },
+        {
+          "field": "next_pressure",
+          "prior": "新任命与班子补齐",
+          "proposed": "人员到岗和提拔程序如何落地"
+        }
+      ],
+      "status": "correction_candidate_needs_review"
+    },
+    {
+      "chapter": 43,
+      "chapter_key": "ch_0043",
+      "source_verdict": "insufficient",
+      "evidence_line_ranges": [
+        [
+          7794,
+          7798
+        ],
+        [
+          7894,
+          8018
+        ]
+      ],
+      "changes": [
+        {
+          "field": "chapter_function",
+          "prior": "年轻干部的组织影响",
+          "proposed": "年龄与升迁引发的组织议论"
+        },
+        {
+          "field": "protagonist_choice",
+          "prior": "用实际项目而不是传闻维持工作正当性",
+          "proposed": "本章未观察到新的主角主动回应；主要是外部议论、背景打听与组织部门无明确结果"
+        },
+        {
+          "field": "agency",
+          "prior": "主动",
+          "proposed": "external_reaction"
+        },
+        {
+          "field": "immediate_result",
+          "prior": "主角获得更高可见度，也承担更强审视",
+          "proposed": "年龄、产业和升迁路径引发机关议论，相关人员打听组织部门但未得到结果"
+        },
+        {
+          "field": "next_pressure",
+          "prior": "正式岗位变化",
+          "proposed": "任命程序及外界对其背景的进一步判断"
+        }
+      ],
+      "status": "correction_candidate_needs_review"
+    },
+    {
+      "chapter": 48,
+      "chapter_key": "ch_0048",
+      "source_verdict": "insufficient",
+      "evidence_line_ranges": [
+        [
+          8751,
+          8769
+        ],
+        [
+          8887,
+          8909
+        ]
+      ],
+      "changes": [
+        {
+          "field": "chapter_function",
+          "prior": "灰色产业与发展选择",
+          "proposed": "扫黑问责与科技方向试探并行"
+        },
+        {
+          "field": "trigger",
+          "prior": "会议讨论所谓科技项目及其是否正当",
+          "proposed": "县委会议确认黑恶势力及保护伞问题，同时县委书记与主角讨论内衣产业后的科技方向"
+        },
+        {
+          "field": "protagonist_choice",
+          "prior": "主角试图把资源导向合法产业和可持续发展",
+          "proposed": "主角明确要求查清黑恶保护伞并推动公安解释；对科技方向仅作探索性讨论，未形成合法产业方案"
+        },
+        {
+          "field": "immediate_result",
+          "prior": "发展规划与扫黑线产生交叉，主角必须区分创新与灰色利益",
+          "proposed": "县委要求公安说明并限期扫黑；科技计划仍停留在方向讨论"
+        },
+        {
+          "field": "next_pressure",
+          "prior": "外部调查与内部清理",
+          "proposed": "扫黑执行与科技/产业后续方案"
+        }
+      ],
+      "status": "correction_candidate_needs_review"
+    },
+    {
+      "chapter": 49,
+      "chapter_key": "ch_0049",
+      "source_verdict": "revise",
+      "evidence_line_ranges": [
+        [
+          9084,
+          9112
+        ]
+      ],
+      "changes": [
+        {
+          "field": "chapter_function",
+          "prior": "辞职建议与路线分叉",
+          "proposed": "辞职建议与产业路线分叉"
+        },
+        {
+          "field": "protagonist_choice",
+          "prior": "允许韩方离开体制参与家庭产业，同时保留合作关系",
+          "proposed": "主角建议韩方辞职，理由是其更适合产业且体制工作表现不匹配；本章未明确确认辞职已获批或长期合作安排"
+        },
+        {
+          "field": "immediate_result",
+          "prior": "核心搭档关系转为新的分工，主角失去一名直接下属",
+          "proposed": "辞职建议已提出，韩方是否正式离职及后续分工仍待后续章节"
+        },
+        {
+          "field": "next_pressure",
+          "prior": "调查黑恶势力",
+          "proposed": "韩方是否辞职、产业下一步计划如何落实"
+        }
+      ],
+      "status": "correction_candidate_needs_review"
+    },
+    {
+      "chapter": 50,
+      "chapter_key": "ch_0050",
+      "source_verdict": "insufficient",
+      "evidence_line_ranges": [
+        [
+          9253,
+          9275
+        ],
+        [
+          9305,
+          9317
+        ]
+      ],
+      "changes": [
+        {
+          "field": "chapter_function",
+          "prior": "保护网被点名",
+          "proposed": "报复事件触发市级调查动员"
+        },
+        {
+          "field": "trigger",
+          "prior": "市级领导获知线索并承诺彻查",
+          "proposed": "苏鸣住所遭到报复后，主角通知万弘图；县、市领导随即获知并启动响应"
+        },
+        {
+          "field": "protagonist_choice",
+          "prior": "主角推动把涉事人员和保护关系纳入调查",
+          "proposed": "主角可确认的主动动作是发现报复后通知万弘图；市级调查与抓捕动员由万弘图、宋为民推动"
+        },
+        {
+          "field": "agency",
+          "prior": "主动",
+          "proposed": "主角通知 + institutional_action"
+        },
+        {
+          "field": "immediate_result",
+          "prior": "市级力量介入，案件进入集中抓捕准备阶段",
+          "proposed": "万弘图通知市委，宋为民召集市纪委、公安、刑侦和特警，行动准备启动"
+        },
+        {
+          "field": "next_pressure",
+          "prior": "公安行动与责任切割",
+          "proposed": "市级抓捕、泄密来源与保护关系核查"
+        }
+      ],
+      "status": "correction_candidate_needs_review"
+    },
+    {
+      "chapter": 52,
+      "chapter_key": "ch_0052",
+      "source_verdict": "insufficient",
+      "evidence_line_ranges": [
+        [
+          9551,
+          9555
+        ],
+        [
+          9643,
+          9669
+        ]
+      ],
+      "changes": [
+        {
+          "field": "chapter_function",
+          "prior": "长期不作为的代价",
+          "proposed": "抓捕落地与制度反思"
+        },
+        {
+          "field": "trigger",
+          "prior": "主角观察案件落地后地方干部的反应",
+          "proposed": "涉黑人员被抓并连夜审讯，市委书记公开承担相应责任"
+        },
+        {
+          "field": "protagonist_choice",
+          "prior": "要求把简单案件背后的长期纵容讲清楚",
+          "proposed": "本章未观察到主角向他人提出新的主动要求；章末主要是其对长期纵容的反思"
+        },
+        {
+          "field": "agency",
+          "prior": "主动",
+          "proposed": "reflection_only"
+        },
+        {
+          "field": "immediate_result",
+          "prior": "行动成功但主角更关注制度为何让问题拖延多年",
+          "proposed": "抓捕与审讯完成推进，市委书记承认责任，主角感叹简单案件被拖延多年"
+        },
+        {
+          "field": "next_pressure",
+          "prior": "黑手套与报复风险",
+          "proposed": "抓捕后的报复与保护链清理"
+        }
+      ],
+      "status": "correction_candidate_needs_review"
+    },
+    {
+      "chapter": 55,
+      "chapter_key": "ch_0055",
+      "source_verdict": "revise",
+      "evidence_line_ranges": [
+        [
+          10122,
+          10132
+        ],
+        [
+          10168,
+          10204
+        ]
+      ],
+      "changes": [
+        {
+          "field": "chapter_function",
+          "prior": "职位补位与人情边界",
+          "proposed": "职位补位与班子延续安排"
+        },
+        {
+          "field": "protagonist_choice",
+          "prior": "把候选选择权留给石伟茂，避免个人任人唯亲",
+          "proposed": "主角因暂无特定人选、尊重配合者并考虑自己未来离任后的班子延续，把候选研究交给石伟茂"
+        },
+        {
+          "field": "immediate_result",
+          "prior": "主角通过授权维持班子运转并降低个人色彩",
+          "proposed": "石伟茂负责研究并上报候选，主角保留向组织部提交的流程责任"
+        },
+        {
+          "field": "next_pressure",
+          "prior": "上级巡视/调查或新任务",
+          "proposed": "候选程序、任命落地及河堤监督安排"
+        },
+        {
+          "field": "agency",
+          "prior": "主动",
+          "proposed": "主动（授权并设定资格、监督要求）"
+        }
+      ],
+      "status": "correction_candidate_needs_review"
+    }
+  ]
+}
