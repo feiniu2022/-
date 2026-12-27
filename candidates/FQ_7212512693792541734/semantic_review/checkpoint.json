@@ -1,16 +1,20 @@
 {
   "schema_version": "semantic_review_checkpoint.v1",
   "book_id": "FQ_7212512693792541734",
-  "scope": "first30",
-  "last_reviewed_chapter": 30,
-  "reviewed_chapters": 30,
+  "scope": "first60",
+  "last_reviewed_chapter": 60,
+  "reviewed_chapters": 60,
   "failed_chapters": 0,
   "semantic_cards_path": "semantic_review/first30_semantic_cards.jsonl",
   "report_path": "semantic_review/quality_audit.json",
-  "semantic_review_status": "completed_first30",
+  "semantic_review_status": "completed_first60",
   "model_identity": "not_asserted",
   "independent_review": "pending",
   "book_status": "partial_semantic_review",
-  "updated_at": "2026-12-27T16:33:24.028Z",
-  "model_review_status": "completed_first30"
+  "updated_at": "2026-12-27T16:38:22.894Z",
+  "model_review_status": "completed_first60",
+  "semantic_cards_paths": [
+    "semantic_review/first30_semantic_cards.jsonl",
+    "semantic_review/chapters31_60_semantic_cards.jsonl"
+  ]
 }
