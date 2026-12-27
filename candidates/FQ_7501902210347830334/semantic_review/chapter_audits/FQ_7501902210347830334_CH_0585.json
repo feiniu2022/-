@@ -1,0 +1,37 @@
+{
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0585",
+  "physical_sequence": 585,
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "chapter_first_line": 52987,
+    "chapter_last_line": 53073,
+    "evidence_lines": [
+      52997,
+      53017,
+      53037,
+      53069
+    ]
+  },
+  "comparison": {
+    "candidate_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0585.json",
+    "candidate_commit": "09248c2d04ca62967d23967b92de1a0ca5a36271",
+    "baseline_status": "candidate_needs_model_review"
+  },
+  "observed": {
+    "perspective_or_decision_owner": "魏可／周玉堂／肖吕平／煤林村村民",
+    "choice_and_obstacle": "周玉堂签字使魏可回城手续完成，魏可准备选择合适餐厅感谢李修远；另一线村民聚集讨论周建中率先签约。",
+    "consequence_or_change": "魏可获得离开的实际文件；拆迁大会前，周姓村民承受舆论与竞争压力。"
+  },
+  "interpretation": {
+    "certainty_boundary_or_cost": "文件签字是真实事件，但魏可尚未离开；具体宴请尚未发生。",
+    "possible_writing_rule": "让不同支线在同一个时间节点上分别兑现并引出下一场。"
+  },
+  "verification_scope": "本批按完整章节范围定位来源证据；语义判断是有来源的初审，不是逐句独立二审。",
+  "review_status": "primary_source_evidence_audit",
+  "independent_review": "pending",
+  "training_eligible": false,
+  "human_approved": false
+}
