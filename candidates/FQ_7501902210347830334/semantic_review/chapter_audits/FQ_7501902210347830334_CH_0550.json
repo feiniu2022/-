@@ -1,0 +1,37 @@
+{
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0550",
+  "physical_sequence": 550,
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "chapter_first_line": 50102,
+    "chapter_last_line": 50174,
+    "evidence_lines": [
+      50112,
+      50132,
+      50152,
+      50170
+    ]
+  },
+  "comparison": {
+    "candidate_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0550.json",
+    "candidate_commit": "09248c2d04ca62967d23967b92de1a0ca5a36271",
+    "baseline_status": "candidate_needs_model_review"
+  },
+  "observed": {
+    "perspective_or_decision_owner": "李修远／张兴东／云彦昌",
+    "choice_and_obstacle": "李修远等省领导离开后再约云彦昌汇报，并借统计站电脑搜索苏启宏身份；他最后在网页信息中发现关键线索。",
+    "consequence_or_change": "汇报窗口被确认，苏子莹家庭身份即将揭示；煤林村资金和方案准备继续。"
+  },
+  "interpretation": {
+    "certainty_boundary_or_cost": "网页线索未在本章明确呈现结论，搜索结果只能算发现，不可直接写成确认。",
+    "possible_writing_rule": "把“等领导走后再汇报”的节奏与私人身份调查并行，收束信息悬念。"
+  },
+  "verification_scope": "本批按完整章节范围定位来源证据；语义判断是有来源的初审，不是逐句独立二审。",
+  "review_status": "primary_source_evidence_audit",
+  "independent_review": "pending",
+  "training_eligible": false,
+  "human_approved": false
+}
