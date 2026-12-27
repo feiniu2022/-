@@ -1,0 +1,65 @@
+{
+  "schema_version": "semantic_review.report.v1",
+  "book_id": "FQ_7645556324868049945",
+  "review_scope": {
+    "physical_start": 241,
+    "physical_end": 270,
+    "requested_chapters": 30,
+    "covered_chapters": 30,
+    "source_ref": "main",
+    "source_blob_sha": "55ff33f1770bdabaa2d2eb546428e0de4b9931f5"
+  },
+  "status": "completed_with_revision_notes",
+  "method": "chapter-level semantic contract audit by reading source ranges and preparse cards; abstract-only output",
+  "counts": {
+    "covered": 30,
+    "failed": 0,
+    "needs_revision": 0,
+    "pass_with_notes": 30,
+    "severity_counts": {
+      "critical": 0,
+      "high": 5,
+      "medium": 14,
+      "low": 11
+    }
+  },
+  "global_findings": [
+    {
+      "severity": "high",
+      "code": "post_hostage_safety",
+      "chapters": [
+        241,
+        261,
+        262,
+        268
+      ],
+      "finding": "人质危机后需补安全、证据和高处场景处理。 "
+    },
+    {
+      "severity": "high",
+      "code": "consent_and_property",
+      "chapters": [
+        258,
+        266
+      ],
+      "finding": "亲吻和财产分配涉及明确同意、法律与知情程序。 "
+    },
+    {
+      "severity": "medium",
+      "code": "business_and_information",
+      "chapters": [
+        256,
+        257,
+        262,
+        263
+      ],
+      "finding": "项目、投资、照片证据应补来源、授权、责任和退出机制。 "
+    }
+  ],
+  "strengths": [
+    "241至250章将绑架余波、医疗恢复和关系网络重建并行推进。",
+    "251至260章把共同活动、项目投资和恋爱暧昧连接起来。",
+    "261至270章继续处理旧敌清算、家产和身份压力。"
+  ],
+  "next_action": "优先补危机后安全、258亲吻同意、266财产程序和商业证据。"
+}
