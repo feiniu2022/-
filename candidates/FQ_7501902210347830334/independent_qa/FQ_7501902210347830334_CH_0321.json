@@ -1,0 +1,98 @@
+{
+  "qa_type": "independent_qa",
+  "qa_version": "independent_qa_v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0321",
+  "chapter_no": 321,
+  "chapter_title": "第321章 花轿子人人抬",
+  "status": "needs_revision",
+  "training_eligible": false,
+  "original_card_untouched": true,
+  "source": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "line_range": [
+      29527,
+      29623
+    ],
+    "source_refs_boundary": {
+      "status": "verified",
+      "evidence": "章节首行=29527、末行=29623；与授权源main blob一致，范围未跨章。"
+    }
+  },
+  "compared_records": {
+    "candidate_card_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0321.json",
+    "candidate_card_baseline_commit": "82266daaec39b7c485336137d59fae60a742d790",
+    "primary_audit_path": "candidates/FQ_7501902210347830334/semantic_review/chapter_audits/FQ_7501902210347830334_CH_0321.json",
+    "primary_audit_status": "primary_source_evidence_audit",
+    "primary_audit_semantic_match": "supported_by_source_context",
+    "primary_audit_commit": "82266daaec39b7c485336137d59fae60a742d790"
+  },
+  "field_evidence": {
+    "perspective_or_decision_owner": {
+      "status": "supported",
+      "evidence": "李修远／王志涛／庞志峰"
+    },
+    "protagonist_and_action": {
+      "status": "supported",
+      "evidence": "李修远向王志涛出示商调函，亲自陪同其找庞志峰签字，并提醒先跑组织部和人事局、手续未完不要张扬。"
+    },
+    "obstacle_or_resistance": {
+      "status": "supported",
+      "evidence": "签字和跨部门手续可能被拖延，庞志峰也可能把放人情分算到自己名下。"
+    },
+    "action_reaction": {
+      "status": "supported",
+      "evidence": "李修远向王志涛出示商调函，亲自陪同其找庞志峰签字，并提醒先跑组织部和人事局、手续未完不要张扬。"
+    },
+    "gain_cost": {
+      "status": "supported",
+      "evidence": "主任签字，调动进入组织部、人事局流程；代价是李修远亲自占用时间并继续承担王志涛的成败责任。"
+    },
+    "relationship_change": {
+      "status": "supported",
+      "evidence": "王志涛更依赖李修远；庞志峰在其陪同下收敛话术并签字；综合科形成离别预期。"
+    },
+    "information_change": {
+      "status": "supported",
+      "evidence": "商调函已签但组织部、人事局尚未完成；饭局要等所有字签完，避免被人做手脚。"
+    },
+    "ending_change": {
+      "status": "supported",
+      "evidence": "王志涛拿着商调函去跑剩余手续，李修远转回日常工作；下一压力是流程完成与公开送行。"
+    },
+    "next_pressure": {
+      "status": "supported",
+      "evidence": "王志涛拿着商调函去跑剩余手续，李修远转回日常工作；下一压力是流程完成与公开送行。"
+    },
+    "character_knowledge_scope": {
+      "status": "supported",
+      "evidence": "李修远知道剩余流程和保密策略；王志涛知道自己需跑手续；庞志峰知道调动但不掌握后续接待。"
+    },
+    "future_information_leakage": {
+      "status": "none_detected",
+      "evidence": "复核完整正文及相邻章边界；候选卡虽为泛化占位，但未把具体未发生结果写入本章。"
+    },
+    "reversal_or_out_of_order": {
+      "status": "none_detected",
+      "evidence": "章节首行=29527、末行=29623；与授权源main blob一致，范围未跨章。"
+    },
+    "source_refs_boundary": {
+      "status": "verified",
+      "evidence": "章节首行=29527、末行=29623；与授权源main blob一致，范围未跨章。"
+    }
+  },
+  "candidate_card_gaps": [
+    "首轮chapter_card主要由章名和通用模板占位，未准确记录本章主动选择/行动反应、具体阻力、收益与代价、关系和信息变化、章末状态、下一压力、角色知情边界。"
+  ],
+  "primary_audit_notes": [
+    "签署商调函不等于已经报到，不能越章写成王志涛已上任。"
+  ],
+  "decision": {
+    "reason": "授权源行范围与candidate source_refs一致且章节边界闭合；但首轮结构卡仍是章名驱动的泛化占位，未覆盖本次要求的完整字段，因此标记needs_revision，不修改原卡，不进入训练库。",
+    "source_conflict": false,
+    "failure": false
+  }
+}
