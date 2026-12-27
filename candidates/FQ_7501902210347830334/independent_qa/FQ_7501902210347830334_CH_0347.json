@@ -1,0 +1,98 @@
+{
+  "qa_type": "independent_qa",
+  "qa_version": "independent_qa_v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0347",
+  "chapter_no": 347,
+  "chapter_title": "第347章 情况",
+  "status": "needs_revision",
+  "training_eligible": false,
+  "original_card_untouched": true,
+  "source": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "line_range": [
+      31897,
+      31993
+    ],
+    "source_refs_boundary": {
+      "status": "verified",
+      "evidence": "章节首行=31897、末行=31993；与授权源main blob一致，范围未跨章。"
+    }
+  },
+  "compared_records": {
+    "candidate_card_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0347.json",
+    "candidate_card_baseline_commit": "82266daaec39b7c485336137d59fae60a742d790",
+    "primary_audit_path": "candidates/FQ_7501902210347830334/semantic_review/chapter_audits/FQ_7501902210347830334_CH_0347.json",
+    "primary_audit_status": "primary_source_evidence_audit",
+    "primary_audit_semantic_match": "supported_by_source_context",
+    "primary_audit_commit": "82266daaec39b7c485336137d59fae60a742d790"
+  },
+  "field_evidence": {
+    "perspective_or_decision_owner": {
+      "status": "supported",
+      "evidence": "李修远／张俊材"
+    },
+    "protagonist_and_action": {
+      "status": "supported",
+      "evidence": "在隐蔽饭店听取张俊材对竞争形势的担忧，告知下周一谈话和谷凡蕾搭线情况；阻止张俊材病急乱送礼；要求继续查证朱威改龄、奥迪车和煤林村公司注册关联。"
+    },
+    "obstacle_or_resistance": {
+      "status": "supported",
+      "evidence": "朱威的谷凡蕾路线可能把他带入考察名单；改龄只有口头发现、公安档案难找；工程公司送车涉及五百万注册资金，可能牵连更多人。"
+    },
+    "action_reaction": {
+      "status": "supported",
+      "evidence": "李修远把朱威竞争升级和考察时间表告诉张俊材，同时决定先不追工程公司大线，改查田氏兄弟煤林村公司的工商注册是否由朱威经手。"
+    },
+    "gain_cost": {
+      "status": "supported",
+      "evidence": "收益是获得改龄及奥迪车的初步线索、找到可能连接煤林村项目的调查入口；代价是证据缺失、调查可能触及更大关系网，张俊材开始承担冒险成本。"
+    },
+    "relationship_change": {
+      "status": "supported",
+      "evidence": "张俊材更依赖李修远并愿意执行风险任务；李修远与云彦昌的优势仍在但谷凡蕾路线构成威胁；朱威尚未收到调查警报。"
+    },
+    "information_change": {
+      "status": "supported",
+      "evidence": "张俊材知道朱威实际45岁且其子年龄也改过，但没有纸质证据；两人知道奥迪车由工程公司提供但原因未全明。"
+    },
+    "ending_change": {
+      "status": "supported",
+      "evidence": "李修远把煤林村公司注册作为下一调查点，具体如何冒险未在章末展开。"
+    },
+    "next_pressure": {
+      "status": "supported",
+      "evidence": "张俊材要查工商注册并按李修远暗示采取可能越过舒适区的行动。"
+    },
+    "character_knowledge_scope": {
+      "status": "supported",
+      "evidence": "李修远知道暂不碰工程公司大头；张俊材知道调查方向和风险；云彦昌不知道二人私下调查细节；朱威不知道其注册关联被翻查。"
+    },
+    "future_information_leakage": {
+      "status": "none_detected",
+      "evidence": "复核该章完整授权源及相邻章节边界；未把后续结果当成本章已发生事实。"
+    },
+    "reversal_or_out_of_order": {
+      "status": "none_detected",
+      "evidence": "章节首行=31897、末行=31993；章节边界闭合，无倒置或跨章拼接。"
+    },
+    "source_refs_boundary": {
+      "status": "verified",
+      "evidence": "章节首行=31897、末行=31993；与授权源main blob一致，范围未跨章。"
+    }
+  },
+  "candidate_card_gaps": [
+    "首轮chapter_card主要由章名和通用模板占位，未准确记录本章主动选择/行动反应、具体阻力、收益与代价、关系和信息变化、章末状态、下一压力、角色知情边界。"
+  ],
+  "primary_audit_notes": [
+    "主审若写成‘已找到违法证据’会越章；章内只有年龄口供和车辆线索，工程公司关联尚待调查。"
+  ],
+  "decision": {
+    "reason": "授权源行范围与candidate source_refs一致且章节边界闭合；首轮结构卡仍是章名驱动的泛化占位，未覆盖本次要求的完整字段，因此标记needs_revision，不修改原卡，不进入训练库。",
+    "source_conflict": false,
+    "failure": false
+  }
+}
