@@ -1,0 +1,268 @@
+{
+  "format": "book_scoped_source_comparison_v1",
+  "book_id": "FQ_7646327973087300670",
+  "source_repository": "feiniu2022/fanqie-novel-fulltext",
+  "source_path": "fulltext/read_urban_daily_都市日常/01_公安局长之扫黑风暴_7646327973087300670.txt",
+  "source_blob_sha": "c45a71e46dbcfff232a982d3c4ac9e68f0df0418",
+  "source_completion": "serial_snapshot",
+  "comparison_base": "f136e5bfdffcc84e4f71b562886cf04abb5d126e3",
+  "prior_corrected_proposals_commit": "f136e5bfdffcc84e4f71b562886cf04abb5d126e3",
+  "mode": "independent source QA against existing cards; no overwrite",
+  "scope": {
+    "chapter_cards_preexisting": 412,
+    "verification_files_preexisting": 412,
+    "semantic_qa_this_batch": 5,
+    "needs_revision": 4,
+    "pass_with_note": 1,
+    "cumulative_semantic_qa": 20,
+    "cumulative_needs_revision": 18,
+    "cumulative_pass_with_note": 2,
+    "human_approved": 0,
+    "eligible_for_training": false
+  },
+  "limitations": [
+    "本批只审查16–20，不代表全书语义通过。",
+    "未覆盖旧卡，未调用外部模型，未复制原文段落。",
+    "可迁移观察是编辑性推断，需独立复核和用户认可。"
+  ],
+  "records": [
+    {
+      "chapter_id": "FQ_7646327973087300670_CH_0016",
+      "chapter_no": 16,
+      "chapter_title": "抓狂的书记",
+      "source_refs": {
+        "repository": "feiniu2022/fanqie-novel-fulltext",
+        "path": "fulltext/read_urban_daily_都市日常/01_公安局长之扫黑风暴_7646327973087300670.txt",
+        "blob_sha": "c45a71e46dbcfff232a982d3c4ac9e68f0df0418",
+        "lines_inclusive": [
+          1347,
+          1441
+        ]
+      },
+      "old_verification_status": "verified",
+      "decision": "needs_revision",
+      "checked_fields": [
+        "turning_point",
+        "information_changes",
+        "foreshadowing_created",
+        "claim_status"
+      ],
+      "source_supported_account": "省市项目停拨、审计和税务检查令高山县进入全面压力。马国良从卢秀娟逃脱推断高兰死前遭侵犯的消息可能泄露，但他并未确认上级行动就是由此事触发。林英打开U盘，看到腐败数据后把高兰死亡、资料和县府制高点监视联系起来，并决定回公安局。",
+      "unsupported_or_out_of_scope": "U盘资料可能与高兰遇害有关，是林英的推断；不能写成已证实的直接动机。谢志君发现制高点有人住过，支持存在监视迹象，不等于已确认长期监控或全部幕后势力。",
+      "transferable_writing_observation": "把外部惩罚先落到拨款、审计和税务等具体资源上，再让地方负责人因信息不足而猜测；主角根据新证据收缩到下一步可验证行动。",
+      "visibility": "author_visible",
+      "confidence": "high_for_cited_events; causal_links provisional",
+      "evidence_map": {
+        "pressure": [
+          1349,
+          1407
+        ],
+        "usb": [
+          1411,
+          1425
+        ],
+        "monitoring": [
+          1427,
+          1437
+        ]
+      },
+      "claim_limits": [
+        "马国良的怀疑不是上级调查结论。",
+        "U盘暴露腐败不等于解释高兰死亡。",
+        "林英决定回警局，不等于已经开始查案现场。"
+      ]
+    },
+    {
+      "chapter_id": "FQ_7646327973087300670_CH_0017",
+      "chapter_no": 17,
+      "chapter_title": "警局震惊",
+      "source_refs": {
+        "repository": "feiniu2022/fanqie-novel-fulltext",
+        "path": "fulltext/read_urban_daily_都市日常/01_公安局长之扫黑风暴_7646327973087300670.txt",
+        "blob_sha": "c45a71e46dbcfff232a982d3c4ac9e68f0df0418",
+        "lines_inclusive": [
+          1442,
+          1530
+        ]
+      },
+      "old_verification_status": "verified",
+      "decision": "needs_revision",
+      "checked_fields": [
+        "protagonist_choice",
+        "ending_change",
+        "next_pressure",
+        "information_changes"
+      ],
+      "source_supported_account": "林英带队进入警局并当众宣布职务。警员因她与高兰相貌相似而震动，刘义雄、李建民和吕大勇出现明显不安。刘义雄被迫以副局长身份迎接，林英随办公室主任前往自己的办公室。",
+      "unsupported_or_out_of_scope": "本章未发生调阅518案卷，也没有林英正式接管案件；调阅与接管在第19章。‘主动制造权力现场’可作为编辑概括，不是角色明确目的。‘旧势力心理防线被击穿’应限制为可见的震惊与不安。",
+      "transferable_writing_observation": "公开亮相的记忆点来自身份宣布、外貌造成的误认和对手被迫行礼三件事；不要把后续制度动作提前归入亮相章。",
+      "visibility": "author_visible",
+      "confidence": "high_for_cited_events; editorial abstraction provisional",
+      "evidence_map": {
+        "arrival": [
+          1444,
+          1454
+        ],
+        "reaction": [
+          1456,
+          1514
+        ],
+        "welcome": [
+          1516,
+          1526
+        ]
+      },
+      "claim_limits": [
+        "外貌相似不证明血缘、复活或身份关联。",
+        "林英与刘义雄的正式案件争夺尚未发生。",
+        "围观者的猜疑不等于全局已经服从。"
+      ]
+    },
+    {
+      "chapter_id": "FQ_7646327973087300670_CH_0018",
+      "chapter_no": 18,
+      "chapter_title": "相互猜忌",
+      "source_refs": {
+        "repository": "feiniu2022/fanqie-novel-fulltext",
+        "path": "fulltext/read_urban_daily_都市日常/01_公安局长之扫黑风暴_7646327973087300670.txt",
+        "blob_sha": "c45a71e46dbcfff232a982d3c4ac9e68f0df0418",
+        "lines_inclusive": [
+          1531,
+          1601
+        ]
+      },
+      "old_verification_status": "verified",
+      "decision": "needs_revision",
+      "checked_fields": [
+        "actions",
+        "gain",
+        "ending_change",
+        "chapter_boundary"
+      ],
+      "source_supported_account": "林英对刘义雄的接待话术保持距离并进入办公室。刘义雄、李建民、吕大勇私下因她与高兰相似而不安，决定尽快草率结案。刘义雄要求李建民准备结案陈词，并追问卢秀娟情况，最后怀疑吕大勇可能参与高兰死前的侵犯。",
+      "unsupported_or_out_of_scope": "518案卷在本章没有被调走，也没有段飞向李建民索要卷宗；那一组行动发生在第19章。‘林英正式夺走案件控制权’、‘拿到案卷’以及‘调阅令’均应移出本章。",
+      "transferable_writing_observation": "让新任者的礼貌距离与旧势力的私下猜忌同时推进；对手先用结案程序争取时间，能把‘猜疑’转化为具体的制度动作。",
+      "visibility": "author_visible",
+      "confidence": "high_for_cited_events; boundary correction certain",
+      "evidence_map": {
+        "public_distance": [
+          1533,
+          1551
+        ],
+        "closure_plan": [
+          1553,
+          1585
+        ],
+        "suspicion": [
+          1587,
+          1597
+        ]
+      },
+      "claim_limits": [
+        "‘结案’是旧势力的计划，卷宗漏洞与真实结论尚未由林英审阅。",
+        "刘义雄怀疑吕大勇，不等于证实吕大勇参与。",
+        "本章没有新证据证明案件已经移交林英。"
+      ]
+    },
+    {
+      "chapter_id": "FQ_7646327973087300670_CH_0019",
+      "chapter_no": 19,
+      "chapter_title": "第一次交锋",
+      "source_refs": {
+        "repository": "feiniu2022/fanqie-novel-fulltext",
+        "path": "fulltext/read_urban_daily_都市日常/01_公安局长之扫黑风暴_7646327973087300670.txt",
+        "blob_sha": "c45a71e46dbcfff232a982d3c4ac9e68f0df0418",
+        "lines_inclusive": [
+          1602,
+          1684
+        ]
+      },
+      "old_verification_status": "verified",
+      "decision": "pass_with_note",
+      "checked_fields": [
+        "actions",
+        "protagonist_choice",
+        "gain",
+        "ending_change"
+      ],
+      "source_supported_account": "段飞以林英助理身份索取518案卷，李建民先以材料未整理和程序为由拖延。刘义雄要求争取时间补齐或模糊化材料；林英的调阅令随后让档案室直接交出卷宗。刘义雄到林英办公室说明‘卷宗不完整’，林英宣布案件移交自己亲自调查。",
+      "unsupported_or_out_of_scope": "卷宗被调走支持林英取得调查入口，但不代表卷宗内容已经被她全部审阅或漏洞已经被证明。刘义雄会如何补救是下一步压力，不应记录成已完成行动。",
+      "transferable_writing_observation": "第一次制度交锋中，弱势方先用程序拖延，强势方再以正式权限绕过拖延；结果是控制权改变，而非当场解决案件。",
+      "visibility": "author_visible",
+      "confidence": "high_for_cited_events; future pressure provisional",
+      "evidence_map": {
+        "request": [
+          1604,
+          1622
+        ],
+        "delay": [
+          1624,
+          1640
+        ],
+        "direct_transfer": [
+          1642,
+          1666
+        ],
+        "handover": [
+          1670,
+          1681
+        ]
+      },
+      "claim_limits": [
+        "案卷调走不等于案情结论成立。",
+        "林英的调查刚接手，后续查阅和定案未发生。",
+        "补造证据的想法是刘义雄一侧的计划/口头表达。"
+      ]
+    },
+    {
+      "chapter_id": "FQ_7646327973087300670_CH_0020",
+      "chapter_no": 20,
+      "chapter_title": "灭口",
+      "source_refs": {
+        "repository": "feiniu2022/fanqie-novel-fulltext",
+        "path": "fulltext/read_urban_daily_都市日常/01_公安局长之扫黑风暴_7646327973087300670.txt",
+        "blob_sha": "c45a71e46dbcfff232a982d3c4ac9e68f0df0418",
+        "lines_inclusive": [
+          1685,
+          1765
+        ]
+      },
+      "old_verification_status": "verified",
+      "decision": "needs_revision",
+      "checked_fields": [
+        "actions",
+        "information_changes",
+        "foreshadowing_created",
+        "claim_status"
+      ],
+      "source_supported_account": "有人把大额现金放入林英办公室，林英取出后交给县纪委并拒绝电话中的收买。她根据对话猜出王大龙身份。王大龙一侧讨论女法医未找到、两名缅甸人已送走以及与高兰有关的阿狗应被处理；马国良随后要求王大龙暂时不要碰林英，并说明省市审计和拨款暂停已波及其项目。",
+      "unsupported_or_out_of_scope": "本章没有完整呈现现金的投放者，只能说有人安排。‘王大龙集团曾参与高兰案全部犯罪’过宽；对阿狗、两名外国人和女法医的处置，有明显灭口/清理意味，但部分命令采用含蓄说法，应标为推断而非已执行事实。",
+      "transferable_writing_observation": "拒绝收买只有在留下可追查的现金、纪委接收和对手暴露身份时才改变局面；对手的威胁应区分‘准备清理’与‘已经灭口’。",
+      "visibility": "author_visible",
+      "confidence": "high_for_cited_events; intent inference provisional",
+      "evidence_map": {
+        "bribe": [
+          1687,
+          1705
+        ],
+        "countermove": [
+          1707,
+          1717
+        ],
+        "clean_up": [
+          1715,
+          1737
+        ],
+        "pressure": [
+          1739,
+          1761
+        ]
+      },
+      "claim_limits": [
+        "行贿电话表明王大龙承认打电话，但不必然证明现金由他亲自放置。",
+        "‘送阿狗回去’和处理外国人是角色内部命令，未呈现执行结果。",
+        "不能把林英已成为明确暴力目标写成她已遭袭击。"
+      ]
+    }
+  ]
+}
