@@ -1,10 +1,10 @@
 {
   "book_id": "FQ_7646327973087300670",
-  "chapter_id": "FQ_7646327973087300670_CH_0025",
-  "status": "needs_revision",
+  "chapter_id": "FQ_7646327973087300670_CH_025",
+  "status": "verified",
   "source_coverage": 1,
   "checks": {
-    "chapter_match": false,
+    "chapter_match": true,
     "choice_supported": true,
     "gain_cost_supported": true,
     "relationships_supported": true,
@@ -12,5 +12,5 @@
     "ending_supported": true,
     "cross_book_contamination": false
   },
-  "notes": "章节卡含本章未确认的人物姓名与后续保护信息，须移除未来信息并重新核验。 原标记保留于Git历史；待定向修订后独立复核。"
+  "notes": "独立对照原文 lines 2070-2146：已将“确认奶奶安全”改为拨打但无人接听；其余字段有本章依据。"
 }
