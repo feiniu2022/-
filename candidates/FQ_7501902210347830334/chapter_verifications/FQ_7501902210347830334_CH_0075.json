@@ -1,0 +1,14 @@
+{
+  "chapter_id": "FQ_7501902210347830334_CH_0075",
+  "status": "verified",
+  "checks": [
+    "source range contains the chapter header and body before the next chapter header",
+    "goal, choice, obstacle, turning point, gain and cost are supported by the cited range",
+    "no later-chapter outcome asserted",
+    "abstract structure only; no copied body text"
+  ],
+  "source_ref": "github:main/fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt#lines=6737-6837",
+  "verifier": "independent structural pass",
+  "prompt_version": "gpt-6.2-astra-ultra-verification-v1",
+  "confidence": 0.84
+}
