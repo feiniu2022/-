@@ -1,0 +1,57 @@
+{
+  "schema_version": "semantic_chapter_card.v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_1307",
+  "chapter_no": 1307,
+  "chapter_title": "他才多大",
+  "source_refs": [
+    {
+      "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+      "source_blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+      "start_line": 110737,
+      "end_line": 110803,
+      "read_scope": "full_nonblank_lines"
+    }
+  ],
+  "chapter_goal": "通过家庭节日场景强化赵慧兰融资动机，并让云家意识到李修远的职位和影响力。",
+  "protagonist_desire": "让赵慧兰年底前借到钱回城，同时维持苏子莹关系和乡里动工安排。",
+  "protagonist_choice": "中秋与家人团聚但不饮酒；叙事转到赵慧兰被家人催回城、张虹惦记仪式，云晓晴首次追问李修远年龄职位。",
+  "obstacle": "赵慧兰离家已久、贷款未落地；云晓晴对母亲异常关注产生好奇。",
+  "opposing_force": "家庭团聚对挂职干部的回城诱因，以及职位差异带来的比较。",
+  "actions": [
+    "借中秋团聚间接施压赵慧兰",
+    "让云晓晴发现张虹次日去动工仪式",
+    "展示李修远二十五岁任正科实职",
+    "让云晓晴对职位产生震动"
+  ],
+  "reactions": [
+    "赵慧兰当众承诺年底回城；张虹执意参加动工；云晓晴从疑惑转为追问。"
+  ],
+  "turning_point": "云晓晴得知李修远二十五岁已有正科实职，开始重新评估他的能力。",
+  "gain": "赵慧兰融资决心被家庭需求锁定，云家对李修远兴趣扩大。",
+  "cost": "家庭压力把赵慧兰和吴家推向高风险贷款，李修远光环加深。",
+  "relationship_changes": [
+    "赵慧兰—家人由团聚转为回城期限压力",
+    "云晓晴—李修远建立尚未见面的好奇关系"
+  ],
+  "information_changes": [
+    "赵慧兰要求年底回城；张虹因仪式无法陪女儿；李修远二十五岁正科实职。"
+  ],
+  "foreshadowing_created": [
+    "云家是否解释李修远快速晋升",
+    "云晓晴是否参加仪式"
+  ],
+  "foreshadowing_resolved": [],
+  "world_rules_used": [
+    "体制内家庭把职务年龄当能力和资源指标",
+    "挂职干部回城承诺可影响融资执行。"
+  ],
+  "ending_change": "云晓晴追问李修远年龄，张虹和云彦昌准备次日出发。",
+  "next_pressure": "下一章云家将解释李修远成绩来源与政治潜力。",
+  "confidence": 0.9,
+  "status": "candidate_first_pass",
+  "independent_review": "pending",
+  "human_approved": false,
+  "training_eligible": false,
+  "notes": "完整非空正文首轮候选；不是独立二审，不进入正式训练库。"
+}

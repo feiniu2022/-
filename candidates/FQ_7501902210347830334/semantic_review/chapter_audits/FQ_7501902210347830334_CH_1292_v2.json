@@ -1,0 +1,57 @@
+{
+  "schema_version": "semantic_chapter_card.v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_1292",
+  "chapter_no": 1292,
+  "chapter_title": "他多聪明",
+  "source_refs": [
+    {
+      "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+      "source_blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+      "start_line": 109722,
+      "end_line": 109790,
+      "read_scope": "full_nonblank_lines"
+    }
+  ],
+  "chapter_goal": "解释龙挂沟乡借款方案的合规边界，并促成吴家考虑出手相助。",
+  "protagonist_desire": "在不直接出面的情况下借到修路资金，同时维持不留下违规指令的形象。",
+  "protagonist_choice": "方琴雅解释由县建筑公司作为经营主体贷款；吴依依把帮赵慧兰重新框定为帮李修远，父母评估人情价值。",
+  "obstacle": "银行借款表面可行但深究有违规风险，吴依依与李修远旧情和事业竞争交织。",
+  "opposing_force": "银行合规边界、县城权力网络与未消散的情感关系。",
+  "actions": [
+    "说明县建筑公司借款再转给乡里的操作",
+    "讨论银行和烟草系统在县城权力圈外的处境",
+    "回顾李修远与吴依依的错过及其快速晋升",
+    "判断赵慧兰和李修远谁更值得帮"
+  ],
+  "reactions": [
+    "吴依依对李修远没有怨气反而维护；方琴雅意识到女儿仍在意李修远；赵慧兰被回城承诺锁住。"
+  ],
+  "turning_point": "方琴雅确认这不是普通朋友求助，而是李修远借赵慧兰施加的贷款任务。",
+  "gain": "吴家掌握贷款入口的可能性增加，李修远的政治成长被重新评估。",
+  "cost": "帮助意味着承担模糊合规风险并把人情落实到吴依依身上。",
+  "relationship_changes": [
+    "吴依依—李修远由旧恋人转为带着欣赏和遗憾的政治互助可能",
+    "方琴雅—赵慧兰由朋友关系转为审慎评估"
+  ],
+  "information_changes": [
+    "县建筑公司将作为经营主体；银行认为表面无碍但不宜深究；李修远已是正科一把手。"
+  ],
+  "foreshadowing_created": [
+    "吴家是否批准贷款",
+    "吴依依能否把旧情转成政治支持"
+  ],
+  "foreshadowing_resolved": [],
+  "world_rules_used": [
+    "垂直管理单位有人脉但不等于进入地方权力核心",
+    "模糊交易靠经营主体和责任边界维持表面合规。"
+  ],
+  "ending_change": "吴依依笑称李修远聪明，方琴雅开始认真考虑是否帮忙。",
+  "next_pressure": "吴家会权衡风险与人情，贷款线从赵慧兰转到银行家庭。",
+  "confidence": 0.9,
+  "status": "candidate_first_pass",
+  "independent_review": "pending",
+  "human_approved": false,
+  "training_eligible": false,
+  "notes": "完整非空正文首轮候选；不是独立二审，不进入正式训练库。"
+}

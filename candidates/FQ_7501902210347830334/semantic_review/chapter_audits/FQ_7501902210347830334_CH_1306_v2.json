@@ -1,0 +1,58 @@
+{
+  "schema_version": "semantic_chapter_card.v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_1306",
+  "chapter_no": 1306,
+  "chapter_title": "中秋节",
+  "source_refs": [
+    {
+      "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+      "source_blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+      "start_line": 110658,
+      "end_line": 110736,
+      "read_scope": "full_nonblank_lines"
+    }
+  ],
+  "chapter_goal": "稳住云家支持并观察蛋奶工程效果，完成节日慰问和动工仪式组织。",
+  "protagonist_desire": "用民生小项目证明在穷乡有成绩，同时不放过道路开工的政治展示。",
+  "protagonist_choice": "从云家连夜返回乡里；听苏子莹讲学生珍惜蛋奶；慰问老人和老干部，组织村民和节目为动工仪式造势。",
+  "obstacle": "乡里发展困难，节日与施工相撞，项目需要群众场面和领导情绪支持。",
+  "opposing_force": "贫困民生需求、节日礼序和政绩展示时间压力。",
+  "actions": [
+    "向张虹保证仪式不可缺席",
+    "听取学生吃蛋奶反响",
+    "规划亮灯、饮水等后续项目",
+    "慰问老人和老干部",
+    "要求东平村组织村民和节目"
+  ],
+  "reactions": [
+    "苏子莹被学生的珍惜打动并要求发展乡里；张虹愿意参加；村干部接受动员。"
+  ],
+  "turning_point": "蛋奶工程从会议承诺变成学生真实受益，仪式群众场面与节目安排完成。",
+  "gain": "获得民生证据和仪式人群基础。",
+  "cost": "继续回避经济发展无解，把政绩集中在可包装项目上。",
+  "relationship_changes": [
+    "李修远—苏子莹由共同工作转为情感和责任压力",
+    "李修远—东平村干部由执行转为造势合作"
+  ],
+  "information_changes": [
+    "学生普遍珍惜蛋奶；25日中秋，次日道路动工；村民和老干部将参加。"
+  ],
+  "foreshadowing_created": [
+    "赵慧兰能否如期赶到",
+    "张虹及县市领导出席情况"
+  ],
+  "foreshadowing_resolved": [],
+  "world_rules_used": [
+    "低成本民生项目可成为基层干部替代性政绩",
+    "大型仪式需群众、节目、媒体和工程现场共同构成可信场面。"
+  ],
+  "ending_change": "李修远中秋晚间回县城陪家人，次日仍要连夜回乡。",
+  "next_pressure": "假期团聚和回城压力将检验赵慧兰融资决心与领导出席。",
+  "confidence": 0.9,
+  "status": "candidate_first_pass",
+  "independent_review": "pending",
+  "human_approved": false,
+  "training_eligible": false,
+  "notes": "完整非空正文首轮候选；不是独立二审，不进入正式训练库。"
+}

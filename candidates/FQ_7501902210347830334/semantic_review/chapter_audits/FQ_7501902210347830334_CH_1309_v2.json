@@ -1,0 +1,59 @@
+{
+  "schema_version": "semantic_chapter_card.v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_1309",
+  "chapter_no": 1309,
+  "chapter_title": "来迟了",
+  "source_refs": [
+    {
+      "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+      "source_blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+      "start_line": 110873,
+      "end_line": 110943,
+      "read_scope": "full_nonblank_lines"
+    }
+  ],
+  "chapter_goal": "确保道路动工仪式按时有序举行，并处理赵慧兰迟到留下的政治不安。",
+  "protagonist_desire": "让领导、媒体、村民和施工机械到位，不能让大型仪式再出纰漏。",
+  "protagonist_choice": "凌晨返回后六点到现场，检查机械、条幅、警戒和村民安排；面对赵慧兰迟到先不发作。",
+  "obstacle": "节后道路难行、人员众多、媒体领导陆续到达；赵慧兰返乡路远且贷款压力大。",
+  "opposing_force": "仪式安全秩序、基层干部责任和赵慧兰执行欠账。",
+  "actions": [
+    "检查场地、工程机械和条幅",
+    "安排村民到场并突出感谢张虹",
+    "让派出所布置警戒线和预案",
+    "接待王万禾、赵有才等干部",
+    "等待八点半才到的赵慧兰"
+  ],
+  "reactions": [
+    "施工方提前进场；赵有才保证群众和节目；赵军承诺维持秩序；赵慧兰在众目光中忐忑报到。"
+  ],
+  "turning_point": "仪式现场和安全网络准备完毕，赵慧兰迟到成为唯一显眼缺口。",
+  "gain": "避免上次机械不到场失误，形成群众、施工和警务三层保障。",
+  "cost": "赵慧兰迟到可能被视为不服从，贷款责任更集中到她身上。",
+  "relationship_changes": [
+    "李修远—广华建筑由项目关系转为现场信任",
+    "李修远—赵慧兰形成特殊宽容与隐性控制",
+    "乡政府—派出所建立安保协同"
+  ],
+  "information_changes": [
+    "现场六点后准备；赵慧兰八点半到；县市领导和媒体尚未全到；仪式十点开始。"
+  ],
+  "foreshadowing_created": [
+    "李修远是否追责赵慧兰",
+    "云家和县领导能否按时抵达"
+  ],
+  "foreshadowing_resolved": [],
+  "world_rules_used": [
+    "大型基层仪式可靠性来自细节和预案",
+    "一把手可用宽容换取执行者服从。"
+  ],
+  "ending_change": "赵慧兰站在李修远面前道歉，仪式进入领导接待阶段。",
+  "next_pressure": "李修远要在公开场合继续给赵慧兰面子并等候领导。",
+  "confidence": 0.9,
+  "status": "candidate_first_pass",
+  "independent_review": "pending",
+  "human_approved": false,
+  "training_eligible": false,
+  "notes": "完整非空正文首轮候选；不是独立二审，不进入正式训练库。"
+}

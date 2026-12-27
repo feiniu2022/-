@@ -1,0 +1,60 @@
+{
+  "schema_version": "semantic_chapter_card.v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_1301",
+  "chapter_no": 1301,
+  "chapter_title": "做事不地道",
+  "source_refs": [
+    {
+      "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+      "source_blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+      "start_line": 110347,
+      "end_line": 110415,
+      "read_scope": "full_nonblank_lines"
+    }
+  ],
+  "chapter_goal": "完成道路招标并拓展跨县道路想法，同时维持贷款合作而不向对立县长送礼。",
+  "protagonist_desire": "保证东平村路段按期中标开工，也打开西燕县方向的新交通机会。",
+  "protagonist_choice": "邀请县长和各级领导参加开工但不给林海洲送礼；与秦黎明提出东大地至界岭乡向阳村合作路设想。",
+  "obstacle": "项目资源有限，熟悉企业和县委副书记存在竞争，赵慧兰还未最终拿到贷款。",
+  "opposing_force": "招标公平外观、县域关系和融资责任的共同压力。",
+  "actions": [
+    "邀请林海洲参加开工而不送礼",
+    "接待市内和西燕县多家建筑公司",
+    "听金宝抱怨贷款和项目分配",
+    "向秦黎明介绍跨县道路合作",
+    "以王安县长旧识促成联系"
+  ],
+  "reactions": [
+    "林海洲为政绩答应出席；金宝不满但仍依靠赵慧兰；秦黎明因王安关系产生兴趣。"
+  ],
+  "turning_point": "东平村项目未给西燕县二建，却衍生连接西燕县高铁站的新项目可能。",
+  "gain": "保住招标政治体面并打开跨县合作入口。",
+  "cost": "金宝贷款关系需继续安抚，跨县项目扩大资金和协调压力。",
+  "relationship_changes": [
+    "李修远—林海洲维持表面礼节、实质不信任",
+    "李修远—金宝由贷款依赖转为项目安抚",
+    "李修远—秦黎明形成潜在合作"
+  ],
+  "information_changes": [
+    "投标企业含广华、县建筑、两家市公司和西燕县二建；两村相邻。"
+  ],
+  "foreshadowing_created": [
+    "评标结果",
+    "金宝贷款能否落地",
+    "跨县道路是否与王安沟通"
+  ],
+  "foreshadowing_resolved": [],
+  "world_rules_used": [
+    "政府项目要在既定人情格局内维持形式公开",
+    "未中标企业可用后续项目和情绪价值保持合作。"
+  ],
+  "ending_change": "秦黎明得知李修远认识王安县长，跨县道路成为新的谈判话题。",
+  "next_pressure": "评标将把广华建筑确定为中标方，融资风险仍在。",
+  "confidence": 0.9,
+  "status": "candidate_first_pass",
+  "independent_review": "pending",
+  "human_approved": false,
+  "training_eligible": false,
+  "notes": "完整非空正文首轮候选；不是独立二审，不进入正式训练库。"
+}

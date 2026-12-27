@@ -1,0 +1,60 @@
+{
+  "schema_version": "semantic_chapter_card.v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_1310",
+  "chapter_no": 1310,
+  "chapter_title": "见一见",
+  "source_refs": [
+    {
+      "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+      "source_blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+      "start_line": 110944,
+      "end_line": 111018,
+      "read_scope": "full_nonblank_lines"
+    }
+  ],
+  "chapter_goal": "保持动工仪式政治体面，欢迎迟到干部和各级领导，并为云家女儿与李修远首次见面铺垫。",
+  "protagonist_desire": "让道路开工获得县级领导和群众认可，同时继续用回城诱因控制融资执行。",
+  "protagonist_choice": "宽容赵慧兰迟到并安排早餐；接待县电视台、谷凡蕾、张景辉、王启东和林海洲；云晓晴提出同行，张虹和云彦昌分车出发。",
+  "obstacle": "迟到、媒体缺席和领导矛盾影响气氛；云晓晴出现将打破李修远与云家的边界。",
+  "opposing_force": "大型活动礼序、县级政治竞争和私人恩情公开化。",
+  "actions": [
+    "安抚赵慧兰并让她吃早餐",
+    "要求公安和媒体按计划到位",
+    "同谷凡蕾、张景辉、王启东打招呼",
+    "准备热情接待林海洲",
+    "让云晓晴以感谢救父为由前往龙挂沟乡"
+  ],
+  "reactions": [
+    "赵慧兰因宽容更加惧怕辜负贷款任务；张虹想认干亲；云彦昌为避免影响决定分车；县电视台到场而市台拒绝。"
+  ],
+  "turning_point": "各级领导车辆陆续抵达，云晓晴决定前往，李修远即将与她首次见面。",
+  "gain": "仪式获得县委副书记、县长、副县长等主要领导和媒体出席保障。",
+  "cost": "市电视台缺席削弱宣传层级；云晓晴带来情感和政治新变量；融资责任未解除。",
+  "relationship_changes": [
+    "李修远—赵慧兰由控制转为宽容换服从",
+    "李修远—张虹由感谢关系进入准亲属想象",
+    "李修远—云晓晴从传闻转为即将见面"
+  ],
+  "information_changes": [
+    "县电视台已到；谷凡蕾、张景辉、王启东、林海洲陆续抵达；云彦昌和张虹出发，云晓晴跟随意愿形成。"
+  ],
+  "foreshadowing_created": [
+    "动工仪式正式举行",
+    "云晓晴与李修远首次会面",
+    "赵慧兰融资结果"
+  ],
+  "foreshadowing_resolved": [],
+  "world_rules_used": [
+    "公开活动要同时经营礼序、媒体和安全",
+    "私人感谢可成为跨家庭关系进入政治场景的入口。"
+  ],
+  "ending_change": "林海洲车辆出现，李修远准备迎接，关键来宾基本到齐。",
+  "next_pressure": "仪式和首次见面将把道路项目推向更高政治可见度。",
+  "confidence": 0.9,
+  "status": "candidate_first_pass",
+  "independent_review": "pending",
+  "human_approved": false,
+  "training_eligible": false,
+  "notes": "完整非空正文首轮候选；不是独立二审，不进入正式训练库。"
+}

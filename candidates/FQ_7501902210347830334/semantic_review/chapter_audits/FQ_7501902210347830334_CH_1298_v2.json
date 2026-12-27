@@ -1,0 +1,60 @@
+{
+  "schema_version": "semantic_chapter_card.v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_1298",
+  "chapter_no": 1298,
+  "chapter_title": "三方会议",
+  "source_refs": [
+    {
+      "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+      "source_blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+      "start_line": 110142,
+      "end_line": 110208,
+      "read_scope": "full_nonblank_lines"
+    }
+  ],
+  "chapter_goal": "把蛋奶补助落实成乡政府、教育局、学校三方承担并可审计的工程。",
+  "protagonist_desire": "让三百名学生尽快稳定获得鸡蛋和牛奶，同时把项目纳入县级政绩。",
+  "protagonist_choice": "用民生语言命名和主持会议，确定乡里每月三千、教育局每月七千，共同监管账户并把启动时间提前到下周。",
+  "obstacle": "营养问题真实紧迫，资金使用可能被挪用，教育局需要看到政治收益。",
+  "opposing_force": "公共预算、食品安全和干部争取政绩的交叉约束。",
+  "actions": [
+    "让学校汇报贫困和营养不足",
+    "代表乡政府表态并宣布出资",
+    "接受教育局追加到每月七千元",
+    "要求账户和报账由乡财政与教育局共同监管",
+    "同意下周一先行实施"
+  ],
+  "reactions": [
+    "董跃不敢反对监管和出资；周玉堂主动提前项目以抢政绩；媒体全程拍摄。"
+  ],
+  "turning_point": "三方明确出资和共同监管，并将实施日期提前，项目获得执行结构。",
+  "gain": "每月一万元联合资金和明确监管路径。",
+  "cost": "快速启动压缩采购准备时间，食品质量与账目风险转给校长。",
+  "relationship_changes": [
+    "李修远—周玉堂形成共同政绩联盟",
+    "乡政府—龙挂沟乡中学建立资金监管关系",
+    "董跃成为责任执行者"
+  ],
+  "information_changes": [
+    "项目从十月提前到下周一；乡里每月三千、教育局每月七千；双重监管。"
+  ],
+  "foreshadowing_created": [
+    "食品采购是否合格",
+    "媒体报道效果",
+    "项目是否持续纳入预算"
+  ],
+  "foreshadowing_resolved": [],
+  "world_rules_used": [
+    "公益项目要以资金、监管和报账闭环避免好心办坏事",
+    "政绩动机可加速公共服务落地。"
+  ],
+  "ending_change": "会议结束，众人准备步行去学校并接受采访。",
+  "next_pressure": "学校需短期完成采购和开餐，责任压力上升。",
+  "confidence": 0.9,
+  "status": "candidate_first_pass",
+  "independent_review": "pending",
+  "human_approved": false,
+  "training_eligible": false,
+  "notes": "完整非空正文首轮候选；不是独立二审，不进入正式训练库。"
+}

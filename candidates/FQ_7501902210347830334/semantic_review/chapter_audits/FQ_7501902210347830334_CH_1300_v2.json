@@ -1,0 +1,59 @@
+{
+  "schema_version": "semantic_chapter_card.v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_1300",
+  "chapter_no": 1300,
+  "chapter_title": "不消停啊",
+  "source_refs": [
+    {
+      "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+      "source_blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+      "start_line": 110284,
+      "end_line": 110346,
+      "read_scope": "full_nonblank_lines"
+    }
+  ],
+  "chapter_goal": "守住蛋奶工程食品和账目安全，同时利用报道和节礼巩固县级关系。",
+  "protagonist_desire": "让民生项目真正落地不出事故，并借道路和蛋奶工程连续制造政绩。",
+  "protagonist_choice": "私下要求董跃严把采购质量、账目清楚；接受电视台报道；安排王万禾按寓意礼盒送县级领导。",
+  "obstacle": "周玉堂急于出政绩而忽视风险，学校采购仓促；刘福生对李修远的折腾保持观望。",
+  "opposing_force": "食品安全、财务审计和干部政绩竞争。",
+  "actions": [
+    "提醒董跃鸡蛋牛奶必须安全并每月清账",
+    "接受县电视台播出推进会",
+    "查看王万禾准备的礼盒",
+    "带王万禾向县级部门送节礼",
+    "把蛋奶与道路项目包装为连续成绩"
+  ],
+  "reactions": [
+    "董跃承诺出问题辞职；刘福生不支持也不反对；县级领导接受不贵重但有寓意礼盒。"
+  ],
+  "turning_point": "蛋奶工程被电视台播出，礼盒送达县级关系网，项目获得舆论和人情支撑。",
+  "gain": "项目安全要求被明确，王万禾获得未来乡长的暗示性激励。",
+  "cost": "仓促启动仍有食品和账目风险，节礼加深关系依赖。",
+  "relationship_changes": [
+    "李修远—董跃由公开表扬转为责任绑定",
+    "李修远—王万禾转为带其经营县级关系",
+    "李修远—刘福生保持互不干涉"
+  ],
+  "information_changes": [
+    "县电视台已报道；礼盒按平安、如意、先机、升迁包装；中秋前送达。"
+  ],
+  "foreshadowing_created": [
+    "蛋奶工程能否安全运行",
+    "县领导对道路开工态度"
+  ],
+  "foreshadowing_resolved": [],
+  "world_rules_used": [
+    "公共服务项目要把宣传收益和安全责任同时落地",
+    "礼尚往来常被当作低成本关系维护。"
+  ],
+  "ending_change": "王万禾报告礼盒准备好，李修远决定带他进县里送礼。",
+  "next_pressure": "招标和开工仪式将成为下一轮政绩展示。",
+  "confidence": 0.9,
+  "status": "candidate_first_pass",
+  "independent_review": "pending",
+  "human_approved": false,
+  "training_eligible": false,
+  "notes": "完整非空正文首轮候选；不是独立二审，不进入正式训练库。"
+}

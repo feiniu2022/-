@@ -1,0 +1,58 @@
+{
+  "schema_version": "semantic_chapter_card.v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_1304",
+  "chapter_no": 1304,
+  "chapter_title": "难点在哪？",
+  "source_refs": [
+    {
+      "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+      "source_blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+      "start_line": 110532,
+      "end_line": 110598,
+      "read_scope": "full_nonblank_lines"
+    }
+  ],
+  "chapter_goal": "让张虹正式答应参加动工仪式，并向云彦昌解释后花园计划的现实难点。",
+  "protagonist_desire": "感谢张虹并借她支持，还要在县委书记面前显得清醒有判断。",
+  "protagonist_choice": "把邀请上升到全乡党委政府和两万群众名义；向云彦昌汇报修路时限和后花园设想。",
+  "obstacle": "张虹身份偏财务科且邀请不合常规；后花园可行性不足，云彦昌要求指出难点。",
+  "opposing_force": "项目正式性与人情动员边界、乡域发展硬约束。",
+  "actions": [
+    "确认路段周三开工",
+    "强调张虹参与手续的贡献",
+    "邀请她代表全乡出席",
+    "向云彦昌汇报修路窗口和后花园设想",
+    "承认计划尚未完善并接受追问"
+  ],
+  "reactions": [
+    "张虹被全乡名义打动并答应；云彦昌要求说明计划难点。"
+  ],
+  "turning_point": "张虹答应出席，云彦昌把谈话从礼物感谢转向后花园能否实现。",
+  "gain": "获得家庭支持并保留解释困难的机会。",
+  "cost": "若计划暴露为空想，能力形象会受损；邀请张虹仍可能被视为越权。",
+  "relationship_changes": [
+    "李修远—张虹形成项目情感同盟",
+    "李修远—云彦昌从秘书汇报进入方案质询"
+  ],
+  "information_changes": [
+    "路段动工只剩施工窗口；后花园涉及旅游、养老、特色农业和交通。"
+  ],
+  "foreshadowing_created": [
+    "云彦昌是否接受选择性汇报",
+    "后花园计划现实边界"
+  ],
+  "foreshadowing_resolved": [],
+  "world_rules_used": [
+    "发展汇报既要有愿景也要承认约束",
+    "正式邀请可借党委政府名义提高请求分量。"
+  ],
+  "ending_change": "云彦昌问后花园主要难点，李修远必须回答。",
+  "next_pressure": "下一章将进行选择性说真话的政治汇报。",
+  "confidence": 0.9,
+  "status": "candidate_first_pass",
+  "independent_review": "pending",
+  "human_approved": false,
+  "training_eligible": false,
+  "notes": "完整非空正文首轮候选；不是独立二审，不进入正式训练库。"
+}

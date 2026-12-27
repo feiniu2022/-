@@ -1,0 +1,58 @@
+{
+  "schema_version": "semantic_chapter_card.v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_1294",
+  "chapter_no": 1294,
+  "chapter_title": "不用商量",
+  "source_refs": [
+    {
+      "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+      "source_blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+      "start_line": 109862,
+      "end_line": 109922,
+      "read_scope": "full_nonblank_lines"
+    }
+  ],
+  "chapter_goal": "利用旧关系锁定修路资金之外的民生补助，并为教育项目建立县级支持。",
+  "protagonist_desire": "让蛋奶补助不只由穷乡承担，还争取降低偏远乡镇学生升学门槛。",
+  "protagonist_choice": "向邵志行、张俊材致谢并巩固支持；说服周玉堂由教育局共同出资、尽快启动蛋奶工程，并提出降低招生分数线。",
+  "obstacle": "教育局经费紧张，降低分数线需要成绩和政策依据，必须把小额支出包装成政绩。",
+  "opposing_force": "县级部门预算和干部对可见政绩的追求。",
+  "actions": [
+    "确认两位旧同事在县长压力下仍支持自己",
+    "提出乡里和教育局共同补贴鸡蛋牛奶",
+    "把年度小额支出包装为教育政绩",
+    "请求为龙挂沟乡学生增加高中名额"
+  ],
+  "reactions": [
+    "邵志行和张俊材表态支持；周玉堂从为难转为答应开会推进，并对降分数线留下观察口子。"
+  ],
+  "turning_point": "周玉堂同意开会推进蛋奶工程，并原则上研究偏远乡镇招生倾斜。",
+  "gain": "获得教育局正式合作入口和一项可宣传的民生政绩。",
+  "cost": "项目依赖周玉堂执行，乡里仍要每月拿出三千元。",
+  "relationship_changes": [
+    "李修远—邵志行/张俊材由旧日互助升级为政治支持圈",
+    "李修远—周玉堂形成以政绩交换资源的合作关系"
+  ],
+  "information_changes": [
+    "乡里每月约三千、教育局约六千；三百学生可获蛋奶；招生优惠要看试点效果。"
+  ],
+  "foreshadowing_created": [
+    "教育局三方会议",
+    "县电视台是否宣传",
+    "蛋奶工程能否按期落地"
+  ],
+  "foreshadowing_resolved": [],
+  "world_rules_used": [
+    "基层民生项目用小额预算换可见政绩",
+    "本地根基可抵消外来县长的短期压力。"
+  ],
+  "ending_change": "周玉堂答应周一开会研究，李修远获得教育项目程序入口。",
+  "next_pressure": "李修远要把口头承诺变成三方协议，并同步推进道路招标。",
+  "confidence": 0.9,
+  "status": "candidate_first_pass",
+  "independent_review": "pending",
+  "human_approved": false,
+  "training_eligible": false,
+  "notes": "完整非空正文首轮候选；不是独立二审，不进入正式训练库。"
+}

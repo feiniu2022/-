@@ -1,0 +1,59 @@
+{
+  "schema_version": "semantic_chapter_card.v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_1295",
+  "chapter_no": 1295,
+  "chapter_title": "想什么美事呢？",
+  "source_refs": [
+    {
+      "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+      "source_blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+      "start_line": 109923,
+      "end_line": 109989,
+      "read_scope": "full_nonblank_lines"
+    }
+  ],
+  "chapter_goal": "确定修路招标和蛋奶工程启动，并把民生项目转化为公共宣传。",
+  "protagonist_desire": "抢在入冬前开工，让学生得到实际补助并扩大个人政绩可见度。",
+  "protagonist_choice": "确定投标、评标和开工日期；在例会上强势定下乡里每月三千元补贴；要求周玉堂联动县电视台。",
+  "obstacle": "工期紧、干部担心预算、教育局尚未完全落地，宣传先行可能遭质疑。",
+  "opposing_force": "冬季施工窗口、干部隐性抵触和上级媒体风险。",
+  "actions": [
+    "公布S105至东平村路段招标时间",
+    "把评标安排在中秋前、开工放在中秋后",
+    "以乡镇共同体责任压过反对意见",
+    "联系周玉堂启动教育局工作组",
+    "提出电视台提前报道"
+  ],
+  "reactions": [
+    "曲辉率先鼓掌，其他干部不敢反对；周玉堂决定派工作组；苏子莹认为李修远应获得更高位置。"
+  ],
+  "turning_point": "李修远把补助从建议变成乡里决定，并获得教育局进场和媒体讨论。",
+  "gain": "道路有明确施工排期，蛋奶工程成为可报道试点。",
+  "cost": "乡里要长期承担补贴，提前宣传增加项目失败的政治成本。",
+  "relationship_changes": [
+    "李修远—乡班子由讨论转为一把手定调",
+    "李修远—周玉堂合作公开化",
+    "李修远—苏子莹因民生理念更亲近"
+  ],
+  "information_changes": [
+    "投标周一至周五，9月24日评标，中秋后第二天动工；教育局次日来乡。"
+  ],
+  "foreshadowing_created": [
+    "三方会议和县电视台报道",
+    "道路招标结果"
+  ],
+  "foreshadowing_resolved": [],
+  "world_rules_used": [
+    "公益性质可压缩反对空间",
+    "政绩项目需要工期、媒体和组织动员同时推进。"
+  ],
+  "ending_change": "周玉堂答应次日派工作组，李修远准备继续协调。",
+  "next_pressure": "民生项目公开化，教育局和媒体将进入龙挂沟乡。",
+  "confidence": 0.9,
+  "status": "candidate_first_pass",
+  "independent_review": "pending",
+  "human_approved": false,
+  "training_eligible": false,
+  "notes": "完整非空正文首轮候选；不是独立二审，不进入正式训练库。"
+}

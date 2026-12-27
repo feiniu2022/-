@@ -1,0 +1,58 @@
+{
+  "schema_version": "semantic_chapter_card.v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_1305",
+  "chapter_no": 1305,
+  "chapter_title": "有选择性的说真话",
+  "source_refs": [
+    {
+      "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+      "source_blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+      "start_line": 110599,
+      "end_line": 110657,
+      "read_scope": "full_nonblank_lines"
+    }
+  ],
+  "chapter_goal": "在不打击上级信心的情况下说明产业瓶颈，争取后续支持。",
+  "protagonist_desire": "让云彦昌相信自己清醒而有执行力，避免暴露真实盘算。",
+  "protagonist_choice": "先肯定景色、宜居和绿色农业优势，再承认优势不突出、缺产业和销路，强调修路是破局前提并表示继续寻找办法。",
+  "obstacle": "旅游吸引力有限、农业没有规模和销路；完全说真话显得消极，过度吹嘘又无法兑现。",
+  "opposing_force": "县委书记判断和干部向上汇报中的信息筛选。",
+  "actions": [
+    "分析修路不能自动带来经济富裕",
+    "列举景色、宜居和农业的有限优势",
+    "说明交通和产业必须同时具备",
+    "把尚未找到方案说成推进中的问题",
+    "请求县里提供政策资金支持"
+  ],
+  "reactions": [
+    "云彦昌认可现实判断和信心，承诺有困难可直接找县里；张虹形成家庭支持。"
+  ],
+  "turning_point": "李修远既没有泼冷水也没有夸大，云彦昌把他视为能面对难题的干部。",
+  "gain": "获得县里政策、资金支持的明确口头承诺。",
+  "cost": "真实产业路径仍不存在，未来无成绩时选择性叙述可能被反查。",
+  "relationship_changes": [
+    "李修远—云彦昌由秘书与领导转为可讨论难题的信任关系",
+    "李修远—张虹家庭支持进一步稳固"
+  ],
+  "information_changes": [
+    "龙挂沟乡困难不只在交通；修路后仍要解决产业组织、销路和旅游吸引力。"
+  ],
+  "foreshadowing_created": [
+    "亮灯、饮水等低成本民生项目",
+    "后花园能否形成产业"
+  ],
+  "foreshadowing_resolved": [],
+  "world_rules_used": [
+    "向上汇报要把事实、愿景和不确定性分层表达",
+    "领导支持以项目合理和风险可控为前提。"
+  ],
+  "ending_change": "云彦昌表示项目合理就会支持，李修远的汇报过关。",
+  "next_pressure": "李修远将用蛋奶、亮灯、重建和道路等项目堆叠政绩。",
+  "confidence": 0.9,
+  "status": "candidate_first_pass",
+  "independent_review": "pending",
+  "human_approved": false,
+  "training_eligible": false,
+  "notes": "完整非空正文首轮候选；不是独立二审，不进入正式训练库。"
+}

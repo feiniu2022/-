@@ -1,0 +1,57 @@
+{
+  "schema_version": "semantic_chapter_card.v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_1297",
+  "chapter_no": 1297,
+  "chapter_title": "抬举",
+  "source_refs": [
+    {
+      "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+      "source_blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+      "start_line": 110067,
+      "end_line": 110141,
+      "read_scope": "full_nonblank_lines"
+    }
+  ],
+  "chapter_goal": "让蛋奶工程以县级试点公开启动，并协调学校、教育局和媒体。",
+  "protagonist_desire": "把学生补助做成县里可见的民生政绩，给合作部门政治体面。",
+  "protagonist_choice": "邀请县电视台拍摄，安排董跃准备学校现场，亲自迎接周玉堂并把工程作为正式会议。",
+  "obstacle": "学校临时接到通知，担心采访检查出问题；周玉堂首次到乡，需要被尊重。",
+  "opposing_force": "媒体曝光、学校准备能力和县直部门权力礼序。",
+  "actions": [
+    "与县电视台台长沟通新闻",
+    "要求董跃安排老师和采访准备",
+    "在乡政府门口迎接周玉堂",
+    "挂条幅并设置三方现场"
+  ],
+  "reactions": [
+    "冯战峰希望有新闻成绩；董跃既感激又紧张；周玉堂被迎接后感到被抬举。"
+  ],
+  "turning_point": "周玉堂到达并进入三方会议场景，项目从内部想法变成公开议题。",
+  "gain": "县电视台和教育局同时到场，学校获得试点与宣传机会。",
+  "cost": "临时曝光让学校和领导都承担项目失败的可见风险。",
+  "relationship_changes": [
+    "李修远—周玉堂由资源合作转为互相给面子",
+    "李修远—董跃由要求工作转为带着学校蹭政绩"
+  ],
+  "information_changes": [
+    "条幅为“蛋奶工程推进会”；县电视台和教育局领导已到乡。"
+  ],
+  "foreshadowing_created": [
+    "三方会议资金、监管与启动时间",
+    "学校采访中的教师选择"
+  ],
+  "foreshadowing_resolved": [],
+  "world_rules_used": [
+    "基层项目先制造可见符号和场面，再争取资源落地",
+    "迎接礼序可转化为合作意愿。"
+  ],
+  "ending_change": "周玉堂被迎接，三方会议即将开始。",
+  "next_pressure": "需要在会议上确定资金、监管与开工时间。",
+  "confidence": 0.9,
+  "status": "candidate_first_pass",
+  "independent_review": "pending",
+  "human_approved": false,
+  "training_eligible": false,
+  "notes": "完整非空正文首轮候选；不是独立二审，不进入正式训练库。"
+}

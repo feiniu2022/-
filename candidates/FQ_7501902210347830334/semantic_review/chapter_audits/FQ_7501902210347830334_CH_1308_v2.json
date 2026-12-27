@@ -1,0 +1,58 @@
+{
+  "schema_version": "semantic_chapter_card.v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_1308",
+  "chapter_no": 1308,
+  "chapter_title": "人家有这个能力",
+  "source_refs": [
+    {
+      "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+      "source_blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+      "start_line": 110804,
+      "end_line": 110872,
+      "read_scope": "full_nonblank_lines"
+    }
+  ],
+  "chapter_goal": "消除云晓晴对李修远快速晋升的误解，并明确云彦昌将把他放在困难乡镇锻炼。",
+  "protagonist_desire": "让云家把李修远视为有能力的长期政治对象，而非单纯靠父亲提拔的秘书。",
+  "protagonist_choice": "张虹讲述煤矿救援和新农村建设功绩；云彦昌解释把他放到龙挂沟乡是锻炼并规划三十多岁冲副处。",
+  "obstacle": "职位晋升过快容易被归因于裙带关系，龙挂沟乡又被认为是不利岗位。",
+  "opposing_force": "干部实绩、破格提拔和县委书记用人规划。",
+  "actions": [
+    "对比陆远二十九岁仍无正科实职",
+    "说明三位一体救援和梅林村成绩",
+    "强调市、省委领导认可",
+    "解释困难乡镇能提供更大成绩空间",
+    "提出未来副县长年龄规划"
+  ],
+  "reactions": [
+    "云彦昌承认李修远靠能力晋升并愿意支持；张虹替他辩护；云晓晴从怀疑转为佩服。"
+  ],
+  "turning_point": "云家把快速上升归因于可验证功绩，云彦昌确认龙挂沟乡是培养而非惩罚。",
+  "gain": "获得云家尤其张虹的长期认可和县委书记的政治规划。",
+  "cost": "越高预期越要求在龙挂沟乡持续做出成绩，失败会反噬信任。",
+  "relationship_changes": [
+    "云彦昌—李修远由用人支持转为长期培养计划",
+    "云晓晴—李修远由陌生好奇转为敬佩"
+  ],
+  "information_changes": [
+    "李修远二十五岁正科实职；曾完成煤矿救援和梅林村示范村；目标三十五岁前冲副处。"
+  ],
+  "foreshadowing_created": [
+    "云晓晴是否亲自见李修远",
+    "动工仪式是否成为新成绩"
+  ],
+  "foreshadowing_resolved": [],
+  "world_rules_used": [
+    "破格晋升需要可复制实绩而非单一关系",
+    "困难乡镇可作年轻干部试炼场。"
+  ],
+  "ending_change": "张虹说李修远有能力，云家形成一致评价。",
+  "next_pressure": "云晓晴将考虑参加仪式并与李修远见面。",
+  "confidence": 0.9,
+  "status": "candidate_first_pass",
+  "independent_review": "pending",
+  "human_approved": false,
+  "training_eligible": false,
+  "notes": "完整非空正文首轮候选；不是独立二审，不进入正式训练库。"
+}

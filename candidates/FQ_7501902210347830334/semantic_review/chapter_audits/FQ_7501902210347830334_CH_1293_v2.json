@@ -1,0 +1,58 @@
+{
+  "schema_version": "semantic_chapter_card.v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_1293",
+  "chapter_no": 1293,
+  "chapter_title": "帮他就是帮女儿",
+  "source_refs": [
+    {
+      "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+      "source_blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+      "start_line": 109791,
+      "end_line": 109861,
+      "read_scope": "full_nonblank_lines"
+    }
+  ],
+  "chapter_goal": "让吴家形成帮助李修远的决定，同时展示李修远对身边人和乡镇工作的牵引力。",
+  "protagonist_desire": "借吴家人脉解决资金缺口，并让吴依依保留未来政治助力。",
+  "protagonist_choice": "吴依依劝父母帮助赵慧兰，吴宏毅把这件事解释为帮助未来的李修远就是帮助女儿，夫妻决定出手。",
+  "obstacle": "吴依依无权直接命令李修远放人，吴家担心帮忙后人情无法兑现；李修远同时维持乡里和支教关系。",
+  "opposing_force": "干部任免的人情交换和家庭对女儿仕途的长期算计。",
+  "actions": [
+    "强调李修远已是正科一把手",
+    "以谷凡蕾等上级关系衡量人情成本",
+    "评估李修远的成长速度和回报可能",
+    "夫妻把人情明确落实到吴依依身上",
+    "安排苏子莹的支教留任和周末家庭饭局"
+  ],
+  "reactions": [
+    "吴依依维护李修远；吴宏毅认为拒绝会错失女儿未来背景；夫妻决定帮助；苏子莹参加支教教师留任安排。"
+  ],
+  "turning_point": "吴家不再只同情赵慧兰，而是把贷款视为女儿与李修远的长期政治投资。",
+  "gain": "贷款出现可信推动者，吴依依未来获得李修远人情的预期上升。",
+  "cost": "吴家承担合规和人情风险，吴依依的旧情被重新卷入事业判断。",
+  "relationship_changes": [
+    "吴依依—李修远由旧情遗憾转为可能互相扶持",
+    "吴宏毅/方琴雅—李修远形成尚未落地的人情投资"
+  ],
+  "information_changes": [
+    "吴家认为李修远未来可能进副处；赵慧兰若融资失败不能回城；苏子莹可能留在黄塬县任教。"
+  ],
+  "foreshadowing_created": [
+    "方琴雅如何推动银行贷款",
+    "李修远是否兑现对赵慧兰的回城承诺"
+  ],
+  "foreshadowing_resolved": [],
+  "world_rules_used": [
+    "体制内家庭会把一次帮忙折算成子女的长期政治保险",
+    "基层干部的调动承诺可成为控制执行者的筹码。"
+  ],
+  "ending_change": "夫妻决定帮助赵慧兰，李修远和苏子莹准备回家并参加教师活动。",
+  "next_pressure": "贷款需要银行层面的具体操作，李修远仍不直接出面。",
+  "confidence": 0.9,
+  "status": "candidate_first_pass",
+  "independent_review": "pending",
+  "human_approved": false,
+  "training_eligible": false,
+  "notes": "完整非空正文首轮候选；不是独立二审，不进入正式训练库。"
+}

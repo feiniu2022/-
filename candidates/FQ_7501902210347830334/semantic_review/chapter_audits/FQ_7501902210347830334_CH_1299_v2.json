@@ -1,0 +1,59 @@
+{
+  "schema_version": "semantic_chapter_card.v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_1299",
+  "chapter_no": 1299,
+  "chapter_title": "有什么可不满意的",
+  "source_refs": [
+    {
+      "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+      "source_blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+      "start_line": 110209,
+      "end_line": 110283,
+      "read_scope": "full_nonblank_lines"
+    }
+  ],
+  "chapter_goal": "在学校现场把蛋奶工程的政治资源和个人关系转化为可见的教师代表。",
+  "protagonist_desire": "让项目由周玉堂、媒体和乡里共同背书，同时让苏子莹获得工作认可。",
+  "protagonist_choice": "让苏子莹作为学校代表接受采访，安排马兰辅助；借周玉堂与电视台对苏子莹的特殊关照完成展示。",
+  "obstacle": "教师资历和背景竞争，苏子莹刚来不熟悉学校情况。",
+  "opposing_force": "学校内部资历秩序被外部权力和私人关系打破。",
+  "actions": [
+    "张丽琴通知苏子莹接受采访",
+    "以政治任务压住马兰不满",
+    "周玉堂在校门口重点问候苏子莹",
+    "冯战峰确认她代表教职工",
+    "董跃主动介绍她身份"
+  ],
+  "reactions": [
+    "马兰嫉妒又不敢拒绝；周玉堂和电视台对苏子莹格外热情；校领导默认背景决定代表资格。"
+  ],
+  "turning_point": "苏子莹从新教师变成公开项目发言人，马兰被置于辅助和背责位置。",
+  "gain": "蛋奶工程获得稳定发言者，苏子莹政治可见度提升。",
+  "cost": "教师关系产生不平衡和怨气，采访失误责任下移给马兰。",
+  "relationship_changes": [
+    "苏子莹—学校领导由新来教师转为重点保护对象",
+    "马兰—苏子莹形成隐性竞争",
+    "李修远—周玉堂关系公开"
+  ],
+  "information_changes": [
+    "县电视台重点拍摄苏子莹；项目宣传从会议延伸到学校现场。"
+  ],
+  "foreshadowing_created": [
+    "采访播出后的县级反馈",
+    "蛋奶工程执行责任"
+  ],
+  "foreshadowing_resolved": [],
+  "world_rules_used": [
+    "代表资格由背景和可控性决定，不只看资历",
+    "公共项目宣传常由最安全的人发言。"
+  ],
+  "ending_change": "苏子莹在校门口准备接受采访，学校领导和媒体完成站位。",
+  "next_pressure": "采访和学校视察将暴露项目执行风险。",
+  "confidence": 0.9,
+  "status": "candidate_first_pass",
+  "independent_review": "pending",
+  "human_approved": false,
+  "training_eligible": false,
+  "notes": "完整非空正文首轮候选；不是独立二审，不进入正式训练库。"
+}
