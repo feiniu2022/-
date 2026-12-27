@@ -1,0 +1,55 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_2557",
+  "chapter_no": 2557,
+  "title": "第一个任务",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 203935,
+    "end_line": 204005
+  },
+  "version": "book06.semantic.v2.full_coverage",
+  "visibility": "author_visible",
+  "confidence": "pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "完整读取后的结构候选，抽象本章行动、阻力和后果。",
+  "protagonist_goal": "给姜云鹏设定可执行的公安整顿期限和第一阶段目标",
+  "protagonist_choice": "接受姜云鹏对三个月过短的实事求是判断，改为半年内重建可信队伍",
+  "obstacle": "公安系统腐败积重难返，旧派系仍有人员和关系，短期无法彻底清洗",
+  "opposing_force": "时间压力、组织惯性与秦峰的战略要求",
+  "causal_chain": [
+    "姜云鹏说明三个月难以全面肃清",
+    "提出从平顺带可信力量打造核心队伍",
+    "秦峰同意先建铁军再逐步清洗",
+    "秦峰要求半年内形成可托付的公安力量"
+  ],
+  "ending_change": "公安重建从口号变为分阶段任务，并确立冯长俊的法定领导边界",
+  "cost_or_constraint": "若行动越过纪律或冯长俊权责，可能引发新的组织冲突",
+  "next_pressure": "姜云鹏将开始接管市局并面对城建、财政与公安联动整顿",
+  "generalizable_rule_candidate": "高难度组织改革要允许阶段目标，同时保留不可妥协的最终结果",
+  "coverage_method": "full_source_chapter_read_first_pass",
+  "source_read_coverage": 1,
+  "source_lines_read": 71,
+  "source_chars_read": 2241,
+  "source_blocks": [
+    {
+      "start_line": 203935,
+      "end_line": 204005,
+      "status": "read_and_analyzed_first_pass"
+    }
+  ],
+  "evidence_refs": [
+    {
+      "start_line": 203935,
+      "end_line": 204005,
+      "abstract_evidence": "完整正文已读取并抽象。"
+    }
+  ],
+  "not_for_training": true
+}

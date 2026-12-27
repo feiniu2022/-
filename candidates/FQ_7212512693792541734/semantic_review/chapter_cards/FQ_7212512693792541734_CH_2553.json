@@ -1,0 +1,55 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_2553",
+  "chapter_no": 2553,
+  "title": "各自退一步",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 203583,
+    "end_line": 203673
+  },
+  "version": "book06.semantic.v2.full_coverage",
+  "visibility": "author_visible",
+  "confidence": "pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "完整读取后的结构候选，抽象本章行动、阻力和后果。",
+  "protagonist_goal": "与江龙军重新谈判支持、公安控制和市一中决策",
+  "protagonist_choice": "同意案件限于刘家村案，但坚持常云兵必须依法调查，并以市一中签字权反制",
+  "obstacle": "江龙军想回收公安授权并以稳定为由限制调查，秦峰需要其支持又不愿失去筹码",
+  "opposing_force": "江龙军的权力回收与秦峰的政治反制",
+  "causal_chain": [
+    "秦峰向江龙军指出承诺被收回",
+    "把公安、案件和学校迁址绑定为交换条件",
+    "拒绝立即取消会议或放弃调查",
+    "双方各退一步，保留常云兵和项目的后续谈判"
+  ],
+  "ending_change": "秦峰暂时保住案件主线与部分公安清理空间，江龙军同意不彻底放过常云兵",
+  "cost_or_constraint": "双方互信进一步破裂，任何行动都可能被重新解释",
+  "next_pressure": "唐泽言压力退去后，案件将进入正式结案和公安整顿",
+  "generalizable_rule_candidate": "政治交易需要把口头承诺转成可执行的互相制衡",
+  "coverage_method": "full_source_chapter_read_first_pass",
+  "source_read_coverage": 1,
+  "source_lines_read": 91,
+  "source_chars_read": 2251,
+  "source_blocks": [
+    {
+      "start_line": 203583,
+      "end_line": 203673,
+      "status": "read_and_analyzed_first_pass"
+    }
+  ],
+  "evidence_refs": [
+    {
+      "start_line": 203583,
+      "end_line": 203673,
+      "abstract_evidence": "完整正文已读取并抽象。"
+    }
+  ],
+  "not_for_training": true
+}
