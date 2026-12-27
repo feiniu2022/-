@@ -1,0 +1,58 @@
+{
+  "schema_version": "semantic_chapter_card.v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_1627",
+  "chapter_no": 1627,
+  "chapter_title": "第1627章 通车通行",
+  "source_refs": [
+    {
+      "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+      "source_blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+      "start_line": 136115,
+      "end_line": 136187,
+      "read_scope": "full_nonblank_lines"
+    }
+  ],
+  "chapter_goal": "正式开通便民路并把工程成果转成基层党建和群众发展讨论",
+  "protagonist_desire": "让第一辆公交车顺利通行，用现场掌声证明道路价值，并让座谈会不流于室内形式",
+  "protagonist_choice": "宣布便民路通车通行；接受公交、送粮和进货车辆的象征性安排；在树荫下围绕道路和党员带头人组织座谈",
+  "obstacle": "媒体报道角度不同，领导需要按时离开，座谈会既要真实又要保持官方基调",
+  "opposing_force": "媒体报道角度不同，领导需要按时离开，座谈会既要真实又要保持官方基调",
+  "actions": [
+    "宣布正式通车并目送公交驶入",
+    "参与县市电视台对道路意义的报道",
+    "围绕便民路主持党建座谈会并让村干部发言"
+  ],
+  "reactions": [
+    "群众欢呼，媒体从出行、运输和经济发展报道；县领导肯定别开生面的座谈"
+  ],
+  "turning_point": "公交车载着临时加入的群众驶过路口，座谈会将实际工程归入党员带头发展",
+  "gain": "便民路真正通行，工程、党建和群众收益形成公开证据",
+  "cost": "李修远成为宣传核心，项目和后续治理责任继续增加",
+  "relationship_changes": [
+    "县乡三级代表围绕道路形成共同叙事；群众参与由围观转为乘车"
+  ],
+  "information_changes": [
+    "通行时间缩短一半；道路连接省道并改善出行和运输"
+  ],
+  "character_state_changes": [
+    "李修远把个人宣布转成群众共同见证的公共成果"
+  ],
+  "foreshadowing_created": [
+    "通车新闻、党建座谈和后续午宴"
+  ],
+  "foreshadowing_resolved": [
+    "道路是否真正开通、七一献礼能否落地"
+  ],
+  "world_rules_used": [
+    "公共工程最有力的宣传是可见使用，随后才是会议和报道"
+  ],
+  "ending_change": "通车与座谈会完成，云彦昌因公务离开，苏洁申请采访",
+  "next_pressure": "接受市电视台采访并安排领导午餐",
+  "confidence": 0.86,
+  "status": "candidate_first_pass",
+  "independent_review": "pending",
+  "human_approved": false,
+  "training_eligible": false,
+  "notes": "完整非空正文首轮候选；全部非空正文逐章读取，不是抽样；不是独立二审，不进入正式训练库。非空正文行35，含标题非空总行数36。"
+}

@@ -1,0 +1,58 @@
+{
+  "schema_version": "semantic_chapter_card.v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_1621",
+  "chapter_no": 1621,
+  "chapter_title": "第1621章 通县连乡",
+  "source_refs": [
+    {
+      "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+      "source_blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+      "start_line": 135639,
+      "end_line": 135709,
+      "read_scope": "full_nonblank_lines"
+    }
+  ],
+  "chapter_goal": "维系省城关系并试探把黄景轩带到基层锻炼",
+  "protagonist_desire": "让黄老和省发改委关系继续支持项目，同时给黄景轩提供成长路径",
+  "protagonist_choice": "去云晓晴家沟通高铁背景；向黄天阔激情汇报四个工地和便民路；邀请黄景轩去乡下工作",
+  "obstacle": "陆远只做宏观指点不接实际请求，黄景轩更想留在省城享受",
+  "opposing_force": "陆远只做宏观指点不接实际请求，黄景轩更想留在省城享受",
+  "actions": [
+    "与陆远谈高铁站和省发改委关系",
+    "向黄天阔说明项目、安全和便民路进展",
+    "以兄弟身份邀请黄景轩到乡下"
+  ],
+  "reactions": [
+    "黄老对项目极为欣慰；黄景轩更关心晚上娱乐并犹豫乡下"
+  ],
+  "turning_point": "李修远把基层成绩转成黄老可参与的省城叙事，并把邀请摆到黄景轩面前",
+  "gain": "黄老保持项目参与感，黄景轩获得一次明确的基层选择",
+  "cost": "陆远未形成有效助力，黄景轩是否成长仍不确定",
+  "relationship_changes": [
+    "黄天阔对李修远更亲近；黄景轩与李修远保持玩伴而非同事"
+  ],
+  "information_changes": [
+    "龙挂沟乡四个工地并行；便民路三天后通车；黄老的人脉仍有余温"
+  ],
+  "character_state_changes": [
+    "李修远主动经营跨层级关系而不直接索取"
+  ],
+  "foreshadowing_created": [
+    "黄景轩基层锻炼提议、七一通车汇报"
+  ],
+  "foreshadowing_resolved": [
+    "黄老对项目进展的担忧"
+  ],
+  "world_rules_used": [
+    "关系经营靠持续汇报和给对方参与感，不必每次直接求助"
+  ],
+  "ending_change": "李修远在黄老家等待与黄景轩晚餐",
+  "next_pressure": "用汇报技巧稳住黄老并劝黄景轩改变",
+  "confidence": 0.86,
+  "status": "candidate_first_pass",
+  "independent_review": "pending",
+  "human_approved": false,
+  "training_eligible": false,
+  "notes": "完整非空正文首轮候选；全部非空正文逐章读取，不是抽样；不是独立二审，不进入正式训练库。非空正文行34，含标题非空总行数35。"
+}

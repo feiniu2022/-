@@ -1,0 +1,58 @@
+{
+  "schema_version": "semantic_chapter_card.v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_1629",
+  "chapter_no": 1629,
+  "chapter_title": "第1629章 风向变化",
+  "source_refs": [
+    {
+      "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+      "source_blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+      "start_line": 136259,
+      "end_line": 136341,
+      "read_scope": "full_nonblank_lines"
+    }
+  ],
+  "chapter_goal": "判断市电视台新副台长是否可合作并摸清县长竞争风向",
+  "protagonist_desire": "寻找市级宣传新渠道，同时保护自己与王启东的利益预判",
+  "protagonist_choice": "安排王志行调查苏洁与刘清和关系；通过李博阳了解王启东和谷凡蕾的县长竞争，不直接越级问云彦昌",
+  "obstacle": "媒体信息尚未核实，县长人选由市委决定且乡里距离县城远，王启东情绪低落却不明说",
+  "opposing_force": "媒体信息尚未核实，县长人选由市委决定且乡里距离县城远，王启东情绪低落却不明说",
+  "actions": [
+    "分析苏洁采访中立与捧场倾向",
+    "饭后试探王启东但接受其含糊回应",
+    "向李博阳询问市委常委会和传言"
+  ],
+  "reactions": [
+    "李博阳称谷凡蕾可能获吕书记单独谈话支持；王启东保持沉默"
+  ],
+  "turning_point": "七月十四日常委会和谷凡蕾风向传言，使原本占先的王启东处于被动",
+  "gain": "李修远获得县长竞争的早期情报并确定媒体可再观察",
+  "cost": "对王启东的支持与对谷凡蕾的合作需要重新平衡",
+  "relationship_changes": [
+    "李修远与王启东共享利益但无法确认结果；李博阳成为消息来源"
+  ],
+  "information_changes": [
+    "县长候选主要为王启东、谷凡蕾和陪跑的市直局长；市委将定案"
+  ],
+  "character_state_changes": [
+    "李修远在不越级的前提下进行政治情报收集"
+  ],
+  "foreshadowing_created": [
+    "苏洁背景调查、县长结果等待"
+  ],
+  "foreshadowing_resolved": [
+    "苏洁是否敌对的初步疑问"
+  ],
+  "world_rules_used": [
+    "政治风向应通过多源迹象和当事人状态判断，不能把传言当定论"
+  ],
+  "ending_change": "李博阳透露谷凡蕾呼声上升，李修远暂不再问",
+  "next_pressure": "处理工地摩擦并建立预防性治理留痕",
+  "confidence": 0.86,
+  "status": "candidate_first_pass",
+  "independent_review": "pending",
+  "human_approved": false,
+  "training_eligible": false,
+  "notes": "完整非空正文首轮候选；全部非空正文逐章读取，不是抽样；不是独立二审，不进入正式训练库。非空正文行40，含标题非空总行数41。"
+}

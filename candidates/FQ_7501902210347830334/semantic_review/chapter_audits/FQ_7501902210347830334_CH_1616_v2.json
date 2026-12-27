@@ -1,0 +1,58 @@
+{
+  "schema_version": "semantic_chapter_card.v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_1616",
+  "chapter_no": 1616,
+  "chapter_title": "第1616章 表给我，好了，去吧！",
+  "source_refs": [
+    {
+      "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+      "source_blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+      "start_line": 135212,
+      "end_line": 135296,
+      "read_scope": "full_nonblank_lines"
+    }
+  ],
+  "chapter_goal": "正式放行林静雅并完成便民路验收、通车筹备",
+  "protagonist_desire": "结束旧人事牵扯，保证道路在七一前验收并有完整仪式",
+  "protagonist_choice": "在调动申请表上直接签同意；召开例会推进项目；安排多部门完成道路验收并定七月一日通车",
+  "obstacle": "林静雅对过往关系仍有怨恨，通车需市公路、县交通等多部门联合验收",
+  "opposing_force": "林静雅对过往关系仍有怨恨，通车需市公路、县交通等多部门联合验收",
+  "actions": [
+    "签字批准林静雅调往县党校",
+    "召开项目例会强调农旅和办公楼",
+    "协调道路验收并叮嘱组织群众、邀请媒体"
+  ],
+  "reactions": [
+    "林静雅被平淡处理刺痛后离开；各部门完成验收并接受七一通车安排"
+  ],
+  "turning_point": "东平村道路通过联合验收，通车仪式时间锁定在七月一日",
+  "gain": "旧关系退出，便民路获得合规通车节点",
+  "cost": "通车仪式需要领导、媒体和群众协调，宣传风险增加",
+  "relationship_changes": [
+    "李修远与林静雅的旧情彻底结案；乡班子承担仪式执行"
+  ],
+  "information_changes": [
+    "道路验收合格；公交改线、媒体邀请和七一献礼并行"
+  ],
+  "character_state_changes": [
+    "李修远以无情绪的组织签字完成关系止损"
+  ],
+  "foreshadowing_created": [
+    "七一通车仪式、便民路宣传和石碑记录"
+  ],
+  "foreshadowing_resolved": [
+    "林静雅调动、道路验收等待"
+  ],
+  "world_rules_used": [
+    "组织流程和书面验收既是公共管理，也是领导责任边界"
+  ],
+  "ending_change": "便民路验收完成，李修远开始安排七一仪式",
+  "next_pressure": "给道路命名并处理学生中考保障",
+  "confidence": 0.86,
+  "status": "candidate_first_pass",
+  "independent_review": "pending",
+  "human_approved": false,
+  "training_eligible": false,
+  "notes": "完整非空正文首轮候选；全部非空正文逐章读取，不是抽样；不是独立二审，不进入正式训练库。非空正文行41，含标题非空总行数42。"
+}

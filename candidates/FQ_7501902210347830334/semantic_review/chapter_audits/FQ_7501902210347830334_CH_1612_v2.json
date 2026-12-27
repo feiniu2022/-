@@ -1,0 +1,58 @@
+{
+  "schema_version": "semantic_chapter_card.v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_1612",
+  "chapter_no": 1612,
+  "chapter_title": "第1612章 随风飘散了",
+  "source_refs": [
+    {
+      "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+      "source_blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+      "start_line": 134856,
+      "end_line": 134938,
+      "read_scope": "full_nonblank_lines"
+    }
+  ],
+  "chapter_goal": "在动工午宴上落实专用账户并处理与吴依依的旧情边界",
+  "protagonist_desire": "为项目找到可靠银行、让乡干部获得领导认知，同时不让旧情影响现有感情",
+  "protagonist_choice": "请吴依依联系母亲银行承接项目专用账户；带乡干部向秀杰敬酒；主动把与吴依依的关系收束为朋友",
+  "obstacle": "账户金额对银行有吸引力但手续和人情需要落地，吴依依仍对旧日情愫抱有遗憾",
+  "opposing_force": "账户金额对银行有吸引力但手续和人情需要落地，吴依依仍对旧日情愫抱有遗憾",
+  "actions": [
+    "向吴依依说明几千万专用账户需求",
+    "带乡干部向向秀杰敬酒并接受其鼓励",
+    "在心里明确苏子莹是现任伴侣"
+  ],
+  "reactions": [
+    "吴依依答应联系方琴雅；向秀杰给乡干部面子并要求好好干"
+  ],
+  "turning_point": "专用账户被纳入吴依依家庭银行的机会线，李修远明确拒绝重启旧情",
+  "gain": "账户有了银行承接方向，乡干部获得市级领导的可见度",
+  "cost": "吴依依的遗憾没有消失，李修远需继续处理人情边界",
+  "relationship_changes": [
+    "吴依依对李修远既近又远；乡干部更依附李修远"
+  ],
+  "information_changes": [
+    "账户需要股东签字；李修远与吴依依只保留朋友关系"
+  ],
+  "character_state_changes": [
+    "李修远把旧情转为可控的人情资源"
+  ],
+  "foreshadowing_created": [
+    "方琴雅银行承接账户的后续联系"
+  ],
+  "foreshadowing_resolved": [
+    "向秀杰与乡干部的首次正式敬酒"
+  ],
+  "world_rules_used": [
+    "地方关系既是资源也是情感负担，边界要靠明确行为维持"
+  ],
+  "ending_change": "周晋离开前再次催促专用账户办理",
+  "next_pressure": "由王永华向银行落地账户",
+  "confidence": 0.86,
+  "status": "candidate_first_pass",
+  "independent_review": "pending",
+  "human_approved": false,
+  "training_eligible": false,
+  "notes": "完整非空正文首轮候选；全部非空正文逐章读取，不是抽样；不是独立二审，不进入正式训练库。非空正文行40，含标题非空总行数41。"
+}

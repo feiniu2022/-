@@ -1,0 +1,58 @@
+{
+  "schema_version": "semantic_chapter_card.v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_1620",
+  "chapter_no": 1620,
+  "chapter_title": "第1620章 我不能那么自私",
+  "source_refs": [
+    {
+      "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+      "source_blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+      "start_line": 135546,
+      "end_line": 135638,
+      "read_scope": "full_nonblank_lines"
+    }
+  ],
+  "chapter_goal": "安排暑期教育提升和工地治安，并在分别时保护与苏子莹的关系",
+  "protagonist_desire": "抓住暑期提升乡里学生、为四个工地补上警务力量，同时不因私情打乱既定关系安排",
+  "protagonist_choice": "把尖子班定在七月十五日至八月十五日；要求警务站先拟招四名辅警再协调民警；用体谅父母的说法拒绝中午多留苏子莹",
+  "obstacle": "派出所缺钱缺人，四个工地聚集工人带来治安风险，苏子莹依依不舍而李修远还有省城拜访安排",
+  "opposing_force": "派出所缺钱缺人，四个工地聚集工人带来治安风险，苏子莹依依不舍而李修远还有省城拜访安排",
+  "actions": [
+    "讨论暑期尖子班和复读班",
+    "要求赵军制定辅警招聘方案并争取县局支持",
+    "送苏子莹回省城"
+  ],
+  "reactions": [
+    "苏子莹接受安排但不舍；赵军无奈承诺先做方案"
+  ],
+  "turning_point": "李修远把个人私心包装在教育公心里，同时把治安问题转为可执行招聘任务",
+  "gain": "暑期培训与警务站得到时间表和第一步人事方案",
+  "cost": "李修远和苏子莹将半月不能见面，警务站仍缺正式民警",
+  "relationship_changes": [
+    "苏子莹更理解李修远的责任排序；赵军被迫承担执行责任"
+  ],
+  "information_changes": [
+    "四个工地即将同时运转；暑期培训需乡里统一兜底"
+  ],
+  "character_state_changes": [
+    "李修远在私情、公务和资源不足之间维持可接受平衡"
+  ],
+  "foreshadowing_created": [
+    "辅警招聘、警务站建设、七夕相处安排"
+  ],
+  "foreshadowing_resolved": [
+    "暑期班时间未定、治安人手无人负责"
+  ],
+  "world_rules_used": [
+    "基层治理常以阶段方案和责任分工替代即时充足资源"
+  ],
+  "ending_change": "李修远在省城送别苏子莹后返回宾馆",
+  "next_pressure": "拜访省城关系并汇报龙挂沟乡建设",
+  "confidence": 0.86,
+  "status": "candidate_first_pass",
+  "independent_review": "pending",
+  "human_approved": false,
+  "training_eligible": false,
+  "notes": "完整非空正文首轮候选；全部非空正文逐章读取，不是抽样；不是独立二审，不进入正式训练库。非空正文行45，含标题非空总行数46。"
+}

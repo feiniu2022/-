@@ -1,0 +1,59 @@
+{
+  "schema_version": "semantic_chapter_card.v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_1615",
+  "chapter_no": 1615,
+  "chapter_title": "第1615章 烟消云散",
+  "source_refs": [
+    {
+      "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+      "source_blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+      "start_line": 135123,
+      "end_line": 135211,
+      "read_scope": "full_nonblank_lines"
+    }
+  ],
+  "chapter_goal": "稳住办公楼承建合作、推进公交改线并清理旧人事关系",
+  "protagonist_desire": "让金宝把办公楼建好、让群众知道公交变化，并把林静雅调走减少隐患",
+  "protagonist_choice": "用轻松饭局把办公楼交给金宝；要求公交通知送到各村、催东平村道路验收；同意林静雅调往县党校",
+  "obstacle": "龙挂沟项目太多导致办公楼被边缘化，交通验收受市级时间影响，林静雅与旧情和旧怨交织",
+  "opposing_force": "龙挂沟项目太多导致办公楼被边缘化，交通验收受市级时间影响，林静雅与旧情和旧怨交织",
+  "actions": [
+    "请金宝确定办公楼动工安排",
+    "要求公交改线通知覆盖各村",
+    "催王志行尽快完成道路验收",
+    "批准林静雅调动"
+  ],
+  "reactions": [
+    "金宝接受项目责任；王万禾承诺下发通知；林静雅等待最后签字"
+  ],
+  "turning_point": "李修远把林静雅的调动当作普通手续处理，决定不再用旧怨牵制",
+  "gain": "交通通知和验收流程前移，旧人事关系准备收口",
+  "cost": "办公楼仍被视为次要项目，林静雅离开带来一段关系断裂",
+  "relationship_changes": [
+    "金宝获得合作信心；李修远与林静雅彻底转为公事"
+  ],
+  "information_changes": [
+    "公交将绕东平村并增班；道路验收需市公路部门参加"
+  ],
+  "character_state_changes": [
+    "李修远把个人恩怨降格为组织手续"
+  ],
+  "foreshadowing_created": [
+    "林静雅正式调动、道路验收催办"
+  ],
+  "foreshadowing_resolved": [
+    "公交改线通知是否发布、办公楼承建方确定"
+  ],
+  "world_rules_used": [
+    "基层领导既要留痕推进公共事务，也要把私人关系排除在组织决定外"
+  ],
+  "ending_change": "李爱萍把调动文件送入办公室，林静雅准备签字",
+  "next_pressure": "签字放人并为便民路通车仪式做准备",
+  "confidence": 0.86,
+  "status": "candidate_first_pass",
+  "independent_review": "pending",
+  "human_approved": false,
+  "training_eligible": false,
+  "notes": "完整非空正文首轮候选；全部非空正文逐章读取，不是抽样；不是独立二审，不进入正式训练库。非空正文行43，含标题非空总行数44。"
+}

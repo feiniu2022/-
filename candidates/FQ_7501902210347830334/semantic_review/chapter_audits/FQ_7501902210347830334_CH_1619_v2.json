@@ -1,0 +1,58 @@
+{
+  "schema_version": "semantic_chapter_card.v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_1619",
+  "chapter_no": 1619,
+  "chapter_title": "第1619章 一家人不说两家话，你放心",
+  "source_refs": [
+    {
+      "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+      "source_blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+      "start_line": 135453,
+      "end_line": 135545,
+      "read_scope": "full_nonblank_lines"
+    }
+  ],
+  "chapter_goal": "巩固中考保障和苏子莹的认同，同时完成周晋专用账户签字",
+  "protagonist_desire": "让学生和恋人感到被支持，并让投资项目账户真正闭环",
+  "protagonist_choice": "坚持自己的一千元用于加菜；建议苏子莹私下资助困难生；以项目安全和亲情承诺让周晋签字后离开",
+  "obstacle": "董跃担心收领导的钱不合规，苏子莹想陪伴而李修远已有关系安排",
+  "opposing_force": "董跃担心收领导的钱不合规，苏子莹想陪伴而李修远已有关系安排",
+  "actions": [
+    "拒绝董跃退回资助并给出私下资助建议",
+    "送苏子莹回家并解释中考保障",
+    "陪周晋完成专用账户签字"
+  ],
+  "reactions": [
+    "苏子莹更认可李修远；周晋相信项目和合作伙伴并签字"
+  ],
+  "turning_point": "三千五百万进入专用账户，周晋确认关键岗位签字限制主要约束合伙人",
+  "gain": "账户正式闭环，学生后勤和伴侣关系同步稳定",
+  "cost": "乡里承担教育承诺，李修远需持续监督账户与项目建设",
+  "relationship_changes": [
+    "苏子莹对李修远的价值观认同加深；周晋把项目托付给李修远"
+  ],
+  "information_changes": [
+    "专用账户资金去向清晰；周晋下周末签字后即可使用"
+  ],
+  "character_state_changes": [
+    "李修远把公共善意、私人感情和项目制度连成一条执行链"
+  ],
+  "foreshadowing_created": [
+    "账户资金监管、学生资助与中考保障延续"
+  ],
+  "foreshadowing_resolved": [
+    "周晋签字等待、学生加菜安排"
+  ],
+  "world_rules_used": [
+    "信任要靠可见的付出和可核验的制度同时支撑"
+  ],
+  "ending_change": "周晋签字后离开，李修远送其上车",
+  "next_pressure": "安排暑期尖子班和工地警务站",
+  "confidence": 0.86,
+  "status": "candidate_first_pass",
+  "independent_review": "pending",
+  "human_approved": false,
+  "training_eligible": false,
+  "notes": "完整非空正文首轮候选；全部非空正文逐章读取，不是抽样；不是独立二审，不进入正式训练库。非空正文行45，含标题非空总行数46。"
+}

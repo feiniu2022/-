@@ -1,0 +1,58 @@
+{
+  "schema_version": "semantic_chapter_card.v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_1622",
+  "chapter_no": 1622,
+  "chapter_title": "第1622章 汇报的技巧",
+  "source_refs": [
+    {
+      "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+      "source_blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+      "start_line": 135710,
+      "end_line": 135786,
+      "read_scope": "full_nonblank_lines"
+    }
+  ],
+  "chapter_goal": "用情绪化汇报稳住黄老支持，并继续影响黄景轩",
+  "protagonist_desire": "让黄老看到龙挂沟的未来、保重身体，同时避免黄景轩把自己当纯娱乐场伴",
+  "protagonist_choice": "用画面和愿景而非数据向黄老汇报；替黄景轩承担娱乐花费并再次暗示去乡下工作",
+  "obstacle": "黄老年事已高需要情绪共鸣，黄景轩只愿意享受省城生活",
+  "opposing_force": "黄老年事已高需要情绪共鸣，黄景轩只愿意享受省城生活",
+  "actions": [
+    "以高铁、工地和通县连乡的愿景汇报",
+    "安抚激动的黄老并承诺带他坐高铁回乡",
+    "与黄景轩约定饭钱与娱乐费用分担"
+  ],
+  "reactions": [
+    "黄老欣慰激动并拉住李修远；黄景轩接受晚餐却仍沉迷娱乐"
+  ],
+  "turning_point": "黄老被愿景打动，李修远把项目变成老人可以等待的未来",
+  "gain": "黄老支持和情感投入加深，李修远掌握了继续劝黄景轩的机会",
+  "cost": "关系维护耗费时间和金钱，黄景轩仍没有实际改变",
+  "relationship_changes": [
+    "黄老把李修远视为可寄托的年轻人；黄景轩把他当可靠玩伴"
+  ],
+  "information_changes": [
+    "四个工地、便民路和未来道路计划被黄老知悉"
+  ],
+  "character_state_changes": [
+    "李修远以叙事能力替代数据汇报，精准适配对象"
+  ],
+  "foreshadowing_created": [
+    "黄老等待竣工、黄景轩基层邀约"
+  ],
+  "foreshadowing_resolved": [
+    "黄老对乡里建设信息的需求"
+  ],
+  "world_rules_used": [
+    "向不同关系对象汇报要匹配其注意力和情感需求"
+  ],
+  "ending_change": "李修远和黄景轩准备吃饭并继续夜间活动",
+  "next_pressure": "面对黄景轩拒绝基层邀约并回乡准备通车",
+  "confidence": 0.86,
+  "status": "candidate_first_pass",
+  "independent_review": "pending",
+  "human_approved": false,
+  "training_eligible": false,
+  "notes": "完整非空正文首轮候选；全部非空正文逐章读取，不是抽样；不是独立二审，不进入正式训练库。非空正文行37，含标题非空总行数38。"
+}

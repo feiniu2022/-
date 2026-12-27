@@ -1,0 +1,58 @@
+{
+  "schema_version": "semantic_chapter_card.v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_1624",
+  "chapter_no": 1624,
+  "chapter_title": "第1624章 第一辆车",
+  "source_refs": [
+    {
+      "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+      "source_blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+      "start_line": 135872,
+      "end_line": 135944,
+      "read_scope": "full_nonblank_lines"
+    }
+  ],
+  "chapter_goal": "把便民路通车做成群众可感知、七一献礼可传播的公共仪式",
+  "protagonist_desire": "让第一批通过车辆分别代表出行、运输和生活便利，同时把党建活动落到群众现场",
+  "protagonist_choice": "检查横幅、车辆、代表和座谈会流程；让公交、送粮小卡车、进货面包车依次承担象征功能",
+  "obstacle": "仪式需要兼顾宣传与真实使用，多个领导和媒体到场带来流程压力",
+  "opposing_force": "仪式需要兼顾宣传与真实使用，多个领导和媒体到场带来流程压力",
+  "actions": [
+    "到南北街和东平村检查现场",
+    "确认公交车延后半小时并扎红花",
+    "安排村主任、施工方、县领导讲话和树荫座谈会"
+  ],
+  "reactions": [
+    "王永华和王志行按方案筹备，公交经理安排满载车辆"
+  ],
+  "turning_point": "三类车辆被赋予群众出行、农产运输和商贸补给的公共含义",
+  "gain": "通车仪式具备可见的群众叙事和党建议题",
+  "cost": "媒体和领导关注度提高，任何失误都可能被放大",
+  "relationship_changes": [
+    "乡干部围绕李修远组织仪式；群众成为直接参与者"
+  ],
+  "information_changes": [
+    "七一当天公交会作为第一辆车驶入；座谈会代表含老党员和村干部"
+  ],
+  "character_state_changes": [
+    "李修远把单一工程转成出行、致富、幸福的组合叙事"
+  ],
+  "foreshadowing_created": [
+    "车辆排序、党建座谈会、石碑和宣传现场"
+  ],
+  "foreshadowing_resolved": [
+    "通车仪式流程与代表安排"
+  ],
+  "world_rules_used": [
+    "公共仪式要让抽象政绩对应具体人、车和可体验的变化"
+  ],
+  "ending_change": "现场布置完成，七月一日通车仪式即将开始",
+  "next_pressure": "处理代表形象、媒体到场和县领导竞争",
+  "confidence": 0.86,
+  "status": "candidate_first_pass",
+  "independent_review": "pending",
+  "human_approved": false,
+  "training_eligible": false,
+  "notes": "完整非空正文首轮候选；全部非空正文逐章读取，不是抽样；不是独立二审，不进入正式训练库。非空正文行35，含标题非空总行数36。"
+}

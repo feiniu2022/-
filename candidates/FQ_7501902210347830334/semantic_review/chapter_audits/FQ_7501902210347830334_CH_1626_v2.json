@@ -1,0 +1,58 @@
+{
+  "schema_version": "semantic_chapter_card.v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_1626",
+  "chapter_no": 1626,
+  "chapter_title": "第1626章 呼声",
+  "source_refs": [
+    {
+      "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+      "source_blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+      "start_line": 136028,
+      "end_line": 136114,
+      "read_scope": "full_nonblank_lines"
+    }
+  ],
+  "chapter_goal": "让便民路通车在群众声音和组织礼仪之间获得最大合法性",
+  "protagonist_desire": "讲清道路真实价值、感谢支持而不抢功，并确保正式通车由合适的人宣布",
+  "protagonist_choice": "安排村主任先讲出行痛苦，自己只做中规中矩的感谢；接受云彦昌临时让自己宣布通车",
+  "obstacle": "按层级应由最高领导宣布，李修远必须克制个人功劳；天气炎热、群众期待高",
+  "opposing_force": "按层级应由最高领导宣布，李修远必须克制个人功劳；天气炎热、群众期待高",
+  "actions": [
+    "听赵有才讲述事故和出行困难",
+    "发表感谢部门和建设者的讲话",
+    "在云彦昌带头鼓掌后走上台"
+  ],
+  "reactions": [
+    "群众对赵有才真情发言热烈鼓掌；云彦昌把话筒交给李修远"
+  ],
+  "turning_point": "云彦昌把最高领导的宣布权让给李修远，现场呼声从掌声变成齐喊李书记",
+  "gain": "李修远获得群众和组织同时认可的通车发布机会",
+  "cost": "个人可见度和后续期待大幅增加，今后更难低调",
+  "relationship_changes": [
+    "云彦昌公开支持李修远；群众把道路与李修远直接联系"
+  ],
+  "information_changes": [
+    "便民路确实缩短时间并降低事故风险；仪式应由领导按礼仪宣布"
+  ],
+  "character_state_changes": [
+    "李修远的克制反而积累了可以被交还的荣誉"
+  ],
+  "foreshadowing_created": [
+    "通车宣布、媒体报道和党建座谈会"
+  ],
+  "foreshadowing_resolved": [
+    "谁代表项目发言、谁宣布通车的礼仪冲突"
+  ],
+  "world_rules_used": [
+    "组织礼仪能在关键时刻把个人功劳转成集体荣誉，也可反向授权个人"
+  ],
+  "ending_change": "李修远在全场呼声中接过话筒",
+  "next_pressure": "宣布通车并主持群众参与的党建座谈会",
+  "confidence": 0.86,
+  "status": "candidate_first_pass",
+  "independent_review": "pending",
+  "human_approved": false,
+  "training_eligible": false,
+  "notes": "完整非空正文首轮候选；全部非空正文逐章读取，不是抽样；不是独立二审，不进入正式训练库。非空正文行42，含标题非空总行数43。"
+}

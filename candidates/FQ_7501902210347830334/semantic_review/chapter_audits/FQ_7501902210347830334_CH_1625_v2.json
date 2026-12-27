@@ -1,0 +1,58 @@
+{
+  "schema_version": "semantic_chapter_card.v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_1625",
+  "chapter_no": 1625,
+  "chapter_title": "第1625章 翘首以盼",
+  "source_refs": [
+    {
+      "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+      "source_blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+      "start_line": 135945,
+      "end_line": 136027,
+      "read_scope": "full_nonblank_lines"
+    }
+  ],
+  "chapter_goal": "维持通车仪式的基层真实性并控制市电视台突然到场的媒体风险",
+  "protagonist_desire": "让群众代表像普通群众、让媒体既能宣传又不抓住内部矛盾",
+  "protagonist_choice": "让赵有才换下过度正式的西装；安排王志行迎接并观察新任副台长苏洁；同时接待王启东、谷凡蕾和云彦昌",
+  "obstacle": "市电视台与刘清和有旧怨，媒体可能采访出项目争议，县长竞争在领导到场顺序中显现",
+  "opposing_force": "市电视台与刘清和有旧怨，媒体可能采访出项目争议，县长竞争在领导到场顺序中显现",
+  "actions": [
+    "劝赵有才穿平时衣服代表村民",
+    "要求王志行协助并盯住市电视台采访",
+    "迎接县领导并观察王、谷双方动向"
+  ],
+  "reactions": [
+    "赵有才回家换衣；苏洁以新任副台长身份礼貌到场；县领导陆续到达"
+  ],
+  "turning_point": "苏洁亲自带队且态度客气，媒体风险从敌意假设转为未知变量",
+  "gain": "群众代表形象更真实，市级宣传机会出现",
+  "cost": "需要持续防范采访敏感问题，县内权力竞争公开化",
+  "relationship_changes": [
+    "李修远与苏洁建立谨慎初识；王启东、谷凡蕾的竞争更显眼"
+  ],
+  "information_changes": [
+    "市电视台并非刘清和亲自带队；通车涉及七一献礼和多级领导"
+  ],
+  "character_state_changes": [
+    "李修远把宣传当作双刃剑，以现场管理换取可控曝光"
+  ],
+  "foreshadowing_created": [
+    "市电视台采访和苏洁后续接触"
+  ],
+  "foreshadowing_resolved": [
+    "赵有才不合适的着装、媒体是否到场"
+  ],
+  "world_rules_used": [
+    "基层宣传既要展示真实群众，也要控制镜头可能放大的矛盾"
+  ],
+  "ending_change": "领导和媒体就位，通车仪式正式开始",
+  "next_pressure": "让群众代表发言并决定谁宣布通车",
+  "confidence": 0.86,
+  "status": "candidate_first_pass",
+  "independent_review": "pending",
+  "human_approved": false,
+  "training_eligible": false,
+  "notes": "完整非空正文首轮候选；全部非空正文逐章读取，不是抽样；不是独立二审，不进入正式训练库。非空正文行40，含标题非空总行数41。"
+}

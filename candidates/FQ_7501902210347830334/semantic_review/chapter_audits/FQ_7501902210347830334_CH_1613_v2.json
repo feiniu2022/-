@@ -1,0 +1,59 @@
+{
+  "schema_version": "semantic_chapter_card.v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_1613",
+  "chapter_no": 1613,
+  "chapter_title": "第1613章 需要，必须是",
+  "source_refs": [
+    {
+      "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+      "source_blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+      "start_line": 134939,
+      "end_line": 135029,
+      "read_scope": "full_nonblank_lines"
+    }
+  ],
+  "chapter_goal": "把专用账户的人情归属和项目汇报同时落地",
+  "protagonist_desire": "让银行业务由自己牵线、让投资人和长辈持续感到被照顾",
+  "protagonist_choice": "明确坚持必须由李修远介绍银行；先后向黄天阔、周老汇报动工，再回方琴雅电话并安排王永华办理",
+  "obstacle": "陈广大想抢银行人情，李修远还要在多个长辈和项目责任人之间分配时间",
+  "opposing_force": "陈广大想抢银行人情，李修远还要在多个长辈和项目责任人之间分配时间",
+  "actions": [
+    "劝陈广大尊重李修远的引荐",
+    "向黄天阔和周老汇报动工成果",
+    "答应方琴雅承接账户并通知王永华次日办理",
+    "晚间陪苏子莹散步"
+  ],
+  "reactions": [
+    "王永华理解人情归属；方琴雅同意直接开户；苏子莹共享平静时光"
+  ],
+  "turning_point": "方琴雅接受直接落地账户，王永华获得明确办理指令",
+  "gain": "银行路径和责任人确定，长辈对项目保持参与感",
+  "cost": "人情链条继续依赖李修远出面，多个关系节点需要维护",
+  "relationship_changes": [
+    "王永华对李修远更服从；方琴雅提高重视"
+  ],
+  "information_changes": [
+    "账户需尽快办理；黄老和周老被纳入项目汇报圈"
+  ],
+  "character_state_changes": [
+    "李修远把一笔业务拆成可控的人情与执行链"
+  ],
+  "foreshadowing_created": [
+    "王永华赴银行、方琴雅可能请客"
+  ],
+  "foreshadowing_resolved": [
+    "陈广大抢人情的意图被压回"
+  ],
+  "world_rules_used": [
+    "在基层资源协调中，谁引荐、谁背书往往和业务本身同等重要"
+  ],
+  "ending_change": "李修远回乡后把账户办理交给王永华",
+  "next_pressure": "招标乡政府办公大楼并确认账户进度",
+  "confidence": 0.86,
+  "status": "candidate_first_pass",
+  "independent_review": "pending",
+  "human_approved": false,
+  "training_eligible": false,
+  "notes": "完整非空正文首轮候选；全部非空正文逐章读取，不是抽样；不是独立二审，不进入正式训练库。非空正文行44，含标题非空总行数45。"
+}

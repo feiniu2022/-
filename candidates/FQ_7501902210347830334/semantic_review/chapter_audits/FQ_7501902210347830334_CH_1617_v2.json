@@ -1,0 +1,58 @@
+{
+  "schema_version": "semantic_chapter_card.v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_1617",
+  "chapter_no": 1617,
+  "chapter_title": "第1617章 便民路",
+  "source_refs": [
+    {
+      "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+      "source_blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+      "start_line": 135297,
+      "end_line": 135377,
+      "read_scope": "full_nonblank_lines"
+    }
+  ],
+  "chapter_goal": "把东平村新路命名为公共服务符号并保障中考学生",
+  "protagonist_desire": "让道路体现群众利益而非个人政绩，同时不让乡里学生因贫困失去升学机会",
+  "protagonist_choice": "拒绝用自己名字命名，定名便民路并立碑；安排中考期间老师、住宿和交通保障",
+  "obstacle": "道路功劳容易被个人化，学生和乡里教育资源有限，中考安排与项目仪式相撞",
+  "opposing_force": "道路功劳容易被个人化，学生和乡里教育资源有限，中考安排与项目仪式相撞",
+  "actions": [
+    "将道路定名为便民路并提出记录建设过程",
+    "协调学校组织学生进县看考场",
+    "要求苏子莹安全住宿并随时联系"
+  ],
+  "reactions": [
+    "曲辉和项目方接受命名方案；苏子莹答应配合中考保障"
+  ],
+  "turning_point": "李修远把命名从修远路改为便民路，确定以群众便利为核心的公共叙事",
+  "gain": "道路获得可被群众认同的名称和历史记录方案",
+  "cost": "个人功劳被主动淡化，教育保障又增加后续承诺",
+  "relationship_changes": [
+    "乡干部理解李修远的公共取向；苏子莹承担中考组织任务"
+  ],
+  "information_changes": [
+    "便民路将缩短去县城时间；学校需要县城住宿和协调"
+  ],
+  "character_state_changes": [
+    "李修远把政绩包装转为群众可持续使用的符号"
+  ],
+  "foreshadowing_created": [
+    "便民路石碑、后续学生资助承诺"
+  ],
+  "foreshadowing_resolved": [
+    "道路名称争议"
+  ],
+  "world_rules_used": [
+    "公共工程的命名和纪念会塑造政绩归属，克制有时比自夸更能积累信任"
+  ],
+  "ending_change": "李修远准备去县城接参加中考的苏子莹",
+  "next_pressure": "在考点慰问学生并兑现教育支持",
+  "confidence": 0.86,
+  "status": "candidate_first_pass",
+  "independent_review": "pending",
+  "human_approved": false,
+  "training_eligible": false,
+  "notes": "完整非空正文首轮候选；全部非空正文逐章读取，不是抽样；不是独立二审，不进入正式训练库。非空正文行39，含标题非空总行数40。"
+}

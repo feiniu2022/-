@@ -1,0 +1,58 @@
+{
+  "schema_version": "semantic_chapter_card.v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_1614",
+  "chapter_no": 1614,
+  "chapter_title": "第1614章 来陪跑的中标了",
+  "source_refs": [
+    {
+      "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+      "source_blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+      "start_line": 135030,
+      "end_line": 135122,
+      "read_scope": "full_nonblank_lines"
+    }
+  ],
+  "chapter_goal": "完成乡政府办公大楼招标并让专用账户快速开户",
+  "protagonist_desire": "把配套工程交给可信施工方，同时借引荐关系提高账户办理效率",
+  "protagonist_choice": "接受黄塬县建筑公司金宝中标；让王永华直接携资料找方琴雅，不再另设谈判",
+  "obstacle": "西燕县建筑公司因林海洲态度不敢参与，银行面对几千万业务又担心流程过快",
+  "opposing_force": "西燕县建筑公司因林海洲态度不敢参与，银行面对几千万业务又担心流程过快",
+  "actions": [
+    "按流程完成办公楼评标",
+    "向金宝确认承建并安排动工",
+    "由王永华以李修远引荐身份办理开户"
+  ],
+  "reactions": [
+    "金宝从惯常陪跑转为中标并感谢；方琴雅对业务速度和李修远影响力惊讶"
+  ],
+  "turning_point": "原本一直陪跑的县建筑公司意外中标，银行确认可在周五或下周一设立账户",
+  "gain": "办公楼承建方和专用账户办理节点同时确定",
+  "cost": "李修远的个人背书被各方看见，后续质量与人情责任更集中",
+  "relationship_changes": [
+    "金宝把中标视为李修远信任；方琴雅更愿维护项目"
+  ],
+  "information_changes": [
+    "西燕县企业因政治风险退出竞争；账户资金将受关键岗位签字约束"
+  ],
+  "character_state_changes": [
+    "李修远将政治信任转成工程和金融执行"
+  ],
+  "foreshadowing_created": [
+    "办公楼动工仪式、账户设立"
+  ],
+  "foreshadowing_resolved": [
+    "招标空缺与账户承接不确定性"
+  ],
+  "world_rules_used": [
+    "地方项目中，政治安全、工程收益和银行业绩共同决定参与者"
+  ],
+  "ending_change": "金宝中标并承诺安排动工，方琴雅邀请周末答谢",
+  "next_pressure": "宴请施工方并推进公交与道路验收",
+  "confidence": 0.86,
+  "status": "candidate_first_pass",
+  "independent_review": "pending",
+  "human_approved": false,
+  "training_eligible": false,
+  "notes": "完整非空正文首轮候选；全部非空正文逐章读取，不是抽样；不是独立二审，不进入正式训练库。非空正文行45，含标题非空总行数46。"
+}

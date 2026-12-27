@@ -1,0 +1,58 @@
+{
+  "schema_version": "semantic_chapter_card.v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_1618",
+  "chapter_no": 1618,
+  "chapter_title": "第1618章 笔锋所至，梦想开花！",
+  "source_refs": [
+    {
+      "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+      "source_blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+      "start_line": 135378,
+      "end_line": 135452,
+      "read_scope": "full_nonblank_lines"
+    }
+  ],
+  "chapter_goal": "在中考考点把乡里教育承诺变成学生可感知的支持",
+  "protagonist_desire": "让贫困学生安心应考、相信家乡愿意承担他们的升学成本",
+  "protagonist_choice": "拿出个人一千元给学生加菜；公开承诺困难家庭高中学费由乡里解决；鼓励考不上高中也学技术回乡",
+  "obstacle": "招待所条件普通，学生紧张且贫困差异明显，公开资助可能让教师难以处理",
+  "opposing_force": "招待所条件普通，学生紧张且贫困差异明显，公开资助可能让教师难以处理",
+  "actions": [
+    "进入食堂向学生讲话",
+    "把个人现金交给董跃改善伙食",
+    "说明高中、职高和返乡发展的选择"
+  ],
+  "reactions": [
+    "老师和学生自发鼓掌，学生对乡里和李修远产生亲切感"
+  ],
+  "turning_point": "李修远从个人掏钱转向公开承诺长期教育兜底，现场掌声由带动变为自发",
+  "gain": "学生获得现实帮助、升学信心和回乡想象",
+  "cost": "乡里背上学费生活费支持承诺，李修远的个人形象更加公开化",
+  "relationship_changes": [
+    "学生与李修远建立情感连接；董跃接受其教育担当"
+  ],
+  "information_changes": [
+    "困难家庭可向学校和乡政府申请帮助；县城读书成为可达目标"
+  ],
+  "character_state_changes": [
+    "李修远把个人善意嵌入乡党委书记的公共职责"
+  ],
+  "foreshadowing_created": [
+    "教育资助兑现、学生后续成绩和返乡期待"
+  ],
+  "foreshadowing_resolved": [
+    "学生伙食与备考焦虑"
+  ],
+  "world_rules_used": [
+    "基层教育政策要同时处理物质成本、尊严和未来希望"
+  ],
+  "ending_change": "李修远在掌声中离开食堂",
+  "next_pressure": "董跃感谢并继续保障考试，周晋回来签账户",
+  "confidence": 0.86,
+  "status": "candidate_first_pass",
+  "independent_review": "pending",
+  "human_approved": false,
+  "training_eligible": false,
+  "notes": "完整非空正文首轮候选；全部非空正文逐章读取，不是抽样；不是独立二审，不进入正式训练库。非空正文行36，含标题非空总行数37。"
+}

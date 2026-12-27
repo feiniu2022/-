@@ -1,0 +1,58 @@
+{
+  "schema_version": "semantic_chapter_card.v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_1630",
+  "chapter_no": 1630,
+  "chapter_title": "第1630章 防患于未然",
+  "source_refs": [
+    {
+      "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+      "source_blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+      "start_line": 136342,
+      "end_line": 136422,
+      "read_scope": "full_nonblank_lines"
+    }
+  ],
+  "chapter_goal": "预防四个工地的工人冲突并用正式留痕分配治理责任",
+  "protagonist_desire": "在冲突扩大前把警务、综治和村级排查安排好，保护项目和自身履责边界",
+  "protagonist_choice": "召集办公楼负责人、派出所、综治办和周边村长开会；要求先用活动板房设临时警务室并保留会议记录",
+  "obstacle": "工人来自不同项目且利益不一致，派出所缺经费和车辆，主管部门容易把风险推回乡里",
+  "opposing_force": "工人来自不同项目且利益不一致，派出所缺经费和车辆，主管部门容易把风险推回乡里",
+  "actions": [
+    "听取高铁站两个工地摩擦情况",
+    "安排次日上午专项会议",
+    "要求金宝快速提供活动板房、赵军落实人员车辆、村干部每周报送矛盾"
+  ],
+  "reactions": [
+    "王万禾接受通知；金宝承诺准备临时警务室；赵军等人被纳入责任链"
+  ],
+  "turning_point": "李修远把一次被劝住的摩擦升级为正式预防机制和责任留痕",
+  "gain": "工地治安、警务室和村级排查有了执行分工，市电视台报道也未出问题",
+  "cost": "资源不足仍需协调，会议记录也成为追责时的责任分配工具",
+  "relationship_changes": [
+    "项目方、派出所、综治办和村干部被绑定到同一治理链"
+  ],
+  "information_changes": [
+    "高铁主体与广场配套工人先发生摩擦；四个工地人多且混杂"
+  ],
+  "character_state_changes": [
+    "李修远以预防、留痕和责任下沉降低主观失误风险"
+  ],
+  "foreshadowing_created": [
+    "专项会议、临时警务室和周报机制"
+  ],
+  "foreshadowing_resolved": [
+    "是否要提前治理工地冲突"
+  ],
+  "world_rules_used": [
+    "基层治理既要解决问题，也要用记录证明已履责并明确责任归属"
+  ],
+  "ending_change": "专项会开始，金宝被要求先建临时警务室",
+  "next_pressure": "落实警务室、辅警和村级矛盾排查",
+  "confidence": 0.86,
+  "status": "candidate_first_pass",
+  "independent_review": "pending",
+  "human_approved": false,
+  "training_eligible": false,
+  "notes": "完整非空正文首轮候选；全部非空正文逐章读取，不是抽样；不是独立二审，不进入正式训练库。非空正文行39，含标题非空总行数40。"
+}

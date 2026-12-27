@@ -1,0 +1,59 @@
+{
+  "schema_version": "semantic_chapter_card.v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_1611",
+  "chapter_no": 1611,
+  "chapter_title": "第1611章 热烈的掌声",
+  "source_refs": [
+    {
+      "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+      "source_blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+      "start_line": 134773,
+      "end_line": 134855,
+      "read_scope": "full_nonblank_lines"
+    }
+  ],
+  "chapter_goal": "正式启动龙挂沟乡南北街农旅商综合开发项目并稳住县市支持",
+  "protagonist_desire": "向群众和领导说明项目意义、凝聚发展信心，同时不抢县市领导风头",
+  "protagonist_choice": "用简短讲话把贫困现状、高铁机遇和农旅商贸规划串成发展叙事；把仪式午宴安排在市里并带乡干部见领导",
+  "obstacle": "来宾级别众多压缩讲话空间，王启东与谷凡蕾的县长竞争又在公开场合显出针锋相对",
+  "opposing_force": "来宾级别众多压缩讲话空间，王启东与谷凡蕾的县长竞争又在公开场合显出针锋相对",
+  "actions": [
+    "主持南北街动工仪式并发表项目讲话",
+    "感谢县市部门和群众支持",
+    "观察县内领导竞争并安排市里午宴"
+  ],
+  "reactions": [
+    "群众因实际变化报以热烈掌声",
+    "向秀杰宣布项目正式动工，乡干部获得参与感"
+  ],
+  "turning_point": "群众掌声显示项目已从口号变成可感知的公共变化，副市长宣布工程开工",
+  "gain": "南北街项目正式开工，群众与县市领导形成初步支持",
+  "cost": "公开承诺两三年发展目标，后续项目进度和资金协调压力上升",
+  "relationship_changes": [
+    "群众对李修远的信任增强；王启东与谷凡蕾竞争公开化"
+  ],
+  "information_changes": [
+    "三个项目已连成龙挂沟乡新区的实际建设面；项目需要持续县市支持"
+  ],
+  "character_state_changes": [
+    "李修远用克制的政治讲话换取现场合法性和支持"
+  ],
+  "foreshadowing_created": [
+    "市里午宴、专用账户和后续工程推进"
+  ],
+  "foreshadowing_resolved": [
+    "南北街项目从筹备进入正式施工"
+  ],
+  "world_rules_used": [
+    "基层项目需要在层级礼仪、公开宣传与实际群众收益之间平衡"
+  ],
+  "ending_change": "动工仪式结束，李修远带王万禾、王志行前往市里午宴",
+  "next_pressure": "安排专用账户并继续维系县市关系",
+  "confidence": 0.86,
+  "status": "candidate_first_pass",
+  "independent_review": "pending",
+  "human_approved": false,
+  "training_eligible": false,
+  "notes": "完整非空正文首轮候选；全部非空正文逐章读取，不是抽样；不是独立二审，不进入正式训练库。非空正文行40，含标题非空总行数41。"
+}
