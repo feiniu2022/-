@@ -1,0 +1,64 @@
+{
+  "schema_version": "semantic_chapter_card.v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_1705",
+  "chapter_no": 1705,
+  "source_refs": [
+    {
+      "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+      "source_blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+      "start_line": 142405,
+      "end_line": 142475,
+      "read_scope": "full_nonblank_lines"
+    }
+  ],
+  "source_read_scope": "all_nonblank_lines",
+  "review_mode": "primary_source_evidence_audit",
+  "title": "利益一致",
+  "chapter_goal": "把林海洲的政治风险转成停工命令，并为龙挂沟乡争取组织人事条件",
+  "protagonist_desire": "让高铁配套广场立即停工，同时推动黎瑶成为界岭乡书记以稳定跨乡配合",
+  "protagonist_choice": "先强调招标可被调查会拖累双方发展，再接受林海洲下令停工并反向要求提拔黎瑶",
+  "obstacle": "林海洲不信任李修远且担心调查；黎瑶名声和旧怨让提拔她等于林海洲自打脸",
+  "opposing_force": "高铁项目的共同利益与两人私人仇怨、组织原则冲突",
+  "actions": [
+    "解释龙挂沟乡发展紧依高铁，周晋举报会影响双方利益",
+    "促使林海洲立即电话通知配套广场停工",
+    "以界岭乡黎瑶配合高铁为条件，暗示不支持就让调查继续"
+  ],
+  "reactions": [
+    "林海洲先确认李修远为何提醒，再被共同利益说服下令停工",
+    "林海洲要求李修远负责劝住周晋，试图把风险转回去"
+  ],
+  "turning_point": "林海洲把个人被调查风险与高铁停工绑定，李修远获得反向议价空间",
+  "gain": "配套广场停工命令发出，黎瑶升迁条件进入谈判",
+  "cost": "李修远承诺替林海洲压住周晋，且必须继续承担跨县政治后果",
+  "relationship_changes": [
+    "李修远与林海洲形成仅限高铁项目的临时利益联盟",
+    "黎瑶的组织前途被纳入谈判筹码"
+  ],
+  "information_changes": [
+    "停工可立即执行，林海洲相信周晋可能有省级关系",
+    "黎瑶升迁需要林海洲另找人出面"
+  ],
+  "character_state_changes": [
+    "李修远把工程质量和组织人事打包成一次交换"
+  ],
+  "foreshadowing_created": [
+    "林海洲将把黎瑶提拔问题转给常务副县长王安"
+  ],
+  "foreshadowing_resolved": [
+    "高铁配套广场是否停工的问题得到命令"
+  ],
+  "world_rules_used": [
+    "基层治理、组织关系与私人利益必须通过可执行行动和代价兑现"
+  ],
+  "ending_change": "林海洲答应提拔黎瑶并要求李修远兑现安抚周晋的承诺",
+  "next_pressure": "李修远借机去界岭乡向黎瑶宣布消息",
+  "semantic_review_status": "candidate_primary_source_evidence_v2",
+  "independent_review": "pending",
+  "human_approved": false,
+  "training_eligible": false,
+  "confidence": 0.86,
+  "status": "candidate_first_pass",
+  "notes": "完整非空正文首轮候选；全部非空正文逐章读取，不是抽样；不是独立二审，不进入正式训练库。非空正文行34，含标题非空总行数35。"
+}

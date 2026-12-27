@@ -1,0 +1,64 @@
+{
+  "schema_version": "semantic_chapter_card.v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_1698",
+  "chapter_no": 1698,
+  "source_refs": [
+    {
+      "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+      "source_blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+      "start_line": 141852,
+      "end_line": 141932,
+      "read_scope": "full_nonblank_lines"
+    }
+  ],
+  "source_read_scope": "all_nonblank_lines",
+  "review_mode": "primary_source_evidence_audit",
+  "title": "强颜欢笑",
+  "chapter_goal": "当众锁定周晋对项目资金的承诺并确认其真实挪钱意图",
+  "protagonist_desire": "让周晋在不撕破亲戚关系的情况下暂时放弃抽走项目资金",
+  "protagonist_choice": "反复引用周晋‘投资只增不减、钱不是问题’的旧话，并公开追问他是否有困难",
+  "obstacle": "周晋确实资金链紧张，却被自己曾经的豪言和饭局气氛架住",
+  "opposing_force": "周晋若当众承认缺钱就等于承认失信，若否认则暂时失去动用项目钱的正当性",
+  "actions": [
+    "李修远把周晋旧承诺当众复述并请他确认",
+    "饭局末尾公开询问周晋是否有困难，承诺众人可以帮忙",
+    "周晋强颜欢笑否认问题，离席后吩咐周利军暂时不再提钱"
+  ],
+  "reactions": [
+    "众人继续吹捧周晋，周晋从苦笑变成被迫接受",
+    "李修远判断他确实想动项目资金，转而依靠专用账户和后续防守"
+  ],
+  "turning_point": "周晋公开承诺与私下资金危机发生正面冲突，挪钱请求被暂时压回",
+  "gain": "项目资金当日未被动用，李修远确认风险真实存在",
+  "cost": "只是暂时搪塞，周晋仍可能再次来取钱且煤炭困境未解",
+  "relationship_changes": [
+    "李修远与周晋保持表面亲热、实质对抗",
+    "周利军被迫执行周晋的隐瞒"
+  ],
+  "information_changes": [
+    "周晋的资金链确实有问题，但原因仍未知",
+    "法治水平专项活动将以收集线索开局"
+  ],
+  "character_state_changes": [
+    "李修远从防范一次饭局升级到准备长期守住项目账户"
+  ],
+  "foreshadowing_created": [
+    "派出所收集违法线索并在后续集中处理"
+  ],
+  "foreshadowing_resolved": [
+    "周晋当场开口要求挪钱的问题被延后"
+  ],
+  "world_rules_used": [
+    "基层治理、组织关系与私人利益必须通过可执行行动和代价兑现"
+  ],
+  "ending_change": "李修远回乡后把注意力转向全乡法治水平专项活动",
+  "next_pressure": "派出所整理线索并在专项会议后集中抓捕",
+  "semantic_review_status": "candidate_primary_source_evidence_v2",
+  "independent_review": "pending",
+  "human_approved": false,
+  "training_eligible": false,
+  "confidence": 0.86,
+  "status": "candidate_first_pass",
+  "notes": "完整非空正文首轮候选；全部非空正文逐章读取，不是抽样；不是独立二审，不进入正式训练库。非空正文行39，含标题非空总行数40。"
+}

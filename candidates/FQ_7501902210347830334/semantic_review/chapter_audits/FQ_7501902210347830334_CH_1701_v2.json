@@ -1,0 +1,64 @@
+{
+  "schema_version": "semantic_chapter_card.v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_1701",
+  "chapter_no": 1701,
+  "source_refs": [
+    {
+      "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+      "source_blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+      "start_line": 142083,
+      "end_line": 142157,
+      "read_scope": "full_nonblank_lines"
+    }
+  ],
+  "source_read_scope": "all_nonblank_lines",
+  "review_mode": "primary_source_evidence_audit",
+  "title": "土地流转",
+  "chapter_goal": "以公平而可承担的价格启动八百二十亩农旅项目土地流转",
+  "protagonist_desire": "让村民获得稳定补偿并降低土地肥力损耗、项目失败后的返还风险",
+  "protagonist_choice": "在企业提出每亩500元时替村民争取到550元，并要求冬季签约、春季开工",
+  "obstacle": "企业承担前期开发和土地流转成本，村民又担心土地被耗损后退回",
+  "opposing_force": "项目早期需要控制成本，村民需要对土地收益和恢复能力有安全感",
+  "actions": [
+    "核算单季种植收益与每亩500元流转的机会成本",
+    "以肥力、退地风险和村民不托底为由追加每亩50元",
+    "确定八百二十亩冬季签合同、明年开春推进并开展普法"
+  ],
+  "reactions": [
+    "陈广大、王永华和周利军接受每亩550元",
+    "全乡项目和普法在十一月下旬同时推进，煤炭行情却继续崩溃"
+  ],
+  "turning_point": "土地价格从企业单方面报价转成由书记主持的村民风险补偿方案",
+  "gain": "土地流转合同可按550元/亩落地，农旅项目获得开春启动条件",
+  "cost": "企业增加数万元年度支出，后续开发成本和现金流更紧",
+  "relationship_changes": [
+    "乡党委把企业和村民的风险绑定到长期发展",
+    "项目班子接受李修远的分配调节"
+  ],
+  "information_changes": [
+    "八百二十亩是明年首批，后年还会扩大",
+    "周晋在煤炭崩溃后再次要求周末单独谈"
+  ],
+  "character_state_changes": [
+    "李修远把发展收益分配纳入项目设计，而不只追求落地速度"
+  ],
+  "foreshadowing_created": [
+    "八百二十亩土地合同和周晋下一次单独会面压力"
+  ],
+  "foreshadowing_resolved": [
+    "明年农旅项目土地流转单价的争议"
+  ],
+  "world_rules_used": [
+    "基层治理、组织关系与私人利益必须通过可执行行动和代价兑现"
+  ],
+  "ending_change": "小雪前夕，周晋再次来电要求单独会面",
+  "next_pressure": "李修远通知陈广大严控专用账户并准备替代资金",
+  "semantic_review_status": "candidate_primary_source_evidence_v2",
+  "independent_review": "pending",
+  "human_approved": false,
+  "training_eligible": false,
+  "confidence": 0.86,
+  "status": "candidate_first_pass",
+  "notes": "完整非空正文首轮候选；全部非空正文逐章读取，不是抽样；不是独立二审，不进入正式训练库。非空正文行36，含标题非空总行数37。"
+}

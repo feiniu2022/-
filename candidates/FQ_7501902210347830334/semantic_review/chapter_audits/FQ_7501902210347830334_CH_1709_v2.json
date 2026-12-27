@@ -1,0 +1,64 @@
+{
+  "schema_version": "semantic_chapter_card.v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_1709",
+  "chapter_no": 1709,
+  "source_refs": [
+    {
+      "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+      "source_blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+      "start_line": 142709,
+      "end_line": 142787,
+      "read_scope": "full_nonblank_lines"
+    }
+  ],
+  "source_read_scope": "all_nonblank_lines",
+  "review_mode": "primary_source_evidence_audit",
+  "title": "没有意见不行",
+  "chapter_goal": "把黎瑶的提拔安排嵌入组织程序并处理刘书记的背锅与抵触",
+  "protagonist_desire": "让黎瑶顺利接任界岭乡书记，避免原书记阻挠或留下公开反对记录",
+  "protagonist_choice": "由组织部逼刘书记从‘服从安排’进一步说成推荐黎瑶，制造程序上的背书",
+  "obstacle": "刘书记本来要告黎瑶一状，且认为她名声差、站错队，强行推荐会损害自己退居二线的体面",
+  "opposing_force": "组织部需要推荐意见承担责任，刘书记又不敢得罪组织部门或影响退休安置",
+  "actions": [
+    "齐明先与刘书记谈好县物价局过渡岗位，再突然询问黎瑶接任",
+    "在刘书记只说无意见后要求他具体夸赞党性和工作能力",
+    "刘书记忍辱写下事实相反的推荐并离开后怀疑李修远幕后操盘"
+  ],
+  "reactions": [
+    "齐明把‘没有意见’解释为不够背书，继续逼问",
+    "刘书记为保住过渡岗位被迫夸黎瑶，随后从李修远来访推断真相"
+  ],
+  "turning_point": "黎瑶的升迁从私下承诺变成由前任书记被迫背书的组织程序",
+  "gain": "组织部门获得了可用的推荐口径，黎瑶接任阻力被压低",
+  "cost": "刘书记名声和尊严受损，后续可能对李修远或黎瑶留下怨气",
+  "relationship_changes": [
+    "组织部把责任转移给刘书记",
+    "刘书记确认李修远在西燕县有超出乡级的影响力"
+  ],
+  "information_changes": [
+    "齐明并不认为刘书记意见能改变决定，只需要他的推荐承担程序责任",
+    "黎瑶名声不佳却因领导意志得到提拔"
+  ],
+  "character_state_changes": [
+    "基层干部开始按‘站队’而非正式权力判断谁是真正的领导"
+  ],
+  "foreshadowing_created": [
+    "刘书记将把黎瑶提拔与李修远联系起来"
+  ],
+  "foreshadowing_resolved": [
+    "黎瑶接任需要前任意见这一程序障碍被处理"
+  ],
+  "world_rules_used": [
+    "基层治理、组织关系与私人利益必须通过可执行行动和代价兑现"
+  ],
+  "ending_change": "刘书记离开组织部，确定除了李修远没人会替黎瑶运作",
+  "next_pressure": "刘书记向黎瑶宣布自己‘推荐’她并索取离任安排",
+  "semantic_review_status": "candidate_primary_source_evidence_v2",
+  "independent_review": "pending",
+  "human_approved": false,
+  "training_eligible": false,
+  "confidence": 0.86,
+  "status": "candidate_first_pass",
+  "notes": "完整非空正文首轮候选；全部非空正文逐章读取，不是抽样；不是独立二审，不进入正式训练库。非空正文行38，含标题非空总行数39。"
+}

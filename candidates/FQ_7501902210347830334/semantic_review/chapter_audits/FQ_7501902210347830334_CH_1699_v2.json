@@ -1,0 +1,64 @@
+{
+  "schema_version": "semantic_chapter_card.v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_1699",
+  "chapter_no": 1699,
+  "source_refs": [
+    {
+      "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+      "source_blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+      "start_line": 141933,
+      "end_line": 141999,
+      "read_scope": "full_nonblank_lines"
+    }
+  ],
+  "source_read_scope": "all_nonblank_lines",
+  "review_mode": "primary_source_evidence_audit",
+  "title": "冬季停工",
+  "chapter_goal": "用集中执法和后续普法建立龙挂沟乡的基层法治秩序",
+  "protagonist_desire": "通过处理村霸和关系户，给经济发展配套一个可执行、可震慑的法治环境",
+  "protagonist_choice": "主持专项会议并支持派出所按线索集中抓人，随后转入冬季普法宣传",
+  "obstacle": "派出所原本软弱、人员疲惫，基层关系复杂且普通报警者担心被牵连",
+  "opposing_force": "选择性执法和地方关系可能破坏专项活动公信力，过度抓捕又会挤占日常工作",
+  "actions": [
+    "召开建设法治、和谐、幸福乡镇的专项会议",
+    "一周处理28起违法行为、抓获32人，覆盖各村村霸和关系户",
+    "要求赵军秉公办案、遇到县级关系及时请示，下一周转入普法"
+  ],
+  "reactions": [
+    "全乡氛围肃杀，普通村民开始认识李修远的权威",
+    "赵军因连续办案疲惫且担心继续被逼抓人，听到转普法后松气"
+  ],
+  "turning_point": "从集中打击转入普法宣传，李修远把个人威慑转成制度化治理要求",
+  "gain": "法治建设取得可见震慑，派出所获得明确下一阶段任务",
+  "cost": "派出所连轴转、日常工作停摆，赵军能力和公平执法仍需监督",
+  "relationship_changes": [
+    "李修远与赵军形成带压力的责任链",
+    "李修远在村民中的治理权威显著提升"
+  ],
+  "information_changes": [
+    "一周28起案件、32人被处理，连派出所关系户也未被放过",
+    "冬季项目将陆续停工并需要转入安全管护"
+  ],
+  "character_state_changes": [
+    "李修远从项目发展者扩展为以执法和宣传塑造乡镇秩序的书记"
+  ],
+  "foreshadowing_created": [
+    "冬季普法宣传和项目停工部署"
+  ],
+  "foreshadowing_resolved": [
+    "原派出所软弱、村霸影响治理的问题被第一轮打击压制"
+  ],
+  "world_rules_used": [
+    "基层治理、组织关系与私人利益必须通过可执行行动和代价兑现"
+  ],
+  "ending_change": "立冬前后，李修远通知各项目负责人准备冬季停工和安全管护",
+  "next_pressure": "项目会议决定哪些工程停工、哪些土方可继续",
+  "semantic_review_status": "candidate_primary_source_evidence_v2",
+  "independent_review": "pending",
+  "human_approved": false,
+  "training_eligible": false,
+  "confidence": 0.86,
+  "status": "candidate_first_pass",
+  "notes": "完整非空正文首轮候选；全部非空正文逐章读取，不是抽样；不是独立二审，不进入正式训练库。非空正文行32，含标题非空总行数33。"
+}

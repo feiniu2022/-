@@ -1,0 +1,64 @@
+{
+  "schema_version": "semantic_chapter_card.v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_1708",
+  "chapter_no": 1708,
+  "source_refs": [
+    {
+      "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+      "source_blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+      "start_line": 142640,
+      "end_line": 142708,
+      "read_scope": "full_nonblank_lines"
+    }
+  ],
+  "source_read_scope": "all_nonblank_lines",
+  "review_mode": "primary_source_evidence_audit",
+  "title": "有好处，有意义",
+  "chapter_goal": "把黎瑶的个人升迁转为两乡协作，并为周晋资金危机准备替代股东",
+  "protagonist_desire": "让黎瑶在获得书记位置后维护高铁合作，同时用张五星的资本制衡周晋",
+  "protagonist_choice": "把两乡建设的好处与意义包装成共同目标，约周六与张五星见面",
+  "obstacle": "界岭乡实际受益少，黎瑶主要关心自己的权力；张五星愿意投入但尚未正式见李修远",
+  "opposing_force": "政治承诺、项目合作和资本引入交织，任何一方反悔都会影响高铁和农旅项目",
+  "actions": [
+    "回应黎瑶的感谢，把高铁建设说成两乡共同受益",
+    "听王万禾汇报张五星从800万提高到1200万并约周六见面",
+    "决定先处理周晋，再和张五星、陈广大等人谈股权"
+  ],
+  "reactions": [
+    "黎瑶不再计较界岭乡受益多少，只承诺全力配合",
+    "王万禾说明张五星想见李修远并已在饭局上试探"
+  ],
+  "turning_point": "黎瑶的升迁承诺与张五星的资本意愿同时成为李修远的新杠杆",
+  "gain": "获得一千二百万元级替代投资意向，两个乡的合作对象被稳定",
+  "cost": "资金尚未到位，周晋周六的具体要求仍可能冲击股权结构",
+  "relationship_changes": [
+    "李修远与黎瑶形成以职位换执行的关系",
+    "李修远与张五星建立待正式会面的投资关系"
+  ],
+  "information_changes": [
+    "张五星愿意从八百万加到一千二百万元",
+    "黎瑶将成为界岭乡书记但仍需组织程序"
+  ],
+  "character_state_changes": [
+    "李修远开始用多元资本和跨乡干部网络降低单一投资人风险"
+  ],
+  "foreshadowing_created": [
+    "周六与周晋、张五星先后会面"
+  ],
+  "foreshadowing_resolved": [
+    "黎瑶是否会接受两乡共同利益叙事的问题"
+  ],
+  "world_rules_used": [
+    "基层治理、组织关系与私人利益必须通过可执行行动和代价兑现"
+  ],
+  "ending_change": "李修远确定周末先看周晋态度，再决定如何引入张五星",
+  "next_pressure": "界岭乡刘书记被组织部要求为黎瑶接任背书",
+  "semantic_review_status": "candidate_primary_source_evidence_v2",
+  "independent_review": "pending",
+  "human_approved": false,
+  "training_eligible": false,
+  "confidence": 0.86,
+  "status": "candidate_first_pass",
+  "notes": "完整非空正文首轮候选；全部非空正文逐章读取，不是抽样；不是独立二审，不进入正式训练库。非空正文行33，含标题非空总行数34。"
+}

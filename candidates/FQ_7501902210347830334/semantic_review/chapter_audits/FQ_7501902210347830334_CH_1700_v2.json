@@ -1,0 +1,64 @@
+{
+  "schema_version": "semantic_chapter_card.v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_1700",
+  "chapter_no": 1700,
+  "source_refs": [
+    {
+      "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+      "source_blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+      "start_line": 142000,
+      "end_line": 142082,
+      "read_scope": "full_nonblank_lines"
+    }
+  ],
+  "source_read_scope": "all_nonblank_lines",
+  "review_mode": "primary_source_evidence_audit",
+  "title": "慢就是快，快就是慢",
+  "chapter_goal": "在冬季施工中同时守住工程质量、工期和农旅开发节奏",
+  "protagonist_desire": "让关键道路和混凝土工程不因赶工留下隐患，同时把明年各村开发计划定下来",
+  "protagonist_choice": "要求涉及混凝土、沥青的工程停工，对不影响质量的土方适度赶工，并主持农旅项目分村部署",
+  "obstacle": "项目方想利用白天气温赶工，资金和工期压力与夜间结冰风险冲突",
+  "opposing_force": "单纯全面停工会拖慢发展，盲目赶工又会让路面和设施几年后返修",
+  "actions": [
+    "在冬季停工会上明确修路等混凝土、沥青工程一律停工",
+    "允许不降低质量的土方作业继续，安排工地值班、防盗和安全管护",
+    "部署东平油菜花、梁家桃花坡、东大地景区等村的土地和开发计划"
+  ],
+  "reactions": [
+    "金宝从意外到接受停工标准",
+    "陈广大、王永华等进入农旅项目土地流转和村级开发讨论"
+  ],
+  "turning_point": "把‘快’重新定义为保证质量后的可持续推进，而不是当年完成所有工程",
+  "gain": "关键工程质量风险得到控制，明年农旅开发形成分村路线图",
+  "cost": "冬季进度放慢，八百多亩土地流转和企业投入压力上升",
+  "relationship_changes": [
+    "李修远与施工方从催工转为按质量共担",
+    "乡政府、企业和村集体被纳入政府引导企业主导机制"
+  ],
+  "information_changes": [
+    "明年油菜花、桃花坡和旅游设施将分村推进，土地流转约八百多亩",
+    "冬季停工并非全面停摆，工地要留值班人员"
+  ],
+  "character_state_changes": [
+    "李修远的治理取向从速度优先调整为质量与节奏并重"
+  ],
+  "foreshadowing_created": [
+    "农旅项目土地流转定价和各村开发方案"
+  ],
+  "foreshadowing_resolved": [
+    "冬季哪些工程必须停工的问题得到明确"
+  ],
+  "world_rules_used": [
+    "基层治理、组织关系与私人利益必须通过可执行行动和代价兑现"
+  ],
+  "ending_change": "第二场会议把农旅开发推向土地流转价格和合同安排",
+  "next_pressure": "企业与乡里协商八百二十亩土地的流转价格",
+  "semantic_review_status": "candidate_primary_source_evidence_v2",
+  "independent_review": "pending",
+  "human_approved": false,
+  "training_eligible": false,
+  "confidence": 0.86,
+  "status": "candidate_first_pass",
+  "notes": "完整非空正文首轮候选；全部非空正文逐章读取，不是抽样；不是独立二审，不进入正式训练库。非空正文行40，含标题非空总行数41。"
+}

@@ -1,0 +1,63 @@
+{
+  "schema_version": "semantic_chapter_card.v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_1703",
+  "chapter_no": 1703,
+  "source_refs": [
+    {
+      "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+      "source_blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+      "start_line": 142229,
+      "end_line": 142311,
+      "read_scope": "full_nonblank_lines"
+    }
+  ],
+  "source_read_scope": "all_nonblank_lines",
+  "review_mode": "primary_source_evidence_audit",
+  "title": "还没停工？",
+  "chapter_goal": "阻止高铁站配套广场在冬季继续施工，保护龙挂沟乡依托高铁的发展前提",
+  "protagonist_desire": "让高铁站及广场质量不因赶工受损，并尽快让有权部门下令停工",
+  "protagonist_choice": "不等待黄塬县级协调，现场确认后直接前往西燕县找林海洲",
+  "obstacle": "配套广场属于平级县的项目，龙挂沟乡无正式管辖权；项目工期受高铁通车压力推动",
+  "opposing_force": "西燕县把赶工期置于冬季质量风险之上，黄塬县即使出面也可能被林海洲忽视",
+  "actions": [
+    "听取陈广大关于十一月下旬仍施工的汇报",
+    "到东大地确认四个工地中只有配套广场继续作业",
+    "拒绝先逐级汇报，决定当天下午直接找林海洲"
+  ],
+  "reactions": [
+    "陈广大担心乡级直接沟通级别不对，建议由黄塬县出面",
+    "李修远判断等正式协调会错过停工窗口"
+  ],
+  "turning_point": "现场看到主体工程停工而配套广场独自赶工，质量风险从传闻变成眼前事实",
+  "gain": "掌握了直接向林海洲施压的事实和紧迫性",
+  "cost": "越级沟通可能加深旧怨，若失败也无法控制项目",
+  "relationship_changes": [
+    "李修远与陈广大围绕高铁站形成跨县项目责任链"
+  ],
+  "information_changes": [
+    "配套广场仍在施工，混凝土等项目面临夜间低温",
+    "林海洲与李修远有旧怨且不一定接受乡级建议"
+  ],
+  "character_state_changes": [
+    "李修远把高铁质量视为龙挂沟乡核心生存问题，准备冒险越级"
+  ],
+  "foreshadowing_created": [
+    "以周晋背景和可能调查为由说服林海洲的谈判方案"
+  ],
+  "foreshadowing_resolved": [
+    "是否需要现场核验配套广场是否停工"
+  ],
+  "world_rules_used": [
+    "基层治理、组织关系与私人利益必须通过可执行行动和代价兑现"
+  ],
+  "ending_change": "李修远抵达西燕县政府，准备不用秘书预约直接见林海洲",
+  "next_pressure": "用周晋和白副省长关系迫使林海洲听完两句话",
+  "semantic_review_status": "candidate_primary_source_evidence_v2",
+  "independent_review": "pending",
+  "human_approved": false,
+  "training_eligible": false,
+  "confidence": 0.86,
+  "status": "candidate_first_pass",
+  "notes": "完整非空正文首轮候选；全部非空正文逐章读取，不是抽样；不是独立二审，不进入正式训练库。非空正文行40，含标题非空总行数41。"
+}

@@ -1,0 +1,64 @@
+{
+  "schema_version": "semantic_chapter_card.v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_1693",
+  "chapter_no": 1693,
+  "source_refs": [
+    {
+      "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+      "source_blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+      "start_line": 141459,
+      "end_line": 141541,
+      "read_scope": "full_nonblank_lines"
+    }
+  ],
+  "source_read_scope": "all_nonblank_lines",
+  "review_mode": "primary_source_evidence_audit",
+  "title": "了解李修远",
+  "chapter_goal": "巩固初次见家长的成果并控制苏家背景消息外泄",
+  "protagonist_desire": "把苏启宏的中立变成未来认可，同时保护苏子莹家庭层级不被下属过度推测",
+  "protagonist_choice": "确认母女安全后叮嘱黄伟保密，立即返县并把结果暂时瞒着普通父母",
+  "obstacle": "苏家背景敏感，黄伟能从住址、气质和李修远的惯常选择推测出不寻常关系",
+  "opposing_force": "关系进展需要借助家庭支持，但越多人知道省委家属院背景，越可能引发政治和利益猜测",
+  "actions": [
+    "李修远从苏子莹处确认父母没有拆散两人且朱晓琳支持",
+    "叮嘱黄伟不谈、不打听晚上的见面情况",
+    "第二天返县，在父母面馆吃饭却暂不透露苏家背景"
+  ],
+  "reactions": [
+    "黄伟根据朱晓琳气质和省委家属院猜测苏家是领导家庭",
+    "李修远父母只关心他为何提前返乡，未追问婚事"
+  ],
+  "turning_point": "李修远把‘苏家只剩父亲’视为时间问题，同时把保密纳入关系推进策略",
+  "gain": "确认恋情未被拆散并获得母亲支持，顺利返乡",
+  "cost": "父亲尚未点头，苏家背景被下属猜到的风险增加",
+  "relationship_changes": [
+    "李修远与黄伟以信任和保密绑定",
+    "李修远与普通父母暂时保持信息隔离"
+  ],
+  "information_changes": [
+    "苏家住省委家属院且母亲已明显认可李修远",
+    "黄伟开始把李修远的择偶理解为主动接触省级领导家庭"
+  ],
+  "character_state_changes": [
+    "李修远从忐忑转为带着胜算处理苏启宏"
+  ],
+  "foreshadowing_created": [
+    "苏启宏的正式判断与李修远下一次登门"
+  ],
+  "foreshadowing_resolved": [
+    "初次见家长会不会直接拆散恋情的风险暂时解除"
+  ],
+  "world_rules_used": [
+    "基层治理、组织关系与私人利益必须通过可执行行动和代价兑现"
+  ],
+  "ending_change": "李修远回到父母面馆，选择暂不说明苏子莹父母的真实身份",
+  "next_pressure": "节日期间返回龙挂沟乡并检查基层工作",
+  "semantic_review_status": "candidate_primary_source_evidence_v2",
+  "independent_review": "pending",
+  "human_approved": false,
+  "training_eligible": false,
+  "confidence": 0.86,
+  "status": "candidate_first_pass",
+  "notes": "完整非空正文首轮候选；全部非空正文逐章读取，不是抽样；不是独立二审，不进入正式训练库。非空正文行40，含标题非空总行数41。"
+}

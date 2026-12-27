@@ -1,0 +1,64 @@
+{
+  "schema_version": "semantic_chapter_card.v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_1707",
+  "chapter_no": 1707,
+  "source_refs": [
+    {
+      "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+      "source_blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+      "start_line": 142553,
+      "end_line": 142639,
+      "read_scope": "full_nonblank_lines"
+    }
+  ],
+  "source_read_scope": "all_nonblank_lines",
+  "review_mode": "primary_source_evidence_audit",
+  "title": "日子不好过",
+  "chapter_goal": "稳住界岭乡的合作节点并把黎瑶的受挫转为对高铁项目的执行承诺",
+  "protagonist_desire": "让黎瑶继续留在界岭乡配合高铁，同时给她足够权力和心理补偿",
+  "protagonist_choice": "亲自到界岭乡，在她最失势时宣布已与林海洲谈妥书记提拔",
+  "obstacle": "黎瑶被县里和乡里同时排斥，党政办主任和刘书记不把她当有权力的乡长",
+  "opposing_force": "黎瑶若被调走或失去信心，两个乡的高铁协作会缺少李修远可用的内线",
+  "actions": [
+    "在乡政府门口看到黎瑶受冷落并带她回办公室",
+    "说明已向林海洲推荐她任乡党委书记",
+    "把升迁与两乡共同建设高铁站绑定"
+  ],
+  "reactions": [
+    "黎瑶从委屈压抑转为激动，承诺只要能做到就全力配合",
+    "刘书记在窗内把李修远来访视为黎瑶站错队的证据"
+  ],
+  "turning_point": "黎瑶从被动等待县里处理变成把李修远视为真正的权力来源",
+  "gain": "获得黎瑶明确的合作和政治忠诚承诺",
+  "cost": "乡内原有书记刘某更加敌视，组织背书仍未正式完成",
+  "relationship_changes": [
+    "李修远与黎瑶形成直接的互惠与依附",
+    "刘书记、党政办主任与黎瑶的裂痕加深"
+  ],
+  "information_changes": [
+    "黎瑶在界岭乡权威下滑但仍是高铁项目关键节点",
+    "李修远已取得林海洲口头支持"
+  ],
+  "character_state_changes": [
+    "李修远把边缘化干部重新纳入自己的项目网络"
+  ],
+  "foreshadowing_created": [
+    "黎瑶将等待组织谈话并准备感谢、表忠心"
+  ],
+  "foreshadowing_resolved": [
+    "黎瑶是否会继续配合高铁的问题暂时解决"
+  ],
+  "world_rules_used": [
+    "基层治理、组织关系与私人利益必须通过可执行行动和代价兑现"
+  ],
+  "ending_change": "黎瑶得知自己可能成为书记，开始把权力前景与李修远绑定",
+  "next_pressure": "黎瑶安排请客并汇报潜在投资者张五星",
+  "semantic_review_status": "candidate_primary_source_evidence_v2",
+  "independent_review": "pending",
+  "human_approved": false,
+  "training_eligible": false,
+  "confidence": 0.86,
+  "status": "candidate_first_pass",
+  "notes": "完整非空正文首轮候选；全部非空正文逐章读取，不是抽样；不是独立二审，不进入正式训练库。非空正文行42，含标题非空总行数43。"
+}

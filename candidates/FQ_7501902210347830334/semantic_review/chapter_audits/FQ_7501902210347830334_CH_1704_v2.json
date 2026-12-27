@@ -1,0 +1,63 @@
+{
+  "schema_version": "semantic_chapter_card.v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_1704",
+  "chapter_no": 1704,
+  "source_refs": [
+    {
+      "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+      "source_blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+      "start_line": 142312,
+      "end_line": 142404,
+      "read_scope": "full_nonblank_lines"
+    }
+  ],
+  "source_read_scope": "all_nonblank_lines",
+  "review_mode": "primary_source_evidence_audit",
+  "title": "两句话",
+  "chapter_goal": "借周晋可能调查招标的威胁让林海洲正视冬季施工并采取行动",
+  "protagonist_desire": "先让配套广场停工，避免高铁项目受质量事故和调查牵连",
+  "protagonist_choice": "不求林海洲给面子，改用周晋掌握冬季施工证据、可能联动白副省长的说法施压",
+  "obstacle": "林海洲与李修远有仇，默认不信任李修远且会否认招标问题",
+  "opposing_force": "只要停工请求被当作乡镇越权，配套广场就会继续赶工；周晋真实目的是借钱而非调查",
+  "actions": [
+    "直接闯入林海洲办公室，先提周晋回乡，再用白副省长四字改变对话气氛",
+    "声称周晋已收集冬季施工证据并准备推动招标调查",
+    "当林海洲质疑时拨通周晋电话，确认其周末回来且确有资金问题"
+  ],
+  "reactions": [
+    "林海洲从驱赶转为凝重，误把周晋筹资理解为想接手项目",
+    "李修远顺势告辞，留下林海洲自行判断风险"
+  ],
+  "turning_point": "周晋的真实资金危机被李修远包装成招标调查威胁，林海洲开始担心仕途",
+  "gain": "林海洲被迫把冬季施工视为自己的政治风险",
+  "cost": "李修远使用未经证实的调查说法，后续需继续维持谎局",
+  "relationship_changes": [
+    "李修远与林海洲从旧怨转入以高铁共同利益为筹码的临时博弈"
+  ],
+  "information_changes": [
+    "周晋确实周末回来且资金紧张，但并未说要调查招标",
+    "林海洲与白副省长关系是敏感信息"
+  ],
+  "character_state_changes": [
+    "李修远以信息错位取得谈判主动，但必须承担被识破风险"
+  ],
+  "foreshadowing_created": [
+    "林海洲将要求李修远替他安抚周晋"
+  ],
+  "foreshadowing_resolved": [
+    "林海洲是否会听停工建议的第一道门槛被打开"
+  ],
+  "world_rules_used": [
+    "基层治理、组织关系与私人利益必须通过可执行行动和代价兑现"
+  ],
+  "ending_change": "林海洲在李修远准备离开时喊住他",
+  "next_pressure": "双方把高铁停工和黎瑶升迁交换成共同利益",
+  "semantic_review_status": "candidate_primary_source_evidence_v2",
+  "independent_review": "pending",
+  "human_approved": false,
+  "training_eligible": false,
+  "confidence": 0.86,
+  "status": "candidate_first_pass",
+  "notes": "完整非空正文首轮候选；全部非空正文逐章读取，不是抽样；不是独立二审，不进入正式训练库。非空正文行45，含标题非空总行数46。"
+}

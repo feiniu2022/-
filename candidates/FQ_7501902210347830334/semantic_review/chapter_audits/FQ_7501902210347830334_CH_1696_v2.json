@@ -1,0 +1,64 @@
+{
+  "schema_version": "semantic_chapter_card.v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_1696",
+  "chapter_no": 1696,
+  "source_refs": [
+    {
+      "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+      "source_blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+      "start_line": 141710,
+      "end_line": 141776,
+      "read_scope": "full_nonblank_lines"
+    }
+  ],
+  "source_read_scope": "all_nonblank_lines",
+  "review_mode": "primary_source_evidence_audit",
+  "title": "规定和我没关系",
+  "chapter_goal": "核实周晋对农旅项目资金的企图并建立公开接待的防线",
+  "protagonist_desire": "让专用账户和项目进度不被周晋的私人资金危机拖走",
+  "protagonist_choice": "周晋询问项目剩余资金并要求抽出两千万时，以公开接风安排替代单独谈判",
+  "obstacle": "周利军对财务不熟，周晋把专用账户规则视为给普通人的限制",
+  "opposing_force": "周晋自认与李修远是一家人、可以凌驾专用规定，项目资金却属于龙挂沟乡建设",
+  "actions": [
+    "周晋向周利军了解南北街和农旅项目未投入资金",
+    "周晋提出先抽出两千万，并声称规定是死的人是活的",
+    "李修远节后强调防火并让陈广大把接风地点安排在西燕县"
+  ],
+  "reactions": [
+    "周利军提醒专用账户仍需手续，却被周晋直接打断",
+    "李修远把座位和人员安排成公开项目团建"
+  ],
+  "turning_point": "周晋明确把项目资金当成个人可临时调用的现金，冲突从猜测变成事实",
+  "gain": "李修远获得公开场合阻断请求的先手",
+  "cost": "周晋的资金危机加深，单纯讲亲情很难让他放弃",
+  "relationship_changes": [
+    "周晋与周利军形成越权与执行之间的张力",
+    "李修远与项目负责人形成共同守账阵线"
+  ],
+  "information_changes": [
+    "项目资金大部分尚未投入但受专用账户约束",
+    "周晋将在多人包间中出现"
+  ],
+  "character_state_changes": [
+    "李修远确认需要用场面和制度同时防守"
+  ],
+  "foreshadowing_created": [
+    "周晋将在接风宴中试图寻找单独开口机会"
+  ],
+  "foreshadowing_resolved": [
+    "周晋是否只是关心项目进度的问题被否定"
+  ],
+  "world_rules_used": [
+    "基层治理、组织关系与私人利益必须通过可执行行动和代价兑现"
+  ],
+  "ending_change": "李修远提前到包间，左手边为周晋留下的座位，等待公开接待",
+  "next_pressure": "周晋进入包间后被集体敬酒和点名",
+  "semantic_review_status": "candidate_primary_source_evidence_v2",
+  "independent_review": "pending",
+  "human_approved": false,
+  "training_eligible": false,
+  "confidence": 0.86,
+  "status": "candidate_first_pass",
+  "notes": "完整非空正文首轮候选；全部非空正文逐章读取，不是抽样；不是独立二审，不进入正式训练库。非空正文行32，含标题非空总行数33。"
+}

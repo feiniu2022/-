@@ -1,0 +1,64 @@
+{
+  "schema_version": "semantic_chapter_card.v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_1695",
+  "chapter_no": 1695,
+  "source_refs": [
+    {
+      "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+      "source_blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+      "start_line": 141627,
+      "end_line": 141709,
+      "read_scope": "full_nonblank_lines"
+    }
+  ],
+  "source_read_scope": "all_nonblank_lines",
+  "review_mode": "primary_source_evidence_audit",
+  "title": "接风",
+  "chapter_goal": "识别周晋资金链异常并阻止他把私人要求变成单独谈判",
+  "protagonist_desire": "守住龙挂沟乡农旅项目资金，维持周晋投资者名义上的体面",
+  "protagonist_choice": "不接受周晋单独吃饭，立即召集项目负责人安排公开接风宴",
+  "obstacle": "周晋故意说要了解项目、拒绝当晚聚餐，真正目的尚未明说且可能涉及两千万资金",
+  "opposing_force": "投资人有出资人的话语权，单独场合更容易提出挪用要求；公开场合则能用集体荣誉约束他",
+  "actions": [
+    "观察周晋从意气风发转为愁眉不展并推断煤炭生意出问题",
+    "安排陈广大通知王永华、金宝及项目人员，改为西燕县多人接风",
+    "转移苏子莹注意力到母亲看房和父亲态度，决定耐心推进"
+  ],
+  "reactions": [
+    "苏子莹对周晋突然关心项目感到疑惑",
+    "陈广大接受安排，周晋则被迫等待次日公开饭局"
+  ],
+  "turning_point": "李修远将周晋的私下会面改造成项目集体接待，提前切断挪钱场景",
+  "gain": "保留接待体面并为公开约束周晋创造条件",
+  "cost": "周晋真实资金缺口仍未核实，关系压力暂时转移而非解决",
+  "relationship_changes": [
+    "李修远与苏子莹围绕家长认可形成共同计划",
+    "李修远把项目班子组织成对周晋的集体约束"
+  ],
+  "information_changes": [
+    "周晋状态明显恶化且刻意想单独谈",
+    "苏启宏态度软化但仍未明确支持"
+  ],
+  "character_state_changes": [
+    "李修远从被动等要求转为主动设计谈判场景"
+  ],
+  "foreshadowing_created": [
+    "公开接风宴将使周晋无法直接提出挪用资金"
+  ],
+  "foreshadowing_resolved": [
+    "周晋回乡后是否能避开项目集体的问题被安排"
+  ],
+  "world_rules_used": [
+    "基层治理、组织关系与私人利益必须通过可执行行动和代价兑现"
+  ],
+  "ending_change": "李修远把接风宴定在西燕县，等待周晋第二天出现",
+  "next_pressure": "周晋向周利军核查可动用资金并试探挪用",
+  "semantic_review_status": "candidate_primary_source_evidence_v2",
+  "independent_review": "pending",
+  "human_approved": false,
+  "training_eligible": false,
+  "confidence": 0.86,
+  "status": "candidate_first_pass",
+  "notes": "完整非空正文首轮候选；全部非空正文逐章读取，不是抽样；不是独立二审，不进入正式训练库。非空正文行40，含标题非空总行数41。"
+}

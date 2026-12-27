@@ -1,0 +1,64 @@
+{
+  "schema_version": "semantic_chapter_card.v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_1710",
+  "chapter_no": 1710,
+  "source_refs": [
+    {
+      "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+      "source_blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+      "start_line": 142788,
+      "end_line": 142866,
+      "read_scope": "full_nonblank_lines"
+    }
+  ],
+  "source_read_scope": "all_nonblank_lines",
+  "review_mode": "primary_source_evidence_audit",
+  "title": "没时间，要去谈工作",
+  "chapter_goal": "让黎瑶接受新权力安排并把周晋资金谈判置于家庭关系之上",
+  "protagonist_desire": "在周末见周晋前保持界岭乡执行支持，并取得苏子莹对拒绝挪钱的明确立场",
+  "protagonist_choice": "黎瑶拒绝刘书记的提前庆祝去见李修远；李修远向苏子莹坦白周晋可能缺钱并准备先听其诉求",
+  "obstacle": "刘书记想在离任前安排亲信，周晋有亲戚关系且可能要求抽走建设资金",
+  "opposing_force": "黎瑶需要向名义上的现任书记交代，却把真正的政治效忠放在李修远一边；李修远要平衡亲情和公共资金",
+  "actions": [
+    "刘书记告知黎瑶自己已推荐她并试图约小范围庆祝、安排人事",
+    "黎瑶以去龙挂沟乡谈工作为由拒绝，准备给李修远送礼表忠",
+    "李修远告诉苏子莹周晋可能缺钱，苏子莹明确反对挪用乡里建设资金"
+  ],
+  "reactions": [
+    "刘书记意识到界岭乡还未换届就已被李修远影响",
+    "苏子莹主动表示可以把责任推给自己，支持守住龙挂沟乡发展资金"
+  ],
+  "turning_point": "黎瑶公开选择李修远而非现任书记，苏子莹也把家庭亲情边界划到公共资金之外",
+  "gain": "李修远获得黎瑶和苏子莹两端的支持，周晋谈判前立场更稳",
+  "cost": "刘书记怨气积累，周晋亲戚关系使拒绝资金请求仍可能伤害家庭关系",
+  "relationship_changes": [
+    "黎瑶对李修远的效忠超过对现任书记的礼节",
+    "李修远与苏子莹形成共同守住项目资金的家庭同盟"
+  ],
+  "information_changes": [
+    "周晋次日上午到黄塬县，确实要单独谈事",
+    "苏子莹认为周晋缺钱不构成动用乡里专款的理由"
+  ],
+  "character_state_changes": [
+    "李修远把政治支持、家庭支持和项目守账整合成周末谈判准备"
+  ],
+  "foreshadowing_created": [
+    "周六周晋将正式提出资金要求"
+  ],
+  "foreshadowing_resolved": [
+    "黎瑶是否站在两乡合作一边、苏子莹是否反对挪钱均得到明确答案"
+  ],
+  "world_rules_used": [
+    "基层治理、组织关系与私人利益必须通过可执行行动和代价兑现"
+  ],
+  "ending_change": "李修远决定先单独见周晋，再根据其诉求处理，不预先承诺",
+  "next_pressure": "周晋带着资金危机到来，项目账户和亲情将正面冲突",
+  "semantic_review_status": "candidate_primary_source_evidence_v2",
+  "independent_review": "pending",
+  "human_approved": false,
+  "training_eligible": false,
+  "confidence": 0.86,
+  "status": "candidate_first_pass",
+  "notes": "完整非空正文首轮候选；全部非空正文逐章读取，不是抽样；不是独立二审，不进入正式训练库。非空正文行38，含标题非空总行数39。"
+}

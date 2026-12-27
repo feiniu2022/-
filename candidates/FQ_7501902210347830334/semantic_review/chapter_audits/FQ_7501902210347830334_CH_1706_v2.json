@@ -1,0 +1,65 @@
+{
+  "schema_version": "semantic_chapter_card.v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_1706",
+  "chapter_no": 1706,
+  "source_refs": [
+    {
+      "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+      "source_blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+      "start_line": 142476,
+      "end_line": 142552,
+      "read_scope": "full_nonblank_lines"
+    }
+  ],
+  "source_read_scope": "all_nonblank_lines",
+  "review_mode": "primary_source_evidence_audit",
+  "title": "谁让他原则性这么灵活呢？",
+  "chapter_goal": "兑现与林海洲的交换并把高铁跨乡合作转为组织上的稳定支持",
+  "protagonist_desire": "让黎瑶在界岭乡掌握更大权力，确保高铁站建设配合不受当地政治阻力影响",
+  "protagonist_choice": "接受林海洲的停工命令，用黎瑶升迁作为代价承诺处理周晋，并把要求传给黎瑶",
+  "obstacle": "林海洲反悔或拖延提拔，黎瑶在界岭乡的口碑与县里关系已恶化",
+  "opposing_force": "李修远要靠政治承诺维持多个项目，却无法直接控制西燕县组织程序",
+  "actions": [
+    "向林海洲保证无论付出代价都压住周晋",
+    "要求停工必须落实，随后让陈广大转向张五星投资接触",
+    "电话通知黎瑶见面，准备把书记提拔消息交给她"
+  ],
+  "reactions": [
+    "林海洲阴沉答应并将执行交给王安",
+    "陈广大收到安排并确认工地已停工",
+    "黎瑶在乡政府门口等候李修远"
+  ],
+  "turning_point": "李修远把一次工程谈判所得的组织承诺转成界岭乡的未来权力布局",
+  "gain": "配套广场停工落实，黎瑶升迁获得林海洲口头承诺",
+  "cost": "周晋的资金危机仍未解决，李修远对林海洲的承诺缺乏正式文件控制",
+  "relationship_changes": [
+    "李修远与黎瑶建立更强的政治互惠",
+    "林海洲与王安形成代办提拔的执行链"
+  ],
+  "information_changes": [
+    "林海洲原则可被工程风险和调查威胁撬动",
+    "黎瑶在乡里已受到冷落，升迁将改变权力结构"
+  ],
+  "character_state_changes": [
+    "李修远在跨县项目中形成以交换换取控制力的策略"
+  ],
+  "foreshadowing_created": [
+    "黎瑶即将被告知书记职位，刘书记将被要求参与组织背书"
+  ],
+  "foreshadowing_resolved": [
+    "林海洲是否会下令停工的问题已完成"
+  ],
+  "world_rules_used": [
+    "基层治理、组织关系与私人利益必须通过可执行行动和代价兑现"
+  ],
+  "ending_change": "李修远到达界岭乡并准备告诉黎瑶她将更进一步",
+  "next_pressure": "黎瑶得知书记提拔并承诺配合高铁",
+  "semantic_review_status": "candidate_primary_source_evidence_v2",
+  "independent_review": "pending",
+  "human_approved": false,
+  "training_eligible": false,
+  "confidence": 0.86,
+  "status": "candidate_first_pass",
+  "notes": "完整非空正文首轮候选；全部非空正文逐章读取，不是抽样；不是独立二审，不进入正式训练库。非空正文行37，含标题非空总行数38。"
+}

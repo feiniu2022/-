@@ -1,0 +1,64 @@
+{
+  "schema_version": "semantic_chapter_card.v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_1702",
+  "chapter_no": 1702,
+  "source_refs": [
+    {
+      "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+      "source_blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+      "start_line": 142158,
+      "end_line": 142228,
+      "read_scope": "full_nonblank_lines"
+    }
+  ],
+  "source_read_scope": "all_nonblank_lines",
+  "review_mode": "primary_source_evidence_audit",
+  "title": "另外一个思路",
+  "chapter_goal": "在周晋可能抽走项目资金前建立账户防线并寻找替代投资者",
+  "protagonist_desire": "守住农旅项目专款，同时保留与周晋体面解决的空间",
+  "protagonist_choice": "要求陈广大逐笔专款专用，并让他接触五星煤矿老板张五星作为潜在新股东",
+  "obstacle": "周晋来自省城、关系背景深，直接撕破脸可能影响项目合作；替代投资者的资金和意愿未核实",
+  "opposing_force": "项目需要现金流，股权更换会动摇掌舵结构，但不换股又可能被周晋拖住",
+  "actions": [
+    "李修远把周末单独会面解释为资金风险并要求陈广大联系银行",
+    "陈广大提出煤炭老板入股以替换周晋部分股份",
+    "李修远要求先核实张五星企业和可投入金额，不直接表态"
+  ],
+  "reactions": [
+    "陈广大承认周晋资金危机难以解释但接受防守任务",
+    "李修远在亲情与项目未来之间选择先做准备"
+  ],
+  "turning_point": "守账策略从单纯拒绝周晋扩展为准备股权和资金替代方案",
+  "gain": "专用账户获得明确执行要求，潜在一千万元级投资者浮出水面",
+  "cost": "股东更换可能影响项目稳定，周晋真实动机和债务规模仍未知",
+  "relationship_changes": [
+    "李修远与陈广大形成资金防线",
+    "陈广大与张五星之间建立待核实的投资通道"
+  ],
+  "information_changes": [
+    "张五星是中心镇五星煤矿老板，可能拿出约一千万元",
+    "周晋周末将回黄塬县单独谈事"
+  ],
+  "character_state_changes": [
+    "李修远从守住既有资金转为主动配置替代资本"
+  ],
+  "foreshadowing_created": [
+    "王万禾将进一步接触张五星并汇报结果"
+  ],
+  "foreshadowing_resolved": [
+    "周晋风险是否需要银行和账户层面防范的问题"
+  ],
+  "world_rules_used": [
+    "基层治理、组织关系与私人利益必须通过可执行行动和代价兑现"
+  ],
+  "ending_change": "陈广大说明西燕县高铁站配套广场仍在冬季施工",
+  "next_pressure": "李修远亲自到东大地查看并前往西燕县政府",
+  "semantic_review_status": "candidate_primary_source_evidence_v2",
+  "independent_review": "pending",
+  "human_approved": false,
+  "training_eligible": false,
+  "confidence": 0.86,
+  "status": "candidate_first_pass",
+  "notes": "完整非空正文首轮候选；全部非空正文逐章读取，不是抽样；不是独立二审，不进入正式训练库。非空正文行34，含标题非空总行数35。"
+}

@@ -1,0 +1,64 @@
+{
+  "schema_version": "semantic_chapter_card.v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_1694",
+  "chapter_no": 1694,
+  "source_refs": [
+    {
+      "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+      "source_blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+      "start_line": 141542,
+      "end_line": 141626,
+      "read_scope": "full_nonblank_lines"
+    }
+  ],
+  "source_read_scope": "all_nonblank_lines",
+  "review_mode": "primary_source_evidence_audit",
+  "title": "历史会记住",
+  "chapter_goal": "在节日期间完成基层巡查并把红色教育基地申报纳入班子工作",
+  "protagonist_desire": "确保秋收防火无事故，同时把黄土沟战斗遗址转化为可持续的教育项目",
+  "protagonist_choice": "不提前惊动村干部，随机检查派出所和村庄，再借马怀峰资料启动红色教育基地申报",
+  "obstacle": "秋收期间村干部都在务农，乡里道路施工影响巡查，红色基地需要跨层级资料、评估和设施建设",
+  "opposing_force": "基层日常工作与节日休息不应被书记的到访过度打扰，项目申报又不能只停留在口号",
+  "actions": [
+    "检查乡派出所值班表并随机走访两个村的防火和秸秆焚烧情况",
+    "到黄土沟与马怀峰整理战斗事迹，安排梁丽负责资料并报县委宣传部",
+    "夜访东大地工地和村庄饭店，观察建设对生活的实际影响"
+  ],
+  "reactions": [
+    "梁丽接受资料整理和申报责任",
+    "魏保国得知后承诺支持，但李修远拒绝农忙时留饭"
+  ],
+  "turning_point": "把一次节日巡查转成以遗址、资料、培训场所为一体的红色教育基地计划",
+  "gain": "防火工作得到现场核验，申报工作有明确责任人和时限",
+  "cost": "基地建设还需县市支持、房屋和长期运营，不能立即见效",
+  "relationship_changes": [
+    "李修远把梁丽纳入宣传项目责任链",
+    "乡党委与黄土沟村围绕历史资源形成合作"
+  ],
+  "information_changes": [
+    "村干部农忙期间不适合被临时接待",
+    "红色基地需要从资料整理逐级上报并配套建设"
+  ],
+  "character_state_changes": [
+    "李修远保持不扰民的巡查作风，同时开始用文化项目延伸发展规划"
+  ],
+  "foreshadowing_created": [
+    "梁丽下月提交资料，县级评估和后续市级申报"
+  ],
+  "foreshadowing_resolved": [
+    "节日期间乡里防火值班是否落实的问题"
+  ],
+  "world_rules_used": [
+    "基层治理、组织关系与私人利益必须通过可执行行动和代价兑现"
+  ],
+  "ending_change": "李修远在夜色中看见东大地项目轮廓，乡里变化被具体化",
+  "next_pressure": "国庆收尾，周晋回乡且资金动机开始显露",
+  "semantic_review_status": "candidate_primary_source_evidence_v2",
+  "independent_review": "pending",
+  "human_approved": false,
+  "training_eligible": false,
+  "confidence": 0.86,
+  "status": "candidate_first_pass",
+  "notes": "完整非空正文首轮候选；全部非空正文逐章读取，不是抽样；不是独立二审，不进入正式训练库。非空正文行41，含标题非空总行数42。"
+}

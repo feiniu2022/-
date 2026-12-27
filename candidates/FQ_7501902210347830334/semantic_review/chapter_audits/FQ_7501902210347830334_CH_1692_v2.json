@@ -1,0 +1,64 @@
+{
+  "schema_version": "semantic_chapter_card.v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_1692",
+  "chapter_no": 1692,
+  "source_refs": [
+    {
+      "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+      "source_blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+      "start_line": 141369,
+      "end_line": 141458,
+      "read_scope": "full_nonblank_lines"
+    }
+  ],
+  "source_read_scope": "all_nonblank_lines",
+  "review_mode": "primary_source_evidence_audit",
+  "title": "你但凡叫的没这么亲切，我就相信你",
+  "chapter_goal": "处理朱晓琳初次见面后的越界表态，并争取苏启宏把反对转为有限接受",
+  "protagonist_desire": "让苏启宏接受女儿的恋情，同时把李修远的家庭普通解释成低风险",
+  "protagonist_choice": "承认自己祝两人越来越好并邀请李修远到家，随后用女儿意愿和家庭利益说服丈夫",
+  "obstacle": "夫妻原先约定只考察、不支持，苏启宏认为妻子已经替全家做了决定",
+  "opposing_force": "苏启宏担心李修远知道家庭背景后另有企图，朱晓琳则以亲情和现场氛围压过程序",
+  "actions": [
+    "朱晓琳承认祝两人越来越好并邀请来家坐坐",
+    "苏启宏指出这已是旗帜鲜明的支持并追问司机和家庭情况",
+    "朱晓琳把李家普通、父母本分重新包装成不会拖累苏家的优点"
+  ],
+  "reactions": [
+    "苏启宏被妻女的情绪和道理夹击，承认普通家庭可能减少攀附风险",
+    "朱晓琳坚持不反对也不想反对，继续称呼李修远为修远"
+  ],
+  "turning_point": "原本的‘不支持不反对’家庭协议被朱晓琳实际改写为接受并继续接触",
+  "gain": "苏启宏态度出现松动，至少不再坚持立即阻止",
+  "cost": "父亲仍保留对李修远动机和家庭背景的怀疑",
+  "relationship_changes": [
+    "朱晓琳与苏子莹共同站到恋情一边",
+    "苏启宏与妻子形成家庭内部的立场拉扯"
+  ],
+  "information_changes": [
+    "司机是李修远安排的人员且他主动避嫌未送到家",
+    "苏家认为李家普通本分既是条件弱点也可能是风险较低"
+  ],
+  "character_state_changes": [
+    "李修远在苏家获得母亲背书，但父亲审查尚未开始"
+  ],
+  "foreshadowing_created": [
+    "苏启宏将等待正式见面并继续核验李修远"
+  ],
+  "foreshadowing_resolved": [
+    "朱晓琳是否会反对女儿恋情的问题被解决为不反对"
+  ],
+  "world_rules_used": [
+    "基层治理、组织关系与私人利益必须通过可执行行动和代价兑现"
+  ],
+  "ending_change": "苏启宏只能接受妻子已被说服，转而等待下一次正式接触",
+  "next_pressure": "李修远在确认母女安全后处理保密和返程",
+  "semantic_review_status": "candidate_primary_source_evidence_v2",
+  "independent_review": "pending",
+  "human_approved": false,
+  "training_eligible": false,
+  "confidence": 0.86,
+  "status": "candidate_first_pass",
+  "notes": "完整非空正文首轮候选；全部非空正文逐章读取，不是抽样；不是独立二审，不进入正式训练库。非空正文行43，含标题非空总行数44。"
+}
