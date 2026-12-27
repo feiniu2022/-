@@ -1,0 +1,36 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_1540",
+  "chapter_no": 1540,
+  "chapter_key": "chapter_1540",
+  "title": "该杀！",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 116832,
+    "end_line": 116920
+  },
+  "version": "book06.semantic.v2",
+  "visibility": "author_visible",
+  "confidence": "moderate_pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "秦峰批评袁波和背后问题，认为腐败必须承担责任，不接受把美好生活当遮羞布。",
+  "protagonist_goal": "处理“该杀！”对应的情感、制度或发展压力",
+  "protagonist_choice": "把情感代价转成制度边界和人事规则",
+  "obstacle": "秦峰批评袁波和背后问题",
+  "causal_chain": [
+    "秦峰批评袁波和背后问题",
+    "把情感代价转成制度边界和人事规则",
+    "不接受把美好生活当遮羞布"
+  ],
+  "ending_change": "不接受把美好生活当遮羞布",
+  "cost_or_constraint": "本章选择带来情感、制度或发展代价，需以后续证据核验",
+  "next_pressure": "下一章继续处理宜安的规则建设、人事安排或产业发展",
+  "generalizable_rule_candidate": "让情感、制度与发展线彼此产生后果，避免角色在不同线索间无缝无代价切换",
+  "not_for_training": true
+}
