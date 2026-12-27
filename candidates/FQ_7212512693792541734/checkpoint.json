@@ -1,0 +1,15 @@
+{
+  "schema_version": "checkpoint.v2",
+  "book_id": "FQ_7212512693792541734",
+  "source_blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+  "repaired_manifest_parts": [
+    "chapter_manifest_rebuilt_missing_0799_1308.jsonl",
+    "chapter_manifest_rebuilt_missing_1309_1818.jsonl",
+    "chapter_manifest_rebuilt_missing_1819_2328.jsonl",
+    "chapter_manifest_rebuilt_missing_2329_2838.jsonl"
+  ],
+  "repaired_chapters": 2040,
+  "semantic_chapter_cards": 0,
+  "status": "manifest_repaired_semantic_pending",
+  "updated_at": "2026-12-27T14:17:03.557Z"
+}

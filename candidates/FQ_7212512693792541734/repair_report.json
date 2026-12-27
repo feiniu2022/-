@@ -1,0 +1,45 @@
+{
+  "schema_version": "chapter_manifest_repair_report.v1",
+  "book_id": "FQ_7212512693792541734",
+  "source": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "5b1f8a5773e67ddb0aa11c18eef9ae29d080eef7",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "bytes": 21361981,
+    "source_sha256": "6e4ab8f18a6fcf74ff4475d4c2009bda74625bbaf6409010632401c112b89474"
+  },
+  "parse": {
+    "headings_found": 3632,
+    "unique_chapters": 3632,
+    "range": "1-3632",
+    "missing_range_rebuilt": "799-2838",
+    "rebuilt_count": 2040,
+    "duplicate_numbers": 0
+  },
+  "existing_artifact": {
+    "path": "books/FQ_7212512693792541734/chapter_manifest.jsonl",
+    "blob_sha": "b221cb26849a67b9301fad64ede77b53abf1ae7a",
+    "physical_bytes": 1048607,
+    "omitted_marker": "... 1346317 bytes omitted ...",
+    "missing_complete_records": "799-2837",
+    "corrupt_record": "2838"
+  },
+  "outputs": {
+    "parts": [
+      "chapter_manifest_rebuilt_missing_0799_1308.jsonl",
+      "chapter_manifest_rebuilt_missing_1309_1818.jsonl",
+      "chapter_manifest_rebuilt_missing_1819_2328.jsonl",
+      "chapter_manifest_rebuilt_missing_2329_2838.jsonl"
+    ],
+    "part_count": 4,
+    "records": 2040,
+    "raw_text_copied": false
+  },
+  "semantic_cards": {
+    "status": "not_generated",
+    "reason": "manifest repair only; GPT-6.2 semantic review remains pending"
+  },
+  "status": "manifest_repaired_semantic_pending",
+  "updated_at": "2026-12-27T14:17:03.557Z"
+}
