@@ -1,0 +1,54 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_2324",
+  "chapter_no": 2324,
+  "chapter_key": "chapter_2324",
+  "title": "喝醉的秦峰",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 183076,
+    "end_line": 183196
+  },
+  "version": "book06.semantic.v2.full_coverage",
+  "visibility": "author_visible",
+  "confidence": "pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "主角与洪月相见，交流工作和生活，因情绪与酒意而失控；周茜主动向洪月说明主角即将去沙洲及自己的态度，形成三人之间罕见的透明沟通。",
+  "protagonist_goal": "在旧情告别中承认感情存在但不破坏婚姻边界",
+  "protagonist_choice": "允许周茜向洪月说明安排，自己在洪月处短暂停留而不重新承诺",
+  "obstacle": "旧情、酒后脆弱和婚姻边界的多方情绪",
+  "causal_chain": [
+    "旧情、酒后脆弱和婚姻边界的多方情绪",
+    "允许周茜向洪月说明安排，自己在洪月处短暂停留而不重新承诺",
+    "三人关系从隐瞒转为可见边界，洪月得到尊重但也明确主角不会回到旧关系"
+  ],
+  "ending_change": "三人关系从隐瞒转为可见边界，洪月得到尊重但也明确主角不会回到旧关系",
+  "cost_or_constraint": "本批已完整读取章节源文首轮；抽象卡不复制原文，仍待独立二审与人工复核。",
+  "next_pressure": "主角将带着未完成的情绪进入沙洲任务",
+  "generalizable_rule_candidate": "三角关系的成熟处理来自透明边界而非互相欺骗",
+  "coverage_method": "full_source_chapter_read_first_pass",
+  "source_read_coverage": 1,
+  "source_lines_read": 121,
+  "source_chars_read": 2387,
+  "source_blocks": [
+    {
+      "start_line": 183076,
+      "end_line": 183196,
+      "status": "read_and_analyzed_first_pass"
+    }
+  ],
+  "evidence_refs": [
+    {
+      "start_line": 183076,
+      "end_line": 183196,
+      "abstract_evidence": "完整章节正文已读取；本卡依据章节全段的起始状态、行动选择、对抗反应与结束状态抽象。"
+    }
+  ],
+  "not_for_training": true
+}

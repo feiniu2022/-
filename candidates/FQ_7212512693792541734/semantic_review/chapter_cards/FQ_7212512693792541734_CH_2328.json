@@ -1,0 +1,54 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_2328",
+  "chapter_no": 2328,
+  "chapter_key": "chapter_2328",
+  "title": "这是政治任务",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 183486,
+    "end_line": 183592
+  },
+  "version": "book06.semantic.v2.full_coverage",
+  "visibility": "author_visible",
+  "confidence": "pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "洪部长明确沙洲任务将由上级专案组支撑，主角负责进入地方掌握情况并提供内部支持；任命同时是危险工作和职业机会。",
+  "protagonist_goal": "把个人任命嵌入专案组协作而不是单人英雄行动",
+  "protagonist_choice": "接受政治任务框架，等待明确协作和支持，不把任命当作个人荣誉",
+  "obstacle": "地方铁板一块、专案组介入困难和主角的人身风险",
+  "causal_chain": [
+    "地方铁板一块、专案组介入困难和主角的人身风险",
+    "接受政治任务框架，等待明确协作和支持，不把任命当作个人荣誉",
+    "主角获得上级授权与资源预期，任务边界由“去当市长”转为“为调查打开内部入口”"
+  ],
+  "ending_change": "主角获得上级授权与资源预期，任务边界由“去当市长”转为“为调查打开内部入口”",
+  "cost_or_constraint": "本批已完整读取章节源文首轮；抽象卡不复制原文，仍待独立二审与人工复核。",
+  "next_pressure": "他必须协调家人与地方工作，并面对何时公开任务目的",
+  "generalizable_rule_candidate": "复杂治理任务需要明确协作结构和信息边界",
+  "coverage_method": "full_source_chapter_read_first_pass",
+  "source_read_coverage": 1,
+  "source_lines_read": 107,
+  "source_chars_read": 2352,
+  "source_blocks": [
+    {
+      "start_line": 183486,
+      "end_line": 183592,
+      "status": "read_and_analyzed_first_pass"
+    }
+  ],
+  "evidence_refs": [
+    {
+      "start_line": 183486,
+      "end_line": 183592,
+      "abstract_evidence": "完整章节正文已读取；本卡依据章节全段的起始状态、行动选择、对抗反应与结束状态抽象。"
+    }
+  ],
+  "not_for_training": true
+}

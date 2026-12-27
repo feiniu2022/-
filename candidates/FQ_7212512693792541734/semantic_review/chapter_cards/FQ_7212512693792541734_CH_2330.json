@@ -1,0 +1,54 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_2330",
+  "chapter_no": 2330,
+  "chapter_key": "chapter_2330",
+  "title": "张盈盈的电话",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 183696,
+    "end_line": 183794
+  },
+  "version": "book06.semantic.v2.full_coverage",
+  "visibility": "author_visible",
+  "confidence": "pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "主角回到沙洲后受到当地官员迎接，并接到张盈盈电话；旧情记忆和新的政治任务并存，主角在复杂心情中前往见她。",
+  "protagonist_goal": "在接管新地方前处理一段旧关系带来的情绪干扰",
+  "protagonist_choice": "不回避张盈盈的联系，选择见面但仍需保持婚姻与任务边界",
+  "obstacle": "新岗位压力、旧情回忆和婚姻承诺同时出现",
+  "causal_chain": [
+    "新岗位压力、旧情回忆和婚姻承诺同时出现",
+    "不回避张盈盈的联系，选择见面但仍需保持婚姻与任务边界",
+    "主角的任务线被旧关系短暂牵引，过去未清的情绪可能影响新阶段判断"
+  ],
+  "ending_change": "主角的任务线被旧关系短暂牵引，过去未清的情绪可能影响新阶段判断",
+  "cost_or_constraint": "本批已完整读取章节源文首轮；抽象卡不复制原文，仍待独立二审与人工复核。",
+  "next_pressure": "见面将暴露张盈盈为何重新联系以及她与沙洲的关联",
+  "generalizable_rule_candidate": "新篇章开局可用旧关系触发人物脆弱面，但要服务当前主线",
+  "coverage_method": "full_source_chapter_read_first_pass",
+  "source_read_coverage": 1,
+  "source_lines_read": 99,
+  "source_chars_read": 2259,
+  "source_blocks": [
+    {
+      "start_line": 183696,
+      "end_line": 183794,
+      "status": "read_and_analyzed_first_pass"
+    }
+  ],
+  "evidence_refs": [
+    {
+      "start_line": 183696,
+      "end_line": 183794,
+      "abstract_evidence": "完整章节正文已读取；本卡依据章节全段的起始状态、行动选择、对抗反应与结束状态抽象。"
+    }
+  ],
+  "not_for_training": true
+}

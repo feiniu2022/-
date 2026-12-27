@@ -1,0 +1,54 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_2322",
+  "chapter_no": 2322,
+  "chapter_key": "chapter_2322",
+  "title": "去看看洪月",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 182856,
+    "end_line": 182964
+  },
+  "version": "book06.semantic.v2.full_coverage",
+  "visibility": "author_visible",
+  "confidence": "pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "主角向组织正式表达愿意去沙洲，办理离职交接并向朋友告别；他探望洪月，准备把未决关系在出发前放回真实生活。",
+  "protagonist_goal": "在出发前完成工作交接、人际告别与旧情边界确认",
+  "protagonist_choice": "接受调动并安排向重要同事和朋友告别，而不是带着未完关系直接离开",
+  "obstacle": "职业离开、洪月旧情和家人等待叠加",
+  "causal_chain": [
+    "职业离开、洪月旧情和家人等待叠加",
+    "接受调动并安排向重要同事和朋友告别，而不是带着未完关系直接离开",
+    "主角从选择阶段进入不可逆的出发状态，洪月的生活也因他的离开获得新位置"
+  ],
+  "ending_change": "主角从选择阶段进入不可逆的出发状态，洪月的生活也因他的离开获得新位置",
+  "cost_or_constraint": "本批已完整读取章节源文首轮；抽象卡不复制原文，仍待独立二审与人工复核。",
+  "next_pressure": "老领导和洪月的对话会影响他对过去关系的理解",
+  "generalizable_rule_candidate": "离开前的告别应改变关系状态，而不是重复表白",
+  "coverage_method": "full_source_chapter_read_first_pass",
+  "source_read_coverage": 1,
+  "source_lines_read": 109,
+  "source_chars_read": 2353,
+  "source_blocks": [
+    {
+      "start_line": 182856,
+      "end_line": 182964,
+      "status": "read_and_analyzed_first_pass"
+    }
+  ],
+  "evidence_refs": [
+    {
+      "start_line": 182856,
+      "end_line": 182964,
+      "abstract_evidence": "完整章节正文已读取；本卡依据章节全段的起始状态、行动选择、对抗反应与结束状态抽象。"
+    }
+  ],
+  "not_for_training": true
+}

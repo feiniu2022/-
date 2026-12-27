@@ -1,0 +1,54 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_2326",
+  "chapter_no": 2326,
+  "chapter_key": "chapter_2326",
+  "title": "何国华“私自行动”",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 183308,
+    "end_line": 183396
+  },
+  "version": "book06.semantic.v2.full_coverage",
+  "visibility": "author_visible",
+  "confidence": "pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "主角抵达沙洲后被当地干部热情迎接，随后按组织安排前往北京接受任务说明；地方表面礼遇与中央对沙洲的高度警惕并置。",
+  "protagonist_goal": "在陌生地方先观察礼遇背后的权力结构并弄清上级任务",
+  "protagonist_choice": "接受当地接待但不立即表态，同时按要求赴北京听取说明",
+  "obstacle": "地方官员的表面服从、中央任务和未知利益网络",
+  "causal_chain": [
+    "地方官员的表面服从、中央任务和未知利益网络",
+    "接受当地接待但不立即表态，同时按要求赴北京听取说明",
+    "主角尚未正式掌权就感到地方与上级之间的信息错位，沙洲的风险被进一步确认"
+  ],
+  "ending_change": "主角尚未正式掌权就感到地方与上级之间的信息错位，沙洲的风险被进一步确认",
+  "cost_or_constraint": "本批已完整读取章节源文首轮；抽象卡不复制原文，仍待独立二审与人工复核。",
+  "next_pressure": "部长会说明立新集团和地方保护关系",
+  "generalizable_rule_candidate": "观察接待秩序能帮助主角识别地方权力结构，但不能替代调查",
+  "coverage_method": "full_source_chapter_read_first_pass",
+  "source_read_coverage": 1,
+  "source_lines_read": 89,
+  "source_chars_read": 2246,
+  "source_blocks": [
+    {
+      "start_line": 183308,
+      "end_line": 183396,
+      "status": "read_and_analyzed_first_pass"
+    }
+  ],
+  "evidence_refs": [
+    {
+      "start_line": 183308,
+      "end_line": 183396,
+      "abstract_evidence": "完整章节正文已读取；本卡依据章节全段的起始状态、行动选择、对抗反应与结束状态抽象。"
+    }
+  ],
+  "not_for_training": true
+}

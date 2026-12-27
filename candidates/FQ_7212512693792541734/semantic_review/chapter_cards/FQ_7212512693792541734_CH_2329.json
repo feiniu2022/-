@@ -1,0 +1,54 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_2329",
+  "chapter_no": 2329,
+  "chapter_key": "chapter_2329",
+  "title": "帮我劝劝她",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 183593,
+    "end_line": 183695
+  },
+  "version": "book06.semantic.v2.full_coverage",
+  "visibility": "author_visible",
+  "confidence": "pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "胡光祥说明组织尊重家庭选择，但把沙洲任务交给主角；主角承认自己没底，却最终接受责任和组织信任。",
+  "protagonist_goal": "在家庭自主选择与政治责任之间确认是否承担任务",
+  "protagonist_choice": "承认困难和能力边界，接受胡光祥的信任并准备进入沙洲",
+  "obstacle": "家庭风险、地方保护和组织期待之间的冲突",
+  "causal_chain": [
+    "家庭风险、地方保护和组织期待之间的冲突",
+    "承认困难和能力边界，接受胡光祥的信任并准备进入沙洲",
+    "主角把“我能否完成”转为“我必须以协作完成”，心理从自信转为责任感"
+  ],
+  "ending_change": "主角把“我能否完成”转为“我必须以协作完成”，心理从自信转为责任感",
+  "cost_or_constraint": "本批已完整读取章节源文首轮；抽象卡不复制原文，仍待独立二审与人工复核。",
+  "next_pressure": "回到沙洲后会面对地方干部与核心企业的第一轮接触",
+  "generalizable_rule_candidate": "接受任务时保留恐惧和求助空间，能增加可信度",
+  "coverage_method": "full_source_chapter_read_first_pass",
+  "source_read_coverage": 1,
+  "source_lines_read": 103,
+  "source_chars_read": 2430,
+  "source_blocks": [
+    {
+      "start_line": 183593,
+      "end_line": 183695,
+      "status": "read_and_analyzed_first_pass"
+    }
+  ],
+  "evidence_refs": [
+    {
+      "start_line": 183593,
+      "end_line": 183695,
+      "abstract_evidence": "完整章节正文已读取；本卡依据章节全段的起始状态、行动选择、对抗反应与结束状态抽象。"
+    }
+  ],
+  "not_for_training": true
+}

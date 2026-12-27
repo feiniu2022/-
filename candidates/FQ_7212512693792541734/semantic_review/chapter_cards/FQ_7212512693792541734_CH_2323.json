@@ -1,0 +1,54 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_2323",
+  "chapter_no": 2323,
+  "chapter_key": "chapter_2323",
+  "title": "老领导肖汉文",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 182965,
+    "end_line": 183075
+  },
+  "version": "book06.semantic.v2.full_coverage",
+  "visibility": "author_visible",
+  "confidence": "pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "主角探望老领导肖汉文，承诺帮助解决其职业问题，同时前往洪月住所；他把职业资源用于照顾旧关系，却保持不居功。",
+  "protagonist_goal": "在出发前处理老领导请求并与洪月完成最后一次平静会面",
+  "protagonist_choice": "承诺在合适时机帮忙，并接受洪月对生活现状的说明",
+  "obstacle": "人情请求、旧领导期待和主角即将远行",
+  "causal_chain": [
+    "人情请求、旧领导期待和主角即将远行",
+    "承诺在合适时机帮忙，并接受洪月对生活现状的说明",
+    "主角把过去的组织关系转为温和的互助责任，洪月的生活状态被重新确认"
+  ],
+  "ending_change": "主角把过去的组织关系转为温和的互助责任，洪月的生活状态被重新确认",
+  "cost_or_constraint": "本批已完整读取章节源文首轮；抽象卡不复制原文，仍待独立二审与人工复核。",
+  "next_pressure": "告别将进入更私人、更情绪化的阶段",
+  "generalizable_rule_candidate": "帮助旧人要给出可兑现承诺，不制造新的依赖",
+  "coverage_method": "full_source_chapter_read_first_pass",
+  "source_read_coverage": 1,
+  "source_lines_read": 111,
+  "source_chars_read": 2308,
+  "source_blocks": [
+    {
+      "start_line": 182965,
+      "end_line": 183075,
+      "status": "read_and_analyzed_first_pass"
+    }
+  ],
+  "evidence_refs": [
+    {
+      "start_line": 182965,
+      "end_line": 183075,
+      "abstract_evidence": "完整章节正文已读取；本卡依据章节全段的起始状态、行动选择、对抗反应与结束状态抽象。"
+    }
+  ],
+  "not_for_training": true
+}
