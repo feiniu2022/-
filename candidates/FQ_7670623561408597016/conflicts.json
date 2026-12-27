@@ -1,0 +1,55 @@
+{
+  "book_id": "FQ_7670623561408597016",
+  "conflict_types": [
+    {
+      "type": "career_choice",
+      "count": 163,
+      "description": "个人志向与组织、导师或既有路径预期的张力",
+      "status": "active_or_recurring"
+    },
+    {
+      "type": "governance",
+      "count": 58,
+      "description": "群众需求、行政资源与执行能力之间的矛盾",
+      "status": "active_or_recurring"
+    },
+    {
+      "type": "discipline",
+      "count": 117,
+      "description": "公开治理与地方关系网络、遮掩或利益链的对抗",
+      "status": "active_or_recurring"
+    },
+    {
+      "type": "personnel",
+      "count": 263,
+      "description": "制度安排与个人关系、派系或执行惯性的冲突",
+      "status": "active_or_recurring"
+    },
+    {
+      "type": "relationship",
+      "count": 32,
+      "description": "私人情感、信任与事业判断相互牵制",
+      "status": "active_or_recurring"
+    },
+    {
+      "type": "development",
+      "count": 168,
+      "description": "发展目标与资金、审批、部门协同或利益分配的摩擦",
+      "status": "active_or_recurring"
+    },
+    {
+      "type": "public_culture",
+      "count": 28,
+      "description": "城市口碑与商家逐利、管理漏洞之间的矛盾",
+      "status": "active_or_recurring"
+    }
+  ],
+  "dominant_conflicts": [
+    "career_choice",
+    "governance",
+    "development",
+    "personnel",
+    "discipline"
+  ],
+  "note": "冲突分类为抽象标签，不等同于完整情节判定；未自动推断未写出的终局。"
+}

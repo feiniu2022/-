@@ -1,0 +1,37 @@
+{
+  "book_id": "FQ_7670623561408597016",
+  "items": [
+    {
+      "id": "f01",
+      "type": "career_path",
+      "planted_chapters": [
+        1,
+        2,
+        3
+      ],
+      "description": "主角主动改换中央机关路径、选择基层赛道，构成全书长期职业与价值选择母题",
+      "payoff_chapters": [],
+      "status": "ongoing_unresolved"
+    },
+    {
+      "id": "f02",
+      "type": "governance_capacity",
+      "planted_chapters": [
+        1,
+        2
+      ],
+      "description": "主角的高学历、重生经验与治理判断能否转化为真实执行能力",
+      "payoff_chapters": [],
+      "status": "recurring_question"
+    },
+    {
+      "id": "f03",
+      "type": "power_network",
+      "planted_chapters": [],
+      "description": "地方项目、部门协作与利益网络的责任边界在后续章节反复暴露",
+      "payoff_chapters": [],
+      "status": "detected_from_recurring_conflict_labels"
+    }
+  ],
+  "method_note": "仅登记可由章节结构支持的长期问题，不把连载中未出现的结局当成既定事实。"
+}

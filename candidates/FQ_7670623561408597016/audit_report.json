@@ -1,0 +1,39 @@
+{
+  "book_id": "FQ_7670623561408597016",
+  "source": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "path": "fulltext/read_urban_daily_都市日常/04_放弃顶级选调，你说想要去乡镇？_7670623561408597016.txt",
+    "ref": "main",
+    "blob_sha": "16b9dc5f2cf5116606fe3f0d7b15c1815282f27d",
+    "source_chars": 654149
+  },
+  "parser": {
+    "heading_pattern": "第N章",
+    "declared_chapters": 280,
+    "parsed_chapters": 280,
+    "min_chapter": 1,
+    "max_chapter": 280,
+    "missing": [],
+    "duplicates": []
+  },
+  "metadata_conflicts": [
+    {
+      "type": "title_alias_conflict",
+      "file_title": "放弃顶级选调，你说想要去乡镇？",
+      "text_title": "开局放弃选调？组织不允许",
+      "resolution": "保留双标题，book_id固定为FQ_7670623561408597016"
+    }
+  ],
+  "abstract_only": {
+    "verbatim_body_saved": false,
+    "full_source_not_copied": true,
+    "unique_dialogue_not_saved": true
+  },
+  "chapter_card_quality": {
+    "cards": 280,
+    "structural_reviewed": 280,
+    "semantic_model_reviewed": 0,
+    "needs_manual_review": 0
+  },
+  "status": "completed_with_metadata_note"
+}

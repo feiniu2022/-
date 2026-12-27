@@ -1,0 +1,47 @@
+{
+  "book_id": "FQ_7670623561408597016",
+  "title": "开局放弃选调？组织不允许",
+  "title_aliases": [
+    "放弃顶级选调，你说想要去乡镇？"
+  ],
+  "author": "我饿饿饿饿饿了",
+  "genre": "都市日常",
+  "tags": [
+    "重生"
+  ],
+  "source_status": "连载",
+  "source_declared_chapters": 280,
+  "parsed_chapters": 280,
+  "source_declared_word_count": 541325,
+  "source_chars": 654149,
+  "source_sha": "16b9dc5f2cf5116606fe3f0d7b15c1815282f27d",
+  "source_repository": "feiniu2022/fanqie-novel-fulltext",
+  "source_path": "fulltext/read_urban_daily_都市日常/04_放弃顶级选调，你说想要去乡镇？_7670623561408597016.txt",
+  "source_ref": "main",
+  "outputs": [
+    "book_manifest.json",
+    "chapter_manifest.jsonl",
+    "chapter_cards.jsonl",
+    "arc_cards.json",
+    "story_dna.json",
+    "character_states.json",
+    "timeline.json",
+    "foreshadowing.json",
+    "conflicts.json",
+    "audit_report.json",
+    "checkpoint.json"
+  ],
+  "metadata_conflicts": [
+    {
+      "type": "title_alias_conflict",
+      "file_title": "放弃顶级选调，你说想要去乡镇？",
+      "text_title": "开局放弃选调？组织不允许",
+      "resolution": "保留双标题，book_id固定为FQ_7670623561408597016"
+    }
+  ],
+  "failed_chapters": [],
+  "needs_review_chapters": [],
+  "status": "completed_with_metadata_note",
+  "distillation_scope": "full source, per-chapter abstract cards, 20-chapter arc cards, book-level synthesis",
+  "copyright_note": "仅存抽象结构与统计，不复制正文；源文件由用户提供的公开仓库引用。"
+}
