@@ -1,0 +1,325 @@
+{
+  "schema_version": "independent_qa.candidate_corrections_0045_0052.v1",
+  "book_id": "FQ_7645556324868049945",
+  "branch": "semantic-review-book07-20261228",
+  "source": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "path": "fulltext/read_urban_daily_都市日常/07_穿书反派，把阴湿女主养成病娇了_7645556324868049945.txt",
+    "ref": "main",
+    "blob_sha": "55ff33f1770bdabaa2d2eb546428e0de4b9931f5",
+    "line_convention": "1-based inclusive"
+  },
+  "original_candidate": {
+    "repository": "feiniu2022/-",
+    "branch": "semantic-review-book07-20261228",
+    "path": "candidates/FQ_7645556324868049945/semantic_review/chunk_0031_0060.jsonl",
+    "commit": "4215d41b450f0586b87f0a1371f0e044b306e6f5",
+    "blob_sha": "cfc0ddbe5a05696fae2824cade400e98e185abad"
+  },
+  "qa_basis": {
+    "repository": "feiniu2022/-",
+    "branch": "semantic-review-book07-20261228",
+    "path": "candidates/FQ_7645556324868049945/independent_qa/source_claim_sample_0031_0060.json",
+    "commit": "63b2d9e1aca5e783d6a8ce2f9649cb79b88ba369",
+    "blob_sha": "ab215019f7d0f0a72da5062d3305641214d4adc0"
+  },
+  "scope": {
+    "correction_candidates": 5,
+    "chapters": [
+      45,
+      49,
+      50,
+      51,
+      52
+    ],
+    "unsupported_replaced": [
+      49,
+      50,
+      51,
+      52
+    ],
+    "partial_revised": [
+      45
+    ],
+    "original_files_overwritten": 0,
+    "training_promotion": false,
+    "full_book_verified": false
+  },
+  "method": "根据独立QA标出的错配章节，回到各自source_range重新抽取抽象事件卡；不复制正文，不改写原候选，不将补丁当成正式训练数据。时间边界跨章时附邻章证据。",
+  "corrections": [
+    {
+      "book_id": "FQ_7645556324868049945",
+      "chapter_id": "FQ_7645556324868049945_CH_0045",
+      "physical_seq": 45,
+      "chapter_title": "相认",
+      "source_ref": {
+        "path": "fulltext/read_urban_daily_都市日常/07_穿书反派，把阴湿女主养成病娇了_7645556324868049945.txt",
+        "ref": "main",
+        "blob_sha": "55ff33f1770bdabaa2d2eb546428e0de4b9931f5",
+        "range": [
+          8507,
+          8673
+        ]
+      },
+      "kind": "temporal_boundary_correction",
+      "issue": "identity_confirmation_overstated",
+      "replace": {
+        "semantic_summary": "祁南把药物和红糖水留给夏柠柒并离开；夏家随后到公寓，以胎记和幼年口琴提供认亲线索，身份核验被启动但本章尚未完成最终确认。",
+        "story_contract": {
+          "goal": "在越界照料后留下可验证的帮助，同时启动女主身世核验",
+          "protagonist_choice": "让女主服药后离开；夏家以胎记和口琴询问身世",
+          "immediate_result": "症状因药效减轻，认亲线从线索核对进入确认阶段；DNA确认不属于本章结果",
+          "carried_question": "DNA是否确认血缘，身份变化会怎样影响女主的自主生活"
+        }
+      },
+      "evidence": [
+        {
+          "lines": [
+            8509,
+            8553,
+            8561
+          ],
+          "claim": "药物服用、离开和症状减轻"
+        },
+        {
+          "lines": [
+            8585,
+            8621,
+            8631
+          ],
+          "claim": "夏家上门并用胎记与幼年口琴提供身份线索"
+        },
+        {
+          "lines": [
+            8715,
+            8716
+          ],
+          "claim": "下一章才出现半月后DNA确认"
+        }
+      ],
+      "state": "candidate_correction_pending_acceptance"
+    },
+    {
+      "book_id": "FQ_7645556324868049945",
+      "chapter_id": "FQ_7645556324868049945_CH_0049",
+      "physical_seq": 49,
+      "chapter_title": "不开心",
+      "source_ref": {
+        "path": "fulltext/read_urban_daily_都市日常/07_穿书反派，把阴湿女主养成病娇了_7645556324868049945.txt",
+        "ref": "main",
+        "blob_sha": "55ff33f1770bdabaa2d2eb546428e0de4b9931f5",
+        "range": [
+          9161,
+          9337
+        ]
+      },
+      "kind": "replace_misaligned_summary",
+      "issue": "summary_from_later_chapters",
+      "replace": {
+        "semantic_summary": "祁南结束半个月的逃避回到学校，因新发型和害怕女主追问而躲开她，并准备搬离公寓；夏柠柒等待解释后以讥讽挽留，双方冲突未解。沈婉萍从资料得知旧伤害，开始对祁家采取商业反击；叶安苒在祁南缺席期间成为夏柠柒的朋友，夏柠柒对祁南躲避和可能出现的新对象表现出嫉妒。",
+        "story_contract": {
+          "goal": "处理逃避归来后的关系与家庭危机",
+          "protagonist_choice": "回校后躲避夏柠柒并计划搬家；夏柠柒守候并逼问",
+          "immediate_result": "搬走计划被女主阻止但关系仍紧张；夏家商业反击启动，女主获得新的朋友支持",
+          "carried_question": "祁南能否面对责任，夏柠柒会如何处理依恋与报复"
+        }
+      },
+      "evidence": [
+        {
+          "lines": [
+            9162,
+            9180
+          ],
+          "claim": "返校、躲避及准备搬离"
+        },
+        {
+          "lines": [
+            9186,
+            9203
+          ],
+          "claim": "女主等待解释并阻止他简单搬走"
+        },
+        {
+          "lines": [
+            9222,
+            9224
+          ],
+          "claim": "夏母获知旧伤害并决定先打击祁家"
+        },
+        {
+          "lines": [
+            9291,
+            9319
+          ],
+          "claim": "叶安苒成为好友及女主因祁南躲避而情绪变化"
+        }
+      ],
+      "state": "candidate_correction_pending_acceptance"
+    },
+    {
+      "book_id": "FQ_7645556324868049945",
+      "chapter_id": "FQ_7645556324868049945_CH_0050",
+      "physical_seq": 50,
+      "chapter_title": "误会",
+      "source_ref": {
+        "path": "fulltext/read_urban_daily_都市日常/07_穿书反派，把阴湿女主养成病娇了_7645556324868049945.txt",
+        "ref": "main",
+        "blob_sha": "55ff33f1770bdabaa2d2eb546428e0de4b9931f5",
+        "range": [
+          9338,
+          9524
+        ]
+      },
+      "kind": "replace_misaligned_summary",
+      "issue": "summary_from_later_chapters",
+      "replace": {
+        "semantic_summary": "祁家因夏家追责遭遇商业打压，祁南向父母坦白旧事并提出断绝关系、独自承担责任的方案；他约夏柠柒在酒馆谈判，请求只追责自己。夏柠柒未立即澄清并提出作为诚意的染回黑发、不得恋爱和不得躲她等条件，旧伤害转化为带控制性的关系契约。",
+        "story_contract": {
+          "goal": "让家庭免受牵连并承担原主造成的责任",
+          "protagonist_choice": "向父母坦白并提出断亲方案，主动约女主谈判",
+          "immediate_result": "女主接受谈判但设下持续性惩罚和接近要求；商业危机暂未解除",
+          "carried_question": "祁南是否能兑现条件，女主的惩罚会转向何种关系"
+        }
+      },
+      "evidence": [
+        {
+          "lines": [
+            9339,
+            9353,
+            9361
+          ],
+          "claim": "商业打压、坦白与断绝关系方案"
+        },
+        {
+          "lines": [
+            9372,
+            9394
+          ],
+          "claim": "女主在美甲场景收到邀约，酒馆谈判由此开始"
+        },
+        {
+          "lines": [
+            9399,
+            9417
+          ],
+          "claim": "她提出报复与诚意要求"
+        },
+        {
+          "lines": [
+            9544,
+            9557
+          ],
+          "claim": "下一章明确染回黑发、禁止恋爱和不得躲避等条件"
+        }
+      ],
+      "state": "candidate_correction_pending_acceptance"
+    },
+    {
+      "book_id": "FQ_7645556324868049945",
+      "chapter_id": "FQ_7645556324868049945_CH_0051",
+      "physical_seq": 51,
+      "chapter_title": "麻烦的家伙",
+      "source_ref": {
+        "path": "fulltext/read_urban_daily_都市日常/07_穿书反派，把阴湿女主养成病娇了_7645556324868049945.txt",
+        "ref": "main",
+        "blob_sha": "55ff33f1770bdabaa2d2eb546428e0de4b9931f5",
+        "range": [
+          9525,
+          9695
+        ]
+      },
+      "kind": "replace_misaligned_summary",
+      "issue": "summary_from_later_chapters",
+      "replace": {
+        "semantic_summary": "酒馆谈判中，夏柠柒把祁南曾经的伤害转成身体与关系惩罚：要求染回黑发、不得追求其他女生、不得躲避她，并保留追加条件。祁南因饮酒醉倒，夏柠柒以女友名义挡掉搭讪并决定把他带回公寓。",
+        "story_contract": {
+          "goal": "确定祁南为逃避旧债必须承担的可执行条件",
+          "protagonist_choice": "接受染发、禁恋和不得躲避等条件；女主以男友身份保护醉酒的他",
+          "immediate_result": "关系出现带惩罚性的强制接近契约，祁南醉酒并由女主带回",
+          "carried_question": "这些条件能否改变祁南的逃避行为，女主会否承认自己在保护他"
+        }
+      },
+      "evidence": [
+        {
+          "lines": [
+            9528,
+            9541
+          ],
+          "claim": "酒馆谈判和脖子接触的惩罚性互动"
+        },
+        {
+          "lines": [
+            9544,
+            9557
+          ],
+          "claim": "明确条件与后续追加空间"
+        },
+        {
+          "lines": [
+            9576,
+            9597
+          ],
+          "claim": "祁南醉酒、夏柠柒以男友身份挡搭讪并带回"
+        }
+      ],
+      "state": "candidate_correction_pending_acceptance"
+    },
+    {
+      "book_id": "FQ_7645556324868049945",
+      "chapter_id": "FQ_7645556324868049945_CH_0052",
+      "physical_seq": 52,
+      "chapter_title": "照顾",
+      "source_ref": {
+        "path": "fulltext/read_urban_daily_都市日常/07_穿书反派，把阴湿女主养成病娇了_7645556324868049945.txt",
+        "ref": "main",
+        "blob_sha": "55ff33f1770bdabaa2d2eb546428e0de4b9931f5",
+        "range": [
+          9696,
+          9890
+        ]
+      },
+      "kind": "replace_misaligned_summary",
+      "issue": "summary_from_later_chapters",
+      "replace": {
+        "semantic_summary": "夏柠柒把醉酒的祁南带回自己的公寓，给他冲甜味药剂并照料到入睡；她随后询问母亲对祁家的制裁，要求暂时停止，得到同意。祁南的醉酒照料让她的保护行动超过口头惩罚，但她仍以日记整理复杂情绪。",
+        "story_contract": {
+          "goal": "处理醉酒的祁南并决定是否继续让家族追责",
+          "protagonist_choice": "将祁南带回、喂药照料，随后要求母亲暂停制裁",
+          "immediate_result": "祁南在她房间休息，夏家暂时停止制裁；个人恩怨尚未解决",
+          "carried_question": "她会如何独立处理祁南的旧债与自己的保护冲动"
+        }
+      },
+      "evidence": [
+        {
+          "lines": [
+            9698,
+            9710,
+            9723,
+            9752
+          ],
+          "claim": "带回公寓并冲剂喂药照料"
+        },
+        {
+          "lines": [
+            9764,
+            9769
+          ],
+          "claim": "向母亲询问制裁并要求暂停，得到同意"
+        },
+        {
+          "lines": [
+            9773,
+            9775
+          ],
+          "claim": "以日记整理情绪"
+        }
+      ],
+      "state": "candidate_correction_pending_acceptance"
+    }
+  ],
+  "notes": [
+    "49–52原语义摘要来自后续章节，已按实际源段重建。",
+    "第45章的最终DNA身份确认保留给第46章，不倒填前章。",
+    "本文件仅供合并验收和人工接受，不代表整书通过。"
+  ]
+}
