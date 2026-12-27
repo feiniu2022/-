@@ -1,0 +1,98 @@
+{
+  "qa_type": "independent_qa",
+  "qa_version": "independent_qa_v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0325",
+  "chapter_no": 325,
+  "chapter_title": "第325章 抚慰心灵",
+  "status": "needs_revision",
+  "training_eligible": false,
+  "original_card_untouched": true,
+  "source": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "line_range": [
+      29905,
+      29999
+    ],
+    "source_refs_boundary": {
+      "status": "verified",
+      "evidence": "章节首行=29905、末行=29999；与授权源main blob一致，范围未跨章。"
+    }
+  },
+  "compared_records": {
+    "candidate_card_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0325.json",
+    "candidate_card_baseline_commit": "82266daaec39b7c485336137d59fae60a742d790",
+    "primary_audit_path": "candidates/FQ_7501902210347830334/semantic_review/chapter_audits/FQ_7501902210347830334_CH_0325.json",
+    "primary_audit_status": "primary_source_evidence_audit",
+    "primary_audit_semantic_match": "supported_by_source_context",
+    "primary_audit_commit": "82266daaec39b7c485336137d59fae60a742d790"
+  },
+  "field_evidence": {
+    "perspective_or_decision_owner": {
+      "status": "supported",
+      "evidence": "李修远／王志涛／李博阳／杨少妇"
+    },
+    "protagonist_and_action": {
+      "status": "supported",
+      "evidence": "李修远对家人追问相亲保持克制，确认王志涛手续已办完并安排尽快报到，审看各科评优名单后让科长自主决定。"
+    },
+    "obstacle_or_resistance": {
+      "status": "supported",
+      "evidence": "家人继续推销相亲；王志涛面对警示教育和新岗位；评优名单需兼顾老同志情绪与部门公平。"
+    },
+    "action_reaction": {
+      "status": "supported",
+      "evidence": "李修远对家人追问相亲保持克制，确认王志涛手续已办完并安排尽快报到，审看各科评优名单后让科长自主决定。"
+    },
+    "gain_cost": {
+      "status": "supported",
+      "evidence": "王志涛具备随时报到条件，综合科老朱和张大姐获奖、后勤科名单确定；代价是李修远承担团队情绪与分配后果，名单仍待县级批准。"
+    },
+    "relationship_change": {
+      "status": "supported",
+      "evidence": "王志涛对李修远更感激；李博阳获得管理信任；老同志得到被看见的安慰；杨少妇取得名额但担心舆论。"
+    },
+    "information_change": {
+      "status": "supported",
+      "evidence": "王志涛已办完组织、人事签字；警示大会公开处理中心镇问题；各科内部名单已拟定但未最终颁奖。"
+    },
+    "ending_change": {
+      "status": "supported",
+      "evidence": "名单送报、王志涛准备报到，次日送行饭局和正式上任构成压力。"
+    },
+    "next_pressure": {
+      "status": "supported",
+      "evidence": "名单送报、王志涛准备报到，次日送行饭局和正式上任构成压力。"
+    },
+    "character_knowledge_scope": {
+      "status": "supported",
+      "evidence": "单位人员知道警示大会和评优名单程度不同；李修远掌握名单选择逻辑，家人不知其工作安排。"
+    },
+    "future_information_leakage": {
+      "status": "none_detected",
+      "evidence": "复核完整正文及相邻章边界；候选卡虽为泛化占位，但未把具体未发生结果写入本章。"
+    },
+    "reversal_or_out_of_order": {
+      "status": "none_detected",
+      "evidence": "章节首行=29905、末行=29999；与授权源main blob一致，范围未跨章。"
+    },
+    "source_refs_boundary": {
+      "status": "verified",
+      "evidence": "章节首行=29905、末行=29999；与授权源main blob一致，范围未跨章。"
+    }
+  },
+  "candidate_card_gaps": [
+    "首轮chapter_card主要由章名和通用模板占位，未准确记录本章主动选择/行动反应、具体阻力、收益与代价、关系和信息变化、章末状态、下一压力、角色知情边界。"
+  ],
+  "primary_audit_notes": [
+    "‘上报名单’不能写成已获县级最终奖项；警示大会不是对王志涛正式处分。"
+  ],
+  "decision": {
+    "reason": "授权源行范围与candidate source_refs一致且章节边界闭合；但首轮结构卡仍是章名驱动的泛化占位，未覆盖本次要求的完整字段，因此标记needs_revision，不修改原卡，不进入训练库。",
+    "source_conflict": false,
+    "failure": false
+  }
+}
