@@ -1,0 +1,98 @@
+{
+  "qa_type": "independent_qa",
+  "qa_version": "independent_qa_v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0329",
+  "chapter_no": 329,
+  "chapter_title": "第329章 多承担一点",
+  "status": "needs_revision",
+  "training_eligible": false,
+  "original_card_untouched": true,
+  "source": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "line_range": [
+      30273,
+      30367
+    ],
+    "source_refs_boundary": {
+      "status": "verified",
+      "evidence": "章节首行=30273、末行=30367；与授权源main blob一致，范围未跨章。"
+    }
+  },
+  "compared_records": {
+    "candidate_card_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0329.json",
+    "candidate_card_baseline_commit": "82266daaec39b7c485336137d59fae60a742d790",
+    "primary_audit_path": "candidates/FQ_7501902210347830334/semantic_review/chapter_audits/FQ_7501902210347830334_CH_0329.json",
+    "primary_audit_status": "primary_source_evidence_audit",
+    "primary_audit_semantic_match": "supported_by_source_context",
+    "primary_audit_commit": "82266daaec39b7c485336137d59fae60a742d790"
+  },
+  "field_evidence": {
+    "perspective_or_decision_owner": {
+      "status": "supported",
+      "evidence": "李修远／张俊材／年向文／朱威"
+    },
+    "protagonist_and_action": {
+      "status": "supported",
+      "evidence": "李修远选择把县长工商局调研通知直接交给张俊材，并要求其准备接待；张俊材向年向文汇报，年向文让他多承担并组织会议。"
+    },
+    "obstacle_or_resistance": {
+      "status": "supported",
+      "evidence": "朱威原本被看好接班，张俊材需要承担竞争失败成本，年向文又要在退休前保住权力延伸。"
+    },
+    "action_reaction": {
+      "status": "supported",
+      "evidence": "李修远选择把县长工商局调研通知直接交给张俊材，并要求其准备接待；张俊材向年向文汇报，年向文让他多承担并组织会议。"
+    },
+    "gain_cost": {
+      "status": "supported",
+      "evidence": "张俊材获得公开承担接待和工作机会，年向文开始重新评估接班人；代价是李修远以一次通知制造人事信号并激怒朱威，尚非正式推荐。"
+    },
+    "relationship_change": {
+      "status": "supported",
+      "evidence": "张俊材与年向文的互信上升；朱威将李修远视为阻力；年向文暂时认可张俊材的谦逊。"
+    },
+    "information_change": {
+      "status": "supported",
+      "evidence": "张俊材和年向文把通知理解为可能的县长倾向，但没有县长明确表态；朱威也只能推断通知来源。"
+    },
+    "ending_change": {
+      "status": "supported",
+      "evidence": "工商局会议开始布置迎检，接待准备尚未完成；下一压力是检查实际表现和朱威反应。"
+    },
+    "next_pressure": {
+      "status": "supported",
+      "evidence": "工商局会议开始布置迎检，接待准备尚未完成；下一压力是检查实际表现和朱威反应。"
+    },
+    "character_knowledge_scope": {
+      "status": "supported",
+      "evidence": "李修远知道自己选择通知对象；张俊材知道被赋予机会；年向文和朱威只做推断，不能写成接班确定。"
+    },
+    "future_information_leakage": {
+      "status": "none_detected",
+      "evidence": "复核完整正文及相邻章边界；候选卡虽为泛化占位，但未把具体未发生结果写入本章。"
+    },
+    "reversal_or_out_of_order": {
+      "status": "none_detected",
+      "evidence": "章节首行=30273、末行=30367；与授权源main blob一致，范围未跨章。"
+    },
+    "source_refs_boundary": {
+      "status": "verified",
+      "evidence": "章节首行=30273、末行=30367；与授权源main blob一致，范围未跨章。"
+    }
+  },
+  "candidate_card_gaps": [
+    "首轮chapter_card主要由章名和通用模板占位，未准确记录本章主动选择/行动反应、具体阻力、收益与代价、关系和信息变化、章末状态、下一压力、角色知情边界。"
+  ],
+  "primary_audit_notes": [
+    "primary audit的‘改变竞争格局’是趋势判断，不能升级为已确定张俊材接任。"
+  ],
+  "decision": {
+    "reason": "授权源行范围与candidate source_refs一致且章节边界闭合；但首轮结构卡仍是章名驱动的泛化占位，未覆盖本次要求的完整字段，因此标记needs_revision，不修改原卡，不进入训练库。",
+    "source_conflict": false,
+    "failure": false
+  }
+}
