@@ -1,0 +1,54 @@
+{
+  "schema_version": "chapter_card_v1",
+  "book_id": "FQ_7259957689197792297",
+  "chapter_id": "FQ_7259957689197792297_CH_0283",
+  "chapter_no": 283,
+  "chapter_title": "第283章 如今的犯罪分子",
+  "source_refs": [
+    "github:feiniu2022/fanqie-novel-fulltext@main/fulltext/read_urban_daily_都市日常/03_开局停职？我转投纪委调查组_7259957689197792297.txt#chapter=283"
+  ],
+  "source_span": {
+    "start_offset": 775830,
+    "end_offset": 778412,
+    "char_count": 2582,
+    "body_char_count": 2563
+  },
+  "arc_id": "FQ_7259957689197792297_ARC_0008",
+  "chapter_goal": "推进官场调查主线中的当前任务并改变局势（结构启发式，待语义核验）",
+  "protagonist_desire": "杨东恢复行动空间、保住信誉并查清关联事实（待本章核验）",
+  "protagonist_choice": "本章至少一个行动/程序选择待模型核验",
+  "obstacle": "证据不足、信息不完整或调查权限受限",
+  "opposing_force": "组织层级、证据链或利益关系形成的阻力（待语义核验）",
+  "actions": [
+    "结构提取：章节边界与冲突类型已登记",
+    "语义动作序列待模型核验"
+  ],
+  "reactions": [
+    "人物反应待模型核验"
+  ],
+  "turning_point": "章节边界形成局势/信息状态检查点（待语义核验）",
+  "gain": "局势信息或行动位置发生变化（待语义核验）",
+  "cost": "继续调查或组织选择带来风险/代价（待语义核验）",
+  "relationship_changes": [],
+  "information_changes": [
+    "章节纳入源章节索引；新增信息待核验"
+  ],
+  "character_state_changes": [
+    "杨东状态变化待核验"
+  ],
+  "foreshadowing_created": [],
+  "foreshadowing_resolved": [],
+  "world_rules_used": [
+    "官场组织程序、调查权限与证据约束（待语义核验）"
+  ],
+  "ending_change": "章节结束状态待核验",
+  "next_pressure": "下一章压力待核验",
+  "confidence": 0.35,
+  "unresolved_questions": [
+    "本章具体因果链待模型复核"
+  ],
+  "extraction_method": "structural_heuristic_v1",
+  "semantic_status": "needs_model_review",
+  "source_body_embedded": false,
+  "status": "candidate"
+}

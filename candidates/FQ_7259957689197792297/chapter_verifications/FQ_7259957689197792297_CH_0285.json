@@ -1,0 +1,19 @@
+{
+  "schema_version": "chapter_verification_v1",
+  "book_id": "FQ_7259957689197792297",
+  "chapter_id": "FQ_7259957689197792297_CH_0285",
+  "chapter_no": 285,
+  "source_refs": [
+    "github:feiniu2022/fanqie-novel-fulltext@main/fulltext/read_urban_daily_都市日常/03_开局停职？我转投纪委调查组_7259957689197792297.txt#chapter=285"
+  ],
+  "checks": {
+    "chapter_manifest_alignment": true,
+    "source_span_valid": true,
+    "conflict_record_alignment": true,
+    "card_created": true,
+    "source_body_copied": false
+  },
+  "verified_by": "structural-index-check",
+  "semantic_verification": "pending_gpt6.2_or_human_review",
+  "status": "needs_review"
+}

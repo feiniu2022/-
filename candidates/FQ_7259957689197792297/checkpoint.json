@@ -1,0 +1,25 @@
+{
+  "schema_version": "checkpoint_v1",
+  "book_id": "FQ_7259957689197792297",
+  "source_repository": "feiniu2022/fanqie-novel-fulltext",
+  "source_ref": "main/fulltext/read_urban_daily_都市日常/03_开局停职？我转投纪委调查组_7259957689197792297.txt",
+  "source_git_blob_sha": "b354e75b735e971db51f828f4c7c069055f74a74",
+  "expected_total_chapters": 3387,
+  "batch_start": 1,
+  "batch_end": 320,
+  "processed_chapters": 320,
+  "verified_chapters": 320,
+  "failed_chapters": 0,
+  "source_coverage": 0.094478889873044,
+  "status": "partial",
+  "semantic_review_status": "needs_review",
+  "next_action": "continue batch 321-360; manifest connector currently exposes only first ~1989 rows",
+  "output_paths": [
+    "candidates/FQ_7259957689197792297/chapter_cards/",
+    "candidates/FQ_7259957689197792297/chapter_verifications/",
+    "candidates/FQ_7259957689197792297/arc_cards/"
+  ],
+  "no_original_body_text_copied": true,
+  "extraction_method": "structural_heuristic_v1",
+  "last_commit_parent": "dc800238a2e7272e1ec34d09b86476d84a96e446"
+}
