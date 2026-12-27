@@ -1,0 +1,37 @@
+{
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0524",
+  "physical_sequence": 524,
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "chapter_first_line": 48028,
+    "chapter_last_line": 48102,
+    "evidence_lines": [
+      48038,
+      48058,
+      48078,
+      48098
+    ]
+  },
+  "comparison": {
+    "candidate_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0524.json",
+    "candidate_commit": "09248c2d04ca62967d23967b92de1a0ca5a36271",
+    "baseline_status": "candidate_needs_model_review"
+  },
+  "observed": {
+    "perspective_or_decision_owner": "李修远／煤林村工人／雷毅／王永华",
+    "choice_and_obstacle": "李修远坚持在月底先给村民结算工资，拒绝雷毅“统一拖欠”的资金策略；同时听出王永华想提前回款。",
+    "consequence_or_change": "一百名村民当天领到近十万元，信任和施工纪律增强；资金缺口与机械付款压力被公开。"
+  },
+  "interpretation": {
+    "certainty_boundary_or_cost": "工资核算含请假、迟到扣款，个别金额需以花名册为准；其他供应商是否付款未定。",
+    "possible_writing_rule": "把“按时兑现”变成主角的信用资产，并制造资金分配冲突。"
+  },
+  "verification_scope": "本批按完整章节范围定位来源证据；语义判断是有来源的初审，不是逐句独立二审。",
+  "review_status": "primary_source_evidence_audit",
+  "independent_review": "pending",
+  "training_eligible": false,
+  "human_approved": false
+}
