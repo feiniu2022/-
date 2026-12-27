@@ -1,0 +1,56 @@
+{
+  "schema_version": "semantic_chapter_card.v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_1405",
+  "chapter_no": 1405,
+  "chapter_title": "出人预料",
+  "source_refs": [
+    {
+      "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+      "source_blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+      "start_line": 118173,
+      "end_line": 118237,
+      "read_scope": "full_nonblank_lines"
+    }
+  ],
+  "chapter_goal": "在干部任命落地和东平村复工时确认新权力版图",
+  "protagonist_desire": "稳住陆平野、曲辉的晋升预期，并摸清中心镇、县委办等关键岗位安排",
+  "protagonist_choice": "到东平村工地视察复工，询问西燕高铁站停工异常，同时接听王启东关于常委会人事结果的通报",
+  "obstacle": "县委常委会正在决定人事，多个岗位竞争信息不透明",
+  "opposing_force": "人事调整、工程复工和跨县信息不对称",
+  "actions": [
+    "检查东平村复工质量与材料准备",
+    "注意西燕高铁西站仍未复工并向供应商核实",
+    "接受王启东通报并迅速分析邢泽林任中心镇书记的意外安排"
+  ],
+  "reactions": [
+    "陈广大、王永华承诺保证工程；王启东告知陆平野、曲辉提拔以及邱佳、邢泽林的新任命"
+  ],
+  "turning_point": "邢泽林从林业局重新回到中心镇党委书记，权力格局突然重排",
+  "gain": "两名自己人晋升基本落定，并获得新县内人事地图",
+  "cost": "西燕高铁停工留下未解释的工程风险；中心镇出现新的复杂博弈",
+  "relationship_changes": [
+    "李修远与邢泽林保持旧交但需重新适应其上位；曲辉、陆平野等待结果"
+  ],
+  "information_changes": [
+    "邱佳任县委办主任；邢泽林任中心镇书记；高铁站三月仍无复工迹象"
+  ],
+  "character_state_changes": [
+    "李修远在第1405章的政治可见度、资源与责任随本章选择发生变化"
+  ],
+  "foreshadowing_created": [
+    "高铁停工原因和张兴国调研将成为下一阶段问题"
+  ],
+  "foreshadowing_resolved": [],
+  "world_rules_used": [
+    "体制内人情、行政资源与基层财政约束共同决定项目和晋升"
+  ],
+  "ending_change": "王启东通报常委会结果，李修远确认邢泽林将接掌中心镇",
+  "next_pressure": "询问邢泽林背景并处理多方电话、任命后的感谢关系",
+  "confidence": 0.9,
+  "status": "candidate_first_pass",
+  "independent_review": "pending",
+  "human_approved": false,
+  "training_eligible": false,
+  "notes": "完整非空正文首轮候选；不是独立二审，不进入正式训练库。"
+}
