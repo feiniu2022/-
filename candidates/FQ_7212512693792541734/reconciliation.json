@@ -1,5 +1,5 @@
 {
-  "schema_version": "semantic_review_reconciliation.v2",
+  "schema_version": "semantic_review_reconciliation.v3",
   "book_id": "FQ_7212512693792541734",
   "title": "官场之绝对权力",
   "catalog_title": "宦海官途",
@@ -41,26 +41,45 @@
     "complete_suffix_records": "CH2839-CH3632",
     "missing_complete_chapter_manifest_range": "CH799-CH2837",
     "missing_or_corrupt_chapter_count": 2040,
-    "evidence": "github_fetch_file line 799 returns `... 1346317 bytes omitted ...`; line 800 is a JSON tail fragment; line 1594 is CH3632 and line 1595 empty."
+    "evidence": "github_fetch_file line799 returns omitted marker; line800 is JSON tail fragment; line1594 is CH3632."
+  },
+  "repair": {
+    "repository": "feiniu2022/-",
+    "ref": "recovery-distill-20261227",
+    "path_prefix": "candidates/FQ_7212512693792541734",
+    "parts": [
+      "chapter_manifest_rebuilt_missing_0799_1308.jsonl",
+      "chapter_manifest_rebuilt_missing_1309_1818.jsonl",
+      "chapter_manifest_rebuilt_missing_1819_2328.jsonl",
+      "chapter_manifest_rebuilt_missing_2329_2838.jsonl"
+    ],
+    "recovered_chapters": 2040,
+    "records_per_part": 510,
+    "raw_text_copied": false,
+    "repair_commit": "13eb6ee4b8c9fa9d0ae44dcb00003191d82e4b56"
   },
   "verification": {
     "source_blob_matches_existing_source_commit": true,
+    "source_parse_headings": 3632,
+    "unique_chapters": 3632,
     "existing_structural_manifest_claims_complete": true,
-    "existing_structural_manifest_artifact_is_complete": false,
+    "existing_structural_manifest_artifact_complete": false,
+    "recovered_manifest_gap": true,
     "existing_outputs_are_not_GPT_semantic_distillation": true,
-    "canonical_status": "artifact_truncated_needs_rebuild"
+    "canonical_status": "manifest_repaired_semantic_pending"
   },
   "action": {
-    "structural_outputs": "not recomputed",
-    "reason": "Source blob is unchanged, but canonical chapter_manifest artifact is truncated; do not count declared 3632 coverage as persisted.",
-    "candidate_model_distillation": "not_started_in_this_reconciliation",
-    "required_next_step": "Rebuild chapter manifest in split files (under connector size limits) from source commit, then run GPT-6.2 semantic review; preserve metadata conflicts."
+    "structural_outputs": "not_recomputed",
+    "reason": "Source unchanged; canonical manifest was truncated, so missing manifest rows were rebuilt in split files.",
+    "candidate_model_distillation": "not_started",
+    "required_next_step": "Run GPT-6.2 semantic review/chapter cards separately; keep structural preparse and metadata conflicts."
   },
   "metadata_conflicts": [
     "title_conflict",
     "catalog_chapter_count_outdated",
     "serial_snapshot"
   ],
-  "status": "artifact_truncated_needs_rebuild",
-  "raw_text_copied": false
+  "status": "manifest_repaired_semantic_pending",
+  "raw_text_copied": false,
+  "updated_at": "2026-12-27T14:17:30.608Z"
 }
