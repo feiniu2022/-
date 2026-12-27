@@ -1,0 +1,36 @@
+{
+  "review_version": "book05.semantic-evidence-candidate.v3",
+  "book_id": "FQ_7326876174989134910",
+  "sequence": 869,
+  "chapter_key": "chapter_875",
+  "title": "【篇外：辨别】",
+  "source_blob_sha": "59a79317c8915975cebf2ab32b670b4b6b1e5018",
+  "source_span": {
+    "start_char": 1367952,
+    "end_char": 1369287,
+    "char_count": 1335,
+    "body_char_count": 1264
+  },
+  "source_refs": [
+    {
+      "start_char": 1368018,
+      "end_char": 1368037
+    },
+    {
+      "start_char": 1369088,
+      "end_char": 1369108
+    }
+  ],
+  "offset_unit": "UTF-16, CRLF retained; half-open",
+  "form": "动机辨别",
+  "pressure_or_question": "读者根据成本表象判定对方动机。",
+  "choice_or_discourse_move": "提供反例切开表象与动机，再把结果拆为多个需核验因素。",
+  "outcome_and_limits": "不根据价格、身份或一次反馈断言善恶。",
+  "visibility": "author_visible",
+  "semantic_evidence": "按原始章节跨度提取分布式证据片段，抽象成不依赖原作表示的结构观察。未做全文逐句独立核对。",
+  "confidence": "provisional",
+  "review_status": "candidate",
+  "independent_review": "pending",
+  "training_eligible": false,
+  "rights_status": "rights_review_required"
+}

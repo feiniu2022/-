@@ -1,0 +1,36 @@
+{
+  "review_version": "book05.semantic-evidence-candidate.v3",
+  "book_id": "FQ_7326876174989134910",
+  "sequence": 865,
+  "chapter_key": "chapter_871",
+  "title": "【篇外：】思维方式",
+  "source_blob_sha": "59a79317c8915975cebf2ab32b670b4b6b1e5018",
+  "source_span": {
+    "start_char": 1360158,
+    "end_char": 1362173,
+    "char_count": 2015,
+    "body_char_count": 1923
+  },
+  "source_refs": [
+    {
+      "start_char": 1360177,
+      "end_char": 1360191
+    },
+    {
+      "start_char": 1361740,
+      "end_char": 1361772
+    }
+  ],
+  "offset_unit": "UTF-16, CRLF retained; half-open",
+  "form": "方法争议",
+  "pressure_or_question": "不同读者的体验并不相同，作者意图又与常规作品结构有差异。",
+  "choice_or_discourse_move": "比较多种反馈并说明自己写作定位。",
+  "outcome_and_limits": "互动数据是受众反馈，不是方法实效或创作质量的证明。",
+  "visibility": "author_visible",
+  "semantic_evidence": "按原始章节跨度提取分布式证据片段，抽象成不依赖原作表示的结构观察。未做全文逐句独立核对。",
+  "confidence": "provisional",
+  "review_status": "candidate",
+  "independent_review": "pending",
+  "training_eligible": false,
+  "rights_status": "rights_review_required"
+}

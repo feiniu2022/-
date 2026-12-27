@@ -1,0 +1,36 @@
+{
+  "review_version": "book05.semantic-evidence-candidate.v3",
+  "book_id": "FQ_7326876174989134910",
+  "sequence": 859,
+  "chapter_key": "chapter_864",
+  "title": "【篇外：】自我疗愈",
+  "source_blob_sha": "59a79317c8915975cebf2ab32b670b4b6b1e5018",
+  "source_span": {
+    "start_char": 1348280,
+    "end_char": 1350286,
+    "char_count": 2006,
+    "body_char_count": 1906
+  },
+  "source_refs": [
+    {
+      "start_char": 1348511,
+      "end_char": 1348536
+    },
+    {
+      "start_char": 1349446,
+      "end_char": 1349469
+    }
+  ],
+  "offset_unit": "UTF-16, CRLF retained; half-open",
+  "form": "分层入门",
+  "pressure_or_question": "读者接触过材料却仍找不到实践入口。",
+  "choice_or_discourse_move": "把所需前置知识整理成递进步骤，并允许从较容易的层级开始。",
+  "outcome_and_limits": "教学章的回报可为方向明确，无需宣称结果必然发生。",
+  "visibility": "author_visible",
+  "semantic_evidence": "按原始章节跨度提取分布式证据片段，抽象成不依赖原作表示的结构观察。未做全文逐句独立核对。",
+  "confidence": "provisional",
+  "review_status": "candidate",
+  "independent_review": "pending",
+  "training_eligible": false,
+  "rights_status": "rights_review_required"
+}

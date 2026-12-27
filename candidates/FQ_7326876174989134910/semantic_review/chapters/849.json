@@ -1,0 +1,36 @@
+{
+  "review_version": "book05.semantic-evidence-candidate.v3",
+  "book_id": "FQ_7326876174989134910",
+  "sequence": 849,
+  "chapter_key": "chapter_854",
+  "title": "【篇外：】何为贪",
+  "source_blob_sha": "59a79317c8915975cebf2ab32b670b4b6b1e5018",
+  "source_span": {
+    "start_char": 1324915,
+    "end_char": 1327022,
+    "char_count": 2107,
+    "body_char_count": 2004
+  },
+  "source_refs": [
+    {
+      "start_char": 1326737,
+      "end_char": 1326752
+    },
+    {
+      "start_char": 1326753,
+      "end_char": 1326786
+    }
+  ],
+  "offset_unit": "UTF-16, CRLF retained; half-open",
+  "form": "责任边界",
+  "pressure_or_question": "解释性的争议逐渐转成各方应该承担什么。",
+  "choice_or_discourse_move": "用分工和交易类比区分行为者的可控范围。",
+  "outcome_and_limits": "不得在没有结果的文本中虚构裁决。",
+  "visibility": "author_visible",
+  "semantic_evidence": "按原始章节跨度提取分布式证据片段，抽象成不依赖原作表示的结构观察。未做全文逐句独立核对。",
+  "confidence": "provisional",
+  "review_status": "candidate",
+  "independent_review": "pending",
+  "training_eligible": false,
+  "rights_status": "rights_review_required"
+}

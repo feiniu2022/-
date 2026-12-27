@@ -1,0 +1,36 @@
+{
+  "review_version": "book05.semantic-evidence-candidate.v3",
+  "book_id": "FQ_7326876174989134910",
+  "sequence": 853,
+  "chapter_key": "chapter_858",
+  "title": "【篇外：】放屁容易破产吗？",
+  "source_blob_sha": "59a79317c8915975cebf2ab32b670b4b6b1e5018",
+  "source_span": {
+    "start_char": 1334171,
+    "end_char": 1339393,
+    "char_count": 5222,
+    "body_char_count": 4992
+  },
+  "source_refs": [
+    {
+      "start_char": 1334693,
+      "end_char": 1334718
+    },
+    {
+      "start_char": 1339052,
+      "end_char": 1339126
+    }
+  ],
+  "offset_unit": "UTF-16, CRLF retained; half-open",
+  "form": "论证跨度控制",
+  "pressure_or_question": "从一个难判断的宏观命题出发，讨论逐渐扩展。",
+  "choice_or_discourse_move": "用反例检查总前提，插入自我反思，再用尺度差异重述问题。",
+  "outcome_and_limits": "若各例未改变共同事件，应标为议论而非完整剧情链。",
+  "visibility": "author_visible",
+  "semantic_evidence": "按原始章节跨度提取分布式证据片段，抽象成不依赖原作表示的结构观察。未做全文逐句独立核对。",
+  "confidence": "provisional",
+  "review_status": "candidate",
+  "independent_review": "pending",
+  "training_eligible": false,
+  "rights_status": "rights_review_required"
+}

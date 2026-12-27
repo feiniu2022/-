@@ -1,0 +1,21 @@
+{
+  "book_id": "FQ_7326876174989134910",
+  "status": "rights_review_required",
+  "training_eligible": false,
+  "source_blob_sha": "59a79317c8915975cebf2ab32b670b4b6b1e5018",
+  "source_ref": "main",
+  "source_path": "fulltext/read_urban_daily_都市日常/05_天眼风水师_7326876174989134910.txt",
+  "sequence": 861,
+  "chapter_key": "chapter_866",
+  "title": "【篇外：】出版",
+  "source_span": {
+    "start_char": 1353711,
+    "end_char": 1353738
+  },
+  "offset_unit": "UTF-16, CRLF retained; half-open",
+  "observed": "源TXT第一人称作者后记称版权归平台，并说明正式出版需平台审核。",
+  "assessment": "该说法与仓库层级授权自述可能存在矛盾。未独立查证合同或权利人，不能判定哪方声明有效。",
+  "decision": "全书禁止用于训练、规则入库或跨书知识提取；本批仅使用匿名可泛化的结构观察和证据位置信息，不能视作有授权的训练资产；后续工作暂停，待独立授权核验。",
+  "prior_candidates": "保留历史候选，不删除。包括旧版结构卡和语义候选都不具备入库资格。",
+  "verified_at": "2026-12-27T19:08:06.332Z"
+}

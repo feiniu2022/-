@@ -1,0 +1,36 @@
+{
+  "review_version": "book05.semantic-evidence-candidate.v3",
+  "book_id": "FQ_7326876174989134910",
+  "sequence": 850,
+  "chapter_key": "chapter_855",
+  "title": "【篇外：】自我实现的预言",
+  "source_blob_sha": "59a79317c8915975cebf2ab32b670b4b6b1e5018",
+  "source_span": {
+    "start_char": 1327022,
+    "end_char": 1329897,
+    "char_count": 2875,
+    "body_char_count": 2749
+  },
+  "source_refs": [
+    {
+      "start_char": 1328338,
+      "end_char": 1328379
+    },
+    {
+      "start_char": 1328225,
+      "end_char": 1328281
+    }
+  ],
+  "offset_unit": "UTF-16, CRLF retained; half-open",
+  "form": "利益互换",
+  "pressure_or_question": "一个人自认在表达好意，但对方可能感到负担。",
+  "choice_or_discourse_move": "把内在善意放回双方需求和已有资源是否匹配的现实选择。",
+  "outcome_and_limits": "具体利益不对称比抽象德性更能支撑人物选择。",
+  "visibility": "author_visible",
+  "semantic_evidence": "按原始章节跨度提取分布式证据片段，抽象成不依赖原作表示的结构观察。未做全文逐句独立核对。",
+  "confidence": "provisional",
+  "review_status": "candidate",
+  "independent_review": "pending",
+  "training_eligible": false,
+  "rights_status": "rights_review_required"
+}

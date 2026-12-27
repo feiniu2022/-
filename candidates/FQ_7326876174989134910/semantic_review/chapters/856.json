@@ -1,0 +1,36 @@
+{
+  "review_version": "book05.semantic-evidence-candidate.v3",
+  "book_id": "FQ_7326876174989134910",
+  "sequence": 856,
+  "chapter_key": "chapter_861",
+  "title": "【篇外：】修心大于吃药",
+  "source_blob_sha": "59a79317c8915975cebf2ab32b670b4b6b1e5018",
+  "source_span": {
+    "start_char": 1343217,
+    "end_char": 1344722,
+    "char_count": 1505,
+    "body_char_count": 1424
+  },
+  "source_refs": [
+    {
+      "start_char": 1343291,
+      "end_char": 1343330
+    },
+    {
+      "start_char": 1344470,
+      "end_char": 1344490
+    }
+  ],
+  "offset_unit": "UTF-16, CRLF retained; half-open",
+  "form": "作品导引",
+  "pressure_or_question": "新内容需要关联旧材料而不重复其长篇说明。",
+  "choice_or_discourse_move": "把必要背景转成仅在需要时使用的索引，再设定答疑服务边界。",
+  "outcome_and_limits": "导引不是续篇已发生的情节；未来承诺保留未完成。",
+  "visibility": "author_visible",
+  "semantic_evidence": "按原始章节跨度提取分布式证据片段，抽象成不依赖原作表示的结构观察。未做全文逐句独立核对。",
+  "confidence": "provisional",
+  "review_status": "candidate",
+  "independent_review": "pending",
+  "training_eligible": false,
+  "rights_status": "rights_review_required"
+}

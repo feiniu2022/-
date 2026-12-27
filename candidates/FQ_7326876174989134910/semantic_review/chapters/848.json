@@ -1,0 +1,36 @@
+{
+  "review_version": "book05.semantic-evidence-candidate.v3",
+  "book_id": "FQ_7326876174989134910",
+  "sequence": 848,
+  "chapter_key": "chapter_853",
+  "title": "【篇外：】正念是2025年最重要的护身符",
+  "source_blob_sha": "59a79317c8915975cebf2ab32b670b4b6b1e5018",
+  "source_span": {
+    "start_char": 1323399,
+    "end_char": 1324915,
+    "char_count": 1516,
+    "body_char_count": 1429
+  },
+  "source_refs": [
+    {
+      "start_char": 1323526,
+      "end_char": 1323558
+    },
+    {
+      "start_char": 1324423,
+      "end_char": 1324436
+    }
+  ],
+  "offset_unit": "UTF-16, CRLF retained; half-open",
+  "form": "价值困境",
+  "pressure_or_question": "个人动机与他人感受未必一致。",
+  "choice_or_discourse_move": "由请求资源转向分析提供什么价值，用具体互动比较其效果。",
+  "outcome_and_limits": "评价善意时不只看自述动机，也看实际影响。",
+  "visibility": "author_visible",
+  "semantic_evidence": "按原始章节跨度提取分布式证据片段，抽象成不依赖原作表示的结构观察。未做全文逐句独立核对。",
+  "confidence": "provisional",
+  "review_status": "candidate",
+  "independent_review": "pending",
+  "training_eligible": false,
+  "rights_status": "rights_review_required"
+}

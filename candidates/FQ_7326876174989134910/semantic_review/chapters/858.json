@@ -1,0 +1,36 @@
+{
+  "review_version": "book05.semantic-evidence-candidate.v3",
+  "book_id": "FQ_7326876174989134910",
+  "sequence": 858,
+  "chapter_key": "chapter_863",
+  "title": "【篇外：】理论与实践",
+  "source_blob_sha": "59a79317c8915975cebf2ab32b670b4b6b1e5018",
+  "source_span": {
+    "start_char": 1345992,
+    "end_char": 1348280,
+    "char_count": 2288,
+    "body_char_count": 2175
+  },
+  "source_refs": [
+    {
+      "start_char": 1346061,
+      "end_char": 1346089
+    },
+    {
+      "start_char": 1348226,
+      "end_char": 1348252
+    }
+  ],
+  "offset_unit": "UTF-16, CRLF retained; half-open",
+  "form": "错误理解反馈",
+  "pressure_or_question": "既有说明遇到读者提出的日常反例。",
+  "choice_or_discourse_move": "回指先前规则，讲明其边界，再将检查方法移到另一场景。",
+  "outcome_and_limits": "若没有新的可靠证据，不将解释的丰富性当作验证。",
+  "visibility": "author_visible",
+  "semantic_evidence": "按原始章节跨度提取分布式证据片段，抽象成不依赖原作表示的结构观察。未做全文逐句独立核对。",
+  "confidence": "provisional",
+  "review_status": "candidate",
+  "independent_review": "pending",
+  "training_eligible": false,
+  "rights_status": "rights_review_required"
+}

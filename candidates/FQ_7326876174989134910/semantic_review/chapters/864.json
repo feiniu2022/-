@@ -1,0 +1,36 @@
+{
+  "review_version": "book05.semantic-evidence-candidate.v3",
+  "book_id": "FQ_7326876174989134910",
+  "sequence": 864,
+  "chapter_key": "chapter_870",
+  "title": "【篇外：】根",
+  "source_blob_sha": "59a79317c8915975cebf2ab32b670b4b6b1e5018",
+  "source_span": {
+    "start_char": 1358513,
+    "end_char": 1360158,
+    "char_count": 1645,
+    "body_char_count": 1560
+  },
+  "source_refs": [
+    {
+      "start_char": 1358578,
+      "end_char": 1358608
+    },
+    {
+      "start_char": 1359579,
+      "end_char": 1359593
+    }
+  ],
+  "offset_unit": "UTF-16, CRLF retained; half-open",
+  "form": "新见闻改写旧观念",
+  "pressure_or_question": "熟悉观点在新的观察情境中得到不同理解。",
+  "choice_or_discourse_move": "让实地见闻触发思考，再通过资源投入的比喻落实主题。",
+  "outcome_and_limits": "游记应有实际观察引出的认识变化，而非只堆景物。",
+  "visibility": "author_visible",
+  "semantic_evidence": "按原始章节跨度提取分布式证据片段，抽象成不依赖原作表示的结构观察。未做全文逐句独立核对。",
+  "confidence": "provisional",
+  "review_status": "candidate",
+  "independent_review": "pending",
+  "training_eligible": false,
+  "rights_status": "rights_review_required"
+}

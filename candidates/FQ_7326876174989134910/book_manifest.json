@@ -39,6 +39,10 @@
   "notes": [
     "以源文件实际可解析标题为准；元数据声明与正文不一致",
     "重复/缺号均记录，不补写不删除",
-    "输出为抽象结构卡，未复制正文段落"
-  ]
+    "输出为抽象结构卡，未复制正文段落",
+    "全书禁止进入训练或跨书规则库，权属冲突待核；统计和结构覆盖状态不代表内容授权。"
+  ],
+  "rights_status": "rights_review_required",
+  "training_eligible": false,
+  "rights_evidence": "semantic_review/qa/source_rights_exception_861.json"
 }

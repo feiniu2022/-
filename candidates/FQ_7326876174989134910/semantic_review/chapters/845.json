@@ -1,0 +1,36 @@
+{
+  "review_version": "book05.semantic-evidence-candidate.v3",
+  "book_id": "FQ_7326876174989134910",
+  "sequence": 845,
+  "chapter_key": "chapter_850",
+  "title": "番外：【姓名学4】",
+  "source_blob_sha": "59a79317c8915975cebf2ab32b670b4b6b1e5018",
+  "source_span": {
+    "start_char": 1315156,
+    "end_char": 1317726,
+    "char_count": 2570,
+    "body_char_count": 2466
+  },
+  "source_refs": [
+    {
+      "start_char": 1316224,
+      "end_char": 1316270
+    },
+    {
+      "start_char": 1317267,
+      "end_char": 1317315
+    }
+  ],
+  "offset_unit": "UTF-16, CRLF retained; half-open",
+  "form": "规则取舍",
+  "pressure_or_question": "多个判断标准不能同时满足，且穷举成本很高。",
+  "choice_or_discourse_move": "划分必要和可选要求；冲突时主动缩小搜索范围。",
+  "outcome_and_limits": "用投入成本揭示服务承诺是否合理。",
+  "visibility": "author_visible",
+  "semantic_evidence": "按原始章节跨度提取分布式证据片段，抽象成不依赖原作表示的结构观察。未做全文逐句独立核对。",
+  "confidence": "provisional",
+  "review_status": "candidate",
+  "independent_review": "pending",
+  "training_eligible": false,
+  "rights_status": "rights_review_required"
+}
