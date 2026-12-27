@@ -16,7 +16,8 @@
     "reviewer": "subagent semantic review pass",
     "model_identity": "not_asserted",
     "independent_second_model_review": "pending",
-    "raw_text_copied": false
+    "raw_text_copied": false,
+    "model_review_status": "completed"
   },
   "audit": {
     "structural_cards_with_semantic_audit": 30,
@@ -41,5 +42,6 @@
   },
   "status": "partial_semantic_review_first30_completed",
   "next_step": "Continue semantic review in bounded batches and run independent second-model or human quality check before marking book semantic_complete.",
-  "updated_at": "2026-12-27T16:33:24.028Z"
+  "updated_at": "2026-12-27T16:33:24.028Z",
+  "model_review_status": "completed_first30"
 }
