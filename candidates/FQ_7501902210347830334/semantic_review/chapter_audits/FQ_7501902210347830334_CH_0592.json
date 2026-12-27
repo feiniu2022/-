@@ -1,0 +1,37 @@
+{
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0592",
+  "physical_sequence": 592,
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "chapter_first_line": 53566,
+    "chapter_last_line": 53650,
+    "evidence_lines": [
+      53576,
+      53596,
+      53616,
+      53646
+    ]
+  },
+  "comparison": {
+    "candidate_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0592.json",
+    "candidate_commit": "09248c2d04ca62967d23967b92de1a0ca5a36271",
+    "baseline_status": "candidate_needs_model_review"
+  },
+  "observed": {
+    "perspective_or_decision_owner": "李修远／苏子莹／魏可／肖瑞",
+    "choice_and_obstacle": "李修远进一步承诺学校环境改善，众人将话题转向恋爱经历；他向苏子莹等人讲述过去对恋人的付出与分手遭遇。",
+    "consequence_or_change": "苏子莹获取此前缺失的个人经历，同行者产生同情，感情关系开始跨越工作话题。"
+  },
+  "interpretation": {
+    "certainty_boundary_or_cost": "叙述为李修远讲述的过去，其他人未亲历；教育改善仍是计划。",
+    "possible_writing_rule": "用共同聚会自然引出过去伤口，使读者和角色同时获得新信息。"
+  },
+  "verification_scope": "本批按完整章节范围定位来源证据；语义判断是有来源的初审，不是逐句独立二审。",
+  "review_status": "primary_source_evidence_audit",
+  "independent_review": "pending",
+  "training_eligible": false,
+  "human_approved": false
+}
