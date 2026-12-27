@@ -1,0 +1,91 @@
+{
+  "schema_version": "batch_review_report.v2",
+  "book_id": "FQ_7212512693792541734",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 102013,
+    "end_line": 104158
+  },
+  "chapter_range": [
+    1321,
+    1350
+  ],
+  "candidate_cards": 30,
+  "failed_this_batch": 0,
+  "independently_verified_this_batch": 0,
+  "human_verified_this_batch": 0,
+  "training_eligible": false,
+  "raw_text_copied": false,
+  "retains_unique_expression": false,
+  "coverage_basis": "Read complete source line intervals for 1321–1350 and generated differentiated abstract candidates. No independent second-pass or human approval.",
+  "prior_file_inventory": {
+    "files": 171,
+    "unique_chapter_ids": 1320,
+    "coverage": [
+      1,
+      1320
+    ],
+    "test": "Ordered IDs and file existence only; no duplicate IDs found."
+  },
+  "source_discrepancies": [
+    {
+      "chapters": [
+        1321,
+        1350
+      ],
+      "record": "宜安民生冲突、财政困局、班子关系和生活线按可见事件抽象，不作现实责任判断或政策承诺。"
+    }
+  ],
+  "sensitive_content_review_notes": [
+    {
+      "chapters": [
+        1321,
+        1336
+      ],
+      "note": "欠薪、执法冲突和工程款只保留叙事结构，不提供现实行政对抗或规避方法。"
+    },
+    {
+      "chapters": [
+        1337,
+        1350
+      ],
+      "note": "家庭、宣传、政治支持与班子冲突仅记录人物选择，不推断现实政治或行政结果。"
+    }
+  ],
+  "new_cards": [
+    "candidates/FQ_7212512693792541734/semantic_review/chapter_cards/FQ_7212512693792541734_CH_1321.json",
+    "candidates/FQ_7212512693792541734/semantic_review/chapter_cards/FQ_7212512693792541734_CH_1322.json",
+    "candidates/FQ_7212512693792541734/semantic_review/chapter_cards/FQ_7212512693792541734_CH_1323.json",
+    "candidates/FQ_7212512693792541734/semantic_review/chapter_cards/FQ_7212512693792541734_CH_1324.json",
+    "candidates/FQ_7212512693792541734/semantic_review/chapter_cards/FQ_7212512693792541734_CH_1325.json",
+    "candidates/FQ_7212512693792541734/semantic_review/chapter_cards/FQ_7212512693792541734_CH_1326.json",
+    "candidates/FQ_7212512693792541734/semantic_review/chapter_cards/FQ_7212512693792541734_CH_1327.json",
+    "candidates/FQ_7212512693792541734/semantic_review/chapter_cards/FQ_7212512693792541734_CH_1328.json",
+    "candidates/FQ_7212512693792541734/semantic_review/chapter_cards/FQ_7212512693792541734_CH_1329.json",
+    "candidates/FQ_7212512693792541734/semantic_review/chapter_cards/FQ_7212512693792541734_CH_1330.json",
+    "candidates/FQ_7212512693792541734/semantic_review/chapter_cards/FQ_7212512693792541734_CH_1331.json",
+    "candidates/FQ_7212512693792541734/semantic_review/chapter_cards/FQ_7212512693792541734_CH_1332.json",
+    "candidates/FQ_7212512693792541734/semantic_review/chapter_cards/FQ_7212512693792541734_CH_1333.json",
+    "candidates/FQ_7212512693792541734/semantic_review/chapter_cards/FQ_7212512693792541734_CH_1334.json",
+    "candidates/FQ_7212512693792541734/semantic_review/chapter_cards/FQ_7212512693792541734_CH_1335.json",
+    "candidates/FQ_7212512693792541734/semantic_review/chapter_cards/FQ_7212512693792541734_CH_1336.json",
+    "candidates/FQ_7212512693792541734/semantic_review/chapter_cards/FQ_7212512693792541734_CH_1337.json",
+    "candidates/FQ_7212512693792541734/semantic_review/chapter_cards/FQ_7212512693792541734_CH_1338.json",
+    "candidates/FQ_7212512693792541734/semantic_review/chapter_cards/FQ_7212512693792541734_CH_1339.json",
+    "candidates/FQ_7212512693792541734/semantic_review/chapter_cards/FQ_7212512693792541734_CH_1340.json",
+    "candidates/FQ_7212512693792541734/semantic_review/chapter_cards/FQ_7212512693792541734_CH_1341.json",
+    "candidates/FQ_7212512693792541734/semantic_review/chapter_cards/FQ_7212512693792541734_CH_1342.json",
+    "candidates/FQ_7212512693792541734/semantic_review/chapter_cards/FQ_7212512693792541734_CH_1343.json",
+    "candidates/FQ_7212512693792541734/semantic_review/chapter_cards/FQ_7212512693792541734_CH_1344.json",
+    "candidates/FQ_7212512693792541734/semantic_review/chapter_cards/FQ_7212512693792541734_CH_1345.json",
+    "candidates/FQ_7212512693792541734/semantic_review/chapter_cards/FQ_7212512693792541734_CH_1346.json",
+    "candidates/FQ_7212512693792541734/semantic_review/chapter_cards/FQ_7212512693792541734_CH_1347.json",
+    "candidates/FQ_7212512693792541734/semantic_review/chapter_cards/FQ_7212512693792541734_CH_1348.json",
+    "candidates/FQ_7212512693792541734/semantic_review/chapter_cards/FQ_7212512693792541734_CH_1349.json",
+    "candidates/FQ_7212512693792541734/semantic_review/chapter_cards/FQ_7212512693792541734_CH_1350.json"
+  ],
+  "next_unreviewed": 1351
+}

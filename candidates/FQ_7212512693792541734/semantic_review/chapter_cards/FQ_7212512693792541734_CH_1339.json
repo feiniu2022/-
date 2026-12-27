@@ -1,0 +1,36 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_1339",
+  "chapter_no": 1339,
+  "chapter_key": "chapter_1339",
+  "title": "他离婚了",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 103241,
+    "end_line": 103337
+  },
+  "version": "book06.semantic.v2",
+  "visibility": "author_visible",
+  "confidence": "moderate_pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "秦峰得知胡佳芸离婚，意识领导干部的私人关系也会影响工作和情感选择。",
+  "protagonist_goal": "处理“他离婚了”对应的民生、财政或班子协作压力",
+  "protagonist_choice": "建立财政和发展事实底盘，控制对抗节奏",
+  "obstacle": "秦峰得知胡佳芸离婚",
+  "causal_chain": [
+    "秦峰得知胡佳芸离婚",
+    "建立财政和发展事实底盘，控制对抗节奏",
+    "意识领导干部的私人关系也会影响工作和情感选择"
+  ],
+  "ending_change": "意识领导干部的私人关系也会影响工作和情感选择",
+  "cost_or_constraint": "本章选择带来民生、财政或班子关系代价，需以后续证据核验",
+  "next_pressure": "下一章继续处理宜安的制度缺口、群众诉求或内部阻力",
+  "generalizable_rule_candidate": "先承担可见责任，再把复杂民生冲突转成可追踪的解决路径",
+  "not_for_training": true
+}

@@ -1,0 +1,36 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_1328",
+  "chapter_no": 1328,
+  "chapter_key": "chapter_1328",
+  "title": "三杯酒",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 102526,
+    "end_line": 102584
+  },
+  "version": "book06.semantic.v2",
+  "visibility": "author_visible",
+  "confidence": "moderate_pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "财政局长诉苦资金枯竭，秦峰提出向市里争取项目而非只等财政拨款。",
+  "protagonist_goal": "处理“三杯酒”对应的民生、财政或班子协作压力",
+  "protagonist_choice": "先承担现场责任并把冲突转成可解决的问题",
+  "obstacle": "财政局长诉苦资金枯竭",
+  "causal_chain": [
+    "财政局长诉苦资金枯竭",
+    "先承担现场责任并把冲突转成可解决的问题",
+    "秦峰提出向市里争取项目而非只等财政拨款"
+  ],
+  "ending_change": "秦峰提出向市里争取项目而非只等财政拨款",
+  "cost_or_constraint": "本章选择带来民生、财政或班子关系代价，需以后续证据核验",
+  "next_pressure": "下一章继续处理宜安的制度缺口、群众诉求或内部阻力",
+  "generalizable_rule_candidate": "先承担可见责任，再把复杂民生冲突转成可追踪的解决路径",
+  "not_for_training": true
+}
