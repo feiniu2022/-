@@ -1,0 +1,1644 @@
+{
+  "book_id": "FQ_7670623561408597016",
+  "branch": "semantic-review-book04-20261228",
+  "status": "candidate_followup_only",
+  "scope": "12 revision findings and four insufficient-evidence findings from independent QA on chapters 1–30. Proposed field-level corrections only, without superseding the previous chapter cards, first semantic audit or QA evidence.",
+  "source": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "path": "fulltext/read_urban_daily_都市日常/04_放弃顶级选调，你说想要去乡镇？_7670623561408597016.txt",
+    "blob": "16b9dc5f2cf5116606fe3f0d7b15c1815282f27d",
+    "line_convention": "1-based inclusive physical lines, headings included; file header ID and 30 chapter boundaries checked."
+  },
+  "input_artifacts": {
+    "checkpoint_parent_commit": "a37111b4de469848c8342430ea6b6ddaf38c155f",
+    "independent_qa": {
+      "path": "candidates/FQ_7670623561408597016/independent_qa/semantic_checks_001_030_v1.json",
+      "blob": "8b4cc51a3145fe990948777273b343a1b723a9a0"
+    },
+    "semantic_batch": {
+      "path": "candidates/FQ_7670623561408597016/semantic_review_batch_001_030.json",
+      "blob": "edd712e69e0d73e76b1ba7f087540012baf41c50"
+    },
+    "structural_cards": {
+      "path": "candidates/FQ_7670623561408597016/chapter_cards.jsonl",
+      "blob": "c03851b9e2d96328556501629687a7090d8ef9bd"
+    }
+  },
+  "stats": {
+    "candidate_chapters": 16,
+    "from_revision": 12,
+    "from_insufficient": 4,
+    "field_proposals": 152,
+    "self_qa_corrections": 1,
+    "whole_chapters_accepted": 0,
+    "whole_books_accepted": 0,
+    "training_promotions": 0
+  },
+  "limitations": [
+    "Only the listed fields are proposed; all other fields retain earlier unreviewed status. These candidates need separate verification and author approval before application.",
+    "null protagonist_choice means no added choice substantiated at the reviewed scope, not proof the protagonist never acted elsewhere.",
+    "Chapter 28 corrects a concrete mistaken attribution in the prior QA; the old QA file is preserved unmodified.",
+    "Hook wording is an abstract chapter-specific candidate, not audience-tested. Earlier reader-pull numerical score is not revalidated here.",
+    "Next-chapter evidence is used only for chronology checks, not as information contemporaneously known to characters.",
+    "All source facts paraphrased; no prose or dialogue copied into proposed edits."
+  ],
+  "correction_candidates": [
+    {
+      "chapter_no": 1,
+      "chapter_key": "ch_0001",
+      "qa_origin": "revise",
+      "source_scope": [
+        22,
+        174
+      ],
+      "evidence_refs": [
+        {
+          "lines": [
+            110,
+            136
+          ],
+          "relation": "same_chapter"
+        },
+        {
+          "lines": [
+            158,
+            168
+          ],
+          "relation": "same_chapter"
+        }
+      ],
+      "evidence_paraphrase": "原约定见面已经发生，组织人员当面核查动机，主角明确不愿沿原有部委路径发展；具体替代流程尚未达成。",
+      "changes": [
+        {
+          "target": "trigger",
+          "prior": "接到组织面试通知并重新审视既有晋升路径",
+          "proposed": "主角依约到组织部门当面对谈，面临对放弃面试动机的核查。",
+          "scope": "semantic_review"
+        },
+        {
+          "target": "immediate_result",
+          "prior": "与组织约定当面说明，基层选择成为主线",
+          "proposed": "主角与组织人员开始当面解释职业转向；其意愿已表达，退出或替代安排尚未确定。",
+          "scope": "semantic_review"
+        },
+        {
+          "target": "next_pressure",
+          "prior": "组织谈话与导师反应",
+          "proposed": "组织是否接受其解释，以及将如何安排考试和后续职业路径。",
+          "scope": "semantic_review"
+        },
+        {
+          "target": "information_control.reader_can_confirm",
+          "prior": [
+            "主角当前目标与本章主要阻力",
+            "本章行动造成的直接变化"
+          ],
+          "proposed": [
+            "本人职业意愿已改变。",
+            "组织已当面核查原因，程序尚未解决。"
+          ],
+          "scope": "semantic_review"
+        },
+        {
+          "target": "information_control.intentionally_unresolved",
+          "prior": "他必须把反常选择解释成可被组织接受的行动计划",
+          "proposed": "退出或替代流程如何落实。",
+          "scope": "semantic_review"
+        },
+        {
+          "target": "reader_pull.hook",
+          "prior": "他必须把反常选择解释成可被组织接受的行动计划",
+          "proposed": "反常职业选择提出后，组织将如何回应并安排接下来的程序？",
+          "scope": "semantic_review"
+        },
+        {
+          "target": "scene_goal",
+          "prior": "在职业路径与岗位选择上获得主动权；回应公共需求并建立基层治理成效；厘清责任并推进监督问责",
+          "proposed": "争取改变既定职业路径。",
+          "scope": "structural_card"
+        },
+        {
+          "target": "actions",
+          "prior": [
+            "评估路径",
+            "沟通立场",
+            "做出岗位或任职选择",
+            "调查问题",
+            "协调资源"
+          ],
+          "proposed": [
+            "回顾既有职业路线",
+            "主动寻求当面说明",
+            "回答组织人员对动机的追问"
+          ],
+          "scope": "structural_card"
+        },
+        {
+          "target": "conflict_source",
+          "prior": "个人志向与组织、导师或既有路径预期的张力；群众需求、行政资源与执行能力之间的矛盾；公开治理与地方关系网络、遮掩或利益链的对抗",
+          "proposed": "个人职业意愿与组织程序之间的张力。",
+          "scope": "structural_card"
+        },
+        {
+          "target": "state_change",
+          "prior": "既有安排受阻，主角被迫重新选择或承受关系压力",
+          "proposed": "意图由个人考虑变为已向组织当面陈述。",
+          "scope": "structural_card"
+        },
+        {
+          "target": "exit_condition",
+          "prior": "公共活动效果与城市口碑未完全闭合，需在后续章节验证",
+          "proposed": "组织对其解释的回应、后续流程仍未确定。",
+          "scope": "structural_card"
+        },
+        {
+          "target": "reader_expectation",
+          "prior": "读者期待公共活动效果与城市口碑得到可见进展，同时观察苏鸣是否继续以主动行动换取治理资源",
+          "proposed": "组织会否改变既定选拔安排？",
+          "scope": "structural_card"
+        }
+      ],
+      "status": "correction_candidate_needs_review"
+    },
+    {
+      "chapter_no": 5,
+      "chapter_key": "ch_0005",
+      "qa_origin": "revise",
+      "source_scope": [
+        718,
+        896
+      ],
+      "evidence_refs": [
+        {
+          "lines": [
+            768,
+            800
+          ],
+          "relation": "same_chapter"
+        },
+        {
+          "lines": [
+            814,
+            836
+          ],
+          "relation": "same_chapter"
+        },
+        {
+          "lines": [
+            868,
+            890
+          ],
+          "relation": "same_chapter"
+        }
+      ],
+      "evidence_paraphrase": "主角原打算故意在面试环节失利，却未如愿，体检也顺利；导师后来提及其姓名进入公示名单，新的入职约束浮现。",
+      "changes": [
+        {
+          "target": "protagonist_choice",
+          "prior": "继续坚持基层动机，不主动修正外界误解",
+          "proposed": "在原定退出计划未能实现后继续规划职业去向；本章未见其真正实施自我举报。",
+          "scope": "semantic_review"
+        },
+        {
+          "target": "immediate_result",
+          "prior": "主角的选择从个人计划变成组织可见议题",
+          "proposed": "面试退出计划失效，体检完成，导师来电表明姓名已进入公示名单。尚不能据此宣称正式任命或报到。",
+          "scope": "semantic_review"
+        },
+        {
+          "target": "next_pressure",
+          "prior": "导师进一步试探其能力",
+          "proposed": "录用进程推进后如何调整原先的基层职业计划，并回应导师。",
+          "scope": "semantic_review"
+        },
+        {
+          "target": "information_control.reader_can_confirm",
+          "prior": [
+            "主角当前目标与本章主要阻力",
+            "本章行动造成的直接变化"
+          ],
+          "proposed": [
+            "面试与体检并未按主角退出计划发生。",
+            "导师从公示信息得知主角仍在录用进程中。"
+          ],
+          "scope": "semantic_review"
+        },
+        {
+          "target": "reader_pull.hook",
+          "prior": "能力出众却主动放弃的矛盾需要用行动证明",
+          "proposed": "意在放弃的选拔结果反而走向录用，主角接下来怎样另寻基层机会？",
+          "scope": "semantic_review"
+        },
+        {
+          "target": "state_change",
+          "prior": "角色或项目获得推进，主角的可支配资源增加",
+          "proposed": "主角的退出策略被录用流程反向打断，需要改变办法。",
+          "scope": "structural_card"
+        },
+        {
+          "target": "exit_condition",
+          "prior": "监督线索或责任归属未完全闭合，需在后续章节验证",
+          "proposed": "公示信息已出现，但正式报到和下一步方案尚未落实。",
+          "scope": "structural_card"
+        }
+      ],
+      "status": "correction_candidate_needs_review"
+    },
+    {
+      "chapter_no": 6,
+      "chapter_key": "ch_0006",
+      "qa_origin": "revise",
+      "source_scope": [
+        897,
+        1079
+      ],
+      "evidence_refs": [
+        {
+          "lines": [
+            917,
+            937
+          ],
+          "relation": "same_chapter"
+        },
+        {
+          "lines": [
+            995,
+            1023
+          ],
+          "relation": "same_chapter"
+        },
+        {
+          "lines": [
+            1035,
+            1051
+          ],
+          "relation": "same_chapter"
+        },
+        {
+          "lines": [
+            1075,
+            1075
+          ],
+          "relation": "same_chapter"
+        },
+        {
+          "lines": [
+            1082,
+            1102
+          ],
+          "relation": "boundary_comparison_only_next_chapter_not_yet_visible"
+        }
+      ],
+      "evidence_paraphrase": "学业导师在离校前给出支持和告诫；主角接到提前报到通知并决定改变策略，通过实际表现争取挂职。负责实习的处室副职询问支教履历，题目、期限和实际应允均发生在下一章。",
+      "changes": [
+        {
+          "target": "chapter_function",
+          "prior": "能力试炼引入",
+          "proposed": "入职转场与能力试炼预告",
+          "scope": "semantic_review"
+        },
+        {
+          "target": "trigger",
+          "prior": "导师以支教经历为依据布置农村议题材料任务",
+          "proposed": "提前报到使主角进入新工作环境，负责带教的处室副职依据履历询问支教经历。",
+          "scope": "semantic_review"
+        },
+        {
+          "target": "protagonist_choice",
+          "prior": "接受几乎不可能按时完成的高难度写作任务",
+          "proposed": "接受提前报到，并调整原先以退出选拔为目标的策略，准备凭工作成果争取提前赴地方挂职。",
+          "scope": "semantic_review"
+        },
+        {
+          "target": "resistance",
+          "prior": "时间短、要求高，且导师带有检验意味",
+          "proposed": "新岗位的组织安排、带教要求与主角的地方发展目标存在距离；具体写作期限本章尚未下达。",
+          "scope": "semantic_review"
+        },
+        {
+          "target": "immediate_result",
+          "prior": "主角获得用实际能力回应质疑的机会",
+          "proposed": "主角进入实习工作关系；上级询问相关经历，为任务引子。",
+          "scope": "semantic_review"
+        },
+        {
+          "target": "next_pressure",
+          "prior": "材料写作与提交",
+          "proposed": "处室将布置什么任务，以及主角能否凭成果改变安排。",
+          "scope": "semantic_review"
+        },
+        {
+          "target": "information_control.reader_can_confirm",
+          "prior": [
+            "主角当前目标与本章主要阻力",
+            "本章行动造成的直接变化"
+          ],
+          "proposed": [
+            "主角已经决定换策略。",
+            "学业导师与实习带教负责人是不同人物。",
+            "本章末只提出具体履历问题。"
+          ],
+          "scope": "semantic_review"
+        },
+        {
+          "target": "reader_pull.hook",
+          "prior": "他能否将理想转成可执行的政策语言",
+          "proposed": "带教负责人关注其支教经历，会给他什么任务？",
+          "scope": "semantic_review"
+        },
+        {
+          "target": "scene_goal",
+          "prior": "在职业路径与岗位选择上获得主动权；推进地方发展项目并争取可见成果；在组织协作与干部安排中建立执行秩序",
+          "proposed": "完成报到并为提前赴地方工作寻求可行路径。",
+          "scope": "structural_card"
+        },
+        {
+          "target": "actions",
+          "prior": [
+            "评估路径",
+            "沟通立场",
+            "做出岗位或任职选择",
+            "推进项目",
+            "协调部门"
+          ],
+          "proposed": [
+            "接收导师支持和告诫",
+            "提前报到",
+            "调整争取基层机会的计划",
+            "认识带教负责人"
+          ],
+          "scope": "structural_card"
+        },
+        {
+          "target": "state_change",
+          "prior": "信息与关系网络得到补充，下一步行动条件更加明确",
+          "proposed": "主角与实习负责人建立工作关系，新任务尚待具体布置。",
+          "scope": "structural_card"
+        },
+        {
+          "target": "exit_condition",
+          "prior": "主角下一步选择及其代价未完全闭合，需在后续章节验证",
+          "proposed": "支教履历被上级询问，下一章才正式下达写作任务。",
+          "scope": "structural_card"
+        }
+      ],
+      "status": "correction_candidate_needs_review"
+    },
+    {
+      "chapter_no": 9,
+      "chapter_key": "ch_0009",
+      "qa_origin": "insufficient",
+      "source_scope": [
+        1438,
+        1612
+      ],
+      "evidence_refs": [
+        {
+          "lines": [
+            1516,
+            1520
+          ],
+          "relation": "same_chapter"
+        },
+        {
+          "lines": [
+            1528,
+            1532
+          ],
+          "relation": "same_chapter"
+        },
+        {
+          "lines": [
+            1584,
+            1608
+          ],
+          "relation": "same_chapter"
+        }
+      ],
+      "evidence_paraphrase": "上级安排处室负责人完善材料格式，拟于下一天呈给局内领导。主角不知办公室内具体处理，在第二天主动问需否修改，随后得到格式批评。他的内心原也期待展示能力，并非已证实的刻意低调。",
+      "changes": [
+        {
+          "target": "chapter_function",
+          "prior": "声誉扩散与功劳归属",
+          "proposed": "成果上呈与认知差",
+          "scope": "semantic_review"
+        },
+        {
+          "target": "protagonist_choice",
+          "prior": "保持低调，让成果先于个人身份扩散",
+          "proposed": "第二天主动询问材料是否需要调整；其自我展示意愿可见，但没有证据表明他在本章有意控制署名或传播声誉。",
+          "scope": "semantic_review"
+        },
+        {
+          "target": "resistance",
+          "prior": "机关内部对功劳和人才判断的竞争",
+          "proposed": "文稿格式规范与上级转呈要求；主角不了解领导间已发生的谈话。",
+          "scope": "semantic_review"
+        },
+        {
+          "target": "immediate_result",
+          "prior": "主角获得能写、能解决问题的初步声誉",
+          "proposed": "处室负责人完成格式处理并批评主角的格式问题，材料准备上呈；实际传播范围仍需后续证实。",
+          "scope": "semantic_review"
+        },
+        {
+          "target": "next_pressure",
+          "prior": "更高层领导阅读材料",
+          "proposed": "修正后文稿能否获更高层阅读及认可。",
+          "scope": "semantic_review"
+        },
+        {
+          "target": "agency",
+          "prior": "主动",
+          "proposed": "主角主动问修改意见；传播流程由上级主动推动。",
+          "scope": "semantic_review"
+        },
+        {
+          "target": "information_control.reader_can_confirm",
+          "prior": [
+            "主角当前目标与本章主要阻力",
+            "本章行动造成的直接变化"
+          ],
+          "proposed": [
+            "上级安排格式修改与后续上呈。",
+            "主角不了解办公室谈话。"
+          ],
+          "scope": "semantic_review"
+        },
+        {
+          "target": "information_control.intentionally_unresolved",
+          "prior": "名声扩大后，主角能否获得实质性机会而非只被消耗",
+          "proposed": "更高层是否认可材料，以及认可是否给主角带来具体机会。",
+          "scope": "semantic_review"
+        },
+        {
+          "target": "reader_pull.hook",
+          "prior": "名声扩大后，主角能否获得实质性机会而非只被消耗",
+          "proposed": "当主角以为会收获表扬却先遇到格式批评时，材料上呈之后究竟会得到什么结果？",
+          "scope": "semantic_review"
+        }
+      ],
+      "clarification": "不再保留‘刻意保持低调’为事实；主角没有组织传播的证据，且本章内心反倒期待展示才华。",
+      "status": "correction_candidate_needs_review"
+    },
+    {
+      "chapter_no": 10,
+      "chapter_key": "ch_0010",
+      "qa_origin": "revise",
+      "source_scope": [
+        1613,
+        1791
+      ],
+      "evidence_refs": [
+        {
+          "lines": [
+            1623,
+            1633
+          ],
+          "relation": "same_chapter"
+        },
+        {
+          "lines": [
+            1639,
+            1655
+          ],
+          "relation": "same_chapter"
+        },
+        {
+          "lines": [
+            1737,
+            1749
+          ],
+          "relation": "same_chapter"
+        },
+        {
+          "lines": [
+            1779,
+            1779
+          ],
+          "relation": "same_chapter"
+        }
+      ],
+      "evidence_paraphrase": "主角询问进一步修改需要，处室负责人告知已改毕并下达新题；上级读到材料后认可并打算带入会议。处室负责人为识才可能带来的个人收益作出期待。",
+      "changes": [
+        {
+          "target": "trigger",
+          "prior": "上级领导阅读农村政策材料并要求解释来源",
+          "proposed": "主角询问首份材料修改情况，带教者告知格式已处理并布置下一题；材料获得更高层阅读机会。",
+          "scope": "semantic_review"
+        },
+        {
+          "target": "protagonist_choice",
+          "prior": "以基层经验和现实判断支撑文稿价值",
+          "proposed": "主动询问改稿事项并收到新的写作要求；此前写成首份文稿而非本章新增行动。",
+          "scope": "semantic_review"
+        },
+        {
+          "target": "immediate_result",
+          "prior": "材料成为主角进入更高政治视野的凭据",
+          "proposed": "首份材料进入更高层评估并获得初步认可，负责人计划在会议中呈交；尚未确认主角获得新职务。",
+          "scope": "semantic_review"
+        },
+        {
+          "target": "next_pressure",
+          "prior": "主角在机关中的新定位",
+          "proposed": "后续写作能否延续认可，上级评价能否转变为实际机会。",
+          "scope": "semantic_review"
+        },
+        {
+          "target": "agency",
+          "prior": "主动",
+          "proposed": "双方行动：主角继续应对工作要求；稿件修改和呈报由处室负责人及上级推动。",
+          "scope": "semantic_review"
+        },
+        {
+          "target": "information_control.reader_can_confirm",
+          "prior": [
+            "主角当前目标与本章主要阻力",
+            "本章行动造成的直接变化"
+          ],
+          "proposed": [
+            "稿件格式由带教者完成修改。",
+            "上级认可材料并计划呈报。",
+            "负责人的升迁愿望是其个人期待。"
+          ],
+          "scope": "semantic_review"
+        },
+        {
+          "target": "reader_pull.hook",
+          "prior": "被看见会带来机会，也会带来更高要求",
+          "proposed": "首份成果被上级注意，新任务能否让实际机会出现？",
+          "scope": "semantic_review"
+        },
+        {
+          "target": "scene_goal",
+          "prior": "推进地方发展项目并争取可见成果；在组织协作与干部安排中建立执行秩序；厘清责任并推进监督问责",
+          "proposed": "将一份已有成果转化为进一步写作与组织认可机会。",
+          "scope": "structural_card"
+        },
+        {
+          "target": "state_change",
+          "prior": "发展事项取得阶段性进展，协同与利益分配问题仍在",
+          "proposed": "材料获得初步认可；主角收到新的写作任务；呈报及可能的收益待定。",
+          "scope": "structural_card"
+        },
+        {
+          "target": "exit_condition",
+          "prior": "主角下一步选择及其代价未完全闭合，需在后续章节验证",
+          "proposed": "后续材料、会议评价及实质岗位安排尚未完成。",
+          "scope": "structural_card"
+        }
+      ],
+      "status": "correction_candidate_needs_review"
+    },
+    {
+      "chapter_no": 12,
+      "chapter_key": "ch_0012",
+      "qa_origin": "revise",
+      "source_scope": [
+        1973,
+        2163
+      ],
+      "evidence_refs": [
+        {
+          "lines": [
+            2031,
+            2057
+          ],
+          "relation": "same_chapter"
+        },
+        {
+          "lines": [
+            2107,
+            2147
+          ],
+          "relation": "same_chapter"
+        }
+      ],
+      "evidence_paraphrase": "组织依据主角多次表达回乡建设愿望，提前安排两年期挂职；任职书明确去永兴县福乡镇任镇纪委书记，要求下一周报到。",
+      "changes": [
+        {
+          "target": "immediate_result",
+          "prior": "叙事视角从中央机关转向地方基层",
+          "proposed": "主角获得提前赴地方挂职的正式安排：永兴县福乡镇镇纪委书记，期限两年；需要向县组织部门报到。",
+          "scope": "semantic_review"
+        },
+        {
+          "target": "next_pressure",
+          "prior": "接触家乡县域与当地领导",
+          "proposed": "抵达已确定的县域后，怎样接触当地班子并落实实际职能。",
+          "scope": "semantic_review"
+        },
+        {
+          "target": "information_control.reader_can_confirm",
+          "prior": [
+            "主角当前目标与本章主要阻力",
+            "本章行动造成的直接变化"
+          ],
+          "proposed": [
+            "任职地、职务和挂职期限均由文件确定。",
+            "主角尚未完成县里报到。"
+          ],
+          "scope": "semantic_review"
+        },
+        {
+          "target": "reader_pull.hook",
+          "prior": "主角的理想将面对具体地方关系和资源约束",
+          "proposed": "纸面的岗位安排已落实，真实的基层权责与人手条件如何？",
+          "scope": "semantic_review"
+        },
+        {
+          "target": "state_change",
+          "prior": "角色或项目获得推进，主角的可支配资源增加",
+          "proposed": "原中央实习路线转为已确定的地方挂职职务与报到安排。",
+          "scope": "structural_card"
+        },
+        {
+          "target": "exit_condition",
+          "prior": "监督线索或责任归属未完全闭合，需在后续章节验证",
+          "proposed": "赴指定基层岗位报到和实际履职尚未发生。",
+          "scope": "structural_card"
+        }
+      ],
+      "status": "correction_candidate_needs_review"
+    },
+    {
+      "chapter_no": 13,
+      "chapter_key": "ch_0013",
+      "qa_origin": "revise",
+      "source_scope": [
+        2164,
+        2324
+      ],
+      "evidence_refs": [
+        {
+          "lines": [
+            2186,
+            2206
+          ],
+          "relation": "same_chapter"
+        },
+        {
+          "lines": [
+            2212,
+            2220
+          ],
+          "relation": "same_chapter"
+        },
+        {
+          "lines": [
+            2308,
+            2318
+          ],
+          "relation": "same_chapter"
+        }
+      ],
+      "evidence_paraphrase": "主角依既定挂职安排到县组织部报到，由县工作人员引见县委书记。上章已明确岗位，本章推进的是当地入口与接触。",
+      "changes": [
+        {
+          "target": "prior_state",
+          "prior": "主角决定到地方任职",
+          "proposed": "提前挂职地点和岗位已经确定；主角返回家乡，尚待当地报到。",
+          "scope": "semantic_review"
+        },
+        {
+          "target": "protagonist_choice",
+          "prior": "接受挂职安排，进入永兴县治理体系",
+          "proposed": "依安排报到，开始与县级组织和领导接触。",
+          "scope": "semantic_review"
+        },
+        {
+          "target": "immediate_result",
+          "prior": "主角正式进入地方权力结构",
+          "proposed": "主角按时到县组织部门报到，并被引见给县委书记。",
+          "scope": "semantic_review"
+        },
+        {
+          "target": "next_pressure",
+          "prior": "被分配到福乡镇",
+          "proposed": "在已确定的福乡镇岗位如何落实任职与实际工作条件。",
+          "scope": "semantic_review"
+        },
+        {
+          "target": "information_control.intentionally_unresolved",
+          "prior": "地方岗位和实际分工决定他能否发挥能力",
+          "proposed": "县级领导与镇班子将如何接纳新干部，实际工作权限与人员配置如何。",
+          "scope": "semantic_review"
+        },
+        {
+          "target": "reader_pull.hook",
+          "prior": "地方岗位和实际分工决定他能否发挥能力",
+          "proposed": "第一次接触当地权力结构后，已被安排的纪委岗位究竟能发挥多大作用？",
+          "scope": "semantic_review"
+        },
+        {
+          "target": "state_change",
+          "prior": "监督/责任线升级，风险与证据压力上升",
+          "proposed": "由书面安排到进入县级组织接待流程。",
+          "scope": "structural_card"
+        },
+        {
+          "target": "exit_condition",
+          "prior": "监督线索或责任归属未完全闭合，需在后续章节验证",
+          "proposed": "与乡镇班子交接及具体工作条件尚未揭示。",
+          "scope": "structural_card"
+        }
+      ],
+      "status": "correction_candidate_needs_review"
+    },
+    {
+      "chapter_no": 14,
+      "chapter_key": "ch_0014",
+      "qa_origin": "revise",
+      "source_scope": [
+        2325,
+        2501
+      ],
+      "evidence_refs": [
+        {
+          "lines": [
+            2437,
+            2453
+          ],
+          "relation": "same_chapter"
+        },
+        {
+          "lines": [
+            2467,
+            2483
+          ],
+          "relation": "same_chapter"
+        },
+        {
+          "lines": [
+            2491,
+            2497
+          ],
+          "relation": "same_chapter"
+        }
+      ],
+      "evidence_paraphrase": "镇党委负责人在岗位交接时说清工作人手：算主角共四个配置位，另三人分别被县、市借调；随即召集班子介绍新任者。",
+      "changes": [
+        {
+          "target": "trigger",
+          "prior": "县里将其安排到福乡镇并明确纪委书记身份",
+          "proposed": "县镇交接后，镇党委负责人告知实际组织编配和人员借调情况。",
+          "scope": "semantic_review"
+        },
+        {
+          "target": "resistance",
+          "prior": "新干部身份与原有班子惯性之间的距离",
+          "proposed": "镇纪委编配的其他三人被上级借调，短期难归；主角有岗位但缺直接可用人手。",
+          "scope": "semantic_review"
+        },
+        {
+          "target": "immediate_result",
+          "prior": "主角获得监督和调查职能",
+          "proposed": "完成镇级班子介绍，监督职责面对明显人员约束，并未凭任职书立即获得完整的独立调查资源。",
+          "scope": "semantic_review"
+        },
+        {
+          "target": "next_pressure",
+          "prior": "接触存量案件",
+          "proposed": "在缺少工作人员的情况下如何分配和承担纪委工作。",
+          "scope": "semantic_review"
+        },
+        {
+          "target": "information_control.reader_can_confirm",
+          "prior": [
+            "主角当前目标与本章主要阻力",
+            "本章行动造成的直接变化"
+          ],
+          "proposed": [
+            "岗位已经落实。",
+            "据镇党委负责人说明，其余三名人员当前被借调。"
+          ],
+          "scope": "semantic_review"
+        },
+        {
+          "target": "reader_pull.hook",
+          "prior": "纪委书记的第一项工作将触碰谁的利益",
+          "proposed": "新纪委书记面对几乎空转的人手配置，该如何开始履职？",
+          "scope": "semantic_review"
+        },
+        {
+          "target": "scene_goal",
+          "prior": "在组织协作与干部安排中建立执行秩序；在职业路径与岗位选择上获得主动权；厘清责任并推进监督问责",
+          "proposed": "接手镇纪委岗位并确认可用人员。",
+          "scope": "structural_card"
+        },
+        {
+          "target": "conflict_source",
+          "prior": "制度安排与个人关系、派系或执行惯性的冲突；个人志向与组织、导师或既有路径预期的张力；公开治理与地方关系网络、遮掩或利益链的对抗",
+          "proposed": "岗位名义资源与实际借调缺员之间的矛盾。",
+          "scope": "structural_card"
+        },
+        {
+          "target": "state_change",
+          "prior": "监督/责任线升级，风险与证据压力上升",
+          "proposed": "新任者完成班子介绍，却发现可用人手不足。",
+          "scope": "structural_card"
+        },
+        {
+          "target": "exit_condition",
+          "prior": "监督线索或责任归属未完全闭合，需在后续章节验证",
+          "proposed": "如何组织实际履职及处理存量问题尚待解决。",
+          "scope": "structural_card"
+        }
+      ],
+      "status": "correction_candidate_needs_review"
+    },
+    {
+      "chapter_no": 17,
+      "chapter_key": "ch_0017",
+      "qa_origin": "revise",
+      "source_scope": [
+        2850,
+        3052
+      ],
+      "evidence_refs": [
+        {
+          "lines": [
+            2976,
+            3006
+          ],
+          "relation": "same_chapter"
+        },
+        {
+          "lines": [
+            3028,
+            3048
+          ],
+          "relation": "same_chapter"
+        }
+      ],
+      "evidence_paraphrase": "主角在本章已经把两份材料交给县纪委负责人查看，后者见到书记相关证据后反应明显。",
+      "changes": [
+        {
+          "target": "protagonist_choice",
+          "prior": "继续收集人证、物证与证言",
+          "proposed": "完成材料整理后携两项举报的相关证据赴县纪委，实际交由县纪委负责人阅看。",
+          "scope": "semantic_review"
+        },
+        {
+          "target": "immediate_result",
+          "prior": "针对林倡的证据接近闭合，案件风险上升",
+          "proposed": "两项举报材料进入县级纪检负责人审阅，书记相关证据引起其关注；没有处分结果。",
+          "scope": "semantic_review"
+        },
+        {
+          "target": "next_pressure",
+          "prior": "把证据转成组织行动",
+          "proposed": "县纪委如何依法依程序处理线索，能否立案或采取其他行动。",
+          "scope": "semantic_review"
+        },
+        {
+          "target": "information_control.reader_can_confirm",
+          "prior": [
+            "主角当前目标与本章主要阻力",
+            "本章行动造成的直接变化"
+          ],
+          "proposed": [
+            "主角已经上交材料。",
+            "负责人已阅看相关证据。"
+          ],
+          "scope": "semantic_review"
+        },
+        {
+          "target": "reader_pull.hook",
+          "prior": "证据充分并不等于地方组织愿意处理",
+          "proposed": "证据已提交，县级纪检负责人下一步会怎样处理？",
+          "scope": "semantic_review"
+        },
+        {
+          "target": "actions",
+          "prior": [
+            "固定线索",
+            "调查取证",
+            "启动问责或切割责任",
+            "评估路径",
+            "沟通立场"
+          ],
+          "proposed": [
+            "整理调查所获材料",
+            "把两份材料提交县纪委",
+            "观察负责人阅看材料后的反应"
+          ],
+          "scope": "structural_card"
+        },
+        {
+          "target": "state_change",
+          "prior": "监督/责任线升级，风险与证据压力上升",
+          "proposed": "调查所得已提交上级纪检负责人，进入其研判而未完成处分。",
+          "scope": "structural_card"
+        },
+        {
+          "target": "exit_condition",
+          "prior": "监督线索或责任归属未完全闭合，需在后续章节验证",
+          "proposed": "处理权限、立案与实际处分仍待后续。",
+          "scope": "structural_card"
+        }
+      ],
+      "status": "correction_candidate_needs_review"
+    },
+    {
+      "chapter_no": 19,
+      "chapter_key": "ch_0019",
+      "qa_origin": "insufficient",
+      "source_scope": [
+        3244,
+        3440
+      ],
+      "evidence_refs": [
+        {
+          "lines": [
+            3248,
+            3270
+          ],
+          "relation": "same_chapter"
+        },
+        {
+          "lines": [
+            3406,
+            3436
+          ],
+          "relation": "same_chapter"
+        }
+      ],
+      "evidence_paraphrase": "涉事干部与县委负责人开展求助和处置谈话。县级负责人提出借款以便归还相关款项并尽快平息事态；此处主要承载对手关系与处置计划。",
+      "changes": [
+        {
+          "target": "protagonist_choice",
+          "prior": "继续推进，不以地方默契退让",
+          "proposed": null,
+          "scope": "semantic_review"
+        },
+        {
+          "target": "agency",
+          "prior": "主动",
+          "proposed": "对手与涉事者推动本章行动；未查实主角本章有新的主动选择。",
+          "scope": "semantic_review"
+        },
+        {
+          "target": "immediate_result",
+          "prior": "案件被卷入县域权力平衡，主角面对更高层级阻力",
+          "proposed": "涉事者获得县级负责人的帮助方案，旨在用退还款项等方式减轻案件压力；未见方案已完成或主角获悉会谈细节。",
+          "scope": "semantic_review"
+        },
+        {
+          "target": "resistance",
+          "prior": "县委书记与涉事者之间的长期关系网络",
+          "proposed": "涉事者有渠道向县级负责人求助，后者有维系地方关系网络的考虑。",
+          "scope": "semantic_review"
+        },
+        {
+          "target": "next_pressure",
+          "prior": "谈判或施压",
+          "proposed": "帮助方案将怎样影响纪检线索的去向。",
+          "scope": "semantic_review"
+        },
+        {
+          "target": "information_control.reader_can_confirm",
+          "prior": [
+            "主角当前目标与本章主要阻力",
+            "本章行动造成的直接变化"
+          ],
+          "proposed": [
+            "涉事者进行了求助。",
+            "县级负责人提出资金帮助与事态处置方案。"
+          ],
+          "scope": "semantic_review"
+        },
+        {
+          "target": "information_control.intentionally_unresolved",
+          "prior": "外来监督者如何在一把手保护网中存活",
+          "proposed": "主角是否知晓具体安排，以及纪检程序会否受影响。",
+          "scope": "semantic_review"
+        },
+        {
+          "target": "reader_pull.hook",
+          "prior": "外来监督者如何在一把手保护网中存活",
+          "proposed": "当读者先看到对手制定干预方案，主角之后能否识别并应对？",
+          "scope": "semantic_review"
+        }
+      ],
+      "clarification": "删除无据的主角新行动断言；用明确的对手行动刻画章内主动性和读者信息差。",
+      "status": "correction_candidate_needs_review"
+    },
+    {
+      "chapter_no": 20,
+      "chapter_key": "ch_0020",
+      "qa_origin": "revise",
+      "source_scope": [
+        3441,
+        3627
+      ],
+      "evidence_refs": [
+        {
+          "lines": [
+            3443,
+            3505
+          ],
+          "relation": "same_chapter"
+        },
+        {
+          "lines": [
+            3517,
+            3559
+          ],
+          "relation": "same_chapter"
+        },
+        {
+          "lines": [
+            3571,
+            3573
+          ],
+          "relation": "same_chapter"
+        }
+      ],
+      "evidence_paraphrase": "县委负责人提出给涉事者资金帮助、退还款项及试图促成撤回举报；又谋划用防汛值守将主角暂时调开，县纪委负责人尽管有疑虑仍应允。",
+      "changes": [
+        {
+          "target": "chapter_function",
+          "prior": "制度威信与个人关系冲突",
+          "proposed": "保护网络落实干预方案并转向调离压力",
+          "scope": "semantic_review"
+        },
+        {
+          "target": "trigger",
+          "prior": "罗盛试图以关系、利益和稳定话术压下案件",
+          "proposed": "县级负责人同涉事者与县纪委负责人商议案件处置。",
+          "scope": "semantic_review"
+        },
+        {
+          "target": "protagonist_choice",
+          "prior": "坚持公开责任边界和组织纪律",
+          "proposed": null,
+          "scope": "semantic_review"
+        },
+        {
+          "target": "agency",
+          "prior": "主动",
+          "proposed": "县级负责人和县纪委负责人推动本章新增动作；主角本章新的当面拒绝未证实。",
+          "scope": "semantic_review"
+        },
+        {
+          "target": "resistance",
+          "prior": "地方领导权威、潜在报复与班子寒蝉效应",
+          "proposed": "具体阻力为资金帮助、要求退还款项并争取举报人撤案，以及计划以值守任务暂时调开主角。",
+          "scope": "semantic_review"
+        },
+        {
+          "target": "immediate_result",
+          "prior": "调查线没有被主角主动放弃，地方矛盾公开化",
+          "proposed": "县级负责人提出案件降温和暂时调离方案，县纪委负责人表示同意；不等于举报已撤、案件已结或正式值守通知已经到达主角。",
+          "scope": "semantic_review"
+        },
+        {
+          "target": "next_pressure",
+          "prior": "案件处理结果尚未落地，新的汛期任务到来",
+          "proposed": "调离计划何时变成命令，主角又会怎样应对案件与新任务。",
+          "scope": "semantic_review"
+        },
+        {
+          "target": "information_control.reader_can_confirm",
+          "prior": [
+            "主角当前目标与本章主要阻力",
+            "本章行动造成的直接变化"
+          ],
+          "proposed": [
+            "干预方案已由相关人员商议。",
+            "县纪委负责人理解并同意值守安排。"
+          ],
+          "scope": "semantic_review"
+        },
+        {
+          "target": "information_control.intentionally_unresolved",
+          "prior": "监督线后果与公共安全危机即将叠加",
+          "proposed": "上述会谈内容是否传到主角、撤案是否落实。",
+          "scope": "semantic_review"
+        },
+        {
+          "target": "reader_pull.hook",
+          "prior": "监督线后果与公共安全危机即将叠加",
+          "proposed": "对手把案件干预推进到拟调开主角，决定将如何落地？",
+          "scope": "semantic_review"
+        },
+        {
+          "target": "actions",
+          "prior": [
+            "固定线索",
+            "调查取证",
+            "启动问责或切割责任",
+            "会谈研判",
+            "安排或调整人员"
+          ],
+          "proposed": [
+            "县级负责人给出资金与撤案方向",
+            "县纪委负责人表态",
+            "商议以防汛任务暂时调离主角"
+          ],
+          "scope": "structural_card"
+        },
+        {
+          "target": "state_change",
+          "prior": "监督/责任线升级，风险与证据压力上升",
+          "proposed": "对手的保护意图转成具体干预与人员调离方案；执行结果待定。",
+          "scope": "structural_card"
+        },
+        {
+          "target": "exit_condition",
+          "prior": "监督线索或责任归属未完全闭合，需在后续章节验证",
+          "proposed": "案件处置未定，防汛值守方案尚待落实。",
+          "scope": "structural_card"
+        }
+      ],
+      "status": "correction_candidate_needs_review"
+    },
+    {
+      "chapter_no": 22,
+      "chapter_key": "ch_0022",
+      "qa_origin": "revise",
+      "source_scope": [
+        3803,
+        3981
+      ],
+      "evidence_refs": [
+        {
+          "lines": [
+            3865,
+            3919
+          ],
+          "relation": "same_chapter"
+        },
+        {
+          "lines": [
+            3943,
+            3977
+          ],
+          "relation": "same_chapter"
+        }
+      ],
+      "evidence_paraphrase": "先前水位余量令水库状况看似可控，但降雨后风险上升；主角尝试联系防汛部门，现场负责人透露坝体可能无法承受更高蓄水，处置需求改变。",
+      "changes": [
+        {
+          "target": "trigger",
+          "prior": "吴有财透露坝体和防汛准备存在隐忧",
+          "proposed": "水位变化令现场人员转为忧虑，联系指挥中心遇阻；现场负责人明确透露坝体承载能力的疑问。",
+          "scope": "semantic_review"
+        },
+        {
+          "target": "immediate_result",
+          "prior": "坝体风险从背景信息变成必须处理的问题",
+          "proposed": "主角从观察水位余量转向面对坝体本身的潜在风险；信息尚不足以确认必然溃坝。",
+          "scope": "semantic_review"
+        },
+        {
+          "target": "next_pressure",
+          "prior": "走访坝体与村民",
+          "proposed": "核查现场并寻找有效的风险上报与处置机会。",
+          "scope": "semantic_review"
+        },
+        {
+          "target": "reader_pull.hook",
+          "prior": "隐患是否足以启动更高等级防汛响应",
+          "proposed": "看似尚有水位余量的水库可能承受不住进一步蓄水，风险如何确认和上报？",
+          "scope": "semantic_review"
+        },
+        {
+          "target": "scene_goal",
+          "prior": "在组织协作与干部安排中建立执行秩序；回应公共需求并建立基层治理成效；推进地方发展项目并争取可见成果",
+          "proposed": "评估降雨对水库安全与值守工作的影响。",
+          "scope": "structural_card"
+        },
+        {
+          "target": "conflict_source",
+          "prior": "制度安排与个人关系、派系或执行惯性的冲突；群众需求、行政资源与执行能力之间的矛盾；发展目标与资金、审批、部门协同或利益分配的摩擦",
+          "proposed": "雨势、水位与坝体承载不确定性，外加上报联络障碍。",
+          "scope": "structural_card"
+        },
+        {
+          "target": "state_change",
+          "prior": "信息与关系网络得到补充，下一步行动条件更加明确",
+          "proposed": "表面可控的水位情况转为需核查的坝体安全隐忧。",
+          "scope": "structural_card"
+        },
+        {
+          "target": "exit_condition",
+          "prior": "公共活动效果与城市口碑未完全闭合，需在后续章节验证",
+          "proposed": "坝体是否能承受持续降雨以及能否获得有效防汛响应仍未确定。",
+          "scope": "structural_card"
+        },
+        {
+          "target": "reader_expectation",
+          "prior": "读者期待公共活动效果与城市口碑得到可见进展，同时观察苏鸣是否继续以主动行动换取治理资源",
+          "proposed": "现场风险是否进一步恶化，主角能否促成核查与上报？",
+          "scope": "structural_card"
+        }
+      ],
+      "status": "correction_candidate_needs_review"
+    },
+    {
+      "chapter_no": 25,
+      "chapter_key": "ch_0025",
+      "qa_origin": "insufficient",
+      "source_scope": [
+        4334,
+        4508
+      ],
+      "evidence_refs": [
+        {
+          "lines": [
+            4482,
+            4504
+          ],
+          "relation": "same_chapter"
+        }
+      ],
+      "evidence_paraphrase": "主角向县纪委负责人郑重通报风险，要求对方以县委常委身份召集相关会议并提前转移群众；章末停在建议，未有答复或签署记录。",
+      "changes": [
+        {
+          "target": "protagonist_choice",
+          "prior": "要求县级常委会通报并启动人员转移",
+          "proposed": "向县纪委负责人通报危情并请求召集县级会议、提前转移群众。",
+          "scope": "semantic_review"
+        },
+        {
+          "target": "resistance",
+          "prior": "上级担心误判和政治责任，不敢立即下命令",
+          "proposed": "风险持续而县级防汛沟通尚不足；章末未证实上级对请求的反应。",
+          "scope": "semantic_review"
+        },
+        {
+          "target": "immediate_result",
+          "prior": "安全决策陷入无人签字的权责真空",
+          "proposed": "提前转移的请求已提出；是否开会、谁有权限作决定、是否形成命令与执行均待后续。",
+          "scope": "semantic_review"
+        },
+        {
+          "target": "next_pressure",
+          "prior": "多方电话与紧急联络",
+          "proposed": "获得县级回应并促使风险通报变成实际应急决定。",
+          "scope": "semantic_review"
+        },
+        {
+          "target": "information_control.reader_can_confirm",
+          "prior": [
+            "主角当前目标与本章主要阻力",
+            "本章行动造成的直接变化"
+          ],
+          "proposed": [
+            "主角陈述风险并提出提前转移请求。"
+          ],
+          "scope": "semantic_review"
+        },
+        {
+          "target": "information_control.intentionally_unresolved",
+          "prior": "没有授权时主角是否能推动事实上的应急行动",
+          "proposed": "请求能否被及时采纳和执行。",
+          "scope": "semantic_review"
+        },
+        {
+          "target": "reader_pull.hook",
+          "prior": "没有授权时主角是否能推动事实上的应急行动",
+          "proposed": "主角正式提出提前转移建议，县级领导会及时回应吗？",
+          "scope": "semantic_review"
+        }
+      ],
+      "clarification": "将‘无人签字的权责真空’降为未证实的解释，避免把发出请求等同于正式流程失败。",
+      "status": "correction_candidate_needs_review"
+    },
+    {
+      "chapter_no": 27,
+      "chapter_key": "ch_0027",
+      "qa_origin": "insufficient",
+      "source_scope": [
+        4706,
+        4886
+      ],
+      "evidence_refs": [
+        {
+          "lines": [
+            4708,
+            4736
+          ],
+          "relation": "same_chapter"
+        },
+        {
+          "lines": [
+            4834,
+            4852
+          ],
+          "relation": "same_chapter"
+        },
+        {
+          "lines": [
+            4862,
+            4880
+          ],
+          "relation": "same_chapter"
+        }
+      ],
+      "evidence_paraphrase": "县级电话无法联系，主角借原单位联系人打通市级领导联络，随后说明风险、请求外部支援并安排现场专业人员负责后续沟通。市级端开始采取联络和动员行动。",
+      "changes": [
+        {
+          "target": "chapter_function",
+          "prior": "信息真假与灾情临界",
+          "proposed": "危情确认与跨层级联络",
+          "scope": "semantic_review"
+        },
+        {
+          "target": "protagonist_choice",
+          "prior": "重新核查并追问谁在隐瞒风险",
+          "proposed": "在县级链路失联时主动联系原工作单位，寻求与市级领导直接沟通并报告风险；安排现场人员继续联络后投入现场工作。",
+          "scope": "semantic_review"
+        },
+        {
+          "target": "resistance",
+          "prior": "工程判断不确定、干部口径不一、时间急迫",
+          "proposed": "工程风险加速、县级联络失效、时间和现场人力不足。",
+          "scope": "semantic_review"
+        },
+        {
+          "target": "immediate_result",
+          "prior": "灾情确认进入倒计时，主角判断取代等待",
+          "proposed": "危情通过原单位联系被传到市级领导，市级端开始联络和安排响应；没有证据表明主角当前以调查瞒报者为目标。",
+          "scope": "semantic_review"
+        },
+        {
+          "target": "next_pressure",
+          "prior": "动员县级和外部救援",
+          "proposed": "跨层级联络能否形成及时的外部援助。",
+          "scope": "semantic_review"
+        },
+        {
+          "target": "information_control.reader_can_confirm",
+          "prior": [
+            "主角当前目标与本章主要阻力",
+            "本章行动造成的直接变化"
+          ],
+          "proposed": [
+            "主角主动寻求更高层联络并说明险情。",
+            "市级领导获得信息后有所响应。"
+          ],
+          "scope": "semantic_review"
+        },
+        {
+          "target": "information_control.protagonist_advantage",
+          "prior": "主角拥有重生经验、学历或岗位身份中的至少一项主动资源",
+          "proposed": "原岗位形成的联络网络可用于求助。",
+          "scope": "semantic_review"
+        },
+        {
+          "target": "information_control.intentionally_unresolved",
+          "prior": "真相和洪峰同时逼近",
+          "proposed": "外部力量能否及时到达，通信失效的责任尚未查明。",
+          "scope": "semantic_review"
+        },
+        {
+          "target": "reader_pull.hook",
+          "prior": "真相和洪峰同时逼近",
+          "proposed": "越级沟通已打通，外援能否赶在险情失控前形成有效响应？",
+          "scope": "semantic_review"
+        }
+      ],
+      "clarification": "删除‘向特定人追查瞒报’这一无证据的即时动机，改为可见的联络与救援目标。",
+      "status": "correction_candidate_needs_review"
+    },
+    {
+      "chapter_no": 28,
+      "chapter_key": "ch_0028",
+      "qa_origin": "revise",
+      "source_scope": [
+        4887,
+        5103
+      ],
+      "evidence_refs": [
+        {
+          "lines": [
+            4891,
+            4935
+          ],
+          "relation": "same_chapter"
+        },
+        {
+          "lines": [
+            4949,
+            4995
+          ],
+          "relation": "same_chapter"
+        }
+      ],
+      "evidence_paraphrase": "市级领导正尝试联系有可能帮助居民的地方人员；熟悉水库情况的吴有财提出冒险处置方案并准备自己驾驶车辆，主角表示采用方案并组织人员准备。尚未证实主角已自行接过驾驶任务。",
+      "changes": [
+        {
+          "target": "chapter_function",
+          "prior": "应急动员启动",
+          "proposed": "险情恶化后的专业建议与取舍",
+          "scope": "semantic_review"
+        },
+        {
+          "target": "trigger",
+          "prior": "更高层领导获知情况并开始调集人力物资",
+          "proposed": "常规现场措施效用下降，吴有财提出高风险备选方案。",
+          "scope": "semantic_review"
+        },
+        {
+          "target": "protagonist_choice",
+          "prior": "推动堵漏、转移和跨部门支援",
+          "proposed": "接受吴有财的高风险建议并组织人员配合准备。",
+          "scope": "semantic_review"
+        },
+        {
+          "target": "resistance",
+          "prior": "物资紧缺、交通和时间限制",
+          "proposed": "险情持续扩展，现有措施不足，备选方案成败不确定。",
+          "scope": "semantic_review"
+        },
+        {
+          "target": "immediate_result",
+          "prior": "应急响应从个人报告转为多部门行动",
+          "proposed": "现场形成拟实施的新方案，吴有财表达亲自驾驶的准备；主角组织筹备。方案未完成，执行者也尚未最终更替。",
+          "scope": "semantic_review"
+        },
+        {
+          "target": "next_pressure",
+          "prior": "争取外部力量和最后时间",
+          "proposed": "高风险方案能否实施、谁将实际承担个人风险、外部响应能否赶到。",
+          "scope": "semantic_review"
+        },
+        {
+          "target": "agency",
+          "prior": "主动",
+          "proposed": "主角决定接受并组织；吴有财提出方案并准备承担实施风险。",
+          "scope": "semantic_review"
+        },
+        {
+          "target": "information_control.reader_can_confirm",
+          "prior": [
+            "主角当前目标与本章主要阻力",
+            "本章行动造成的直接变化"
+          ],
+          "proposed": [
+            "吴有财提出新方案，主角同意并组织。",
+            "本章到此并未确认实施结果。",
+            "市级与现场响应是并行行动。"
+          ],
+          "scope": "semantic_review"
+        },
+        {
+          "target": "information_control.intentionally_unresolved",
+          "prior": "每一分钟都对应人员安全与坝体能否撑住",
+          "proposed": "方案是否会执行、最终执行者和结果。",
+          "scope": "semantic_review"
+        },
+        {
+          "target": "reader_pull.hook",
+          "prior": "每一分钟都对应人员安全与坝体能否撑住",
+          "proposed": "面对备选方案的失败风险，谁将承担最后的危险行动？",
+          "scope": "semantic_review"
+        },
+        {
+          "target": "actions",
+          "prior": [
+            "会谈研判",
+            "安排或调整人员",
+            "争取支持",
+            "固定线索",
+            "调查取证"
+          ],
+          "proposed": [
+            "吴有财提出备选方案",
+            "主角表示接受并组织准备"
+          ],
+          "scope": "structural_card"
+        },
+        {
+          "target": "state_change",
+          "prior": "突发风险得到阶段性处置，但留下后续治理压力",
+          "proposed": "从效果有限的既有措施转为拟实施的高风险方案；尚无处置成效。",
+          "scope": "structural_card"
+        },
+        {
+          "target": "exit_condition",
+          "prior": "主角下一步选择及其代价未完全闭合，需在后续章节验证",
+          "proposed": "方案尚待实施，承担风险的人选及结果仍存在变数。",
+          "scope": "structural_card"
+        }
+      ],
+      "prior_qa_correction": "上一份独立抽核把方案提出者及本章准备亲自驾驶的人误记为主角；4963–4995行支持吴有财。主角的选择是接受并组织，亲自驾驶的行动在第30章另有证据。",
+      "status": "correction_candidate_needs_review"
+    },
+    {
+      "chapter_no": 30,
+      "chapter_key": "ch_0030",
+      "qa_origin": "revise",
+      "source_scope": [
+        5321,
+        5529
+      ],
+      "evidence_refs": [
+        {
+          "lines": [
+            5333,
+            5383
+          ],
+          "relation": "same_chapter"
+        },
+        {
+          "lines": [
+            5485,
+            5525
+          ],
+          "relation": "same_chapter"
+        }
+      ],
+      "evidence_paraphrase": "在多方应急局势下，主角主动决定自己承担现场最危险的行动，亲自驾驶车辆开始实施；结尾时仅到行动开始，结果尚未显现。",
+      "changes": [
+        {
+          "target": "protagonist_choice",
+          "prior": "坚持现场协调和风险优先，不等待形式完整命令",
+          "proposed": "主动承担高风险现场行动并采取实际驾驶行为，而非仅作协调或等待。",
+          "scope": "semantic_review"
+        },
+        {
+          "target": "resistance",
+          "prior": "自然灾害、执行混乱与资源极限",
+          "proposed": "灾情紧迫、现场资源不足，亲自行动存在人身风险，旁人就风险表达反对。",
+          "scope": "semantic_review"
+        },
+        {
+          "target": "immediate_result",
+          "prior": "前30章形成从职业选择、纪律监督到公共安全的能力证明链",
+          "proposed": "主角在众人面前承担风险并驾车开始行动，转折是从计划到实际个人冒险；截至章末未确认其安全或处置成功。",
+          "scope": "semantic_review"
+        },
+        {
+          "target": "next_pressure",
+          "prior": "危机结果及责任追究",
+          "proposed": "主角与其他现场人员能否脱险，方案能否阻止风险继续扩大。",
+          "scope": "semantic_review"
+        },
+        {
+          "target": "information_control.reader_can_confirm",
+          "prior": [
+            "主角当前目标与本章主要阻力",
+            "本章行动造成的直接变化"
+          ],
+          "proposed": [
+            "主角作出了亲自行动的明确决定。",
+            "行动已经开始。"
+          ],
+          "scope": "semantic_review"
+        },
+        {
+          "target": "information_control.intentionally_unresolved",
+          "prior": "灾害能否控制，以及失职者是否承担后果",
+          "proposed": "行动结果、主角安全和灾情控制情况。",
+          "scope": "semantic_review"
+        },
+        {
+          "target": "reader_pull.hook",
+          "prior": "灾害能否控制，以及失职者是否承担后果",
+          "proposed": "主角亲自开始高风险行动，结果尚未揭示。",
+          "scope": "semantic_review"
+        },
+        {
+          "target": "scene_goal",
+          "prior": "回应公共需求并建立基层治理成效；在职业路径与岗位选择上获得主动权；在组织协作与干部安排中建立执行秩序",
+          "proposed": "争取减缓险情、为人员安全创造时间。",
+          "scope": "structural_card"
+        },
+        {
+          "target": "actions",
+          "prior": [
+            "调查问题",
+            "协调资源",
+            "推动公共服务或应急处置",
+            "评估路径",
+            "沟通立场"
+          ],
+          "proposed": [
+            "安排现场及相关人员的支援和撤离沟通",
+            "主动提出自己实施高风险方案",
+            "实际开始驾驶行动"
+          ],
+          "scope": "structural_card"
+        },
+        {
+          "target": "state_change",
+          "prior": "监督/责任线升级，风险与证据压力上升",
+          "proposed": "主角从组织者变为亲自承担直接风险的执行者，结果待定。",
+          "scope": "structural_card"
+        },
+        {
+          "target": "exit_condition",
+          "prior": "监督线索或责任归属未完全闭合，需在后续章节验证",
+          "proposed": "行动已开始但未展示是否成功或是否安全返回。",
+          "scope": "structural_card"
+        }
+      ],
+      "status": "correction_candidate_needs_review"
+    }
+  ]
+}
