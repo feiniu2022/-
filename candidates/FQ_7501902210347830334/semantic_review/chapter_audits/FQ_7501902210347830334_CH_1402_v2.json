@@ -1,0 +1,56 @@
+{
+  "schema_version": "semantic_chapter_card.v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_1402",
+  "chapter_no": 1402,
+  "chapter_title": "直到永远",
+  "source_refs": [
+    {
+      "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+      "source_blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+      "start_line": 117942,
+      "end_line": 118012,
+      "read_scope": "full_nonblank_lines"
+    }
+  ],
+  "chapter_goal": "在元宵节接送和家庭暴露风险中稳住与苏子莹的长期关系",
+  "protagonist_desire": "给苏子莹确定感，同时避免其父母过早锁定自己的身份",
+  "protagonist_choice": "发现苏子莹把周五当开学日后不责备她，改以坚定承诺安抚并带她回县过元宵",
+  "obstacle": "日期错误暴露恋爱地点，苏父母可能由此推断男友在黄塬县",
+  "opposing_force": "亲密关系、家庭审查和干部身份隐瞒",
+  "actions": [
+    "接苏子莹离开省委家属院并核对开学日期",
+    "用‘一起走下去’承诺替代责备，接受她的慌乱",
+    "安排元宵灯展和县城相处，维持恋爱节奏"
+  ],
+  "reactions": [
+    "苏子莹从慌乱转为坚定；苏启宏夫妇开始锁定黄塬县并计划实地了解"
+  ],
+  "turning_point": "苏子莹父母意识到女儿的神秘男友很可能在黄塬县",
+  "gain": "恋人关系获得更强承诺，苏子莹愿意共同面对父母",
+  "cost": "身份暴露窗口扩大，苏家可能很快到龙挂沟乡调查",
+  "relationship_changes": [
+    "李修远与苏子莹从隐瞒关系转向共同承担后果；苏父母转为主动审查"
+  ],
+  "information_changes": [
+    "苏子莹借不合常规的开学日期提前返县；苏家已锁定县域范围"
+  ],
+  "character_state_changes": [
+    "李修远在第1402章的政治可见度、资源与责任随本章选择发生变化"
+  ],
+  "foreshadowing_created": [
+    "苏家可能在正月后到龙挂沟乡察看女儿工作和男友"
+  ],
+  "foreshadowing_resolved": [],
+  "world_rules_used": [
+    "体制内人情、行政资源与基层财政约束共同决定项目和晋升"
+  ],
+  "ending_change": "苏子莹父母决定出正月后去龙挂沟乡了解情况",
+  "next_pressure": "面对苏家调查并在开学后恢复乡政府工作",
+  "confidence": 0.9,
+  "status": "candidate_first_pass",
+  "independent_review": "pending",
+  "human_approved": false,
+  "training_eligible": false,
+  "notes": "完整非空正文首轮候选；不是独立二审，不进入正式训练库。"
+}
