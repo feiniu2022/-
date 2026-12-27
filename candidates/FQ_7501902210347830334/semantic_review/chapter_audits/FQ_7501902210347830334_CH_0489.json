@@ -1,0 +1,37 @@
+{
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0489",
+  "physical_sequence": 489,
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "chapter_first_line": 45131,
+    "chapter_last_line": 45221,
+    "evidence_lines": [
+      45141,
+      45161,
+      45181,
+      45217
+    ]
+  },
+  "comparison": {
+    "candidate_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0489.json",
+    "candidate_commit": "09248c2d04ca62967d23967b92de1a0ca5a36271",
+    "baseline_status": "candidate_needs_model_review"
+  },
+  "observed": {
+    "perspective_or_decision_owner": "李修远／卢振海／王志涛",
+    "choice_and_obstacle": "李修远在会前吹捧卢振海而不主动提相亲，随后反向强调王志涛的晋升经历；为避免提前暴露联盟，他故意与卢振海分开进入政府院。",
+    "consequence_or_change": "卢振海既得到肯定又被暗刺，李修远保住了班子会前的信息突袭；王志涛的背景被抬高。"
+  },
+  "interpretation": {
+    "certainty_boundary_or_cost": "李修远的试探和隐瞒属于叙事动机；卢振海是否因此改变票决意向仍未落地。",
+    "possible_writing_rule": "用称赞、反讽和空间距离管理信息公开，形成会前博弈。"
+  },
+  "verification_scope": "本批按完整章节范围定位来源证据；语义判断是有来源的初审，不是逐句独立二审。",
+  "review_status": "primary_source_evidence_audit",
+  "independent_review": "pending",
+  "training_eligible": false,
+  "human_approved": false
+}
