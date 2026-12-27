@@ -1,0 +1,98 @@
+{
+  "qa_type": "independent_qa",
+  "qa_version": "independent_qa_v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0344",
+  "chapter_no": 344,
+  "chapter_title": "第344章 你想不想知道？",
+  "status": "needs_revision",
+  "training_eligible": false,
+  "original_card_untouched": true,
+  "source": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "line_range": [
+      31630,
+      31712
+    ],
+    "source_refs_boundary": {
+      "status": "verified",
+      "evidence": "章节首行=31630、末行=31712；与授权源main blob一致，范围未跨章。"
+    }
+  },
+  "compared_records": {
+    "candidate_card_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0344.json",
+    "candidate_card_baseline_commit": "82266daaec39b7c485336137d59fae60a742d790",
+    "primary_audit_path": "candidates/FQ_7501902210347830334/semantic_review/chapter_audits/FQ_7501902210347830334_CH_0344.json",
+    "primary_audit_status": "primary_source_evidence_audit",
+    "primary_audit_semantic_match": "supported_by_source_context",
+    "primary_audit_commit": "82266daaec39b7c485336137d59fae60a742d790"
+  },
+  "field_evidence": {
+    "perspective_or_decision_owner": {
+      "status": "supported",
+      "evidence": "李修远／吴依依"
+    },
+    "protagonist_and_action": {
+      "status": "supported",
+      "evidence": "在饭局直接询问朱威是否找谷凡蕾门路；得知谷凡蕾通过市里旧同事见过朱威且印象不错后，拒绝吴依依直接提醒谷凡蕾，同时透露朱威儿子以奥迪车和权势逼迫面馆的旧事。"
+    },
+    "obstacle_or_resistance": {
+      "status": "supported",
+      "evidence": "谷凡蕾是常务副县长，李修远不能像影响秘书直属领导那样直接插手；吴依依若无依据地提醒可能反而让谷凡蕾反感并提醒朱威。"
+    },
+    "action_reaction": {
+      "status": "supported",
+      "evidence": "李修远选择从吴依依获得情报而非让她冒险干预；他把车辆来源作为可间接提示的信息，保留对朱威施压的后手。"
+    },
+    "gain_cost": {
+      "status": "supported",
+      "evidence": "收益是确认谷凡蕾对朱威有好感并找到车辆线索的可用入口；代价是云彦昌路线优势被削弱，直接报复可能引发反作用，朱威尚未被击倒。"
+    },
+    "relationship_change": {
+      "status": "supported",
+      "evidence": "吴依依对李修远遭遇产生同情并愿意帮忙；李修远保护吴依依不去贸然影响谷凡蕾；谷凡蕾与朱威关系尚为印象和饭局层面的倾向。"
+    },
+    "information_change": {
+      "status": "supported",
+      "evidence": "李修远知道朱威通过谷凡蕾旧同事搭线；吴依依知道李修远与朱威的私怨；谷凡蕾不知道李修远正在利用秘书线索。"
+    },
+    "ending_change": {
+      "status": "supported",
+      "evidence": "李修远准备把车辆来源等信息间接传给谷凡蕾，但没有发生正式提醒或调查结论。"
+    },
+    "next_pressure": {
+      "status": "supported",
+      "evidence": "李修远将把机会转给张俊材，推动其查朱威而非亲自完成。"
+    },
+    "character_knowledge_scope": {
+      "status": "supported",
+      "evidence": "吴依依知道私怨和饭局态度；李修远知道阻击需要证据；谷凡蕾不知道有人已把朱威列为调查目标。"
+    },
+    "future_information_leakage": {
+      "status": "none_detected",
+      "evidence": "复核该章完整授权源及相邻章节边界；未把后续结果当成本章已发生事实。"
+    },
+    "reversal_or_out_of_order": {
+      "status": "none_detected",
+      "evidence": "章节首行=31630、末行=31712；章节边界闭合，无倒置或跨章拼接。"
+    },
+    "source_refs_boundary": {
+      "status": "verified",
+      "evidence": "章节首行=31630、末行=31712；与授权源main blob一致，范围未跨章。"
+    }
+  },
+  "candidate_card_gaps": [
+    "首轮chapter_card主要由章名和通用模板占位，未准确记录本章主动选择/行动反应、具体阻力、收益与代价、关系和信息变化、章末状态、下一压力、角色知情边界。"
+  ],
+  "primary_audit_notes": [
+    "不能把谷凡蕾已经站队朱威或奥迪车违规坐实，章内只是印象和线索。"
+  ],
+  "decision": {
+    "reason": "授权源行范围与candidate source_refs一致且章节边界闭合；首轮结构卡仍是章名驱动的泛化占位，未覆盖本次要求的完整字段，因此标记needs_revision，不修改原卡，不进入训练库。",
+    "source_conflict": false,
+    "failure": false
+  }
+}
