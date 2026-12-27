@@ -1,0 +1,37 @@
+{
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0495",
+  "physical_sequence": 495,
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "chapter_first_line": 45619,
+    "chapter_last_line": 45707,
+    "evidence_lines": [
+      45629,
+      45649,
+      45669,
+      45703
+    ]
+  },
+  "comparison": {
+    "candidate_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0495.json",
+    "candidate_commit": "09248c2d04ca62967d23967b92de1a0ca5a36271",
+    "baseline_status": "candidate_needs_model_review"
+  },
+  "observed": {
+    "perspective_or_decision_owner": "张兴东／卢振海／侯鹏／李修远",
+    "choice_and_obstacle": "张兴东公开按李修远指令办事，侯鹏和康勇分别尝试邀请卢振海均被拒；侯鹏带李修远见财政局长并借机提出机械朋友。",
+    "consequence_or_change": "卢振海暂时保持一次性支持的表态，侯鹏转向用资源与饭局换取项目参与；张兴东对李修远的依附强化。"
+  },
+  "interpretation": {
+    "certainty_boundary_or_cost": "饭局能否拿到资金、机械业务能否落地都尚未确定；“联盟”是各方当前策略而非稳定承诺。",
+    "possible_writing_rule": "把同一晚的拒绝、依附与资源交换并列，展示阵营在投票后的重新定价。"
+  },
+  "verification_scope": "本批按完整章节范围定位来源证据；语义判断是有来源的初审，不是逐句独立二审。",
+  "review_status": "primary_source_evidence_audit",
+  "independent_review": "pending",
+  "training_eligible": false,
+  "human_approved": false
+}
