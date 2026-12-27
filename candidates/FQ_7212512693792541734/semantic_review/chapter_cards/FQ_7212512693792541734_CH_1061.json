@@ -1,0 +1,36 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_1061",
+  "chapter_no": 1061,
+  "chapter_key": "chapter_1061",
+  "title": "一次性解决",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 84119,
+    "end_line": 84199
+  },
+  "version": "book06.semantic.v2",
+  "visibility": "author_visible",
+  "confidence": "moderate_pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "向周启明汇报黄龙人事和贺新平处理方案，同时准备省级拜访。提出一次性调整、由丁军承接并把贺新平转出东阳的思路，随后准备有意义的土产和车辆安排；周启明听见具体方案，秦峰从执行者转为能提出人事整体方案的人。",
+  "protagonist_goal": "向周启明汇报黄龙人事和贺新平处理方案，同时准备省级拜访",
+  "protagonist_choice": "提出一次性调整、由丁军承接并把贺新平转出东阳的思路，随后准备有意义的土产和车辆安排",
+  "obstacle": "黄龙局势不能再反复震荡，贺新平又是潜在保护伞",
+  "causal_chain": [
+    "黄龙局势不能再反复震荡，贺新平又是潜在保护伞",
+    "提出一次性调整、由丁军承接并把贺新平转出东阳的思路，随后准备有意义的土产和车辆安排",
+    "周启明听见具体方案，秦峰从执行者转为能提出人事整体方案的人"
+  ],
+  "ending_change": "周启明听见具体方案，秦峰从执行者转为能提出人事整体方案的人",
+  "cost_or_constraint": "解决问题要让新旧责任链同时断开，而不是只换一个职位",
+  "next_pressure": "领导是否认可一次性解决而不是继续拖延",
+  "generalizable_rule_candidate": "人事调整应考虑连续性、派系反弹和接班能力",
+  "not_for_training": true
+}

@@ -1,0 +1,36 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_1079",
+  "chapter_no": 1079,
+  "chapter_key": "chapter_1079",
+  "title": "复杂问题",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 85383,
+    "end_line": 85449
+  },
+  "version": "book06.semantic.v2",
+  "visibility": "author_visible",
+  "confidence": "moderate_pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "处理张盈盈春晚名额落定后的新关系，同时理解人事分蛋糕逻辑。祝贺张盈盈并保持退出边界，向周启明继续观察五人小组和常委平衡；私人承诺即将完成，组织人事却进入多方交易阶段。",
+  "protagonist_goal": "处理张盈盈春晚名额落定后的新关系，同时理解人事分蛋糕逻辑",
+  "protagonist_choice": "祝贺张盈盈并保持退出边界，向周启明继续观察五人小组和常委平衡",
+  "obstacle": "张盈盈获得名额却要离开，黄龙书记人选和常委支持还在复杂博弈",
+  "causal_chain": [
+    "张盈盈获得名额却要离开，黄龙书记人选和常委支持还在复杂博弈",
+    "祝贺张盈盈并保持退出边界，向周启明继续观察五人小组和常委平衡",
+    "私人承诺即将完成，组织人事却进入多方交易阶段"
+  ],
+  "ending_change": "私人承诺即将完成，组织人事却进入多方交易阶段",
+  "cost_or_constraint": "看似简单的职位安排往往是多方互相妥协的结果",
+  "next_pressure": "张盈盈是否会把帮助理解为长期关系，黄龙方案能否获常委支持",
+  "generalizable_rule_candidate": "个人关系退出和政治议题推进要分开管理",
+  "not_for_training": true
+}

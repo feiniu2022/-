@@ -1,0 +1,36 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_1059",
+  "chapter_no": 1059,
+  "chapter_key": "chapter_1059",
+  "title": "他叫陆文杰",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 83981,
+    "end_line": 84037
+  },
+  "version": "book06.semantic.v2",
+  "visibility": "author_visible",
+  "confidence": "moderate_pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "评估陆通置业的快速扩张是否会反噬周家和市委。听取萧建安对六个楼盘和资金缺口的判断，暂不惊动周茜；秦峰确认陆文杰不是简单的成功商人，而是潜在系统性风险。",
+  "protagonist_goal": "评估陆通置业的快速扩张是否会反噬周家和市委",
+  "protagonist_choice": "听取萧建安对六个楼盘和资金缺口的判断，暂不惊动周茜",
+  "obstacle": "公司靠新地、预售款和抵押滚动扩张，资本链条越来越脆弱",
+  "causal_chain": [
+    "公司靠新地、预售款和抵押滚动扩张，资本链条越来越脆弱",
+    "听取萧建安对六个楼盘和资金缺口的判断，暂不惊动周茜",
+    "秦峰确认陆文杰不是简单的成功商人，而是潜在系统性风险"
+  ],
+  "ending_change": "秦峰确认陆文杰不是简单的成功商人，而是潜在系统性风险",
+  "cost_or_constraint": "亲属关系让普通企业风险升级为公共声誉风险",
+  "next_pressure": "一旦资金链断裂，购房者、银行和政府会同时受影响",
+  "generalizable_rule_candidate": "商业风险要看现金流和责任扩散，而不只看表面规模",
+  "not_for_training": true
+}

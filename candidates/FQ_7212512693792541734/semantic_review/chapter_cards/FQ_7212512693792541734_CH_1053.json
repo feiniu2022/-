@@ -1,0 +1,36 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_1053",
+  "chapter_no": 1053,
+  "chapter_key": "chapter_1053",
+  "title": "全款买房",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 83543,
+    "end_line": 83617
+  },
+  "version": "book06.semantic.v2",
+  "visibility": "author_visible",
+  "confidence": "moderate_pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "理解周启明让自己买房的长期考虑并完成私人资产安排。实地考察后全款买房，不把疑问公开扩大；秦峰在城市边缘建立落脚点，并被带入萧建安的私人社交场。",
+  "protagonist_goal": "理解周启明让自己买房的长期考虑并完成私人资产安排",
+  "protagonist_choice": "实地考察后全款买房，不把疑问公开扩大",
+  "obstacle": "房源偏远且条件一般，秦峰不理解理由但相信周启明判断",
+  "causal_chain": [
+    "房源偏远且条件一般，秦峰不理解理由但相信周启明判断",
+    "实地考察后全款买房，不把疑问公开扩大",
+    "秦峰在城市边缘建立落脚点，并被带入萧建安的私人社交场"
+  ],
+  "ending_change": "秦峰在城市边缘建立落脚点，并被带入萧建安的私人社交场",
+  "cost_or_constraint": "角色对不理解的安排作出信任性行动，换取后续空间",
+  "next_pressure": "商业朋友为何突然讨论春晚和地方资源",
+  "generalizable_rule_candidate": "私人选择有时承担政治安全和生活稳定的隐性功能",
+  "not_for_training": true
+}

@@ -1,0 +1,36 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_1072",
+  "chapter_no": 1072,
+  "chapter_key": "chapter_1072",
+  "title": "他还不够格",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 84987,
+    "end_line": 85049
+  },
+  "version": "book06.semantic.v2",
+  "visibility": "author_visible",
+  "confidence": "moderate_pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "处理李静安置并把自己重新放回周启明身边。安排王军当司机、让李静搬家并拒绝把李济视为不可战胜；李静获得安全感，秦峰正式回到工作前的收尾状态。",
+  "protagonist_goal": "处理李静安置并把自己重新放回周启明身边",
+  "protagonist_choice": "安排王军当司机、让李静搬家并拒绝把李济视为不可战胜",
+  "obstacle": "李静担心李济报复，秦峰又要回市委，私人保护不能无限延伸",
+  "causal_chain": [
+    "李静担心李济报复，秦峰又要回市委，私人保护不能无限延伸",
+    "安排王军当司机、让李静搬家并拒绝把李济视为不可战胜",
+    "李静获得安全感，秦峰正式回到工作前的收尾状态"
+  ],
+  "ending_change": "李静获得安全感，秦峰正式回到工作前的收尾状态",
+  "cost_or_constraint": "把私人承诺交给可靠的人执行，主角才能回到公共岗位",
+  "next_pressure": "李济和王海兵会不会继续反扑",
+  "generalizable_rule_candidate": "安全安排要落到具体生活支持，而不是只靠口头安慰",
+  "not_for_training": true
+}

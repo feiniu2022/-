@@ -1,0 +1,36 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_1076",
+  "chapter_no": 1076,
+  "chapter_key": "chapter_1076",
+  "title": "集中安排",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 85186,
+    "end_line": 85254
+  },
+  "version": "book06.semantic.v2",
+  "visibility": "author_visible",
+  "confidence": "moderate_pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "在重新上岗后整理周启明的年底任务和健康安排。检查办公细节、整理日程并建议周启明体检，不把关心放在口头；秦峰从单纯秘书转成能主动管理领导工作节奏的人。",
+  "protagonist_goal": "在重新上岗后整理周启明的年底任务和健康安排",
+  "protagonist_choice": "检查办公细节、整理日程并建议周启明体检，不把关心放在口头",
+  "obstacle": "年底事务密集、五人小组会议和医院检查都需要协调",
+  "causal_chain": [
+    "年底事务密集、五人小组会议和医院检查都需要协调",
+    "检查办公细节、整理日程并建议周启明体检，不把关心放在口头",
+    "秦峰从单纯秘书转成能主动管理领导工作节奏的人"
+  ],
+  "ending_change": "秦峰从单纯秘书转成能主动管理领导工作节奏的人",
+  "cost_or_constraint": "细节管理是高压政治工作的基础能力",
+  "next_pressure": "五人小组将如何讨论黄龙人事和问责",
+  "generalizable_rule_candidate": "事务密集期要用清单和节奏管理避免遗漏",
+  "not_for_training": true
+}

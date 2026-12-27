@@ -1,0 +1,36 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_1064",
+  "chapter_no": 1064,
+  "chapter_key": "chapter_1064",
+  "title": "他的话你信吗？",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 84435,
+    "end_line": 84529
+  },
+  "version": "book06.semantic.v2",
+  "visibility": "author_visible",
+  "confidence": "moderate_pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "安排周启明拜访省委胡书记并识别陆文杰的夸大叙事。完成拜访联络并听周茜指出礼物故事可能是包装，开始关注陆通置业；秦峰确认陆文杰的成功叙事不可靠，周启明的省级拜访进入准备。",
+  "protagonist_goal": "安排周启明拜访省委胡书记并识别陆文杰的夸大叙事",
+  "protagonist_choice": "完成拜访联络并听周茜指出礼物故事可能是包装，开始关注陆通置业",
+  "obstacle": "周启明需要秦峰联系胡书记，陆文杰则用昂贵礼物和海外故事讨好周茜",
+  "causal_chain": [
+    "周启明需要秦峰联系胡书记，陆文杰则用昂贵礼物和海外故事讨好周茜",
+    "完成拜访联络并听周茜指出礼物故事可能是包装，开始关注陆通置业",
+    "秦峰确认陆文杰的成功叙事不可靠，周启明的省级拜访进入准备"
+  ],
+  "ending_change": "秦峰确认陆文杰的成功叙事不可靠，周启明的省级拜访进入准备",
+  "cost_or_constraint": "精致礼物和漂亮故事可以掩盖商业风险",
+  "next_pressure": "陆通置业的资金链是否真的如表面稳固",
+  "generalizable_rule_candidate": "别只听当事人自述，要找旁观者和可核验信息",
+  "not_for_training": true
+}

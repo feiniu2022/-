@@ -1,0 +1,36 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_1068",
+  "chapter_no": 1068,
+  "chapter_key": "chapter_1068",
+  "title": "你是有功的",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 84759,
+    "end_line": 84813
+  },
+  "version": "book06.semantic.v2",
+  "visibility": "author_visible",
+  "confidence": "moderate_pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "向省委说明东阳扫黑和演习的整体意义并确认支持度。听取胡书记对周启明历史责任和行动价值的评价，不抢先替东阳辩解；省委明确支持周启明大胆推进，东阳行动获得更高政治缓冲。",
+  "protagonist_goal": "向省委说明东阳扫黑和演习的整体意义并确认支持度",
+  "protagonist_choice": "听取胡书记对周启明历史责任和行动价值的评价，不抢先替东阳辩解",
+  "obstacle": "东阳内部问题积累多年，范程死亡和舆情让周启明承受压力",
+  "causal_chain": [
+    "东阳内部问题积累多年，范程死亡和舆情让周启明承受压力",
+    "听取胡书记对周启明历史责任和行动价值的评价，不抢先替东阳辩解",
+    "省委明确支持周启明大胆推进，东阳行动获得更高政治缓冲"
+  ],
+  "ending_change": "省委明确支持周启明大胆推进，东阳行动获得更高政治缓冲",
+  "cost_or_constraint": "政治行动只有得到更高层认可，才有持续推进空间",
+  "next_pressure": "省级支持会不会转化为对黄龙人事调整的实际授权",
+  "generalizable_rule_candidate": "上级支持既是鼓励也是更大责任的来源",
+  "not_for_training": true
+}

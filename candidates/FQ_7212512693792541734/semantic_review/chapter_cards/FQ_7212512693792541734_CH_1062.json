@@ -1,0 +1,36 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_1062",
+  "chapter_no": 1062,
+  "chapter_key": "chapter_1062",
+  "title": "这很难得！",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 84200,
+    "end_line": 84290
+  },
+  "version": "book06.semantic.v2",
+  "visibility": "author_visible",
+  "confidence": "moderate_pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "接受周启明对自己政治判断的评价并处理家庭饭局冲突。听取周启明肯定与校正，不因家庭不适主动逃离饭局；秦峰的分析被认可，但家庭关系的旧伤在周启明家重新显现。",
+  "protagonist_goal": "接受周启明对自己政治判断的评价并处理家庭饭局冲突",
+  "protagonist_choice": "听取周启明肯定与校正，不因家庭不适主动逃离饭局",
+  "obstacle": "秦峰担心方案不成熟，谢凤敏又对他明显排斥，周茜夹在中间",
+  "causal_chain": [
+    "秦峰担心方案不成熟，谢凤敏又对他明显排斥，周茜夹在中间",
+    "听取周启明肯定与校正，不因家庭不适主动逃离饭局",
+    "秦峰的分析被认可，但家庭关系的旧伤在周启明家重新显现"
+  ],
+  "ending_change": "秦峰的分析被认可，但家庭关系的旧伤在周启明家重新显现",
+  "cost_or_constraint": "角色成长不能自动修复亲密关系留下的敌意",
+  "next_pressure": "周启明会如何处理前妻家人对秦峰的态度",
+  "generalizable_rule_candidate": "导师认可与家庭接纳是两条不同的成长线",
+  "not_for_training": true
+}

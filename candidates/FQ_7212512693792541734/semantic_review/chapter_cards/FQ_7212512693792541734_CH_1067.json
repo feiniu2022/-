@@ -1,0 +1,36 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_1067",
+  "chapter_no": 1067,
+  "chapter_key": "chapter_1067",
+  "title": "省委大院",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 84714,
+    "end_line": 84758
+  },
+  "version": "book06.semantic.v2",
+  "visibility": "author_visible",
+  "confidence": "moderate_pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "在遵守胡书记家规的同时完成省级拜访。带着便宜米酒和土产，以晚辈礼节解释而不把物品包装成请托；秦峰把可能越界的礼物转化为家常土产，拜访进入私人谈话。",
+  "protagonist_goal": "在遵守胡书记家规的同时完成省级拜访",
+  "protagonist_choice": "带着便宜米酒和土产，以晚辈礼节解释而不把物品包装成请托",
+  "obstacle": "周启明知道不应送礼，却把礼物责任推给秦峰，胡书记厌恶迎来送往",
+  "causal_chain": [
+    "周启明知道不应送礼，却把礼物责任推给秦峰，胡书记厌恶迎来送往",
+    "带着便宜米酒和土产，以晚辈礼节解释而不把物品包装成请托",
+    "秦峰把可能越界的礼物转化为家常土产，拜访进入私人谈话"
+  ],
+  "ending_change": "秦峰把可能越界的礼物转化为家常土产，拜访进入私人谈话",
+  "cost_or_constraint": "礼物是否被接受取决于动机、价值和表达方式",
+  "next_pressure": "胡书记会不会因此拒绝支持东阳方案",
+  "generalizable_rule_candidate": "上级家庭拜访要把礼节控制在可解释范围，避免权力交换",
+  "not_for_training": true
+}

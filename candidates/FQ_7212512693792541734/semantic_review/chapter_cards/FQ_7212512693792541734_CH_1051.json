@@ -1,0 +1,36 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_1051",
+  "chapter_no": 1051,
+  "chapter_key": "chapter_1051",
+  "title": "丁军的忧虑",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 83429,
+    "end_line": 83479
+  },
+  "version": "book06.semantic.v2",
+  "visibility": "author_visible",
+  "confidence": "moderate_pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "判断丁军提出黄龙新书记人选的真实动机和治理理由。让丁军先谈局势和领头人标准，不替周启明承诺职位；丁军把“稳定需要本地领头人”与自己适合接任连接起来。",
+  "protagonist_goal": "判断丁军提出黄龙新书记人选的真实动机和治理理由",
+  "protagonist_choice": "让丁军先谈局势和领头人标准，不替周启明承诺职位",
+  "obstacle": "黄龙高层震荡、干部恐慌、贺新平又缺乏治理能力，丁军借忧虑表达自荐",
+  "causal_chain": [
+    "黄龙高层震荡、干部恐慌、贺新平又缺乏治理能力，丁军借忧虑表达自荐",
+    "让丁军先谈局势和领头人标准，不替周启明承诺职位",
+    "丁军把“稳定需要本地领头人”与自己适合接任连接起来"
+  ],
+  "ending_change": "丁军把“稳定需要本地领头人”与自己适合接任连接起来",
+  "cost_or_constraint": "中间派的治理建议往往同时包含职位意图",
+  "next_pressure": "周启明是否会把丁军列入黄龙人事方案",
+  "generalizable_rule_candidate": "听懂隐晦自荐要区分公共理由和个人诉求",
+  "not_for_training": true
+}

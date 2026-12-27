@@ -1,0 +1,36 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_1070",
+  "chapter_no": 1070,
+  "chapter_key": "chapter_1070",
+  "title": "原则上同意",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 84859,
+    "end_line": 84905
+  },
+  "version": "book06.semantic.v2",
+  "visibility": "author_visible",
+  "confidence": "moderate_pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "确认省级对黄龙新书记方案的支持边界。接受原则同意与个人意愿前提，不把父亲的支持当成任命保证；黄龙书记人选进入可讨论阶段，胡佳芸的选择成为关键变量。",
+  "protagonist_goal": "确认省级对黄龙新书记方案的支持边界",
+  "protagonist_choice": "接受原则同意与个人意愿前提，不把父亲的支持当成任命保证",
+  "obstacle": "胡书记认可方案但担心女儿在黄龙折戟，不能替她做决定",
+  "causal_chain": [
+    "胡书记认可方案但担心女儿在黄龙折戟，不能替她做决定",
+    "接受原则同意与个人意愿前提，不把父亲的支持当成任命保证",
+    "黄龙书记人选进入可讨论阶段，胡佳芸的选择成为关键变量"
+  ],
+  "ending_change": "黄龙书记人选进入可讨论阶段，胡佳芸的选择成为关键变量",
+  "cost_or_constraint": "高风险任命不能只看政治资源，还要看本人愿不愿意承担",
+  "next_pressure": "如果胡佳芸拒绝，谁能承担黄龙的重建",
+  "generalizable_rule_candidate": "组织支持必须和个人意愿同时成立",
+  "not_for_training": true
+}

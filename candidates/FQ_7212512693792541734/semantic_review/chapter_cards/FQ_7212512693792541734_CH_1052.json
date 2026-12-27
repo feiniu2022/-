@@ -1,0 +1,36 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_1052",
+  "chapter_no": 1052,
+  "chapter_key": "chapter_1052",
+  "title": "得自己争取",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 83480,
+    "end_line": 83542
+  },
+  "version": "book06.semantic.v2",
+  "visibility": "author_visible",
+  "confidence": "moderate_pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "把丁军的自荐转化为可验证的组织行动。提醒他职位需要自己争取并保留个人意见边界，随后去查看周启明推荐的房产地点；丁军获得明确的竞争信号，秦峰开始执行周启明的另一项私人安排。",
+  "protagonist_goal": "把丁军的自荐转化为可验证的组织行动",
+  "protagonist_choice": "提醒他职位需要自己争取并保留个人意见边界，随后去查看周启明推荐的房产地点",
+  "obstacle": "丁军想要书记位置，但秦峰不能代表周启明表态",
+  "causal_chain": [
+    "丁军想要书记位置，但秦峰不能代表周启明表态",
+    "提醒他职位需要自己争取并保留个人意见边界，随后去查看周启明推荐的房产地点",
+    "丁军获得明确的竞争信号，秦峰开始执行周启明的另一项私人安排"
+  ],
+  "ending_change": "丁军获得明确的竞争信号，秦峰开始执行周启明的另一项私人安排",
+  "cost_or_constraint": "政治机会的提示不等于任命承诺",
+  "next_pressure": "周启明为何让他在郊区买房",
+  "generalizable_rule_candidate": "不能用领导暗示替代本人努力，职位需要行动和记录",
+  "not_for_training": true
+}

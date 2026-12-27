@@ -1,0 +1,36 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_1057",
+  "chapter_no": 1057,
+  "chapter_key": "chapter_1057",
+  "title": "没有搞不定的人",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 83827,
+    "end_line": 83913
+  },
+  "version": "book06.semantic.v2",
+  "visibility": "author_visible",
+  "confidence": "moderate_pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "理解萧建安所谓“价码”逻辑并完成对宋立的陪伴。保持表面配合、避免真正伤害无关人员，并等待宋立放松后谈事；秦峰完成一次让自己不舒服的社交交易，张盈盈的请求获得推进空间。",
+  "protagonist_goal": "理解萧建安所谓“价码”逻辑并完成对宋立的陪伴",
+  "protagonist_choice": "保持表面配合、避免真正伤害无关人员，并等待宋立放松后谈事",
+  "obstacle": "萧建安把金钱、异性和癖好都视为可交换资源，秦峰对此反感却需要配合",
+  "causal_chain": [
+    "萧建安把金钱、异性和癖好都视为可交换资源，秦峰对此反感却需要配合",
+    "保持表面配合、避免真正伤害无关人员，并等待宋立放松后谈事",
+    "秦峰完成一次让自己不舒服的社交交易，张盈盈的请求获得推进空间"
+  ],
+  "ending_change": "秦峰完成一次让自己不舒服的社交交易，张盈盈的请求获得推进空间",
+  "cost_or_constraint": "角色的道德不适本身就是剧情后果",
+  "next_pressure": "这次妥协会不会改变秦峰对自己底线的认知",
+  "generalizable_rule_candidate": "参与灰色社交时要记录付出的心理代价，不把它正常化",
+  "not_for_training": true
+}

@@ -1,0 +1,36 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_1055",
+  "chapter_no": 1055,
+  "chapter_key": "chapter_1055",
+  "title": "第一次工作的女孩",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 83691,
+    "end_line": 83759
+  },
+  "version": "book06.semantic.v2",
+  "visibility": "author_visible",
+  "confidence": "moderate_pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "让宋立认识张盈盈并把春晚名额议题带进私下场合。把张盈盈介绍成旧电视台关系，在相对私密的饭局中建立信任；宋立开始把张盈盈视为可合作的人，秦峰的角色转为牵线者。",
+  "protagonist_goal": "让宋立认识张盈盈并把春晚名额议题带进私下场合",
+  "protagonist_choice": "把张盈盈介绍成旧电视台关系，在相对私密的饭局中建立信任",
+  "obstacle": "宋立警惕陌生人，张盈盈又需要隐藏请求的真实风险",
+  "causal_chain": [
+    "宋立警惕陌生人，张盈盈又需要隐藏请求的真实风险",
+    "把张盈盈介绍成旧电视台关系，在相对私密的饭局中建立信任",
+    "宋立开始把张盈盈视为可合作的人，秦峰的角色转为牵线者"
+  ],
+  "ending_change": "宋立开始把张盈盈视为可合作的人，秦峰的角色转为牵线者",
+  "cost_or_constraint": "外部资源一旦进入权力圈，介绍人也承担声誉风险",
+  "next_pressure": "后续谈判会不会滑向以色相或资源换名额",
+  "generalizable_rule_candidate": "牵线时需要控制参与者知道的信息范围",
+  "not_for_training": true
+}

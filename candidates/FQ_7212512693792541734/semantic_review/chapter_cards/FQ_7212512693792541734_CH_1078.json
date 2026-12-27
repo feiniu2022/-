@@ -1,0 +1,36 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_1078",
+  "chapter_no": 1078,
+  "chapter_key": "chapter_1078",
+  "title": "旁敲侧击",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 85320,
+    "end_line": 85382
+  },
+  "version": "book06.semantic.v2",
+  "visibility": "author_visible",
+  "confidence": "moderate_pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "在许仁贵试探周启明日程时保持信息边界。只按事实回答已发生的安排，不解释其中政治意图，随后回拨张盈盈；许仁贵没有得到完整答案，秦峰保住了信息差，张盈盈又带来春晚进展。",
+  "protagonist_goal": "在许仁贵试探周启明日程时保持信息边界",
+  "protagonist_choice": "只按事实回答已发生的安排，不解释其中政治意图，随后回拨张盈盈",
+  "obstacle": "许仁贵想通过会见名单推测黄龙人事，秦峰不能泄露五人小组底牌",
+  "causal_chain": [
+    "许仁贵想通过会见名单推测黄龙人事，秦峰不能泄露五人小组底牌",
+    "只按事实回答已发生的安排，不解释其中政治意图，随后回拨张盈盈",
+    "许仁贵没有得到完整答案，秦峰保住了信息差，张盈盈又带来春晚进展"
+  ],
+  "ending_change": "许仁贵没有得到完整答案，秦峰保住了信息差，张盈盈又带来春晚进展",
+  "cost_or_constraint": "信息边界本身就是秘书的权力",
+  "next_pressure": "私人电话会不会把秦峰重新拉回交换关系",
+  "generalizable_rule_candidate": "面对旁敲侧击只给事实，不给推断",
+  "not_for_training": true
+}

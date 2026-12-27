@@ -1,0 +1,36 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_1060",
+  "chapter_no": 1060,
+  "chapter_key": "chapter_1060",
+  "title": "自己在找死",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 84038,
+    "end_line": 84118
+  },
+  "version": "book06.semantic.v2",
+  "visibility": "author_visible",
+  "confidence": "moderate_pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "把陆文杰的地产风险与周启明政治声誉联系起来。先在心里评估风险，等待周启明召见而不擅自干预公司；秦峰意识到问题可能成为周启明的政治雷区，并开始准备省级拜访礼物。",
+  "protagonist_goal": "把陆文杰的地产风险与周启明政治声誉联系起来",
+  "protagonist_choice": "先在心里评估风险，等待周启明召见而不擅自干预公司",
+  "obstacle": "陆文杰可能借周家身份拿地和融资，暴雷会把多个群体卷入",
+  "causal_chain": [
+    "陆文杰可能借周家身份拿地和融资，暴雷会把多个群体卷入",
+    "先在心里评估风险，等待周启明召见而不擅自干预公司",
+    "秦峰意识到问题可能成为周启明的政治雷区，并开始准备省级拜访礼物"
+  ],
+  "ending_change": "秦峰意识到问题可能成为周启明的政治雷区，并开始准备省级拜访礼物",
+  "cost_or_constraint": "领导身边人的失误会把私人债务转成政治责任",
+  "next_pressure": "周启明是否已经知道女婿在做什么",
+  "generalizable_rule_candidate": "亲属商业风险不能直接用权力压下，要先判断事实和可控范围",
+  "not_for_training": true
+}

@@ -1,0 +1,36 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_1080",
+  "chapter_no": 1080,
+  "chapter_key": "chapter_1080",
+  "title": "分蛋糕",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 85450,
+    "end_line": 85514
+  },
+  "version": "book06.semantic.v2",
+  "visibility": "author_visible",
+  "confidence": "moderate_pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "解释黄龙书记和相关人事为何不能由周启明单方面决定。把贺新平的汇报请求转交许仁贵，理解周启明先在小组内谈判而非直接拒绝；黄龙人事进入正式博弈，秦峰学会把个人判断放回制度流程。",
+  "protagonist_goal": "解释黄龙书记和相关人事为何不能由周启明单方面决定",
+  "protagonist_choice": "把贺新平的汇报请求转交许仁贵，理解周启明先在小组内谈判而非直接拒绝",
+  "obstacle": "书记会、五人小组和常委会分别代表三方平衡，贺新平又坚持汇报",
+  "causal_chain": [
+    "书记会、五人小组和常委会分别代表三方平衡，贺新平又坚持汇报",
+    "把贺新平的汇报请求转交许仁贵，理解周启明先在小组内谈判而非直接拒绝",
+    "黄龙人事进入正式博弈，秦峰学会把个人判断放回制度流程"
+  ],
+  "ending_change": "黄龙人事进入正式博弈，秦峰学会把个人判断放回制度流程",
+  "cost_or_constraint": "权力分配像分蛋糕，公开决策前需要多轮平衡和交易",
+  "next_pressure": "贺新平是否会通过汇报争取生机",
+  "generalizable_rule_candidate": "复杂人事要先看程序节点和各方份额，再判断结果",
+  "not_for_training": true
+}

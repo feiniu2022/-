@@ -1,0 +1,36 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_1058",
+  "chapter_no": 1058,
+  "chapter_key": "chapter_1058",
+  "title": "周书记的女婿",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 83914,
+    "end_line": 83980
+  },
+  "version": "book06.semantic.v2",
+  "visibility": "author_visible",
+  "confidence": "moderate_pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "确认萧建安所说的周家身份与地产风险是否有关。不直接承认细节，只继续追问公司和项目情况；秦峰意识到周茜的前夫身份可能被商业圈利用，个人生活与市委声誉相连。",
+  "protagonist_goal": "确认萧建安所说的周家身份与地产风险是否有关",
+  "protagonist_choice": "不直接承认细节，只继续追问公司和项目情况",
+  "obstacle": "萧建安突然问到周书记女婿，说明东阳地产圈已有传言",
+  "causal_chain": [
+    "萧建安突然问到周书记女婿，说明东阳地产圈已有传言",
+    "不直接承认细节，只继续追问公司和项目情况",
+    "秦峰意识到周茜的前夫身份可能被商业圈利用，个人生活与市委声誉相连"
+  ],
+  "ending_change": "秦峰意识到周茜的前夫身份可能被商业圈利用，个人生活与市委声誉相连",
+  "cost_or_constraint": "身份传闻会把家庭关系转化为商业杠杆",
+  "next_pressure": "所谓周书记女婿究竟是谁、是否被拿来做项目背书",
+  "generalizable_rule_candidate": "涉及领导亲属的传闻要先核实，不在社交场合表态",
+  "not_for_training": true
+}
