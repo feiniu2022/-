@@ -1,0 +1,37 @@
+{
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0512",
+  "physical_sequence": 512,
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "chapter_first_line": 47016,
+    "chapter_last_line": 47106,
+    "evidence_lines": [
+      47026,
+      47046,
+      47066,
+      47102
+    ]
+  },
+  "comparison": {
+    "candidate_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0512.json",
+    "candidate_commit": "09248c2d04ca62967d23967b92de1a0ca5a36271",
+    "baseline_status": "candidate_needs_model_review"
+  },
+  "observed": {
+    "perspective_or_decision_owner": "李修远／张兴国／王永华",
+    "choice_and_obstacle": "细雨中李修远坚持按时开工，向张兴国报备但不因其拒绝参加而停下；他确认雨衣、设备和人员到位。",
+    "consequence_or_change": "张兴国与项目现场进一步疏离，李修远取得对开工节奏的实际控制；村民开始聚集。"
+  },
+  "interpretation": {
+    "certainty_boundary_or_cost": "小雨是否持续未完全可控，张兴国拒绝参加不等于公开阻挠。",
+    "possible_writing_rule": "把天气阻力转成主角坚持的可见选择，强化工程时效。"
+  },
+  "verification_scope": "本批按完整章节范围定位来源证据；语义判断是有来源的初审，不是逐句独立二审。",
+  "review_status": "primary_source_evidence_audit",
+  "independent_review": "pending",
+  "training_eligible": false,
+  "human_approved": false
+}
