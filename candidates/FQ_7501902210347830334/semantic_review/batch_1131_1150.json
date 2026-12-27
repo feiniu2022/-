@@ -1,6 +1,6 @@
 {
   "book_id": "FQ_7501902210347830334",
-  "base_commit": "13456d50c9d1233476477cf794386da720dbeeb0",
+  "base_commit": "56f6e46a5ac43464bf8bfb53bfb0b4bacb716dfa",
   "source_blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
   "source_path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
   "version": "source_evidence_audit_v2",
@@ -81,7 +81,8 @@
   "notes": [
     "保持旧中断卡及4个已存在审计文件不变；v2逐章独立重读来源并修订语义，不覆盖旧版。",
     "区分未参加会议的李修远与会议主视角人物；区分人事提案、正式任命与人物预期；修正1138传达时序、1132推荐者的归属、1146/1150车辆未/已取回但使用权未定状态。",
-    "本批仍是来源证据初审候选，未独立二审或人工审核，不训练。"
+    "本批仍是来源证据初审候选，未独立二审或人工审核，不训练。",
+    "base_commit校正为本批生成前读取的最新分支HEAD；后续checkpoint提交仅更新元数据。"
   ],
   "unreviewed_in_preparse_range_after_this_batch": {
     "first": 1151,
