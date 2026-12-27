@@ -1,0 +1,37 @@
+{
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0520",
+  "physical_sequence": 520,
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "chapter_first_line": 47694,
+    "chapter_last_line": 47774,
+    "evidence_lines": [
+      47704,
+      47724,
+      47744,
+      47770
+    ]
+  },
+  "comparison": {
+    "candidate_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0520.json",
+    "candidate_commit": "09248c2d04ca62967d23967b92de1a0ca5a36271",
+    "baseline_status": "candidate_needs_model_review"
+  },
+  "observed": {
+    "perspective_or_decision_owner": "李修远／张志豪／苏子莹",
+    "choice_and_obstacle": "李修远直说周俊良因无资源和不可替代性不足而让位，并决定继续与苏子莹保持距离，把婚恋纳入仕途规划。",
+    "consequence_or_change": "张志豪接受现实解释；李修远保住了精力和政治选择空间，却牺牲了情感主动性。"
+  },
+  "interpretation": {
+    "certainty_boundary_or_cost": "李修远的婚恋规划是人物自述，不保证未来晋升或关系结果。",
+    "possible_writing_rule": "把主角的长期目标写成可执行的取舍，而非抽象励志。"
+  },
+  "verification_scope": "本批按完整章节范围定位来源证据；语义判断是有来源的初审，不是逐句独立二审。",
+  "review_status": "primary_source_evidence_audit",
+  "independent_review": "pending",
+  "training_eligible": false,
+  "human_approved": false
+}
