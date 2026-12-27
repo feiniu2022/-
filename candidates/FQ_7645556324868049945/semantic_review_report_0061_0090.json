@@ -7,20 +7,25 @@
     "requested_chapters": 30,
     "covered_chapters": 30,
     "source_ref": "main",
-    "source_blob_sha": "55ff33f1770bdabaa2d2eb546428e0de4b9931f5"
+    "source_blob_sha": "55ff33f1770bdabaa2d2eb546428e0de4b9931f5",
+    "latest_batch_files": [
+      "semantic_review/chunk_0061_0090.jsonl",
+      "semantic_review/chunk_0087_0090.jsonl"
+    ],
+    "note": "61-86 and 87-90 files together cover all 30 chapters; no earlier reviews duplicated."
   },
   "status": "completed_with_revision_notes",
   "method": "chapter-level semantic contract audit by reading source ranges and preparse cards; abstract-only output",
   "counts": {
-    "covered": 26,
+    "covered": 30,
     "failed": 0,
     "needs_revision": 1,
-    "pass_with_notes": 25,
+    "pass_with_notes": 29,
     "severity_counts": {
       "critical": 1,
       "high": 7,
-      "medium": 9,
-      "low": 9
+      "medium": 10,
+      "low": 12
     },
     "issue_code_counts": {
       "manipulative_reconciliation": 1,
@@ -124,6 +129,17 @@
         78
       ],
       "finding": "祁南继续复制原书商业路径并依赖家族人脉，应补不确定性、合规风险和失败成本。"
+    },
+    {
+      "severity": "low",
+      "code": "repair_and_domestic_routine",
+      "chapters": [
+        87,
+        88,
+        89,
+        90
+      ],
+      "finding": "后四章出现道歉、无回报照顾和分工日常，修复性互动较前段稳定；仍需明确空间规则和互惠家务。"
     }
   ],
   "strengths": [
@@ -131,5 +147,5 @@
     "71至80章让商业线、贷款线和学业线重新汇合，外部压力开始具有现实后果。",
     "87至90章出现道歉、无回报照顾和家庭分工，修复性互动比前段更稳。"
   ],
-  "next_action": "优先重写第85章；随后处理73、74、75、83章的控制/同意问题和80、81、84章财务责任，再补86章儿童安全安排。"
+  "next_action": "优先重写第85章；随后处理73、74、75、83章的控制/同意问题、80、81、84章财务责任和86章儿童安全安排。"
 }
