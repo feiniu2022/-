@@ -3,7 +3,7 @@
   "generated_at": "2026-12-28T03:09:00+08:00",
   "stage": "candidate_semantic_audit_and_source_qa",
   "new_full_book_completed": 0,
-  "new_candidate_chapters": 180,
+  "new_candidate_chapters": 240,
   "independent_checks": {
     "chapters_full_qa_book01": 15,
     "key_claim_samples_book04": 30,
@@ -17,30 +17,30 @@
       "source_qa": 20,
       "requires_correction": 18,
       "pass_with_note": 2,
-      "correction_proposals": 10,
-      "commit": "8ebd7e446afcfba9d8608e5718e757556b489d81",
+      "correction_proposals": 20,
+      "commit": "2259b83e06b6f1a85aa7adc28043513487564c14",
       "next": "remaining correction proposals within 1–15, then 16–30 source QA"
     },
     {
       "id": "FQ_7501902210347830334",
       "branch": "distill-book02-20261228",
       "structural_files": 1764,
-      "latest_candidate_range": "91–180",
-      "new_candidate_chapters": 90,
-      "next_unreviewed": 181,
-      "remaining": 1584,
-      "commit": "42b8a76885731f10ad14dc4461bc70c0fc8d5957"
+      "latest_candidate_range": "91–210",
+      "new_candidate_chapters": 120,
+      "next_unreviewed": 211,
+      "remaining": 1554,
+      "commit": "4a017220cfe563210b05b02d9dc5f2a29fb6d451"
     },
     {
       "id": "FQ_7670623561408597016",
       "branch": "semantic-review-book04-20261228",
       "structural_files": 280,
-      "independent_sample": 30,
-      "supported": 14,
-      "needs_revision": 12,
-      "insufficient": 4,
-      "commit": "b87fe8928bc5b5e41b3edc640978b8e6727841a0",
-      "correction_batch": "completed",
+      "independent_sample": 60,
+      "supported": 34,
+      "needs_revision": 6,
+      "insufficient": 14,
+      "commit": "bf1961eded0d25c2fbfe4438862819bcd46e3b96",
+      "correction_batch": "31–60 uploaded",
       "correction_chapters": 16,
       "field_proposals": 152,
       "accepted_chapters": 0,
@@ -62,26 +62,28 @@
     {
       "id": "FQ_7212512693792541734",
       "branch": "semantic-review-book06-20261228",
-      "candidate_processed": 840,
+      "candidate_processed": 870,
       "total": 3632,
       "new_candidates": 60,
-      "remaining": 2792,
+      "remaining": 2762,
       "failed": 0,
       "independent_review": "pending",
-      "commit": "29870a5c18cac8cc33b3dcaa8101fa311335d088",
+      "commit": "e0fe6134a57d6b553d0f8e1ec73f2ccee7894fa6",
       "next": 811,
-      "latest_candidate_range": "1–840"
+      "latest_candidate_range": "1–870"
     },
     {
       "id": "FQ_7645556324868049945",
       "branch": "semantic-review-book07-20261228",
       "candidate_processed": 317,
-      "independent_sample": 30,
-      "supported": 24,
+      "independent_sample": 60,
+      "supported": 49,
       "needs_revision": 4,
       "needs_clarification": 2,
-      "corrections": 6,
-      "commit": "85794350824ddbccc5a9be3f09dab81b77f23d76"
+      "corrections": 11,
+      "commit": "65440afe579216e1cd5a9c2fde8026273eaf9934",
+      "partial": 1,
+      "unsupported": 4
     }
   ],
   "environment": {
@@ -90,5 +92,5 @@
     "persistence": "GitHub candidate branches"
   },
   "note": "Candidate files are not accepted training data. No external model or formal training acceptance claimed; no original long passages stored.",
-  "updated_at": "2026-12-28T03:12:30+08:00"
+  "updated_at": "2026-12-28T03:15:30+08:00"
 }
