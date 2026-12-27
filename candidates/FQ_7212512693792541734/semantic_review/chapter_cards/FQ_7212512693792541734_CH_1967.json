@@ -1,0 +1,36 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_1967",
+  "chapter_no": 1967,
+  "chapter_key": "chapter_1967",
+  "title": "你理解不了",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 151047,
+    "end_line": 151135
+  },
+  "version": "book06.semantic.v2",
+  "visibility": "author_visible",
+  "confidence": "limited_pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "洪月解释残障生活与教学选择，主角发现自己无法真正替她感受世界",
+  "protagonist_goal": "承认理解有限，不再用“为你好”替代她的选择",
+  "protagonist_choice": "让她用自身经验定义需要，主角只提供支持",
+  "obstacle": "照护和同情可能让洪月失去主体感",
+  "causal_chain": [
+    "照护和同情可能让洪月失去主体感",
+    "让她用自身经验定义需要，主角只提供支持",
+    "洪月的独立愿望更加清晰，婚姻矛盾从照护转为身份尊重"
+  ],
+  "ending_change": "洪月的独立愿望更加清晰，婚姻矛盾从照护转为身份尊重",
+  "cost_or_constraint": "本批按代表段落抽样，仅记录可由抽样支持的结构约束；完整语义仍待独立核验。",
+  "next_pressure": "真正的理解可以从承认无法完全理解开始",
+  "generalizable_rule_candidate": "真正的理解可以从承认无法完全理解开始",
+  "not_for_training": true
+}

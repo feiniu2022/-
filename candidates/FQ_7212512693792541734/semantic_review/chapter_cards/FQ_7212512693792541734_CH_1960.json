@@ -1,0 +1,36 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_1960",
+  "chapter_no": 1960,
+  "chapter_key": "chapter_1960",
+  "title": "赵宏健妻子",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 150398,
+    "end_line": 150506
+  },
+  "version": "book06.semantic.v2",
+  "visibility": "author_visible",
+  "confidence": "limited_pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "赵宏健的妻子连夜赶到医院，主角安排她进入照护和等待流程",
+  "protagonist_goal": "照顾家属情绪并把医疗信息传达清楚",
+  "protagonist_choice": "提供陪伴和信息，不替代直系家属决定",
+  "obstacle": "家属不熟悉当地，主角成为临时协调人",
+  "causal_chain": [
+    "家属不熟悉当地，主角成为临时协调人",
+    "提供陪伴和信息，不替代直系家属决定",
+    "家庭成员逐步到齐，危机从医疗延伸到关系网络"
+  ],
+  "ending_change": "家庭成员逐步到齐，危机从医疗延伸到关系网络",
+  "cost_or_constraint": "本批按代表段落抽样，仅记录可由抽样支持的结构约束；完整语义仍待独立核验。",
+  "next_pressure": "危机场景要让新到人物改变任务分配",
+  "generalizable_rule_candidate": "危机场景要让新到人物改变任务分配",
+  "not_for_training": true
+}

@@ -1,0 +1,36 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_1954",
+  "chapter_no": 1954,
+  "chapter_key": "chapter_1954",
+  "title": "向洪月打小报告",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 149858,
+    "end_line": 149958
+  },
+  "version": "book06.semantic.v2",
+  "visibility": "author_visible",
+  "confidence": "limited_pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "侄儿向洪月反映主角的严厉，家庭关系开始出现第三方传话",
+  "protagonist_goal": "不急于争辩，继续处理更紧急的长辈医疗求助",
+  "protagonist_choice": "把儿童抱怨和成人责任分开，先解决医疗危机",
+  "obstacle": "亲属之间的信息流动会放大误解",
+  "causal_chain": [
+    "亲属之间的信息流动会放大误解",
+    "把儿童抱怨和成人责任分开，先解决医疗危机",
+    "洪月对主角的评价受到间接影响，婚姻线持续承压"
+  ],
+  "ending_change": "洪月对主角的评价受到间接影响，婚姻线持续承压",
+  "cost_or_constraint": "本批按代表段落抽样，仅记录可由抽样支持的结构约束；完整语义仍待独立核验。",
+  "next_pressure": "家庭冲突加入传话机制后，误解会有可追踪来源",
+  "generalizable_rule_candidate": "家庭冲突加入传话机制后，误解会有可追踪来源",
+  "not_for_training": true
+}
