@@ -1,0 +1,78 @@
+{
+  "qa_type": "independent_qa",
+  "qa_version": "independent_qa_v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0189",
+  "chapter_no": 189,
+  "chapter_title": "第189章 误会",
+  "status": "needs_revision",
+  "training_eligible": false,
+  "original_card_untouched": true,
+  "source": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "line_range": [
+      17111,
+      17209
+    ],
+    "source_refs_boundary": {
+      "status": "verified",
+      "evidence": "章节首行=17111、末行=17209；与授权源blob一致，范围未跨章。"
+    }
+  },
+  "compared_records": {
+    "candidate_card_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0189.json",
+    "candidate_card_baseline_commit": "42b8a76885731f10ad14dc4461bc70c0fc8d5957",
+    "primary_audit_path": "candidates/FQ_7501902210347830334/semantic_review/chapter_audits/FQ_7501902210347830334_CH_0189.json",
+    "primary_audit_status": "primary_source_evidence_audit",
+    "primary_audit_semantic_match": "supported_by_source_context"
+  },
+  "field_evidence": {
+    "protagonist_and_action": {
+      "status": "supported",
+      "evidence": "李修远继续安排大会后工作，并在朱威主动拦截后最终安排其见云彦昌；他没有否认矛盾，只用“误会”维持程序。"
+    },
+    "obstacle_or_resistance": {
+      "status": "supported",
+      "evidence": "朱威长期等待且怀疑被针对，李修远要平衡私人旧怨、公开政策和领导接待秩序。"
+    },
+    "gain_cost": {
+      "status": "supported",
+      "evidence": "朱威获得正式汇报入口，李修远把个人报复限制在等待顺序内，公开工作秩序得以维持。 代价：朱威怨气未消，且项目推进、资料收集和部门协调会继续占用秘书时间。"
+    },
+    "relationship_change": {
+      "status": "supported",
+      "evidence": "李修远与朱威从单向卡位转为公开可见的工作接触；云彦昌知道旧怨并以安抚话术处理。"
+    },
+    "information_change": {
+      "status": "supported",
+      "evidence": "朱威知道自己终于能见领导但不知李修远真正动机；李修远知道其怨气未消；会场干部只看见正常接待。"
+    },
+    "ending_change": {
+      "status": "supported",
+      "evidence": "朱威完成汇报安排，云彦昌要求月底前搭建示范村工作小组框架。"
+    },
+    "next_pressure": {
+      "status": "supported",
+      "evidence": "李修远需列部门、组织示范村小组并继续处理朱威等汇报。"
+    },
+    "character_knowledge_scope": {
+      "status": "supported",
+      "evidence": "未把“误会”当真实和解，也未泄漏朱威最终去向或政策结局。"
+    },
+    "future_information_leakage": {
+      "status": "none_detected",
+      "evidence": "没有把下一章及更后续任命、调查结论、项目成败或人物最终态度提前写入本章事实。"
+    }
+  },
+  "candidate_card_gaps": [
+    "首轮chapter_card主要由章名和通用模板占位，未准确记录本章主动选择、具体阻力、收益/代价、关系与信息变化、章末状态、下一压力及角色知情边界。"
+  ],
+  "decision": {
+    "reason": "授权源行范围、首轮primary audit与本次独立语义复核一致；但原结构卡仍是章名驱动的泛化占位，未覆盖本次要求的完整字段，因此标记needs_revision，不修改原卡，不进入训练库。",
+    "source_conflict": false,
+    "failure": false
+  }
+}
