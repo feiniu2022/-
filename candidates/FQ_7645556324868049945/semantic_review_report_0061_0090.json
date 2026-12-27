@@ -1,0 +1,135 @@
+{
+  "schema_version": "semantic_review.report.v1",
+  "book_id": "FQ_7645556324868049945",
+  "review_scope": {
+    "physical_start": 61,
+    "physical_end": 90,
+    "requested_chapters": 30,
+    "covered_chapters": 30,
+    "source_ref": "main",
+    "source_blob_sha": "55ff33f1770bdabaa2d2eb546428e0de4b9931f5"
+  },
+  "status": "completed_with_revision_notes",
+  "method": "chapter-level semantic contract audit by reading source ranges and preparse cards; abstract-only output",
+  "counts": {
+    "covered": 26,
+    "failed": 0,
+    "needs_revision": 1,
+    "pass_with_notes": 25,
+    "severity_counts": {
+      "critical": 1,
+      "high": 7,
+      "medium": 9,
+      "low": 9
+    },
+    "issue_code_counts": {
+      "manipulative_reconciliation": 1,
+      "financial_dependency": 1,
+      "appearance_pressure": 1,
+      "roleplay_boundary": 1,
+      "low_external_stakes": 1,
+      "body_objectification": 1,
+      "tone_mismatch": 1,
+      "sexualized_banter": 1,
+      "boundary_testing": 1,
+      "jealous_control": 1,
+      "indirect_communication": 1,
+      "care_as_control": 1,
+      "gift_symbolism": 1,
+      "possessive_request": 1,
+      "physical_dependency": 1,
+      "family_comedy_over_seriousness": 1,
+      "victim_reduction": 1,
+      "foreknowledge_arbitrage": 1,
+      "sexualized_friendship": 1,
+      "sexual_coercion_by_friend": 1,
+      "jealousy_surveillance": 1,
+      "rumor_amplification": 1,
+      "possessive_control": 1,
+      "triangular_game": 1,
+      "coercive_relationship_bargain": 1,
+      "academic_integrity": 1,
+      "shared_space_intimacy": 1,
+      "financial_exploitation": 2,
+      "regulatory_convenience": 1,
+      "sexualized_reward": 1,
+      "business_delay": 1,
+      "sexualized_bargaining": 1,
+      "consent_ambiguity": 1,
+      "delayed_consequence": 1,
+      "sexual_exploitation_threat": 1,
+      "debt_coercion": 1,
+      "rescuer_dependency": 1,
+      "child_safety": 1,
+      "parental_negligence": 1,
+      "repair_attempt": 1,
+      "quiet_care": 1,
+      "sleeping_arrangement_boundary": 1,
+      "domestic_routine": 1
+    }
+  },
+  "global_findings": [
+    {
+      "severity": "critical",
+      "code": "sexual_exploitation_threat",
+      "chapters": [
+        85
+      ],
+      "finding": "玲雅被催收者以性交易抵债威胁，需补报警、法律援助和债务责任，不能只由主角以工作机会解决。"
+    },
+    {
+      "severity": "high",
+      "code": "financial_exploitation",
+      "chapters": [
+        80,
+        81,
+        84
+      ],
+      "finding": "叶凡的平台、监管和贷款线已形成现实财务风险，应明确知情同意、合规和偿债后果。"
+    },
+    {
+      "severity": "high",
+      "code": "consent_and_control",
+      "chapters": [
+        73,
+        74,
+        75,
+        83
+      ],
+      "finding": "朋友逼问、限制社交和以身体接触换学习奖励，重复把亲密写成控制或交易。"
+    },
+    {
+      "severity": "high",
+      "code": "child_safety",
+      "chapters": [
+        86
+      ],
+      "finding": "苏晴夜间独自到公寓的安全风险不能被可爱化解，应建立监护、接送和学习安排。"
+    },
+    {
+      "severity": "medium",
+      "code": "jealousy_surveillance",
+      "chapters": [
+        67,
+        73,
+        74
+      ],
+      "finding": "女主的嫉妒逐步变成禁令、气味监视和删除联系人，需改为直接沟通。"
+    },
+    {
+      "severity": "medium",
+      "code": "foreknowledge_arbitrage",
+      "chapters": [
+        72,
+        78
+      ],
+      "finding": "祁南继续复制原书商业路径并依赖家族人脉，应补不确定性、合规风险和失败成本。"
+    }
+  ],
+  "strengths": [
+    "61至70章把亲子活动、购物和夜景串成连续日常，关系升温有具体场景。",
+    "71至80章让商业线、贷款线和学业线重新汇合，外部压力开始具有现实后果。",
+    "87至90章出现道歉、无回报照顾和家庭分工，修复性互动比前段更稳。"
+  ],
+  "next_action": "优先重写第85章；随后处理73、74、75、83章的控制/同意问题和80、81、84章财务责任，再补86章儿童安全安排。"
+}
