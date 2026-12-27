@@ -1,0 +1,78 @@
+{
+  "qa_type": "independent_qa",
+  "qa_version": "independent_qa_v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0165",
+  "chapter_no": 165,
+  "chapter_title": "第165章 提一点小意见",
+  "status": "needs_revision",
+  "training_eligible": false,
+  "original_card_untouched": true,
+  "source": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "line_range": [
+      14923,
+      15025
+    ],
+    "source_refs_boundary": {
+      "status": "verified",
+      "evidence": "章节首行=14923、末行=15025；与授权源blob一致，范围未跨章。"
+    }
+  },
+  "compared_records": {
+    "candidate_card_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0165.json",
+    "candidate_card_baseline_commit": "ec7d320a60af6fae8140be89aa2668a71b4cdf23",
+    "primary_audit_path": "candidates/FQ_7501902210347830334/semantic_review/chapter_audits/FQ_7501902210347830334_CH_0165.json",
+    "primary_audit_status": "primary_source_evidence_audit",
+    "primary_audit_semantic_match": "supported_by_source_context"
+  },
+  "field_evidence": {
+    "protagonist_and_action": {
+      "status": "supported",
+      "evidence": "李修远用第三封曲辉举报信逼庞志峰在综合科科长人选上让步，明确推荐李博阳并要求召回黄伟；同时让罗毅协助，李博阳夫妇去找赵慧兰。"
+    },
+    "obstacle_or_resistance": {
+      "status": "supported",
+      "evidence": "庞志峰认为主角越权并以诚信、前途警告；综合科正式任命需班子成员会，黄伟又有过错记录。"
+    },
+    "gain_cost": {
+      "status": "supported",
+      "evidence": "庞志峰同意推荐李博阳且不再阻拦，罗毅无异议，班子会随后通过；代价是庞志峰与李修远关系公开恶化，李修远加大对举报材料的依赖。"
+    },
+    "relationship_change": {
+      "status": "supported",
+      "evidence": "李修远对庞志峰形成一次强制交换，李博阳与赵慧兰的旧人情线被重新激活；黄伟回归请求启动。"
+    },
+    "information_change": {
+      "status": "supported",
+      "evidence": "举报信真伪与来源仍由李修远掌握，不能写成法院结论；庞志峰知道李修远在施压但不掌握全部材料。"
+    },
+    "ending_change": {
+      "status": "supported",
+      "evidence": "班子会通过李博阳任科长，随后罗毅通知西关街道召回黄伟。"
+    },
+    "next_pressure": {
+      "status": "supported",
+      "evidence": "黄伟回归及新科长如何共事，检验李修远安排的代价。"
+    },
+    "character_knowledge_scope": {
+      "status": "supported",
+      "evidence": "已按本章在场角色与叙述视角区分已知、推断和未知；未把暗线动机、组织决定或他人内心当作全体角色已知。"
+    },
+    "future_information_leakage": {
+      "status": "none_detected",
+      "evidence": "没有把下一章及更后续任命、调查结论或人物最终态度提前写入本章事实。"
+    }
+  },
+  "candidate_card_gaps": [
+    "首轮chapter_card主要由章名和通用模板占位，未准确记录本章主动选择、具体阻力、收益/代价、关系与信息变化、章末状态、下一压力及角色知情边界。"
+  ],
+  "decision": {
+    "reason": "授权源行范围、首轮primary audit与本次独立语义复核一致；但原结构卡仍是章名驱动的泛化占位，未覆盖本次要求的完整字段，因此标记needs_revision，不修改原卡，不进入训练库。",
+    "source_conflict": false,
+    "failure": false
+  }
+}

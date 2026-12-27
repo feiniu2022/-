@@ -1,0 +1,78 @@
+{
+  "qa_type": "independent_qa",
+  "qa_version": "independent_qa_v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0159",
+  "chapter_no": 159,
+  "chapter_title": "第159章 彼此各有难处",
+  "status": "needs_revision",
+  "training_eligible": false,
+  "original_card_untouched": true,
+  "source": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "line_range": [
+      14323,
+      14429
+    ],
+    "source_refs_boundary": {
+      "status": "verified",
+      "evidence": "章节首行=14323、末行=14429；与授权源blob一致，范围未跨章。"
+    }
+  },
+  "compared_records": {
+    "candidate_card_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0159.json",
+    "candidate_card_baseline_commit": "ec7d320a60af6fae8140be89aa2668a71b4cdf23",
+    "primary_audit_path": "candidates/FQ_7501902210347830334/semantic_review/chapter_audits/FQ_7501902210347830334_CH_0159.json",
+    "primary_audit_status": "primary_source_evidence_audit",
+    "primary_audit_semantic_match": "supported_by_source_context"
+  },
+  "field_evidence": {
+    "protagonist_and_action": {
+      "status": "supported",
+      "evidence": "李修远在庆祝饭局中接受祝贺、控制饮酒并解释自己与吴依依无法继续，承认两人各有追求而不把责任归给任何一方。"
+    },
+    "obstacle_or_resistance": {
+      "status": "supported",
+      "evidence": "集体目光集中在他的升迁和感情关系，继续喝酒容易失控；同事的同情和追问迫使他公开边界。"
+    },
+    "gain_cost": {
+      "status": "supported",
+      "evidence": "饭局建立了对新身份的集体认知，也让主角说清与吴依依的现实阻碍；代价是情绪被再次触碰并需继续维持体面。"
+    },
+    "relationship_change": {
+      "status": "supported",
+      "evidence": "同事从起初同情转为意识到两位秘书的前途，吴依依缺席却成为共同话题。"
+    },
+    "information_change": {
+      "status": "supported",
+      "evidence": "同事只听到李修远单方面解释，不能据此知道吴依依真实想法；主角承认可能性已消失，但未来仍未被作者确定。"
+    },
+    "ending_change": {
+      "status": "supported",
+      "evidence": "饭局转入第二场烧烤，众人情绪放松，杨少妇的私人问题尚未揭开。"
+    },
+    "next_pressure": {
+      "status": "supported",
+      "evidence": "酒后场景将带来边界和职场风险。"
+    },
+    "character_knowledge_scope": {
+      "status": "supported",
+      "evidence": "已按本章在场角色与叙述视角区分已知、推断和未知；未把暗线动机、组织决定或他人内心当作全体角色已知。"
+    },
+    "future_information_leakage": {
+      "status": "none_detected",
+      "evidence": "没有把下一章及更后续任命、调查结论或人物最终态度提前写入本章事实。"
+    }
+  },
+  "candidate_card_gaps": [
+    "首轮chapter_card主要由章名和通用模板占位，未准确记录本章主动选择、具体阻力、收益/代价、关系与信息变化、章末状态、下一压力及角色知情边界。"
+  ],
+  "decision": {
+    "reason": "授权源行范围、首轮primary audit与本次独立语义复核一致；但原结构卡仍是章名驱动的泛化占位，未覆盖本次要求的完整字段，因此标记needs_revision，不修改原卡，不进入训练库。",
+    "source_conflict": false,
+    "failure": false
+  }
+}

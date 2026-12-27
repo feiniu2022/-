@@ -1,0 +1,78 @@
+{
+  "qa_type": "independent_qa",
+  "qa_version": "independent_qa_v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0166",
+  "chapter_no": 166,
+  "chapter_title": "第166章 回来了",
+  "status": "needs_revision",
+  "training_eligible": false,
+  "original_card_untouched": true,
+  "source": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "line_range": [
+      15026,
+      15112
+    ],
+    "source_refs_boundary": {
+      "status": "verified",
+      "evidence": "章节首行=15026、末行=15112；与授权源blob一致，范围未跨章。"
+    }
+  },
+  "compared_records": {
+    "candidate_card_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0166.json",
+    "candidate_card_baseline_commit": "ec7d320a60af6fae8140be89aa2668a71b4cdf23",
+    "primary_audit_path": "candidates/FQ_7501902210347830334/semantic_review/chapter_audits/FQ_7501902210347830334_CH_0166.json",
+    "primary_audit_status": "primary_source_evidence_audit",
+    "primary_audit_semantic_match": "supported_by_source_context"
+  },
+  "field_evidence": {
+    "protagonist_and_action": {
+      "status": "supported",
+      "evidence": "黄伟接到召回后立即收拾并先去向李修远报到；李修远安排他回原位、听李博阳工作，并由正式会议任命李博阳。"
+    },
+    "obstacle_or_resistance": {
+      "status": "supported",
+      "evidence": "黄伟只能依附李修远且需重建同事信任，李博阳突然升任后还要处理与旧敌共事；综合科其他人不掌握内幕。"
+    },
+    "gain_cost": {
+      "status": "supported",
+      "evidence": "黄伟回到政府办，李博阳获得正式科长身份；代价是阵营变化引来全科议论，黄伟的表忠也暴露其机会主义。"
+    },
+    "relationship_change": {
+      "status": "supported",
+      "evidence": "黄伟明确站到李修远一边，李博阳成为名义负责人，李修远成为实际靠山；王志涛感到旧三人组解体。"
+    },
+    "information_change": {
+      "status": "supported",
+      "evidence": "李博阳知道任命已通过但外人不知；黄伟知道自己归队条件但不知道后续任务；同事只能观察结果。"
+    },
+    "ending_change": {
+      "status": "supported",
+      "evidence": "会议正式宣布李博阳任科长，黄伟等人前去恭喜，王志涛陷入不适应。"
+    },
+    "next_pressure": {
+      "status": "supported",
+      "evidence": "新科长要整合科室并面对王志涛等人的情绪与疑虑。"
+    },
+    "character_knowledge_scope": {
+      "status": "supported",
+      "evidence": "已按本章在场角色与叙述视角区分已知、推断和未知；未把暗线动机、组织决定或他人内心当作全体角色已知。"
+    },
+    "future_information_leakage": {
+      "status": "none_detected",
+      "evidence": "没有把下一章及更后续任命、调查结论或人物最终态度提前写入本章事实。"
+    }
+  },
+  "candidate_card_gaps": [
+    "首轮chapter_card主要由章名和通用模板占位，未准确记录本章主动选择、具体阻力、收益/代价、关系与信息变化、章末状态、下一压力及角色知情边界。"
+  ],
+  "decision": {
+    "reason": "授权源行范围、首轮primary audit与本次独立语义复核一致；但原结构卡仍是章名驱动的泛化占位，未覆盖本次要求的完整字段，因此标记needs_revision，不修改原卡，不进入训练库。",
+    "source_conflict": false,
+    "failure": false
+  }
+}

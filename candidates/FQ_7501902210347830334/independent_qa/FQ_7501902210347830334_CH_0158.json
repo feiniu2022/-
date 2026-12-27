@@ -1,0 +1,78 @@
+{
+  "qa_type": "independent_qa",
+  "qa_version": "independent_qa_v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0158",
+  "chapter_no": 158,
+  "chapter_title": "第158章 请客",
+  "status": "needs_revision",
+  "training_eligible": false,
+  "original_card_untouched": true,
+  "source": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "line_range": [
+      14222,
+      14322
+    ],
+    "source_refs_boundary": {
+      "status": "verified",
+      "evidence": "章节首行=14222、末行=14322；与授权源blob一致，范围未跨章。"
+    }
+  },
+  "compared_records": {
+    "candidate_card_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0158.json",
+    "candidate_card_baseline_commit": "ec7d320a60af6fae8140be89aa2668a71b4cdf23",
+    "primary_audit_path": "candidates/FQ_7501902210347830334/semantic_review/chapter_audits/FQ_7501902210347830334_CH_0158.json",
+    "primary_audit_status": "primary_source_evidence_audit",
+    "primary_audit_semantic_match": "supported_by_source_context"
+  },
+  "field_evidence": {
+    "protagonist_and_action": {
+      "status": "supported",
+      "evidence": "李修远确认曲辉将离岗后主动邀请综合科聚餐，并邀请吴依依；面对吴依依冷淡婉拒和同事追问，他不当众解释。"
+    },
+    "obstacle_or_resistance": {
+      "status": "supported",
+      "evidence": "聚餐既是团队关系场，也暴露领导秘书身份与私人关系；吴依依拒绝参加，王志涛缺乏分寸持续追问。"
+    },
+    "gain_cost": {
+      "status": "supported",
+      "evidence": "李修远获得团队庆祝和观察同事态度的场合；代价是吴依依关系的疏离公开化，且饭局被权力新秩序包围。"
+    },
+    "relationship_change": {
+      "status": "supported",
+      "evidence": "同事对李修远从同事转为带权力的“李科长”靠拢；李修远与吴依依保持礼貌距离。"
+    },
+    "information_change": {
+      "status": "supported",
+      "evidence": "同事不知道吴依依拒绝的真实情绪，李修远只知道短信冷淡而不能断定决裂；吴依依未说明具体原因。"
+    },
+    "ending_change": {
+      "status": "supported",
+      "evidence": "众人前往小康食府，聚餐开始，吴依依缺席。"
+    },
+    "next_pressure": {
+      "status": "supported",
+      "evidence": "饭局将检验新权力下的同事关系与李修远的克制。"
+    },
+    "character_knowledge_scope": {
+      "status": "supported",
+      "evidence": "已按本章在场角色与叙述视角区分已知、推断和未知；未把暗线动机、组织决定或他人内心当作全体角色已知。"
+    },
+    "future_information_leakage": {
+      "status": "none_detected",
+      "evidence": "没有把下一章及更后续任命、调查结论或人物最终态度提前写入本章事实。"
+    }
+  },
+  "candidate_card_gaps": [
+    "首轮chapter_card主要由章名和通用模板占位，未准确记录本章主动选择、具体阻力、收益/代价、关系与信息变化、章末状态、下一压力及角色知情边界。"
+  ],
+  "decision": {
+    "reason": "授权源行范围、首轮primary audit与本次独立语义复核一致；但原结构卡仍是章名驱动的泛化占位，未覆盖本次要求的完整字段，因此标记needs_revision，不修改原卡，不进入训练库。",
+    "source_conflict": false,
+    "failure": false
+  }
+}

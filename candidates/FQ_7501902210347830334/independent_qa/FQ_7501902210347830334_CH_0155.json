@@ -1,0 +1,78 @@
+{
+  "qa_type": "independent_qa",
+  "qa_version": "independent_qa_v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0155",
+  "chapter_no": 155,
+  "chapter_title": "第155章 经受考验",
+  "status": "needs_revision",
+  "training_eligible": false,
+  "original_card_untouched": true,
+  "source": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "line_range": [
+      13939,
+      14031
+    ],
+    "source_refs_boundary": {
+      "status": "verified",
+      "evidence": "章节首行=13939、末行=14031；与授权源blob一致，范围未跨章。"
+    }
+  },
+  "compared_records": {
+    "candidate_card_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0155.json",
+    "candidate_card_baseline_commit": "ec7d320a60af6fae8140be89aa2668a71b4cdf23",
+    "primary_audit_path": "candidates/FQ_7501902210347830334/semantic_review/chapter_audits/FQ_7501902210347830334_CH_0155.json",
+    "primary_audit_status": "primary_source_evidence_audit",
+    "primary_audit_semantic_match": "supported_by_source_context"
+  },
+  "field_evidence": {
+    "protagonist_and_action": {
+      "status": "supported",
+      "evidence": "李修远不承认操盘而以“经受考验、原则用人”反压赵慧兰；庞志峰审问曲辉并暗示其自查。"
+    },
+    "obstacle_or_resistance": {
+      "status": "supported",
+      "evidence": "庞志峰要保护自己人且知道罗毅来自李修远，赵慧兰需要判断站队风险；曲辉面对举报心虚。"
+    },
+    "gain_cost": {
+      "status": "supported",
+      "evidence": "曲辉被主任正式问话，赵慧兰接收到李修远借云彦昌名义传来的政治信号；代价是主角暴露影响力并让庞志峰更警惕。"
+    },
+    "relationship_change": {
+      "status": "supported",
+      "evidence": "李修远把赵慧兰从旁观者拉入博弈，庞志峰确认其是幕后推手；曲辉开始寻找材料来源。"
+    },
+    "information_change": {
+      "status": "supported",
+      "evidence": "李修远不能确定赵慧兰是否支持；庞志峰只推断幕后是李修远，不能知晓全部证据；曲辉知道被问话但不知黄伟身份。"
+    },
+    "ending_change": {
+      "status": "supported",
+      "evidence": "举报影响扩大但未形成处分，庞志峰和曲辉都在防守。"
+    },
+    "next_pressure": {
+      "status": "supported",
+      "evidence": "赵慧兰要在会议上表态，李修远要应对庞志峰的反制。"
+    },
+    "character_knowledge_scope": {
+      "status": "supported",
+      "evidence": "已按本章在场角色与叙述视角区分已知、推断和未知；未把暗线动机、组织决定或他人内心当作全体角色已知。"
+    },
+    "future_information_leakage": {
+      "status": "none_detected",
+      "evidence": "没有把下一章及更后续任命、调查结论或人物最终态度提前写入本章事实。"
+    }
+  },
+  "candidate_card_gaps": [
+    "首轮chapter_card主要由章名和通用模板占位，未准确记录本章主动选择、具体阻力、收益/代价、关系与信息变化、章末状态、下一压力及角色知情边界。"
+  ],
+  "decision": {
+    "reason": "授权源行范围、首轮primary audit与本次独立语义复核一致；但原结构卡仍是章名驱动的泛化占位，未覆盖本次要求的完整字段，因此标记needs_revision，不修改原卡，不进入训练库。",
+    "source_conflict": false,
+    "failure": false
+  }
+}

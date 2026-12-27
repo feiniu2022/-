@@ -1,0 +1,78 @@
+{
+  "qa_type": "independent_qa",
+  "qa_version": "independent_qa_v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0167",
+  "chapter_no": 167,
+  "chapter_title": "第167章 贴点电费",
+  "status": "needs_revision",
+  "training_eligible": false,
+  "original_card_untouched": true,
+  "source": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "line_range": [
+      15113,
+      15209
+    ],
+    "source_refs_boundary": {
+      "status": "verified",
+      "evidence": "章节首行=15113、末行=15209；与授权源blob一致，范围未跨章。"
+    }
+  },
+  "compared_records": {
+    "candidate_card_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0167.json",
+    "candidate_card_baseline_commit": "ec7d320a60af6fae8140be89aa2668a71b4cdf23",
+    "primary_audit_path": "candidates/FQ_7501902210347830334/semantic_review/chapter_audits/FQ_7501902210347830334_CH_0167.json",
+    "primary_audit_status": "primary_source_evidence_audit",
+    "primary_audit_semantic_match": "supported_by_source_context"
+  },
+  "field_evidence": {
+    "protagonist_and_action": {
+      "status": "supported",
+      "evidence": "李博阳接受黄伟恭维并向李修远汇报，安排团队庆祝；他以“贴点电费”把新电动车借给李修远，李修远坚持按一千五百元买下。"
+    },
+    "obstacle_or_resistance": {
+      "status": "supported",
+      "evidence": "王志涛看不懂黄伟与李博阳的新相处方式并感到被落下；李博阳要送礼但避免直接交易，李修远要守住边界。"
+    },
+    "gain_cost": {
+      "status": "supported",
+      "evidence": "李博阳巩固科长身份和对主角的感恩，李修远获得交通便利且把人情转成有价交易；代价是王志涛的失落和关系重新分层。"
+    },
+    "relationship_change": {
+      "status": "supported",
+      "evidence": "李修远—李博阳形成互相知情但表面合规的关系；王志涛开始被边缘化；黄伟积极依附新科长。"
+    },
+    "information_change": {
+      "status": "supported",
+      "evidence": "电动车价格和职务任命没有直接证据关联，不能写成买官；王志涛只看到表面交易，不知道李博阳送礼初衷。"
+    },
+    "ending_change": {
+      "status": "supported",
+      "evidence": "李修远同意以一千五买车，李博阳送王志涛回家并准备周末安排。"
+    },
+    "next_pressure": {
+      "status": "supported",
+      "evidence": "饭局和车款结算将继续检验三人关系及人情边界。"
+    },
+    "character_knowledge_scope": {
+      "status": "supported",
+      "evidence": "已按本章在场角色与叙述视角区分已知、推断和未知；未把暗线动机、组织决定或他人内心当作全体角色已知。"
+    },
+    "future_information_leakage": {
+      "status": "none_detected",
+      "evidence": "没有把下一章及更后续任命、调查结论或人物最终态度提前写入本章事实。"
+    }
+  },
+  "candidate_card_gaps": [
+    "首轮chapter_card主要由章名和通用模板占位，未准确记录本章主动选择、具体阻力、收益/代价、关系与信息变化、章末状态、下一压力及角色知情边界。"
+  ],
+  "decision": {
+    "reason": "授权源行范围、首轮primary audit与本次独立语义复核一致；但原结构卡仍是章名驱动的泛化占位，未覆盖本次要求的完整字段，因此标记needs_revision，不修改原卡，不进入训练库。",
+    "source_conflict": false,
+    "failure": false
+  }
+}

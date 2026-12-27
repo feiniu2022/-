@@ -1,0 +1,78 @@
+{
+  "qa_type": "independent_qa",
+  "qa_version": "independent_qa_v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0169",
+  "chapter_no": 169,
+  "chapter_title": "第169章 做人挺真诚",
+  "status": "needs_revision",
+  "training_eligible": false,
+  "original_card_untouched": true,
+  "source": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "line_range": [
+      15299,
+      15391
+    ],
+    "source_refs_boundary": {
+      "status": "verified",
+      "evidence": "章节首行=15299、末行=15391；与授权源blob一致，范围未跨章。"
+    }
+  },
+  "compared_records": {
+    "candidate_card_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0169.json",
+    "candidate_card_baseline_commit": "ec7d320a60af6fae8140be89aa2668a71b4cdf23",
+    "primary_audit_path": "candidates/FQ_7501902210347830334/semantic_review/chapter_audits/FQ_7501902210347830334_CH_0169.json",
+    "primary_audit_status": "primary_source_evidence_audit",
+    "primary_audit_semantic_match": "supported_by_source_context"
+  },
+  "field_evidence": {
+    "protagonist_and_action": {
+      "status": "supported",
+      "evidence": "李修远把电动车解释为二手车并陪姐姐看装修；宋立民因其身份主动提供装修帮助，李修远接受但保持尴尬克制。"
+    },
+    "obstacle_or_resistance": {
+      "status": "supported",
+      "evidence": "亲属对身份变化的靠近既有人情也有现实算计，李修远需在家庭亲密与权力距离间拿捏；新房装修事务占用周末。"
+    },
+    "gain_cost": {
+      "status": "supported",
+      "evidence": "姐姐装修得到具体帮手，家庭关系转为更热络；代价是亲属巴结让主角不适并需要隐瞒车辆真实人情背景。"
+    },
+    "relationship_change": {
+      "status": "supported",
+      "evidence": "宋立民从普通姑父转为主动讨好者，李清清看穿其动机但仍接受帮助；李修远与家人保持亲密又不完全说真话。"
+    },
+    "information_change": {
+      "status": "supported",
+      "evidence": "家人只知道主角的二手车说法，不知道人情交易；宋立民知道身份变化但不知道李修远真正权力边界。"
+    },
+    "ending_change": {
+      "status": "supported",
+      "evidence": "装修安排完毕，家人准备关店回家聚餐，电动车与路灯故事进入家庭叙述。"
+    },
+    "next_pressure": {
+      "status": "supported",
+      "evidence": "家庭饭局将继续显出权力外溢，并切回工作安排与新通知。"
+    },
+    "character_knowledge_scope": {
+      "status": "supported",
+      "evidence": "已按本章在场角色与叙述视角区分已知、推断和未知；未把暗线动机、组织决定或他人内心当作全体角色已知。"
+    },
+    "future_information_leakage": {
+      "status": "none_detected",
+      "evidence": "没有把下一章及更后续任命、调查结论或人物最终态度提前写入本章事实。"
+    }
+  },
+  "candidate_card_gaps": [
+    "首轮chapter_card主要由章名和通用模板占位，未准确记录本章主动选择、具体阻力、收益/代价、关系与信息变化、章末状态、下一压力及角色知情边界。"
+  ],
+  "decision": {
+    "reason": "授权源行范围、首轮primary audit与本次独立语义复核一致；但原结构卡仍是章名驱动的泛化占位，未覆盖本次要求的完整字段，因此标记needs_revision，不修改原卡，不进入训练库。",
+    "source_conflict": false,
+    "failure": false
+  }
+}

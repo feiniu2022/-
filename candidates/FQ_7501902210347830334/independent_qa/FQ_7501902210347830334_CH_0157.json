@@ -1,0 +1,78 @@
+{
+  "qa_type": "independent_qa",
+  "qa_version": "independent_qa_v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0157",
+  "chapter_no": 157,
+  "chapter_title": "第157章 景色优美",
+  "status": "needs_revision",
+  "training_eligible": false,
+  "original_card_untouched": true,
+  "source": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "line_range": [
+      14123,
+      14221
+    ],
+    "source_refs_boundary": {
+      "status": "verified",
+      "evidence": "章节首行=14123、末行=14221；与授权源blob一致，范围未跨章。"
+    }
+  },
+  "compared_records": {
+    "candidate_card_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0157.json",
+    "candidate_card_baseline_commit": "ec7d320a60af6fae8140be89aa2668a71b4cdf23",
+    "primary_audit_path": "candidates/FQ_7501902210347830334/semantic_review/chapter_audits/FQ_7501902210347830334_CH_0157.json",
+    "primary_audit_status": "primary_source_evidence_audit",
+    "primary_audit_semantic_match": "supported_by_source_context"
+  },
+  "field_evidence": {
+    "protagonist_and_action": {
+      "status": "supported",
+      "evidence": "李修远面对庞志峰装作不知举报，提出交纪委或调离的选项，并把最偏远的龙挂钩乡包装为“景色优美”的建议。"
+    },
+    "obstacle_or_resistance": {
+      "status": "supported",
+      "evidence": "庞志峰担心把材料交纪委失控，同时要保住自己人；李修远必须避免直接下令留下证据。"
+    },
+    "gain_cost": {
+      "status": "supported",
+      "evidence": "曲辉从县政府办调往龙挂钩乡，主角达成让其离开原岗位的目标；代价是庞志峰识破其狠辣，后续对立加深。"
+    },
+    "relationship_change": {
+      "status": "supported",
+      "evidence": "李修远与庞志峰形成面对面威胁关系，曲辉从科长变为被调离者；谷凡蕾来访线另起。"
+    },
+    "information_change": {
+      "status": "supported",
+      "evidence": "调动当场尚未正式落地，不能写成主角直接任命；庞志峰知道建议来源但不掌握第二封信的全部细节。"
+    },
+    "ending_change": {
+      "status": "supported",
+      "evidence": "庞志峰把曲辉叫走并安排其在调离与纪委之间选择，李修远取得非正式胜果。"
+    },
+    "next_pressure": {
+      "status": "supported",
+      "evidence": "曲辉报到及新岗位影响待确认，李修远还要处理谷凡蕾等领导来往。"
+    },
+    "character_knowledge_scope": {
+      "status": "supported",
+      "evidence": "已按本章在场角色与叙述视角区分已知、推断和未知；未把暗线动机、组织决定或他人内心当作全体角色已知。"
+    },
+    "future_information_leakage": {
+      "status": "none_detected",
+      "evidence": "没有把下一章及更后续任命、调查结论或人物最终态度提前写入本章事实。"
+    }
+  },
+  "candidate_card_gaps": [
+    "首轮chapter_card主要由章名和通用模板占位，未准确记录本章主动选择、具体阻力、收益/代价、关系与信息变化、章末状态、下一压力及角色知情边界。"
+  ],
+  "decision": {
+    "reason": "授权源行范围、首轮primary audit与本次独立语义复核一致；但原结构卡仍是章名驱动的泛化占位，未覆盖本次要求的完整字段，因此标记needs_revision，不修改原卡，不进入训练库。",
+    "source_conflict": false,
+    "failure": false
+  }
+}

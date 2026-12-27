@@ -1,0 +1,78 @@
+{
+  "qa_type": "independent_qa",
+  "qa_version": "independent_qa_v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0154",
+  "chapter_no": 154,
+  "chapter_title": "第154章 不中用",
+  "status": "needs_revision",
+  "training_eligible": false,
+  "original_card_untouched": true,
+  "source": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "line_range": [
+      13852,
+      13938
+    ],
+    "source_refs_boundary": {
+      "status": "verified",
+      "evidence": "章节首行=13852、末行=13938；与授权源blob一致，范围未跨章。"
+    }
+  },
+  "compared_records": {
+    "candidate_card_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0154.json",
+    "candidate_card_baseline_commit": "ec7d320a60af6fae8140be89aa2668a71b4cdf23",
+    "primary_audit_path": "candidates/FQ_7501902210347830334/semantic_review/chapter_audits/FQ_7501902210347830334_CH_0154.json",
+    "primary_audit_status": "primary_source_evidence_audit",
+    "primary_audit_semantic_match": "supported_by_source_context"
+  },
+  "field_evidence": {
+    "protagonist_and_action": {
+      "status": "supported",
+      "evidence": "罗毅拿举报信向庞志峰申请调查，却被以匿名举报需慎重、保护干部为由拖延；他回报李修远，主角确认不能只靠罗毅推进。"
+    },
+    "obstacle_or_resistance": {
+      "status": "supported",
+      "evidence": "庞志峰掌握程序和一票否决权，能用合理话术压住举报；罗毅的推动能力不足。"
+    },
+    "gain_cost": {
+      "status": "supported",
+      "evidence": "主角确认组织阻力并识别庞志峰的防守方式；代价是突袭失去效果，庞志峰可能已猜到幕后方向。"
+    },
+    "relationship_change": {
+      "status": "supported",
+      "evidence": "李修远对罗毅的信任受挫，庞志峰与李修远的暗线博弈升级；曲辉尚未被调查。"
+    },
+    "information_change": {
+      "status": "supported",
+      "evidence": "庞志峰知道举报信内容和罗毅来路但不知道完整幕后证据；罗毅知道信被扣留；李修远知道结果但不能写成已掌握调查结论。"
+    },
+    "ending_change": {
+      "status": "supported",
+      "evidence": "罗毅告知李修远举报信被庞志峰暂扣，调查未启动。"
+    },
+    "next_pressure": {
+      "status": "supported",
+      "evidence": "李修远需寻找赵慧兰等额外支持或更强证据。"
+    },
+    "character_knowledge_scope": {
+      "status": "supported",
+      "evidence": "已按本章在场角色与叙述视角区分已知、推断和未知；未把暗线动机、组织决定或他人内心当作全体角色已知。"
+    },
+    "future_information_leakage": {
+      "status": "none_detected",
+      "evidence": "没有把下一章及更后续任命、调查结论或人物最终态度提前写入本章事实。"
+    }
+  },
+  "candidate_card_gaps": [
+    "首轮chapter_card主要由章名和通用模板占位，未准确记录本章主动选择、具体阻力、收益/代价、关系与信息变化、章末状态、下一压力及角色知情边界。"
+  ],
+  "decision": {
+    "reason": "授权源行范围、首轮primary audit与本次独立语义复核一致；但原结构卡仍是章名驱动的泛化占位，未覆盖本次要求的完整字段，因此标记needs_revision，不修改原卡，不进入训练库。",
+    "source_conflict": false,
+    "failure": false
+  }
+}

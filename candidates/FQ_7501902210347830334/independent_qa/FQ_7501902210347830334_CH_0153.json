@@ -1,0 +1,78 @@
+{
+  "qa_type": "independent_qa",
+  "qa_version": "independent_qa_v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0153",
+  "chapter_no": 153,
+  "chapter_title": "第153章 建议",
+  "status": "needs_revision",
+  "training_eligible": false,
+  "original_card_untouched": true,
+  "source": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "line_range": [
+      13735,
+      13851
+    ],
+    "source_refs_boundary": {
+      "status": "verified",
+      "evidence": "章节首行=13735、末行=13851；与授权源blob一致，范围未跨章。"
+    }
+  },
+  "compared_records": {
+    "candidate_card_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0153.json",
+    "candidate_card_baseline_commit": "ec7d320a60af6fae8140be89aa2668a71b4cdf23",
+    "primary_audit_path": "candidates/FQ_7501902210347830334/semantic_review/chapter_audits/FQ_7501902210347830334_CH_0153.json",
+    "primary_audit_status": "primary_source_evidence_audit",
+    "primary_audit_semantic_match": "supported_by_source_context"
+  },
+  "field_evidence": {
+    "protagonist_and_action": {
+      "status": "supported",
+      "evidence": "李修远夜间接见黄伟，先让其站候，再用原则性话语诱出曲辉经费、会议和生活作风线索，并建议分层、先查易核验的生活作风问题。"
+    },
+    "obstacle_or_resistance": {
+      "status": "supported",
+      "evidence": "黄伟没有现成证据，线索真伪和打击报复风险都存在；李修远需要把私人投诚转成组织可用材料。"
+    },
+    "gain_cost": {
+      "status": "supported",
+      "evidence": "李修远获得曲辉多项可核查线索，并暂缓黄伟调动流程；代价是暴露要动曲辉的方向，若线索失真会反噬，黄伟则承诺承担脏活风险。"
+    },
+    "relationship_change": {
+      "status": "supported",
+      "evidence": "黄伟从求救者变成愿意为李修远效力的线人，李修远掌握其依附；曲辉尚不知道材料来源。"
+    },
+    "information_change": {
+      "status": "supported",
+      "evidence": "李修远知道线索来自黄伟但不掌握完整证据；黄伟知道自己被收编但不知道李修远最终打法；曲辉尚未获知举报内容。"
+    },
+    "ending_change": {
+      "status": "supported",
+      "evidence": "黄伟离开并准备按建议写举报信，李修远仍未启动正式调查。"
+    },
+    "next_pressure": {
+      "status": "supported",
+      "evidence": "需要安排举报路径、补证据并防止曲辉发现线人。"
+    },
+    "character_knowledge_scope": {
+      "status": "supported",
+      "evidence": "已按本章在场角色与叙述视角区分已知、推断和未知；未把暗线动机、组织决定或他人内心当作全体角色已知。"
+    },
+    "future_information_leakage": {
+      "status": "none_detected",
+      "evidence": "没有把下一章及更后续任命、调查结论或人物最终态度提前写入本章事实。"
+    }
+  },
+  "candidate_card_gaps": [
+    "首轮chapter_card主要由章名和通用模板占位，未准确记录本章主动选择、具体阻力、收益/代价、关系与信息变化、章末状态、下一压力及角色知情边界。"
+  ],
+  "decision": {
+    "reason": "授权源行范围、首轮primary audit与本次独立语义复核一致；但原结构卡仍是章名驱动的泛化占位，未覆盖本次要求的完整字段，因此标记needs_revision，不修改原卡，不进入训练库。",
+    "source_conflict": false,
+    "failure": false
+  }
+}
