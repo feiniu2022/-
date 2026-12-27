@@ -1,0 +1,54 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_2367",
+  "chapter_no": 2367,
+  "chapter_key": "chapter_2367",
+  "title": "换个秘书",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 187015,
+    "end_line": 187103
+  },
+  "version": "book06.semantic.v2.full_coverage",
+  "visibility": "author_visible",
+  "confidence": "pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "主角决定更换秘书，办公室主任带来熟悉沙洲且曾服务旧书记的张新明；人事动作从口头整顿变为实际团队重组。",
+  "protagonist_goal": "建立一个不完全受彭震控制的秘书和信息渠道",
+  "protagonist_choice": "批准更换秘书并接纳有基层经验的本地干部",
+  "obstacle": "秘书系统受控、旧派系人选的政治标签和信息安全",
+  "causal_chain": [
+    "秘书系统受控、旧派系人选的政治标签和信息安全",
+    "批准更换秘书并接纳有基层经验的本地干部",
+    "主角获得新的日常信息入口，但新秘书也带着祁亚秋旧网络的历史"
+  ],
+  "ending_change": "主角获得新的日常信息入口，但新秘书也带着祁亚秋旧网络的历史",
+  "cost_or_constraint": "本批已完整读取章节源文首轮；抽象卡不复制原文，仍待独立二审与人工复核。",
+  "next_pressure": "张新明会帮助主角了解市一中搬迁等本地项目",
+  "generalizable_rule_candidate": "换人不仅是纪律动作，也是重新建立信息系统",
+  "coverage_method": "full_source_chapter_read_first_pass",
+  "source_read_coverage": 1,
+  "source_lines_read": 89,
+  "source_chars_read": 2245,
+  "source_blocks": [
+    {
+      "start_line": 187015,
+      "end_line": 187103,
+      "status": "read_and_analyzed_first_pass"
+    }
+  ],
+  "evidence_refs": [
+    {
+      "start_line": 187015,
+      "end_line": 187103,
+      "abstract_evidence": "完整章节正文已读取；本卡依据章节全段的起始状态、行动选择、对抗反应与结束状态抽象。"
+    }
+  ],
+  "not_for_training": true
+}

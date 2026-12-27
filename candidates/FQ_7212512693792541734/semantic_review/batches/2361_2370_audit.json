@@ -1,0 +1,194 @@
+{
+  "schema_version": "semantic_review_batch_audit.v2",
+  "book_id": "FQ_7212512693792541734",
+  "batch": "2361-2370",
+  "source": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 186425,
+    "end_line": 187366,
+    "total_source_lines": 942,
+    "total_source_chars": 22983
+  },
+  "coverage_method": "full_source_chapter_read_first_pass",
+  "source_coverage": 1,
+  "source_blocks": [
+    {
+      "start_line": 186425,
+      "end_line": 187366,
+      "status": "read_and_analyzed_first_pass"
+    }
+  ],
+  "chapters": [
+    {
+      "chapter_id": "FQ_7212512693792541734_CH_2361",
+      "chapter_no": 2361,
+      "start_line": 186425,
+      "end_line": 186513,
+      "source_lines_read": 89,
+      "source_chars_read": 2293,
+      "source_read_coverage": 1,
+      "evidence_refs": [
+        {
+          "start_line": 186425,
+          "end_line": 186513,
+          "abstract_evidence": "完整章节正文已读取；本卡依据章节全段的起始状态、行动选择、对抗反应与结束状态抽象。"
+        }
+      ]
+    },
+    {
+      "chapter_id": "FQ_7212512693792541734_CH_2362",
+      "chapter_no": 2362,
+      "start_line": 186514,
+      "end_line": 186608,
+      "source_lines_read": 95,
+      "source_chars_read": 2327,
+      "source_read_coverage": 1,
+      "evidence_refs": [
+        {
+          "start_line": 186514,
+          "end_line": 186608,
+          "abstract_evidence": "完整章节正文已读取；本卡依据章节全段的起始状态、行动选择、对抗反应与结束状态抽象。"
+        }
+      ]
+    },
+    {
+      "chapter_id": "FQ_7212512693792541734_CH_2363",
+      "chapter_no": 2363,
+      "start_line": 186609,
+      "end_line": 186705,
+      "source_lines_read": 97,
+      "source_chars_read": 2326,
+      "source_read_coverage": 1,
+      "evidence_refs": [
+        {
+          "start_line": 186609,
+          "end_line": 186705,
+          "abstract_evidence": "完整章节正文已读取；本卡依据章节全段的起始状态、行动选择、对抗反应与结束状态抽象。"
+        }
+      ]
+    },
+    {
+      "chapter_id": "FQ_7212512693792541734_CH_2364",
+      "chapter_no": 2364,
+      "start_line": 186706,
+      "end_line": 186794,
+      "source_lines_read": 89,
+      "source_chars_read": 2233,
+      "source_read_coverage": 1,
+      "evidence_refs": [
+        {
+          "start_line": 186706,
+          "end_line": 186794,
+          "abstract_evidence": "完整章节正文已读取；本卡依据章节全段的起始状态、行动选择、对抗反应与结束状态抽象。"
+        }
+      ]
+    },
+    {
+      "chapter_id": "FQ_7212512693792541734_CH_2365",
+      "chapter_no": 2365,
+      "start_line": 186795,
+      "end_line": 186917,
+      "source_lines_read": 123,
+      "source_chars_read": 2481,
+      "source_read_coverage": 1,
+      "evidence_refs": [
+        {
+          "start_line": 186795,
+          "end_line": 186917,
+          "abstract_evidence": "完整章节正文已读取；本卡依据章节全段的起始状态、行动选择、对抗反应与结束状态抽象。"
+        }
+      ]
+    },
+    {
+      "chapter_id": "FQ_7212512693792541734_CH_2366",
+      "chapter_no": 2366,
+      "start_line": 186918,
+      "end_line": 187014,
+      "source_lines_read": 97,
+      "source_chars_read": 2274,
+      "source_read_coverage": 1,
+      "evidence_refs": [
+        {
+          "start_line": 186918,
+          "end_line": 187014,
+          "abstract_evidence": "完整章节正文已读取；本卡依据章节全段的起始状态、行动选择、对抗反应与结束状态抽象。"
+        }
+      ]
+    },
+    {
+      "chapter_id": "FQ_7212512693792541734_CH_2367",
+      "chapter_no": 2367,
+      "start_line": 187015,
+      "end_line": 187103,
+      "source_lines_read": 89,
+      "source_chars_read": 2245,
+      "source_read_coverage": 1,
+      "evidence_refs": [
+        {
+          "start_line": 187015,
+          "end_line": 187103,
+          "abstract_evidence": "完整章节正文已读取；本卡依据章节全段的起始状态、行动选择、对抗反应与结束状态抽象。"
+        }
+      ]
+    },
+    {
+      "chapter_id": "FQ_7212512693792541734_CH_2368",
+      "chapter_no": 2368,
+      "start_line": 187104,
+      "end_line": 187192,
+      "source_lines_read": 89,
+      "source_chars_read": 2254,
+      "source_read_coverage": 1,
+      "evidence_refs": [
+        {
+          "start_line": 187104,
+          "end_line": 187192,
+          "abstract_evidence": "完整章节正文已读取；本卡依据章节全段的起始状态、行动选择、对抗反应与结束状态抽象。"
+        }
+      ]
+    },
+    {
+      "chapter_id": "FQ_7212512693792541734_CH_2369",
+      "chapter_no": 2369,
+      "start_line": 187193,
+      "end_line": 187259,
+      "source_lines_read": 67,
+      "source_chars_read": 2260,
+      "source_read_coverage": 1,
+      "evidence_refs": [
+        {
+          "start_line": 187193,
+          "end_line": 187259,
+          "abstract_evidence": "完整章节正文已读取；本卡依据章节全段的起始状态、行动选择、对抗反应与结束状态抽象。"
+        }
+      ]
+    },
+    {
+      "chapter_id": "FQ_7212512693792541734_CH_2370",
+      "chapter_no": 2370,
+      "start_line": 187260,
+      "end_line": 187366,
+      "source_lines_read": 107,
+      "source_chars_read": 2281,
+      "source_read_coverage": 1,
+      "evidence_refs": [
+        {
+          "start_line": 187260,
+          "end_line": 187366,
+          "abstract_evidence": "完整章节正文已读取；本卡依据章节全段的起始状态、行动选择、对抗反应与结束状态抽象。"
+        }
+      ]
+    }
+  ],
+  "candidate_cards": 10,
+  "raw_text_copied": false,
+  "model_identity": "not_asserted",
+  "semantic_review_status": "candidate_first_pass_only",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "not_for_training": true,
+  "prior_candidate_coverage_note": "Chapters 1–2130 are pre-existing mixed/sampled scope; full-text evidence coverage not established. This batch does not upgrade legacy batches."
+}
