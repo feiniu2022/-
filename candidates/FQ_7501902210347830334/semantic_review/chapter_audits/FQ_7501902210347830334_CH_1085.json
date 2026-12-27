@@ -1,0 +1,58 @@
+{
+  "schema_version": "semantic_chapter_card.v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_1085",
+  "chapter_no": 1085,
+  "chapter_title": "我来沟通",
+  "source_refs": [
+    {
+      "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+      "source_blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+      "start_line": 93567,
+      "end_line": 93645,
+      "read_scope": "full_nonblank_lines"
+    }
+  ],
+  "chapter_goal": "安排杨姐转入县委办并在县级总结会中保持新声望",
+  "protagonist_desire": "把亲近的工作人员撤出林海洲影响范围",
+  "protagonist_choice": "亲自与县委办沈主任沟通，不依赖李博阳",
+  "obstacle": "县委办权力大、关系复杂，岗位需要领导支持",
+  "opposing_force": "林海洲的潜在打压和县委办人事格局",
+  "actions": [
+    "讨论杨姐适合后勤科",
+    "决定约沈主任并必要时找云彦昌",
+    "参加县级总结会并接受各单位打招呼"
+  ],
+  "reactions": [
+    "李博阳认可其能量",
+    "县内干部纷纷围拢，邵志行直接把他拉走"
+  ],
+  "turning_point": "邵志行在会前拉走李修远，准备借机聚餐",
+  "gain": "盟友安置方案和县内人脉资源都得到推进",
+  "cost": "人事安排会加深政治站队和应酬负担",
+  "relationship_changes": [
+    "李修远对杨姐、李博阳等旧部的保护加深"
+  ],
+  "information_changes": [
+    "后勤科可能空缺，原科长想调走",
+    "县级官员已把他视作可交往对象"
+  ],
+  "character_state_changes": [
+    "李修远的政治可见度、资源和责任随本章推进而变化"
+  ],
+  "foreshadowing_created": [
+    "在正式总结会中接受官方表彰"
+  ],
+  "foreshadowing_resolved": [],
+  "world_rules_used": [
+    "体制内礼序、宣传、任职年限与人情关系规则"
+  ],
+  "ending_change": "邵志行在会前拉走李修远，准备借机聚餐",
+  "next_pressure": "在正式总结会中接受官方表彰",
+  "confidence": 0.9,
+  "status": "candidate_first_pass",
+  "independent_review": "pending",
+  "human_approved": false,
+  "training_eligible": false,
+  "notes": "完整非空正文首轮候选；不是独立二审，不进入正式训练库。"
+}
