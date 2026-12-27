@@ -1,0 +1,460 @@
+{
+  "book_id": "FQ_7670623561408597016",
+  "scope": "Independent, source-anchored spot QA of selected substantive claims, one record per sequence 1–30. Not an exhaustive chapter certification or human rating.",
+  "source": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "path": "fulltext/read_urban_daily_都市日常/04_放弃顶级选调，你说想要去乡镇？_7670623561408597016.txt",
+    "blob": "16b9dc5f2cf5116606fe3f0d7b15c1815282f27d",
+    "line_convention": "1-based inclusive physical lines, headings included; file header ID and 30 chapter boundaries checked."
+  },
+  "candidate": {
+    "branch": "semantic-review-book04-20261228",
+    "base_commit": "5df4071536dd8f1b71796a25a1726ee8ea9659c3",
+    "input_structural_cards_blob": "c03851b9e2d96328556501629687a7090d8ef9bd",
+    "input_semantic_batch_blob": "edd712e69e0d73e76b1ba7f087540012baf41c50"
+  },
+  "verdict_key": {
+    "supported": "指定字段获证据支持，不代表整张卡通过",
+    "revise": "至少一个已列出的字段与来源不符、漏掉改变局面的动作或混淆章界，建议修订",
+    "insufficient": "指定断言证据不足，应降为推断或待查，不断言其相反命题"
+  },
+  "counts": {
+    "chapter_records_spot_checked": 30,
+    "selected_findings": {
+      "revise": 12,
+      "supported": 14,
+      "insufficient": 4
+    },
+    "new_chapters_distilled": 0,
+    "entire_chapters_fully_certified": 0,
+    "promoted_to_training": 0
+  },
+  "review_scope_notes": [
+    "独立复核现有章节卡和语义审计候选的指定字段；没有逐项核验全部字段，也未重做文本蒸馏。",
+    "保留旧卡；候选修订不自动覆盖，不改变书籍总体完成标记。",
+    "本材料是连载快照，不能用于推断最终结局。",
+    "跨章证据仅用于定位阶段提前/滞后，不当作本章人物已知信息。"
+  ],
+  "findings": [
+    {
+      "chapter": 1,
+      "chapter_source_lines": [
+        22,
+        174
+      ],
+      "evidence_lines": [
+        110,
+        164
+      ],
+      "field": "immediate_result / structural.exit_condition",
+      "status": "revise",
+      "note": "约见已落实为当面对谈与动机追问，并非仍待见面；把公共活动和城市口碑剔出本章钩子。"
+    },
+    {
+      "chapter": 2,
+      "chapter_source_lines": [
+        175,
+        351
+      ],
+      "evidence_lines": [
+        239,
+        299
+      ],
+      "field": "protagonist_choice",
+      "status": "supported",
+      "note": "组织给出先参加面试的折中路径，后续定向选调仍是打算而非录用。"
+    },
+    {
+      "chapter": 3,
+      "chapter_source_lines": [
+        352,
+        540
+      ],
+      "evidence_lines": [
+        452,
+        534
+      ],
+      "field": "next_pressure",
+      "status": "supported",
+      "note": "师生冲突后，主角推演的是如何使面试不合意，尚未得到面试结果。"
+    },
+    {
+      "chapter": 4,
+      "chapter_source_lines": [
+        541,
+        717
+      ],
+      "evidence_lines": [
+        639,
+        711
+      ],
+      "field": "immediate_result",
+      "status": "supported",
+      "note": "反常的面试应答引起考官注意，暂不能认定操纵结果成功。"
+    },
+    {
+      "chapter": 5,
+      "chapter_source_lines": [
+        718,
+        896
+      ],
+      "evidence_lines": [
+        820,
+        886
+      ],
+      "field": "immediate_result",
+      "status": "revise",
+      "note": "后续体检与公示名单已在本章出现，不能只写成组织开始关注；公示也不能自动等同正式任命。"
+    },
+    {
+      "chapter": 6,
+      "chapter_source_lines": [
+        897,
+        1079
+      ],
+      "evidence_lines": [
+        1035,
+        1075
+      ],
+      "field": "trigger / protagonist_choice",
+      "status": "revise",
+      "note": "此处是新岗位的处室副职接待、询问履历，不是学业导师布置已定任务；明确交题、三天期限及应允落在第7章1082–1100行。"
+    },
+    {
+      "chapter": 7,
+      "chapter_source_lines": [
+        1080,
+        1232
+      ],
+      "evidence_lines": [
+        1082,
+        1102
+      ],
+      "field": "trigger",
+      "status": "supported",
+      "note": "确认三天交稿期限和主角接受任务；不要将它前移到第6章。"
+    },
+    {
+      "chapter": 8,
+      "chapter_source_lines": [
+        1233,
+        1437
+      ],
+      "evidence_lines": [
+        1387,
+        1433
+      ],
+      "field": "immediate_result",
+      "status": "supported",
+      "note": "带着格式批注的材料仍被上级阅读并引发对作者的追问。这不证明格式异议阻止了上呈。"
+    },
+    {
+      "chapter": 9,
+      "chapter_source_lines": [
+        1438,
+        1612
+      ],
+      "evidence_lines": [
+        1584,
+        1608
+      ],
+      "field": "protagonist_choice",
+      "status": "insufficient",
+      "note": "现场能支持领导改完格式并期待反馈；看不出主角主动安排声誉自然扩散。该动机降为推测。"
+    },
+    {
+      "chapter": 10,
+      "chapter_source_lines": [
+        1613,
+        1791
+      ],
+      "evidence_lines": [
+        1623,
+        1749
+      ],
+      "field": "acting_agent",
+      "status": "revise",
+      "note": "与修改排版和识才收益相关的行动者是处室负责人；主角先前的写作贡献不是此章新的主动决策。"
+    },
+    {
+      "chapter": 11,
+      "chapter_source_lines": [
+        1792,
+        1972
+      ],
+      "evidence_lines": [
+        1934,
+        1968
+      ],
+      "field": "immediate_result",
+      "status": "supported",
+      "note": "文稿被采用可作成果进入组织的证据；不等价于个人获任职资格。"
+    },
+    {
+      "chapter": 12,
+      "chapter_source_lines": [
+        1973,
+        2163
+      ],
+      "evidence_lines": [
+        2031,
+        2053
+      ],
+      "field": "immediate_result / next_pressure",
+      "status": "revise",
+      "note": "具体挂职地、职务和期限已经由任职文件确定，不只是情绪过渡或待安排方向。"
+    },
+    {
+      "chapter": 13,
+      "chapter_source_lines": [
+        2164,
+        2324
+      ],
+      "evidence_lines": [
+        2186,
+        2318
+      ],
+      "field": "next_pressure",
+      "status": "revise",
+      "note": "当前重心是到县与人员接触，而非等待决定挂职地点；地点和岗位在上一章已经明确。"
+    },
+    {
+      "chapter": 14,
+      "chapter_source_lines": [
+        2325,
+        2501
+      ],
+      "evidence_lines": [
+        2473,
+        2495
+      ],
+      "field": "obstacle",
+      "status": "revise",
+      "note": "落实岗位后首先面对的是人员被借调、实际人手不足；仅说新旧班子隔阂会丢掉可见制约。"
+    },
+    {
+      "chapter": 15,
+      "chapter_source_lines": [
+        2502,
+        2662
+      ],
+      "evidence_lines": [
+        2632,
+        2652
+      ],
+      "field": "trigger",
+      "status": "supported",
+      "note": "两起举报对象不同，线索分派可核；同时明确同级调查权限存在边界。"
+    },
+    {
+      "chapter": 16,
+      "chapter_source_lines": [
+        2663,
+        2849
+      ],
+      "evidence_lines": [
+        2665,
+        2763
+      ],
+      "field": "protagonist_choice",
+      "status": "supported",
+      "note": "按案件分派，举报材料包含可核查的交易线索；不把举报直接视作最终裁定。"
+    },
+    {
+      "chapter": 17,
+      "chapter_source_lines": [
+        2850,
+        3052
+      ],
+      "evidence_lines": [
+        2976,
+        3048
+      ],
+      "field": "immediate_result / next_pressure",
+      "status": "revise",
+      "note": "材料已送达县级纪检负责人并由其阅看，不应只记为还待把证据送入组织。"
+    },
+    {
+      "chapter": 18,
+      "chapter_source_lines": [
+        3053,
+        3243
+      ],
+      "evidence_lines": [
+        3063,
+        3127
+      ],
+      "field": "transition",
+      "status": "supported",
+      "note": "证据整理和向上报送转化为组织处理问题；不按本段提前宣告处分已生效。"
+    },
+    {
+      "chapter": 19,
+      "chapter_source_lines": [
+        3244,
+        3440
+      ],
+      "evidence_lines": [
+        3248,
+        3432
+      ],
+      "field": "protagonist_choice",
+      "status": "insufficient",
+      "note": "本章可直接定位的是涉事者寻求支持、地方领导回应；不能由对方行动反推主角又主动推进一次。"
+    },
+    {
+      "chapter": 20,
+      "chapter_source_lines": [
+        3441,
+        3627
+      ],
+      "evidence_lines": [
+        3443,
+        3503
+      ],
+      "field": "acting_agent / resistance",
+      "status": "revise",
+      "note": "阻力通过给钱及试图促成撤案而具体化；主角的拒绝不能代替对当事方实际选择的记录。"
+    },
+    {
+      "chapter": 21,
+      "chapter_source_lines": [
+        3628,
+        3802
+      ],
+      "evidence_lines": [
+        3632,
+        3762
+      ],
+      "field": "trigger",
+      "status": "supported",
+      "note": "通知与赴水库值守构成转场，区别于已发生险情。"
+    },
+    {
+      "chapter": 22,
+      "chapter_source_lines": [
+        3803,
+        3981
+      ],
+      "evidence_lines": [
+        3865,
+        3977
+      ],
+      "field": "structural.exit_condition",
+      "status": "revise",
+      "note": "从水位余量转为对坝体承载能力的疑问；原结构卡的城市口碑主题与现场证据不符。"
+    },
+    {
+      "chapter": 23,
+      "chapter_source_lines": [
+        3982,
+        4156
+      ],
+      "evidence_lines": [
+        3984,
+        4152
+      ],
+      "field": "resistance",
+      "status": "supported",
+      "note": "巡查和干部值守纪律构成不同层面的执行风险；不把风险自动算作已出事故。"
+    },
+    {
+      "chapter": 24,
+      "chapter_source_lines": [
+        4157,
+        4333
+      ],
+      "evidence_lines": [
+        4159,
+        4329
+      ],
+      "field": "protagonist_choice / actions",
+      "status": "supported",
+      "note": "求助与现场准备可分别定位，沙袋与采购属于现实行动。"
+    },
+    {
+      "chapter": 25,
+      "chapter_source_lines": [
+        4334,
+        4508
+      ],
+      "evidence_lines": [
+        4486,
+        4504
+      ],
+      "field": "immediate_result",
+      "status": "insufficient",
+      "note": "请求常委会通报并提出提前转移有据；这一动作不足以断言已进入无人签字的正式程序。"
+    },
+    {
+      "chapter": 26,
+      "chapter_source_lines": [
+        4509,
+        4705
+      ],
+      "evidence_lines": [
+        4691,
+        4701
+      ],
+      "field": "resistance",
+      "status": "supported",
+      "note": "逐层寻人未通有直接依据，不能因此断定相关人蓄意阻断。"
+    },
+    {
+      "chapter": 27,
+      "chapter_source_lines": [
+        4706,
+        4886
+      ],
+      "evidence_lines": [
+        4708,
+        4838
+      ],
+      "field": "protagonist_choice",
+      "status": "insufficient",
+      "note": "裂缝浸水和现场联络可证。不能仅凭险情升级给主角添加向特定人追查瞒报的意图。"
+    },
+    {
+      "chapter": 28,
+      "chapter_source_lines": [
+        4887,
+        5103
+      ],
+      "evidence_lines": [
+        4965,
+        4995
+      ],
+      "field": "protagonist_choice / cost",
+      "status": "revise",
+      "note": "主角提出具体方案且准备亲自承担实施风险；跨部门协调是背景，不能替代冒险者与代价。"
+    },
+    {
+      "chapter": 29,
+      "chapter_source_lines": [
+        5104,
+        5320
+      ],
+      "evidence_lines": [
+        5208,
+        5314
+      ],
+      "field": "trigger",
+      "status": "supported",
+      "note": "请求军分区支援得到联络证据，不可提前写成救援人员已到场。"
+    },
+    {
+      "chapter": 30,
+      "chapter_source_lines": [
+        5321,
+        5529
+      ],
+      "evidence_lines": [
+        5485,
+        5525
+      ],
+      "field": "protagonist_choice / ending_change",
+      "status": "revise",
+      "note": "主角亲自驾驶车辆驶向险处，结尾尚未证实结果。不能用泛称现场协调或前三十章能力证明替代这一行动。"
+    }
+  ]
+}
