@@ -1,0 +1,56 @@
+{
+  "schema_version": "semantic_chapter_card.v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_1417",
+  "chapter_no": 1417,
+  "chapter_title": "必须干",
+  "source_refs": [
+    {
+      "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+      "source_blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+      "start_line": 119071,
+      "end_line": 119147,
+      "read_scope": "full_nonblank_lines"
+    }
+  ],
+  "chapter_goal": "在向阳村道路开工后启动高铁站争取，并确定可用的上层关系入口",
+  "protagonist_desire": "即使成功率不高也要把站址机会争下来，给龙挂沟乡带来长期发展跃迁",
+  "protagonist_choice": "不因张兴国叫停建议而停路，确认必须抓住窗口，转向黄土沟寻找黄天阔及铁路系统旧战友的帮助",
+  "obstacle": "站址重新选定时间紧，西燕县本身不愿舍近求远，李修远缺少市级硬关系",
+  "opposing_force": "高铁站审批链条、地方利益和林海洲系对李修远的压力",
+  "actions": [
+    "让东大地—向阳村道路按已承诺计划开工",
+    "评估黄天阔在省发改系统和老战友在铁路部门的潜在影响",
+    "决定用革命教育和故地重游的真实安排搭建求助场景"
+  ],
+  "reactions": [
+    "王万禾疑惑但执行开工；李修远从犹豫转为下定决心"
+  ],
+  "turning_point": "他明确认为高铁站选址必须争取一次，哪怕失败也值得承担折腾成本",
+  "gain": "建立了以黄土沟老兵关系撬动站址决策的行动方向",
+  "cost": "需要动用私人关系、组织活动和乡镇资源，且不能露出纯功利目的",
+  "relationship_changes": [
+    "李修远与黄土沟革命老人重新连接；张兴国的叫停未能改变项目"
+  ],
+  "information_changes": [
+    "黄天阔曾在省发改系统工作，其京城老战友在铁路部门"
+  ],
+  "character_state_changes": [
+    "李修远在第1417章的政治可见度、资源与责任随本章选择发生变化"
+  ],
+  "foreshadowing_created": [
+    "李修远会在当晚请马怀峰同行并设计邀请黄老返乡"
+  ],
+  "foreshadowing_resolved": [],
+  "world_rules_used": [
+    "体制内人情、行政资源与基层财政约束共同决定项目和晋升"
+  ],
+  "ending_change": "李修远带曲辉前往黄土沟，准备启动请老兵回乡的计划",
+  "next_pressure": "说服马怀峰同行并把返乡活动变成可执行的邀请",
+  "confidence": 0.9,
+  "status": "candidate_first_pass",
+  "independent_review": "pending",
+  "human_approved": false,
+  "training_eligible": false,
+  "notes": "完整非空正文首轮候选；不是独立二审，不进入正式训练库。"
+}

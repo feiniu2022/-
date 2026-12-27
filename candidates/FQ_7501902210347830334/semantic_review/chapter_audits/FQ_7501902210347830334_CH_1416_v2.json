@@ -1,0 +1,56 @@
+{
+  "schema_version": "semantic_chapter_card.v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_1416",
+  "chapter_no": 1416,
+  "chapter_title": "怎么争取？",
+  "source_refs": [
+    {
+      "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+      "source_blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+      "start_line": 118994,
+      "end_line": 119070,
+      "read_scope": "full_nonblank_lines"
+    }
+  ],
+  "chapter_goal": "完成高铁线路实地踏查并找到不依赖黄塬县出面也能让龙挂沟受益的方案",
+  "protagonist_desire": "把高铁站放在东大地或其邻近的向阳村，让龙挂沟乡获得交通和旅游发展的跃迁",
+  "protagonist_choice": "走完整条西燕县、黄塬县线路后承认黄塬县无法直接争取，转而把目标改为说服西燕县在向阳村选址",
+  "obstacle": "东大地距黄塬县城约二十公里，向阳村虽近却属于西燕县，正常决策都倾向县城周边",
+  "opposing_force": "县域行政边界与地方利益不一致，李修远在市里也没有足够硬的关系",
+  "actions": [
+    "沿高铁线路勘察并在地图上标注西燕县、黄塬县路段",
+    "比较东大地、向阳村与各自县城的距离和便利性",
+    "推演在向阳村建站可由西燕县出钱、却让龙挂沟乡受益"
+  ],
+  "reactions": [
+    "李修远先因难度失望，后在向阳村方案上重新点燃希望"
+  ],
+  "turning_point": "他发现不必让黄塬县争取，只需让西燕县在其重新选址范围内选择向阳村",
+  "gain": "形成了兼顾行政归属和龙挂沟乡利益的核心方案",
+  "cost": "方案仍不符合西燕县县城便利性，必须找到省市级决策和情感资源突破口",
+  "relationship_changes": [
+    "李修远与龙挂沟乡的政绩绑定更深；西燕县成为潜在谈判对象"
+  ],
+  "information_changes": [
+    "东大地距黄塬县城约二十公里；向阳村属于西燕县但与东大地相邻"
+  ],
+  "character_state_changes": [
+    "李修远在第1416章的政治可见度、资源与责任随本章选择发生变化"
+  ],
+  "foreshadowing_created": [
+    "黄土沟革命老兵和铁路部门旧关系可能成为突破站址的杠杆"
+  ],
+  "foreshadowing_resolved": [],
+  "world_rules_used": [
+    "体制内人情、行政资源与基层财政约束共同决定项目和晋升"
+  ],
+  "ending_change": "李修远决定围绕向阳村而非东大地设计争取动作",
+  "next_pressure": "寻找能影响省发改和铁路部门的关系并安排真实的地方活动",
+  "confidence": 0.9,
+  "status": "candidate_first_pass",
+  "independent_review": "pending",
+  "human_approved": false,
+  "training_eligible": false,
+  "notes": "完整非空正文首轮候选；不是独立二审，不进入正式训练库。"
+}

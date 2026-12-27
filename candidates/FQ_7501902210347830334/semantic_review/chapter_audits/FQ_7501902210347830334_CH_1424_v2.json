@@ -1,0 +1,56 @@
+{
+  "schema_version": "semantic_chapter_card.v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_1424",
+  "chapter_no": 1424,
+  "chapter_title": "认错",
+  "source_refs": [
+    {
+      "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+      "source_blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+      "start_line": 119628,
+      "end_line": 119690,
+      "read_scope": "full_nonblank_lines"
+    }
+  ],
+  "chapter_goal": "让黄胜利把黄天阔返乡视为安全且有公共意义的心愿",
+  "protagonist_desire": "既完成请老兵回乡，又不伤害与黄胜利刚建立的关系",
+  "protagonist_choice": "主动承担信息沟通不足的责任，强调乡亲期盼、红色精神传承和医护随行，并在黄天阔越界时要求他听从安排",
+  "obstacle": "黄胜利担心父亲被折腾，黄天阔又直接说出不吉利的豪言，可能增加家属顾虑",
+  "opposing_force": "老人强势性格与副市长家属的安全责任",
+  "actions": [
+    "解释去年冬天未贸然答应、今年春天才发出邀请",
+    "把返乡活动放进全乡红色教育和征兵传统中",
+    "以关心为由要求黄天阔保证行程听从安排"
+  ],
+  "reactions": [
+    "黄天阔在李修远责备后罕见认错并答应听安排；黄胜利看到李修远能约束父亲"
+  ],
+  "turning_point": "黄天阔面对李修远的关切承认说错话，并接受返乡必须听从安排",
+  "gain": "显著提升黄胜利对李修远的信任，返乡取得家属情感许可",
+  "cost": "李修远承担更直接的老人安全和活动组织责任",
+  "relationship_changes": [
+    "黄胜利开始认可李修远的周全；黄天阔把李修远当成可听从的后辈"
+  ],
+  "information_changes": [
+    "红色教育活动和医护随行是返乡的正式理由与保障"
+  ],
+  "character_state_changes": [
+    "李修远在第1424章的政治可见度、资源与责任随本章选择发生变化"
+  ],
+  "foreshadowing_created": [
+    "黄胜利将进一步审阅行程，并可能建立直接联系方式"
+  ],
+  "foreshadowing_resolved": [],
+  "world_rules_used": [
+    "体制内人情、行政资源与基层财政约束共同决定项目和晋升"
+  ],
+  "ending_change": "黄胜利不再反对，返乡安排获得关键家属认可",
+  "next_pressure": "确定接送时间和住处，并处理黄家对李修远的额外好感",
+  "confidence": 0.9,
+  "status": "candidate_first_pass",
+  "independent_review": "pending",
+  "human_approved": false,
+  "training_eligible": false,
+  "notes": "完整非空正文首轮候选；不是独立二审，不进入正式训练库。"
+}

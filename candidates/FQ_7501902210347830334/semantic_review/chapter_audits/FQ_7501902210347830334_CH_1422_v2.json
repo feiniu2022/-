@@ -1,0 +1,56 @@
+{
+  "schema_version": "semantic_chapter_card.v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_1422",
+  "chapter_no": 1422,
+  "chapter_title": "潸然泪下",
+  "source_refs": [
+    {
+      "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+      "source_blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+      "start_line": 119464,
+      "end_line": 119546,
+      "read_scope": "full_nonblank_lines"
+    }
+  ],
+  "chapter_goal": "用牺牲者未见的春天打动黄天阔并取得其与周光华返乡的承诺",
+  "protagonist_desire": "让黄天阔主动联系铁路系统老战友，同时让家属相信返乡有周全保障",
+  "protagonist_choice": "在两位老人情绪高潮后提出红色教育和春天寓意，随后用医疗、车程和休息方案消除家属顾虑",
+  "obstacle": "黄天阔年老体弱，返乡决定还需家属尤其是黄胜利认可",
+  "opposing_force": "牺牲记忆带来的强烈情绪和现实的健康责任",
+  "actions": [
+    "把黄土沟乡亲期盼、红色教育和春天告慰先烈串联起来",
+    "让黄天阔因‘他们没看见的春天到来了’落泪并拨打周光华电话",
+    "承诺医护随行、严格安排行程，并接受黄天阔邀请晚餐"
+  ],
+  "reactions": [
+    "黄天阔答应返乡并说服周光华；随后主动请黄胜利安排饭局"
+  ],
+  "turning_point": "黄天阔因春天意象失控落泪，立即打电话约周光华同行",
+  "gain": "返乡计划从单方邀请变成两位老兵的共同决定",
+  "cost": "李修远必须继续处理家属、健康和行程责任，不能让情感冲动变成事故",
+  "relationship_changes": [
+    "黄天阔把李修远视为有心的后辈；周光华成为返乡参与者"
+  ],
+  "information_changes": [
+    "周光华是突击营教导员，身体尚可；返乡初步需要医护保障"
+  ],
+  "character_state_changes": [
+    "李修远在第1422章的政治可见度、资源与责任随本章选择发生变化"
+  ],
+  "foreshadowing_created": [
+    "晚餐将成为与黄胜利建立直接关系并争取其支持的场合"
+  ],
+  "foreshadowing_resolved": [],
+  "world_rules_used": [
+    "体制内人情、行政资源与基层财政约束共同决定项目和晋升"
+  ],
+  "ending_change": "黄天阔和周光华同意返乡，黄胜利即将加入决策",
+  "next_pressure": "在饭局上让黄胜利认可返乡安排并建立联系方式",
+  "confidence": 0.9,
+  "status": "candidate_first_pass",
+  "independent_review": "pending",
+  "human_approved": false,
+  "training_eligible": false,
+  "notes": "完整非空正文首轮候选；不是独立二审，不进入正式训练库。"
+}

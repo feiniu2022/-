@@ -1,0 +1,56 @@
+{
+  "schema_version": "semantic_chapter_card.v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_1428",
+  "chapter_no": 1428,
+  "chapter_title": "欢迎来检查指导工作",
+  "source_refs": [
+    {
+      "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+      "source_blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+      "start_line": 119946,
+      "end_line": 120030,
+      "read_scope": "full_nonblank_lines"
+    }
+  ],
+  "chapter_goal": "在林海洲离任前的偶遇中守住自己的姿态，并判断张兴国失去靠山后的变化",
+  "protagonist_desire": "借欢迎检查的反话表明不惧林海洲，同时不让新县长变动打乱龙挂沟乡的高铁部署",
+  "protagonist_choice": "当面称赞张兴国关心工作并欢迎其继续检查，以礼貌话术回敬林海洲的挑衅",
+  "obstacle": "林海洲仍是现任县长且对李修远有怨，张兴国担心靠山离开后被清算",
+  "opposing_force": "县长权威、张兴国的副县长身份和两人之间的既有政治敌意",
+  "actions": [
+    "在饭店楼梯口向林海洲和张兴国问候",
+    "把张兴国的检查说成对乡里工作的关心",
+    "用‘随时欢迎’让林海洲无法继续指责又听出反讽"
+  ],
+  "reactions": [
+    "张兴国心虚，林海洲意识到李修远仍然桀骜不驯；朋友提醒高铁道路可能被新县长叫停"
+  ],
+  "turning_point": "李修远用公开欢迎化解林海洲要求张兴国继续为难自己的话锋",
+  "gain": "维持不受离任县长压制的形象，确认张兴国失去靠山后将更谨慎",
+  "cost": "与林海洲的旧怨不会因调任消失，未来两县相邻仍会交锋",
+  "relationship_changes": [
+    "林海洲与李修远的敌对关系延续；张兴国对李修远转为忌惮"
+  ],
+  "information_changes": [
+    "林海洲将把高铁站作为西燕县政绩；向阳村道路可能成为其上任后的检查对象"
+  ],
+  "character_state_changes": [
+    "李修远在第1428章的政治可见度、资源与责任随本章选择发生变化"
+  ],
+  "foreshadowing_created": [
+    "林海洲上任后的高铁站选址会与龙挂沟乡利益直接相撞"
+  ],
+  "foreshadowing_resolved": [],
+  "world_rules_used": [
+    "体制内人情、行政资源与基层财政约束共同决定项目和晋升"
+  ],
+  "ending_change": "林海洲带走张兴国离开，李修远开始重新评估向阳村道路的必要性",
+  "next_pressure": "从苏子莹处获知林海洲的关系背景并准备活动",
+  "confidence": 0.9,
+  "status": "candidate_first_pass",
+  "independent_review": "pending",
+  "human_approved": false,
+  "training_eligible": false,
+  "notes": "完整非空正文首轮候选；不是独立二审，不进入正式训练库。"
+}

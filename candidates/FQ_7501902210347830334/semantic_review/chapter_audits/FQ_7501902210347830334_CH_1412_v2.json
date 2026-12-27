@@ -1,0 +1,56 @@
+{
+  "schema_version": "semantic_chapter_card.v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_1412",
+  "chapter_no": 1412,
+  "chapter_title": "两袖清风？",
+  "source_refs": [
+    {
+      "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+      "source_blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+      "start_line": 118688,
+      "end_line": 118772,
+      "read_scope": "full_nonblank_lines"
+    }
+  ],
+  "chapter_goal": "在张兴国继续批评和停工命令中保护乡镇项目并反击其个人施压",
+  "protagonist_desire": "既不公开违抗副县长，又让张兴国的强硬姿态反过来成为其‘两袖清风’的舆论负担",
+  "protagonist_choice": "安排张兴国吃食堂，含糊传达工地继续施工，并让曲辉把工作餐故事扩散到全县",
+  "obstacle": "张兴国掌握检查和停工话语权，东平村工地确有安全隐患可被利用",
+  "opposing_force": "张兴国的检查权、工地安全责任和县内对新任副县长形象的围观",
+  "actions": [
+    "拒绝高规格接待，带张兴国吃财政紧张的工作餐",
+    "对东平村停工两天的要求口头应承但不明确下令停工",
+    "把真实的食堂用餐和批评行为拼成‘朴素务实’的舆论叙事"
+  ],
+  "reactions": [
+    "张兴国被迫接受食堂并在工地继续挑刺；曲辉理解了反向宣传的操作"
+  ],
+  "turning_point": "张兴国的‘停工整顿’被李修远用模糊指示消解，而食堂经历被包装成其主动倡导的作风",
+  "gain": "为乡镇项目留下继续推进的空间，同时让张兴国难以解释真实动机",
+  "cost": "宣传战会进一步激怒张兴国并留下政治报复风险",
+  "relationship_changes": [
+    "李修远与张兴国形成互相挑刺的对抗；曲辉成为李修远的执行者"
+  ],
+  "information_changes": [
+    "张兴国在全县可能被视为主动唱高调的廉洁干部"
+  ],
+  "character_state_changes": [
+    "李修远在第1412章的政治可见度、资源与责任随本章选择发生变化"
+  ],
+  "foreshadowing_created": [
+    "关于张兴国两袖清风的传言会迫使他继续接受食堂安排"
+  ],
+  "foreshadowing_resolved": [],
+  "world_rules_used": [
+    "体制内人情、行政资源与基层财政约束共同决定项目和晋升"
+  ],
+  "ending_change": "张兴国离开后，龙挂沟乡开始向外传播其朴素低调形象",
+  "next_pressure": "观察谣言如何反噬张兴国，并处理界岭乡修路和高铁站消息",
+  "confidence": 0.9,
+  "status": "candidate_first_pass",
+  "independent_review": "pending",
+  "human_approved": false,
+  "training_eligible": false,
+  "notes": "完整非空正文首轮候选；不是独立二审，不进入正式训练库。"
+}

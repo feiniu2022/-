@@ -1,0 +1,56 @@
+{
+  "schema_version": "semantic_chapter_card.v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_1414",
+  "chapter_no": 1414,
+  "chapter_title": "高铁站黄了",
+  "source_refs": [
+    {
+      "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+      "source_blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+      "start_line": 118848,
+      "end_line": 118920,
+      "read_scope": "full_nonblank_lines"
+    }
+  ],
+  "chapter_goal": "从黎瑶处确认高铁西站停工真相并判断其对龙挂沟乡的机会",
+  "protagonist_desire": "尽快掌握采空区风险和项目决策状态，找到龙挂沟乡能够受益的切口",
+  "protagonist_choice": "利用自己已知的零散消息套取黎瑶的完整说明，并追问为何要放弃原址",
+  "obstacle": "高铁站牵涉前期投资、责任追究和县里隐瞒，黎瑶仍需谨慎措辞",
+  "opposing_force": "老采空区、私挖乱采留下的资料缺口以及领导人不愿担责的压力",
+  "actions": [
+    "确认原站址位于未报备的老采空区",
+    "追问二次加密钻探、原址注浆和专家论证的具体结论",
+    "把原址治理不可控、工期和安全代价转化为‘站址必黄’的判断"
+  ],
+  "reactions": [
+    "黎瑶承认原西站无法继续建设；李修远意识到西燕县必须沿既定线路另选站址"
+  ],
+  "turning_point": "专家认定采空巷道边界摸不清、注浆无法保证安全，原址治理方案被否决",
+  "gain": "确认了高铁站重新选址这一重大政策窗口",
+  "cost": "旧站址背后的责任和利益纠纷意味着新选址会很快推进且竞争激烈",
+  "relationship_changes": [
+    "李修远与黎瑶的信息信任增加；西燕县原有领导面临问责"
+  ],
+  "information_changes": [
+    "原站址因十几年前未报备采空区无法运营；省里专家介入并否定原址治理"
+  ],
+  "character_state_changes": [
+    "李修远在第1414章的政治可见度、资源与责任随本章选择发生变化"
+  ],
+  "foreshadowing_created": [
+    "新站址会沿既定高铁线路选择，地方利益将重新博弈"
+  ],
+  "foreshadowing_resolved": [],
+  "world_rules_used": [
+    "体制内人情、行政资源与基层财政约束共同决定项目和晋升"
+  ],
+  "ending_change": "西燕县高铁西站被确定无法原址建设，另选站址成为必然",
+  "next_pressure": "判断沿线哪些地点可能被选中以及龙挂沟乡如何介入",
+  "confidence": 0.9,
+  "status": "candidate_first_pass",
+  "independent_review": "pending",
+  "human_approved": false,
+  "training_eligible": false,
+  "notes": "完整非空正文首轮候选；不是独立二审，不进入正式训练库。"
+}

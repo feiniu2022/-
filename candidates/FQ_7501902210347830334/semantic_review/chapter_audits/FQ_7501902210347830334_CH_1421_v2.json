@@ -1,0 +1,56 @@
+{
+  "schema_version": "semantic_chapter_card.v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_1421",
+  "chapter_no": 1421,
+  "chapter_title": "春天",
+  "source_refs": [
+    {
+      "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+      "source_blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+      "start_line": 119391,
+      "end_line": 119463,
+      "read_scope": "full_nonblank_lines"
+    }
+  ],
+  "chapter_goal": "以马怀峰的见证和故地记忆开启黄天阔返乡邀请",
+  "protagonist_desire": "让黄天阔先重新感受黄土沟的战友情感，再自然接受返乡安排",
+  "protagonist_choice": "带马怀峰在省城拜访黄天阔，主动退居倾听，让两位老人先重逢叙旧",
+  "obstacle": "黄天阔多年未见马怀峰，老人记忆和身体状态决定情感能否被唤起",
+  "opposing_force": "岁月造成的认人困难和黄天阔对外来访客的谨慎",
+  "actions": [
+    "让曲辉留在车外，带营养品和马怀峰进家",
+    "由马怀峰喊出‘黄团长’并说明自己是黄土沟的小马",
+    "把叙旧空间交给两位老兵，自己在旁边泡茶照料"
+  ],
+  "reactions": [
+    "黄天阔从不识到认出马怀峰，情绪迅速转为激动并拉手叙旧"
+  ],
+  "turning_point": "一句旧称呼唤醒黄天阔的战场记忆，老战友重逢成立",
+  "gain": "获得了比单独讲故事更有力的情感入口",
+  "cost": "老人情绪波动加大，李修远必须掌握后续谈话强度",
+  "relationship_changes": [
+    "黄天阔与马怀峰恢复战友式亲近；李修远成为两人重逢的促成者"
+  ],
+  "information_changes": [
+    "马怀峰是黄天阔在黄土沟养伤时的故人；黄天阔对往事有深厚情感"
+  ],
+  "character_state_changes": [
+    "李修远在第1421章的政治可见度、资源与责任随本章选择发生变化"
+  ],
+  "foreshadowing_created": [
+    "李修远会在情绪高潮后提出返乡和红色教育邀请"
+  ],
+  "foreshadowing_resolved": [],
+  "world_rules_used": [
+    "体制内人情、行政资源与基层财政约束共同决定项目和晋升"
+  ],
+  "ending_change": "黄天阔认出马怀峰并开始追忆战友，返乡谈判的情绪基础形成",
+  "next_pressure": "把春暖花开和群众期盼说成返乡邀请的理由",
+  "confidence": 0.9,
+  "status": "candidate_first_pass",
+  "independent_review": "pending",
+  "human_approved": false,
+  "training_eligible": false,
+  "notes": "完整非空正文首轮候选；不是独立二审，不进入正式训练库。"
+}

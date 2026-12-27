@@ -1,0 +1,56 @@
+{
+  "schema_version": "semantic_chapter_card.v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_1411",
+  "chapter_no": 1411,
+  "chapter_title": "挑刺",
+  "source_refs": [
+    {
+      "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+      "source_blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+      "start_line": 118623,
+      "end_line": 118687,
+      "read_scope": "full_nonblank_lines"
+    }
+  ],
+  "chapter_goal": "承受新任副县长张兴国的首次检查并守住龙挂沟乡的工作主导权",
+  "protagonist_desire": "在不与副县长正面冲突的前提下，让张兴国的挑刺不动摇自己的乡镇权威",
+  "protagonist_choice": "接受公开批评并安排张兴国检查，暂不争辩，转而观察其背后的林海洲立场",
+  "obstacle": "张兴国熟悉乡镇短板且一上来就给下马威，现场人员又在观望两人关系",
+  "opposing_force": "张兴国的副县长权力、林海洲的政治指令和乡镇内部对新领导的敏感",
+  "actions": [
+    "通知干部准备调研接待并判断张兴国的来意",
+    "在张兴国要求散场后收回迎接队伍，避免现场升级",
+    "面对资料和农业预案等问题被批评而保持克制"
+  ],
+  "reactions": [
+    "乡干部看出张兴国对李修远有意见；张兴国确认李修远并不畏惧自己"
+  ],
+  "turning_point": "张兴国从到门口就以排场为由解散队伍，并在办公楼里连续挑出乡镇资料和工作漏洞",
+  "gain": "暂时避免与副县长公开冲突，保住乡里人员对自己的信任",
+  "cost": "必须承受张兴国把个人旧怨转化为工作检查压力",
+  "relationship_changes": [
+    "李修远与张兴国的旧日矛盾公开化；乡干部继续站在李修远一边"
+  ],
+  "information_changes": [
+    "张兴国受林海洲影响，准备把调研作为对李修远施压的工具"
+  ],
+  "character_state_changes": [
+    "李修远在第1411章的政治可见度、资源与责任随本章选择发生变化"
+  ],
+  "foreshadowing_created": [
+    "张兴国将在后续检查中继续借题发挥"
+  ],
+  "foreshadowing_resolved": [],
+  "world_rules_used": [
+    "体制内人情、行政资源与基层财政约束共同决定项目和晋升"
+  ],
+  "ending_change": "张兴国以检查工作为名掌握主动，龙挂沟乡进入持续受压状态",
+  "next_pressure": "在午餐和工地检查中化解张兴国的进一步为难",
+  "confidence": 0.9,
+  "status": "candidate_first_pass",
+  "independent_review": "pending",
+  "human_approved": false,
+  "training_eligible": false,
+  "notes": "完整非空正文首轮候选；不是独立二审，不进入正式训练库。"
+}

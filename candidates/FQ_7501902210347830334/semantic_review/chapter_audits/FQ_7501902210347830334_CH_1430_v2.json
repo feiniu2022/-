@@ -1,0 +1,56 @@
+{
+  "schema_version": "semantic_chapter_card.v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_1430",
+  "chapter_no": 1430,
+  "chapter_title": "辛酸和不易",
+  "source_refs": [
+    {
+      "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+      "source_blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+      "start_line": 120106,
+      "end_line": 120184,
+      "read_scope": "full_nonblank_lines"
+    }
+  ],
+  "chapter_goal": "在林海洲离任消息落地时稳定乡里情绪并启动老兵返乡的正式筹备",
+  "protagonist_desire": "把乡里资源集中到四月红色教育和接待任务，同时避免干部沉迷议论县长更替",
+  "protagonist_choice": "淡化人事八卦，要求王万禾等人把本职和工程质量做好，并把陈广大、王永华带入会前准备",
+  "obstacle": "林海洲背景和快速调任引发全乡议论，乡里还要筹钱、组织学校和保障工程",
+  "opposing_force": "县长更替带来的政治不确定性、基层八卦和项目质量责任",
+  "actions": [
+    "确认林海洲已由市委组织部宣布免职并赴西燕县上任",
+    "以‘林县长也不容易’回应王万禾，避免继续扩散隐私",
+    "听取东平村工程进度，要求盯紧涵洞和质量，准时进入全乡会议"
+  ],
+  "reactions": [
+    "王万禾被李修远的反常评价弄得疑惑；陈广大、王永华意识到会议另有重要任务"
+  ],
+  "turning_point": "林海洲两天内完成调任，李修远把个人情绪收回到乡镇活动和项目管理",
+  "gain": "稳定了乡里对县长变动的关注，保住东平村工程推进和活动筹备节奏",
+  "cost": "必须在极短时间内整合干部、村庄、学校和企业资源，不能让工程和接待互相冲突",
+  "relationship_changes": [
+    "李修远继续掌握乡里信息与会议节奏；企业项目方等待新的指示"
+  ],
+  "information_changes": [
+    "林海洲已赴西燕县；东平村涵洞下周将正式动工，东大地道路意义可能被高铁站重规划改变"
+  ],
+  "character_state_changes": [
+    "李修远在第1430章的政治可见度、资源与责任随本章选择发生变化"
+  ],
+  "foreshadowing_created": [
+    "全乡会议将公布老兵返乡与红色教育的完整安排"
+  ],
+  "foreshadowing_resolved": [],
+  "world_rules_used": [
+    "体制内人情、行政资源与基层财政约束共同决定项目和晋升"
+  ],
+  "ending_change": "李修远在会议开始前完成工程摸底，准备正式部署老兵返乡任务",
+  "next_pressure": "召开全乡会议并把红色教育、接待和项目资金落到人头",
+  "confidence": 0.9,
+  "status": "candidate_first_pass",
+  "independent_review": "pending",
+  "human_approved": false,
+  "training_eligible": false,
+  "notes": "完整非空正文首轮候选；不是独立二审，不进入正式训练库。"
+}

@@ -1,0 +1,56 @@
+{
+  "schema_version": "semantic_chapter_card.v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_1429",
+  "chapter_no": 1429,
+  "chapter_title": "也不容易啊",
+  "source_refs": [
+    {
+      "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+      "source_blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+      "start_line": 120031,
+      "end_line": 120105,
+      "read_scope": "full_nonblank_lines"
+    }
+  ],
+  "chapter_goal": "补齐林海洲背景信息并把乡镇注意力转向老兵返乡活动",
+  "protagonist_desire": "理解林海洲晋升速度的关系根源，同时确保全乡按政治任务准备红色教育",
+  "protagonist_choice": "听取苏子莹关于林海洲婚姻和省级关系的八卦，随后召集全乡干部、村干部和学校筹备活动",
+  "obstacle": "林海洲的硬关系使人事竞争不对称，红色教育又需要大量乡镇资源与企业出资",
+  "opposing_force": "省级关系网络、乡镇财政紧张和活动组织责任",
+  "actions": [
+    "从苏子莹处得知林海洲与白副省长的姻亲关系及复杂婚史",
+    "把林海洲的晋升重新解释为‘也不容易’",
+    "电话通知全乡部门、村干部、学校和企业为四月活动开会"
+  ],
+  "reactions": [
+    "李修远不再嫉妒林海洲；乡里多渠道确认林海洲即将离任"
+  ],
+  "turning_point": "林海洲的关系背景从传闻变成李修远掌握的私密信息，且离任时间骤然提前",
+  "gain": "减少对林海洲的情绪误判，提前启动返乡活动的组织网络",
+  "cost": "掌握他人隐私带来保密责任，活动也会消耗乡镇财政和人力",
+  "relationship_changes": [
+    "苏子莹成为李修远的非正式信息来源；乡干部等待活动部署"
+  ],
+  "information_changes": [
+    "林海洲与省级领导有姻亲关系；市委组织部将于周一宣布其调任"
+  ],
+  "character_state_changes": [
+    "李修远在第1429章的政治可见度、资源与责任随本章选择发生变化"
+  ],
+  "foreshadowing_created": [
+    "下章会议将公布活动安排并把企业项目与老兵接待联系起来"
+  ],
+  "foreshadowing_resolved": [],
+  "world_rules_used": [
+    "体制内人情、行政资源与基层财政约束共同决定项目和晋升"
+  ],
+  "ending_change": "李修远回乡途中发出大规模会议通知，准备迎接黄天阔等人",
+  "next_pressure": "在乡里会议上解释老兵返乡的意义并布置资金与接待",
+  "confidence": 0.9,
+  "status": "candidate_first_pass",
+  "independent_review": "pending",
+  "human_approved": false,
+  "training_eligible": false,
+  "notes": "完整非空正文首轮候选；不是独立二审，不进入正式训练库。"
+}

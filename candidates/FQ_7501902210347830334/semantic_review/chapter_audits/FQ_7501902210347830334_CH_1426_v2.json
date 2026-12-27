@@ -1,0 +1,56 @@
+{
+  "schema_version": "semantic_chapter_card.v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_1426",
+  "chapter_no": 1426,
+  "chapter_title": "没有什么坏心思",
+  "source_refs": [
+    {
+      "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+      "source_blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+      "start_line": 119764,
+      "end_line": 119844,
+      "read_scope": "full_nonblank_lines"
+    }
+  ],
+  "chapter_goal": "把返乡关系和未来求助稳固下来，并在回程中承接林海洲调任的新消息",
+  "protagonist_desire": "获得黄家在工作上的持续支持，同时把利用情感安排争取高铁站的行为保留在真实公共活动之中",
+  "protagonist_choice": "接受黄天阔让黄胜利尽力帮忙的承诺，拒绝送行，回乡后继续准备活动并接听林海洲调任线索",
+  "obstacle": "老人情绪高涨可能影响健康，私人关系和政治求助之间存在功利嫌疑",
+  "opposing_force": "黄胜利的副市长身份、老人身体风险和林海洲调任带来的竞争变化",
+  "actions": [
+    "让黄胜利承诺以后有事尽力帮忙并交换联系方式",
+    "按时结束饭局，约定四月二日接人，避免老人过度疲劳",
+    "回程接到邵志行关于林海洲将去西燕县的电话"
+  ],
+  "reactions": [
+    "黄家父子把李修远纳入可求助关系；李修远确认返乡计划已成功一半"
+  ],
+  "turning_point": "李修远承认自己将红色教育和返乡作为高铁站求助的铺垫，但活动本身仍真实存在",
+  "gain": "获得黄胜利和黄天阔的信任及潜在政治支持",
+  "cost": "一旦求助过度或老人出行出问题，情感信任可能反噬",
+  "relationship_changes": [
+    "李修远与黄家形成稳定私交；林海洲即将成为西燕县新县长"
+  ],
+  "information_changes": [
+    "黄天阔和周光华将于四月二日返乡；林海洲调任消息开始流出"
+  ],
+  "character_state_changes": [
+    "李修远在第1426章的政治可见度、资源与责任随本章选择发生变化"
+  ],
+  "foreshadowing_created": [
+    "黎瑶会因林海洲调动来找李修远引荐"
+  ],
+  "foreshadowing_resolved": [],
+  "world_rules_used": [
+    "体制内人情、行政资源与基层财政约束共同决定项目和晋升"
+  ],
+  "ending_change": "李修远返程途中接到林海洲调任的传闻，政治环境即将变化",
+  "next_pressure": "确认林海洲调任并处理黎瑶的求见请求",
+  "confidence": 0.9,
+  "status": "candidate_first_pass",
+  "independent_review": "pending",
+  "human_approved": false,
+  "training_eligible": false,
+  "notes": "完整非空正文首轮候选；不是独立二审，不进入正式训练库。"
+}

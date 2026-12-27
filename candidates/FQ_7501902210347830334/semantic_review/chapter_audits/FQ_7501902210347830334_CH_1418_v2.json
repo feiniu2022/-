@@ -1,0 +1,56 @@
+{
+  "schema_version": "semantic_chapter_card.v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_1418",
+  "chapter_no": 1418,
+  "chapter_title": "把人请回来",
+  "source_refs": [
+    {
+      "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+      "source_blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+      "start_line": 119148,
+      "end_line": 119226,
+      "read_scope": "full_nonblank_lines"
+    }
+  ],
+  "chapter_goal": "把黄天阔返乡从口头愿望变成有马怀峰参与的正式行动",
+  "protagonist_desire": "先激发黄天阔对黄土沟的情感，再在安全和礼仪上建立求助高铁站的条件",
+  "protagonist_choice": "夜访黄土沟，请马怀峰明日同往省城，以红色教育和春暖花开的活动为名邀请黄天阔返乡",
+  "obstacle": "黄天阔年事已高，家属和身体状况可能阻拦；直接求高铁站会显得功利",
+  "opposing_force": "返乡安全责任、老人家属态度以及李修远必须控制的求助节奏",
+  "actions": [
+    "向魏保国说明要见马怀峰并安排临时接待",
+    "提出乡里组织春季红色教育、邀请黄老回村",
+    "说服马怀峰确认身体可行并约定次日出发"
+  ],
+  "reactions": [
+    "魏保国接受临时安排；马怀峰毫不犹豫答应同行"
+  ],
+  "turning_point": "李修远把一次夜访转成次日赴省城邀请老兵的确定计划",
+  "gain": "获得与黄天阔重逢的情感媒介和可信的返乡理由",
+  "cost": "必须动员乡村接待和承担老人出行的安全责任",
+  "relationship_changes": [
+    "李修远与马怀峰形成行动搭档；魏保国被纳入后勤支持"
+  ],
+  "information_changes": [
+    "黄天阔曾表达想回黄土沟；春暖花开是合适时机"
+  ],
+  "character_state_changes": [
+    "李修远在第1418章的政治可见度、资源与责任随本章选择发生变化"
+  ],
+  "foreshadowing_created": [
+    "返乡邀请会为后续铁路系统请求提供情感和公共活动背景"
+  ],
+  "foreshadowing_resolved": [],
+  "world_rules_used": [
+    "体制内人情、行政资源与基层财政约束共同决定项目和晋升"
+  ],
+  "ending_change": "马怀峰同意次日随李修远进省城见黄天阔",
+  "next_pressure": "安排出行并在老人家属面前证明安全保障周全",
+  "confidence": 0.9,
+  "status": "candidate_first_pass",
+  "independent_review": "pending",
+  "human_approved": false,
+  "training_eligible": false,
+  "notes": "完整非空正文首轮候选；不是独立二审，不进入正式训练库。"
+}

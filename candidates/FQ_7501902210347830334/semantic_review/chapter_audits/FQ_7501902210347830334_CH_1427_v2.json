@@ -1,0 +1,56 @@
+{
+  "schema_version": "semantic_chapter_card.v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_1427",
+  "chapter_no": 1427,
+  "chapter_title": "不公平",
+  "source_refs": [
+    {
+      "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+      "source_blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+      "start_line": 119845,
+      "end_line": 119945,
+      "read_scope": "full_nonblank_lines"
+    }
+  ],
+  "chapter_goal": "确认林海洲调任并避免给黎瑶制造靠近新县长的危险机会",
+  "protagonist_desire": "既掌握县长变动对龙挂沟乡的影响，又不让黎瑶把自己当作对林海洲示好的跳板",
+  "protagonist_choice": "拒绝替黎瑶约见林海洲，转而和邵志行、张俊材确认消息并讨论人事格局",
+  "obstacle": "黎瑶急于在林海洲上任前靠拢，李修远若直说敌对关系反会暴露自身立场",
+  "opposing_force": "林海洲即将掌握西燕县、新县长人选不明以及基层干部的投靠心理",
+  "actions": [
+    "从邵志行电话和黎瑶请求中交叉确认林海洲调任",
+    "明确告诉黎瑶自己无法约出林海洲而不提供更多解释",
+    "与朋友喝酒讨论县长变动并抱怨关系型晋升"
+  ],
+  "reactions": [
+    "黎瑶无奈放弃引荐；邵志行和张俊材反而指出李修远自己也升得很快"
+  ],
+  "turning_point": "李修远抱怨林海洲进步不公，却被朋友指出其三年三地同样快速晋升",
+  "gain": "避免给黎瑶送上错误投名状，保持对新旧县长关系的距离",
+  "cost": "继续在私下呈现对关系晋升的不满，可能被视为双重标准",
+  "relationship_changes": [
+    "李修远与黎瑶保持项目伙伴而非政治引荐人关系"
+  ],
+  "information_changes": [
+    "林海洲将去西燕县；县长可能由王启东或谷凡蕾接任"
+  ],
+  "character_state_changes": [
+    "李修远在第1427章的政治可见度、资源与责任随本章选择发生变化"
+  ],
+  "foreshadowing_created": [
+    "李修远将在饭店碰到林海洲和张兴国，关系矛盾当面化"
+  ],
+  "foreshadowing_resolved": [],
+  "world_rules_used": [
+    "体制内人情、行政资源与基层财政约束共同决定项目和晋升"
+  ],
+  "ending_change": "林海洲调任基本确认，李修远拒绝为黎瑶牵线",
+  "next_pressure": "在公开场合应对林海洲的试探和张兴国的处境",
+  "confidence": 0.9,
+  "status": "candidate_first_pass",
+  "independent_review": "pending",
+  "human_approved": false,
+  "training_eligible": false,
+  "notes": "完整非空正文首轮候选；不是独立二审，不进入正式训练库。"
+}

@@ -1,0 +1,56 @@
+{
+  "schema_version": "semantic_chapter_card.v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_1423",
+  "chapter_no": 1423,
+  "chapter_title": "陪小李喝好",
+  "source_refs": [
+    {
+      "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+      "source_blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+      "start_line": 119547,
+      "end_line": 119627,
+      "read_scope": "full_nonblank_lines"
+    }
+  ],
+  "chapter_goal": "在黄胜利参与的饭局中把返乡活动变成可被家属接受的正式安排",
+  "protagonist_desire": "获得黄胜利的信任和联系方式，确保黄天阔返乡不被家属否决",
+  "protagonist_choice": "保持对黄胜利的分寸感，按黄天阔的介绍与其交往，并准备在饭局中解释红色教育",
+  "obstacle": "黄胜利误以为马怀峰或李修远可能来走后门，且父亲突然决定返乡让他意外",
+  "opposing_force": "副市长家属对老人出行和政治动机的审慎判断",
+  "actions": [
+    "接受黄胜利介绍并避免把自己说成求关照者",
+    "在黄天阔要求‘陪小李喝好’时降低身份表达，维护饭局分寸",
+    "等待黄天阔主动提出返乡，再接住话题说明活动"
+  ],
+  "reactions": [
+    "黄胜利因李修远谦逊而改观；黄天阔当众把返乡话题抛给儿子"
+  ],
+  "turning_point": "黄天阔在饭局上直接询问返乡时间，迫使李修远当场面对黄胜利",
+  "gain": "获得与黄胜利建立直接沟通的窗口和初步好感",
+  "cost": "返乡动机和安全安排必须在饭桌上经受副市长家属的审查",
+  "relationship_changes": [
+    "李修远与黄胜利由父亲介绍的陌生关系转向可继续联系"
+  ],
+  "information_changes": [
+    "黄胜利是中北市副市长，对父亲的出行有实际决定影响"
+  ],
+  "character_state_changes": [
+    "李修远在第1423章的政治可见度、资源与责任随本章选择发生变化"
+  ],
+  "foreshadowing_created": [
+    "李修远需要用公共教育和安全方案解释为什么不能只当作私人探亲"
+  ],
+  "foreshadowing_resolved": [],
+  "world_rules_used": [
+    "体制内人情、行政资源与基层财政约束共同决定项目和晋升"
+  ],
+  "ending_change": "饭局进入返乡议题，黄胜利等待李修远说明完整方案",
+  "next_pressure": "把返乡包装成真实的红色教育责任并让黄胜利松口",
+  "confidence": 0.9,
+  "status": "candidate_first_pass",
+  "independent_review": "pending",
+  "human_approved": false,
+  "training_eligible": false,
+  "notes": "完整非空正文首轮候选；不是独立二审，不进入正式训练库。"
+}

@@ -1,0 +1,56 @@
+{
+  "schema_version": "semantic_chapter_card.v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_1415",
+  "chapter_no": 1415,
+  "chapter_title": "另外选址",
+  "source_refs": [
+    {
+      "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+      "source_blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+      "start_line": 118921,
+      "end_line": 118993,
+      "read_scope": "full_nonblank_lines"
+    }
+  ],
+  "chapter_goal": "确认重选站址的规则并在张兴国检查期间保持项目和乡镇自主权",
+  "protagonist_desire": "把高铁站重选沿线的规则转化为龙挂沟乡可利用的机会，同时避开张兴国的直接掣肘",
+  "protagonist_choice": "接受黎瑶关于沿线和县城周边选址的判断，放任王万禾应对张兴国，自己转向向阳村一带考察",
+  "obstacle": "西燕县倾向县城周边，界岭乡距离县城远；张兴国又要求暂停跨县道路",
+  "opposing_force": "县域利益、既定线路和副县长对项目合法性的质疑",
+  "actions": [
+    "确认西燕县会沿既定线路另选但不会轻易放到界岭乡",
+    "把张兴国的接待交给王万禾和王志行，要求以请示为由应对",
+    "从界岭乡前往向阳村并让曲辉沿高铁线继续观察"
+  ],
+  "reactions": [
+    "黎瑶判断界岭乡正常无望；张兴国借口跨县道路不符合发展要求试图叫停"
+  ],
+  "turning_point": "李修远把注意力从‘争取黄塬县建站’转向沿线实地寻找能让龙挂沟受益的地点",
+  "gain": "保留东大地—向阳村道路的既有推进，并锁定向阳村为潜在切口",
+  "cost": "与张兴国的冲突升级，乡里需承担没有书记现场接待的政治压力",
+  "relationship_changes": [
+    "王万禾被迫承担张兴国的检查；李修远与黎瑶保持项目沟通"
+  ],
+  "information_changes": [
+    "站址必须沿既定高铁线路且倾向县城周边；向阳村与东大地相邻"
+  ],
+  "character_state_changes": [
+    "李修远在第1415章的政治可见度、资源与责任随本章选择发生变化"
+  ],
+  "foreshadowing_created": [
+    "沿线调查会揭示向阳村在地理和县域归属上的独特价值"
+  ],
+  "foreshadowing_resolved": [],
+  "world_rules_used": [
+    "体制内人情、行政资源与基层财政约束共同决定项目和晋升"
+  ],
+  "ending_change": "李修远离开界岭乡来到向阳村，决定沿线查看",
+  "next_pressure": "实地测算东大地、向阳村与两县县城的距离并重构争取方案",
+  "confidence": 0.9,
+  "status": "candidate_first_pass",
+  "independent_review": "pending",
+  "human_approved": false,
+  "training_eligible": false,
+  "notes": "完整非空正文首轮候选；不是独立二审，不进入正式训练库。"
+}
