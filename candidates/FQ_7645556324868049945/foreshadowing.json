@@ -1,0 +1,64 @@
+{
+  "schema_version": "foreshadowing.v1",
+  "book_id": "FQ_7645556324868049945",
+  "items": [
+    {
+      "id": "FS01",
+      "kind": "fated_plot",
+      "setup_chapters": [
+        "FQ_7645556324868049945_CH_0001",
+        "FQ_7645556324868049945_CH_0010",
+        "FQ_7645556324868049945_CH_0072"
+      ],
+      "payoff_chapters": [
+        "FQ_7645556324868049945_CH_0295"
+      ],
+      "status": "candidate_needs_model_review",
+      "description": "原书剧情/反派命运作为持续压力，后段进入关系与人生选择的收束。"
+    },
+    {
+      "id": "FS02",
+      "kind": "healing_dependency",
+      "setup_chapters": [
+        "FQ_7645556324868049945_CH_0057",
+        "FQ_7645556324868049945_CH_0108",
+        "FQ_7645556324868049945_CH_0118"
+      ],
+      "payoff_chapters": [
+        "FQ_7645556324868049945_CH_0191",
+        "FQ_7645556324868049945_CH_0317"
+      ],
+      "status": "candidate_needs_model_review",
+      "description": "女主不安全感与救赎/治疗线索逐步转化为稳定依恋。"
+    },
+    {
+      "id": "FS03",
+      "kind": "external_status",
+      "setup_chapters": [
+        "FQ_7645556324868049945_CH_0023",
+        "FQ_7645556324868049945_CH_0080",
+        "FQ_7645556324868049945_CH_0184"
+      ],
+      "payoff_chapters": [
+        "FQ_7645556324868049945_CH_0310",
+        "FQ_7645556324868049945_CH_0317"
+      ],
+      "status": "candidate_needs_model_review",
+      "description": "合作、资源、身份和事业线最终服务于共同生活。"
+    },
+    {
+      "id": "FS04",
+      "kind": "relationship_endgame",
+      "setup_chapters": [
+        "FQ_7645556324868049945_CH_0107",
+        "FQ_7645556324868049945_CH_0157",
+        "FQ_7645556324868049945_CH_0238"
+      ],
+      "payoff_chapters": [
+        "FQ_7645556324868049945_CH_0317"
+      ],
+      "status": "candidate_needs_model_review",
+      "description": "关系从试探、冲突和确认逐步走向婚礼收束。"
+    }
+  ]
+}
