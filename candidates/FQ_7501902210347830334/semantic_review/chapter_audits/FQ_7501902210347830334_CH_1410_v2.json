@@ -1,0 +1,56 @@
+{
+  "schema_version": "semantic_chapter_card.v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_1410",
+  "chapter_no": 1410,
+  "chapter_title": "改名得了",
+  "source_refs": [
+    {
+      "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+      "source_blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+      "start_line": 118554,
+      "end_line": 118622,
+      "read_scope": "full_nonblank_lines"
+    }
+  ],
+  "chapter_goal": "在邢泽林接掌中心镇后处理卢振海与王志涛的亲属回避问题，同时保住原有班子关系",
+  "protagonist_desire": "既避免中心镇因岳父女婿同班子产生制度风险，又不让邢泽林借机无偿削弱李修远体系",
+  "protagonist_choice": "听取邢泽林把卢振海调到人大政协的方案，亲自向卢振海说明并提供县直副局长等更优选项",
+  "obstacle": "卢振海与王志涛关系触发回避，邢泽林需要腾出副书记位置，班子又由李修远人脉占多数",
+  "opposing_force": "亲属回避制度、中心镇派系平衡与卢振海个人退休意愿",
+  "actions": [
+    "听邢泽林分析中心镇几乎成‘李家镇’的班子格局",
+    "把邢泽林的调任方案转述给卢振海并说明选择权",
+    "提出政协人大正科待遇和县直副局长两条路径"
+  ],
+  "reactions": [
+    "卢振海感激李修远但主动选择人大政协二线，邢泽林获得重组班子的入口"
+  ],
+  "turning_point": "卢振海明确愿以正科待遇退二线，亲属回避问题得到体面解法",
+  "gain": "避免公开冲突，保住卢振海体面与王志涛关系，也给中心镇班子重组留口",
+  "cost": "李修远失去一名核心副书记的直接战斗力，邢泽林仍可安排新人",
+  "relationship_changes": [
+    "李修远与邢泽林形成协商关系；卢振海对李修远的旧情和感激加深"
+  ],
+  "information_changes": [
+    "中心镇五名班子成员和副镇长多属李修远体系；卢振海不追求继续晋升"
+  ],
+  "character_state_changes": [
+    "李修远在第1410章的政治可见度、资源与责任随本章选择发生变化"
+  ],
+  "foreshadowing_created": [
+    "卢振海去向和新副书记人选将决定中心镇力量平衡"
+  ],
+  "foreshadowing_resolved": [],
+  "world_rules_used": [
+    "体制内人情、行政资源与基层财政约束共同决定项目和晋升"
+  ],
+  "ending_change": "卢振海接受去人大政协并保留正科待遇，回避问题暂时化解",
+  "next_pressure": "继续参与中心镇班子重组并防止新书记借调整架空旧人",
+  "confidence": 0.9,
+  "status": "candidate_first_pass",
+  "independent_review": "pending",
+  "human_approved": false,
+  "training_eligible": false,
+  "notes": "完整非空正文首轮候选；不是独立二审，不进入正式训练库。"
+}
