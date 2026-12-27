@@ -1,0 +1,78 @@
+{
+  "qa_type": "independent_qa",
+  "qa_version": "independent_qa_v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0183",
+  "chapter_no": 183,
+  "chapter_title": "第183章 影响",
+  "status": "needs_revision",
+  "training_eligible": false,
+  "original_card_untouched": true,
+  "source": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "line_range": [
+      16545,
+      16645
+    ],
+    "source_refs_boundary": {
+      "status": "verified",
+      "evidence": "章节首行=16545、末行=16645；与授权源blob一致，范围未跨章。"
+    }
+  },
+  "compared_records": {
+    "candidate_card_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0183.json",
+    "candidate_card_baseline_commit": "42b8a76885731f10ad14dc4461bc70c0fc8d5957",
+    "primary_audit_path": "candidates/FQ_7501902210347830334/semantic_review/chapter_audits/FQ_7501902210347830334_CH_0183.json",
+    "primary_audit_status": "primary_source_evidence_audit",
+    "primary_audit_semantic_match": "supported_by_source_context"
+  },
+  "field_evidence": {
+    "protagonist_and_action": {
+      "status": "supported",
+      "evidence": "李修远承诺继续收集煤林村资料、安排走访，写好初任培训讲话稿并与罗毅联系水利局；他暂不回应朱威的私下请饭。"
+    },
+    "obstacle_or_resistance": {
+      "status": "supported",
+      "evidence": "时间紧，政策资料、领导讲话稿和预约接待并行；煤林村仍缺完整调查。"
+    },
+    "gain_cost": {
+      "status": "supported",
+      "evidence": "形成资料—走访—文稿的可执行下一步，云彦昌把水利局纳入调查。 代价：主角要承担协调成本和朱威的不满，二手资料不能替代现场方案。"
+    },
+    "relationship_change": {
+      "status": "supported",
+      "evidence": "云彦昌把调查任务正式交给李修远；罗毅成为跨部门接口，朱威仍被卡在接待线外。"
+    },
+    "information_change": {
+      "status": "supported",
+      "evidence": "李修远知道周三走访与下周大会节点；朱威只收到含糊拒绝，不知调查计划。"
+    },
+    "ending_change": {
+      "status": "supported",
+      "evidence": "水利局被通知明日派人，李修远接到朱威电话但未承诺见面。"
+    },
+    "next_pressure": {
+      "status": "supported",
+      "evidence": "周三跨部门调研要拿出水利意见，讲话稿也要按时完成。"
+    },
+    "character_knowledge_scope": {
+      "status": "supported",
+      "evidence": "区分已排定的走访与尚未获批的工程，不提前写出项目效果。"
+    },
+    "future_information_leakage": {
+      "status": "none_detected",
+      "evidence": "没有把下一章及更后续任命、调查结论、项目成败或人物最终态度提前写入本章事实。"
+    }
+  },
+  "candidate_card_gaps": [
+    "首轮chapter_card主要由章名和通用模板占位，未准确记录本章主动选择、具体阻力、收益/代价、关系与信息变化、章末状态、下一压力及角色知情边界。"
+  ],
+  "decision": {
+    "reason": "授权源行范围、首轮primary audit与本次独立语义复核一致；但原结构卡仍是章名驱动的泛化占位，未覆盖本次要求的完整字段，因此标记needs_revision，不修改原卡，不进入训练库。",
+    "source_conflict": false,
+    "failure": false
+  }
+}
