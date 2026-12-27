@@ -1,0 +1,98 @@
+{
+  "qa_type": "independent_qa",
+  "qa_version": "independent_qa_v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0340",
+  "chapter_no": 340,
+  "chapter_title": "第340章 慎独",
+  "status": "needs_revision",
+  "training_eligible": false,
+  "original_card_untouched": true,
+  "source": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "line_range": [
+      31256,
+      31346
+    ],
+    "source_refs_boundary": {
+      "status": "verified",
+      "evidence": "章节首行=31256、末行=31346；与授权源main blob一致，范围未跨章。"
+    }
+  },
+  "compared_records": {
+    "candidate_card_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0340.json",
+    "candidate_card_baseline_commit": "82266daaec39b7c485336137d59fae60a742d790",
+    "primary_audit_path": "candidates/FQ_7501902210347830334/semantic_review/chapter_audits/FQ_7501902210347830334_CH_0340.json",
+    "primary_audit_status": "primary_source_evidence_audit",
+    "primary_audit_semantic_match": "supported_by_source_context",
+    "primary_audit_commit": "82266daaec39b7c485336137d59fae60a742d790"
+  },
+  "field_evidence": {
+    "perspective_or_decision_owner": {
+      "status": "supported",
+      "evidence": "李修远／杨少妇／张俊材"
+    },
+    "protagonist_and_action": {
+      "status": "supported",
+      "evidence": "查看原环保局局长留下的九十五平方米房子，决定先占用并让杨少妇打扫、交钥匙；周六得知张俊材已搞定老局长；新周到综合科查看四名调入/借调新人。"
+    },
+    "obstacle_or_resistance": {
+      "status": "supported",
+      "evidence": "房屋属于单位分配资产且有原则和舆论风险；张俊材的推荐方式未明；新人中有竞争者和刺头，后勤调动也可能引发不服。"
+    },
+    "action_reaction": {
+      "status": "supported",
+      "evidence": "李修远以‘暂住’名义接受房屋并要求换锁；杨少妇承诺年前可入住；张俊材只报告已经处理好老局长，李修远选择不过问细节；章末新人等待李秘见面。"
+    },
+    "gain_cost": {
+      "status": "supported",
+      "evidence": "收益是获得可长期使用的住房和张俊材的老局长推荐进展；代价是公家资源伦理风险、与杨少妇的暧昧传言，以及对暗中操作细节保持无知。"
+    },
+    "relationship_change": {
+      "status": "supported",
+      "evidence": "杨少妇继续服务并对李修远有好感；张俊材与李修远合作加深但保持信息隔离；新人对李修远敬畏，段致远不服。"
+    },
+    "information_change": {
+      "status": "supported",
+      "evidence": "李修远知道老局长推荐已被张俊材搞定但不知道方法；综合科四人背景被揭示；朱威尚未进入本章直接行动。"
+    },
+    "ending_change": {
+      "status": "supported",
+      "evidence": "章末新调入人员已到综合科，李修远即将面对人员管理和朱威新动向。"
+    },
+    "next_pressure": {
+      "status": "supported",
+      "evidence": "李修远需要给新人定规矩，并处理朱威转向谷凡蕾的消息。"
+    },
+    "character_knowledge_scope": {
+      "status": "supported",
+      "evidence": "李修远知道房源和张俊材进展；杨少妇知道钥匙与打扫安排；张俊材知道推荐方式；新人只知道李修远是县长秘书。"
+    },
+    "future_information_leakage": {
+      "status": "none_detected",
+      "evidence": "复核该章完整授权源及相邻章节边界；未把后续结果当成本章已发生事实。"
+    },
+    "reversal_or_out_of_order": {
+      "status": "none_detected",
+      "evidence": "章节首行=31256、末行=31346；章节边界闭合，无倒置或跨章拼接。"
+    },
+    "source_refs_boundary": {
+      "status": "verified",
+      "evidence": "章节首行=31256、末行=31346；与授权源main blob一致，范围未跨章。"
+    }
+  },
+  "candidate_card_gaps": [
+    "首轮chapter_card主要由章名和通用模板占位，未准确记录本章主动选择/行动反应、具体阻力、收益与代价、关系和信息变化、章末状态、下一压力、角色知情边界。"
+  ],
+  "primary_audit_notes": [
+    "候选卡按章名占位，漏掉房屋占用、推荐已推进但未披露细节和新人尚未正式管理的边界。"
+  ],
+  "decision": {
+    "reason": "授权源行范围与candidate source_refs一致且章节边界闭合；首轮结构卡仍是章名驱动的泛化占位，未覆盖本次要求的完整字段，因此标记needs_revision，不修改原卡，不进入训练库。",
+    "source_conflict": false,
+    "failure": false
+  }
+}
