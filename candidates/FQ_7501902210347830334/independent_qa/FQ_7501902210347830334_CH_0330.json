@@ -1,0 +1,98 @@
+{
+  "qa_type": "independent_qa",
+  "qa_version": "independent_qa_v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0330",
+  "chapter_no": 330,
+  "chapter_title": "第330章 炙手火热",
+  "status": "needs_revision",
+  "training_eligible": false,
+  "original_card_untouched": true,
+  "source": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "line_range": [
+      30368,
+      30458
+    ],
+    "source_refs_boundary": {
+      "status": "verified",
+      "evidence": "章节首行=30368、末行=30458；与授权源main blob一致，范围未跨章。"
+    }
+  },
+  "compared_records": {
+    "candidate_card_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0330.json",
+    "candidate_card_baseline_commit": "82266daaec39b7c485336137d59fae60a742d790",
+    "primary_audit_path": "candidates/FQ_7501902210347830334/semantic_review/chapter_audits/FQ_7501902210347830334_CH_0330.json",
+    "primary_audit_status": "primary_source_evidence_audit",
+    "primary_audit_semantic_match": "supported_by_source_context",
+    "primary_audit_commit": "82266daaec39b7c485336137d59fae60a742d790"
+  },
+  "field_evidence": {
+    "perspective_or_decision_owner": {
+      "status": "supported",
+      "evidence": "李修远／云彦昌／张俊材／朱威／年向文"
+    },
+    "protagonist_and_action": {
+      "status": "supported",
+      "evidence": "李修远准备县长讲话、车辆和茶水并落实工商局视察；张俊材在会上介绍迎检安排，朱威被迫接受行政审批准备。"
+    },
+    "obstacle_or_resistance": {
+      "status": "supported",
+      "evidence": "县长临时视察、朱威对接班信号的焦虑、年向文对下属服从的要求共同施压。"
+    },
+    "action_reaction": {
+      "status": "supported",
+      "evidence": "李修远准备县长讲话、车辆和茶水并落实工商局视察；张俊材在会上介绍迎检安排，朱威被迫接受行政审批准备。"
+    },
+    "gain_cost": {
+      "status": "supported",
+      "evidence": "工商局迎检被全面动员，张俊材的曝光和组织位置继续上升；代价是朱威敌意、行政准备压力和李修远持续高强度秘书工作。"
+    },
+    "relationship_change": {
+      "status": "supported",
+      "evidence": "朱威因通知对象将李修远视为麻烦来源；年向文暂时压住朱威并要求其执行；张俊材尚未获得正式承诺。"
+    },
+    "information_change": {
+      "status": "supported",
+      "evidence": "工商局知道县长下午视察及准备事项；检查结果、接班结论和杨少妇关系线均未发生。"
+    },
+    "ending_change": {
+      "status": "supported",
+      "evidence": "全局午间忙于迎检，云彦昌下午视察尚未开始；下一压力是现场检查结果与人事信号。"
+    },
+    "next_pressure": {
+      "status": "supported",
+      "evidence": "全局午间忙于迎检，云彦昌下午视察尚未开始；下一压力是现场检查结果与人事信号。"
+    },
+    "character_knowledge_scope": {
+      "status": "supported",
+      "evidence": "李修远和云彦昌知道视察计划；工商局只知道临时通知与准备范围；朱威知道通知可能影响接班但不知县长真实意图。"
+    },
+    "future_information_leakage": {
+      "status": "none_detected",
+      "evidence": "复核完整正文及相邻章边界；候选卡虽为泛化占位，但未把具体未发生结果写入本章。"
+    },
+    "reversal_or_out_of_order": {
+      "status": "none_detected",
+      "evidence": "章节首行=30368、末行=30458；与授权源main blob一致，范围未跨章。"
+    },
+    "source_refs_boundary": {
+      "status": "verified",
+      "evidence": "章节首行=30368、末行=30458；与授权源main blob一致，范围未跨章。"
+    }
+  },
+  "candidate_card_gaps": [
+    "首轮chapter_card主要由章名和通用模板占位，未准确记录本章主动选择/行动反应、具体阻力、收益与代价、关系和信息变化、章末状态、下一压力、角色知情边界。"
+  ],
+  "primary_audit_notes": [
+    "章末仍停在视察前准备，不应写成检查成功、张俊材被选定或关系线已推进。"
+  ],
+  "decision": {
+    "reason": "授权源行范围与candidate source_refs一致且章节边界闭合；但首轮结构卡仍是章名驱动的泛化占位，未覆盖本次要求的完整字段，因此标记needs_revision，不修改原卡，不进入训练库。",
+    "source_conflict": false,
+    "failure": false
+  }
+}
