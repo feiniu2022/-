@@ -1,0 +1,65 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_2134",
+  "chapter_no": 2134,
+  "chapter_key": "chapter_2134",
+  "title": "刘小平的主动",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 166564,
+    "end_line": 166658
+  },
+  "version": "book06.semantic.v2.full_coverage",
+  "visibility": "author_visible",
+  "confidence": "pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "晚餐上对方先赞扬学习成果并提出公开分享，再声称支持主角的任命。主角接受表面礼貌却察觉核心目的仍被推迟，饭后双方进入更小范围谈话。",
+  "protagonist_goal": "确认邀约真正目的，不被祝贺和礼遇提前束缚。",
+  "protagonist_choice": "回应常规礼节并直接询问对方所求，未在晚餐中给出额外承诺。",
+  "obstacle": "对方以公开称赞和推荐说法制造善意，真实条件未展开。",
+  "causal_chain": [
+    "邀约者解释祝贺理由",
+    "主角察觉上下级关系的实际张力变化",
+    "关于腐败案件和推荐的说法未揭示核心意图",
+    "饭后对方安排一对一交流"
+  ],
+  "ending_change": "社交铺垫结束，真正冲突被推迟到更私密的对话。",
+  "cost_or_constraint": "礼节与职务责任使主角仍需接触原有对手。",
+  "next_pressure": "对方将提出具体要求。",
+  "generalizable_rule_candidate": "谈判场景可先出现礼节层，再由主角主动追问进入目标层；不要把对手说法当可靠事实。",
+  "coverage_method": "full_source_chapter_read_first_pass",
+  "source_read_coverage": 1,
+  "source_lines_read": 95,
+  "source_chars_read": 2328,
+  "source_blocks": [
+    {
+      "start_line": 166564,
+      "end_line": 166658,
+      "status": "read_and_analyzed_first_pass"
+    }
+  ],
+  "evidence_refs": [
+    {
+      "start_line": 166584,
+      "end_line": 166596,
+      "abstract_evidence": "学习称赞和公开分享建议构成表面善意。"
+    },
+    {
+      "start_line": 166608,
+      "end_line": 166618,
+      "abstract_evidence": "身份变化使主角心理地位改变，并主动追问目的。"
+    },
+    {
+      "start_line": 166622,
+      "end_line": 166654,
+      "abstract_evidence": "对方谈案件及推荐，直到饭后仍未给出核心要求。"
+    }
+  ],
+  "not_for_training": true
+}

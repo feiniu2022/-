@@ -1,0 +1,65 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_2132",
+  "chapter_no": 2132,
+  "chapter_key": "chapter_2132",
+  "title": "刘小平的电话",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 166386,
+    "end_line": 166470
+  },
+  "version": "book06.semantic.v2.full_coverage",
+  "visibility": "author_visible",
+  "confidence": "pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "组织考察谈话进入下一阶段，与主角关系较好的同僚提醒新职位伴随更大风险。主角避开社交庆祝，回原县处理交接和年末工作，却接到长期与自己疏远的市长邀请。",
+  "protagonist_goal": "完成任命相关程序和原岗位交接，同时弄清异常私人邀请。",
+  "protagonist_choice": "以例行程序态度完成谈话，收到邀请后先询问来意再答复。",
+  "obstacle": "晋升尚未正式宣布；新职位可能重新打开旧矛盾。",
+  "causal_chain": [
+    "考察谈话使岗位调整趋于明确",
+    "同僚提醒前景并非单纯奖励",
+    "主角回县继续原有职责",
+    "长期疏远的上级突然主动邀约"
+  ],
+  "ending_change": "原有敌对关系开始改变接触方式，晚餐来意不明。",
+  "cost_or_constraint": "任命意味着更重责任和潜在冲突，不能只按地位上升评价。",
+  "next_pressure": "邀请将在不同身份关系中展开试探。",
+  "generalizable_rule_candidate": "用旧关系的异常行为让晋升从单纯收益转为新冲突；任命程序和未来结论要分开。",
+  "coverage_method": "full_source_chapter_read_first_pass",
+  "source_read_coverage": 1,
+  "source_lines_read": 85,
+  "source_chars_read": 2349,
+  "source_blocks": [
+    {
+      "start_line": 166386,
+      "end_line": 166470,
+      "status": "read_and_analyzed_first_pass"
+    }
+  ],
+  "evidence_refs": [
+    {
+      "start_line": 166388,
+      "end_line": 166396,
+      "abstract_evidence": "完整考察谈话改变主角原有行程。"
+    },
+    {
+      "start_line": 166398,
+      "end_line": 166432,
+      "abstract_evidence": "同僚的祝贺转为对新岗位危险的提醒。"
+    },
+    {
+      "start_line": 166434,
+      "end_line": 166466,
+      "abstract_evidence": "主角回县工作，面对长期疏远上级突然发出的邀请。"
+    }
+  ],
+  "not_for_training": true
+}

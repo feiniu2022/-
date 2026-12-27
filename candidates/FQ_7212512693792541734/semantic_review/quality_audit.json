@@ -1,9 +1,9 @@
 {
   "schema_version": "semantic_review_report.v1",
   "book_id": "FQ_7212512693792541734",
-  "scope": "first2130",
+  "scope": "first2140",
   "review": {
-    "semantic_cards_written": 2130,
+    "semantic_cards_written": 2140,
     "semantic_review_status": "completed",
     "reviewer": "subagent semantic review pass",
     "model_identity": "not_asserted",
@@ -115,13 +115,21 @@
     ]
   },
   "coverage": {
-    "reviewed": 2130,
+    "reviewed": 2140,
     "failed": 0,
-    "remaining": 1502
+    "remaining": 1492,
+    "full_source_candidate_chapters_confirmed_this_method": 10,
+    "full_source_candidate_ranges": [
+      [
+        2131,
+        2140
+      ]
+    ],
+    "prior_candidate_coverage_note": "Chapters 1–2130 are pre-existing candidate scope with mixed/sampled methodology; full-text evidence coverage not established by this batch."
   },
-  "status": "partial_semantic_review_first2130_candidates",
-  "next_step": "Continue semantic review in bounded batches and run independent second-model or human quality check before marking book semantic_complete.",
-  "updated_at": "2026-12-27T20:25:46.022Z",
+  "status": "partial_semantic_review_first2140_candidates",
+  "next_step": "Continue with complete source coverage in bounded batches; audit legacy sample-only candidates independently before marking book semantic_complete.",
+  "updated_at": "2026-12-27T20:29:05.381Z",
   "model_review_status": "first_pass_only",
   "batches": [
     {
@@ -961,6 +969,18 @@
       "report_path": "candidates/FQ_7212512693792541734/semantic_review/batches/2101_2130_audit.json",
       "status": "candidate_pending_independent_review",
       "coverage_method": "representative_opening_closing_passages"
+    },
+    {
+      "chapters": [
+        2131,
+        2140
+      ],
+      "candidate_cards": 10,
+      "report_path": "candidates/FQ_7212512693792541734/semantic_review/batches/2131_2140_audit.json",
+      "status": "candidate_pending_independent_review",
+      "coverage_method": "full_source_chapter_read_first_pass",
+      "source_read_coverage": 1,
+      "independently_verified": 0
     }
   ]
 }

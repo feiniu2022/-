@@ -1,0 +1,65 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_2135",
+  "chapter_no": 2135,
+  "chapter_key": "chapter_2135",
+  "title": "他只是在利用你",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 166659,
+    "end_line": 166731
+  },
+  "version": "book06.semantic.v2.full_coverage",
+  "visibility": "author_visible",
+  "confidence": "pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "邀约者试图重新解释双方长期冲突，把主角早年的工作代价归因于其上级利用，并提出互不干预的建议。主角追问对方需自己做什么。",
+  "protagonist_goal": "识别对方请求及代价，不接受其对过去关系的单方解释。",
+  "protagonist_choice": "将对话从抽象评价转回具体要求。",
+  "obstacle": "对方把实际共同利益与私人信任混在一起，试图将主角的责任重新定义。",
+  "causal_chain": [
+    "邀约者提出过去冲突已失去关键理由",
+    "提出对主角核心工作范围的支持",
+    "要求主角保持不介入",
+    "借过去履历挑战主角对旧上级的信任"
+  ],
+  "ending_change": "主角收到有诱惑力的条件，但对方的核心观点仍只是其自身说法。",
+  "cost_or_constraint": "如果接受单方面解释，主角可能忽略长线责任；选择需另有证据。",
+  "next_pressure": "主角必须判断对方承诺能否持续。",
+  "generalizable_rule_candidate": "当对手提出资源承诺时，区分其陈述、可验证条件与主角仍不知道的真实动机；不将游说内容推广为现实策略。",
+  "coverage_method": "full_source_chapter_read_first_pass",
+  "source_read_coverage": 1,
+  "source_lines_read": 73,
+  "source_chars_read": 2242,
+  "source_blocks": [
+    {
+      "start_line": 166659,
+      "end_line": 166731,
+      "status": "read_and_analyzed_first_pass"
+    }
+  ],
+  "evidence_refs": [
+    {
+      "start_line": 166663,
+      "end_line": 166691,
+      "abstract_evidence": "主角要求直接说明目的，对方重述双方冲突及其变化。"
+    },
+    {
+      "start_line": 166697,
+      "end_line": 166707,
+      "abstract_evidence": "对方提出支持核心工作和不介入要求，主角追问交换条件。"
+    },
+    {
+      "start_line": 166709,
+      "end_line": 166727,
+      "abstract_evidence": "对方单方面解释过去经历，意图改变主角对旧上级的判断。"
+    }
+  ],
+  "not_for_training": true
+}

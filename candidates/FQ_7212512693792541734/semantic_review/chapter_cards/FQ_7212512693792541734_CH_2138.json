@@ -1,0 +1,65 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_2138",
+  "chapter_no": 2138,
+  "chapter_key": "chapter_2138",
+  "title": "低调任命",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 166892,
+    "end_line": 166974
+  },
+  "version": "book06.semantic.v2.full_coverage",
+  "visibility": "author_visible",
+  "confidence": "pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "主角主动向旧上级说明约见内容，双方讨论责任与私人利益的不同标准。旧上级明确要求主角聚焦扶贫职责，不主动卷入更高层冲突；数日后任命低调下达。",
+  "protagonist_goal": "确认职责和关系边界，完成真实任命后的交接。",
+  "protagonist_choice": "如实说明约见，并接受聚焦本职的明确要求。",
+  "obstacle": "真实风险不由主角单独掌控，职务与关系期待不能混淆。",
+  "causal_chain": [
+    "主角主动报告邀约",
+    "双方讨论利益判断与公共职责的差别",
+    "旧上级明确其不应介入的范围与工作重心",
+    "正式任命下达并安排过渡"
+  ],
+  "ending_change": "主角身份正式变化，下一阶段的任务边界明确。",
+  "cost_or_constraint": "晋升不意味着自主参与所有冲突；还需完成旧县交接。",
+  "next_pressure": "首次参加新层级的正式会议。",
+  "generalizable_rule_candidate": "关键选择可通过角色明确的职责约束来收束，正式结果应与此前传闻严格区分。",
+  "coverage_method": "full_source_chapter_read_first_pass",
+  "source_read_coverage": 1,
+  "source_lines_read": 83,
+  "source_chars_read": 2238,
+  "source_blocks": [
+    {
+      "start_line": 166892,
+      "end_line": 166974,
+      "status": "read_and_analyzed_first_pass"
+    }
+  ],
+  "evidence_refs": [
+    {
+      "start_line": 166918,
+      "end_line": 166932,
+      "abstract_evidence": "主角把会谈内容主动告知旧上级。"
+    },
+    {
+      "start_line": 166934,
+      "end_line": 166960,
+      "abstract_evidence": "双方明确公共责任与介入风险的区别，主角得到职责边界。"
+    },
+    {
+      "start_line": 166964,
+      "end_line": 166970,
+      "abstract_evidence": "正式任命出现并采取低调安排。"
+    }
+  ],
+  "not_for_training": true
+}

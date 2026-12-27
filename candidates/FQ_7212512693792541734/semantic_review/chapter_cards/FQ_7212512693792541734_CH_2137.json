@@ -1,0 +1,65 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_2137",
+  "chapter_no": 2137,
+  "chapter_key": "chapter_2137",
+  "title": "拉拢住他",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 166801,
+    "end_line": 166891
+  },
+  "version": "book06.semantic.v2.full_coverage",
+  "visibility": "author_visible",
+  "confidence": "pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "对方追加资源承诺，但主角仍未答复。随后叙事切换到对方与同僚的私下谈话，读者知道其真实目标及承诺的不稳定性，而主角本人只在离开后联系旧上级。",
+  "protagonist_goal": "离开邀约后独立评估谈话，向旧上级沟通。",
+  "protagonist_choice": "不接受即时承诺并主动安排后续交流。",
+  "obstacle": "双方对利益和责任的理解不同，承诺背后的真实意图对主角不可见。",
+  "causal_chain": [
+    "对方提高承诺力度以消除主角疑虑",
+    "主角不作决定并离席",
+    "读者通过切换视角获得对方真实想法",
+    "主角联系旧上级，尚不知道对方私下谈话"
+  ],
+  "ending_change": "读者比主角多掌握一层信息，下一章进入价值判断和职责确认。",
+  "cost_or_constraint": "对手的私下动机不是主角已知事实，后续不能让其无故知道。",
+  "next_pressure": "与旧上级沟通将明确主角的实际职责。",
+  "generalizable_rule_candidate": "切换对手视角可以提高悬念，但务必把读者可见信息与角色知情范围隔离。",
+  "coverage_method": "full_source_chapter_read_first_pass",
+  "source_read_coverage": 1,
+  "source_lines_read": 91,
+  "source_chars_read": 2263,
+  "source_blocks": [
+    {
+      "start_line": 166801,
+      "end_line": 166891,
+      "status": "read_and_analyzed_first_pass"
+    }
+  ],
+  "evidence_refs": [
+    {
+      "start_line": 166803,
+      "end_line": 166821,
+      "abstract_evidence": "对方追加承诺，主角不作即时答复并告辞。"
+    },
+    {
+      "start_line": 166835,
+      "end_line": 166869,
+      "abstract_evidence": "主角离开后的另一段谈话公开了对方对承诺的真实态度，仅读者可见。"
+    },
+    {
+      "start_line": 166871,
+      "end_line": 166887,
+      "abstract_evidence": "主角在车中思考后联系旧上级。"
+    }
+  ],
+  "not_for_training": true
+}

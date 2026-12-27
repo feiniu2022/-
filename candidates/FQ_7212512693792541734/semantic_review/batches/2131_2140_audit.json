@@ -1,0 +1,185 @@
+{
+  "schema_version": "batch_review_report.v2",
+  "book_id": "FQ_7212512693792541734",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 166285,
+    "end_line": 167134
+  },
+  "chapter_range": [
+    2131,
+    2140
+  ],
+  "candidate_cards": 10,
+  "failed_this_batch": 0,
+  "independently_verified_this_batch": 0,
+  "human_verified_this_batch": 0,
+  "training_eligible": false,
+  "raw_text_copied": false,
+  "retains_unique_expression": false,
+  "coverage_method": "full_source_chapter_read_first_pass",
+  "coverage_basis": "All source lines within the 10 contiguous chapter intervals were fetched and reviewed, including body text, titles and separating lines. Five full blocks were individually read; source evidence is abstracted and referenced by chapter-relative source lines. No independent second-pass or training approval.",
+  "source_read_coverage": 1,
+  "source_blocks": [
+    {
+      "start_line": 166285,
+      "end_line": 166470,
+      "lines": 186,
+      "status": "read_and_analyzed_first_pass"
+    },
+    {
+      "start_line": 166471,
+      "end_line": 166658,
+      "lines": 188,
+      "status": "read_and_analyzed_first_pass"
+    },
+    {
+      "start_line": 166659,
+      "end_line": 166800,
+      "lines": 142,
+      "status": "read_and_analyzed_first_pass"
+    },
+    {
+      "start_line": 166801,
+      "end_line": 166974,
+      "lines": 174,
+      "status": "read_and_analyzed_first_pass"
+    },
+    {
+      "start_line": 166975,
+      "end_line": 167134,
+      "lines": 160,
+      "status": "read_and_analyzed_first_pass"
+    }
+  ],
+  "chapter_coverage": [
+    {
+      "chapter_no": 2131,
+      "start_line": 166285,
+      "end_line": 166385,
+      "source_lines_read": 101,
+      "source_chars_read": 2309,
+      "source_read_coverage": 1,
+      "abstract_evidence_refs": 3
+    },
+    {
+      "chapter_no": 2132,
+      "start_line": 166386,
+      "end_line": 166470,
+      "source_lines_read": 85,
+      "source_chars_read": 2349,
+      "source_read_coverage": 1,
+      "abstract_evidence_refs": 3
+    },
+    {
+      "chapter_no": 2133,
+      "start_line": 166471,
+      "end_line": 166563,
+      "source_lines_read": 93,
+      "source_chars_read": 2277,
+      "source_read_coverage": 1,
+      "abstract_evidence_refs": 3
+    },
+    {
+      "chapter_no": 2134,
+      "start_line": 166564,
+      "end_line": 166658,
+      "source_lines_read": 95,
+      "source_chars_read": 2328,
+      "source_read_coverage": 1,
+      "abstract_evidence_refs": 3
+    },
+    {
+      "chapter_no": 2135,
+      "start_line": 166659,
+      "end_line": 166731,
+      "source_lines_read": 73,
+      "source_chars_read": 2242,
+      "source_read_coverage": 1,
+      "abstract_evidence_refs": 3
+    },
+    {
+      "chapter_no": 2136,
+      "start_line": 166732,
+      "end_line": 166800,
+      "source_lines_read": 69,
+      "source_chars_read": 2235,
+      "source_read_coverage": 1,
+      "abstract_evidence_refs": 3
+    },
+    {
+      "chapter_no": 2137,
+      "start_line": 166801,
+      "end_line": 166891,
+      "source_lines_read": 91,
+      "source_chars_read": 2263,
+      "source_read_coverage": 1,
+      "abstract_evidence_refs": 3
+    },
+    {
+      "chapter_no": 2138,
+      "start_line": 166892,
+      "end_line": 166974,
+      "source_lines_read": 83,
+      "source_chars_read": 2238,
+      "source_read_coverage": 1,
+      "abstract_evidence_refs": 3
+    },
+    {
+      "chapter_no": 2139,
+      "start_line": 166975,
+      "end_line": 167067,
+      "source_lines_read": 93,
+      "source_chars_read": 2241,
+      "source_read_coverage": 1,
+      "abstract_evidence_refs": 3
+    },
+    {
+      "chapter_no": 2140,
+      "start_line": 167068,
+      "end_line": 167134,
+      "source_lines_read": 67,
+      "source_chars_read": 2201,
+      "source_read_coverage": 1,
+      "abstract_evidence_refs": 3
+    }
+  ],
+  "prior_file_inventory": {
+    "candidate_scope_end": 2130,
+    "coverage_note": "Earlier batches have mixed/sampled coverage; this batch must not be used to assert full-source coverage for earlier chapters."
+  },
+  "sensitive_content_review_notes": [
+    {
+      "chapters": [
+        2131,
+        2132
+      ],
+      "note": "Health, pregnancy and family information is recorded as narrative context, with unconfirmed identity and medical outcomes left uncertain."
+    },
+    {
+      "chapters": [
+        2133,
+        2140
+      ],
+      "note": "No real-world operational political tactics, coercion methods, or evasion guidance; source facts are abstracted into narrative conflict and epistemic scope."
+    }
+  ],
+  "new_cards": [
+    "candidates/FQ_7212512693792541734/semantic_review/chapter_cards/FQ_7212512693792541734_CH_2131.json",
+    "candidates/FQ_7212512693792541734/semantic_review/chapter_cards/FQ_7212512693792541734_CH_2132.json",
+    "candidates/FQ_7212512693792541734/semantic_review/chapter_cards/FQ_7212512693792541734_CH_2133.json",
+    "candidates/FQ_7212512693792541734/semantic_review/chapter_cards/FQ_7212512693792541734_CH_2134.json",
+    "candidates/FQ_7212512693792541734/semantic_review/chapter_cards/FQ_7212512693792541734_CH_2135.json",
+    "candidates/FQ_7212512693792541734/semantic_review/chapter_cards/FQ_7212512693792541734_CH_2136.json",
+    "candidates/FQ_7212512693792541734/semantic_review/chapter_cards/FQ_7212512693792541734_CH_2137.json",
+    "candidates/FQ_7212512693792541734/semantic_review/chapter_cards/FQ_7212512693792541734_CH_2138.json",
+    "candidates/FQ_7212512693792541734/semantic_review/chapter_cards/FQ_7212512693792541734_CH_2139.json",
+    "candidates/FQ_7212512693792541734/semantic_review/chapter_cards/FQ_7212512693792541734_CH_2140.json"
+  ],
+  "batch_cards_path": "candidates/FQ_7212512693792541734/semantic_review/chapters2131_2140_semantic_cards.jsonl",
+  "report_path": "candidates/FQ_7212512693792541734/semantic_review/batches/2131_2140_audit.json",
+  "status": "candidate_pending_independent_review"
+}

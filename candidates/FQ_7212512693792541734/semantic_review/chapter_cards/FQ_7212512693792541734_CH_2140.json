@@ -1,0 +1,65 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_2140",
+  "chapter_no": 2140,
+  "chapter_key": "chapter_2140",
+  "title": "市委领导",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 167068,
+    "end_line": 167134
+  },
+  "version": "book06.semantic.v2.full_coverage",
+  "visibility": "author_visible",
+  "confidence": "pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "在正式任命后，主角获得比此前更广的扶贫工作职责，并加入春节治理工作；随后市政府会议和欢迎活动进一步体现不同场合中的地位，同时工作量明显增加。",
+  "protagonist_goal": "把新身份落实成具体的公共工作职责，而非停留在欢迎仪式。",
+  "protagonist_choice": "接受责任分区、主持工作部署并开展扶贫项目实地视察。",
+  "obstacle": "新权限带来更多责任与年末工作压力，欢迎活动还存在关系试探。",
+  "causal_chain": [
+    "新职位的职责范围得到明确",
+    "春节工作分区让主角承担具体区域责任",
+    "市政府会议的角色和座位改变",
+    "欢迎活动后继续主持部署与实地视察"
+  ],
+  "ending_change": "晋升兑现为明确职责和更多工作，下一阶段进入实际执行。",
+  "cost_or_constraint": "更大的权限伴随时间、工作量和公共责任；社交礼遇不能代替成果。",
+  "next_pressure": "新职务下的扶贫项目和春节治理需要兑现。",
+  "generalizable_rule_candidate": "晋升奖励必须同时显示权限变化、责任增加和具体任务，不将职位当作万能资源。",
+  "coverage_method": "full_source_chapter_read_first_pass",
+  "source_read_coverage": 1,
+  "source_lines_read": 67,
+  "source_chars_read": 2201,
+  "source_blocks": [
+    {
+      "start_line": 167068,
+      "end_line": 167134,
+      "status": "read_and_analyzed_first_pass"
+    }
+  ],
+  "evidence_refs": [
+    {
+      "start_line": 167070,
+      "end_line": 167090,
+      "abstract_evidence": "正式发言和新扶贫职责说明权责变化。"
+    },
+    {
+      "start_line": 167092,
+      "end_line": 167116,
+      "abstract_evidence": "责任分区和市政府部署将任命落实为工作。"
+    },
+    {
+      "start_line": 167118,
+      "end_line": 167130,
+      "abstract_evidence": "欢迎活动凸显关系压力，之后额外会议与项目视察体现工作成本。"
+    }
+  ],
+  "not_for_training": true
+}

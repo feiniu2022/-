@@ -1,0 +1,65 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_2131",
+  "chapter_no": 2131,
+  "chapter_key": "chapter_2131",
+  "title": "你想要儿子还是女儿？",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 166285,
+    "end_line": 166385
+  },
+  "version": "book06.semantic.v2.full_coverage",
+  "visibility": "author_visible",
+  "confidence": "pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "照护康复中的前伴侣时，主角察觉另一位朋友的妊娠和照护负担。朋友决定返回城市照顾自己和孩子，留下关于孩子身份与感情的含蓄信息。随后主角调整照护安排，意外接到组织谈话通知。",
+  "protagonist_goal": "让两位朋友的健康与自主决定都受到尊重，同时安排各自接下来的生活。",
+  "protagonist_choice": "劝孕期朋友停止长期陪护、恢复自己的日程；与当事人确认后留下可信的照护安排。",
+  "obstacle": "照护时间长、孕期生活与康复需要冲突；私人信息并不透明。",
+  "causal_chain": [
+    "连续照护产生新的个人负担",
+    "主角与朋友协商返程和后续照护",
+    "朋友提出未来孩子的命名支持但未解释其完整意图",
+    "下山途中组织通知打断原返程计划"
+  ],
+  "ending_change": "照护安排转入分工，私人信息留下未解疑点，主角面临紧急公务。",
+  "cost_or_constraint": "主角不能同时陪伴所有人，照护需要委托；孩子的身份暗示不能当成已确认事实。",
+  "next_pressure": "任命程序改变行程，私人照护线暂时悬置。",
+  "generalizable_rule_candidate": "让照护对象拥有生活选择；把角色未明说的私人信息标为未知，并用任务中断引出下一章。",
+  "coverage_method": "full_source_chapter_read_first_pass",
+  "source_read_coverage": 1,
+  "source_lines_read": 101,
+  "source_chars_read": 2309,
+  "source_blocks": [
+    {
+      "start_line": 166285,
+      "end_line": 166385,
+      "status": "read_and_analyzed_first_pass"
+    }
+  ],
+  "evidence_refs": [
+    {
+      "start_line": 166287,
+      "end_line": 166315,
+      "abstract_evidence": "长期照护、孕期变化与返城安排形成实际冲突。"
+    },
+    {
+      "start_line": 166317,
+      "end_line": 166363,
+      "abstract_evidence": "孩子未来安排和命名请求留下明确但不确定的信息差。"
+    },
+    {
+      "start_line": 166367,
+      "end_line": 166381,
+      "abstract_evidence": "照护被交接，紧急公务通知改变行程。"
+    }
+  ],
+  "not_for_training": true
+}
