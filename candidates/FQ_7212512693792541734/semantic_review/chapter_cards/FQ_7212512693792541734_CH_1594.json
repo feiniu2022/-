@@ -1,0 +1,36 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_1594",
+  "chapter_no": 1594,
+  "chapter_key": "chapter_1594",
+  "title": "栽赃陷害",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 120886,
+    "end_line": 120970
+  },
+  "version": "book06.semantic.v2",
+  "visibility": "author_visible",
+  "confidence": "limited_pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "罗毅质问调查权限，李海峰以刘小平命令自辩，程序正当性成为核心冲突。",
+  "protagonist_goal": "处理“栽赃陷害”对应的调查反转、组织调整或治理责任",
+  "protagonist_choice": "以独立证据和程序核验回应调查",
+  "obstacle": "罗毅质问调查权限",
+  "causal_chain": [
+    "罗毅质问调查权限",
+    "以独立证据和程序核验回应调查",
+    "程序正当性成为核心冲突"
+  ],
+  "ending_change": "程序正当性成为核心冲突",
+  "cost_or_constraint": "本章选择带来程序、组织或治理代价，需以后续证据核验",
+  "next_pressure": "下一章继续处理组织重建、廉政线或新治理目标",
+  "generalizable_rule_candidate": "把调查反转落实为可审计的组织与治理变化，避免只以胜负收尾",
+  "not_for_training": true
+}
