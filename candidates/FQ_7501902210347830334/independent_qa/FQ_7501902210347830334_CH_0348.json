@@ -1,0 +1,98 @@
+{
+  "qa_type": "independent_qa",
+  "qa_version": "independent_qa_v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0348",
+  "chapter_no": 348,
+  "chapter_title": "第348章 冒险",
+  "status": "needs_revision",
+  "training_eligible": false,
+  "original_card_untouched": true,
+  "source": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "line_range": [
+      31994,
+      32096
+    ],
+    "source_refs_boundary": {
+      "status": "verified",
+      "evidence": "章节首行=31994、末行=32096；与授权源main blob一致，范围未跨章。"
+    }
+  },
+  "compared_records": {
+    "candidate_card_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0348.json",
+    "candidate_card_baseline_commit": "82266daaec39b7c485336137d59fae60a742d790",
+    "primary_audit_path": "candidates/FQ_7501902210347830334/semantic_review/chapter_audits/FQ_7501902210347830334_CH_0348.json",
+    "primary_audit_status": "primary_source_evidence_audit",
+    "primary_audit_semantic_match": "supported_by_source_context",
+    "primary_audit_commit": "82266daaec39b7c485336137d59fae60a742d790"
+  },
+  "field_evidence": {
+    "perspective_or_decision_owner": {
+      "status": "supported",
+      "evidence": "李修远／张俊材／李博阳"
+    },
+    "protagonist_and_action": {
+      "status": "supported",
+      "evidence": "决定先查田氏兄弟公司与朱威的工商注册关系，并暗示张俊材若发现关联应采取冒险行动；随后接受杨少妇交付住房钥匙；在综合科欢迎宴提前离场，发现王志涛被下属灌醉后让李博阳代为结账并关注。"
+    },
+    "obstacle_or_resistance": {
+      "status": "supported",
+      "evidence": "工程公司大线牵连可能太大，朱威关联只能从煤林村项目切入；张俊材必须承担调查风险；王志涛被下属灌醉且还要去买单，暴露乡镇管理问题。"
+    },
+    "action_reaction": {
+      "status": "supported",
+      "evidence": "李修远避开直接调查大工程，选择低位但有项目价值的注册线索；把住房钥匙收下；面对王志涛醉酒不继续饮宴，安排李博阳善后。"
+    },
+    "gain_cost": {
+      "status": "supported",
+      "evidence": "收益是住房正式可用、调查方向更聚焦、综合科聚餐关系维持；代价是张俊材可能触碰敏感利益，王志涛的基层威信问题暂未解决，李修远需持续关注。"
+    },
+    "relationship_change": {
+      "status": "supported",
+      "evidence": "张俊材接受冒险并无退路；杨少妇以周到日用品巩固合作；综合科新人更敬畏李修远；王志涛与下属关系明显失衡。"
+    },
+    "information_change": {
+      "status": "supported",
+      "evidence": "李修远知道注册线索可能影响局长竞争但尚无结果；他知道王志涛被灌醉和让领导买单的异常，却还不知道具体动机。"
+    },
+    "ending_change": {
+      "status": "supported",
+      "evidence": "王志涛醉醺醺要跟随李修远去结账，李修远尚未弄清经发办聚餐真相。"
+    },
+    "next_pressure": {
+      "status": "supported",
+      "evidence": "李博阳需结账并观察王志涛；吴依依将从政治角度解释乡镇下属为何压制年轻主任。"
+    },
+    "character_knowledge_scope": {
+      "status": "supported",
+      "evidence": "李修远知道调查方向和醉酒异常；王志涛只觉得自己能走、要送人；包厢年轻人知道王志涛喝多但不知李修远后续判断。"
+    },
+    "future_information_leakage": {
+      "status": "none_detected",
+      "evidence": "复核该章完整授权源及相邻章节边界；未把后续结果当成本章已发生事实。"
+    },
+    "reversal_or_out_of_order": {
+      "status": "none_detected",
+      "evidence": "章节首行=31994、末行=32096；章节边界闭合，无倒置或跨章拼接。"
+    },
+    "source_refs_boundary": {
+      "status": "verified",
+      "evidence": "章节首行=31994、末行=32096；与授权源main blob一致，范围未跨章。"
+    }
+  },
+  "candidate_card_gaps": [
+    "首轮chapter_card主要由章名和通用模板占位，未准确记录本章主动选择/行动反应、具体阻力、收益与代价、关系和信息变化、章末状态、下一压力、角色知情边界。"
+  ],
+  "primary_audit_notes": [
+    "章末不能把王志涛问题写成已解决，也不能把煤林村注册查证写成完成。"
+  ],
+  "decision": {
+    "reason": "授权源行范围与candidate source_refs一致且章节边界闭合；首轮结构卡仍是章名驱动的泛化占位，未覆盖本次要求的完整字段，因此标记needs_revision，不修改原卡，不进入训练库。",
+    "source_conflict": false,
+    "failure": false
+  }
+}
