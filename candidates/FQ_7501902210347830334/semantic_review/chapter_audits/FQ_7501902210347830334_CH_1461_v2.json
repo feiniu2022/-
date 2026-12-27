@@ -1,0 +1,56 @@
+{
+  "schema_version": "semantic_chapter_card.v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_1461",
+  "chapter_no": 1461,
+  "chapter_title": "提前摸底",
+  "source_refs": [
+    {
+      "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+      "source_blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+      "start_line": 122525,
+      "end_line": 122602,
+      "read_scope": "full_nonblank_lines"
+    }
+  ],
+  "chapter_goal": "在等待二老疏通关系时先行准备向阳村周边的土地和资产底数",
+  "protagonist_desire": "高铁站一旦落地，龙挂沟乡能立刻承接配套建设和利益安排",
+  "protagonist_choice": "不向县里透露高铁计划，命曲辉、陆平野以普查名义测绘红线内房屋、树木、水井和青苗",
+  "obstacle": "计划仍未正式确定，摸底泄露会引发抢建和利益博弈",
+  "opposing_force": "跨县项目不确定性、征地拆迁风险和内部保密",
+  "actions": [
+    "不向县里透露高铁计划，命曲辉、陆平野以普查名义测绘红线内房屋、树木、水井和青苗",
+    "核对本章涉及的人员、手续或现场变化",
+    "依据本章结果安排下一步"
+  ],
+  "reactions": [
+    "曲辉理解意图，陆平野接受秘密任务并保证完成"
+  ],
+  "turning_point": "情感游说转为可执行的土地准备，站址计划进入基层行政动作",
+  "gain": "提前掌握可能的配套征地资料和可信执行班底",
+  "cost": "若站址不成，摸底可能引发质疑或被视为越权",
+  "relationship_changes": [
+    "李修远进一步信任曲辉、陆平野并考验其保密性"
+  ],
+  "information_changes": [
+    "红线内资产清册可为未来征地谈判提供底数，但非正式法定证据"
+  ],
+  "character_state_changes": [
+    "李修远在等待外援时仍保持主动和风险准备"
+  ],
+  "foreshadowing_created": [
+    "西燕县将公开推进城东征地，形成对照"
+  ],
+  "foreshadowing_resolved": [],
+  "world_rules_used": [
+    "体制内人情、行政资源与基层财政约束共同决定项目和晋升"
+  ],
+  "ending_change": "提前掌握可能的配套征地资料和可信执行班底",
+  "next_pressure": "观察林海洲公开推进城东站和对跨县道路的态度",
+  "confidence": 0.9,
+  "status": "candidate_first_pass",
+  "independent_review": "pending",
+  "human_approved": false,
+  "training_eligible": false,
+  "notes": "完整非空正文首轮候选；本章正文非空行38（含标题39）；不是独立二审，不进入正式训练库。"
+}

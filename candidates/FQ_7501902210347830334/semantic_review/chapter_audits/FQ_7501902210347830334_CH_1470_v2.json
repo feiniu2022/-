@@ -1,0 +1,56 @@
+{
+  "schema_version": "semantic_chapter_card.v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_1470",
+  "chapter_no": 1470,
+  "chapter_title": "这就说通了",
+  "source_refs": [
+    {
+      "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+      "source_blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+      "start_line": 123260,
+      "end_line": 123325,
+      "read_scope": "full_nonblank_lines"
+    }
+  ],
+  "chapter_goal": "收束林海洲的拒绝冲动并揭开李修远红色教育布局的真实目的",
+  "protagonist_desire": "确保西燕县不因县长情绪而放弃高铁站，让林海洲接受既成事实",
+  "protagonist_choice": "假意劝林海洲不要放弃站址，离开后由郑逸飞说明黄老是老领导、革命老前辈",
+  "obstacle": "林海洲被抢走政绩并公开前期抢跑，情绪几近失控",
+  "opposing_force": "县长的体面、公告反噬与对李修远的旧怨",
+  "actions": [
+    "假意劝林海洲不要放弃站址，离开后由郑逸飞说明黄老是老领导、革命老前辈",
+    "核对本章涉及的人员、手续或现场变化",
+    "依据本章结果安排下一步"
+  ],
+  "reactions": [
+    "林海洲从拒绝转为无奈，听到老区关系后把红色教育识别为站址铺垫"
+  ],
+  "turning_point": "林海洲把此前所有红色教育事件重新解释为李修远的‘项庄舞剑’",
+  "gain": "西燕县被迫接受向阳村站址，李修远的布局完成闭环",
+  "cost": "林海洲的敌意升级，后续可能报复；项目仍有漫长建设风险",
+  "relationship_changes": [
+    "林海洲把李修远视为处心积虑的政治对手"
+  ],
+  "information_changes": [
+    "黄老曾在龙挂沟乡战斗并任省发改委老领导；红色教育为关系铺垫"
+  ],
+  "character_state_changes": [
+    "李修远以一次情感和制度双重布局改变县域项目"
+  ],
+  "foreshadowing_created": [
+    "林海洲将带着失去政绩的屈辱回县善后"
+  ],
+  "foreshadowing_resolved": [],
+  "world_rules_used": [
+    "体制内人情、行政资源与基层财政约束共同决定项目和晋升"
+  ],
+  "ending_change": "西燕县被迫接受向阳村站址，李修远的布局完成闭环",
+  "next_pressure": "处理城东公告、征地和西燕县内部反弹",
+  "confidence": 0.9,
+  "status": "candidate_first_pass",
+  "independent_review": "pending",
+  "human_approved": false,
+  "training_eligible": false,
+  "notes": "完整非空正文首轮候选；本章正文非空行32（含标题33）；不是独立二审，不进入正式训练库。"
+}

@@ -1,0 +1,56 @@
+{
+  "schema_version": "semantic_chapter_card.v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_1456",
+  "chapter_no": 1456,
+  "chapter_title": "备选都不够格",
+  "source_refs": [
+    {
+      "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+      "source_blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+      "start_line": 122120,
+      "end_line": 122207,
+      "read_scope": "full_nonblank_lines"
+    }
+  ],
+  "chapter_goal": "带二老偶然撞见向阳村高铁勘察现场，制造站址话题",
+  "protagonist_desire": "让二老在不被直接求助的情况下主动看见高铁机会",
+  "protagonist_choice": "祭扫后引导二老从黄土沟走向东大地，并在坡上观察对面向阳村勘察",
+  "obstacle": "雨后道路泥泞、老人安全和直接跨县介入容易显得功利",
+  "opposing_force": "向阳村条件差且西燕县只将其列为备选",
+  "actions": [
+    "祭扫后引导二老从黄土沟走向东大地，并在坡上观察对面向阳村勘察",
+    "核对本章涉及的人员、手续或现场变化",
+    "依据本章结果安排下一步"
+  ],
+  "reactions": [
+    "省发改委郑逸飞当场批评向阳村不够建站；林海洲难堪"
+  ],
+  "turning_point": "二老在现场亲眼看到高铁站选址争议，李修远获得自然切入点",
+  "gain": "为二老理解高铁对龙挂沟乡的意义并介入争取创造场景",
+  "cost": "需在不暴露布局的情况下掌握情绪和话题节奏",
+  "relationship_changes": [
+    "李修远与二老从情感交流进入共同解决发展问题"
+  ],
+  "information_changes": [
+    "向阳村勘察现场紧邻东大地；郑逸飞认为即便备选也不够格"
+  ],
+  "character_state_changes": [
+    "李修远把清明活动收束到具体的交通发展机会"
+  ],
+  "foreshadowing_created": [
+    "二老将追问高铁站并考虑使用关系"
+  ],
+  "foreshadowing_resolved": [],
+  "world_rules_used": [
+    "体制内人情、行政资源与基层财政约束共同决定项目和晋升"
+  ],
+  "ending_change": "为二老理解高铁对龙挂沟乡的意义并介入争取创造场景",
+  "next_pressure": "顺势让二老听到向阳村可能建站的消息",
+  "confidence": 0.9,
+  "status": "candidate_first_pass",
+  "independent_review": "pending",
+  "human_approved": false,
+  "training_eligible": false,
+  "notes": "完整非空正文首轮候选；本章正文非空行43（含标题44）；不是独立二审，不进入正式训练库。"
+}

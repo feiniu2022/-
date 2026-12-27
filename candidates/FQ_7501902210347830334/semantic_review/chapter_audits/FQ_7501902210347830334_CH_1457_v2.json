@@ -1,0 +1,56 @@
+{
+  "schema_version": "semantic_chapter_card.v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_1457",
+  "chapter_no": 1457,
+  "chapter_title": "太好了",
+  "source_refs": [
+    {
+      "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+      "source_blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+      "start_line": 122209,
+      "end_line": 122282,
+      "read_scope": "full_nonblank_lines"
+    }
+  ],
+  "chapter_goal": "让二老把向阳村高铁站当作龙挂沟乡的重大机会",
+  "protagonist_desire": "在不主动求人情况下让二老先产生为乡里争取的愿望",
+  "protagonist_choice": "假装刚听说站址，装出激动并让杨永新只说到重新选址便停下",
+  "obstacle": "杨永新容易多说或少说，现场隔着两县且林海洲可能察觉",
+  "opposing_force": "站址只是备选且西燕县真正首选城东地块",
+  "actions": [
+    "假装刚听说站址，装出激动并让杨永新只说到重新选址便停下",
+    "核对本章涉及的人员、手续或现场变化",
+    "依据本章结果安排下一步"
+  ],
+  "reactions": [
+    "黄天阔、周光华被李修远的激动感染，主动追问高铁意义"
+  ],
+  "turning_point": "偶遇变成二老主动关注的公共发展议题",
+  "gain": "成功把站址话题植入二老的情感和发展判断",
+  "cost": "表演痕迹和杨永新失控可能暴露李修远早有布局",
+  "relationship_changes": [
+    "二老开始把高铁站视为自己也应关心的老区事务"
+  ],
+  "information_changes": [
+    "向阳村是西燕县重新选址的一个备选点；城东是主要方案"
+  ],
+  "character_state_changes": [
+    "李修远进入借势而不明求的关键阶段"
+  ],
+  "foreshadowing_created": [
+    "二老将质疑选址概率并等待李修远说明"
+  ],
+  "foreshadowing_resolved": [],
+  "world_rules_used": [
+    "体制内人情、行政资源与基层财政约束共同决定项目和晋升"
+  ],
+  "ending_change": "成功把站址话题植入二老的情感和发展判断",
+  "next_pressure": "阐释高铁对龙挂沟乡的作用，再制造落差",
+  "confidence": 0.9,
+  "status": "candidate_first_pass",
+  "independent_review": "pending",
+  "human_approved": false,
+  "training_eligible": false,
+  "notes": "完整非空正文首轮候选；本章正文非空行36（含标题37）；不是独立二审，不进入正式训练库。"
+}

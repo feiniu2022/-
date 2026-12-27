@@ -1,0 +1,56 @@
+{
+  "schema_version": "semantic_chapter_card.v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_1454",
+  "chapter_no": 1454,
+  "chapter_title": "李修远忙什么呢？",
+  "source_refs": [
+    {
+      "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+      "source_blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+      "start_line": 121946,
+      "end_line": 122021,
+      "read_scope": "full_nonblank_lines"
+    }
+  ],
+  "chapter_goal": "摸清李修远近期动向并判断他是否影响县长竞争",
+  "protagonist_desire": "谷凡蕾想确认李修远是否站到王启东一边并评估云彦昌的态度",
+  "protagonist_choice": "吴依依调查借车、红色教育和李修远在县里的接触，同时李修远拒绝清明回家参加家祭",
+  "obstacle": "信息不完整，县长竞争者都在暗中拉关系，李修远行踪在乡里",
+  "opposing_force": "县长人选未定和跨层级政治影响力",
+  "actions": [
+    "吴依依调查借车、红色教育和李修远在县里的接触，同时李修远拒绝清明回家参加家祭",
+    "核对本章涉及的人员、手续或现场变化",
+    "依据本章结果安排下一步"
+  ],
+  "reactions": [
+    "谷凡蕾决定让县政府以后多支持李修远；吴依依意识到其影响已超出正科级"
+  ],
+  "turning_point": "李修远的乡镇行动被县城政治圈视为不可忽略的变量",
+  "gain": "县政府一侧释放对龙挂沟乡的支持意向",
+  "cost": "李修远必须继续守密，暂不能向县内朋友透露高铁计划",
+  "relationship_changes": [
+    "谷凡蕾对李修远保持关注并倾向提供便利"
+  ],
+  "information_changes": [
+    "李修远借县委车辆接待老同志；谷凡蕾竞争县长需顾及云彦昌"
+  ],
+  "character_state_changes": [
+    "李修远虽远离县城却扩大了政治辐射"
+  ],
+  "foreshadowing_created": [
+    "清明活动将把他的公开形象进一步放大"
+  ],
+  "foreshadowing_resolved": [],
+  "world_rules_used": [
+    "体制内人情、行政资源与基层财政约束共同决定项目和晋升"
+  ],
+  "ending_change": "县政府一侧释放对龙挂沟乡的支持意向",
+  "next_pressure": "完成清明祭扫并将二老的革命记忆落到乡里未来",
+  "confidence": 0.9,
+  "status": "candidate_first_pass",
+  "independent_review": "pending",
+  "human_approved": false,
+  "training_eligible": false,
+  "notes": "完整非空正文首轮候选；本章正文非空行37（含标题38）；不是独立二审，不进入正式训练库。"
+}

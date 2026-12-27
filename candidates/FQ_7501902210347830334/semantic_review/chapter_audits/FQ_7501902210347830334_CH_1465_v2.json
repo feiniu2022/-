@@ -1,0 +1,56 @@
+{
+  "schema_version": "semantic_chapter_card.v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_1465",
+  "chapter_no": 1465,
+  "chapter_title": "有点变故",
+  "source_refs": [
+    {
+      "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+      "source_blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+      "start_line": 122833,
+      "end_line": 122920,
+      "read_scope": "full_nonblank_lines"
+    }
+  ],
+  "chapter_goal": "承受省发改委迟迟不接待带来的不确定性并保持城东方案的优势",
+  "protagonist_desire": "林海洲想把已做的城东前期工作和公告顺利推出",
+  "protagonist_choice": "等待郑逸飞解释变动，同时用项目波折自我安慰，直到看见李修远车辆进入省发改委",
+  "obstacle": "郑逸飞只说有变动不说明原因，内部领导迟迟不见面",
+  "opposing_force": "省级决策黑箱与林海洲的先斩后奏",
+  "actions": [
+    "等待郑逸飞解释变动，同时用项目波折自我安慰，直到看见李修远车辆进入省发改委",
+    "核对本章涉及的人员、手续或现场变化",
+    "依据本章结果安排下一步"
+  ],
+  "reactions": [
+    "林海洲焦虑、王安与王超察觉不对；李修远出现带来更强预感"
+  ],
+  "turning_point": "城东方案从自信确定转为悬而未决，李修远登场成为反转信号",
+  "gain": "悬念明确落在李修远与老人的省城会合",
+  "cost": "林海洲前期公告和征地动作可能成为反噬证据",
+  "relationship_changes": [
+    "林海洲对李修远的敌意和戒备重新升高"
+  ],
+  "information_changes": [
+    "郑逸飞称选址有变动但未说不合格；李修远车辆进入省发改委"
+  ],
+  "character_state_changes": [
+    "林海洲从掌控全局转入被动等待"
+  ],
+  "foreshadowing_created": [
+    "省级领导将先接待黄老，再决定站址"
+  ],
+  "foreshadowing_resolved": [],
+  "world_rules_used": [
+    "体制内人情、行政资源与基层财政约束共同决定项目和晋升"
+  ],
+  "ending_change": "悬念明确落在李修远与老人的省城会合",
+  "next_pressure": "让林海洲看见李修远依靠的老同志并失去信息优势",
+  "confidence": 0.9,
+  "status": "candidate_first_pass",
+  "independent_review": "pending",
+  "human_approved": false,
+  "training_eligible": false,
+  "notes": "完整非空正文首轮候选；本章正文非空行43（含标题44）；不是独立二审，不进入正式训练库。"
+}

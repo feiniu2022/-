@@ -1,0 +1,56 @@
+{
+  "schema_version": "semantic_chapter_card.v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_1455",
+  "chapter_no": 1455,
+  "chapter_title": "清明寄哀思，青山悼英魂",
+  "source_refs": [
+    {
+      "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+      "source_blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+      "start_line": 122023,
+      "end_line": 122118,
+      "read_scope": "full_nonblank_lines"
+    }
+  ],
+  "chapter_goal": "用清明祭扫和学生宣誓把二老的革命记忆转化为发展责任",
+  "protagonist_desire": "让二老和学生在先烈遗址形成共同的信念承诺",
+  "protagonist_choice": "带二老、学生到黄土沟战斗遗址献花、讲话并组织庄重宣誓",
+  "obstacle": "细雨、老人年迈和历史伤痛使活动需要谨慎照护",
+  "opposing_force": "现实贫困与牺牲记忆之间的情绪张力",
+  "actions": [
+    "带二老、学生到黄土沟战斗遗址献花、讲话并组织庄重宣誓",
+    "核对本章涉及的人员、手续或现场变化",
+    "依据本章结果安排下一步"
+  ],
+  "reactions": [
+    "二老在学生誓言和纪念碑前失声落泪，确认牺牲值得"
+  ],
+  "turning_point": "红色教育从礼堂课堂升级为遗址上的代际承诺",
+  "gain": "二老彻底认同李修远守护老区、发展家乡的使命叙事",
+  "cost": "李修远承担继续兑现先辈与乡亲期待的压力",
+  "relationship_changes": [
+    "二老把李修远视作可托付家乡后辈的年轻干部"
+  ],
+  "information_changes": [
+    "黄土沟有战斗遗址；学生宣誓将红色血脉与学习生活相连"
+  ],
+  "character_state_changes": [
+    "李修远完成情感动员的核心铺垫"
+  ],
+  "foreshadowing_created": [
+    "二老将继续考察村庄并成为潜在外部关系"
+  ],
+  "foreshadowing_resolved": [],
+  "world_rules_used": [
+    "体制内人情、行政资源与基层财政约束共同决定项目和晋升"
+  ],
+  "ending_change": "二老彻底认同李修远守护老区、发展家乡的使命叙事",
+  "next_pressure": "在祭扫后让二老看见道路困境和高铁机会",
+  "confidence": 0.9,
+  "status": "candidate_first_pass",
+  "independent_review": "pending",
+  "human_approved": false,
+  "training_eligible": false,
+  "notes": "完整非空正文首轮候选；本章正文非空行47（含标题48）；不是独立二审，不进入正式训练库。"
+}

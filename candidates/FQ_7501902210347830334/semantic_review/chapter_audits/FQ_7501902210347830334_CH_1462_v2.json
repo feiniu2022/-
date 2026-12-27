@@ -1,0 +1,56 @@
+{
+  "schema_version": "semantic_chapter_card.v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_1462",
+  "chapter_no": 1462,
+  "chapter_title": "这个名字好",
+  "source_refs": [
+    {
+      "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+      "source_blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+      "start_line": 122604,
+      "end_line": 122671,
+      "read_scope": "full_nonblank_lines"
+    }
+  ],
+  "chapter_goal": "对照西燕县公开抢跑的征地动作，保护自己的隐蔽布局",
+  "protagonist_desire": "让龙挂沟乡在不暴露站址意图的情况下保留谈判底牌",
+  "protagonist_choice": "一边准备两套发展规划，一边以高调普查掩护摸底；林海洲则把城东地块交给王安推进",
+  "obstacle": "西燕县公开动作引发抢建、补种和舆论，且林海洲会追查李修远",
+  "opposing_force": "林海洲的政绩冲动与两县利益冲突",
+  "actions": [
+    "一边准备两套发展规划，一边以高调普查掩护摸底；林海洲则把城东地块交给王安推进",
+    "核对本章涉及的人员、手续或现场变化",
+    "依据本章结果安排下一步"
+  ],
+  "reactions": [
+    "王安被迫承接快、稳、安全的征地任务；林海洲确认李修远尚未找他"
+  ],
+  "turning_point": "两县形成明暗两种推进节奏：西燕抢跑、龙挂沟暗备",
+  "gain": "保留第二套发展计划和向阳村配套数据，未被林海洲识破",
+  "cost": "隐蔽推进依赖少数可信干部，且容易被跨县政治牵连",
+  "relationship_changes": [
+    "林海洲与王安形成推进城东站的利益绑定"
+  ],
+  "information_changes": [
+    "城东已开始高调摸排并出现临建、补种；林海洲未同意道路恢复"
+  ],
+  "character_state_changes": [
+    "李修远由争取站址转入站址落地前的资源预置"
+  ],
+  "foreshadowing_created": [
+    "林海洲会继续打听李修远并安排省城汇报"
+  ],
+  "foreshadowing_resolved": [],
+  "world_rules_used": [
+    "体制内人情、行政资源与基层财政约束共同决定项目和晋升"
+  ],
+  "ending_change": "保留第二套发展计划和向阳村配套数据，未被林海洲识破",
+  "next_pressure": "通过黎瑶试探外部动向并等待二老消息",
+  "confidence": 0.9,
+  "status": "candidate_first_pass",
+  "independent_review": "pending",
+  "human_approved": false,
+  "training_eligible": false,
+  "notes": "完整非空正文首轮候选；本章正文非空行33（含标题34）；不是独立二审，不进入正式训练库。"
+}

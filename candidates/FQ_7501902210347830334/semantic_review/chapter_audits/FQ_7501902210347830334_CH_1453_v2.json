@@ -1,0 +1,56 @@
+{
+  "schema_version": "semantic_chapter_card.v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_1453",
+  "chapter_no": 1453,
+  "chapter_title": "黔驴技穷了",
+  "source_refs": [
+    {
+      "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+      "source_blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+      "start_line": 121867,
+      "end_line": 121944,
+      "read_scope": "full_nonblank_lines"
+    }
+  ],
+  "chapter_goal": "让二老亲眼看到龙挂沟乡的贫困，同时稳住李修远的乐观发展叙事",
+  "protagonist_desire": "把乡亲的真实困境转化为二老对老区发展的责任感",
+  "protagonist_choice": "陪二老走访土窑洞和村庄，解释旅游农业与交通规划，并让林海洲误判自己无计可施",
+  "obstacle": "贫困场景沉重，二老容易悲观；林海洲在另一边嘲讽红色教育",
+  "opposing_force": "乡里资源匮乏与林海洲的敌意判断",
+  "actions": [
+    "陪二老走访土窑洞和村庄，解释旅游农业与交通规划，并让林海洲误判自己无计可施",
+    "核对本章涉及的人员、手续或现场变化",
+    "依据本章结果安排下一步"
+  ],
+  "reactions": [
+    "二老被乡亲送出的鸡蛋和小米触动；林海洲把活动当作黔驴技穷"
+  ],
+  "turning_point": "贫困与热情同时成为二老必须回应的情感压力",
+  "gain": "二老对龙挂沟乡形成具体而非抽象的牵挂",
+  "cost": "李修远需要继续承担乡里发展承诺，不能只靠精神动员",
+  "relationship_changes": [
+    "二老与乡亲之间建立了超越礼节的情感联系"
+  ],
+  "information_changes": [
+    "村庄土窑洞和危房普遍；林海洲认为红色教育不能替代项目"
+  ],
+  "character_state_changes": [
+    "李修远将外界嘲讽转为对二老的反向证明"
+  ],
+  "foreshadowing_created": [
+    "清明节祭扫将把红色记忆和乡里贫困并置"
+  ],
+  "foreshadowing_resolved": [],
+  "world_rules_used": [
+    "体制内人情、行政资源与基层财政约束共同决定项目和晋升"
+  ],
+  "ending_change": "二老对龙挂沟乡形成具体而非抽象的牵挂",
+  "next_pressure": "用清明祭扫把二老和学生的情感推向高潮",
+  "confidence": 0.9,
+  "status": "candidate_first_pass",
+  "independent_review": "pending",
+  "human_approved": false,
+  "training_eligible": false,
+  "notes": "完整非空正文首轮候选；本章正文非空行38（含标题39）；不是独立二审，不进入正式训练库。"
+}

@@ -1,0 +1,56 @@
+{
+  "schema_version": "semantic_chapter_card.v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_1469",
+  "chapter_no": 1469,
+  "chapter_title": "请放心，我们绝对配合",
+  "source_refs": [
+    {
+      "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+      "source_blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+      "start_line": 123179,
+      "end_line": 123258,
+      "read_scope": "full_nonblank_lines"
+    }
+  ],
+  "chapter_goal": "在站址被定向阳村后迫使西燕县接受跨县配套合作",
+  "protagonist_desire": "确保向阳村面积不足等技术问题由东大地和龙挂沟乡配合解决",
+  "protagonist_choice": "面对林海洲质疑时主动承诺提供东大地土地和配套协作",
+  "obstacle": "林海洲认为站址损害西燕县利益并引用专家此前的否定意见",
+  "opposing_force": "县长的政绩损失、地方利益与高铁站技术条件",
+  "actions": [
+    "面对林海洲质疑时主动承诺提供东大地土地和配套协作",
+    "核对本章涉及的人员、手续或现场变化",
+    "依据本章结果安排下一步"
+  ],
+  "reactions": [
+    "林海洲气恼无言；郑逸飞用‘站仍属西燕县’安抚但反而加重其屈辱"
+  ],
+  "turning_point": "李修远把站址反转为龙挂沟乡的土地与配套责任",
+  "gain": "解决向阳村面积不足的现实障碍并锁定龙挂沟乡参与权",
+  "cost": "龙挂沟乡将承担土地、道路和配套投入，不能只享受红利",
+  "relationship_changes": [
+    "李修远与林海洲公开形成站址和利益对立"
+  ],
+  "information_changes": [
+    "东大地可补足站场及配套；西燕县仍是名义建设方"
+  ],
+  "character_state_changes": [
+    "李修远将项目控制力转成地方资源承诺"
+  ],
+  "foreshadowing_created": [
+    "林海洲将试图反悔或向市县解释这场反转"
+  ],
+  "foreshadowing_resolved": [],
+  "world_rules_used": [
+    "体制内人情、行政资源与基层财政约束共同决定项目和晋升"
+  ],
+  "ending_change": "解决向阳村面积不足的现实障碍并锁定龙挂沟乡参与权",
+  "next_pressure": "在郑逸飞办公室收束争执并解释老人关系来源",
+  "confidence": 0.9,
+  "status": "candidate_first_pass",
+  "independent_review": "pending",
+  "human_approved": false,
+  "training_eligible": false,
+  "notes": "完整非空正文首轮候选；本章正文非空行39（含标题40）；不是独立二审，不进入正式训练库。"
+}

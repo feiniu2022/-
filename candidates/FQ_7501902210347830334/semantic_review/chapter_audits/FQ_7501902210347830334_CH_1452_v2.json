@@ -1,0 +1,56 @@
+{
+  "schema_version": "semantic_chapter_card.v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_1452",
+  "chapter_no": 1452,
+  "chapter_title": "千万不要不好意思",
+  "source_refs": [
+    {
+      "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+      "source_blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+      "start_line": 121796,
+      "end_line": 121865,
+      "read_scope": "full_nonblank_lines"
+    }
+  ],
+  "chapter_goal": "借红色教育后的交流展示龙挂沟乡的贫困与自救，并让二老主动提出帮助",
+  "protagonist_desire": "让二老理解乡里困难不是口号而是学生营养和交通现实",
+  "protagonist_choice": "顺势提蛋奶工程、学生校服和乡里贫困，反复劝二老不要为出面帮忙不好意思",
+  "obstacle": "二老担心来访给学生增加负担，李修远不能直接索要人情",
+  "opposing_force": "乡里财政贫困与求助分寸",
+  "actions": [
+    "顺势提蛋奶工程、学生校服和乡里贫困，反复劝二老不要为出面帮忙不好意思",
+    "核对本章涉及的人员、手续或现场变化",
+    "依据本章结果安排下一步"
+  ],
+  "reactions": [
+    "二老确认乡里确实困难并主动承诺可帮项目、资金与省级协调"
+  ],
+  "turning_point": "二老从被接待者转为愿为乡里承担责任的潜在助力",
+  "gain": "获得二老明确的可求助承诺，尤其是黄老的发改委渠道",
+  "cost": "李修远必须用真实发展行动证明这份求助不是利用老人",
+  "relationship_changes": [
+    "李修远和二老形成可直接开口的互信"
+  ],
+  "information_changes": [
+    "蛋奶试点由乡县共同出资；黄老可协助省发改委项目资金"
+  ],
+  "character_state_changes": [
+    "李修远把求助包装为老区和孩子的公共利益"
+  ],
+  "foreshadowing_created": [
+    "二老将观察更多村庄并进一步确认贫困"
+  ],
+  "foreshadowing_resolved": [],
+  "world_rules_used": [
+    "体制内人情、行政资源与基层财政约束共同决定项目和晋升"
+  ],
+  "ending_change": "获得二老明确的可求助承诺，尤其是黄老的发改委渠道",
+  "next_pressure": "带二老看村庄和发展规划，继续累积情感证据",
+  "confidence": 0.9,
+  "status": "candidate_first_pass",
+  "independent_review": "pending",
+  "human_approved": false,
+  "training_eligible": false,
+  "notes": "完整非空正文首轮候选；本章正文非空行34（含标题35）；不是独立二审，不进入正式训练库。"
+}

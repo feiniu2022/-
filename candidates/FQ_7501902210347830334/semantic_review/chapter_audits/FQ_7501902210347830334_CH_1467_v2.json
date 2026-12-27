@@ -1,0 +1,56 @@
+{
+  "schema_version": "semantic_chapter_card.v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_1467",
+  "chapter_no": 1467,
+  "chapter_title": "没必要和你汇报",
+  "source_refs": [
+    {
+      "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+      "source_blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+      "start_line": 123003,
+      "end_line": 123078,
+      "read_scope": "full_nonblank_lines"
+    }
+  ],
+  "chapter_goal": "拒绝林海洲对行程的盘问，进入省发改委和铁路局的核心会谈",
+  "protagonist_desire": "保持站址争取的主动与尊严，不给林海洲谈条件的机会",
+  "protagonist_choice": "称自己无须向西燕县长汇报，并应郑逸飞邀请陪黄老见王主任、项目副主任和铁路局孟局长",
+  "obstacle": "林海洲威胁道路项目并试图以县长身份压人",
+  "opposing_force": "跨县行政边界与林海洲的报复性谈判",
+  "actions": [
+    "称自己无须向西燕县长汇报，并应郑逸飞邀请陪黄老见王主任、项目副主任和铁路局孟局长",
+    "核对本章涉及的人员、手续或现场变化",
+    "依据本章结果安排下一步"
+  ],
+  "reactions": [
+    "林海洲无奈等待；孟局长因周老关系主动握手并留电话"
+  ],
+  "turning_point": "李修远从被盘问者转为省级项目会议参与者",
+  "gain": "获得铁路局明确的个人联络渠道并把向阳村方案带入核心决策",
+  "cost": "若方案失败，跨县冲突会全面升级",
+  "relationship_changes": [
+    "林海洲对李修远的恨意转为对其背后关系的恐惧"
+  ],
+  "information_changes": [
+    "铁路局垂直体系可绕开地方横向阻力；周老已提前打招呼"
+  ],
+  "character_state_changes": [
+    "李修远正式进入决定高铁站址的权力链"
+  ],
+  "foreshadowing_created": [
+    "领导会谈将以老区发展为理由支持向阳村"
+  ],
+  "foreshadowing_resolved": [],
+  "world_rules_used": [
+    "体制内人情、行政资源与基层财政约束共同决定项目和晋升"
+  ],
+  "ending_change": "获得铁路局明确的个人联络渠道并把向阳村方案带入核心决策",
+  "next_pressure": "向省级领导说明向阳村对龙挂沟乡的战略价值",
+  "confidence": 0.9,
+  "status": "candidate_first_pass",
+  "independent_review": "pending",
+  "human_approved": false,
+  "training_eligible": false,
+  "notes": "完整非空正文首轮候选；本章正文非空行37（含标题38）；不是独立二审，不进入正式训练库。"
+}

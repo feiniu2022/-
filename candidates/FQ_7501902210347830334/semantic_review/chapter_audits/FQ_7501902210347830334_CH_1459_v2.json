@@ -1,0 +1,56 @@
+{
+  "schema_version": "semantic_chapter_card.v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_1459",
+  "chapter_no": 1459,
+  "chapter_title": "没办法拒绝",
+  "source_refs": [
+    {
+      "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+      "source_blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+      "start_line": 122371,
+      "end_line": 122446,
+      "read_scope": "full_nonblank_lines"
+    }
+  ],
+  "chapter_goal": "让二老主动承诺用省发改委、铁路关系争取向阳村站址",
+  "protagonist_desire": "获得关系支持但保持自己不是索求人情的形象",
+  "protagonist_choice": "先拒绝悲观、宣称会自立寻找办法，待二老主动说出关系后立即接受并强调为乡亲而非个人",
+  "obstacle": "如果直接求助会显得利用老人，若过度推辞又会错过机会",
+  "opposing_force": "求助伦理、老人自尊和站址窗口期",
+  "actions": [
+    "先拒绝悲观、宣称会自立寻找办法，待二老主动说出关系后立即接受并强调为乡亲而非个人",
+    "核对本章涉及的人员、手续或现场变化",
+    "依据本章结果安排下一步"
+  ],
+  "reactions": [
+    "黄天阔、周光华主动承诺出面，李修远以公共利益接受"
+  ],
+  "turning_point": "关键人情由二老主动提出，李修远获得合法的外部推动力",
+  "gain": "锁定省发改委与铁路集团的具体关系渠道",
+  "cost": "以后必须回报二老信任并兑现站址方案",
+  "relationship_changes": [
+    "李修远与二老形成共同为老区奔波的同盟"
+  ],
+  "information_changes": [
+    "黄老熟悉省发改委；周老熟悉铁路系统；二老承诺可直接联系"
+  ],
+  "character_state_changes": [
+    "李修远完成从情感铺垫到关系动员的转折"
+  ],
+  "foreshadowing_created": [
+    "二老返省后将实际疏通关系，李修远需准备规划"
+  ],
+  "foreshadowing_resolved": [],
+  "world_rules_used": [
+    "体制内人情、行政资源与基层财政约束共同决定项目和晋升"
+  ],
+  "ending_change": "锁定省发改委与铁路集团的具体关系渠道",
+  "next_pressure": "用乡亲送礼进一步形成双向情感债",
+  "confidence": 0.9,
+  "status": "candidate_first_pass",
+  "independent_review": "pending",
+  "human_approved": false,
+  "training_eligible": false,
+  "notes": "完整非空正文首轮候选；本章正文非空行37（含标题38）；不是独立二审，不进入正式训练库。"
+}

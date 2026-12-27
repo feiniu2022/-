@@ -1,0 +1,56 @@
+{
+  "schema_version": "semantic_chapter_card.v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_1460",
+  "chapter_no": 1460,
+  "chapter_title": "一片心意",
+  "source_refs": [
+    {
+      "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+      "source_blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+      "start_line": 122448,
+      "end_line": 122523,
+      "read_scope": "full_nonblank_lines"
+    }
+  ],
+  "chapter_goal": "在二老离开前把乡亲特产变成双向奔赴的情感承诺",
+  "protagonist_desire": "让二老带着乡亲牵挂回去，从而更难置身事外",
+  "protagonist_choice": "劝二老收下小米和土鸡蛋，并安排魏保国表达秋季继续捎送的承诺",
+  "obstacle": "二老担心收下穷乡亲的食物等于占便宜，李修远需把收礼解释成尊重心意",
+  "opposing_force": "老人的清廉顾虑与乡亲的朴素热情",
+  "actions": [
+    "劝二老收下小米和土鸡蛋，并安排魏保国表达秋季继续捎送的承诺",
+    "核对本章涉及的人员、手续或现场变化",
+    "依据本章结果安排下一步"
+  ],
+  "reactions": [
+    "二老含泪收下特产，对高铁若不成将无颜面对乡亲产生压力"
+  ],
+  "turning_point": "外部关系支持与乡亲回赠形成情感上的双向责任",
+  "gain": "二老带着乡亲牵挂返程，承诺替老区奔波更坚定",
+  "cost": "站址失败将伤害二老与乡亲的共同期待",
+  "relationship_changes": [
+    "二老和龙挂沟乡形成类似家人的情感连接"
+  ],
+  "information_changes": [
+    "特产对乡亲是可换钱的家用；二老次日返省并准备联系铁路"
+  ],
+  "character_state_changes": [
+    "李修远把‘帮助乡里’固化为二老的情感义务"
+  ],
+  "foreshadowing_created": [
+    "返省后高铁关系落实，李修远需暗中准备征地摸底"
+  ],
+  "foreshadowing_resolved": [],
+  "world_rules_used": [
+    "体制内人情、行政资源与基层财政约束共同决定项目和晋升"
+  ],
+  "ending_change": "二老带着乡亲牵挂返程，承诺替老区奔波更坚定",
+  "next_pressure": "回县后立刻布局向阳村周边资源和征地数据",
+  "confidence": 0.9,
+  "status": "candidate_first_pass",
+  "independent_review": "pending",
+  "human_approved": false,
+  "training_eligible": false,
+  "notes": "完整非空正文首轮候选；本章正文非空行37（含标题38）；不是独立二审，不进入正式训练库。"
+}
