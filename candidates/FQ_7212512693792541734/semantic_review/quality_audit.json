@@ -1,0 +1,45 @@
+{
+  "schema_version": "semantic_review_report.v1",
+  "book_id": "FQ_7212512693792541734",
+  "scope": {
+    "chapters": "1-30",
+    "count": 30,
+    "source_repository": "feiniu2022/fanqie-novel-fulltext",
+    "source_ref": "5b1f8a5773e67ddb0aa11c18eef9ae29d080eef7",
+    "source_blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "existing_structural_cards_reused": true,
+    "structural_cards_regenerated": false
+  },
+  "review": {
+    "semantic_cards_written": 30,
+    "semantic_review_status": "completed",
+    "reviewer": "subagent semantic review pass",
+    "model_identity": "not_asserted",
+    "independent_second_model_review": "pending",
+    "raw_text_copied": false
+  },
+  "audit": {
+    "structural_cards_with_semantic_audit": 30,
+    "structural_fidelity": "low_to_medium",
+    "common_defects": [
+      "generic template beats",
+      "generic conflict/ending/hook",
+      "underidentified participants",
+      "no causal chain",
+      "no explicit information changes"
+    ],
+    "high_priority": [
+      "chapter17 consent/power-imbalance issue requires human review",
+      "chapters15-16 violence and retaliation need boundary review",
+      "chapters25-30 management-vs-personal-retaliation arc needs causal and procedural review"
+    ]
+  },
+  "coverage": {
+    "reviewed": 30,
+    "failed": 0,
+    "remaining_chapters": 3602
+  },
+  "status": "partial_semantic_review_first30_completed",
+  "next_step": "Continue semantic review in bounded batches and run independent second-model or human quality check before marking book semantic_complete.",
+  "updated_at": "2026-12-27T16:33:24.028Z"
+}
