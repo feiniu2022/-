@@ -1,0 +1,38 @@
+{
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0608",
+  "physical_sequence": 608,
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "chapter_first_line": 54954,
+    "chapter_last_line": 55036,
+    "evidence_lines": [
+      54956,
+      54992,
+      54998,
+      55022,
+      55028
+    ]
+  },
+  "comparison": {
+    "candidate_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0608.json",
+    "candidate_commit": "09248c2d04ca62967d23967b92de1a0ca5a36271",
+    "baseline_status": "candidate_needs_model_review"
+  },
+  "observed": {
+    "perspective_or_decision_owner": "李修远、苏子莹、煤林村项目团队",
+    "choice_and_obstacle": "李修远带苏子莹查看改造中的学校，随后检查河堤和拆迁进度，在总结会上肯定团队并安排休息；阻力是工程收尾仍需盯防。",
+    "consequence_or_change": "苏子莹直观看到支教条件改善，团队得到认可和休息安排，主角维持现场控制。"
+  },
+  "interpretation": {
+    "certainty_boundary_or_cost": "工程尚未完工，学校装修和拆迁仍在进行；没有新的资金结算。",
+    "possible_writing_rule": "用分配功劳、安排休息展示领导能力，同时保留未完工程压力。"
+  },
+  "verification_scope": "本批按完整章节范围和实际标题行定位来源证据；语义判断是有来源的初审，不是逐句独立二审，也不是外部模型结论。",
+  "review_status": "primary_source_evidence_audit",
+  "independent_review": "pending",
+  "training_eligible": false,
+  "human_approved": false
+}

@@ -1,0 +1,39 @@
+{
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0624",
+  "physical_sequence": 624,
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "chapter_first_line": 56322,
+    "chapter_last_line": 56416,
+    "evidence_lines": [
+      56332,
+      56370,
+      56404,
+      56408,
+      56410,
+      56412
+    ]
+  },
+  "comparison": {
+    "candidate_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0624.json",
+    "candidate_commit": "09248c2d04ca62967d23967b92de1a0ca5a36271",
+    "baseline_status": "candidate_needs_model_review"
+  },
+  "observed": {
+    "perspective_or_decision_owner": "李修远、苏子莹、张耀宗、王鑫",
+    "choice_and_obstacle": "李修远安排张耀宗以病假名义去省城核查旧事并保密；面对专项行动，确认受骗背景后允许已订货物继续服务春耕。",
+    "consequence_or_change": "调查线隐蔽启动，农资店不恢复营业但处理既有订单，春耕供应未完全中断。"
+  },
+  "interpretation": {
+    "certainty_boundary_or_cost": "调查结果与合法边界未定；变通是本章行为，不是普遍规则。",
+    "possible_writing_rule": "让主角在制度执行和民生需求之间承担解释成本，保留追责空间。"
+  },
+  "verification_scope": "本批按完整章节范围和实际标题行定位来源证据；语义判断是有来源的初审，不是逐句独立二审，也不是外部模型结论。",
+  "review_status": "primary_source_evidence_audit",
+  "independent_review": "pending",
+  "training_eligible": false,
+  "human_approved": false
+}

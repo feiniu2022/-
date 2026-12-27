@@ -1,0 +1,38 @@
+{
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0623",
+  "physical_sequence": 623,
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "chapter_first_line": 56237,
+    "chapter_last_line": 56321,
+    "evidence_lines": [
+      56239,
+      56245,
+      56279,
+      56283,
+      56315
+    ]
+  },
+  "comparison": {
+    "candidate_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0623.json",
+    "candidate_commit": "09248c2d04ca62967d23967b92de1a0ca5a36271",
+    "baseline_status": "candidate_needs_model_review"
+  },
+  "observed": {
+    "perspective_or_decision_owner": "李修远、张育才、李清清、张志豪",
+    "choice_and_obstacle": "张家确认李修远能提供保护，张育才决定给其父母两万元表示感谢；李修远离开后仍把招标视为更重要工作。",
+    "consequence_or_change": "亲属依赖和回报义务显性化，家庭短期安定但埋下人情债。"
+  },
+  "interpretation": {
+    "certainty_boundary_or_cost": "两万元是否收下、是否构成交换未定；李修远本人未同意。",
+    "possible_writing_rule": "让危机解决留下关系债务，下一章处理拒收与边界。"
+  },
+  "verification_scope": "本批按完整章节范围和实际标题行定位来源证据；语义判断是有来源的初审，不是逐句独立二审，也不是外部模型结论。",
+  "review_status": "primary_source_evidence_audit",
+  "independent_review": "pending",
+  "training_eligible": false,
+  "human_approved": false
+}

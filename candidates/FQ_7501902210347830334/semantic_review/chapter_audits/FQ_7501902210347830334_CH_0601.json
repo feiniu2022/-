@@ -1,0 +1,38 @@
+{
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0601",
+  "physical_sequence": 601,
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "chapter_first_line": 54349,
+    "chapter_last_line": 54439,
+    "evidence_lines": [
+      54357,
+      54389,
+      54395,
+      54431,
+      54435
+    ]
+  },
+  "comparison": {
+    "candidate_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0601.json",
+    "candidate_commit": "09248c2d04ca62967d23967b92de1a0ca5a36271",
+    "baseline_status": "candidate_needs_model_review"
+  },
+  "observed": {
+    "perspective_or_decision_owner": "李修远、皮楷、周建中",
+    "choice_and_obstacle": "李修远把小学问题拆成师资、住宿、伙食和经费任务，明确增至六名教师、淘汰两名不合格教师，并分派向教育局和镇里汇报；阻力是条件有限且需要持续支出。",
+    "consequence_or_change": "四名新教师需求、宿舍改造和费用承担被明确，教育问题从意见进入分工和申报链条。"
+  },
+  "interpretation": {
+    "certainty_boundary_or_cost": "经费能否落实、教师能否到岗尚未兑现；接受安排不等于项目完成。",
+    "possible_writing_rule": "把公共目标拆成岗位、费用、责任人和下一步汇报，后续变化才可追踪。"
+  },
+  "verification_scope": "本批按完整章节范围和实际标题行定位来源证据；语义判断是有来源的初审，不是逐句独立二审，也不是外部模型结论。",
+  "review_status": "primary_source_evidence_audit",
+  "independent_review": "pending",
+  "training_eligible": false,
+  "human_approved": false
+}

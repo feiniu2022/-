@@ -1,0 +1,39 @@
+{
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0628",
+  "physical_sequence": 628,
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "chapter_first_line": 56684,
+    "chapter_last_line": 56762,
+    "evidence_lines": [
+      56686,
+      56692,
+      56720,
+      56722,
+      56750,
+      56758
+    ]
+  },
+  "comparison": {
+    "candidate_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0628.json",
+    "candidate_commit": "09248c2d04ca62967d23967b92de1a0ca5a36271",
+    "baseline_status": "candidate_needs_model_review"
+  },
+  "observed": {
+    "perspective_or_decision_owner": "李修远、云彦昌、李博阳",
+    "choice_and_obstacle": "李修远认真学做面并准备礼品，把县长家宴当关系节点；苏子莹家庭背景被带出，李修远随后跟随云彦昌离开县政府。",
+    "consequence_or_change": "县长亲近在公共场合被同事看见，秘书李博阳的观察和羡慕增加，主角地位信号增强。"
+  },
+  "interpretation": {
+    "certainty_boundary_or_cost": "家宴结果尚未发生，礼品是否合适未验证；家庭背景不等于关系结果。",
+    "possible_writing_rule": "让做饭、礼物、站位承载关系变化，但不提前宣布升迁。"
+  },
+  "verification_scope": "本批按完整章节范围和实际标题行定位来源证据；语义判断是有来源的初审，不是逐句独立二审，也不是外部模型结论。",
+  "review_status": "primary_source_evidence_audit",
+  "independent_review": "pending",
+  "training_eligible": false,
+  "human_approved": false
+}

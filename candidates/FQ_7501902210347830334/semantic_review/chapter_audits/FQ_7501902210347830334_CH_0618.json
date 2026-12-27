@@ -1,0 +1,39 @@
+{
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0618",
+  "physical_sequence": 618,
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "chapter_first_line": 55794,
+    "chapter_last_line": 55880,
+    "evidence_lines": [
+      55796,
+      55800,
+      55834,
+      55840,
+      55870,
+      55876
+    ]
+  },
+  "comparison": {
+    "candidate_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0618.json",
+    "candidate_commit": "09248c2d04ca62967d23967b92de1a0ca5a36271",
+    "baseline_status": "candidate_needs_model_review"
+  },
+  "observed": {
+    "perspective_or_decision_owner": "李修远、郑钱、张兴国",
+    "choice_and_obstacle": "郑钱凭亲属关系要求直接承包五百多万工程并暗示给李修远好处，李修远克制回应、要求保留程序；阻力是关系背景带来的强行交易。",
+    "consequence_or_change": "郑钱诉求和张兴国站台明确，李修远没有接受私下分配。"
+  },
+  "interpretation": {
+    "certainty_boundary_or_cost": "礼貌回应不是最终拒绝，后续施压和招标结果未知；没有实际收受好处。",
+    "possible_writing_rule": "让不正当提议具体化为项目、金额和交换条件。"
+  },
+  "verification_scope": "本批按完整章节范围和实际标题行定位来源证据；语义判断是有来源的初审，不是逐句独立二审，也不是外部模型结论。",
+  "review_status": "primary_source_evidence_audit",
+  "independent_review": "pending",
+  "training_eligible": false,
+  "human_approved": false
+}

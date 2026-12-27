@@ -1,0 +1,39 @@
+{
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0622",
+  "physical_sequence": 622,
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "chapter_first_line": 56144,
+    "chapter_last_line": 56236,
+    "evidence_lines": [
+      56146,
+      56154,
+      56188,
+      56192,
+      56226,
+      56232
+    ]
+  },
+  "comparison": {
+    "candidate_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0622.json",
+    "candidate_commit": "09248c2d04ca62967d23967b92de1a0ca5a36271",
+    "baseline_status": "candidate_needs_model_review"
+  },
+  "observed": {
+    "perspective_or_decision_owner": "李修远、王鑫、张育才一家",
+    "choice_and_obstacle": "李修远询问受骗情形，提出对确实被供应商欺骗的店可从轻，并用行政判断让调查按受骗方向推进。",
+    "consequence_or_change": "张家获得可能从轻处理的路径，李修远明确介入解释，但要配合表面程序。"
+  },
+  "interpretation": {
+    "certainty_boundary_or_cost": "是否真受骗、最终处罚待查；权力影响定性不应当当成一般合规规则。",
+    "possible_writing_rule": "把保护欲写出制度风险，收益与道德/程序代价并存。"
+  },
+  "verification_scope": "本批按完整章节范围和实际标题行定位来源证据；语义判断是有来源的初审，不是逐句独立二审，也不是外部模型结论。",
+  "review_status": "primary_source_evidence_audit",
+  "independent_review": "pending",
+  "training_eligible": false,
+  "human_approved": false
+}
