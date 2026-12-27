@@ -1,0 +1,36 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_1793",
+  "chapter_no": 1793,
+  "chapter_key": "chapter_1793",
+  "title": "帮忙拿主意",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 136327,
+    "end_line": 136401
+  },
+  "version": "book06.semantic.v2",
+  "visibility": "author_visible",
+  "confidence": "limited_pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "秦峰与唐云讨论谢志国上任和宜安资金。",
+  "protagonist_goal": "处理本章的跨县污染、资源或组织压力",
+  "protagonist_choice": "以公开证据、程序与谈判边界推进问题",
+  "obstacle": "秦峰与唐云讨论谢志国上任和宜安资金。",
+  "causal_chain": [
+    "秦峰与唐云讨论谢志国上任和宜安资金。",
+    "保持程序边界并推动责任确认",
+    "本章矛盾进入下一步证据或谈判压力"
+  ],
+  "ending_change": "本章问题从局部冲突转为持续的责任链",
+  "cost_or_constraint": "本章选择带来污染、资源或组织关系代价，需以后续证据核验",
+  "next_pressure": "下一章继续处理谈判公正、项目资源或市委新格局",
+  "generalizable_rule_candidate": "把群众冲突变成证据与谈判条件，避免用一次性赔偿替代责任追究",
+  "not_for_training": true
+}
