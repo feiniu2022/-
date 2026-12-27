@@ -1,0 +1,69 @@
+{
+  "format": "book_scoped_source_qa_v1",
+  "book_id": "FQ_7646327973087300670",
+  "branch_checked": "distill-book01-20261228",
+  "scope": {
+    "chapter_checked": 35,
+    "prior_card_exists": true,
+    "prior_card_semantic_complete": false,
+    "source_supported_core_fields": 5,
+    "corrected_proposal_created": 0,
+    "training_eligible": false
+  },
+  "method": "source comparison of next canonical card only; placeholder audit, no fabrication",
+  "limitations": [
+    "第35章已有章节卡，但只是结构占位卡，不是完成的语义卡。",
+    "本报告不覆盖旧卡，不把本章标记为语义完成。"
+  ],
+  "records": [
+    {
+      "book_id": "FQ_7646327973087300670",
+      "chapter_id": "FQ_7646327973087300670_CH_0035",
+      "chapter_no": 35,
+      "chapter_title": "突袭",
+      "source_ref": {
+        "repository": "feiniu2022/fanqie-novel-fulltext",
+        "path": "fulltext/read_urban_daily_都市日常/01_公安局长之扫黑风暴_7646327973087300670.txt",
+        "blob_sha": "c45a71e46dbcfff232a982d3c4ac9e68f0df0418",
+        "lines_inclusive": [
+          2860,
+          2958
+        ]
+      },
+      "prior_card_path": "candidates/FQ_7646327973087300670/chapter_cards/FQ_7646327973087300670_CH_0035.json",
+      "prior_card_exists": true,
+      "prior_card_commit": "31e3726dbb04b31b99f80c1a7620a1892beaf33f",
+      "prior_semantic_status": "needs_model_review",
+      "prior_confidence": 0.25,
+      "checked_fields": [
+        "chapter_goal",
+        "protagonist_choice",
+        "actions",
+        "turning_point",
+        "ending_change"
+      ],
+      "source_supported_facts": {
+        "chapter_goal": "林英以聚餐为名带扫黄大队执行突然临检，先收缴手机再补发执法设备，目标是不了情KTV。",
+        "protagonist_choice": "林英选择隐瞒真实任务、收走队员手机并直接带队突袭KTV，以防内部通风报信。",
+        "actions": [
+          "吴向前拒绝说明当晚情况，老梁转而逃走。",
+          "黎书文发现老梁失联并组织寻找。",
+          "林英准时带扫黄队上车，收缴手机并让徐庞送来执法设备。",
+          "林英带队进入不了情KTV进行临检。"
+        ],
+        "turning_point": "聚餐伪装被揭开，林英把普通队伍转成一次无法提前通报的突袭。",
+        "ending_change": "林英带队进入KTV，临检正式开始，周越等人已无法提前通知店内人员。"
+      },
+      "placeholder_evidence": [
+        "chapter_goal contains 具体目标待正文语义核验",
+        "protagonist_choice says 正文中的具体选择待模型核验",
+        "actions say 正文动作序列未抽取",
+        "turning_point says 具体转折待正文核验",
+        "ending_change says 章末状态待核验"
+      ],
+      "verdict": "needs_semantic_extraction",
+      "action": "保留结构卡；另行生成语义候选后再独立核验；不把本章计入语义完成",
+      "training_eligible": false
+    }
+  ]
+}
