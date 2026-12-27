@@ -1,0 +1,59 @@
+{
+  "schema_version": "semantic_chapter_card.v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_1074",
+  "chapter_no": 1074,
+  "chapter_title": "写什么？",
+  "source_refs": [
+    {
+      "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+      "source_blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+      "start_line": 92766,
+      "end_line": 92844,
+      "read_scope": "full_nonblank_lines"
+    }
+  ],
+  "chapter_goal": "把题字机会落实为既讨喜又不越界的公共成果",
+  "protagonist_desire": "让墨宝名义上属于梅林村，同时获得个人学习机会",
+  "protagonist_choice": "拒绝写个人奉承语，提出写‘为人民服务’并以学习为由请求",
+  "obstacle": "题字内容既要体现政治立场，又不能暴露个人私心",
+  "opposing_force": "梁泽群的判断、吕景行的现场评价与众人期待",
+  "actions": [
+    "准备宣纸毛笔",
+    "提出‘为人民服务’五字",
+    "夸赞题字并安排专人保管",
+    "接受参加市里总结会的通知"
+  ],
+  "reactions": [
+    "梁泽群满意题字并笑着离开",
+    "李修远获得参加总结会和晚宴的资格"
+  ],
+  "turning_point": "李修远随云彦昌前往市里，准备调研总结和晚宴",
+  "gain": "获得公共政治符号、领导题字和更高层次的后续接触",
+  "cost": "墨宝保管与公开使用产生责任，个人曝光继续上升",
+  "relationship_changes": [
+    "李修远与梁泽群形成更直接的认可关系"
+  ],
+  "information_changes": [
+    "题字将成为梅林村的宣传资产",
+    "李修远的临场应变和拍马屁被同僚看见"
+  ],
+  "character_state_changes": [
+    "李修远的政治可见度、资源和责任随本章推进而变化"
+  ],
+  "foreshadowing_created": [
+    "在更高层级场合维持分寸并争取单独交流"
+  ],
+  "foreshadowing_resolved": [],
+  "world_rules_used": [
+    "体制内礼序、宣传、任职年限与人情关系规则"
+  ],
+  "ending_change": "李修远随云彦昌前往市里，准备调研总结和晚宴",
+  "next_pressure": "在更高层级场合维持分寸并争取单独交流",
+  "confidence": 0.9,
+  "status": "candidate_first_pass",
+  "independent_review": "pending",
+  "human_approved": false,
+  "training_eligible": false,
+  "notes": "完整非空正文首轮候选；不是独立二审，不进入正式训练库。"
+}
