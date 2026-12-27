@@ -1,0 +1,98 @@
+{
+  "qa_type": "independent_qa",
+  "qa_version": "independent_qa_v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0334",
+  "chapter_no": 334,
+  "chapter_title": "第334章 年龄",
+  "status": "needs_revision",
+  "training_eligible": false,
+  "original_card_untouched": true,
+  "source": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "line_range": [
+      30726,
+      30814
+    ],
+    "source_refs_boundary": {
+      "status": "verified",
+      "evidence": "章节首行=30726、末行=30814；与授权源main blob一致，范围未跨章。"
+    }
+  },
+  "compared_records": {
+    "candidate_card_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0334.json",
+    "candidate_card_baseline_commit": "82266daaec39b7c485336137d59fae60a742d790",
+    "primary_audit_path": "candidates/FQ_7501902210347830334/semantic_review/chapter_audits/FQ_7501902210347830334_CH_0334.json",
+    "primary_audit_status": "primary_source_evidence_audit",
+    "primary_audit_semantic_match": "supported_by_source_context",
+    "primary_audit_commit": "82266daaec39b7c485336137d59fae60a742d790"
+  },
+  "field_evidence": {
+    "perspective_or_decision_owner": {
+      "status": "supported",
+      "evidence": "李修远／云彦昌"
+    },
+    "protagonist_and_action": {
+      "status": "supported",
+      "evidence": "参加工商局汇报并比较两位副局长表现；在饭局落座时主动把靠近云彦昌的位置让给张俊材、把朱威隔开；保持秘书身份不主动喝酒，回程回应云彦昌关于张俊材年龄的疑问。"
+    },
+    "obstacle_or_resistance": {
+      "status": "supported",
+      "evidence": "朱威工作表现略优且分工更重，张俊材又卡在四十五岁门槛；朱威还在寻找靠近县长的机会。"
+    },
+    "action_reaction": {
+      "status": "supported",
+      "evidence": "李修远通过调整座位让张俊材获得近距离交流；云彦昌观察到张俊材能力和年龄的双重信息，回程提出年龄顾虑。"
+    },
+    "gain_cost": {
+      "status": "supported",
+      "evidence": "收益是张俊材在饭局获得可见位置和交流窗口；代价是朱威敌意更深，张俊材的年龄劣势被正式提出，尚未有解决方案。"
+    },
+    "relationship_change": {
+      "status": "supported",
+      "evidence": "张俊材对李修远的安排心怀感激；朱威确认李修远严防死守；云彦昌看见李修远小动作但认为仍属秘书职责。"
+    },
+    "information_change": {
+      "status": "supported",
+      "evidence": "云彦昌掌握两人汇报表现并明确年龄疑虑；李修远知道普通解释无法说服他；朱威尚不知道李修远下一步话术。"
+    },
+    "ending_change": {
+      "status": "supported",
+      "evidence": "车辆回程中云彦昌问张俊材年龄，李修远尚未回答，下一步压力集中在如何回应。"
+    },
+    "next_pressure": {
+      "status": "supported",
+      "evidence": "李修远必须在车内以一句话处理张俊材年龄劣势并避免越过秘书边界。"
+    },
+    "character_knowledge_scope": {
+      "status": "supported",
+      "evidence": "云彦昌知道张俊材45岁、朱威42岁的表面年龄；李修远知道朱威儿子年龄可形成反证线索；张俊材尚未听到这段对话。"
+    },
+    "future_information_leakage": {
+      "status": "none_detected",
+      "evidence": "复核该章完整授权源及相邻章节边界；未把后续结果当成本章已发生事实。"
+    },
+    "reversal_or_out_of_order": {
+      "status": "none_detected",
+      "evidence": "章节首行=30726、末行=30814；章节边界闭合，无倒置或跨章拼接。"
+    },
+    "source_refs_boundary": {
+      "status": "verified",
+      "evidence": "章节首行=30726、末行=30814；与授权源main blob一致，范围未跨章。"
+    }
+  },
+  "candidate_card_gaps": [
+    "首轮chapter_card主要由章名和通用模板占位，未准确记录本章主动选择/行动反应、具体阻力、收益与代价、关系和信息变化、章末状态、下一压力、角色知情边界。"
+  ],
+  "primary_audit_notes": [
+    "候选卡仅写章名，漏掉座位主动选择、汇报相对表现和年龄问题仍待回应。"
+  ],
+  "decision": {
+    "reason": "授权源行范围与candidate source_refs一致且章节边界闭合；首轮结构卡仍是章名驱动的泛化占位，未覆盖本次要求的完整字段，因此标记needs_revision，不修改原卡，不进入训练库。",
+    "source_conflict": false,
+    "failure": false
+  }
+}
