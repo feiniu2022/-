@@ -1,0 +1,30 @@
+{
+  "book_id": "FQ_7654593151348247614",
+  "analysis_mode": "structure_heuristic_v1",
+  "items": [
+    {
+      "conflict_id": "FQ_7654593151348247614_CF_001",
+      "type": "source_metadata_mismatch",
+      "description": "manifest/CSV记录519章，TXT头部和实际章节标题识别为522章；以可读TXT的522章为处理基准。",
+      "source_refs": [
+        "distillation_control/book_manifest.jsonl",
+        "download_summary.csv",
+        "/workspace/scratch/2706a3afab05/fulltext_first6/FQ_7654593151348247614.txt"
+      ],
+      "status": "needs_review",
+      "severity": "P1"
+    },
+    {
+      "conflict_id": "FQ_7654593151348247614_CF_002",
+      "type": "semantic_uncertainty",
+      "description": "章节卡、人物状态和伏笔候选来自结构启发式信号，尚未经过语义模型/人工逐章核验。",
+      "source_refs": [
+        "FQ_7654593151348247614_CH_0001",
+        "FQ_7654593151348247614_CH_0522"
+      ],
+      "status": "needs_review",
+      "severity": "P2"
+    }
+  ],
+  "note": "冲突清单不修改原文和正典。"
+}
