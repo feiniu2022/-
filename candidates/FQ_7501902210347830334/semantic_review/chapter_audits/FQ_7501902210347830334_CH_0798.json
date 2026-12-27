@@ -1,0 +1,36 @@
+{
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0798",
+  "physical_sequence": 798,
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "chapter_first_line": 71116,
+    "chapter_last_line": 71208,
+    "evidence_lines": [
+      71116,
+      71170,
+      71206
+    ]
+  },
+  "comparison": {
+    "candidate_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0798.json",
+    "candidate_commit": "09248c2d04ca62967d23967b92de1a0ca5a36271",
+    "baseline_status": "candidate_needs_model_review"
+  },
+  "observed": {
+    "perspective_or_decision_owner": "李修远、项目团队",
+    "choice_and_obstacle": "工程资金与支出出现三十四万节点，李修远核对项目账目并安排资源；阻力是财政和工程成本。",
+    "consequence_or_change": "项目预算得到量化，后续支出有可追踪依据。"
+  },
+  "interpretation": {
+    "certainty_boundary_or_cost": "金额具体用途需以源文细节为准，不能推断已结算。",
+    "possible_writing_rule": "用钱数让经营线可审计。"
+  },
+  "verification_scope": "本批按完整章节范围和实际标题行定位来源证据；语义判断是有来源的初审，不是逐句独立二审，也不是外部模型结论。",
+  "review_status": "primary_source_evidence_audit",
+  "independent_review": "pending",
+  "training_eligible": false,
+  "human_approved": false
+}
