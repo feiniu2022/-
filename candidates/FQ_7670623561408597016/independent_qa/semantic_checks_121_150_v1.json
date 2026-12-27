@@ -1,0 +1,594 @@
+{
+  "book_id": "FQ_7670623561408597016",
+  "branch": "semantic-review-book04-20261228",
+  "qa_type": "independent_source_anchored_spot_check",
+  "status": "completed_candidate_level_only",
+  "source": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "path": "fulltext/read_urban_daily_都市日常/04_放弃顶级选调，你说想要去乡镇？_7670623561408597016.txt",
+    "ref": "main",
+    "blob": "16b9dc5f2cf5116606fe3f0d7b15c1815282f27d",
+    "line_convention": "1-based inclusive physical lines; chapter boundaries checked against headings"
+  },
+  "inputs": {
+    "semantic_batch": {
+      "path": "candidates/FQ_7670623561408597016/semantic_review_batch_121_150.json",
+      "blob": "409758d7fe2d21881256e326d5d015a39778543a"
+    },
+    "chapter_cards": {
+      "path": "candidates/FQ_7670623561408597016/chapter_cards.jsonl",
+      "blob": "c03851b9e2d96328556501629687a7090d8ef9bd"
+    }
+  },
+  "method": [
+    "Checked one key semantic claim for every chapter 121–150 against cited source lines.",
+    "Kept source facts abstract; no original prose/dialogue copied.",
+    "This is independent claim-level QA, not full-field or external-model final review.",
+    "No result is promoted to training or applied to formal cards."
+  ],
+  "coverage": {
+    "chapter_start": 121,
+    "chapter_end": 150,
+    "chapter_records_checked": 30,
+    "unique_chapters": 30,
+    "cited_range_count": 60
+  },
+  "counts": {
+    "supported": 28,
+    "revise": 1,
+    "insufficient": 1,
+    "chapter_records_checked": 30,
+    "whole_chapters_accepted": 0,
+    "training_promotions": 0
+  },
+  "findings": [
+    {
+      "chapter": 121,
+      "chapter_key": "ch_0121",
+      "verdict": "supported",
+      "claim_checked": "主角准备并提供真实基层信息给高层调研链",
+      "evidence_line_ranges": [
+        [
+          21532,
+          21574
+        ],
+        [
+          21648,
+          21677
+        ]
+      ],
+      "evidence_relation": "same_chapter_source_lines",
+      "basis": "高层调研目的和人员安排未明时，领导直接表示想听年轻挂职干部的真实感受，主角进入信息链。"
+    },
+    {
+      "chapter": 122,
+      "chapter_key": "ch_0122",
+      "verdict": "supported",
+      "claim_checked": "主角在组织纪律与真实反馈之间，向高层讲述家乡情况",
+      "evidence_line_ranges": [
+        [
+          21679,
+          21717
+        ],
+        [
+          21845,
+          21848
+        ]
+      ],
+      "evidence_relation": "same_chapter_source_lines",
+      "basis": "隐喻讨论后，高层直接要求主角介绍吉兴市情况，表达对象和信息任务均有来源。"
+    },
+    {
+      "chapter": 123,
+      "chapter_key": "ch_0123",
+      "verdict": "supported",
+      "claim_checked": "主角提供家乡实际信息并避免把成绩写成个人功劳",
+      "evidence_line_ranges": [
+        [
+          21850,
+          21948
+        ],
+        [
+          22012,
+          22015
+        ]
+      ],
+      "evidence_relation": "same_chapter_source_lines",
+      "basis": "高层随行调研、食堂接待和产品发展信息进入视野，主角处于介绍和被观察位置。"
+    },
+    {
+      "chapter": 124,
+      "chapter_key": "ch_0124",
+      "verdict": "supported",
+      "claim_checked": "主角配合红星水库专款和工程安全核查",
+      "evidence_line_ranges": [
+        [
+          22017,
+          22117
+        ],
+        [
+          22113,
+          22115
+        ]
+      ],
+      "evidence_relation": "same_chapter_source_lines",
+      "basis": "领导追问专款并前往水库核查，二次灾害风险成为现场检查目标。"
+    },
+    {
+      "chapter": 125,
+      "chapter_key": "ch_0125",
+      "verdict": "supported",
+      "claim_checked": "主角帮助调研组重新观察旧灾害现场和基层执行",
+      "evidence_line_ranges": [
+        [
+          22122,
+          22214
+        ],
+        [
+          22230,
+          22233
+        ]
+      ],
+      "evidence_relation": "same_chapter_source_lines",
+      "basis": "车辆进入红星水库，调研组与吴有财等基层人员接触，旧危机被重新查看。"
+    },
+    {
+      "chapter": 126,
+      "chapter_key": "ch_0126",
+      "verdict": "supported",
+      "claim_checked": "主角安抚地方领导并追问离任后的干部安排",
+      "evidence_line_ranges": [
+        [
+          22235,
+          22305
+        ],
+        [
+          22411,
+          22414
+        ]
+      ],
+      "evidence_relation": "same_chapter_source_lines",
+      "basis": "高层调研结束后，主角安抚万弘图并询问自己离开后的福乡镇干部问题。"
+    },
+    {
+      "chapter": 127,
+      "chapter_key": "ch_0127",
+      "verdict": "supported",
+      "claim_checked": "主角接受组织空降安排并把财政纪律置于个人接班默契前",
+      "evidence_line_ranges": [
+        [
+          22416,
+          22444
+        ],
+        [
+          22580,
+          22600
+        ]
+      ],
+      "evidence_relation": "same_chapter_source_lines",
+      "basis": "省委组织部空降人选打破接班预期，主角作为正科级干部只能接受组织决定并面对纪律/财政议题。"
+    },
+    {
+      "chapter": 128,
+      "chapter_key": "ch_0128",
+      "verdict": "supported",
+      "claim_checked": "主角继续完成组织材料与党校报到准备，不让私人抱怨替代工作",
+      "evidence_line_ranges": [
+        [
+          22605,
+          22629
+        ],
+        [
+          22799,
+          22818
+        ]
+      ],
+      "evidence_relation": "same_chapter_source_lines",
+      "basis": "主角欠着材料、被安排党校培训，私人关系场景与工作任务并行。"
+    },
+    {
+      "chapter": 129,
+      "chapter_key": "ch_0129",
+      "verdict": "supported",
+      "claim_checked": "主角在党校以普通学员身份面对年龄与履历关注",
+      "evidence_line_ranges": [
+        [
+          22820,
+          22852
+        ],
+        [
+          22918,
+          22989
+        ]
+      ],
+      "evidence_relation": "same_chapter_source_lines",
+      "basis": "报到后同学反复询问年龄，培训场域把其履历差异显性化。"
+    },
+    {
+      "chapter": 130,
+      "chapter_key": "ch_0130",
+      "verdict": "supported",
+      "claim_checked": "主角提交挂职报告并保持旧单位支持网络",
+      "evidence_line_ranges": [
+        [
+          22991,
+          23015
+        ],
+        [
+          23119,
+          23192
+        ]
+      ],
+      "evidence_relation": "same_chapter_source_lines",
+      "basis": "结业后报告交给丁建明，旧领导肯定材料并传达新的挂职安排。"
+    },
+    {
+      "chapter": 131,
+      "chapter_key": "ch_0131",
+      "verdict": "supported",
+      "claim_checked": "主角接受三天内前往新湖区报到的突然转岗",
+      "evidence_line_ranges": [
+        [
+          23194,
+          23208
+        ],
+        [
+          23380,
+          23391
+        ]
+      ],
+      "evidence_relation": "same_chapter_source_lines",
+      "basis": "组织命令要求三天报到，主角准备在信息不足情况下前往新岗位。"
+    },
+    {
+      "chapter": 132,
+      "chapter_key": "ch_0132",
+      "verdict": "supported",
+      "claim_checked": "主角接受新湖区区委副书记岗位并承接复杂旧问题",
+      "evidence_line_ranges": [
+        [
+          23393,
+          23425
+        ],
+        [
+          23583,
+          23586
+        ]
+      ],
+      "evidence_relation": "same_chapter_source_lines",
+      "basis": "市委书记明确岗位与复杂情况，主角获得行政入口。"
+    },
+    {
+      "chapter": 133,
+      "chapter_key": "ch_0133",
+      "verdict": "supported",
+      "claim_checked": "主角全盘接下前任分工并要求部门配合、信息透明",
+      "evidence_line_ranges": [
+        [
+          23588,
+          23714
+        ],
+        [
+          23774,
+          23779
+        ]
+      ],
+      "evidence_relation": "same_chapter_source_lines",
+      "basis": "交接会议重新确定分工，主角要求相关部门配合以快速熟悉情况。"
+    },
+    {
+      "chapter": 134,
+      "chapter_key": "ch_0134",
+      "verdict": "supported",
+      "claim_checked": "主角以岗位边界和节制建立第一印象并准备大学城材料",
+      "evidence_line_ranges": [
+        [
+          23781,
+          23845
+        ],
+        [
+          23947,
+          23950
+        ]
+      ],
+      "evidence_relation": "same_chapter_source_lines",
+      "basis": "拒绝占用公车等处事细节和大学城任务进入同一段工作场景。"
+    },
+    {
+      "chapter": 135,
+      "chapter_key": "ch_0135",
+      "verdict": "supported",
+      "claim_checked": "主角把大学城与人才、产业和城市转型连接起来并准备材料",
+      "evidence_line_ranges": [
+        [
+          23952,
+          24016
+        ],
+        [
+          24072,
+          24075
+        ]
+      ],
+      "evidence_relation": "same_chapter_source_lines",
+      "basis": "大学城项目进入现场和规划讨论，人才与产业方向成为后续材料重点。"
+    },
+    {
+      "chapter": 136,
+      "chapter_key": "ch_0136",
+      "verdict": "supported",
+      "claim_checked": "主角坚持大学城走合法审批手续而非等待项目自然通过",
+      "evidence_line_ranges": [
+        [
+          24077,
+          24131
+        ],
+        [
+          24267,
+          24270
+        ]
+      ],
+      "evidence_relation": "same_chapter_source_lines",
+      "basis": "主角亲赴国发委，面对“能办但不能拖”的审批边界，明确要跑手续。"
+    },
+    {
+      "chapter": 137,
+      "chapter_key": "ch_0137",
+      "verdict": "supported",
+      "claim_checked": "主角不撤回地方决心，但接受补齐正规手续",
+      "evidence_line_ranges": [
+        [
+          24272,
+          24286
+        ],
+        [
+          24414,
+          24417
+        ]
+      ],
+      "evidence_relation": "same_chapter_source_lines",
+      "basis": "他明确项目决心，同时表示希望通过正规渠道取得手续。"
+    },
+    {
+      "chapter": 138,
+      "chapter_key": "ch_0138",
+      "verdict": "supported",
+      "claim_checked": "主角接受必要协调并强调成功不是个人功劳",
+      "evidence_line_ranges": [
+        [
+          24419,
+          24477
+        ],
+        [
+          24519,
+          24526
+        ]
+      ],
+      "evidence_relation": "same_chapter_source_lines",
+      "basis": "导师启动关系协调，主角将成果归于多人共同努力并保留责任边界。"
+    },
+    {
+      "chapter": 139,
+      "chapter_key": "ch_0139",
+      "verdict": "supported",
+      "claim_checked": "主角把项目结果归于团队和组织而不占独功",
+      "evidence_line_ranges": [
+        [
+          24528,
+          24616
+        ],
+        [
+          24619,
+          24619
+        ]
+      ],
+      "evidence_relation": "same_chapter_source_lines",
+      "basis": "项目协调进展后，主角在组织叙事中强调干部共同作用和公共未来。"
+    },
+    {
+      "chapter": 140,
+      "chapter_key": "ch_0140",
+      "verdict": "supported",
+      "claim_checked": "主角要求项目资金与区域经济转型同步，反对单纯拆东补西",
+      "evidence_line_ranges": [
+        [
+          24621,
+          24643
+        ],
+        [
+          24727,
+          24730
+        ]
+      ],
+      "evidence_relation": "same_chapter_source_lines",
+      "basis": "资金缺口暴露，主角讨论挪用其他项目资金的伤害并推进转型思路。"
+    },
+    {
+      "chapter": 141,
+      "chapter_key": "ch_0141",
+      "verdict": "supported",
+      "claim_checked": "主角提出以大学城带动产业转型、替换单一工程逻辑",
+      "evidence_line_ranges": [
+        [
+          24732,
+          24772
+        ],
+        [
+          24816,
+          24819
+        ]
+      ],
+      "evidence_relation": "same_chapter_source_lines",
+      "basis": "大学城人才与产业体系被放入长期转型方案。"
+    },
+    {
+      "chapter": 142,
+      "chapter_key": "ch_0142",
+      "verdict": "supported",
+      "claim_checked": "主角把大学城、人才、产业与城市未来放进同一张图",
+      "evidence_line_ranges": [
+        [
+          24821,
+          25017
+        ],
+        [
+          25043,
+          25050
+        ]
+      ],
+      "evidence_relation": "same_chapter_source_lines",
+      "basis": "主角准备地图和材料并被市委要求同行，宏大方案进入市级视野。"
+    },
+    {
+      "chapter": 143,
+      "chapter_key": "ch_0143",
+      "verdict": "supported",
+      "claim_checked": "主角接受先深入论证再上会决定，不强求当场拍板",
+      "evidence_line_ranges": [
+        [
+          25052,
+          25080
+        ],
+        [
+          25208,
+          25213
+        ]
+      ],
+      "evidence_relation": "same_chapter_source_lines",
+      "basis": "市委明确先研究可行性再上会，主角接受这一程序节奏。"
+    },
+    {
+      "chapter": 144,
+      "chapter_key": "ch_0144",
+      "verdict": "supported",
+      "claim_checked": "主角配合现场查看并准备细化方案与风险",
+      "evidence_line_ranges": [
+        [
+          25215,
+          25223
+        ],
+        [
+          25413,
+          25416
+        ]
+      ],
+      "evidence_relation": "same_chapter_source_lines",
+      "basis": "会议要求细化方案，主角随后带导师到大学城现场。"
+    },
+    {
+      "chapter": 145,
+      "chapter_key": "ch_0145",
+      "verdict": "supported",
+      "claim_checked": "主角接受导师风险提醒并意识到责任共同体重要性",
+      "evidence_line_ranges": [
+        [
+          25418,
+          25424
+        ],
+        [
+          25702,
+          25705
+        ]
+      ],
+      "evidence_relation": "same_chapter_source_lines",
+      "basis": "导师指出地方项目与干部胆量风险，主角面对项目责任压力。"
+    },
+    {
+      "chapter": 146,
+      "chapter_key": "ch_0146",
+      "verdict": "supported",
+      "claim_checked": "主角推动把宏观改革落到制度动作而非听天由命",
+      "evidence_line_ranges": [
+        [
+          25707,
+          25813
+        ],
+        [
+          25857,
+          25864
+        ]
+      ],
+      "evidence_relation": "same_chapter_source_lines",
+      "basis": "省委会议后，讨论关系网与企业办事难，制度化改革方向被提出。"
+    },
+    {
+      "chapter": 147,
+      "chapter_key": "ch_0147",
+      "verdict": "supported",
+      "claim_checked": "主角接受企业改革任务并准备轻装上阵",
+      "evidence_line_ranges": [
+        [
+          25866,
+          25870
+        ],
+        [
+          26020,
+          26031
+        ]
+      ],
+      "evidence_relation": "same_chapter_source_lines",
+      "basis": "时间表明确，地方企业改革被设为新的高风险主线。"
+    },
+    {
+      "chapter": 148,
+      "chapter_key": "ch_0148",
+      "verdict": "supported",
+      "claim_checked": "主角用高薪引进关键人才，承担改革的第一笔高风险投资",
+      "evidence_line_ranges": [
+        [
+          26033,
+          26231
+        ],
+        [
+          26233,
+          26236
+        ]
+      ],
+      "evidence_relation": "same_chapter_source_lines",
+      "basis": "企业改革雷区与高薪人才方案并列，资金支持和示范意义被明确。"
+    },
+    {
+      "chapter": 149,
+      "chapter_key": "ch_0149",
+      "verdict": "revise",
+      "claim_checked": "主角保持克制并区分私人礼物与公共项目支出",
+      "evidence_line_ranges": [
+        [
+          26238,
+          26416
+        ],
+        [
+          26419,
+          26419
+        ]
+      ],
+      "evidence_relation": "same_chapter_source_lines",
+      "basis": "手表礼物和薪酬/改革背景同章出现，但原文未显示主角在本章做出公共支出边界判断；应只记私人礼物和关系互动。"
+    },
+    {
+      "chapter": 150,
+      "chapter_key": "ch_0150",
+      "verdict": "insufficient",
+      "claim_checked": "主角利用政府与市场利益一致性推进项目并承担透明度风险",
+      "evidence_line_ranges": [
+        [
+          26421,
+          26581
+        ],
+        [
+          26597,
+          26600
+        ]
+      ],
+      "evidence_relation": "same_chapter_source_lines",
+      "basis": "章节主要呈现地产商借政府故事抬高资产和土地预期，未见主角在本章主动制定利用市场的行动。"
+    }
+  ],
+  "integrity": {
+    "range_errors": [],
+    "all_chapters_present": true,
+    "chapter_acceptances": 0,
+    "training_promotions": 0,
+    "semantic_model_reviewed": false,
+    "original_cards_modified": false
+  }
+}
