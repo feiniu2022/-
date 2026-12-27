@@ -1,0 +1,37 @@
+{
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0549",
+  "physical_sequence": 549,
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "chapter_first_line": 50023,
+    "chapter_last_line": 50101,
+    "evidence_lines": [
+      50033,
+      50053,
+      50073,
+      50097
+    ]
+  },
+  "comparison": {
+    "candidate_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0549.json",
+    "candidate_commit": "09248c2d04ca62967d23967b92de1a0ca5a36271",
+    "baseline_status": "candidate_needs_model_review"
+  },
+  "observed": {
+    "perspective_or_decision_owner": "李修远／规划局／煤林村村民",
+    "choice_and_obstacle": "李修远面对一千五百万以上预算和无补偿拆迁，坚持不削减规划并决定向县里签军令状；同时要求村干部立即吹风和谈迁。",
+    "consequence_or_change": "中期方案从效果图进入执行准备，拆迁户、占地户和资金成为主线阻力；县里汇报成为下一章目标。"
+  },
+  "interpretation": {
+    "certainty_boundary_or_cost": "预算是初步估算，补偿政策和租房安排存在争议；“军令状”是主角表达的决心，不是正式文件。",
+    "possible_writing_rule": "让宏大愿景在资金与搬迁成本面前承担真实代价。"
+  },
+  "verification_scope": "本批按完整章节范围定位来源证据；语义判断是有来源的初审，不是逐句独立二审。",
+  "review_status": "primary_source_evidence_audit",
+  "independent_review": "pending",
+  "training_eligible": false,
+  "human_approved": false
+}
