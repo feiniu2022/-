@@ -1,0 +1,321 @@
+{
+  "qa_type": "independent_qa_summary",
+  "qa_version": "independent_qa_v1",
+  "book_id": "FQ_7501902210347830334",
+  "range": {
+    "chapter_start": 311,
+    "chapter_end": 330,
+    "count": 20
+  },
+  "candidate_card_baseline_commit": "82266daaec39b7c485336137d59fae60a742d790",
+  "source": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a"
+  },
+  "primary_audit": {
+    "status": "verified_present",
+    "path_pattern": "candidates/FQ_7501902210347830334/semantic_review/chapter_audits/FQ_7501902210347830334_CH_####.json",
+    "candidate_audit_commits": [
+      "82266daaec39b7c485336137d59fae60a742d790"
+    ]
+  },
+  "counts": {
+    "verified": 0,
+    "needs_revision": 20,
+    "source_conflict": 0,
+    "failed": 0,
+    "training_eligible": 0,
+    "original_cards_modified": 0
+  },
+  "decisions": [
+    "20章逐章读取授权源main完整正文并对照首轮chapter_cards与primary audits；CH311–330 source_refs全部与授权源blob一致，章节首尾行闭合，未发现源行跨章、倒置或正文拼接。",
+    "首轮20张chapter_card均为章名驱动的通用占位，未承载主动选择、行动反应、具体阻力、收益/代价、关系/信息变化、章末变化、下一压力和知情范围；全部标记needs_revision。",
+    "独立复核保留各章未决边界：CH311职位只是报价，CH313外放与评优未定，CH316交换未成交，CH319名单待上级批准，CH321手续未完成，CH322–324相亲与股改不应越章，CH327报到在下一章，CH329接班未确定，CH330视察尚未发生。",
+    "本批仅新增独立QA，不改原卡、不进入训练库；后续应按field_evidence回填结构卡，再进行二审。"
+  ],
+  "chapters": [
+    {
+      "chapter_no": 311,
+      "chapter_id": "FQ_7501902210347830334_CH_0311",
+      "chapter_title": "第311章 讲规矩、谈感情",
+      "status": "needs_revision",
+      "source_line_range": [
+        28541,
+        28635
+      ],
+      "source_conflict": false,
+      "future_information_leakage": "none_detected",
+      "reversal_or_out_of_order": "none_detected",
+      "primary_audit_boundary_note": "primary audit把‘争取到职位’说得过满；章内只是提出经发办主任报价，未正式批准。"
+    },
+    {
+      "chapter_no": 312,
+      "chapter_id": "FQ_7501902210347830334_CH_0312",
+      "chapter_title": "第312章 扶你上马送一程",
+      "status": "needs_revision",
+      "source_line_range": [
+        28636,
+        28732
+      ],
+      "source_conflict": false,
+      "future_information_leakage": "none_detected",
+      "reversal_or_out_of_order": "none_detected",
+      "primary_audit_boundary_note": "口头敲定与组织手续要分开；正式调动和县长态度仍是后续事项。"
+    },
+    {
+      "chapter_no": 313,
+      "chapter_id": "FQ_7501902210347830334_CH_0313",
+      "chapter_title": "第313章 一点小小的震撼",
+      "status": "needs_revision",
+      "source_line_range": [
+        28733,
+        28831
+      ],
+      "source_conflict": false,
+      "future_information_leakage": "none_detected",
+      "reversal_or_out_of_order": "none_detected",
+      "primary_audit_boundary_note": "云彦昌同意见面不等于已决定外放或任命；吴依依评优线仍未定。"
+    },
+    {
+      "chapter_no": 314,
+      "chapter_id": "FQ_7501902210347830334_CH_0314",
+      "chapter_title": "第314章 利用",
+      "status": "needs_revision",
+      "source_line_range": [
+        28832,
+        28924
+      ],
+      "source_conflict": false,
+      "future_information_leakage": "none_detected",
+      "reversal_or_out_of_order": "none_detected",
+      "primary_audit_boundary_note": "二选一是吴依依施压，不是赵慧兰已完成站队；李修远尚未掌握私下谈判全貌。"
+    },
+    {
+      "chapter_no": 315,
+      "chapter_id": "FQ_7501902210347830334_CH_0315",
+      "chapter_title": "第315章 拖延",
+      "status": "needs_revision",
+      "source_line_range": [
+        28925,
+        29025
+      ],
+      "source_conflict": false,
+      "future_information_leakage": "none_detected",
+      "reversal_or_out_of_order": "none_detected",
+      "primary_audit_boundary_note": "章末只完成李修远安抚和安排张兴国等待，反制尚未发生。"
+    },
+    {
+      "chapter_no": 316,
+      "chapter_id": "FQ_7501902210347830334_CH_0316",
+      "chapter_title": "第316章 你考虑吧",
+      "status": "needs_revision",
+      "source_line_range": [
+        29026,
+        29134
+      ],
+      "source_conflict": false,
+      "future_information_leakage": "none_detected",
+      "reversal_or_out_of_order": "none_detected",
+      "primary_audit_boundary_note": "优秀公务员、钱慧名额和外放交换均未最终同意，必须保留未决边界。"
+    },
+    {
+      "chapter_no": 317,
+      "chapter_id": "FQ_7501902210347830334_CH_0317",
+      "chapter_title": "第317章 这算什么事啊？",
+      "status": "needs_revision",
+      "source_line_range": [
+        29135,
+        29235
+      ],
+      "source_conflict": false,
+      "future_information_leakage": "none_detected",
+      "reversal_or_out_of_order": "none_detected",
+      "primary_audit_boundary_note": "对手内心评估不等于李修远已赢，外放真实性与会议结果未定。"
+    },
+    {
+      "chapter_no": 318,
+      "chapter_id": "FQ_7501902210347830334_CH_0318",
+      "chapter_title": "第318章 平均分配",
+      "status": "needs_revision",
+      "source_line_range": [
+        29236,
+        29322
+      ],
+      "source_conflict": false,
+      "future_information_leakage": "none_detected",
+      "reversal_or_out_of_order": "none_detected",
+      "primary_audit_boundary_note": "平均分配规则已定但先进个人名单未定，赵慧兰并非真正认同。"
+    },
+    {
+      "chapter_no": 319,
+      "chapter_id": "FQ_7501902210347830334_CH_0319",
+      "chapter_title": "第319章 一把年纪",
+      "status": "needs_revision",
+      "source_line_range": [
+        29323,
+        29437
+      ],
+      "source_conflict": false,
+      "future_information_leakage": "none_detected",
+      "reversal_or_out_of_order": "none_detected",
+      "primary_audit_boundary_note": "会议名单可上报但县级批准和传播效果未发生；不能把舆论削弱写成既成结果。"
+    },
+    {
+      "chapter_no": 320,
+      "chapter_id": "FQ_7501902210347830334_CH_0320",
+      "chapter_title": "第320章 效率",
+      "status": "needs_revision",
+      "source_line_range": [
+        29438,
+        29526
+      ],
+      "source_conflict": false,
+      "future_information_leakage": "none_detected",
+      "reversal_or_out_of_order": "none_detected",
+      "primary_audit_boundary_note": "调动仍要组织、人事流程；名单由科室拟定，最终评奖未发生。"
+    },
+    {
+      "chapter_no": 321,
+      "chapter_id": "FQ_7501902210347830334_CH_0321",
+      "chapter_title": "第321章 花轿子人人抬",
+      "status": "needs_revision",
+      "source_line_range": [
+        29527,
+        29623
+      ],
+      "source_conflict": false,
+      "future_information_leakage": "none_detected",
+      "reversal_or_out_of_order": "none_detected",
+      "primary_audit_boundary_note": "主任签字不等于王志涛已经报到，剩余手续和公开送行在后。"
+    },
+    {
+      "chapter_no": 322,
+      "chapter_id": "FQ_7501902210347830334_CH_0322",
+      "chapter_title": "第322章 相亲",
+      "status": "needs_revision",
+      "source_line_range": [
+        29624,
+        29720
+      ],
+      "source_conflict": false,
+      "future_information_leakage": "none_detected",
+      "reversal_or_out_of_order": "none_detected",
+      "primary_audit_boundary_note": "双方只约定见面；王怡有男友的秘密仍未向李修远泄漏。"
+    },
+    {
+      "chapter_no": 323,
+      "chapter_id": "FQ_7501902210347830334_CH_0323",
+      "chapter_title": "第323章 我请客",
+      "status": "needs_revision",
+      "source_line_range": [
+        29721,
+        29815
+      ],
+      "source_conflict": false,
+      "future_information_leakage": "none_detected",
+      "reversal_or_out_of_order": "none_detected",
+      "primary_audit_boundary_note": "章末停在王怡提出请客，不能提前写成饭局结束或关系确立。"
+    },
+    {
+      "chapter_no": 324,
+      "chapter_id": "FQ_7501902210347830334_CH_0324",
+      "chapter_title": "第324章 土土的",
+      "status": "needs_revision",
+      "source_line_range": [
+        29816,
+        29904
+      ],
+      "source_conflict": false,
+      "future_information_leakage": "none_detected",
+      "reversal_or_out_of_order": "none_detected",
+      "primary_audit_boundary_note": "股改派送是资料线索、尚无实现盈利；王怡看到网吧的印象不等于客观爱好。"
+    },
+    {
+      "chapter_no": 325,
+      "chapter_id": "FQ_7501902210347830334_CH_0325",
+      "chapter_title": "第325章 抚慰心灵",
+      "status": "needs_revision",
+      "source_line_range": [
+        29905,
+        29999
+      ],
+      "source_conflict": false,
+      "future_information_leakage": "none_detected",
+      "reversal_or_out_of_order": "none_detected",
+      "primary_audit_boundary_note": "名单已拟定/上报但县级批准和颁奖未发生；警示大会不是王志涛处分。"
+    },
+    {
+      "chapter_no": 326,
+      "chapter_id": "FQ_7501902210347830334_CH_0326",
+      "chapter_title": "第326章 酸楚",
+      "status": "needs_revision",
+      "source_line_range": [
+        30000,
+        30082
+      ],
+      "source_conflict": false,
+      "future_information_leakage": "none_detected",
+      "reversal_or_out_of_order": "none_detected",
+      "primary_audit_boundary_note": "送行宴中情绪复杂；奖项仍未颁发，老同志酸楚不等于离心。"
+    },
+    {
+      "chapter_no": 327,
+      "chapter_id": "FQ_7501902210347830334_CH_0327",
+      "chapter_title": "第327章 聚是一团火，散做满天星！",
+      "status": "needs_revision",
+      "source_line_range": [
+        30083,
+        30179
+      ],
+      "source_conflict": false,
+      "future_information_leakage": "none_detected",
+      "reversal_or_out_of_order": "none_detected",
+      "primary_audit_boundary_note": "王志涛次日报到在下一章首段，不应写入本章已完成行动。"
+    },
+    {
+      "chapter_no": 328,
+      "chapter_id": "FQ_7501902210347830334_CH_0328",
+      "chapter_title": "第328章 小圈子",
+      "status": "needs_revision",
+      "source_line_range": [
+        30180,
+        30272
+      ],
+      "source_conflict": false,
+      "future_information_leakage": "none_detected",
+      "reversal_or_out_of_order": "none_detected",
+      "primary_audit_boundary_note": "项目与人员任务链已建立，不等于项目完成或王志涛已证明能力。"
+    },
+    {
+      "chapter_no": 329,
+      "chapter_id": "FQ_7501902210347830334_CH_0329",
+      "chapter_title": "第329章 多承担一点",
+      "status": "needs_revision",
+      "source_line_range": [
+        30273,
+        30367
+      ],
+      "source_conflict": false,
+      "future_information_leakage": "none_detected",
+      "reversal_or_out_of_order": "none_detected",
+      "primary_audit_boundary_note": "通知制造的是接班信号和趋势，张俊材并未被正式确定为局长。"
+    },
+    {
+      "chapter_no": 330,
+      "chapter_id": "FQ_7501902210347830334_CH_0330",
+      "chapter_title": "第330章 炙手火热",
+      "status": "needs_revision",
+      "source_line_range": [
+        30368,
+        30458
+      ],
+      "source_conflict": false,
+      "future_information_leakage": "none_detected",
+      "reversal_or_out_of_order": "none_detected",
+      "primary_audit_boundary_note": "章末仍在视察前准备，检查结果、接班结论和关系线均未发生。"
+    }
+  ],
+  "__summary": true
+}
