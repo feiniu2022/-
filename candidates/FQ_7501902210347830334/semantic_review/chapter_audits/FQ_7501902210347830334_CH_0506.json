@@ -1,0 +1,37 @@
+{
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0506",
+  "physical_sequence": 506,
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "chapter_first_line": 46538,
+    "chapter_last_line": 46616,
+    "evidence_lines": [
+      46548,
+      46568,
+      46588,
+      46612
+    ]
+  },
+  "comparison": {
+    "candidate_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0506.json",
+    "candidate_commit": "09248c2d04ca62967d23967b92de1a0ca5a36271",
+    "baseline_status": "candidate_needs_model_review"
+  },
+  "observed": {
+    "perspective_or_decision_owner": "李修远／卢振海／苏子莹／王怡",
+    "choice_and_obstacle": "李修远不擅自替卢振海拒绝村宴，等其本人决定；随后在顺路接送两位教师时，把私人同行解释为教育奉献，并赶赴侯鹏安排的机械饭局。",
+    "consequence_or_change": "卢振海留下与周建中沟通，李修远避免人情冲突；外部机械供应商王永华进入项目谈判场。"
+  },
+  "interpretation": {
+    "certainty_boundary_or_cost": "李修远对教师关系的公开定调是策略性叙述；王永华能否供货尚未谈判。",
+    "possible_writing_rule": "用“先尊重同僚决定、再管理公共观感”的行为展示主角的人情分寸。"
+  },
+  "verification_scope": "本批按完整章节范围定位来源证据；语义判断是有来源的初审，不是逐句独立二审。",
+  "review_status": "primary_source_evidence_audit",
+  "independent_review": "pending",
+  "training_eligible": false,
+  "human_approved": false
+}
