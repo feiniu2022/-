@@ -1,5 +1,5 @@
 {
-  "schema_version": "semantic_review_reconciliation.v1",
+  "schema_version": "semantic_review_reconciliation.v2",
   "book_id": "FQ_7212512693792541734",
   "title": "官场之绝对权力",
   "catalog_title": "宦海官途",
@@ -20,32 +20,47 @@
     "manifest": "books/FQ_7212512693792541734/book_manifest.json",
     "distillation_report": "books/FQ_7212512693792541734/distillation_report.json",
     "chapter_manifest": "books/FQ_7212512693792541734/chapter_manifest.jsonl",
+    "chapter_manifest_blob_sha": "b221cb26849a67b9301fad64ede77b53abf1ae7a",
     "checkpoint": "books/FQ_7212512693792541734/checkpoint.json",
     "metadata_audit": "metadata_audit/FQ_7212512693792541734.json",
-    "parsed_chapters": 3632,
-    "processed_chapters": 3632,
-    "failed_chapters": 0,
-    "stage_count": 91,
+    "parsed_chapters_declared": 3632,
+    "processed_chapters_declared": 3632,
+    "failed_chapters_declared": 0,
+    "stage_count_declared": 91,
     "method": "structural_preparse_v1",
     "semantic_status": "needs_model_review"
   },
+  "artifact_integrity": {
+    "chapter_manifest_blob_bytes": 1048607,
+    "observed_physical_lines": 1594,
+    "complete_jsonl_records": 1592,
+    "omitted_marker_line": 799,
+    "omitted_bytes_reported_by_connector": 1346317,
+    "complete_prefix_records": "CH1-CH798",
+    "damaged_boundary": "CH2838 partial tail at physical line 800",
+    "complete_suffix_records": "CH2839-CH3632",
+    "missing_complete_chapter_manifest_range": "CH799-CH2837",
+    "missing_or_corrupt_chapter_count": 2040,
+    "evidence": "github_fetch_file line 799 returns `... 1346317 bytes omitted ...`; line 800 is a JSON tail fragment; line 1594 is CH3632 and line 1595 empty."
+  },
   "verification": {
     "source_blob_matches_existing_source_commit": true,
-    "existing_coverage_complete_for_structural_preparse": true,
+    "existing_structural_manifest_claims_complete": true,
+    "existing_structural_manifest_artifact_is_complete": false,
     "existing_outputs_are_not_GPT_semantic_distillation": true,
-    "canonical_status": "completed_with_semantic_review_required"
+    "canonical_status": "artifact_truncated_needs_rebuild"
   },
   "action": {
-    "structural_outputs": "not_recomputed",
-    "reason": "Existing full structural preparse is complete and source blob is unchanged.",
+    "structural_outputs": "not recomputed",
+    "reason": "Source blob is unchanged, but canonical chapter_manifest artifact is truncated; do not count declared 3632 coverage as persisted.",
     "candidate_model_distillation": "not_started_in_this_reconciliation",
-    "required_next_step": "Run GPT-6.2 semantic review only if explicitly scheduled; preserve structural outputs and metadata conflicts."
+    "required_next_step": "Rebuild chapter manifest in split files (under connector size limits) from source commit, then run GPT-6.2 semantic review; preserve metadata conflicts."
   },
   "metadata_conflicts": [
     "title_conflict",
     "catalog_chapter_count_outdated",
     "serial_snapshot"
   ],
-  "status": "needs_model_review",
+  "status": "artifact_truncated_needs_rebuild",
   "raw_text_copied": false
 }
