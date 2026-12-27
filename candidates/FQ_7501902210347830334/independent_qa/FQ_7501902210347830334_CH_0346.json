@@ -1,0 +1,98 @@
+{
+  "qa_type": "independent_qa",
+  "qa_version": "independent_qa_v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0346",
+  "chapter_no": 346,
+  "chapter_title": "第346章 下周一",
+  "status": "needs_revision",
+  "training_eligible": false,
+  "original_card_untouched": true,
+  "source": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "line_range": [
+      31808,
+      31896
+    ],
+    "source_refs_boundary": {
+      "status": "verified",
+      "evidence": "章节首行=31808、末行=31896；与授权源main blob一致，范围未跨章。"
+    }
+  },
+  "compared_records": {
+    "candidate_card_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0346.json",
+    "candidate_card_baseline_commit": "82266daaec39b7c485336137d59fae60a742d790",
+    "primary_audit_path": "candidates/FQ_7501902210347830334/semantic_review/chapter_audits/FQ_7501902210347830334_CH_0346.json",
+    "primary_audit_status": "primary_source_evidence_audit",
+    "primary_audit_semantic_match": "supported_by_source_context",
+    "primary_audit_commit": "82266daaec39b7c485336137d59fae60a742d790"
+  },
+  "field_evidence": {
+    "perspective_or_decision_owner": {
+      "status": "supported",
+      "evidence": "李修远／云彦昌／张俊材"
+    },
+    "protagonist_and_action": {
+      "status": "supported",
+      "evidence": "维持高强度秘书工作，细致处理茶水和提醒；云彦昌下班去市里前要求安排年向文下周一汇报并接受组织部谈话，李修远据此判断工商局局长考察正式启动；随后赴张俊材饭局。"
+    },
+    "obstacle_or_resistance": {
+      "status": "supported",
+      "evidence": "秘书工作要求时刻观察且不能错过领导交代；李修远要兼顾加班、张俊材等待和即将启动的组织考察。"
+    },
+    "action_reaction": {
+      "status": "supported",
+      "evidence": "李修远提前在四点提醒云彦昌给市里刘秘书打电话；离开前得到下周一约谈年向文的明确安排，并没有急于离开领导工作。"
+    },
+    "gain_cost": {
+      "status": "supported",
+      "evidence": "收益是获得人事流程启动的实质信号并保持云彦昌的信任；代价是延长加班、推迟饭局并继续承受候选人未定的不确定性。"
+    },
+    "relationship_change": {
+      "status": "supported",
+      "evidence": "云彦昌将重要安排直接交给李修远；张俊材耐心等候并表达感激；宋宇等人继续把李修远视为核心秘书。"
+    },
+    "information_change": {
+      "status": "supported",
+      "evidence": "李修远知道下周一云彦昌和组织部会见年向文；张俊材知道李修远在推动但尚未知道正式推荐；朱威仍只在竞争外围。"
+    },
+    "ending_change": {
+      "status": "supported",
+      "evidence": "云彦昌车窗传达下周一信号，李修远随后上张俊材的车，私人会谈尚未展开。"
+    },
+    "next_pressure": {
+      "status": "supported",
+      "evidence": "张俊材将询问朱威与谷凡蕾的竞争形势，并汇报查证进展。"
+    },
+    "character_knowledge_scope": {
+      "status": "supported",
+      "evidence": "只有李修远从日程读出考察信号；云彦昌知道计划；张俊材只知道安排已近；年向文尚未被正式谈话。"
+    },
+    "future_information_leakage": {
+      "status": "none_detected",
+      "evidence": "复核该章完整授权源及相邻章节边界；未把后续结果当成本章已发生事实。"
+    },
+    "reversal_or_out_of_order": {
+      "status": "none_detected",
+      "evidence": "章节首行=31808、末行=31896；章节边界闭合，无倒置或跨章拼接。"
+    },
+    "source_refs_boundary": {
+      "status": "verified",
+      "evidence": "章节首行=31808、末行=31896；与授权源main blob一致，范围未跨章。"
+    }
+  },
+  "candidate_card_gaps": [
+    "首轮chapter_card主要由章名和通用模板占位，未准确记录本章主动选择/行动反应、具体阻力、收益与代价、关系和信息变化、章末状态、下一压力、角色知情边界。"
+  ],
+  "primary_audit_notes": [
+    "候选卡缺少下周一谈话信号和‘考察启动不等于任命’的边界。"
+  ],
+  "decision": {
+    "reason": "授权源行范围与candidate source_refs一致且章节边界闭合；首轮结构卡仍是章名驱动的泛化占位，未覆盖本次要求的完整字段，因此标记needs_revision，不修改原卡，不进入训练库。",
+    "source_conflict": false,
+    "failure": false
+  }
+}
