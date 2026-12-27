@@ -1,0 +1,58 @@
+{
+  "schema_version": "semantic_chapter_card.v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_1556",
+  "chapter_no": 1556,
+  "chapter_title": "第1556章 紧紧依托",
+  "source_refs": [
+    {
+      "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+      "source_blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+      "start_line": 130198,
+      "end_line": 130290,
+      "read_scope": "full_nonblank_lines"
+    }
+  ],
+  "chapter_goal": "完成谷凡蕾对规划图的汇报，并承受西燕县高铁配套招标结果",
+  "protagonist_desire": "让县领导认可龙挂沟乡对高铁站的整体利用方案，同时观察周晋是否能承受落标",
+  "protagonist_choice": "把凹形街区解释为紧紧依托高铁站；等待评标后接受恒基公司中标、周晋落选的结果",
+  "obstacle": "规划图过度贴近高铁站，周晋又把省城背景当作中标保障",
+  "opposing_force": "西燕县招标的独立评审、林海洲的防范和周晋的关系预期",
+  "actions": [
+    "用“紧紧依托”包装乡里主街包围站前广场的设计，承认并合理化空间借力",
+    "在县里汇报并等待六小时评审结果，不替周晋提前施压",
+    "面对恒基第一中标、周晋连前三都没有的结果，保持局外观察"
+  ],
+  "reactions": [
+    "谷凡蕾被规划的贴合程度逗笑但认可其逻辑；恒基公司受祝贺；周晋当场涨红脸离席"
+  ],
+  "turning_point": "招标结果公开，周晋的省城关系无法换来候选人资格，乡里规划却获得县领导关注",
+  "gain": "取得县级对规划图的认知窗口，明确周晋将转向龙挂沟乡项目",
+  "cost": "周晋遭受公开羞辱，后续会把亲属关系和投资请求更紧地压到李修远身上",
+  "relationship_changes": [
+    "李修远与谷凡蕾进入直接工作汇报关系；周晋对林海洲和基层流程产生强烈不满"
+  ],
+  "information_changes": [
+    "恒基建筑公司中标；周晋公司落选且非第二、第三候选人；规划图与高铁站紧密衔接"
+  ],
+  "character_state_changes": [
+    "李修远一边把行政规划包装为依托，一边等待关系户受挫后的资金转向"
+  ],
+  "foreshadowing_created": [
+    "周晋会打电话求助并把龙挂沟乡项目当成唯一出口"
+  ],
+  "foreshadowing_resolved": [
+    "周晋势在必得的投标预期被正式打破"
+  ],
+  "world_rules_used": [
+    "在公开评标中，背景关系不能替代综合评分和项目资质，落标会反向放大亲属压力"
+  ],
+  "ending_change": "周晋带人离场，李修远的乡里规划和他的亲属投资线即将交叉",
+  "next_pressure": "承接周晋电话、引导其从落标转向龙挂沟乡投资",
+  "confidence": 0.86,
+  "status": "candidate_first_pass",
+  "independent_review": "pending",
+  "human_approved": false,
+  "training_eligible": false,
+  "notes": "完整非空正文首轮候选；本章正文非空行45（含章节分隔线，标题行另计为46）；不是独立二审，不进入正式训练库。"
+}

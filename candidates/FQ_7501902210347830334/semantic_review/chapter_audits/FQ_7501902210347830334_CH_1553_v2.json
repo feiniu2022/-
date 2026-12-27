@@ -1,0 +1,59 @@
+{
+  "schema_version": "semantic_chapter_card.v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_1553",
+  "chapter_no": 1553,
+  "chapter_title": "第1553章 已经帮你们找好了一家有实力的企业",
+  "source_refs": [
+    {
+      "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+      "source_blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+      "start_line": 129973,
+      "end_line": 130043,
+      "read_scope": "full_nonblank_lines"
+    }
+  ],
+  "chapter_goal": "把陈广大、王永华从建筑承包商转为农旅项目运营合伙人，并解决资金缺口",
+  "protagonist_desire": "让两人接受商业地产和旅游运营的复杂性，同时把周晋引入为主要资金方",
+  "protagonist_choice": "强调项目包含商业街开发、全乡规划和营销运营；告知已找到一家有实力的合作企业并暂不透露其身份",
+  "obstacle": "两人只能凑出一千五百万，远低于三四千万投资，且缺少运营经验",
+  "opposing_force": "项目回款周期长、资金压力和本地企业对管理风险的担忧",
+  "actions": [
+    "把龙挂沟乡整体描述为商业地产和旅游运营，而非单纯施工工程",
+    "确认两人愿意拿出一千五百万并提醒不要孤注一掷、过度贷款",
+    "以有企业参与、由本地两人负责实际管理的方案缓解资金与运营焦虑"
+  ],
+  "reactions": [
+    "陈广大、王永华把外部资金视为分担风险的好事，对李修远的安排连声感谢",
+    "李修远保持廉洁边界，因次日还要看规划图而少饮酒"
+  ],
+  "turning_point": "两人的资金表态从担忧变成接受外部大股东，项目从想法进入可组织的资本结构",
+  "gain": "取得本地两人的资金承诺和运营意愿，并为周晋成为投资人铺好心理位置",
+  "cost": "项目将依赖周晋的资金与信任，未来经营不及预期会牵动亲属关系",
+  "relationship_changes": [
+    "李修远成为两人信任的规划主导者；陈广大、王永华接受未来被外部资本稀释但保留运营权"
+  ],
+  "information_changes": [
+    "本地两人可凑一千五百万；项目预计三四千万、回款慢；外部企业将参与但管理经验可能不足"
+  ],
+  "character_state_changes": [
+    "李修远把行政规划转译为资本合作方案，开始同时操控投资人的风险感和收益想象"
+  ],
+  "foreshadowing_created": [
+    "周晋会在落标后被引导接手大股东位置，新的公司需要明确出资和股权"
+  ],
+  "foreshadowing_resolved": [
+    "上章两人的投资表态落实为具体资金规模和合作分工"
+  ],
+  "world_rules_used": [
+    "招商谈判要让本地企业看到风险共担和管理权，而不是单纯替政府融资"
+  ],
+  "ending_change": "两人因外部投资者的加入而放下资金顾虑，李修远转身准备推进规划图和下一场谈判",
+  "next_pressure": "假期后部署乡里工作、等待高铁配套招标并汇报规划图",
+  "confidence": 0.86,
+  "status": "candidate_first_pass",
+  "independent_review": "pending",
+  "human_approved": false,
+  "training_eligible": false,
+  "notes": "完整非空正文首轮候选；本章正文非空行34（含章节分隔线，标题行另计为35）；不是独立二审，不进入正式训练库。"
+}

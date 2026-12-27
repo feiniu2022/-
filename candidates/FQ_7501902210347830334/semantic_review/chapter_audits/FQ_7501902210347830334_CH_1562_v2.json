@@ -1,0 +1,58 @@
+{
+  "schema_version": "semantic_chapter_card.v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_1562",
+  "chapter_no": 1562,
+  "chapter_title": "第1562章 农旅综合开发项目",
+  "source_refs": [
+    {
+      "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+      "source_blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+      "start_line": 130704,
+      "end_line": 130790,
+      "read_scope": "full_nonblank_lines"
+    }
+  ],
+  "chapter_goal": "完成周晋与陈广大、王永华的正式撮合，确定股权结构并让项目进入政府立项推进",
+  "protagonist_desire": "让周晋成为主要资金方而本地两人负责实际运营，把三千五百万项目锁进可执行的公司结构",
+  "protagonist_choice": "介绍三方并主导项目名称、投资额和股权谈判；同步确认县里规划图通过和五月底征地、六月开工计划",
+  "obstacle": "周晋傲慢且希望多占股份，本地两人需要资金与管理权平衡，政府流程仍未完成",
+  "opposing_force": "股权分配、投资时限和行政审批链",
+  "actions": [
+    "把项目定名为龙挂沟乡观光农旅综合开发项目，明确特色农业和站前商业街两部分",
+    "接受周晋出资两千二百七十五万占百分之六十五，本地两人合计一千二百二十五万占百分之三十五",
+    "在县里规划通过后安排立项、征地和开工时间表，把政府流程与企业筹备并行"
+  ],
+  "reactions": [
+    "陈广大、王永华因有大股东和明确干活方向而兴奋；周晋认为自己可以躺着赚钱并完全听从李修远"
+  ],
+  "turning_point": "三方在李修远撮合下成立农旅综合开发公司，项目从关系承诺变成资本实体",
+  "gain": "锁定三千五百万投资来源、股权和执行分工，取得县级规划通过的进展",
+  "cost": "周晋占大股却缺乏长期运营经验，李修远需要持续提供行政协调并承担预期管理",
+  "relationship_changes": [
+    "三位投资人形成以李修远为中介的合作关系；乡政府与公司进入招商合作状态"
+  ],
+  "information_changes": [
+    "项目初投三千五百万；周晋占65%，陈广大、王永华合计35%；规划图已通过县级会议"
+  ],
+  "character_state_changes": [
+    "李修远把行政项目包装为企业招商，利用公司结构为政府流程和私人资本分工"
+  ],
+  "foreshadowing_created": [
+    "公司需要登记、征地、合同和项目会议，农旅开发将与高铁施工节奏绑定"
+  ],
+  "foreshadowing_resolved": [
+    "上一章提出的两名合伙人正式进入股权与执行安排"
+  ],
+  "world_rules_used": [
+    "政府不直接投资时，可通过立项、征地和招商流程引导企业完成公共空间开发"
+  ],
+  "ending_change": "三人带着项目已定、资金已齐的兴奋离席，李修远开始按六月开工倒排工作",
+  "next_pressure": "比较两地征地效率并处理施工方拜访、灰色利益与县级立项",
+  "confidence": 0.86,
+  "status": "candidate_first_pass",
+  "independent_review": "pending",
+  "human_approved": false,
+  "training_eligible": false,
+  "notes": "完整非空正文首轮候选；本章正文非空行42（含章节分隔线，标题行另计为43）；不是独立二审，不进入正式训练库。"
+}

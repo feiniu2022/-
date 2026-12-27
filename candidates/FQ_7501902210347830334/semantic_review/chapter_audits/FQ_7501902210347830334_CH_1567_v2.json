@@ -1,0 +1,58 @@
+{
+  "schema_version": "semantic_chapter_card.v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_1567",
+  "chapter_no": 1567,
+  "chapter_title": "第1567章 有一套",
+  "source_refs": [
+    {
+      "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+      "source_blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+      "start_line": 131117,
+      "end_line": 131201,
+      "read_scope": "full_nonblank_lines"
+    }
+  ],
+  "chapter_goal": "拿到县政府调拨车辆并推动公司登记、征地宣传等后续执行",
+  "protagonist_desire": "用与老领导的关系快速解决车辆和工商手续，同时把东大地村民的未来收益叙事维持住",
+  "protagonist_choice": "接受庞志峰热情安排的猎豹车并让张俊材加速公司手续；回村时要求杨永新继续给征地村民讲清商业街收益",
+  "obstacle": "乡里项目流程多，车辆和公司手续可能延误；村民失地后对商业开发仍有不安",
+  "opposing_force": "行政办理节奏、地方资源有限和征地后的群众预期",
+  "actions": [
+    "对庞志峰保持谦逊，接受其安排好的车辆，拒绝中午宴请",
+    "打电话请张俊材处理农旅公司卡在工商局的手续，使其迅速办妥",
+    "把车辆取回后要求杨永新继续统一征地村民思想，强调赔偿与未来门面收益"
+  ],
+  "reactions": [
+    "庞志峰把李修远视为政府办出身的骄傲并主动服务；王永华来电求助，张俊材一通电话解决问题；杨永新接受继续做群众工作"
+  ],
+  "turning_point": "李修远通过人情网络同时解决物资和手续，并把征地群众工作延长到项目开发阶段",
+  "gain": "取得可用公务车和公司登记推进，保持东大地对搬迁、商业街的接受度",
+  "cost": "项目越来越依赖李修远个人关系和话术，群众一旦收益落空可能反弹",
+  "relationship_changes": [
+    "李修远与庞志峰旧关系恢复；与张俊材形成办事接口；杨永新成为长期群众工作执行者"
+  ],
+  "information_changes": [
+    "县政府猎豹车已交付；农旅公司工商手续被打通；东大地村民需要理解未来商业收益"
+  ],
+  "character_state_changes": [
+    "李修远把人情关系转化为可核验的行政执行，并继续用未来收益管理失地情绪"
+  ],
+  "foreshadowing_created": [
+    "高铁站动工和农旅项目会议会把规划、公司和政府责任公开化"
+  ],
+  "foreshadowing_resolved": [
+    "上一章的车辆与公司手续难题在当天得到处理"
+  ],
+  "world_rules_used": [
+    "大型基层项目不仅靠立项和资金，还需把手续、交通和群众预期同步解决"
+  ],
+  "ending_change": "车辆到手、工商手续办妥，李修远嘱咐杨永新继续做思想工作后离开东大地",
+  "next_pressure": "在高铁站第二次动工与农旅项目会议之间协调政府和公司节奏",
+  "confidence": 0.86,
+  "status": "candidate_first_pass",
+  "independent_review": "pending",
+  "human_approved": false,
+  "training_eligible": false,
+  "notes": "完整非空正文首轮候选；本章正文非空行41（含章节分隔线，标题行另计为42）；不是独立二审，不进入正式训练库。"
+}

@@ -1,0 +1,58 @@
+{
+  "schema_version": "semantic_chapter_card.v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_1569",
+  "chapter_no": 1569,
+  "chapter_title": "第1569章 碰上了",
+  "source_refs": [
+    {
+      "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+      "source_blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+      "start_line": 131279,
+      "end_line": 131353,
+      "read_scope": "full_nonblank_lines"
+    }
+  ],
+  "chapter_goal": "签定农旅项目的行政保护条款并处理高铁站动工现场的意外相遇",
+  "protagonist_desire": "确保公司股权和负责人变更不会把乡里规划带偏，同时避免因当众接近市领导刺激林海洲",
+  "protagonist_choice": "把负责人、股权和项目控制权变更的限制写入合作协议；看到向秀杰等人后决定下车问候",
+  "obstacle": "周晋可能转让股权或让外行接管，现场又有林海洲对李修远的敌意",
+  "opposing_force": "公司治理的不确定、县市主官的面子和高铁项目的政治敏感",
+  "actions": [
+    "要求新负责人有资质、无失信记录，重大股权转让须书面告知并接受乡政府审查",
+    "把公司协议与高铁施工节点对齐，乡政府保留收回用地、终止合作的权利",
+    "车队遇到动工仪式领导后不调头，决定下车打招呼避免被林海洲倒打一耙"
+  ],
+  "reactions": [
+    "周晋把行政介入视为保护自己而非限制；林海洲担心李修远借市领导给自己添堵；向秀杰注意到李修远车队"
+  ],
+  "turning_point": "公共项目治理条款和政治现场相撞，李修远必须在保护乡里与不刺激县长之间选平衡",
+  "gain": "为乡里保留项目控制权和退出机制，并避免逃避市领导造成失礼",
+  "cost": "行政限制会让企业依赖李修远，公开相遇也可能加深林海洲的敌意",
+  "relationship_changes": [
+    "李修远与周晋形成行政保护式合作；与林海洲保持敌对但暂时避免正面冲突"
+  ],
+  "information_changes": [
+    "协议限制负责人、股权和实际控制人变更；高铁站第二次动工已有市县领导参加"
+  ],
+  "character_state_changes": [
+    "李修远把乡政府的公共利益写进企业合同，再用礼节处理高铁项目的权力现场"
+  ],
+  "foreshadowing_created": [
+    "向秀杰会询问李修远带人到现场的目的，周晋可能拿效果图刺激林海洲"
+  ],
+  "foreshadowing_resolved": [
+    "前章项目会议提出的公司治理与施工衔接落实到合作协议"
+  ],
+  "world_rules_used": [
+    "招商合作中政府可以通过资格审查和退出条款保护公共规划，但要避免被企业视为纯粹行政干预"
+  ],
+  "ending_change": "李修远车队停在动工现场，他决定下车向向秀杰、王书记和林海洲问候",
+  "next_pressure": "控制周晋的炫耀行为、向市领导展示规划并保住高铁施工情绪",
+  "confidence": 0.86,
+  "status": "candidate_first_pass",
+  "independent_review": "pending",
+  "human_approved": false,
+  "training_eligible": false,
+  "notes": "完整非空正文首轮候选；本章正文非空行36（含章节分隔线，标题行另计为37）；不是独立二审，不进入正式训练库。"
+}

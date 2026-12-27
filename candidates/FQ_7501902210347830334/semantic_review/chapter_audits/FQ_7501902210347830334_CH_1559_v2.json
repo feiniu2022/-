@@ -1,0 +1,58 @@
+{
+  "schema_version": "semantic_chapter_card.v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_1559",
+  "chapter_no": 1559,
+  "chapter_title": "第1559章 给表哥吃颗定心丸",
+  "source_refs": [
+    {
+      "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+      "source_blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+      "start_line": 130467,
+      "end_line": 130549,
+      "read_scope": "full_nonblank_lines"
+    }
+  ],
+  "chapter_goal": "让周晋继续留在龙挂沟乡项目谈判中，同时让苏子莹提前接受项目风险",
+  "protagonist_desire": "稳住周晋的投资期待、取得苏子莹的责任背书，并把未来亏损争议提前说清",
+  "protagonist_choice": "答应次日正式谈乡里项目；向苏子莹保证会帮周晋找帮手，却反复强调投资有风险、回款慢",
+  "obstacle": "周晋想要立即拿项目，苏子莹担心表哥能力不足会毁掉李修远的心血",
+  "opposing_force": "亲属求助、项目经营风险与政治关系人情成本",
+  "actions": [
+    "延后在醉酒状态下谈具体方案，约周晋次日办公室会谈",
+    "把滕书记的人情定义为应当感谢但不必大张旗鼓，避免家族关系进一步失控",
+    "向苏子莹提前说明项目不是挖煤即卖、盈利可能低于预期，并取得她对周晋不得埋怨的态度"
+  ],
+  "reactions": [
+    "周晋因被安排明天详谈而安心；苏子莹表示若表哥忘恩负义会向家里说明；李修远趁机安排王万禾、陈广大和王永华次日推进"
+  ],
+  "turning_point": "苏子莹明确站在李修远的风险边界一侧，周晋得到进入项目谈判的确定时间",
+  "gain": "获得亲属内部的风险共识和次日招商会的参与者准备",
+  "cost": "一旦项目收益不及预期，李修远会被视为引荐者而承担亲属压力",
+  "relationship_changes": [
+    "李修远与苏子莹形成共同管理周晋的联盟；周晋把李修远视作真正一家人"
+  ],
+  "information_changes": [
+    "周晋只有约两千万资金；项目需三四千万且回款慢；王万禾、陈广大、王永华将参与下一步"
+  ],
+  "character_state_changes": [
+    "李修远用提前告知和责任分摊制造可追溯的风险共识，而不是口头保证盈利"
+  ],
+  "foreshadowing_created": [
+    "次日将用效果图与收益叙事把周晋推向大项目，并安排本地合伙人分担资金"
+  ],
+  "foreshadowing_resolved": [
+    "周晋从落标情绪转为等待龙挂沟乡项目定案"
+  ],
+  "world_rules_used": [
+    "高风险亲属投资必须先建立知情与责任边界，防止事后把政治信任变成收益承诺"
+  ],
+  "ending_change": "李修远在苏子莹面前把周晋的项目说成解燃眉之急，次日正式谈判被安排",
+  "next_pressure": "用规划效果图把周晋引向农旅综合开发而非低利润工程",
+  "confidence": 0.86,
+  "status": "candidate_first_pass",
+  "independent_review": "pending",
+  "human_approved": false,
+  "training_eligible": false,
+  "notes": "完整非空正文首轮候选；本章正文非空行40（含章节分隔线，标题行另计为41）；不是独立二审，不进入正式训练库。"
+}

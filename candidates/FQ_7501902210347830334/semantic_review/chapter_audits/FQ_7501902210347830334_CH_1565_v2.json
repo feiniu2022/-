@@ -1,0 +1,58 @@
+{
+  "schema_version": "semantic_chapter_card.v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_1565",
+  "chapter_no": 1565,
+  "chapter_title": "第1565章 解燃眉之急了",
+  "source_refs": [
+    {
+      "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+      "source_blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+      "start_line": 130953,
+      "end_line": 131037,
+      "read_scope": "full_nonblank_lines"
+    }
+  ],
+  "chapter_goal": "参加龙挂沟乡重大项目立项会并解决乡里长期无可靠办公车的问题",
+  "protagonist_desire": "在县级领导面前保持准时和廉洁形象，同时为项目推进取得实际行政和交通支持",
+  "protagonist_choice": "归还中心镇丰田霸道、乘破面包车赶赴县里；在立项会接受谷凡蕾调拨的旧猎豹车",
+  "obstacle": "面包车路况慢且两辆车老旧，李修远又必须亲自参加涉及多个部门的立项会议",
+  "opposing_force": "乡镇财政紧张、干部出行困难和项目规模带来的时间压力",
+  "actions": [
+    "解释归还借车不是误会而是避免长期占用和高调用车",
+    "在发改委及县领导到齐的会议前赶到，汇报乡政府搬迁和农旅项目立项",
+    "接受县政府闲置长丰猎豹黑金刚作为乡里办公车，并公开表达感谢"
+  ],
+  "reactions": [
+    "邢泽林确认李修远归还车辆是合规处理；谷凡蕾以县政府资产解决乡里燃眉之急；王启东只能配合支持"
+  ],
+  "turning_point": "县里把一辆旧车拨给龙挂沟乡，李修远的交通瓶颈被行政资源直接解决",
+  "gain": "按时进入重大立项会议并获得可用办公车辆，乡里项目的执行基础增强",
+  "cost": "县里给车既是支持也是人情，李修远需要继续用项目成绩回应；乡里仍不宜购买新车以免脱离群众",
+  "relationship_changes": [
+    "李修远与谷凡蕾形成公开支持关系；王万禾见证县领导对李修远的特殊重视"
+  ],
+  "information_changes": [
+    "中心镇霸道车已归还；县政府可调拨旧猎豹；龙挂沟乡项目涉及县级多部门立项"
+  ],
+  "character_state_changes": [
+    "李修远将个人廉洁和群众观转化为获得上级资源的政治资本"
+  ],
+  "foreshadowing_created": [
+    "云彦昌到场后会把车辆支持与项目立项、招商人员一并纳入正式讨论"
+  ],
+  "foreshadowing_resolved": [
+    "上一章归还车辆的决定带来新的交通难题，随后得到县政府解决"
+  ],
+  "world_rules_used": [
+    "基层领导不能先于群众享受高消费，但上级调拨旧资产可同时满足形象与工作效率"
+  ],
+  "ending_change": "谷凡蕾宣布给车，云彦昌推门进入会议室，项目立项会即将正式开始",
+  "next_pressure": "向云彦昌说明农旅项目投资人并取得立项支持",
+  "confidence": 0.86,
+  "status": "candidate_first_pass",
+  "independent_review": "pending",
+  "human_approved": false,
+  "training_eligible": false,
+  "notes": "完整非空正文首轮候选；本章正文非空行41（含章节分隔线，标题行另计为42）；不是独立二审，不进入正式训练库。"
+}

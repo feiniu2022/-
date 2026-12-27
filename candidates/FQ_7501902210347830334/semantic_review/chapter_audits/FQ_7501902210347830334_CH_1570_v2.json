@@ -1,0 +1,58 @@
+{
+  "schema_version": "semantic_chapter_card.v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_1570",
+  "chapter_no": 1570,
+  "chapter_title": "第1570章 二愣子",
+  "source_refs": [
+    {
+      "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+      "source_blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+      "start_line": 131354,
+      "end_line": 131444,
+      "read_scope": "full_nonblank_lines"
+    }
+  ],
+  "chapter_goal": "借市领导现身提升乡里项目存在感，同时避免周晋炫耀规划激怒林海洲影响高铁施工",
+  "protagonist_desire": "让向秀杰记住龙挂沟乡的规划和自己的礼数，但不把公开场合变成林海洲的羞辱现场",
+  "protagonist_choice": "主动向向秀杰及县市领导问好，解释不知其到场；阻止周晋拿效果图继续刺激林海洲，改以建成后邀请市长查看收尾",
+  "obstacle": "林海洲试图把李修远打发走，周晋又想当众展示效果图、让向秀杰比较高铁站和乡里规划",
+  "opposing_force": "县长的敏感、周晋的鲁莽和副市长在县级主官之间的顾虑",
+  "actions": [
+    "接受向秀杰主动握手，礼貌解释带队前来并把李修远的乡里身份说清",
+    "在林海洲阻拦时不硬顶，等待向秀杰发话后再谈项目",
+    "发现周晋要拿效果图炫耀，立刻让王万禾收好，强调等建成再请向市长查看"
+  ],
+  "reactions": [
+    "向秀杰对李修远保持亲切并允许其交谈；林海洲脸色难看但被迫维持礼貌；周晋被李修远按住没有继续挑衅"
+  ],
+  "turning_point": "李修远把一次可能的公开冲突压成礼貌寒暄，保护了高铁项目和乡里后续审批",
+  "gain": "既向市领导留下规划印象，又避免林海洲因受辱而拖慢施工",
+  "cost": "周晋可能认为李修远过于谨慎，林海洲对其与市领导的关系更加戒备",
+  "relationship_changes": [
+    "李修远与向秀杰保持旧识互动；与林海洲维持敌对下的表面礼数；周晋接受李修远的现场约束"
+  ],
+  "information_changes": [
+    "向秀杰认可李修远并主动握手；高铁站与乡里效果图不能在现场比较展示"
+  ],
+  "character_state_changes": [
+    "李修远在权力场中用礼节、解释和及时收图控制冲突，把政治收益限制在可承受范围"
+  ],
+  "foreshadowing_created": [
+    "高铁建设进度与乡里项目审批将继续检验李修远的克制和协调能力"
+  ],
+  "foreshadowing_resolved": [
+    "上一章因偶遇市领导产生的礼节风险被现场化解"
+  ],
+  "world_rules_used": [
+    "基层干部面对上级和对立主官时，先守礼节与项目大局，再展示个人成绩"
+  ],
+  "ending_change": "向秀杰离开前未看效果图，李修远保住林海洲的面子并让项目继续前进",
+  "next_pressure": "推进农旅公司登记、征地和高铁施工，等待项目成果而非口头比较",
+  "confidence": 0.86,
+  "status": "candidate_first_pass",
+  "independent_review": "pending",
+  "human_approved": false,
+  "training_eligible": false,
+  "notes": "完整非空正文首轮候选；本章正文非空行44（含章节分隔线，标题行另计为45）；不是独立二审，不进入正式训练库。"
+}

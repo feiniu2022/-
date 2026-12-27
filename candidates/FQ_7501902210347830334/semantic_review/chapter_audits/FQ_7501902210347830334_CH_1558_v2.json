@@ -1,0 +1,58 @@
+{
+  "schema_version": "semantic_chapter_card.v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_1558",
+  "chapter_no": 1558,
+  "chapter_title": "第1558章 怎么会这样？",
+  "source_refs": [
+    {
+      "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+      "source_blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+      "start_line": 130380,
+      "end_line": 130466,
+      "read_scope": "full_nonblank_lines"
+    }
+  ],
+  "chapter_goal": "接住周晋落标后的求助，同时把规划图提交给云彦昌并控制家族知情风险",
+  "protagonist_desire": "让周晋相信自己理解他的失意但不替他违规说情，借晚饭逼出其动用家族关系的事实",
+  "protagonist_choice": "先吃饭、再顺势痛骂林海洲诱导周晋说出请滕书记打招呼；建议他把人情补上并由苏子莹处理家族知情",
+  "obstacle": "周晋情绪激动又急于拿乡里项目，苏子莹发现他绕过家里请托关系",
+  "opposing_force": "亲属内部的知情压力、招标落选羞辱与李修远的廉洁边界",
+  "actions": [
+    "向周晋说明自己与林海洲有旧怨，避免直接替其求情",
+    "把规划图和征地、商业开发计划向云彦昌完整汇报，取得项目推进支持",
+    "在饭桌上不替周晋掩饰滕书记人情，只建议适度感谢并让苏子莹决定如何告知家里"
+  ],
+  "reactions": [
+    "周晋跟着痛骂林海洲并失言；苏子莹转而追问表哥是否打着家里旗号；云彦昌认可规划的推进方向"
+  ],
+  "turning_point": "周晋的落标抱怨暴露出未经家里同意的请托，亲属关系从资源变成约束",
+  "gain": "获得云彦昌对规划的支持，并让周晋把投资诉求带进可谈判的晚餐",
+  "cost": "苏家开始知道周晋动用关系，李修远被卷入其家族信誉处理",
+  "relationship_changes": [
+    "李修远与云彦昌的项目关系加深；苏子莹把李修远视为处理家族人情的判断者"
+  ],
+  "information_changes": [
+    "周晋曾请滕书记打招呼；苏子莹家里尚未正式知情；县级规划即将论证备案"
+  ],
+  "character_state_changes": [
+    "李修远在亲属、政治资源和招商之间保持分寸，先让信息自然暴露再给最小解决方案"
+  ],
+  "foreshadowing_created": [
+    "周晋会被要求给滕书记和家里补面子，李修远会借此安排正式招商会谈"
+  ],
+  "foreshadowing_resolved": [
+    "规划图从县级汇报进入正式论证流程"
+  ],
+  "world_rules_used": [
+    "在关系政治中，未经家族许可的请托会产生补偿人情和内部追责，不能靠沉默消除"
+  ],
+  "ending_change": "周晋在骂声中失言，苏子莹抓住了家族关系问题，李修远仍未直接替他求情",
+  "next_pressure": "给周晋一颗定心丸并预设投资风险的责任边界",
+  "confidence": 0.86,
+  "status": "candidate_first_pass",
+  "independent_review": "pending",
+  "human_approved": false,
+  "training_eligible": false,
+  "notes": "完整非空正文首轮候选；本章正文非空行42（含章节分隔线，标题行另计为43）；不是独立二审，不进入正式训练库。"
+}

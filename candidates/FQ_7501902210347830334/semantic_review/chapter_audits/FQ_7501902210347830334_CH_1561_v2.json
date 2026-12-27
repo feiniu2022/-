@@ -1,0 +1,59 @@
+{
+  "schema_version": "semantic_chapter_card.v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_1561",
+  "chapter_no": 1561,
+  "chapter_title": "第1561章 考虑的太周到了",
+  "source_refs": [
+    {
+      "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+      "source_blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+      "start_line": 130623,
+      "end_line": 130703,
+      "read_scope": "full_nonblank_lines"
+    }
+  ],
+  "chapter_goal": "让周晋自愿接受农旅项目大股东位置及本地合伙人的风险分担",
+  "protagonist_desire": "把三四千万启动资金和项目执行责任拆给周晋、陈广大、王永华，同时保留行政控制",
+  "protagonist_choice": "接受周晋主动拍板后提出两名本地合伙人：一名有县级关系的地头蛇、一名负责施工的建筑公司，并强调周晋占大头",
+  "obstacle": "周晋资金只有两千万且主业在省城，项目又涉及运营而非单纯施工",
+  "opposing_force": "资金缺口、异地经营和周晋对行政关系的依赖",
+  "actions": [
+    "用公共设施财政投入和商业街、特色农业收益解释项目盈利逻辑",
+    "三辞三让后同意把项目给周晋，明确前期需三千万至三千五百万",
+    "把有县委副书记关系的本地人和能干活的建筑商包装成替周晋分担问题的帮手"
+  ],
+  "reactions": [
+    "周晋认为李修远处处替自己着想，接受被稀释股权和实际管理安排",
+    "李修远让周晋在外人面前称职务，并先去会议室与本地合伙人会面"
+  ],
+  "turning_point": "周晋从被动接受项目转为感激李修远的周到设计，并准备见两位合伙人",
+  "gain": "完成资金、关系和执行三方面的合伙人结构，周晋成为可控的大股东",
+  "cost": "李修远把周晋的信任和家族情面押在项目成败上，且本地关系方会拥有实际影响力",
+  "relationship_changes": [
+    "李修远成为周晋与本地合伙人的撮合者；周晋对李修远的信任达到高点"
+  ],
+  "information_changes": [
+    "周晋可动用约两千万；项目启动至少三千万；本地合伙人将分别承担关系协调和施工管理"
+  ],
+  "character_state_changes": [
+    "李修远通过候选合伙人把行政、资本和施工权拆分，形成对周晋的结构性约束"
+  ],
+  "foreshadowing_created": [
+    "三方将签订农旅综合开发公司股权与合作协议，并由乡政府补齐流程"
+  ],
+  "foreshadowing_resolved": [
+    "周晋在上一章被效果图激发的投资意愿转为明确拍板"
+  ],
+  "world_rules_used": [
+    "复杂招商项目需要把资金、关系和执行能力分别配置，避免单一投资人控制全部风险"
+  ],
+  "ending_change": "周晋在会客室等待，李修远先去给陈广大、王永华“通气”以完成做戏",
+  "next_pressure": "介绍三方、确定股权和投资额并正式组建农旅综合开发公司",
+  "confidence": 0.86,
+  "status": "candidate_first_pass",
+  "independent_review": "pending",
+  "human_approved": false,
+  "training_eligible": false,
+  "notes": "完整非空正文首轮候选；本章正文非空行39（含章节分隔线，标题行另计为40）；不是独立二审，不进入正式训练库。"
+}

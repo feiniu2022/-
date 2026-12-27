@@ -1,0 +1,59 @@
+{
+  "schema_version": "semantic_chapter_card.v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_1560",
+  "chapter_no": 1560,
+  "chapter_title": "第1560章 下蛋的金鸡",
+  "source_refs": [
+    {
+      "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+      "source_blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+      "start_line": 130550,
+      "end_line": 130622,
+      "read_scope": "full_nonblank_lines"
+    }
+  ],
+  "chapter_goal": "让周晋放弃低风险小工程，主动选择龙挂沟乡农旅综合开发项目",
+  "protagonist_desire": "把周晋的落标挫败转化为对大项目的饥渴，同时保留“不是我主动塞给你”的表面廉洁",
+  "protagonist_choice": "先提出三百万办公楼和修路工程，再展示包含高铁站、商业街和特色产业的规划效果图，反复劝周晋慎重",
+  "obstacle": "周晋只想要大项目，李修远必须让其自愿承担复杂运营和高额投资风险",
+  "opposing_force": "周晋的面子、资金冲动和对“躺着赚钱”的收益想象",
+  "actions": [
+    "在工作场合称职务、拒绝妹夫称呼，先切断公开亲属痕迹",
+    "把低风险工程作为替代方案，故意让周晋觉得小项目配不上他的资金规模",
+    "展示高铁站对面商铺、宾馆和特色农业的效果图，用长期租金与游客叙事激发投资冲动"
+  ],
+  "reactions": [
+    "周晋从落标后的失意转为盯着效果图，认为商铺和旅游项目像会下蛋的金鸡",
+    "李修远以三辞三让维持谨慎姿态，实则把谈判主动权握在手里"
+  ],
+  "turning_point": "周晋从要求“项目留给我”转为主动追问大项目投资金额",
+  "gain": "把周晋从准投标人变成愿意承担农旅开发风险的潜在大股东",
+  "cost": "周晋的收益预期被抬高，未来若运营不及预期，亲属纠纷的强度会更大",
+  "relationship_changes": [
+    "李修远与周晋形成表面推辞、实际引导的招商关系"
+  ],
+  "information_changes": [
+    "乡政府搬迁和商业街、高铁站衔接在效果图中形成整体；公共设施由财政承担、盈利项目由企业开发"
+  ],
+  "character_state_changes": [
+    "李修远用信息呈现和反向劝阻让投资选择看似来自周晋本人"
+  ],
+  "foreshadowing_created": [
+    "周晋将坚持投资并接受李修远安排的本地合伙人和资金结构"
+  ],
+  "foreshadowing_resolved": [
+    "前章约定的次日正式谈判开始，周晋的投资目标从高铁配套转向乡里开发"
+  ],
+  "world_rules_used": [
+    "招商可以通过把公共投入与企业盈利项目分层，制造“风险可控、收益可见”的投资幻觉"
+  ],
+  "ending_change": "周晋盯着效果图不再考虑小项目，李修远即将进入股权和合伙人安排",
+  "next_pressure": "让周晋接受大股东身份并引入两个本地合伙人分担资金与执行",
+  "confidence": 0.86,
+  "status": "candidate_first_pass",
+  "independent_review": "pending",
+  "human_approved": false,
+  "training_eligible": false,
+  "notes": "完整非空正文首轮候选；本章正文非空行35（含章节分隔线，标题行另计为36）；不是独立二审，不进入正式训练库。"
+}

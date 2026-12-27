@@ -1,0 +1,58 @@
+{
+  "schema_version": "semantic_chapter_card.v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_1555",
+  "chapter_no": 1555,
+  "chapter_title": "第1555章 监督员",
+  "source_refs": [
+    {
+      "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+      "source_blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+      "start_line": 130127,
+      "end_line": 130197,
+      "read_scope": "full_nonblank_lines"
+    }
+  ],
+  "chapter_goal": "在招标评审等待期锁定龙挂沟乡规划图，并为县级立项和高铁施工建立监督接口",
+  "protagonist_desire": "确保乡里规划紧贴高铁站且不受西燕县变动影响，同时不让周晋的关系交易拖累自己",
+  "protagonist_choice": "确认规划图按要求完成并提醒可监督高铁建设；联系张兴国、谷凡蕾等县领导推进后续流程",
+  "obstacle": "周晋高调暴露招标猫腻，西燕县规划变化可能反过来影响乡里蓝图",
+  "opposing_force": "评标程序、林海洲的控制、县级审批链和高铁站外部依赖",
+  "actions": [
+    "在规划局确认主街、南北街和高铁站衔接的图纸，接受局长提醒并坚持整体依托",
+    "安排与张兴国、谷凡蕾、云彦昌汇报，让规划走完副县长到书记的支持链",
+    "关注周晋在会场的表现并让其误以为自己有项目保护"
+  ],
+  "reactions": [
+    "规划局按李修远现场描述落实图纸；周晋在会场被本地企业围拢吹捧；县领导准备听取规划汇报"
+  ],
+  "turning_point": "乡里蓝图从内部设想变成可向县领导提交的正式图纸，而招标结果仍悬而未决",
+  "gain": "取得规划图和县级流程的下一步入口，保留对高铁施工的监督权",
+  "cost": "乡里规划高度依托西燕县高铁站，若招标或施工变化将牵动全部开发收益",
+  "relationship_changes": [
+    "李修远与规划局、张兴国、谷凡蕾建立配合；周晋继续把李修远当成投标护身符"
+  ],
+  "information_changes": [
+    "规划图已按高铁站衔接完成；县级评审流程需要多个领导支持；周晋高调而资质不足"
+  ],
+  "character_state_changes": [
+    "李修远以行政协调把高铁外部项目嵌入乡里规划，同时把关系风险留在周晋一侧"
+  ],
+  "foreshadowing_created": [
+    "评标结果将让周晋遭遇落差；谷凡蕾会看到规划图过度贴近高铁站"
+  ],
+  "foreshadowing_resolved": [
+    "前几章提出的规划图正式成形并进入县级汇报"
+  ],
+  "world_rules_used": [
+    "地方项目的空间规划依赖上级工程，但可以通过监督和流程接口争取主动"
+  ],
+  "ending_change": "李修远拿到满意的规划图，转身去找县领导，而周晋继续在会场等结果",
+  "next_pressure": "面对评标结果并处理周晋的情绪与投资转向",
+  "confidence": 0.86,
+  "status": "candidate_first_pass",
+  "independent_review": "pending",
+  "human_approved": false,
+  "training_eligible": false,
+  "notes": "完整非空正文首轮候选；本章正文非空行34（含章节分隔线，标题行另计为35）；不是独立二审，不进入正式训练库。"
+}
