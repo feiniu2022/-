@@ -1,0 +1,469 @@
+{
+  "format": "book_scoped_chapter_card_correction_v1",
+  "book_id": "FQ_7646327973087300670",
+  "source_repository": "feiniu2022/fanqie-novel-fulltext",
+  "source_path": "fulltext/read_urban_daily_都市日常/01_公安局长之扫黑风暴_7646327973087300670.txt",
+  "source_blob_sha": "c45a71e46dbcfff232a982d3c4ac9e68f0df0418",
+  "source_completion": "serial_snapshot",
+  "prior_candidate_commit": "62cbf006d72d1d290f72009dbbf5f4a835fe23e3",
+  "scope": {
+    "flagged_chapters_total": 14,
+    "correction_proposals_previous": 5,
+    "correction_proposals_this_batch": 5,
+    "pending_flagged_after_batch": 4,
+    "independently_verified_replacements": 0,
+    "human_approved": 0,
+    "training_eligible": false
+  },
+  "status": "candidate_only",
+  "method": "source-grounded replacement proposals; preserve original cards; chapter boundary and information-scope checks",
+  "limitations": [
+    "这些是完整修正版候选，不是已写入正式卡的结果。",
+    "不复制原文长段或对白；可迁移规则和因果表述属编辑推断，尚未进入用户偏好库。",
+    "第6–10章处于连载快照，未推断最终结局。"
+  ],
+  "records": [
+    {
+      "chapter_id": "FQ_7646327973087300670_CH_0006",
+      "chapter_no": 6,
+      "chapter_title": "各方反应",
+      "source_refs": [
+        {
+          "repository": "feiniu2022/fanqie-novel-fulltext",
+          "path": "fulltext/read_urban_daily_都市日常/01_公安局长之扫黑风暴_7646327973087300670.txt",
+          "blob_sha": "c45a71e46dbcfff232a982d3c4ac9e68f0df0418",
+          "lines_inclusive": [
+            455,
+            547
+          ]
+        }
+      ],
+      "perspective": "马国良、刘义雄、赵玉马与林英团队的交叉视角",
+      "chapter_goal": "展示多职任命对地方权力网络的冲击，并让主角面对一件尚未解开的加密物件。",
+      "protagonist_desire": "林英希望查明联络员留下物件的意义；地方几名干部希望判断省级任命对自身职位和安全的影响。",
+      "protagonist_choice": "林英让徐庞继续尝试打开U盘，而不是提前公开其中内容；赵玉马则主动联系常玉昆寻求职位出路。",
+      "obstacle": "物件仍被加密，地方权力关系因省级安排变得不稳定；任何一方都缺少完整信息。",
+      "opposing_force": "未知的加密保护与地方干部对新任者的戒备，而非已确认的幕后技术势力。",
+      "actions": [
+        "工作群传播公安局长兼代理县长兼县委副书记的任命，引发三机关议论。",
+        "刘义雄向马国良确认省级安排并表达对职位和政治风险的担忧。",
+        "赵玉马绕开马国良，约见常玉昆寻求支持。",
+        "林英让徐庞检查U盘，徐庞只能判断加密复杂并提出技术判断。"
+      ],
+      "reactions": [
+        "群内人员因担心被领导关注而撤回言论。",
+        "马国良表面安抚刘义雄，内心担心旧合作关系留下把柄。",
+        "赵玉马对升迁产生新的期待。",
+        "徐庞承认需要时间，林英尚未得到内容。"
+      ],
+      "turning_point": "任命消息让地方干部开始分化求援，而U盘只显示出高强度加密，内容与价值仍未知。",
+      "gain": "林英保留了一个待核实线索；读者看到地方网络的恐惧和分化。",
+      "cost": "U盘无法立即读取，地方对立方的戒备提高；赵玉马的越级联系可能改变利益关系。",
+      "relationship_changes": [
+        "马国良与刘义雄仍合作但彼此提防。",
+        "赵玉马开始寻找马国良之外的支持者。",
+        "林英团队尚未因U盘内容建立新的外部关系。"
+      ],
+      "information_changes": [
+        "地方人员得知任命来自省级层面。",
+        "林英只知道U盘加密复杂，并未知道内容。",
+        "加密代码来自何方、是否代表更大势力仍是角色推测。"
+      ],
+      "character_state_changes": [
+        "地方干部由等待任命转为主动评估风险与寻找靠山。",
+        "林英从收取线索转为等待技术结果。"
+      ],
+      "foreshadowing_created": [
+        "U盘何时能打开及内容是什么。",
+        "赵玉马与常玉昆会面可能改变地方站队。",
+        "马国良担心的旧案证据。"
+      ],
+      "foreshadowing_resolved": [],
+      "world_rules_used": [
+        "行政任命改变地方权力预期，但正式公开交接和权限执行仍需后续行动；技术判断不等于内容事实。"
+      ],
+      "ending_change": "U盘仍未解开，地方权力网络已开始分化。",
+      "next_pressure": "技术破解、正式到任以及地方干部的下一步应对。",
+      "unresolved_questions": [
+        "U盘内容与交付者的真实目的",
+        "常玉昆是否会支持赵玉马",
+        "林英何时正式进入地方权力中心"
+      ],
+      "confidence": 0.89,
+      "status": "candidate_correction_pending_independent_review",
+      "visibility": "author_visible",
+      "evidence_map": {
+        "appointment": [
+          457,
+          501
+        ],
+        "local_division": [
+          509,
+          531
+        ],
+        "usb": [
+          533,
+          543
+        ]
+      },
+      "claim_limits": [
+        "“顶级黑客”是徐庞的角色判断，不证明幕后势力或U盘价值。",
+        "林英尚未看到U盘内容，不能提前写解密结果。",
+        "地方对立方的恐惧不是已被调查证实的罪行。"
+      ]
+    },
+    {
+      "chapter_id": "FQ_7646327973087300670_CH_0007",
+      "chapter_no": 7,
+      "chapter_title": "她已经来了",
+      "source_refs": [
+        {
+          "repository": "feiniu2022/fanqie-novel-fulltext",
+          "path": "fulltext/read_urban_daily_都市日常/01_公安局长之扫黑风暴_7646327973087300670.txt",
+          "blob_sha": "c45a71e46dbcfff232a982d3c4ac9e68f0df0418",
+          "lines_inclusive": [
+            548,
+            628
+          ]
+        }
+      ],
+      "perspective": "林英团队与马国良、刘义雄一侧的交叉视角",
+      "chapter_goal": "推进U盘破解等待，并打破地方权力对新任者到任时间和工作地点的预期。",
+      "protagonist_desire": "林英希望尽快得到U盘信息并在不按地方安排公开露面的情况下开始工作；马国良希望观察并控制局势。",
+      "protagonist_choice": "林英接受徐庞需要一到数小时破解的安排，并选择不按县府准备的欢迎流程出现。",
+      "obstacle": "加密资料需要时间；地方已准备欢迎仪式并等待新任者，双方对她的到任状态理解不同。",
+      "opposing_force": "信息时差与地方既有接待/控制安排，而不是已知的具体行动者。",
+      "actions": [
+        "徐庞说明加密技术复杂并估算破解时间。",
+        "林英要求他继续破解。",
+        "马国良要求刘义雄暂缓直接对付新任者，并再次确认法医证据是否已处理。",
+        "县委按预期准备欢迎仪式。",
+        "组织部门通知马国良林英已到任、已经开始工作并要求主动联系；马国良打电话后得知她不去县府办公。"
+      ],
+      "reactions": [
+        "段飞质疑徐庞是否夸大难度，林英保留判断。",
+        "刘义雄表面答应暂缓，但对新任者不满。",
+        "马国良在接到通知后从准备接待转为困惑和不安。"
+      ],
+      "turning_point": "地方按原计划准备欢迎仪式，却得知林英已开始工作并不去县府办公，地方失去对首次接触节奏的控制。",
+      "gain": "林英获得了先于正式公开交接的行动窗口；地方内部暴露了对旧案证据和新任者的担忧。",
+      "cost": "U盘仍未解开，地方干部的警戒上升；林英的具体位置和行动目的未公开。",
+      "relationship_changes": [
+        "马国良要求刘义雄暂缓手段，短期合作恢复。",
+        "地方权力网络与林英的接触从预设流程变成被动追问。"
+      ],
+      "information_changes": [
+        "组织部门确认林英已经到任并开始工作。",
+        "地方不知道她在哪里或在做什么。",
+        "马国良只得出未经证实的猜测。"
+      ],
+      "character_state_changes": [
+        "林英保持主动但不公开暴露行动位置。",
+        "马国良由自信准备接待转为被动和不安。"
+      ],
+      "foreshadowing_created": [
+        "林英不去县府办公的真实原因。",
+        "U盘解密结果。",
+        "马国良会如何主动联系林英。"
+      ],
+      "foreshadowing_resolved": [],
+      "world_rules_used": [
+        "到任通知、公开欢迎和实际工作可以不同步；角色猜测不等于事实揭示。"
+      ],
+      "ending_change": "马国良确认林英已经工作却不在县府办公，原有接待预案失效。",
+      "next_pressure": "地方需要找到林英并判断她的行动；林英仍等待加密资料结果。",
+      "unresolved_questions": [
+        "林英当前所在位置和行动",
+        "U盘能否破解",
+        "刘义雄是否会继续遵守暂缓命令"
+      ],
+      "confidence": 0.91,
+      "status": "candidate_correction_pending_independent_review",
+      "visibility": "author_visible",
+      "evidence_map": {
+        "decryption": [
+          550,
+          562
+        ],
+        "pause": [
+          564,
+          582
+        ],
+        "arrival": [
+          596,
+          624
+        ]
+      },
+      "claim_limits": [
+        "组织部称林英已开始工作，但本章没有呈现她具体做了什么。",
+        "马国良关于她在做见不得人的事只是主观猜测。",
+        "“局面被打破”是叙事效果，不等于地方网络已失去全部控制。"
+      ]
+    },
+    {
+      "chapter_id": "FQ_7646327973087300670_CH_0008",
+      "chapter_no": 8,
+      "chapter_title": "不甘示弱",
+      "source_refs": [
+        {
+          "repository": "feiniu2022/fanqie-novel-fulltext",
+          "path": "fulltext/read_urban_daily_都市日常/01_公安局长之扫黑风暴_7646327973087300670.txt",
+          "blob_sha": "c45a71e46dbcfff232a982d3c4ac9e68f0df0418",
+          "lines_inclusive": [
+            629,
+            725
+          ]
+        }
+      ],
+      "perspective": "刘义雄与卢秀娟两条危机线",
+      "chapter_goal": "让尸检报告从隐藏材料变成双方争夺的筹码，并把卢秀娟的母亲纳入威胁。",
+      "protagonist_desire": "卢秀娟希望保住自己制作的检查记录，同时让母亲不被追捕者伤害。",
+      "obstacle": "刘义雄知道她打印过报告并命人追捕；母亲被控制，卢秀娟无法安全离开。",
+      "opposing_force": "要求交出报告并威胁灭口的地方警务人员；其真实身份与完整幕后关系尚未由卢秀娟查实。",
+      "actions": [
+        "刘义雄根据打印记录判断卢秀娟保留了报告，并下令寻找她、销毁材料。",
+        "他得知孙平被抓并要求审讯，随后接到林英索要人员名册的电话。",
+        "卢秀娟伪装后试图从车站离开，发现便衣追捕。",
+        "对方以控制她母亲为筹码要求她交报告。",
+        "卢秀娟反过来威胁将报告寄给市纪委，迫使对方暂时停在谈判状态。"
+      ],
+      "reactions": [
+        "执行者因灭口命令和升职承诺产生恐惧与动摇。",
+        "刘义雄把卢秀娟视为必须清除的风险。",
+        "卢秀娟虽恐惧仍选择公开反威胁。"
+      ],
+      "turning_point": "卢秀娟没有按对方的单方面条件交出报告，而是用报告可能公开的后果争取谈判空间。",
+      "gain": "她暂时保住报告并争取到一个小时的缓冲；对手仍未取得材料。",
+      "cost": "母亲被控制，追捕者知道她的行动，她仍处在极高危险中。",
+      "relationship_changes": [
+        "卢秀娟与地方警务系统的冲突公开升级，但尚未建立新的援手关系。"
+      ],
+      "information_changes": [
+        "读者知道刘义雄准备销毁证据并可能灭口。",
+        "卢秀娟知道对方在找报告，并根据便衣追捕和电话内容怀疑内部有人参与。",
+        "追捕者是否就是刘义雄系统的具体哪一层仍未完全查清。"
+      ],
+      "character_state_changes": [
+        "卢秀娟从逃避追捕转为主动谈判。",
+        "刘义雄从封口转为同时处理证人与报告的危机。"
+      ],
+      "foreshadowing_created": [
+        "卢秀娟能否找到可信援手。",
+        "母亲是否会被用来继续逼供。",
+        "报告能否被第三方看到。"
+      ],
+      "foreshadowing_resolved": [],
+      "world_rules_used": [
+        "证据在未被公开前既是保护物也是威胁筹码；谈判承诺不代表安全已经兑现。"
+      ],
+      "ending_change": "对方因卢秀娟的反威胁而愤怒，双方暂未完成交换。",
+      "next_pressure": "卢秀娟必须处理母亲人质与报告安全，并寻找能验证案件的援手。",
+      "unresolved_questions": [
+        "对方是否会兑现威胁",
+        "卢秀娟母亲的实际位置",
+        "谁能安全接收报告"
+      ],
+      "confidence": 0.92,
+      "status": "candidate_correction_pending_independent_review",
+      "visibility": "author_visible",
+      "evidence_map": {
+        "orders": [
+          631,
+          693
+        ],
+        "escape": [
+          695,
+          707
+        ],
+        "threat": [
+          709,
+          721
+        ]
+      },
+      "claim_limits": [
+        "第8章没有卢秀娟联系陈正阳的情节；该行为在第9章。",
+        "本章没有确认追捕者为完整的公安内部网络，只呈现便衣、电话与她的怀疑。",
+        "“身份暴露”应限定为追捕者锁定她，而非她已向外公开身份。"
+      ]
+    },
+    {
+      "chapter_id": "FQ_7646327973087300670_CH_0009",
+      "chapter_no": 9,
+      "chapter_title": "他们是警察",
+      "source_refs": [
+        {
+          "repository": "feiniu2022/fanqie-novel-fulltext",
+          "path": "fulltext/read_urban_daily_都市日常/01_公安局长之扫黑风暴_7646327973087300670.txt",
+          "blob_sha": "c45a71e46dbcfff232a982d3c4ac9e68f0df0418",
+          "lines_inclusive": [
+            726,
+            816
+          ]
+        }
+      ],
+      "perspective": "卢秀娟与陈正阳",
+      "chapter_goal": "让卢秀娟在谈判失败风险下建立第一个可信联络，并让陈正阳意识到追捕可能来自警察体系。",
+      "protagonist_desire": "卢秀娟希望救出母亲并让尸检报告脱离追捕者控制；陈正阳希望确认朋友没有违法并决定是否冒险帮助。",
+      "obstacle": "追捕者掌握人质，承诺交换报告却计划同时灭口；两人都不能确认谁可安全信任。",
+      "opposing_force": "吕大勇等执行交换的人及其背后的刘义雄命令。",
+      "actions": [
+        "卢秀娟坚持将报告公开的威胁，迫使吕大勇等人改为假意接受交换。",
+        "对方通过刘义雄的命令决定把母亲、卢秀娟和报告一起处理。",
+        "卢秀娟约定地点后意识到自己无法独自应对，主动联系陈正阳。",
+        "她告诉陈正阳自己掌握能推翻自杀结论的材料，以及母亲被控制的情况。",
+        "她根据变声电话和说话方式判断来电者可能是吕大勇。"
+      ],
+      "reactions": [
+        "吕大勇表面答应交换，实际接受灭口安排。",
+        "卢秀娟在约定后意识到风险扩大，从谈判转向求助。",
+        "陈正阳震惊并对警察涉案可能性产生强烈疑问。"
+      ],
+      "turning_point": "陈正阳听到来电者可能是刑警队长后，第一次把证据危机理解为警察体系内部问题。",
+      "gain": "卢秀娟建立了一个潜在可信的联络点；陈正阳获得了足以改变其行动的关键信息。",
+      "cost": "陈正阳可能因帮助她而被监视或追责；卢秀娟的母亲仍未获救。",
+      "relationship_changes": [
+        "卢秀娟与陈正阳从旧同事关系转为秘密求助关系。",
+        "陈正阳与本单位的信任出现裂缝，但尚未做出救援行动。"
+      ],
+      "information_changes": [
+        "卢秀娟知道对方同意交换只是策略，读者知道对方计划灭口。",
+        "陈正阳知道报告和人质情况，并听到对吕大勇的怀疑。",
+        "林英尚未在本章获得这些信息。"
+      ],
+      "character_state_changes": [
+        "卢秀娟由独自谈判转为主动寻找盟友。",
+        "陈正阳由旁观者转为面临道德与安全选择。"
+      ],
+      "foreshadowing_created": [
+        "陈正阳能否安全传递消息。",
+        "谁在监视公安局内部。",
+        "林英是否会被联系到。"
+      ],
+      "foreshadowing_resolved": [],
+      "world_rules_used": [
+        "当制度内成员成为被怀疑对象时，求助者需要先验证信任再交出证据；怀疑并非定案。"
+      ],
+      "ending_change": "陈正阳确认来电者可能是警察，案件的风险从地方暴力升级为制度内灭证疑云。",
+      "next_pressure": "陈正阳需要寻找安全渠道联系能保护卢秀娟的人。",
+      "unresolved_questions": [
+        "陈正阳是否被监视",
+        "卢秀娟母亲能否在交换前获救",
+        "林英是否会介入"
+      ],
+      "confidence": 0.94,
+      "status": "candidate_correction_pending_independent_review",
+      "visibility": "author_visible",
+      "evidence_map": {
+        "countermeasure": [
+          728,
+          756
+        ],
+        "fake_exchange": [
+          758,
+          786
+        ],
+        "ally": [
+          788,
+          812
+        ]
+      },
+      "claim_limits": [
+        "林英与陈正阳的联系发生在第10章，不可提前写入。",
+        "第9章只支持“可能是吕大勇”，不能写成已证实整套公安系统涉案。",
+        "对方的灭口意图由刘义雄对下属的命令支持，但实施结果尚未发生。"
+      ]
+    },
+    {
+      "chapter_id": "FQ_7646327973087300670_CH_0010",
+      "chapter_no": 10,
+      "chapter_title": "神操作",
+      "source_refs": [
+        {
+          "repository": "feiniu2022/fanqie-novel-fulltext",
+          "path": "fulltext/read_urban_daily_都市日常/01_公安局长之扫黑风暴_7646327973087300670.txt",
+          "blob_sha": "c45a71e46dbcfff232a982d3c4ac9e68f0df0418",
+          "lines_inclusive": [
+            817,
+            911
+          ]
+        }
+      ],
+      "perspective": "陈正阳、林英与局内组织线",
+      "chapter_goal": "把求助安全地传到林英手中，启动救援，同时用一条突发命令测试局内服从。",
+      "protagonist_desire": "林英希望先救出关键证人的母亲并掌握可信案情；陈正阳希望在被监视的情况下把信息送出去。",
+      "obstacle": "陈正阳怀疑办公室和洗手间都不安全；林英无法立即公开进入局内，只能依赖局外团队和间接命令。",
+      "opposing_force": "未知的监视者、旧警务网络和尚未确定的局内抵抗。",
+      "actions": [
+        "陈正阳在匿名提醒后离开可能被监视的场所。",
+        "他通过部队关系联系到能转达给林英的人，林英随后直接联系他。",
+        "陈正阳把卢秀娟与母亲被控制的情况告诉林英。",
+        "林英让他到友谊宾馆找徐庞，并安排段飞救人。",
+        "林英向政工室下达突击体能抽查命令，要求副科以上干部参加并设定绩效后果。",
+        "薛怀民把命令带到刘义雄处；刘义雄的反应在本章结尾显露抵触，但是否拖延执行要到下一章。"
+      ],
+      "reactions": [
+        "匿名提醒者阻止陈正阳在原地点继续活动。",
+        "林英听到警察队伍可能参与后立即转入行动。",
+        "段飞接受救援任务。",
+        "薛怀民因命令仓促而紧张，刘义雄听到要求后脸色难看。"
+      ],
+      "turning_point": "求助消息到达林英并触发救援；她同时通过突击体能抽查把局内干部置于服从压力下。",
+      "gain": "林英获得关键证人的二手报告并启动救援链；陈正阳暂时离开原监视风险点。",
+      "cost": "监视者身份不明，林英的局外命令暴露她正在主动干预；救援结果尚未发生，体能抽查也尚未执行。",
+      "relationship_changes": [
+        "陈正阳与林英建立首次直接联系。",
+        "林英与段飞进入一次新的救援任务协作。",
+        "林英与政工室形成命令关系，刘义雄开始显露抵触。"
+      ],
+      "information_changes": [
+        "林英知道卢秀娟和她母亲面临危险。",
+        "陈正阳知道林英已在高山县并愿意介入。",
+        "监视者的身份与局内腐败范围仍不明。"
+      ],
+      "character_state_changes": [
+        "陈正阳由犹豫转为采取规避监视和传递信息的行动。",
+        "林英由等待线索转为同时进行救援和组织试探。",
+        "刘义雄从观察新任者转为对她命令产生直接不满。"
+      ],
+      "foreshadowing_created": [
+        "段飞救援能否成功。",
+        "匿名提醒者是谁。",
+        "体能抽查能否迫使干部回到局内并暴露抵抗。"
+      ],
+      "foreshadowing_resolved": [],
+      "world_rules_used": [
+        "在不可信组织中，信息通过局外关系和分段转达；命令发出不等于执行完成。"
+      ],
+      "ending_change": "救援和组织试探都已启动，但两项结果均留到后续章节。",
+      "next_pressure": "救出卢秀娟母亲、保护报告，并观察刘义雄等人是否执行或抵抗命令。",
+      "unresolved_questions": [
+        "匿名提醒者的身份",
+        "段飞能否救出人质",
+        "体能抽查是否会被拖延",
+        "林英能否在不暴露位置的情况下控制局内"
+      ],
+      "confidence": 0.95,
+      "status": "candidate_correction_pending_independent_review",
+      "visibility": "author_visible",
+      "evidence_map": {
+        "contact": [
+          819,
+          879
+        ],
+        "rescue": [
+          881,
+          883
+        ],
+        "command": [
+          885,
+          907
+        ]
+      },
+      "claim_limits": [
+        "段飞此前已是团队成员，本章新增的是一次救援任务，不是首次建立搭档。",
+        "刘义雄具体拖延执行发生在第11章，本章只能记录抵触反应。",
+        "林英对腐败的判断是紧急应对，不等于全部涉案事实已证实。"
+      ]
+    }
+  ]
+}
