@@ -1,0 +1,51 @@
+{
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0982",
+  "physical_sequence": 982,
+  "chapter_title": "影响力",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "chapter_first_line": 86262,
+    "chapter_last_line": 86330,
+    "evidence_lines": [
+      86262,
+      86290,
+      86315
+    ]
+  },
+  "source_refs": [
+    {
+      "repository": "feiniu2022/fanqie-novel-fulltext",
+      "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+      "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+      "chapter_first_line": 86262,
+      "chapter_last_line": 86330,
+      "evidence_lines": [
+        86262,
+        86290,
+        86315
+      ]
+    }
+  ],
+  "observed": {
+    "perspective_or_decision_owner": "李修远、镇党委成员、王诗诗",
+    "choice_and_obstacle": "李修远在年度工作会议把梅林村项目列为核心，并承认镇长空缺使他必须承担全部安全责任",
+    "consequence_or_change": "主角获得更大执行权，同时失去推诿空间，个人影响力显形"
+  },
+  "interpretation": {
+    "certainty_boundary_or_cost": "工作重点和个人野心是人物表态，不能当客观政绩结论",
+    "possible_writing_rule": "让权力扩张同时附带责任，避免只写职位收益"
+  },
+  "comparison": {
+    "structural_candidate_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0982.json",
+    "structural_baseline_commit": "09248c2d04ca62967d23967b92de1a0ca5a36271",
+    "comparison_note": "本记录是对结构卡的来源证据补充与因果审计，不替代结构卡，也不把推断当作原文事实。"
+  },
+  "review_status": "primary_source_evidence_audit",
+  "independent_review": "pending",
+  "training_eligible": false,
+  "human_approved": false,
+  "verification_scope": "本章按实际标题边界做来源证据初审；语义判断是有来源的初审，不是逐句独立二审，也不是外部模型结论。"
+}

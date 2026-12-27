@@ -1,0 +1,51 @@
+{
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0962",
+  "physical_sequence": 962,
+  "chapter_title": "总有一天要走进去",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "chapter_first_line": 84750,
+    "chapter_last_line": 84848,
+    "evidence_lines": [
+      84750,
+      84789,
+      84837
+    ]
+  },
+  "source_refs": [
+    {
+      "repository": "feiniu2022/fanqie-novel-fulltext",
+      "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+      "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+      "chapter_first_line": 84750,
+      "chapter_last_line": 84848,
+      "evidence_lines": [
+        84750,
+        84789,
+        84837
+      ]
+    }
+  ],
+  "observed": {
+    "perspective_or_decision_owner": "李修远、苏子莹、康宇轩、郭立军",
+    "choice_and_obstacle": "李修远借春节拜访与同学往来表达情谊，同时把进入更高层家庭区域当作未来目标",
+    "consequence_or_change": "私人礼节和政治想象并行，旧同学开始重新评估他的基层成长"
+  },
+  "interpretation": {
+    "certainty_boundary_or_cost": "家属院边界和人物前景是叙事设定，不能当作现实通行规则或晋升依据",
+    "possible_writing_rule": "用空间门槛具象化主角的阶段目标，再以关系维护补足情感线"
+  },
+  "comparison": {
+    "structural_candidate_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0962.json",
+    "structural_baseline_commit": "09248c2d04ca62967d23967b92de1a0ca5a36271",
+    "comparison_note": "本记录是对结构卡的来源证据补充与因果审计，不替代结构卡，也不把推断当作原文事实。"
+  },
+  "review_status": "primary_source_evidence_audit",
+  "independent_review": "pending",
+  "training_eligible": false,
+  "human_approved": false,
+  "verification_scope": "本章按实际标题边界做来源证据初审；语义判断是有来源的初审，不是逐句独立二审，也不是外部模型结论。"
+}

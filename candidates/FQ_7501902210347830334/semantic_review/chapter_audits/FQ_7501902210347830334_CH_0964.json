@@ -1,0 +1,51 @@
+{
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0964",
+  "physical_sequence": 964,
+  "chapter_title": "没有你的春节，很想你！",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "chapter_first_line": 84930,
+    "chapter_last_line": 85012,
+    "evidence_lines": [
+      84930,
+      84957,
+      84994
+    ]
+  },
+  "source_refs": [
+    {
+      "repository": "feiniu2022/fanqie-novel-fulltext",
+      "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+      "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+      "chapter_first_line": 84930,
+      "chapter_last_line": 85012,
+      "evidence_lines": [
+        84930,
+        84957,
+        84994
+      ]
+    }
+  ],
+  "observed": {
+    "perspective_or_decision_owner": "李修远、张兴国、张耀宗",
+    "choice_and_obstacle": "李修远与镇党委书记安排值班，并在回家前提前陪父母过年",
+    "consequence_or_change": "公共职责和家庭陪伴互相挤压，春节不是纯粹休息而是责任选择"
+  },
+  "interpretation": {
+    "certainty_boundary_or_cost": "值班安排与基层惯例是小说背景，不替代现实单位规定",
+    "possible_writing_rule": "用节日安排迫使人物在家庭与职责间做取舍"
+  },
+  "comparison": {
+    "structural_candidate_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0964.json",
+    "structural_baseline_commit": "09248c2d04ca62967d23967b92de1a0ca5a36271",
+    "comparison_note": "本记录是对结构卡的来源证据补充与因果审计，不替代结构卡，也不把推断当作原文事实。"
+  },
+  "review_status": "primary_source_evidence_audit",
+  "independent_review": "pending",
+  "training_eligible": false,
+  "human_approved": false,
+  "verification_scope": "本章按实际标题边界做来源证据初审；语义判断是有来源的初审，不是逐句独立二审，也不是外部模型结论。"
+}

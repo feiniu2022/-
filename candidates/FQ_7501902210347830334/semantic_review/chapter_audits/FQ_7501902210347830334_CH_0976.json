@@ -1,0 +1,51 @@
+{
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0976",
+  "physical_sequence": 976,
+  "chapter_title": "一百二十万",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "chapter_first_line": 85844,
+    "chapter_last_line": 85900,
+    "evidence_lines": [
+      85844,
+      85864,
+      85888
+    ]
+  },
+  "source_refs": [
+    {
+      "repository": "feiniu2022/fanqie-novel-fulltext",
+      "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+      "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+      "chapter_first_line": 85844,
+      "chapter_last_line": 85900,
+      "evidence_lines": [
+        85844,
+        85864,
+        85888
+      ]
+    }
+  ],
+  "observed": {
+    "perspective_or_decision_owner": "李修远、王启东、陈广大",
+    "choice_and_obstacle": "李修远以项目连续性为理由请求延缓镇长人选，王启东在利益关联下答应尽力协调",
+    "consequence_or_change": "岗位安排与工程承包利益相互绑定，主角获得短期政治缓冲"
+  },
+  "interpretation": {
+    "certainty_boundary_or_cost": "角色之间的利益关系是小说叙述，不等于现实任用或资金规则；请求不保证成功",
+    "possible_writing_rule": "把职位空缺写成多方利益交汇点，而不是主角单方面开挂"
+  },
+  "comparison": {
+    "structural_candidate_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0976.json",
+    "structural_baseline_commit": "09248c2d04ca62967d23967b92de1a0ca5a36271",
+    "comparison_note": "本记录是对结构卡的来源证据补充与因果审计，不替代结构卡，也不把推断当作原文事实。"
+  },
+  "review_status": "primary_source_evidence_audit",
+  "independent_review": "pending",
+  "training_eligible": false,
+  "human_approved": false,
+  "verification_scope": "本章按实际标题边界做来源证据初审；语义判断是有来源的初审，不是逐句独立二审，也不是外部模型结论。"
+}

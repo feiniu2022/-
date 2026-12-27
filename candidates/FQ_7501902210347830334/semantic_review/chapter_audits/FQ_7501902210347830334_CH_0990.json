@@ -1,0 +1,51 @@
+{
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0990",
+  "physical_sequence": 990,
+  "chapter_title": "最年轻",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "chapter_first_line": 86814,
+    "chapter_last_line": 86892,
+    "evidence_lines": [
+      86814,
+      86844,
+      86872
+    ]
+  },
+  "source_refs": [
+    {
+      "repository": "feiniu2022/fanqie-novel-fulltext",
+      "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+      "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+      "chapter_first_line": 86814,
+      "chapter_last_line": 86892,
+      "evidence_lines": [
+        86814,
+        86844,
+        86872
+      ]
+    }
+  ],
+  "observed": {
+    "perspective_or_decision_owner": "李修远、林海洲、邱博文、云彦昌",
+    "choice_and_obstacle": "李修远在会议上被林海洲点名并主动欢迎，三个年龄层级的干部被并置比较",
+    "consequence_or_change": "新上级通过点名把李修远纳入视线，主角获得接触机会也承担比较压力"
+  },
+  "interpretation": {
+    "certainty_boundary_or_cost": "年龄排名和未来晋升是叙事判断，不是可验证的保证",
+    "possible_writing_rule": "用公开点名把新角色与主角绑定，下一章可以由会面或考察兑现压力"
+  },
+  "comparison": {
+    "structural_candidate_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0990.json",
+    "structural_baseline_commit": "09248c2d04ca62967d23967b92de1a0ca5a36271",
+    "comparison_note": "本记录是对结构卡的来源证据补充与因果审计，不替代结构卡，也不把推断当作原文事实。"
+  },
+  "review_status": "primary_source_evidence_audit",
+  "independent_review": "pending",
+  "training_eligible": false,
+  "human_approved": false,
+  "verification_scope": "本章按实际标题边界做来源证据初审；语义判断是有来源的初审，不是逐句独立二审，也不是外部模型结论。"
+}

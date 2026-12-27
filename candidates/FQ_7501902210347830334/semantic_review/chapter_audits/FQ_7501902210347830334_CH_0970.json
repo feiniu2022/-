@@ -1,0 +1,51 @@
+{
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0970",
+  "physical_sequence": 970,
+  "chapter_title": "眼力劲",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "chapter_first_line": 85384,
+    "chapter_last_line": 85460,
+    "evidence_lines": [
+      85384,
+      85421,
+      85450
+    ]
+  },
+  "source_refs": [
+    {
+      "repository": "feiniu2022/fanqie-novel-fulltext",
+      "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+      "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+      "chapter_first_line": 85384,
+      "chapter_last_line": 85460,
+      "evidence_lines": [
+        85384,
+        85421,
+        85450
+      ]
+    }
+  ],
+  "observed": {
+    "perspective_or_decision_owner": "苏子莹、梁泽群、家族晚辈",
+    "choice_and_obstacle": "长辈解释不直接下基层考察的政治含义，同时提醒苏子莹以项目完成后的信息反馈代替即时表态",
+    "consequence_or_change": "项目被放入更大权力语境，等待本身成为压力"
+  },
+  "interpretation": {
+    "certainty_boundary_or_cost": "权力影响的分析是角色解释，不能推导现实政治操作",
+    "possible_writing_rule": "把“暂不表态”写成阶段性悬念，要求项目用结果换取关注"
+  },
+  "comparison": {
+    "structural_candidate_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0970.json",
+    "structural_baseline_commit": "09248c2d04ca62967d23967b92de1a0ca5a36271",
+    "comparison_note": "本记录是对结构卡的来源证据补充与因果审计，不替代结构卡，也不把推断当作原文事实。"
+  },
+  "review_status": "primary_source_evidence_audit",
+  "independent_review": "pending",
+  "training_eligible": false,
+  "human_approved": false,
+  "verification_scope": "本章按实际标题边界做来源证据初审；语义判断是有来源的初审，不是逐句独立二审，也不是外部模型结论。"
+}

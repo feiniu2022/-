@@ -1,0 +1,51 @@
+{
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0975",
+  "physical_sequence": 975,
+  "chapter_title": "你有什么想法？",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "chapter_first_line": 85765,
+    "chapter_last_line": 85843,
+    "evidence_lines": [
+      85765,
+      85793,
+      85824
+    ]
+  },
+  "source_refs": [
+    {
+      "repository": "feiniu2022/fanqie-novel-fulltext",
+      "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+      "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+      "chapter_first_line": 85765,
+      "chapter_last_line": 85843,
+      "evidence_lines": [
+        85765,
+        85793,
+        85824
+      ]
+    }
+  ],
+  "observed": {
+    "perspective_or_decision_owner": "李修远、王启东、周建中",
+    "choice_and_obstacle": "值班期间李修远巡查企业并回梅林村，面对王启东询问时提出担心镇长调动影响项目",
+    "consequence_or_change": "工作巡查建立主角的执行面，人员变动把项目稳定性推到台面"
+  },
+  "interpretation": {
+    "certainty_boundary_or_cost": "巡查反馈和职位安排都是故事状态，不能当现实管理结论",
+    "possible_writing_rule": "先用小事故和日常检查稳住基层质感，再把岗位空缺接入主线"
+  },
+  "comparison": {
+    "structural_candidate_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0975.json",
+    "structural_baseline_commit": "09248c2d04ca62967d23967b92de1a0ca5a36271",
+    "comparison_note": "本记录是对结构卡的来源证据补充与因果审计，不替代结构卡，也不把推断当作原文事实。"
+  },
+  "review_status": "primary_source_evidence_audit",
+  "independent_review": "pending",
+  "training_eligible": false,
+  "human_approved": false,
+  "verification_scope": "本章按实际标题边界做来源证据初审；语义判断是有来源的初审，不是逐句独立二审，也不是外部模型结论。"
+}

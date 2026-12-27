@@ -1,0 +1,51 @@
+{
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0972",
+  "physical_sequence": 972,
+  "chapter_title": "我想表演才艺",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "chapter_first_line": 85548,
+    "chapter_last_line": 85626,
+    "evidence_lines": [
+      85548,
+      85583,
+      85612
+    ]
+  },
+  "source_refs": [
+    {
+      "repository": "feiniu2022/fanqie-novel-fulltext",
+      "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+      "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+      "chapter_first_line": 85548,
+      "chapter_last_line": 85626,
+      "evidence_lines": [
+        85548,
+        85583,
+        85612
+      ]
+    }
+  ],
+  "observed": {
+    "perspective_or_decision_owner": "李修远、宋立民、亲属",
+    "choice_and_obstacle": "长辈通过敬酒与夸奖给李修远面子，李修远接受礼遇并维持谦逊姿态",
+    "consequence_or_change": "被捧高的主角得到情绪收益，也暴露出权力让普通亲属改变行为"
+  },
+  "interpretation": {
+    "certainty_boundary_or_cost": "恭维是宴席角色行为，不应当作晋升或人际的通用方法",
+    "possible_writing_rule": "用夸张的家庭礼遇表现权力外溢，同时让主角的自我感受露出来"
+  },
+  "comparison": {
+    "structural_candidate_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0972.json",
+    "structural_baseline_commit": "09248c2d04ca62967d23967b92de1a0ca5a36271",
+    "comparison_note": "本记录是对结构卡的来源证据补充与因果审计，不替代结构卡，也不把推断当作原文事实。"
+  },
+  "review_status": "primary_source_evidence_audit",
+  "independent_review": "pending",
+  "training_eligible": false,
+  "human_approved": false,
+  "verification_scope": "本章按实际标题边界做来源证据初审；语义判断是有来源的初审，不是逐句独立二审，也不是外部模型结论。"
+}

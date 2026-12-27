@@ -1,0 +1,51 @@
+{
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0969",
+  "physical_sequence": 969,
+  "chapter_title": "可以亲自下去看看",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "chapter_first_line": 85307,
+    "chapter_last_line": 85383,
+    "evidence_lines": [
+      85307,
+      85342,
+      85371
+    ]
+  },
+  "source_refs": [
+    {
+      "repository": "feiniu2022/fanqie-novel-fulltext",
+      "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+      "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+      "chapter_first_line": 85307,
+      "chapter_last_line": 85383,
+      "evidence_lines": [
+        85307,
+        85342,
+        85371
+      ]
+    }
+  ],
+  "observed": {
+    "perspective_or_decision_owner": "苏子莹、梁泽群、李修远",
+    "choice_and_obstacle": "苏子莹邀请长辈亲自考察梅林村，长辈将她的陈述与李修远的工作思路联系起来",
+    "consequence_or_change": "项目获得潜在高层关注，但是否考察仍取决于长辈的选择"
+  },
+  "interpretation": {
+    "certainty_boundary_or_cost": "邀请与考察不能等同于支持或表态；苏子莹的说法带有替主角转述的偏差",
+    "possible_writing_rule": "让恋人承担信息转译角色，使项目目标进入家族决策视野"
+  },
+  "comparison": {
+    "structural_candidate_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0969.json",
+    "structural_baseline_commit": "09248c2d04ca62967d23967b92de1a0ca5a36271",
+    "comparison_note": "本记录是对结构卡的来源证据补充与因果审计，不替代结构卡，也不把推断当作原文事实。"
+  },
+  "review_status": "primary_source_evidence_audit",
+  "independent_review": "pending",
+  "training_eligible": false,
+  "human_approved": false,
+  "verification_scope": "本章按实际标题边界做来源证据初审；语义判断是有来源的初审，不是逐句独立二审，也不是外部模型结论。"
+}

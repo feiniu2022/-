@@ -1,0 +1,51 @@
+{
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0980",
+  "physical_sequence": 980,
+  "chapter_title": "老侯",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "chapter_first_line": 86118,
+    "chapter_last_line": 86194,
+    "evidence_lines": [
+      86118,
+      86150,
+      86179
+    ]
+  },
+  "source_refs": [
+    {
+      "repository": "feiniu2022/fanqie-novel-fulltext",
+      "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+      "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+      "chapter_first_line": 86118,
+      "chapter_last_line": 86194,
+      "evidence_lines": [
+        86118,
+        86150,
+        86179
+      ]
+    }
+  ],
+  "observed": {
+    "perspective_or_decision_owner": "李修远、侯鹏、赵慧兰",
+    "choice_and_obstacle": "李修远评估龙湖镇与县林业局岗位差异，侯鹏办理交接并怀疑背后阻力",
+    "consequence_or_change": "旧同僚离开留下岗位和小金库交接问题，主角与侯鹏的旧冲突重新浮出"
+  },
+  "interpretation": {
+    "certainty_boundary_or_cost": "岗位价值与“谁在阻拦”的判断是角色视角，未独立核验",
+    "possible_writing_rule": "通过交接细节把旧账带入新阶段，不让人事变化只停留在公告"
+  },
+  "comparison": {
+    "structural_candidate_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0980.json",
+    "structural_baseline_commit": "09248c2d04ca62967d23967b92de1a0ca5a36271",
+    "comparison_note": "本记录是对结构卡的来源证据补充与因果审计，不替代结构卡，也不把推断当作原文事实。"
+  },
+  "review_status": "primary_source_evidence_audit",
+  "independent_review": "pending",
+  "training_eligible": false,
+  "human_approved": false,
+  "verification_scope": "本章按实际标题边界做来源证据初审；语义判断是有来源的初审，不是逐句独立二审，也不是外部模型结论。"
+}

@@ -1,0 +1,51 @@
+{
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0965",
+  "physical_sequence": 965,
+  "chapter_title": "听您一席话",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "chapter_first_line": 85013,
+    "chapter_last_line": 85081,
+    "evidence_lines": [
+      85013,
+      85038,
+      85054
+    ]
+  },
+  "source_refs": [
+    {
+      "repository": "feiniu2022/fanqie-novel-fulltext",
+      "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+      "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+      "chapter_first_line": 85013,
+      "chapter_last_line": 85081,
+      "evidence_lines": [
+        85013,
+        85038,
+        85054
+      ]
+    }
+  ],
+  "observed": {
+    "perspective_or_decision_owner": "李修远、王启东",
+    "choice_and_obstacle": "李修远在春节拜访王启东，把亲戚式情谊带入工作关系，并听取家庭与组织相处的经验",
+    "consequence_or_change": "私人亲近被包装为组织经验，主角获得一套可用于自我定位的解释框架"
+  },
+  "interpretation": {
+    "certainty_boundary_or_cost": "王启东的观点是角色意见，不能当成组织规律或普适建议",
+    "possible_writing_rule": "把长辈式谈话写成角色获得行动解释的节点，而不是直接灌输结论"
+  },
+  "comparison": {
+    "structural_candidate_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0965.json",
+    "structural_baseline_commit": "09248c2d04ca62967d23967b92de1a0ca5a36271",
+    "comparison_note": "本记录是对结构卡的来源证据补充与因果审计，不替代结构卡，也不把推断当作原文事实。"
+  },
+  "review_status": "primary_source_evidence_audit",
+  "independent_review": "pending",
+  "training_eligible": false,
+  "human_approved": false,
+  "verification_scope": "本章按实际标题边界做来源证据初审；语义判断是有来源的初审，不是逐句独立二审，也不是外部模型结论。"
+}

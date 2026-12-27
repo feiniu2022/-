@@ -1,0 +1,51 @@
+{
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0968",
+  "physical_sequence": 968,
+  "chapter_title": "家族",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "chapter_first_line": 85234,
+    "chapter_last_line": 85306,
+    "evidence_lines": [
+      85234,
+      85263,
+      85293
+    ]
+  },
+  "source_refs": [
+    {
+      "repository": "feiniu2022/fanqie-novel-fulltext",
+      "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+      "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+      "chapter_first_line": 85234,
+      "chapter_last_line": 85306,
+      "evidence_lines": [
+        85234,
+        85263,
+        85293
+      ]
+    }
+  ],
+  "observed": {
+    "perspective_or_decision_owner": "苏子莹、苏家长辈、李修远",
+    "choice_and_obstacle": "苏家除夕聚会展示高层家庭的规矩与分层，苏子莹在家族礼节中维护乡村支教经验",
+    "consequence_or_change": "主角尚未在场，却通过恋人视角看到家族资源与压力的重量"
+  },
+  "interpretation": {
+    "certainty_boundary_or_cost": "家族层级是叙事设定，不能把人物住所或职位当现实信息",
+    "possible_writing_rule": "用同一场家宴表现亲情表面和制度化秩序，扩大阶层差距"
+  },
+  "comparison": {
+    "structural_candidate_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0968.json",
+    "structural_baseline_commit": "09248c2d04ca62967d23967b92de1a0ca5a36271",
+    "comparison_note": "本记录是对结构卡的来源证据补充与因果审计，不替代结构卡，也不把推断当作原文事实。"
+  },
+  "review_status": "primary_source_evidence_audit",
+  "independent_review": "pending",
+  "training_eligible": false,
+  "human_approved": false,
+  "verification_scope": "本章按实际标题边界做来源证据初审；语义判断是有来源的初审，不是逐句独立二审，也不是外部模型结论。"
+}
