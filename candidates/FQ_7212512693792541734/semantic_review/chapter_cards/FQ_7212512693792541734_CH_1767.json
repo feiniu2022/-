@@ -1,0 +1,36 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_1767",
+  "chapter_no": 1767,
+  "chapter_key": "chapter_1767",
+  "title": "要懂分寸",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 134315,
+    "end_line": 134403
+  },
+  "version": "book06.semantic.v2",
+  "visibility": "author_visible",
+  "confidence": "limited_pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "王炳荣来家里与洪月聊天，秦峰发现环保局敷衍取样，需要暗访。",
+  "protagonist_goal": "处理“要懂分寸”对应的旅游发展、跨县污染或关系边界",
+  "protagonist_choice": "在关系压力下继续保护民生与程序公正",
+  "obstacle": "王炳荣来家里与洪月聊天",
+  "causal_chain": [
+    "王炳荣来家里与洪月聊天",
+    "在关系压力下继续保护民生与程序公正",
+    "需要暗访"
+  ],
+  "ending_change": "需要暗访",
+  "cost_or_constraint": "本章选择带来发展、污染调查或家庭关系代价，需以后续证据核验",
+  "next_pressure": "下一章继续处理跨县证据、旅游治理或家庭边界",
+  "generalizable_rule_candidate": "把产业增长与基层治理同时呈现，用证据和边界管理化解跨县与关系压力",
+  "not_for_training": true
+}
