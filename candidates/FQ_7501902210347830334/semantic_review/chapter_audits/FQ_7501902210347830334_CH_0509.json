@@ -1,0 +1,37 @@
+{
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0509",
+  "physical_sequence": 509,
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "chapter_first_line": 46781,
+    "chapter_last_line": 46861,
+    "evidence_lines": [
+      46791,
+      46811,
+      46831,
+      46857
+    ]
+  },
+  "comparison": {
+    "candidate_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0509.json",
+    "candidate_commit": "09248c2d04ca62967d23967b92de1a0ca5a36271",
+    "baseline_status": "candidate_needs_model_review"
+  },
+  "observed": {
+    "perspective_or_decision_owner": "李修远／张俊材／侯鹏／王永华",
+    "choice_and_obstacle": "张俊材提出调换工商所所长以配合李修远，李修远表示接受但让工商局自行决定；随后李修远答应给王永华机械业务，同时提出质量、进度和优先保障条件。",
+    "consequence_or_change": "外部关系资源转化为项目执行保障，王永华得到准入但接受明确约束；侯鹏确认李修远掌握资源和节奏。"
+  },
+  "interpretation": {
+    "certainty_boundary_or_cost": "业务只在饭局口头达成，未列价格、合同或采购程序；“谈得来”是关系解释，不是合规结论。",
+    "possible_writing_rule": "把人脉优势转化为可验收的工程条件，而不是只写成主角被人吹捧。"
+  },
+  "verification_scope": "本批按完整章节范围定位来源证据；语义判断是有来源的初审，不是逐句独立二审。",
+  "review_status": "primary_source_evidence_audit",
+  "independent_review": "pending",
+  "training_eligible": false,
+  "human_approved": false
+}
