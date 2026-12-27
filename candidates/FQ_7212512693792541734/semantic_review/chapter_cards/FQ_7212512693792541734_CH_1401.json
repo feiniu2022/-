@@ -1,0 +1,36 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_1401",
+  "chapter_no": 1401,
+  "chapter_key": "chapter_1401",
+  "title": "因为工程被打",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 107263,
+    "end_line": 107325
+  },
+  "version": "book06.semantic.v2",
+  "visibility": "author_visible",
+  "confidence": "moderate_pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "陆子安说明夜间被多人殴打且看不清人，秦峰开始把案件与工程利益联系。",
+  "protagonist_goal": "处理“因为工程被打”对应的组织冲突、资金承诺或治安责任",
+  "protagonist_choice": "把个案线索扩展为对保护关系和治理系统的追查",
+  "obstacle": "陆子安说明夜间被多人殴打且看不清人",
+  "causal_chain": [
+    "陆子安说明夜间被多人殴打且看不清人",
+    "把个案线索扩展为对保护关系和治理系统的追查",
+    "秦峰开始把案件与工程利益联系"
+  ],
+  "ending_change": "秦峰开始把案件与工程利益联系",
+  "cost_or_constraint": "本章选择带来组织、资金或治安责任代价，需以后续证据核验",
+  "next_pressure": "下一章继续处理宜安的权力掣肘、资金兑现或保护链线索",
+  "generalizable_rule_candidate": "把公开责任、可验证资金流与个案证据连接起来，避免冲突停在口号",
+  "not_for_training": true
+}
