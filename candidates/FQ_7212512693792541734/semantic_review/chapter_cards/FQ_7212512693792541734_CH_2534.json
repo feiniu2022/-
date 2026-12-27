@@ -1,0 +1,55 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_2534",
+  "chapter_no": 2534,
+  "title": "行动开始",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 201966,
+    "end_line": 202040
+  },
+  "version": "book06.semantic.v2.full_coverage",
+  "visibility": "author_visible",
+  "confidence": "pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "完整读取后的结构候选，抽象本章行动、阻力和后果。",
+  "protagonist_goal": "同时抓捕涉案人员并突破地方势力对警务的阻拦",
+  "protagonist_choice": "按统一时点执行突袭，遇到KTV阻拦仍强行进入并带走目标及阻拦者",
+  "obstacle": "地方场所由杨家势力控制，工作人员以地盘和身份威胁办案人员",
+  "opposing_force": "杨家黑产场所与被保护的涉案团伙",
+  "causal_chain": [
+    "多处抓捕在同一时刻展开",
+    "KTV人员阻挡并质疑平顺警方权限",
+    "行动组快速控制现场并抓走目标",
+    "外地警力第一次直面沙洲既得势力"
+  ],
+  "ending_change": "大部分目标被控制，KTV行动却让立新集团迅速意识到抓捕正在发生",
+  "cost_or_constraint": "跨市警力暴露，地方势力可能追赶、拦截并夺回嫌疑人",
+  "next_pressure": "车队必须尽快撤回平顺并应对后续阻截",
+  "generalizable_rule_candidate": "关键行动要预设地方保护网的反应速度，成功抓人不等于安全脱离",
+  "coverage_method": "full_source_chapter_read_first_pass",
+  "source_read_coverage": 1,
+  "source_lines_read": 75,
+  "source_chars_read": 2308,
+  "source_blocks": [
+    {
+      "start_line": 201966,
+      "end_line": 202040,
+      "status": "read_and_analyzed_first_pass"
+    }
+  ],
+  "evidence_refs": [
+    {
+      "start_line": 201966,
+      "end_line": 202040,
+      "abstract_evidence": "完整正文已读取并抽象。"
+    }
+  ],
+  "not_for_training": true
+}

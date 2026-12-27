@@ -1,0 +1,55 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_2532",
+  "chapter_no": 2532,
+  "title": "悠闲地打麻将",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 201810,
+    "end_line": 201892
+  },
+  "version": "book06.semantic.v2.full_coverage",
+  "visibility": "author_visible",
+  "confidence": "pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "完整读取后的结构候选，抽象本章行动、阻力和后果。",
+  "protagonist_goal": "把跨市抓捕变成保密、快速、果断的独立行动",
+  "protagonist_choice": "让陈国华向姜云鹏完整交底，自己与冯长俊、谢康用打麻将掩护等待结果",
+  "obstacle": "目标多且地址会失效，跨市警方缺少本地支持，行动失败会承担政治责任",
+  "opposing_force": "时间压力、泄密风险与复杂抓捕任务",
+  "causal_chain": [
+    "姜云鹏获得嫌疑人资料和地址",
+    "陈国华要求分组、收缴通信工具并只向唯一负责人汇报",
+    "秦峰安排冯长俊处理程序补正",
+    "麻将掩护使核心人员保持低调等待"
+  ],
+  "ending_change": "秘密行动完成部署，平顺公安开始分组出发",
+  "cost_or_constraint": "行动若泄露或延误将让所有线索失效，并把责任集中到秦峰",
+  "next_pressure": "各小组必须同时行动并把嫌疑人秘密带回平顺",
+  "generalizable_rule_candidate": "重大行动应把保密、速度、果断和后续取证分成明确门槛",
+  "coverage_method": "full_source_chapter_read_first_pass",
+  "source_read_coverage": 1,
+  "source_lines_read": 83,
+  "source_chars_read": 2225,
+  "source_blocks": [
+    {
+      "start_line": 201810,
+      "end_line": 201892,
+      "status": "read_and_analyzed_first_pass"
+    }
+  ],
+  "evidence_refs": [
+    {
+      "start_line": 201810,
+      "end_line": 201892,
+      "abstract_evidence": "完整正文已读取并抽象。"
+    }
+  ],
+  "not_for_training": true
+}

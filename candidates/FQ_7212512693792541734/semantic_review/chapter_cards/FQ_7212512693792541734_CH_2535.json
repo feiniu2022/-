@@ -1,0 +1,55 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_2535",
+  "chapter_no": 2535,
+  "title": "杨志豪",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 202041,
+    "end_line": 202117
+  },
+  "version": "book06.semantic.v2.full_coverage",
+  "visibility": "author_visible",
+  "confidence": "pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "完整读取后的结构候选，抽象本章行动、阻力和后果。",
+  "protagonist_goal": "呈现杨家黑产网络对抓捕行动的即时反应",
+  "protagonist_choice": "杨志豪命令手下阻拦警察并动用关系，三哥则先核实情况、寻求律师意见",
+  "obstacle": "杨志豪误判警察不敢碰其产业，手下又依赖长期保护",
+  "opposing_force": "杨志豪的黑产势力与立新集团保护伞",
+  "causal_chain": [
+    "KTV经理把行动传给杨家核心成员",
+    "杨志豪要求不许警察进场并准备调人围堵",
+    "三哥意识到直接袭警会带来更大风险",
+    "行动消息被传到丁海洋和杨志杰"
+  ],
+  "ending_change": "杨家确认被抓的是刘家村涉案人员，冲突从暗中操纵转为公开阻截",
+  "cost_or_constraint": "阻拦警察会把黑产与刘家村案件直接连接，暴露风险陡增",
+  "next_pressure": "杨志杰将要求常云兵调动公安系统夺回人员",
+  "generalizable_rule_candidate": "长期保护造成的嚣张会在真实执法面前转化为失控反应",
+  "coverage_method": "full_source_chapter_read_first_pass",
+  "source_read_coverage": 1,
+  "source_lines_read": 77,
+  "source_chars_read": 2337,
+  "source_blocks": [
+    {
+      "start_line": 202041,
+      "end_line": 202117,
+      "status": "read_and_analyzed_first_pass"
+    }
+  ],
+  "evidence_refs": [
+    {
+      "start_line": 202041,
+      "end_line": 202117,
+      "abstract_evidence": "完整正文已读取并抽象。"
+    }
+  ],
+  "not_for_training": true
+}

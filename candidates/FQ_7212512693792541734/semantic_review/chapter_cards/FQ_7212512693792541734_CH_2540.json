@@ -1,0 +1,55 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_2540",
+  "chapter_no": 2540,
+  "title": "常云兵狗急跳墙",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 202450,
+    "end_line": 202554
+  },
+  "version": "book06.semantic.v2.full_coverage",
+  "visibility": "author_visible",
+  "confidence": "pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "完整读取后的结构候选，抽象本章行动、阻力和后果。",
+  "protagonist_goal": "确认抓捕结果并应对常云兵为夺人而升级的行动",
+  "protagonist_choice": "秦峰保持麻将掩护，得知大部分嫌疑人已抓获后决定让冯长俊和纪委处理常云兵",
+  "obstacle": "常云兵调动刑侦支队并携带武器前往平顺，仍可能强行夺人",
+  "opposing_force": "常云兵的个人生存压力与公安系统的失控风险",
+  "causal_chain": [
+    "行动除三名地址不符者外基本成功",
+    "常云兵持续威胁姜云鹏并准备带枪夺人",
+    "冯长俊确认常云兵已越过程序并决定亲赴平顺",
+    "秦峰要求纪委同步拿人并把责任归属明确"
+  ],
+  "ending_change": "抓捕成功从阶段性突破转为公安内部可能爆发的夺权危机",
+  "cost_or_constraint": "常云兵若带队强行介入会造成武装冲突并暴露其背后利益链",
+  "next_pressure": "冯长俊需要先合法化平顺行动，再压制常云兵并保护证据",
+  "generalizable_rule_candidate": "抓捕胜利后的真正考验是能否守住证据、边界和组织控制权",
+  "coverage_method": "full_source_chapter_read_first_pass",
+  "source_read_coverage": 1,
+  "source_lines_read": 105,
+  "source_chars_read": 2304,
+  "source_blocks": [
+    {
+      "start_line": 202450,
+      "end_line": 202554,
+      "status": "read_and_analyzed_first_pass"
+    }
+  ],
+  "evidence_refs": [
+    {
+      "start_line": 202450,
+      "end_line": 202554,
+      "abstract_evidence": "完整正文已读取并抽象。"
+    }
+  ],
+  "not_for_training": true
+}

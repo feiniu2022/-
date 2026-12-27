@@ -1,0 +1,55 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_2538",
+  "chapter_no": 2538,
+  "title": "打太极",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 202298,
+    "end_line": 202374
+  },
+  "version": "book06.semantic.v2.full_coverage",
+  "visibility": "author_visible",
+  "confidence": "pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "完整读取后的结构候选，抽象本章行动、阻力和后果。",
+  "protagonist_goal": "拖延常云兵并为车队争取穿越边界的时间",
+  "protagonist_choice": "姜云鹏对常云兵保持礼貌含糊，不承认细节，同时安排侦察车和接应力量",
+  "obstacle": "常云兵掌握上级压力并能调动派出所设卡，程序违规可被用作威胁",
+  "opposing_force": "常云兵的权限威胁与姜云鹏的时间战术",
+  "causal_chain": [
+    "常云兵要求交出嫌疑人并声称程序不合规",
+    "姜云鹏用不知情和调查中回应拖延",
+    "他获知前方设卡后调整车队分工",
+    "侦察车冲卡引开拦截，主车队趁机通过"
+  ],
+  "ending_change": "主车队避开第一道设卡并继续靠近平顺边界",
+  "cost_or_constraint": "拖延若被识破会让常云兵升级追捕，前方仍有最后一道阻截",
+  "next_pressure": "车队需要依靠平顺边界警力完成最终保护",
+  "generalizable_rule_candidate": "在权力不对等的电话交涉中，模糊回应的价值在于换取可执行的时间",
+  "coverage_method": "full_source_chapter_read_first_pass",
+  "source_read_coverage": 1,
+  "source_lines_read": 77,
+  "source_chars_read": 2267,
+  "source_blocks": [
+    {
+      "start_line": 202298,
+      "end_line": 202374,
+      "status": "read_and_analyzed_first_pass"
+    }
+  ],
+  "evidence_refs": [
+    {
+      "start_line": 202298,
+      "end_line": 202374,
+      "abstract_evidence": "完整正文已读取并抽象。"
+    }
+  ],
+  "not_for_training": true
+}

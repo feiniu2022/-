@@ -1,0 +1,49 @@
+{
+  "schema_version": "semantic_review_batch_audit.v1",
+  "book_id": "FQ_7212512693792541734",
+  "batch": "2531-2540",
+  "reviewed": 10,
+  "failed": 0,
+  "model_review_status": "first_pass_only",
+  "model_identity": "not_asserted",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "structural_cards_reused": false,
+  "semantic_cards_regenerated": true,
+  "coverage_method": "full_source_chapter_read_first_pass",
+  "source_coverage": 1,
+  "source_lines_read": 840,
+  "source_chars_read": 22887,
+  "source_line_ranges": [
+    [
+      201715,
+      202554
+    ]
+  ],
+  "chapter_ids": [
+    "FQ_7212512693792541734_CH_2531",
+    "FQ_7212512693792541734_CH_2532",
+    "FQ_7212512693792541734_CH_2533",
+    "FQ_7212512693792541734_CH_2534",
+    "FQ_7212512693792541734_CH_2535",
+    "FQ_7212512693792541734_CH_2536",
+    "FQ_7212512693792541734_CH_2537",
+    "FQ_7212512693792541734_CH_2538",
+    "FQ_7212512693792541734_CH_2539",
+    "FQ_7212512693792541734_CH_2540"
+  ],
+  "card_paths": [
+    "candidates/FQ_7212512693792541734/semantic_review/chapter_cards/FQ_7212512693792541734_CH_2531.json",
+    "candidates/FQ_7212512693792541734/semantic_review/chapter_cards/FQ_7212512693792541734_CH_2532.json",
+    "candidates/FQ_7212512693792541734/semantic_review/chapter_cards/FQ_7212512693792541734_CH_2533.json",
+    "candidates/FQ_7212512693792541734/semantic_review/chapter_cards/FQ_7212512693792541734_CH_2534.json",
+    "candidates/FQ_7212512693792541734/semantic_review/chapter_cards/FQ_7212512693792541734_CH_2535.json",
+    "candidates/FQ_7212512693792541734/semantic_review/chapter_cards/FQ_7212512693792541734_CH_2536.json",
+    "candidates/FQ_7212512693792541734/semantic_review/chapter_cards/FQ_7212512693792541734_CH_2537.json",
+    "candidates/FQ_7212512693792541734/semantic_review/chapter_cards/FQ_7212512693792541734_CH_2538.json",
+    "candidates/FQ_7212512693792541734/semantic_review/chapter_cards/FQ_7212512693792541734_CH_2539.json",
+    "candidates/FQ_7212512693792541734/semantic_review/chapter_cards/FQ_7212512693792541734_CH_2540.json"
+  ],
+  "status": "completed_needs_independent_second_pass",
+  "note": "本批为完整源文首轮覆盖候选；不可视为独立二审、人工验收或正式训练数据。"
+}
