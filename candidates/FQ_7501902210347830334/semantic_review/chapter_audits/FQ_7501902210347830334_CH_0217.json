@@ -1,0 +1,41 @@
+{
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0217",
+  "physical_sequence": 217,
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "chapter_first_line": 19695,
+    "chapter_last_line": 19783,
+    "evidence_lines": [
+      19707,
+      19717,
+      19727,
+      19737,
+      19747,
+      19757,
+      19767,
+      19777
+    ]
+  },
+  "comparison": {
+    "candidate_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0217.json",
+    "candidate_commit": "4a017220cfe563210b05b02d9dc5f2a29fb6d451",
+    "baseline_status": "candidate_needs_model_review"
+  },
+  "observed": {
+    "perspective_or_decision_owner": "救援人员／向秀杰／李修远",
+    "choice_and_obstacle": "被困人员陆续救出，市领导面对记者公开称为全国首例，并邀请主角与救援队负责人；主角把功劳归于领导和集体。",
+    "consequence_or_change": "主角获得公开荣誉但通过谦让降低个人锋芒，形成更安全的政治表达。"
+  },
+  "interpretation": {
+    "certainty_boundary_or_cost": "全国首例是文本中领导的公开说法，未独立核实；救援成功不等于政策收益立即到账。",
+    "possible_writing_rule": "在大胜场景加入归功策略，体现人物对组织语境的理解。"
+  },
+  "verification_scope": "本批按完整章节范围定位证据点；语义判断是有来源的初审，不是逐句独立二审。",
+  "review_status": "primary_source_evidence_audit",
+  "independent_review": "pending",
+  "training_eligible": false,
+  "human_approved": false
+}

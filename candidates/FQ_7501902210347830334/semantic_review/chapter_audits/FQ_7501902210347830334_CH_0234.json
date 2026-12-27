@@ -1,0 +1,41 @@
+{
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0234",
+  "physical_sequence": 234,
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "chapter_first_line": 21246,
+    "chapter_last_line": 21326,
+    "evidence_lines": [
+      21258,
+      21268,
+      21278,
+      21288,
+      21298,
+      21308,
+      21318,
+      21318
+    ]
+  },
+  "comparison": {
+    "candidate_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0234.json",
+    "candidate_commit": "4a017220cfe563210b05b02d9dc5f2a29fb6d451",
+    "baseline_status": "candidate_needs_model_review"
+  },
+  "observed": {
+    "perspective_or_decision_owner": "李修远／罗毅",
+    "choice_and_obstacle": "主角用夸赞庞志峰来暗示替代方案，罗毅终于答应提出增加领导班子成员的方案；主角也让他承担执行。",
+    "consequence_or_change": "潜在夺权从私下不满变成可提交的组织方案。"
+  },
+  "interpretation": {
+    "certainty_boundary_or_cost": "方案尚未被领导批准；罗毅可能因执行而承担风险。",
+    "possible_writing_rule": "让主角用话术让别人主动承担动作，保留责任链。"
+  },
+  "verification_scope": "本批按完整章节范围定位证据点；语义判断是有来源的初审，不是逐句独立二审。",
+  "review_status": "primary_source_evidence_audit",
+  "independent_review": "pending",
+  "training_eligible": false,
+  "human_approved": false
+}

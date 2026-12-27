@@ -1,0 +1,41 @@
+{
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0220",
+  "physical_sequence": 220,
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "chapter_first_line": 19966,
+    "chapter_last_line": 20062,
+    "evidence_lines": [
+      19978,
+      19988,
+      19998,
+      20008,
+      20018,
+      20028,
+      20038,
+      20048
+    ]
+  },
+  "comparison": {
+    "candidate_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0220.json",
+    "candidate_commit": "4a017220cfe563210b05b02d9dc5f2a29fb6d451",
+    "baseline_status": "candidate_needs_model_review"
+  },
+  "observed": {
+    "perspective_or_decision_owner": "李修远／庞志峰／救援总结组",
+    "choice_and_obstacle": "主任带人来协助总结，态度从对抗转为复杂的示弱；主角掌握材料整理中心。省报采访进一步发酵。",
+    "consequence_or_change": "救援成果进入文字与宣传系统，原对手被迫参与主角主导的工作。"
+  },
+  "interpretation": {
+    "certainty_boundary_or_cost": "采访与嘉奖认定尚未完成；主任的示弱不是彻底投降。",
+    "possible_writing_rule": "把事件回报转成文本、组织和宣传的二次竞争。"
+  },
+  "verification_scope": "本批按完整章节范围定位证据点；语义判断是有来源的初审，不是逐句独立二审。",
+  "review_status": "primary_source_evidence_audit",
+  "independent_review": "pending",
+  "training_eligible": false,
+  "human_approved": false
+}

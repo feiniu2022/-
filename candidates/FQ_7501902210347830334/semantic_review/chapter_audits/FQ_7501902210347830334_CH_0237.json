@@ -1,0 +1,41 @@
+{
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0237",
+  "physical_sequence": 237,
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "chapter_first_line": 21499,
+    "chapter_last_line": 21591,
+    "evidence_lines": [
+      21511,
+      21521,
+      21531,
+      21541,
+      21551,
+      21561,
+      21571,
+      21581
+    ]
+  },
+  "comparison": {
+    "candidate_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0237.json",
+    "candidate_commit": "4a017220cfe563210b05b02d9dc5f2a29fb6d451",
+    "baseline_status": "candidate_needs_model_review"
+  },
+  "observed": {
+    "perspective_or_decision_owner": "庞志峰／李修远／李博阳",
+    "choice_and_obstacle": "探病队伍扩大，庞志峰被迫住院并担心被解读为逃避；李修远安排在下班前统一探望，形成组织性动作。",
+    "consequence_or_change": "对手失去办公室现场，主角获得重新分配注意力的窗口。"
+  },
+  "interpretation": {
+    "certainty_boundary_or_cost": "住院不是权力失败，庞志峰仍在电话中控制局面。",
+    "possible_writing_rule": "把病房作为权力场景，写出缺席也会管理的信息。"
+  },
+  "verification_scope": "本批按完整章节范围定位证据点；语义判断是有来源的初审，不是逐句独立二审。",
+  "review_status": "primary_source_evidence_audit",
+  "independent_review": "pending",
+  "training_eligible": false,
+  "human_approved": false
+}

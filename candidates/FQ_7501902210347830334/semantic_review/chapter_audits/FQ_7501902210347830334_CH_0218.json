@@ -1,0 +1,41 @@
+{
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0218",
+  "physical_sequence": 218,
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "chapter_first_line": 19784,
+    "chapter_last_line": 19878,
+    "evidence_lines": [
+      19796,
+      19806,
+      19816,
+      19826,
+      19836,
+      19846,
+      19856,
+      19866
+    ]
+  },
+  "comparison": {
+    "candidate_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0218.json",
+    "candidate_commit": "4a017220cfe563210b05b02d9dc5f2a29fb6d451",
+    "baseline_status": "candidate_needs_model_review"
+  },
+  "observed": {
+    "perspective_or_decision_owner": "李修远／市县领导",
+    "choice_and_obstacle": "市领导主动两次握手，县长称赞担当；主角完成五十多小时工作后才休息。",
+    "consequence_or_change": "身体代价和政治收益同时落地，主角被更高层级看见。"
+  },
+  "interpretation": {
+    "certainty_boundary_or_cost": "握手不代表直接提拔；疲劳也不能当作永久能力。",
+    "possible_writing_rule": "让名场面由具体动作体现，随后立刻交代身体成本。"
+  },
+  "verification_scope": "本批按完整章节范围定位证据点；语义判断是有来源的初审，不是逐句独立二审。",
+  "review_status": "primary_source_evidence_audit",
+  "independent_review": "pending",
+  "training_eligible": false,
+  "human_approved": false
+}

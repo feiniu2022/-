@@ -1,0 +1,41 @@
+{
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0216",
+  "physical_sequence": 216,
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "chapter_first_line": 19600,
+    "chapter_last_line": 19694,
+    "evidence_lines": [
+      19612,
+      19622,
+      19632,
+      19642,
+      19652,
+      19662,
+      19672,
+      19682
+    ]
+  },
+  "comparison": {
+    "candidate_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0216.json",
+    "candidate_commit": "4a017220cfe563210b05b02d9dc5f2a29fb6d451",
+    "baseline_status": "candidate_needs_model_review"
+  },
+  "observed": {
+    "perspective_or_decision_owner": "李修远／向秀杰／救援组",
+    "choice_and_obstacle": "四条生命通道建成、十二人全部联系，主角向领导报告具体成果；领导宣布阶段性成功并继续要求后续。",
+    "consequence_or_change": "核心方案完成关键里程碑，主角获得“能扛事”的组织评价。"
+  },
+  "interpretation": {
+    "certainty_boundary_or_cost": "联系建立不是人员脱险，救援仍继续；“首功”是现场评价。",
+    "possible_writing_rule": "把大目标拆成通道、联系和脱险三次回报，不一次性兑现。"
+  },
+  "verification_scope": "本批按完整章节范围定位证据点；语义判断是有来源的初审，不是逐句独立二审。",
+  "review_status": "primary_source_evidence_audit",
+  "independent_review": "pending",
+  "training_eligible": false,
+  "human_approved": false
+}

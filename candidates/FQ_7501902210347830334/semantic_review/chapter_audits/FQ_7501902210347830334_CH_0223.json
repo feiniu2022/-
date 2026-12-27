@@ -1,0 +1,41 @@
+{
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0223",
+  "physical_sequence": 223,
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "chapter_first_line": 20229,
+    "chapter_last_line": 20323,
+    "evidence_lines": [
+      20241,
+      20251,
+      20261,
+      20271,
+      20281,
+      20291,
+      20301,
+      20311
+    ]
+  },
+  "comparison": {
+    "candidate_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0223.json",
+    "candidate_commit": "4a017220cfe563210b05b02d9dc5f2a29fb6d451",
+    "baseline_status": "candidate_needs_model_review"
+  },
+  "observed": {
+    "perspective_or_decision_owner": "李修远／周局长／姐姐一家",
+    "choice_and_obstacle": "教育局长迅速答应协调实验小学，主角用请客和人情回报表达感谢；家人感到规则被打通。",
+    "consequence_or_change": "一次求助成功，主角与家人都体验到职务权力的冲击。"
+  },
+  "interpretation": {
+    "certainty_boundary_or_cost": "对外说法的“一句话”不能泛化成所有事情都能破例；仍需校长落实。",
+    "possible_writing_rule": "小爽点要同时暴露权力的诱惑和边界风险。"
+  },
+  "verification_scope": "本批按完整章节范围定位证据点；语义判断是有来源的初审，不是逐句独立二审。",
+  "review_status": "primary_source_evidence_audit",
+  "independent_review": "pending",
+  "training_eligible": false,
+  "human_approved": false
+}

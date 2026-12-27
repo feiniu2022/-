@@ -1,0 +1,41 @@
+{
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0219",
+  "physical_sequence": 219,
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "chapter_first_line": 19879,
+    "chapter_last_line": 19965,
+    "evidence_lines": [
+      19891,
+      19901,
+      19911,
+      19921,
+      19931,
+      19941,
+      19951,
+      19961
+    ]
+  },
+  "comparison": {
+    "candidate_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0219.json",
+    "candidate_commit": "4a017220cfe563210b05b02d9dc5f2a29fb6d451",
+    "baseline_status": "candidate_needs_model_review"
+  },
+  "observed": {
+    "perspective_or_decision_owner": "李清清／李修远／家人",
+    "choice_and_obstacle": "姐姐想借弟弟身份解决孩子入学，家人先担心他的风险；主角回家后写救援总结，保持工作线延续。",
+    "consequence_or_change": "救援荣誉外溢到家庭请求，主角的休息时间被新责任占用。"
+  },
+  "interpretation": {
+    "certainty_boundary_or_cost": "家人尚未提出明确结果，主角也未答应能办入学。",
+    "possible_writing_rule": "胜利后的第一项外部请求应检验主角权力边界，而非单纯庆祝。"
+  },
+  "verification_scope": "本批按完整章节范围定位证据点；语义判断是有来源的初审，不是逐句独立二审。",
+  "review_status": "primary_source_evidence_audit",
+  "independent_review": "pending",
+  "training_eligible": false,
+  "human_approved": false
+}

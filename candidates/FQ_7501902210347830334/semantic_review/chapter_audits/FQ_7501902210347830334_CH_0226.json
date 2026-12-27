@@ -1,0 +1,40 @@
+{
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0226",
+  "physical_sequence": 226,
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "chapter_first_line": 20516,
+    "chapter_last_line": 20598,
+    "evidence_lines": [
+      20528,
+      20538,
+      20548,
+      20558,
+      20568,
+      20578,
+      20588
+    ]
+  },
+  "comparison": {
+    "candidate_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0226.json",
+    "candidate_commit": "4a017220cfe563210b05b02d9dc5f2a29fb6d451",
+    "baseline_status": "candidate_needs_model_review"
+  },
+  "observed": {
+    "perspective_or_decision_owner": "李修远／袁强／云彦昌",
+    "choice_and_obstacle": "主角发现自己将提前转正，临场根据领导讲话和培训主题组织发言，准备把机会讲好。",
+    "consequence_or_change": "私人运气与前期稿件经验共同提供素材，发言成为新的能力测试。"
+  },
+  "interpretation": {
+    "certainty_boundary_or_cost": "转正报告虽已签字，具体程序和发言效果仍未完成。",
+    "possible_writing_rule": "让“机会”变成需要现场执行的任务，而不是自动奖励。"
+  },
+  "verification_scope": "本批按完整章节范围定位证据点；语义判断是有来源的初审，不是逐句独立二审。",
+  "review_status": "primary_source_evidence_audit",
+  "independent_review": "pending",
+  "training_eligible": false,
+  "human_approved": false
+}

@@ -1,0 +1,40 @@
+{
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0213",
+  "physical_sequence": 213,
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "chapter_first_line": 19323,
+    "chapter_last_line": 19403,
+    "evidence_lines": [
+      19335,
+      19345,
+      19355,
+      19365,
+      19375,
+      19385,
+      19395
+    ]
+  },
+  "comparison": {
+    "candidate_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0213.json",
+    "candidate_commit": "4a017220cfe563210b05b02d9dc5f2a29fb6d451",
+    "baseline_status": "candidate_needs_model_review"
+  },
+  "observed": {
+    "perspective_or_decision_owner": "李修远／伍志强",
+    "choice_and_obstacle": "领导开始公开认可方案，主角没有停留在表彰上，继续回到一线；剩余人员联系进度和雨势成为新问题。",
+    "consequence_or_change": "外部声望上升与体力消耗并存，主角继续承担现场工作。"
+  },
+  "interpretation": {
+    "certainty_boundary_or_cost": "已联系十人不等于能救出十二人，雨势带来的风险未解决。",
+    "possible_writing_rule": "让阶段性胜利立刻附带更大任务，避免“被表扬后剧情停住”。"
+  },
+  "verification_scope": "本批按完整章节范围定位证据点；语义判断是有来源的初审，不是逐句独立二审。",
+  "review_status": "primary_source_evidence_audit",
+  "independent_review": "pending",
+  "training_eligible": false,
+  "human_approved": false
+}

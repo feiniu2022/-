@@ -1,0 +1,40 @@
+{
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0231",
+  "physical_sequence": 231,
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "chapter_first_line": 20951,
+    "chapter_last_line": 21057,
+    "evidence_lines": [
+      20963,
+      20973,
+      20983,
+      20993,
+      21003,
+      21013,
+      21023
+    ]
+  },
+  "comparison": {
+    "candidate_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0231.json",
+    "candidate_commit": "4a017220cfe563210b05b02d9dc5f2a29fb6d451",
+    "baseline_status": "candidate_needs_model_review"
+  },
+  "observed": {
+    "perspective_or_decision_owner": "庞志峰／李修远／同事",
+    "choice_and_obstacle": "同事以“关心”集体探望，主任意识到不去看望就会被解读；电话和礼物让他无法隐藏病情。",
+    "consequence_or_change": "原本想隐瞒的休假变成组织可见事件，主任被迫准备住院。"
+  },
+  "interpretation": {
+    "certainty_boundary_or_cost": "他确实生病与权力恐惧并存，不能简单写成装病。",
+    "possible_writing_rule": "用旁人善意的规模形成压力，比直接揭穿更有效。"
+  },
+  "verification_scope": "本批按完整章节范围定位证据点；语义判断是有来源的初审，不是逐句独立二审。",
+  "review_status": "primary_source_evidence_audit",
+  "independent_review": "pending",
+  "training_eligible": false,
+  "human_approved": false
+}

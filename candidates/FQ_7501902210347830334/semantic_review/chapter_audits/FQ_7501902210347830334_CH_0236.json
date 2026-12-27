@@ -1,0 +1,40 @@
+{
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0236",
+  "physical_sequence": 236,
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "chapter_first_line": 21416,
+    "chapter_last_line": 21498,
+    "evidence_lines": [
+      21428,
+      21438,
+      21448,
+      21458,
+      21468,
+      21478,
+      21488
+    ]
+  },
+  "comparison": {
+    "candidate_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0236.json",
+    "candidate_commit": "4a017220cfe563210b05b02d9dc5f2a29fb6d451",
+    "baseline_status": "candidate_needs_model_review"
+  },
+  "observed": {
+    "perspective_or_decision_owner": "吴依依／方琴雅／李修远",
+    "choice_and_obstacle": "母女讨论李修远背后的县长意志和增设领导班子的风险，吴依依给出模糊回应；主角听懂但不追问，转而让同事扩大探病声势。",
+    "consequence_or_change": "决定被拖入家庭与阵营层面，下一步需要更多公开支持。"
+  },
+  "interpretation": {
+    "certainty_boundary_or_cost": "模糊回复不是支持；探病人数增多也不能证明组织已同意方案。",
+    "possible_writing_rule": "用不同角色的沉默和模糊话保留不确定性。"
+  },
+  "verification_scope": "本批按完整章节范围定位证据点；语义判断是有来源的初审，不是逐句独立二审。",
+  "review_status": "primary_source_evidence_audit",
+  "independent_review": "pending",
+  "training_eligible": false,
+  "human_approved": false
+}

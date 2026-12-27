@@ -1,0 +1,42 @@
+{
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0225",
+  "physical_sequence": 225,
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "chapter_first_line": 20421,
+    "chapter_last_line": 20515,
+    "evidence_lines": [
+      20433,
+      20443,
+      20453,
+      20463,
+      20473,
+      20483,
+      20493,
+      20503,
+      20511
+    ]
+  },
+  "comparison": {
+    "candidate_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0225.json",
+    "candidate_commit": "4a017220cfe563210b05b02d9dc5f2a29fb6d451",
+    "baseline_status": "candidate_needs_model_review"
+  },
+  "observed": {
+    "perspective_or_decision_owner": "李修远／党校学员／袁强",
+    "choice_and_obstacle": "结业仪式中，主角原本缺课却被拉上主席台，成为优秀学员代表；同学从议论转为当场见证。",
+    "consequence_or_change": "前期“大神”传闻变成可见的台上位置，主角被迫承担公开发言责任。"
+  },
+  "interpretation": {
+    "certainty_boundary_or_cost": "台上位置是仪式安排，不等于正式晋升；缺课事实仍存在。",
+    "possible_writing_rule": "让名声兑现为突然的公开责任，制造人物短暂失衡。"
+  },
+  "verification_scope": "本批按完整章节范围定位证据点；语义判断是有来源的初审，不是逐句独立二审。",
+  "review_status": "primary_source_evidence_audit",
+  "independent_review": "pending",
+  "training_eligible": false,
+  "human_approved": false
+}

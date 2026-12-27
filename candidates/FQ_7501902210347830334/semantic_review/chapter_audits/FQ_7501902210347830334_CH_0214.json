@@ -1,0 +1,42 @@
+{
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0214",
+  "physical_sequence": 214,
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "chapter_first_line": 19404,
+    "chapter_last_line": 19502,
+    "evidence_lines": [
+      19416,
+      19426,
+      19436,
+      19446,
+      19456,
+      19466,
+      19476,
+      19486,
+      19496
+    ]
+  },
+  "comparison": {
+    "candidate_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0214.json",
+    "candidate_commit": "4a017220cfe563210b05b02d9dc5f2a29fb6d451",
+    "baseline_status": "candidate_needs_model_review"
+  },
+  "observed": {
+    "perspective_or_decision_owner": "李修远／云彦昌／伍志强",
+    "choice_and_obstacle": "大雨让钻机、泥沙和温度同时恶化，主角请求投放物资并决定进入一线；县长与分管领导支持他。",
+    "consequence_or_change": "救援条件从技术难题升级为天气与体力的双重危机。"
+  },
+  "interpretation": {
+    "certainty_boundary_or_cost": "支持是调度授权，不是救援成功；主角仍需依赖专业队伍。",
+    "possible_writing_rule": "把自然条件变成会改变方案的阻力，而不是装饰性灾难。"
+  },
+  "verification_scope": "本批按完整章节范围定位证据点；语义判断是有来源的初审，不是逐句独立二审。",
+  "review_status": "primary_source_evidence_audit",
+  "independent_review": "pending",
+  "training_eligible": false,
+  "human_approved": false
+}

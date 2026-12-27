@@ -1,0 +1,41 @@
+{
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0229",
+  "physical_sequence": 229,
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "chapter_first_line": 20775,
+    "chapter_last_line": 20859,
+    "evidence_lines": [
+      20787,
+      20797,
+      20807,
+      20817,
+      20827,
+      20837,
+      20847,
+      20853
+    ]
+  },
+  "comparison": {
+    "candidate_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0229.json",
+    "candidate_commit": "4a017220cfe563210b05b02d9dc5f2a29fb6d451",
+    "baseline_status": "candidate_needs_model_review"
+  },
+  "observed": {
+    "perspective_or_decision_owner": "李博阳／黄伟／王志涛／李修远",
+    "choice_and_obstacle": "主角让同事关注请病假的主任并安排探望，借关怀制造组织声势；李博阳和黄伟进入更近的圈层，王志涛的机会被比较。",
+    "consequence_or_change": "照看病人变成权力重组的公开动作，人情与阵营被同时观察。"
+  },
+  "interpretation": {
+    "certainty_boundary_or_cost": "关怀行动有操盘成分，不应提炼成纯善举；王志涛尚未被排除。",
+    "possible_writing_rule": "让看似温暖的群体行动兼具组织目的，增加真人感。"
+  },
+  "verification_scope": "本批按完整章节范围定位证据点；语义判断是有来源的初审，不是逐句独立二审。",
+  "review_status": "primary_source_evidence_audit",
+  "independent_review": "pending",
+  "training_eligible": false,
+  "human_approved": false
+}

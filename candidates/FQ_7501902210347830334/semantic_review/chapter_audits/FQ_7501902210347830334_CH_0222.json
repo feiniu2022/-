@@ -1,0 +1,41 @@
+{
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0222",
+  "physical_sequence": 222,
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "chapter_first_line": 20148,
+    "chapter_last_line": 20228,
+    "evidence_lines": [
+      20160,
+      20170,
+      20180,
+      20190,
+      20200,
+      20210,
+      20220,
+      20220
+    ]
+  },
+  "comparison": {
+    "candidate_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0222.json",
+    "candidate_commit": "4a017220cfe563210b05b02d9dc5f2a29fb6d451",
+    "baseline_status": "candidate_needs_model_review"
+  },
+  "observed": {
+    "perspective_or_decision_owner": "李修远／家人／教育局",
+    "choice_and_obstacle": "姐姐提出入学请求，主角指出程序障碍并承诺尽力；他当面打电话联系教育局。",
+    "consequence_or_change": "家人看到权力能在一个电话里打开入口，主角的人情网络获得实际展示。"
+  },
+  "interpretation": {
+    "certainty_boundary_or_cost": "电话只是协调，不等于违规保证；结果仍待学校确认。",
+    "possible_writing_rule": "让能力兑现有具体电话和等待过程，不直接跳过制度。"
+  },
+  "verification_scope": "本批按完整章节范围定位证据点；语义判断是有来源的初审，不是逐句独立二审。",
+  "review_status": "primary_source_evidence_audit",
+  "independent_review": "pending",
+  "training_eligible": false,
+  "human_approved": false
+}
