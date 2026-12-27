@@ -1,0 +1,182 @@
+{
+  "schema_version": "independent_qa.candidate_corrections_verification_0067_0086.v1",
+  "book_id": "FQ_7645556324868049945",
+  "branch": "semantic-review-book07-20261228",
+  "source": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "path": "fulltext/read_urban_daily_都市日常/07_穿书反派，把阴湿女主养成病娇了_7645556324868049945.txt",
+    "ref": "main",
+    "blob_sha": "55ff33f1770bdabaa2d2eb546428e0de4b9931f5",
+    "line_convention": "1-based inclusive"
+  },
+  "candidate_corrections": {
+    "repository": "feiniu2022/-",
+    "branch": "semantic-review-book07-20261228",
+    "path": "candidates/FQ_7645556324868049945/independent_qa/candidate_corrections_0067_0086.json",
+    "commit": "1e612808f2d93801903be73ee18ac609aa435c46",
+    "blob_sha": "12170f6ed8e609f4eec9f5d228646f35aa73bcb5"
+  },
+  "scope": {
+    "corrections_reviewed": 5,
+    "fully_supported": 5,
+    "partially_supported": 0,
+    "unsupported": 0,
+    "unsupported_claims": [],
+    "chapters": [
+      67,
+      78,
+      79,
+      80,
+      86
+    ],
+    "original_files_overwritten": 0,
+    "training_promotion": false,
+    "full_book_verified": false
+  },
+  "method": "独立按候选文件中的source_range/evidence回到授权源TXT核对，特别检查跨章倒填和负面断言；仅保留抽象事实与行号，不覆盖原卡。",
+  "results": [
+    {
+      "physical_seq": 67,
+      "chapter_id": "FQ_7645556324868049945_CH_0067",
+      "classification": "supported",
+      "supported_claims": [
+        "酒吧只引出禁吃小龙虾，未出现禁夜场",
+        "共同买菜/回公寓准备火锅",
+        "玲雅邀约被明确婉拒"
+      ],
+      "unsupported_claims": [],
+      "source_ranges": [
+        [
+          12221,
+          12231
+        ],
+        [
+          12361,
+          12375
+        ],
+        [
+          12399,
+          12413
+        ]
+      ],
+      "note": "逐项回到源TXT核对，纠偏保持了时间边界；未验证全章全部字段。"
+    },
+    {
+      "physical_seq": 78,
+      "chapter_id": "FQ_7645556324868049945_CH_0078",
+      "classification": "supported",
+      "supported_claims": [
+        "源段确有平台举报整改与祁南通过父亲找副校长",
+        "叶凡承认送礼让闲猫下架",
+        "制服/奖惩来自后续第82章及第83章，不应倒填"
+      ],
+      "unsupported_claims": [],
+      "source_ranges": [
+        [
+          14273,
+          14279
+        ],
+        [
+          14306,
+          14354
+        ],
+        [
+          14410,
+          14434
+        ],
+        [
+          14976,
+          15026
+        ]
+      ],
+      "note": "逐项回到源TXT核对，纠偏保持了时间边界；未验证全章全部字段。"
+    },
+    {
+      "physical_seq": 79,
+      "chapter_id": "FQ_7645556324868049945_CH_0079",
+      "classification": "supported",
+      "supported_claims": [
+        "实际发生教学、做饭、学习与走神惩罚抄题",
+        "没有触碰奖励，触碰奖励是第83章"
+      ],
+      "unsupported_claims": [],
+      "source_ranges": [
+        [
+          14489,
+          14557
+        ],
+        [
+          14601,
+          14631
+        ],
+        [
+          14637,
+          14659
+        ]
+      ],
+      "note": "逐项回到源TXT核对，纠偏保持了时间边界；未验证全章全部字段。"
+    },
+    {
+      "physical_seq": 80,
+      "chapter_id": "FQ_7645556324868049945_CH_0080",
+      "classification": "supported",
+      "supported_claims": [
+        "实际是宴请林主任与确认创始人身份",
+        "父亲已打通副校长消息在本章",
+        "监管电话是在第84章，不属于第80章"
+      ],
+      "unsupported_claims": [],
+      "source_ranges": [
+        [
+          14670,
+          14702
+        ],
+        [
+          14706,
+          14734
+        ],
+        [
+          14742,
+          14748
+        ],
+        [
+          15388,
+          15486
+        ]
+      ],
+      "note": "逐项回到源TXT核对，纠偏保持了时间边界；未验证全章全部字段。"
+    },
+    {
+      "physical_seq": 86,
+      "chapter_id": "FQ_7645556324868049945_CH_0086",
+      "classification": "supported",
+      "supported_claims": [
+        "苏晴自行来到公寓、因祁南不辅导而赌气",
+        "夏柠柒开始辅导，黑猫礼物在本章尾部铺垫",
+        "未将夜间独行写成事实"
+      ],
+      "unsupported_claims": [],
+      "source_ranges": [
+        [
+          15706,
+          15716
+        ],
+        [
+          15744,
+          15776
+        ],
+        [
+          15800,
+          15814
+        ],
+        [
+          15870,
+          15882
+        ]
+      ],
+      "note": "逐项回到源TXT核对，纠偏保持了时间边界；未验证全章全部字段。"
+    }
+  ],
+  "status": "verified_as_candidate_corrections",
+  "next_action": "等待合并验收决定是否人工接受；接受前不得进入正式训练库。"
+}
