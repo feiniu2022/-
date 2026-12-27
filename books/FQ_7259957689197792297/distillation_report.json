@@ -1,0 +1,57 @@
+{
+  "schema_version": "distillation_report_v1",
+  "book_id": "FQ_7259957689197792297",
+  "title": "开局停职？我转投纪委调查组",
+  "source_path": "/workspace/scratch/2706a3afab05/fulltext_first6/FQ_7259957689197792297.txt",
+  "source_sha256": "0c8de7e2aa362f456d8f10f323941cca984a377118dd157b63f081fb96ecc757",
+  "source_bytes": 26351306,
+  "source_chars": 9333407,
+  "total_chapters": 3387,
+  "recognized_chapters": 3387,
+  "processed_chapters": 3387,
+  "failed_chapters": 0,
+  "skipped_chapters": 0,
+  "chapter_card_files": 3387,
+  "arc_card_files": 85,
+  "arc_count": 85,
+  "source_coverage": 1.0,
+  "processing_seconds": 2.444,
+  "model_calls": 0,
+  "retry_count": 0,
+  "conflict_count": 3387,
+  "status": "completed",
+  "semantic_review_status": "needs_review",
+  "quality_claim": false,
+  "method": "structural_heuristic_v1",
+  "prompt_version": "local-rule-v1",
+  "output_files": [
+    "book_manifest.json",
+    "chapter_manifest.jsonl",
+    "chapter_cards/",
+    "arc_cards/",
+    "story_dna.json",
+    "character_states.json",
+    "timeline.json",
+    "foreshadowing.json",
+    "conflicts.json",
+    "distillation_report.json",
+    "heartbeat.json"
+  ],
+  "verification": [
+    "every recognized chapter has a chapter card",
+    "every chapter is referenced by exactly one fixed-window arc",
+    "no original body text embedded",
+    "all outputs scoped to one book_id"
+  ],
+  "limitations": [
+    "rule-based structural extraction; semantic fields require model/human review",
+    "fixed 40-chapter windows may not match narrative volumes",
+    "no cross-book generalization performed"
+  ],
+  "source_traceability": {
+    "chapter_manifest": true,
+    "chapter_cards": true,
+    "arc_cards": true,
+    "story_dna_stage_refs": true
+  }
+}
