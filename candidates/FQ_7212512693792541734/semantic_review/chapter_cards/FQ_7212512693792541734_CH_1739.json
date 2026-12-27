@@ -1,0 +1,36 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_1739",
+  "chapter_no": 1739,
+  "chapter_key": "chapter_1739",
+  "title": "天生的冤家",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 132065,
+    "end_line": 132129
+  },
+  "version": "book06.semantic.v2",
+  "visibility": "author_visible",
+  "confidence": "limited_pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "秦峰判断若处理失当会引发跨县冲突，要求把污染和群众利益作为头等大事。",
+  "protagonist_goal": "处理“天生的冤家”对应的家庭承诺、组织阻力或跨县民生冲突",
+  "protagonist_choice": "先稳定现场，再用证据推动跨县民生调查",
+  "obstacle": "秦峰判断若处理失当会引发跨县冲突",
+  "causal_chain": [
+    "秦峰判断若处理失当会引发跨县冲突",
+    "先稳定现场，再用证据推动跨县民生调查",
+    "要求把污染和群众利益作为头等大事"
+  ],
+  "ending_change": "要求把污染和群众利益作为头等大事",
+  "cost_or_constraint": "本章选择带来家庭、组织或民生代价，需以后续证据核验",
+  "next_pressure": "下一章继续处理家庭照护、组织任务或跨县污染责任",
+  "generalizable_rule_candidate": "让亲密承诺和基层责任互相约束，先稳定人群再以证据推进民生调查",
+  "not_for_training": true
+}

@@ -1,0 +1,36 @@
+{
+  "schema_version": "semantic_review_card.v2",
+  "book_id": "FQ_7212512693792541734",
+  "chapter_id": "FQ_7212512693792541734_CH_1725",
+  "chapter_no": 1725,
+  "chapter_key": "chapter_1725",
+  "title": "谢书记的命令",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "start_line": 130985,
+    "end_line": 131061
+  },
+  "version": "book06.semantic.v2",
+  "visibility": "author_visible",
+  "confidence": "limited_pending_independent_review",
+  "semantic_review_status": "candidate",
+  "independent_review": "pending",
+  "human_review": "pending",
+  "semantic_summary": "唐云确认新市委书记任命方向，秦峰意识到刘小平会继续控制组织资源。",
+  "protagonist_goal": "处理“谢书记的命令”对应的家庭承诺、组织阻力或跨县民生冲突",
+  "protagonist_choice": "把个人关系与组织任务分开处理",
+  "obstacle": "唐云确认新市委书记任命方向",
+  "causal_chain": [
+    "唐云确认新市委书记任命方向",
+    "把个人关系与组织任务分开处理",
+    "秦峰意识到刘小平会继续控制组织资源"
+  ],
+  "ending_change": "秦峰意识到刘小平会继续控制组织资源",
+  "cost_or_constraint": "本章选择带来家庭、组织或民生代价，需以后续证据核验",
+  "next_pressure": "下一章继续处理家庭照护、组织任务或跨县污染责任",
+  "generalizable_rule_candidate": "让亲密承诺和基层责任互相约束，先稳定人群再以证据推进民生调查",
+  "not_for_training": true
+}
