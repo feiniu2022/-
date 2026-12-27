@@ -1,35 +1,7 @@
 {
   "schema_version": "semantic_review_report.v1",
   "book_id": "FQ_7212512693792541734",
-  "scope": {
-    "chapters": "1-30",
-    "count": 30,
-    "source_repository": "feiniu2022/fanqie-novel-fulltext",
-    "source_ref": "5b1f8a5773e67ddb0aa11c18eef9ae29d080eef7",
-    "source_blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
-    "existing_structural_cards_reused": true,
-    "structural_cards_regenerated": false,
-    "reviewed_ranges": [
-      "1-30",
-      "31-60",
-      "61-90",
-      "91-120",
-      "121-150",
-      "151-180",
-      "181-210",
-      "211-240",
-      "241-270",
-      "271-300",
-      "301-330",
-      "331-360",
-      "361-390",
-      "391-420",
-      "421-450",
-      "451-480",
-      "481-510"
-    ],
-    "total_reviewed": 510
-  },
+  "scope": "first720",
   "review": {
     "semantic_cards_written": 690,
     "semantic_review_status": "completed",
@@ -143,14 +115,14 @@
     ]
   },
   "coverage": {
-    "reviewed": 690,
+    "reviewed": 720,
     "failed": 0,
-    "remaining_chapters": 2942
+    "remaining_chapters": 2912
   },
-  "status": "partial_semantic_review_first690_completed",
+  "status": "partial_semantic_review_first720_completed",
   "next_step": "Continue semantic review in bounded batches and run independent second-model or human quality check before marking book semantic_complete.",
-  "updated_at": "2026-12-28T07:05:00.000Z",
-  "model_review_status": "completed_first690",
+  "updated_at": "2026-12-28T07:20:00.000Z",
+  "model_review_status": "completed_first720",
   "batches": [
     {
       "batch": "31-60",
@@ -522,6 +494,22 @@
         "661-670车祸谋杀疑云、曹和山关系与医院行贿",
         "671-680车祸证据链、谢志国介入、调查压力与洪月边界",
         "681-690联合调查组成立、曹和山反扑/潜逃、十二条制度落地"
+      ],
+      "status": "completed_needs_independent_second_pass"
+    },
+    {
+      "batch": "691-720",
+      "reviewed": 30,
+      "failed": 0,
+      "model_review_status": "completed",
+      "model_identity": "not_asserted",
+      "independent_review": "pending",
+      "structural_cards_reused": true,
+      "semantic_cards_regenerated": false,
+      "high_priority_flags": [
+        "691-700招商营商环境、微腐败与县政府抢功/数据造假余波",
+        "701-710现实主义发展路线、谢思敏情感越界/自伤威胁与春节边界",
+        "711-720市长突击检查、形式主义背锅、前岳父身份、党工委主持权与公务员经商伦理"
       ],
       "status": "completed_needs_independent_second_pass"
     }
