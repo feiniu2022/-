@@ -1,0 +1,38 @@
+{
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0662",
+  "physical_sequence": 662,
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "chapter_first_line": 59574,
+    "chapter_last_line": 59654,
+    "evidence_lines": [
+      59576,
+      59610,
+      59616,
+      59644,
+      59648
+    ]
+  },
+  "comparison": {
+    "candidate_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0662.json",
+    "candidate_commit": "09248c2d04ca62967d23967b92de1a0ca5a36271",
+    "baseline_status": "candidate_needs_model_review"
+  },
+  "observed": {
+    "perspective_or_decision_owner": "李修远、段军、田震团伙",
+    "choice_and_obstacle": "庆功后马上开会，李修远整理疑似闹事者名单并要求派出所提前固定证据；阻力是村内流氓可能干扰项目。",
+    "consequence_or_change": "段军圈出六名有证据的重点人员，警方具备随时行动的准备。"
+  },
+  "interpretation": {
+    "certainty_boundary_or_cost": "名单中其余人并未被定罪，提前收集证据不等于已经抓捕；政治影响只用于施压。",
+    "possible_writing_rule": "把安全风险转成证据准备，不把怀疑直接写成罪名。"
+  },
+  "verification_scope": "本批按完整章节范围和实际标题行定位来源证据；语义判断是有来源的初审，不是逐句独立二审，也不是外部模型结论。",
+  "review_status": "primary_source_evidence_audit",
+  "independent_review": "pending",
+  "training_eligible": false,
+  "human_approved": false
+}

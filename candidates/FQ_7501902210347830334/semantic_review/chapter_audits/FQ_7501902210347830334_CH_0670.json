@@ -1,0 +1,37 @@
+{
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0670",
+  "physical_sequence": 670,
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "chapter_first_line": 60336,
+    "chapter_last_line": 60416,
+    "evidence_lines": [
+      60340,
+      60404,
+      60408,
+      60412
+    ]
+  },
+  "comparison": {
+    "candidate_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0670.json",
+    "candidate_commit": "09248c2d04ca62967d23967b92de1a0ca5a36271",
+    "baseline_status": "candidate_needs_model_review"
+  },
+  "observed": {
+    "perspective_or_decision_owner": "李修远、王永德等五户",
+    "choice_and_obstacle": "李修远强调自己无私、工程为民，面对五户有关系的未签户仍不提高补偿，转而等待其关系施压；阻力是王志行等亲属网络。",
+    "consequence_or_change": "大多数户推进完成，剩余五户形成集中阻力，拆迁进入最后博弈。"
+  },
+  "interpretation": {
+    "certainty_boundary_or_cost": "无私是主角自我评价，五户是否最终签约未定；补偿标准未改变。",
+    "possible_writing_rule": "用小比例顽固户制造最后压力，收益是程序统一，代价是耗时和关系冲突。"
+  },
+  "verification_scope": "本批按完整章节范围和实际标题行定位来源证据；语义判断是有来源的初审，不是逐句独立二审，也不是外部模型结论。",
+  "review_status": "primary_source_evidence_audit",
+  "independent_review": "pending",
+  "training_eligible": false,
+  "human_approved": false
+}

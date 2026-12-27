@@ -1,0 +1,37 @@
+{
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0667",
+  "physical_sequence": 667,
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "chapter_first_line": 60055,
+    "chapter_last_line": 60153,
+    "evidence_lines": [
+      60057,
+      60105,
+      60145,
+      60147
+    ]
+  },
+  "comparison": {
+    "candidate_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0667.json",
+    "candidate_commit": "09248c2d04ca62967d23967b92de1a0ca5a36271",
+    "baseline_status": "candidate_needs_model_review"
+  },
+  "observed": {
+    "perspective_or_decision_owner": "段军、张志刚、田震、李修远",
+    "choice_and_obstacle": "审讯把砸玻璃关联到破坏重点工作，田震从否认转为承认指使并供出团伙；阻力是证据压力与政治定性风险。",
+    "consequence_or_change": "团伙从治安冲突进入严重案件处理，警方获得口供和进一步调查方向。"
+  },
+  "interpretation": {
+    "certainty_boundary_or_cost": "“破坏政策”是现场政治表述，最终罪名和判决未定；口供形成过程需要程序核验。",
+    "possible_writing_rule": "把私人挑衅升级为公共项目风险，但必须区分政治评价与司法结论。"
+  },
+  "verification_scope": "本批按完整章节范围和实际标题行定位来源证据；语义判断是有来源的初审，不是逐句独立二审，也不是外部模型结论。",
+  "review_status": "primary_source_evidence_audit",
+  "independent_review": "pending",
+  "training_eligible": false,
+  "human_approved": false
+}

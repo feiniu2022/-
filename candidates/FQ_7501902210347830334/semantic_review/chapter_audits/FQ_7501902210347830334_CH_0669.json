@@ -1,0 +1,37 @@
+{
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0669",
+  "physical_sequence": 669,
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "chapter_first_line": 60243,
+    "chapter_last_line": 60335,
+    "evidence_lines": [
+      60245,
+      60249,
+      60323,
+      60329
+    ]
+  },
+  "comparison": {
+    "candidate_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0669.json",
+    "candidate_commit": "09248c2d04ca62967d23967b92de1a0ca5a36271",
+    "baseline_status": "candidate_needs_model_review"
+  },
+  "observed": {
+    "perspective_or_decision_owner": "李修远、煤林村未签户",
+    "choice_and_obstacle": "李修远避免把打砸写成政治报复，坚持按违法事实处理，并当众亲自装玻璃、解释工程收益；阻力是村民对拆迁和执法的疑虑。",
+    "consequence_or_change": "公众看到主角没有借领导名义报复，未签户被召集继续谈签约。"
+  },
+  "interpretation": {
+    "certainty_boundary_or_cost": "警方处理和拆迁补偿仍在进行；现场宣传不能替代协议。",
+    "possible_writing_rule": "用具体劳动和账目回应质疑，比口头宣讲更能建立可信度。"
+  },
+  "verification_scope": "本批按完整章节范围和实际标题行定位来源证据；语义判断是有来源的初审，不是逐句独立二审，也不是外部模型结论。",
+  "review_status": "primary_source_evidence_audit",
+  "independent_review": "pending",
+  "training_eligible": false,
+  "human_approved": false
+}

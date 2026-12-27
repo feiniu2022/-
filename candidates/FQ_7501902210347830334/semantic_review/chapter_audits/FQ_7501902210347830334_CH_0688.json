@@ -1,0 +1,38 @@
+{
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0688",
+  "physical_sequence": 688,
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "chapter_first_line": 61920,
+    "chapter_last_line": 62006,
+    "evidence_lines": [
+      61922,
+      61958,
+      61996,
+      61998,
+      62000
+    ]
+  },
+  "comparison": {
+    "candidate_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0688.json",
+    "candidate_commit": "09248c2d04ca62967d23967b92de1a0ca5a36271",
+    "baseline_status": "candidate_needs_model_review"
+  },
+  "observed": {
+    "perspective_or_decision_owner": "李修远、马涛",
+    "choice_and_obstacle": "李修远用举报信和旧事制造压力，马涛主动跪下求保留，李修远立即撇清强迫关系并要求起身；阻力是政治交易的舆论风险。",
+    "consequence_or_change": "马涛明确表示听从李修远，李修远获得一票的口头保证。"
+  },
+  "interpretation": {
+    "certainty_boundary_or_cost": "下跪是马涛自愿的叙事仍有操控成分，投票未发生；举报信不能当成已核实事实。",
+    "possible_writing_rule": "让主角既施压又避免留下明面证据，呈现手段收益与伦理风险。"
+  },
+  "verification_scope": "本批按完整章节范围和实际标题行定位来源证据；语义判断是有来源的初审，不是逐句独立二审，也不是外部模型结论。",
+  "review_status": "primary_source_evidence_audit",
+  "independent_review": "pending",
+  "training_eligible": false,
+  "human_approved": false
+}

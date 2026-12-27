@@ -1,0 +1,37 @@
+{
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0687",
+  "physical_sequence": 687,
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "chapter_first_line": 61815,
+    "chapter_last_line": 61919,
+    "evidence_lines": [
+      61817,
+      61863,
+      61909,
+      61911,
+      61915
+    ]
+  },
+  "comparison": {
+    "candidate_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0687.json",
+    "candidate_commit": "09248c2d04ca62967d23967b92de1a0ca5a36271",
+    "baseline_status": "candidate_needs_model_review"
+  },
+  "observed": {
+    "perspective_or_decision_owner": "李修远约戚卫华私下沟通以降低暴露，又面对马涛求保留位置；他用旧事跪拜逼马涛证明忠诚。",
+    "choice_and_obstacle": "马涛从试探转为低姿态求助，李修远获得逼其站队的杠杆。",
+    "consequence_or_change": "马涛承诺是否兑现未定；旧事内容只被提及，不代表正式处分。"
+  },
+  "interpretation": {
+    "certainty_boundary_or_cost": "让信任问题落到可验证的代价选择，而不是口头宣誓。"
+  },
+  "verification_scope": "本批按完整章节范围和实际标题行定位来源证据；语义判断是有来源的初审，不是逐句独立二审，也不是外部模型结论。",
+  "review_status": "primary_source_evidence_audit",
+  "independent_review": "pending",
+  "training_eligible": false,
+  "human_approved": false
+}

@@ -1,0 +1,37 @@
+{
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0680",
+  "physical_sequence": 680,
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "chapter_first_line": 61198,
+    "chapter_last_line": 61298,
+    "evidence_lines": [
+      61200,
+      61204,
+      61286,
+      61294
+    ]
+  },
+  "comparison": {
+    "candidate_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0680.json",
+    "candidate_commit": "09248c2d04ca62967d23967b92de1a0ca5a36271",
+    "baseline_status": "candidate_needs_model_review"
+  },
+  "observed": {
+    "perspective_or_decision_owner": "李修远、侯鹏、王永华",
+    "choice_and_obstacle": "李修远确认陈广大与组织部关系但暂不见投标人，侯鹏因招标立场约王永华探口风；阻力是利益方互相猜疑。",
+    "consequence_or_change": "侯鹏开始验证王永华是否泄密，李修远保持程序距离。"
+  },
+  "interpretation": {
+    "certainty_boundary_or_cost": "王永华是否透露、侯鹏下一步未定；吃饭没有形成交易。",
+    "possible_writing_rule": "在关键决策前让各方互相试探，保持张力而不提前揭底。"
+  },
+  "verification_scope": "本批按完整章节范围和实际标题行定位来源证据；语义判断是有来源的初审，不是逐句独立二审，也不是外部模型结论。",
+  "review_status": "primary_source_evidence_audit",
+  "independent_review": "pending",
+  "training_eligible": false,
+  "human_approved": false
+}

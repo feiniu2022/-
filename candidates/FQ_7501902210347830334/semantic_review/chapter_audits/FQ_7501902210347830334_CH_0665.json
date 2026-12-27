@@ -1,0 +1,37 @@
+{
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0665",
+  "physical_sequence": 665,
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "chapter_first_line": 59851,
+    "chapter_last_line": 59951,
+    "evidence_lines": [
+      59853,
+      59899,
+      59905,
+      59947
+    ]
+  },
+  "comparison": {
+    "candidate_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0665.json",
+    "candidate_commit": "09248c2d04ca62967d23967b92de1a0ca5a36271",
+    "baseline_status": "candidate_needs_model_review"
+  },
+  "observed": {
+    "perspective_or_decision_owner": "李修远、段军、史于飞",
+    "choice_and_obstacle": "李修远带史于飞夜间配合派出所进村，按熟悉程度辨认目标并安抚村民；阻力是夜间行动和村民未知反应。",
+    "consequence_or_change": "名单人员被一网打尽，史于飞完成身份确认，行动没有扩成群体冲突。"
+  },
+  "interpretation": {
+    "certainty_boundary_or_cost": "抓捕结果只说明当晚在场，不代表最终判决；村民安静是当时状态。",
+    "possible_writing_rule": "把地方熟人知识纳入行动链，减少执法误伤和现场混乱。"
+  },
+  "verification_scope": "本批按完整章节范围和实际标题行定位来源证据；语义判断是有来源的初审，不是逐句独立二审，也不是外部模型结论。",
+  "review_status": "primary_source_evidence_audit",
+  "independent_review": "pending",
+  "training_eligible": false,
+  "human_approved": false
+}
