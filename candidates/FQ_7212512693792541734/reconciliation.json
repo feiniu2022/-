@@ -1,5 +1,5 @@
 {
-  "schema_version": "semantic_review_reconciliation.v4",
+  "schema_version": "semantic_review_reconciliation.v5",
   "book_id": "FQ_7212512693792541734",
   "title": "官场之绝对权力",
   "catalog_title": "宦海官途",
@@ -13,69 +13,55 @@
     "bytes": 21361981,
     "source_sha256": "6e4ab8f18a6fcf74ff4475d4c2009bda74625bbaf6409010632401c112b89474"
   },
-  "existing_canonical": {
+  "canonical": {
     "repository": "feiniu2022/-",
     "ref": "recovery-distill-20261227",
     "path": "books/FQ_7212512693792541734",
-    "parsed_chapters_declared": 3632,
-    "processed_chapters_declared": 3632,
-    "failed_chapters_declared": 0,
-    "stage_count_declared": 91,
-    "method": "structural_preparse_v1",
-    "semantic_status": "needs_model_review",
+    "declared_parsed": 3632,
+    "declared_processed": 3632,
+    "declared_method": "structural_preparse_v1",
+    "declared_semantic_status": "needs_model_review",
     "chapter_manifest_blob_sha": "b221cb26849a67b9301fad64ede77b53abf1ae7a"
   },
   "artifact_integrity": {
-    "chapter_manifest_blob_bytes": 1048607,
-    "observed_physical_lines": 1594,
-    "complete_jsonl_records": 1592,
-    "omitted_marker_line": 799,
-    "omitted_bytes_reported": 1346317,
+    "canonical_chapter_manifest_bytes": 1048607,
+    "omitted_bytes": 1346317,
     "complete_prefix": "CH1-CH798",
-    "corrupt_boundary": "CH2838 partial at physical line800",
+    "corrupt_boundary": "CH2838 partial",
     "complete_suffix": "CH2839-CH3632",
     "missing_or_corrupt_chapters": 2040
   },
-  "repair": {
-    "path_prefix": "candidates/FQ_7212512693792541734",
-    "manifest_parts": [
-      "chapter_manifest_rebuilt_missing_0799_1308.jsonl",
-      "chapter_manifest_rebuilt_missing_1309_1818.jsonl",
-      "chapter_manifest_rebuilt_missing_1819_2328.jsonl",
-      "chapter_manifest_rebuilt_missing_2329_2838.jsonl"
-    ],
-    "verification_parts": [
-      "chapter_verifications_rebuilt_missing_0799_1308.jsonl",
-      "chapter_verifications_rebuilt_missing_1309_1818.jsonl",
-      "chapter_verifications_rebuilt_missing_1819_2328.jsonl",
-      "chapter_verifications_rebuilt_missing_2329_2838.jsonl"
-    ],
-    "recovered_chapters": 2040,
+  "repairs": {
+    "manifest_parts": 4,
+    "manifest_recovered_chapters": 2040,
+    "verification_parts": 4,
     "verification_records": 2040,
-    "manifest_repair_commit": "13eb6ee4b8c9fa9d0ae44dcb00003191d82e4b56",
-    "verification_commit": "bd36d76b350f716ad2ca1bc40c3f5b3ecb578e13",
-    "raw_text_copied": false
+    "repair_commit": "13eb6ee4b8c9fa9d0ae44dcb00003191d82e4b56",
+    "verification_commit": "bd36d76b350f716ad2ca1bc40c3f5b3ecb578e13"
+  },
+  "structural_layer": {
+    "candidate_path": "candidates/FQ_7212512693792541734",
+    "chapter_cards": 3632,
+    "chapter_card_parts": 8,
+    "arc_cards": 91,
+    "method": "structural_preparse_v2",
+    "chapter_card_commit": "9a1aa8c319399e0dcb17d385106777ed9ac63546",
+    "raw_text_copied": false,
+    "abstract_only": true,
+    "semantic_model_review": "not_run"
   },
   "verification": {
-    "source_blob_matches_existing_source_commit": true,
+    "source_blob_unchanged": true,
     "source_parse_headings": 3632,
     "unique_chapters": 3632,
-    "manifest_gap_recovered": true,
-    "verification_checks": "heading_detected,chapter_number_unique,source_line_range_valid,source_blob_match",
-    "existing_outputs_are_not_GPT_semantic_distillation": true,
-    "canonical_status": "manifest_repaired_semantic_pending"
-  },
-  "action": {
-    "structural_outputs": "existing outputs preserved; missing manifest rows repaired in split files",
-    "candidate_model_distillation": "not_started",
-    "required_next_step": "Run GPT-6.2 semantic review/chapter cards separately; preserve metadata conflicts and serial_snapshot."
+    "existing_outputs_are_not_GPT_semantic_distillation": true
   },
   "metadata_conflicts": [
     "title_conflict",
     "catalog_chapter_count_outdated",
     "serial_snapshot"
   ],
-  "status": "manifest_repaired_semantic_pending",
-  "raw_text_copied": false,
-  "updated_at": "2026-12-27T14:18:00.575Z"
+  "status": "completed_structural_needs_model_review",
+  "next_step": "GPT-6.2 semantic review is still required; do not interpret structural cards as semantic/model distillation.",
+  "updated_at": "2026-12-27T14:19:36.198Z"
 }
