@@ -1,0 +1,51 @@
+{
+  "schema_version": "semantic_review_report.v1",
+  "book_id": "FQ_7212512693792541734",
+  "scope": {
+    "chapters": "61-80",
+    "count": 20,
+    "source_repository": "feiniu2022/fanqie-novel-fulltext",
+    "source_ref": "5b1f8a5773e67ddb0aa11c18eef9ae29d080eef7",
+    "source_blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "existing_structural_cards_reused": true,
+    "structural_cards_regenerated": false
+  },
+  "review": {
+    "semantic_cards_written": 20,
+    "semantic_card_parts": [
+      "semantic_cards_0061_0075.jsonl",
+      "semantic_cards_0076_0080.jsonl"
+    ],
+    "stage_cards_written": 2,
+    "semantic_review_status": "completed_source_grounded_primary",
+    "reviewer": "subagent book01 semantic pass",
+    "model_identity": "not_asserted",
+    "independent_second_model_review": "pending",
+    "raw_text_copied": false
+  },
+  "audit": {
+    "structural_cards_with_semantic_audit": 20,
+    "structural_fidelity": "low_to_medium",
+    "common_defects": [
+      "generic template beats",
+      "generic conflict/ending/hook",
+      "underidentified participants",
+      "no causal chain",
+      "no explicit information changes"
+    ],
+    "high_priority": [
+      "chapters61-65行政处分反转、纵火自述和调查证据需独立核验",
+      "chapters66-79三角关系、调离和自愿边界需人审",
+      "chapters68-72副乡长任命与牛角山修路责任链需程序核验"
+    ]
+  },
+  "coverage": {
+    "reviewed_in_batch": 20,
+    "failed": 0,
+    "book_semantic_reviewed_total": 80,
+    "remaining_chapters": 3552
+  },
+  "status": "partial_semantic_review_through_chapter80",
+  "next_step": "独立二审61-80，继续读取81-90后再更新，不得把单次语义主审视为训练合格。",
+  "updated_at": "2026-12-28T00:00:00Z"
+}
