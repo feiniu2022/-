@@ -25,6 +25,15 @@
   "notes": [
     "Source identity and chapter boundaries parsed from GitHub main.",
     "No chapter prose copied into artifacts; chapter cards are structural index candidates only.",
-    "Do not infer final ending from连载 status."
+    "Do not infer final ending from连载 status.",
+    "download_summary.csv reports chars=9333407 while TXT header reports 字数=7869113; retain both and do not infer prose loss."
+  ],
+  "metadata_conflicts": [
+    {
+      "field": "chars",
+      "txt_header": "7869113",
+      "download_summary_csv": "9333407",
+      "impact": "metadata-only; source blob chapter scan and declared chapter count agree, so continuity is unaffected"
+    }
   ]
 }
