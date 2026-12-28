@@ -24,7 +24,7 @@
   },
   "compared_records": {
     "candidate_card_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0415.json",
-    "candidate_card_baseline_commit": "6d0d202408e4353484776043eacc2094e05abedf",
+    "candidate_card_baseline_commit": "d9861152b41a8b28b1ec957e1ca88a442a489239",
     "primary_audit_path": "candidates/FQ_7501902210347830334/semantic_review/chapter_audits/FQ_7501902210347830334_CH_0415.json",
     "primary_audit_status": "primary_source_evidence_audit",
     "primary_audit_semantic_match": "候选卡只保留章名驱动的泛化事件线，未记录本章具体选择、阻力、程序边界和未完成状态。",
