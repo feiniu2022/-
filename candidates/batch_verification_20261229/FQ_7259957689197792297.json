@@ -1,0 +1,51 @@
+{
+  "schema_version": "book_verification.v1",
+  "verification_run_id": "batch_verification_20261229",
+  "source_repository": "feiniu2022/fanqie-novel-fulltext",
+  "source_ref": "main",
+  "candidate_repository": "feiniu2022/-",
+  "target_branch": "batch-verification-20261229",
+  "training_eligible": false,
+  "book_id": "FQ_7259957689197792297",
+  "identity": {
+    "catalog_title": "开局停职？我转投纪委调查组",
+    "source_title": "开局停职？我转投纪委调查组",
+    "author": "江门二爷",
+    "source_path": "fulltext/read_urban_daily_都市日常/03_开局停职？我转投纪委调查组_7259957689197792297.txt",
+    "source_blob_sha": "b354e75b735e971db51f828f4c7c069055f74a74",
+    "source_bytes": 26351306
+  },
+  "source": {
+    "ref": "main",
+    "status": "连载",
+    "header_chapters": 3387,
+    "csv_chapters": 3387,
+    "parsed_chapters": 3387,
+    "number_range": "1-3387",
+    "missing_numbers": [],
+    "duplicate_numbers": [],
+    "source_identity_match": true,
+    "source_blob_match": true
+  },
+  "candidate": {
+    "branch": "distill-book03-20261229",
+    "commit": "efa1636da4682f96cafc8f723674d4a737f33277",
+    "paths": [
+      "books/FQ_7259957689197792297/book_structure_candidate.json",
+      "books/FQ_7259957689197792297/source_identity.json",
+      "manifest.jsonl"
+    ],
+    "structural_coverage": "3387/3387 chapter-header scan",
+    "semantic_primary_audited": 0,
+    "independent_reviewed": 0,
+    "human_approved": false,
+    "status": "completed_structural_needs_model_review",
+    "training_eligible": false
+  },
+  "conflicts": [
+    "TXT 字数 7,869,113 vs download_summary.csv 9,333,407 (metadata only)",
+    "serial source; do not infer final ending"
+  ],
+  "disposition": "hold_structural_only",
+  "verdict": "identity and chapter numbering are continuous and fully source-header-covered. No semantic model calls or independent semantic review; structural completion is not quality completion."
+}
