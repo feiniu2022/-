@@ -1,0 +1,54 @@
+{
+  "schema_version": "book_verification.v1",
+  "verification_run_id": "batch_verification_20261229",
+  "source_repository": "feiniu2022/fanqie-novel-fulltext",
+  "source_ref": "main",
+  "candidate_repository": "feiniu2022/-",
+  "target_branch": "batch-verification-20261229",
+  "training_eligible": false,
+  "book_id": "FQ_7501902210347830334",
+  "identity": {
+    "catalog_title": "公考逆袭：从面试开始一路攀登",
+    "source_title": "她上岸提分手，我转身成领导秘书",
+    "author": "元明小阳",
+    "source_path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "source_blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "source_bytes": 11584600
+  },
+  "source": {
+    "ref": "main",
+    "status": "连载",
+    "header_chapters": 1764,
+    "csv_chapters": 1761,
+    "parsed_chapters": 1764,
+    "number_range": "1-1764",
+    "missing_numbers": [],
+    "duplicate_numbers": [],
+    "source_identity_match": true,
+    "source_blob_match": true
+  },
+  "candidate": {
+    "branch": "distill-book02-20261228",
+    "commit": "d822b7dd60c3cc1be28da61833b4644499f4f2d6",
+    "paths": [
+      "candidates/FQ_7501902210347830334/book_manifest.json",
+      "candidates/FQ_7501902210347830334/checkpoint.json",
+      "metadata_audit/FQ_7501902210347830334.json"
+    ],
+    "structural_coverage": "1764/1764",
+    "source_boundary_verified": 1764,
+    "semantic_primary_audited": 1674,
+    "semantic_primary_failed": 0,
+    "independent_reviewed": 0,
+    "human_approved": false,
+    "status": "partial; primary source-evidence audit, independent review pending",
+    "training_eligible": false
+  },
+  "conflicts": [
+    "title alias: catalog title differs from TXT header title",
+    "chapter count: CSV 1761 vs TXT header/parsed 1764",
+    "serial/current snapshot: source completion unknown"
+  ],
+  "disposition": "hold_independent_review",
+  "verdict": "full structural coverage and source-boundary verification are present, but 1,674 chapters remain in needs-review/independent-review hold; do not call completed or training-ready."
+}
