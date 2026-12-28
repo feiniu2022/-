@@ -1,0 +1,154 @@
+{
+  "book_id": "FQ_7645556324868049945",
+  "catalog_title": "穿书反派，把阴湿女主养成病娇了",
+  "source_title": "穿书反派，把阴湿女主养成病娇了",
+  "source_repository": "feiniu2022/fanqie-novel-fulltext",
+  "source_ref": "main",
+  "source_path": "fulltext/read_urban_daily_都市日常/07_穿书反派，把阴湿女主养成病娇了_7645556324868049945.txt",
+  "source_blob_sha": "55ff33f1770bdabaa2d2eb546428e0de4b9931f5",
+  "source_size_bytes": 2084547,
+  "physical_chapters": 317,
+  "unique_numbered_titles": 301,
+  "max_chapter_number": 312,
+  "empty_chapters": [],
+  "missing_chapter_numbers": [
+    212,
+    213,
+    235,
+    242,
+    243,
+    244,
+    245,
+    246,
+    258,
+    273,
+    274
+  ],
+  "duplicate_chapter_numbers": [
+    {
+      "chapter_no": 112,
+      "physical_sequences": [
+        112,
+        213
+      ]
+    },
+    {
+      "chapter_no": 113,
+      "physical_sequences": [
+        113,
+        214
+      ]
+    },
+    {
+      "chapter_no": 135,
+      "physical_sequences": [
+        135,
+        236
+      ]
+    },
+    {
+      "chapter_no": 142,
+      "physical_sequences": [
+        142,
+        243
+      ]
+    },
+    {
+      "chapter_no": 143,
+      "physical_sequences": [
+        143,
+        244
+      ]
+    },
+    {
+      "chapter_no": 144,
+      "physical_sequences": [
+        144,
+        245
+      ]
+    },
+    {
+      "chapter_no": 145,
+      "physical_sequences": [
+        145,
+        246
+      ]
+    },
+    {
+      "chapter_no": 146,
+      "physical_sequences": [
+        146,
+        248
+      ]
+    },
+    {
+      "chapter_no": 147,
+      "physical_sequences": [
+        147,
+        247
+      ]
+    },
+    {
+      "chapter_no": 151,
+      "physical_sequences": [
+        151,
+        152
+      ]
+    },
+    {
+      "chapter_no": 158,
+      "physical_sequences": [
+        159,
+        260
+      ]
+    },
+    {
+      "chapter_no": 174,
+      "physical_sequences": [
+        174,
+        276
+      ]
+    },
+    {
+      "chapter_no": 194,
+      "physical_sequences": [
+        194,
+        195
+      ]
+    },
+    {
+      "chapter_no": 289,
+      "physical_sequences": [
+        291,
+        293
+      ]
+    },
+    {
+      "chapter_no": 290,
+      "physical_sequences": [
+        292,
+        294
+      ]
+    },
+    {
+      "chapter_no": 298,
+      "physical_sequences": [
+        302,
+        303
+      ]
+    }
+  ],
+  "parser_status": "source_audited",
+  "distillation_status": "candidate_structural_needs_model_review",
+  "semantic_review_status": "pending",
+  "independent_review_status": "pending",
+  "human_approved": false,
+  "training_eligible": false,
+  "rights_review_required": true,
+  "parked_reason": [
+    "missing_chapter_numbers",
+    "duplicate_chapter_numbers",
+    "semantic_validation_pending"
+  ],
+  "note": "仅记录可核验结构与元数据，不补写缺失章节，不把结构候选当文学质量结论。"
+}
