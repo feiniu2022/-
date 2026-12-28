@@ -1,0 +1,68 @@
+{
+  "schema_version": "book_verification.v1",
+  "verification_run_id": "batch_verification_20261229",
+  "source_repository": "feiniu2022/fanqie-novel-fulltext",
+  "source_ref": "main",
+  "candidate_repository": "feiniu2022/-",
+  "target_branch": "batch-verification-20261229",
+  "training_eligible": false,
+  "book_id": "FQ_7326876174989134910",
+  "identity": {
+    "catalog_title": "天眼风水师",
+    "source_title": "天眼风水师",
+    "author": "道之光",
+    "source_path": "fulltext/read_urban_daily_都市日常/05_天眼风水师_7326876174989134910.txt",
+    "source_blob_sha": "59a79317c8915975cebf2ab32b670b4b6b1e5018",
+    "source_bytes": 4340002
+  },
+  "source": {
+    "ref": "main",
+    "status": "unknown in TXT header",
+    "header_chapters": 982,
+    "csv_chapters": 982,
+    "strict_canonical_numbered_heads": 909,
+    "lenient_numbered_heads_including_7_malformed": 916,
+    "max_number": 919,
+    "strict_missing_numbers": [
+      223,
+      229,
+      255,
+      514,
+      518,
+      697,
+      717,
+      747,
+      759,
+      869
+    ],
+    "truly_absent_under_lenient_parse": [
+      223,
+      229,
+      255
+    ],
+    "duplicate_number_groups": 0,
+    "standalone_extra_headings": 3,
+    "source_identity_match": true,
+    "source_blob_match": true
+  },
+  "candidate": {
+    "branch": "distill-book04-20261229",
+    "commit": "c5ffd0e3e033a735ffafcab13b3f4e89c2e916a2",
+    "paths": [
+      "candidates/FQ_7326876174989134910/metadata_audit_20261229.json",
+      "candidates/FQ_7326876174989134910/phase_cards_20261229.json"
+    ],
+    "source_coverage": "full_blob_fetch",
+    "semantic_coverage": "none",
+    "status": "structural_complete_semantic_unreviewed",
+    "training_eligible": false,
+    "rights_review_required": true
+  },
+  "conflicts": [
+    "TXT/CSV declares 982 but strict audit has 909 canonical + 7 malformed numbered headings + 3 standalone extras (919 structural heading records); 63-record discrepancy unresolved",
+    "three truly absent numeric chapters under lenient parse: 223, 229, 255",
+    "seven malformed headings lose standard '章' marker: 514,518,697,717,747,759,869"
+  ],
+  "disposition": "parked_count_and_heading_conflict",
+  "verdict": "identity is clear but actual chapter population is unresolved against declared 982; park. No semantic coverage and rights review required."
+}
