@@ -1,0 +1,98 @@
+{
+  "qa_type": "independent_qa",
+  "qa_version": "independent_qa_v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0407",
+  "chapter_no": 407,
+  "chapter_title": "第407章 蹭顿饭",
+  "status": "needs_revision",
+  "training_eligible": false,
+  "original_card_untouched": true,
+  "source": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "line_range": [
+      37677,
+      37771
+    ],
+    "source_refs_boundary": {
+      "status": "verified",
+      "evidence": "章节首行为37677、末行为37771；候选卡 source_refs 与授权源 main blob 一致，范围未跨章。"
+    }
+  },
+  "compared_records": {
+    "candidate_card_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0407.json",
+    "candidate_card_baseline_commit": "6d0d202408e4353484776043eacc2094e05abedf",
+    "primary_audit_path": "candidates/FQ_7501902210347830334/semantic_review/chapter_audits/FQ_7501902210347830334_CH_0407.json",
+    "primary_audit_status": "primary_source_evidence_audit",
+    "primary_audit_semantic_match": "候选卡没有记录拜访的时间策略、关系转段和正式上任尚未发生。",
+    "primary_audit_commit": "0e933d4b548f48e4d0a02cf47cec21c49c563d78"
+  },
+  "field_evidence": {
+    "perspective_or_decision_owner": {
+      "status": "supported",
+      "evidence": "李修远／云彦昌／庞志峰／黄伟"
+    },
+    "protagonist_and_action": {
+      "status": "supported",
+      "evidence": "李修远在送行宴后安排交接，第二天先跑步、打电话确认时间，再带礼物到市里拜访云彦昌，准备借午饭强化私人关系。"
+    },
+    "obstacle_or_resistance": {
+      "status": "supported",
+      "evidence": "离开直属秘书岗位后如何保持领导支持；拜访过早/过晚都会打扰，且私人关系需要分寸。"
+    },
+    "action_reaction": {
+      "status": "supported",
+      "evidence": "李修远按时间选择十点半到达，先以忐忑和情感需求而非公事求见；云彦昌留他喝茶并聊家庭/成长经历。"
+    },
+    "gain_cost": {
+      "status": "supported",
+      "evidence": "直属关系转为较亲近的私人信任，得到经验交流；代价是需要经营礼物、时间和情感表达，不能只依赖职务。"
+    },
+    "relationship_change": {
+      "status": "supported",
+      "evidence": "云彦昌把李修远视为可分享经验的年轻人，关系从直接秘书服务过渡到非直属下属/半师徒；黄伟仍负责交接安排。"
+    },
+    "information_change": {
+      "status": "supported",
+      "evidence": "“欢迎/吃饭/经验”是关系与口头支持，不等于新的任命、项目拨款或中心镇已正式接管。"
+    },
+    "ending_change": {
+      "status": "supported",
+      "evidence": "章末聊天继续，下一压力是李修远正式去中心镇报到并面对当地干部对空降常务副镇长的反应。"
+    },
+    "next_pressure": {
+      "status": "supported",
+      "evidence": "李修远知道自己第二天上任并主动经营关系；云彦昌只知道他的忐忑和计划，不代表替他完成基层事务；中心镇干部尚未见到他。"
+    },
+    "character_knowledge_scope": {
+      "status": "supported",
+      "evidence": "李修远知道自己第二天上任并主动经营关系；云彦昌只知道他的忐忑和计划，不代表替他完成基层事务；中心镇干部尚未见到他。"
+    },
+    "future_information_leakage": {
+      "status": "none_detected",
+      "evidence": "把云彦昌留饭、称呼变化写成正式调令/资源承诺；把私人信任写成职位晋升。"
+    },
+    "reversal_or_out_of_order": {
+      "status": "none_detected",
+      "evidence": "先交接/跑步，再拜访云彦昌和留饭，顺序正常，无跨章。"
+    },
+    "source_refs_boundary": {
+      "status": "verified",
+      "evidence": "候选卡 source_refs 与授权源 37677-37771 边界一致。"
+    }
+  },
+  "candidate_card_gaps": [
+    "首轮 chapter_card 仍是章名驱动的通用占位，未准确记录本章主动选择、具体阻力、行动/反应、收益/代价、关系与信息变化、章末状态、下一压力、知情范围。"
+  ],
+  "primary_audit_notes": [
+    null
+  ],
+  "decision": {
+    "reason": "授权源边界闭合，原卡仍为章名驱动的泛化占位；独立复核补全事实字段并标记needs_revision，不修改原卡，不进入训练库。",
+    "source_conflict": false,
+    "failure": false
+  }
+}

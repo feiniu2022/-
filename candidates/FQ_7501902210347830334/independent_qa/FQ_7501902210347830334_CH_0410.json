@@ -1,0 +1,98 @@
+{
+  "qa_type": "independent_qa",
+  "qa_version": "independent_qa_v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0410",
+  "chapter_no": 410,
+  "chapter_title": "第410章 欢迎",
+  "status": "needs_revision",
+  "training_eligible": false,
+  "original_card_untouched": true,
+  "source": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "line_range": [
+      37978,
+      38070
+    ],
+    "source_refs_boundary": {
+      "status": "verified",
+      "evidence": "章节首行为37978、末行为38070；候选卡 source_refs 与授权源 main blob 一致，范围未跨章。"
+    }
+  },
+  "compared_records": {
+    "candidate_card_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0410.json",
+    "candidate_card_baseline_commit": "6d0d202408e4353484776043eacc2094e05abedf",
+    "primary_audit_path": "candidates/FQ_7501902210347830334/semantic_review/chapter_audits/FQ_7501902210347830334_CH_0410.json",
+    "primary_audit_status": "primary_source_evidence_audit",
+    "primary_audit_semantic_match": "候选卡只写工作政治压力，未记录空降竞争、表面欢迎与实质阻力的双层结构。",
+    "primary_audit_commit": "0e933d4b548f48e4d0a02cf47cec21c49c563d78"
+  },
+  "field_evidence": {
+    "perspective_or_decision_owner": {
+      "status": "supported",
+      "evidence": "中心镇党委书记张兴国／镇长侯鹏／王志行／李修远"
+    },
+    "protagonist_and_action": {
+      "status": "supported",
+      "evidence": "中心镇干部因组织部长送任而在门口迎接；侯鹏要求王志行参加并保持表面礼貌，王志行仍对空降常务副镇长不满；张兴国与李修远完成初次介绍。"
+    },
+    "obstacle_or_resistance": {
+      "status": "supported",
+      "evidence": "王志行认为李修远年轻、抢走常务副镇长位置，侯鹏也有资历不服；新班子需要在公开礼仪和私下竞争之间维持秩序。"
+    },
+    "action_reaction": {
+      "status": "supported",
+      "evidence": "侯鹏先训斥王志行拒绝迎接，再让其去会议室；张兴国、侯鹏迎接并握手，李修远自称“您的兵”降低冲突。"
+    },
+    "gain_cost": {
+      "status": "supported",
+      "evidence": "李修远完成到中心镇的公开亮相并得到程序性欢迎；代价是面对王志行的隐性敌意、正科领导的不服和基层复杂人事。"
+    },
+    "relationship_change": {
+      "status": "supported",
+      "evidence": "新岗位从报到转为乡镇班子可见成员；张兴国开始评估其县长关系与过去布局；王志行没有改变敌意，只被迫遵守礼仪。"
+    },
+    "information_change": {
+      "status": "supported",
+      "evidence": "欢迎、握手和介绍证明公开到场，不等于全镇接受、项目授权或李修远已经取得实际控制力；章末也未写会议宣读和具体分工完成。"
+    },
+    "ending_change": {
+      "status": "supported",
+      "evidence": "下一压力是组织部宣布任命、会议中的职责落位，以及李修远在煤林村项目和乡镇班子中的第一轮博弈。"
+    },
+    "next_pressure": {
+      "status": "supported",
+      "evidence": "张兴国、侯鹏知道李修远背景和部长送任；王志行只知道空降和个人受损；李修远初步感知不满但未掌握全部乡镇关系。"
+    },
+    "character_knowledge_scope": {
+      "status": "supported",
+      "evidence": "张兴国、侯鹏知道李修远背景和部长送任；王志行只知道空降和个人受损；李修远初步感知不满但未掌握全部乡镇关系。"
+    },
+    "future_information_leakage": {
+      "status": "none_detected",
+      "evidence": "把“欢迎”写成对李修远的普遍认同或让他立刻掌控乡镇；把私下抱怨写成公开对抗。"
+    },
+    "reversal_or_out_of_order": {
+      "status": "none_detected",
+      "evidence": "迎接前的办公室争执、门口等候、车辆到达、握手介绍依次发生，无倒置/跨章。"
+    },
+    "source_refs_boundary": {
+      "status": "verified",
+      "evidence": "候选卡 source_refs 与授权源 37978-38070 边界一致。"
+    }
+  },
+  "candidate_card_gaps": [
+    "首轮 chapter_card 仍是章名驱动的通用占位，未准确记录本章主动选择、具体阻力、行动/反应、收益/代价、关系与信息变化、章末状态、下一压力、知情范围。"
+  ],
+  "primary_audit_notes": [
+    null
+  ],
+  "decision": {
+    "reason": "授权源边界闭合，原卡仍为章名驱动的泛化占位；独立复核补全事实字段并标记needs_revision，不修改原卡，不进入训练库。",
+    "source_conflict": false,
+    "failure": false
+  }
+}

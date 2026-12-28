@@ -1,0 +1,98 @@
+{
+  "qa_type": "independent_qa",
+  "qa_version": "independent_qa_v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0406",
+  "chapter_no": 406,
+  "chapter_title": "第406章 买车",
+  "status": "needs_revision",
+  "training_eligible": false,
+  "original_card_untouched": true,
+  "source": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "line_range": [
+      37590,
+      37676
+    ],
+    "source_refs_boundary": {
+      "status": "verified",
+      "evidence": "章节首行为37590、末行为37676；候选卡 source_refs 与授权源 main blob 一致，范围未跨章。"
+    }
+  },
+  "compared_records": {
+    "candidate_card_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0406.json",
+    "candidate_card_baseline_commit": "6d0d202408e4353484776043eacc2094e05abedf",
+    "primary_audit_path": "candidates/FQ_7501902210347830334/semantic_review/chapter_audits/FQ_7501902210347830334_CH_0406.json",
+    "primary_audit_status": "primary_source_evidence_audit",
+    "primary_audit_semantic_match": "候选卡遗漏买车的家庭代价、身份观感与职务称呼尚非正式履职。",
+    "primary_audit_commit": "0e933d4b548f48e4d0a02cf47cec21c49c563d78"
+  },
+  "field_evidence": {
+    "perspective_or_decision_owner": {
+      "status": "supported",
+      "evidence": "李修远／李建国／张秋荷／庞志峰"
+    },
+    "protagonist_and_action": {
+      "status": "supported",
+      "evidence": "李修远得知父母取出积蓄，接受购买桑塔纳3000，落地约十二万；晚上参加政府办综合科送行宴。"
+    },
+    "obstacle_or_resistance": {
+      "status": "supported",
+      "evidence": "李修远不想动父母心血，体制内买车又有与领导车辆/收入观感相匹配的约束；他需在需要交通和洁身自好间取舍。"
+    },
+    "action_reaction": {
+      "status": "supported",
+      "evidence": "父母坚持买车并解释时点，李修远选择接受；车行讨价并办手续，随后庞志峰用“李镇长”称呼他。"
+    },
+    "gain_cost": {
+      "status": "supported",
+      "evidence": "获得往返中心镇的交通工具并完成离任社交；代价是家庭积蓄减少约十二万，且个人身份观感更受关注。"
+    },
+    "relationship_change": {
+      "status": "supported",
+      "evidence": "父母支持转为可见物件；庞志峰和政府办开始用新职务称呼李修远，旧关系的权力称呼发生变化。"
+    },
+    "information_change": {
+      "status": "supported",
+      "evidence": "车已购买、送行宴已发生，但买车不是组织待遇；“李镇长”是饭局称呼，不单独证明已正式履职。"
+    },
+    "ending_change": {
+      "status": "supported",
+      "evidence": "章末黄伟被安排次日下午搬交接物，李修远计划先去市里拜访云彦昌；下一压力是最后报到和现场上任。"
+    },
+    "next_pressure": {
+      "status": "supported",
+      "evidence": "李修远及父母知道车款来源；同事知道公示/新职务；中心镇尚未见到李修远。"
+    },
+    "character_knowledge_scope": {
+      "status": "supported",
+      "evidence": "李修远及父母知道车款来源；同事知道公示/新职务；中心镇尚未见到李修远。"
+    },
+    "future_information_leakage": {
+      "status": "none_detected",
+      "evidence": "把车款写成贪腐/项目回扣；把饭局称呼直接写成组织正式任命生效。"
+    },
+    "reversal_or_out_of_order": {
+      "status": "none_detected",
+      "evidence": "公示结束后买车、送行宴、交接安排依次发生，无跨章。"
+    },
+    "source_refs_boundary": {
+      "status": "verified",
+      "evidence": "候选卡 source_refs 与授权源 37590-37676 边界一致。"
+    }
+  },
+  "candidate_card_gaps": [
+    "首轮 chapter_card 仍是章名驱动的通用占位，未准确记录本章主动选择、具体阻力、行动/反应、收益/代价、关系与信息变化、章末状态、下一压力、知情范围。"
+  ],
+  "primary_audit_notes": [
+    null
+  ],
+  "decision": {
+    "reason": "授权源边界闭合，原卡仍为章名驱动的泛化占位；独立复核补全事实字段并标记needs_revision，不修改原卡，不进入训练库。",
+    "source_conflict": false,
+    "failure": false
+  }
+}

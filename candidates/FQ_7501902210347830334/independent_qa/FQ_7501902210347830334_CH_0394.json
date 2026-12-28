@@ -1,0 +1,98 @@
+{
+  "qa_type": "independent_qa",
+  "qa_version": "independent_qa_v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0394",
+  "chapter_no": 394,
+  "chapter_title": "第394章 对事不对人",
+  "status": "needs_revision",
+  "training_eligible": false,
+  "original_card_untouched": true,
+  "source": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "line_range": [
+      36494,
+      36582
+    ],
+    "source_refs_boundary": {
+      "status": "verified",
+      "evidence": "章节首行为36494、末行为36582；候选卡 source_refs 与授权源 main blob 一致，范围未跨章。"
+    }
+  },
+  "compared_records": {
+    "candidate_card_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0394.json",
+    "candidate_card_baseline_commit": "6d0d202408e4353484776043eacc2094e05abedf",
+    "primary_audit_path": "candidates/FQ_7501902210347830334/semantic_review/chapter_audits/FQ_7501902210347830334_CH_0394.json",
+    "primary_audit_status": "primary_source_evidence_audit",
+    "primary_audit_semantic_match": "候选卡未记录原则性话术、地点选择和赵慧兰尚未被点名的边界。",
+    "primary_audit_commit": "0e933d4b548f48e4d0a02cf47cec21c49c563d78"
+  },
+  "field_evidence": {
+    "perspective_or_decision_owner": {
+      "status": "supported",
+      "evidence": "李修远／云彦昌／庞志峰／赵慧兰"
+    },
+    "protagonist_and_action": {
+      "status": "supported",
+      "evidence": "李修远向云彦昌建议政府办选择最艰苦的龙挂沟乡，以“避免选择性下基层、政府办做表率”的原则锁定方向；庞志峰继续敷衍赵慧兰。"
+    },
+    "obstacle_or_resistance": {
+      "status": "supported",
+      "evidence": "四选一的公开原则与李修远针对赵慧兰的私人目标冲突；直接点名会暴露借政策整人的动机。"
+    },
+    "action_reaction": {
+      "status": "supported",
+      "evidence": "李修远不点名赵慧兰而先定地点，云彦昌认可口径；庞志峰从话术中读出目标，但对赵慧兰只说“看谁合适”。"
+    },
+    "gain_cost": {
+      "status": "supported",
+      "evidence": "最艰苦地点成为政府办的统一口径，赵慧兰报名龙挂沟使她的风险显著上升。代价是李修远必须继续依赖程序与上级话语，而不能直接选人。"
+    },
+    "relationship_change": {
+      "status": "supported",
+      "evidence": "云彦昌获得“对事不对人”的政策表达；庞志峰开始确认李修远的精准布局；赵慧兰仍未知道自己会被选。"
+    },
+    "information_change": {
+      "status": "supported",
+      "evidence": "本章只形成地点/原则口径，没有公布政府办具体名单，赵慧兰也没有收到通知。"
+    },
+    "ending_change": {
+      "status": "supported",
+      "evidence": "章末李修远等待一两天内定人，宋涛转向拜访庞志峰，下一压力是名单上报与推荐。"
+    },
+    "next_pressure": {
+      "status": "supported",
+      "evidence": "李修远知道自己的目标和县长口径；云彦昌知道地点原则但未必知道赵慧兰为目标；庞志峰有所推断；赵慧兰只听到泛化解释。"
+    },
+    "character_knowledge_scope": {
+      "status": "supported",
+      "evidence": "李修远知道自己的目标和县长口径；云彦昌知道地点原则但未必知道赵慧兰为目标；庞志峰有所推断；赵慧兰只听到泛化解释。"
+    },
+    "future_information_leakage": {
+      "status": "none_detected",
+      "evidence": "把“龙挂沟最艰苦”直接写成赵慧兰已被任命；把李修远的算计写成公开组织文件。"
+    },
+    "reversal_or_out_of_order": {
+      "status": "none_detected",
+      "evidence": "李修远先向县长定原则，再由庞志峰回应赵慧兰，时间顺序正常。"
+    },
+    "source_refs_boundary": {
+      "status": "verified",
+      "evidence": "候选卡 source_refs 与授权源 36494-36582 边界一致。"
+    }
+  },
+  "candidate_card_gaps": [
+    "首轮 chapter_card 仍是章名驱动的通用占位，未准确记录本章主动选择、具体阻力、行动/反应、收益/代价、关系与信息变化、章末状态、下一压力、知情范围。"
+  ],
+  "primary_audit_notes": [
+    null
+  ],
+  "decision": {
+    "reason": "授权源边界闭合，原卡仍为章名驱动的泛化占位；独立复核补全事实字段并标记needs_revision，不修改原卡，不进入训练库。",
+    "source_conflict": false,
+    "failure": false
+  }
+}

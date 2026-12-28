@@ -1,0 +1,98 @@
+{
+  "qa_type": "independent_qa",
+  "qa_version": "independent_qa_v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0403",
+  "chapter_no": 403,
+  "chapter_title": "第403章 新的小圈子",
+  "status": "needs_revision",
+  "training_eligible": false,
+  "original_card_untouched": true,
+  "source": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "line_range": [
+      37309,
+      37407
+    ],
+    "source_refs_boundary": {
+      "status": "verified",
+      "evidence": "章节首行为37309、末行为37407；候选卡 source_refs 与授权源 main blob 一致，范围未跨章。"
+    }
+  },
+  "compared_records": {
+    "candidate_card_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0403.json",
+    "candidate_card_baseline_commit": "6d0d202408e4353484776043eacc2094e05abedf",
+    "primary_audit_path": "candidates/FQ_7501902210347830334/semantic_review/chapter_audits/FQ_7501902210347830334_CH_0403.json",
+    "primary_audit_status": "primary_source_evidence_audit",
+    "primary_audit_semantic_match": "候选卡没有区分私人饭局支持、接班计划和正式组织任命，也漏掉罗毅对格局变化的担忧。",
+    "primary_audit_commit": "0e933d4b548f48e4d0a02cf47cec21c49c563d78"
+  },
+  "field_evidence": {
+    "perspective_or_decision_owner": {
+      "status": "supported",
+      "evidence": "李修远／张俊材／邵志行／综合科团队"
+    },
+    "protagonist_and_action": {
+      "status": "supported",
+      "evidence": "欢送会后李修远与罗毅沟通县政府办后续，又分别请李博阳、黄伟、杨少妇及张俊材、邵志行吃饭，安排接班和资源支持。"
+    },
+    "obstacle_or_resistance": {
+      "status": "supported",
+      "evidence": "他将离开直属岗位而政府办内部格局会变；需要在不正式掌握原单位位置的前提下建立新支持网络。"
+    },
+    "action_reaction": {
+      "status": "supported",
+      "evidence": "李修远明确李博阳顶上、黄伟接综合科的计划，安抚罗毅；在饭局中获得两位局长对中心镇事务的口头支持。"
+    },
+    "gain_cost": {
+      "status": "supported",
+      "evidence": "新的人脉圈和资源承诺形成，为中心镇工作增加潜在支持；代价是这些安排仍依赖各人实际履诺，尚非组织任命或正式联盟。"
+    },
+    "relationship_change": {
+      "status": "supported",
+      "evidence": "旧同事从直属工作关系转为私人/跨部门支持；李博阳、黄伟的接班角色更清晰，但需后续执行。"
+    },
+    "information_change": {
+      "status": "supported",
+      "evidence": "饭局表达的是愿意帮忙，不能当作财政/煤气公司等资源已经到位，也不能当作李博阳副主任或黄伟科长已任命。"
+    },
+    "ending_change": {
+      "status": "supported",
+      "evidence": "章末圈子形成，下一压力是家人得知任命、准备行李和车辆，并按公示/报到节点离岗。"
+    },
+    "next_pressure": {
+      "status": "supported",
+      "evidence": "李修远知道各人的口头支持；同事知道自己的接班分工；外部部门尚只作出社交承诺；家人尚不知副镇长消息。"
+    },
+    "character_knowledge_scope": {
+      "status": "supported",
+      "evidence": "李修远知道各人的口头支持；同事知道自己的接班分工；外部部门尚只作出社交承诺；家人尚不知副镇长消息。"
+    },
+    "future_information_leakage": {
+      "status": "none_detected",
+      "evidence": "把饭局和“支持”写成正式政治联盟、财政拨款或任命；把口头承诺写成实际成果。"
+    },
+    "reversal_or_out_of_order": {
+      "status": "none_detected",
+      "evidence": "欢送会、交接饭局、跨部门饭局按时间推进，无章节倒置。"
+    },
+    "source_refs_boundary": {
+      "status": "verified",
+      "evidence": "候选卡 source_refs 与授权源 37309-37407 边界一致。"
+    }
+  },
+  "candidate_card_gaps": [
+    "首轮 chapter_card 仍是章名驱动的通用占位，未准确记录本章主动选择、具体阻力、行动/反应、收益/代价、关系与信息变化、章末状态、下一压力、知情范围。"
+  ],
+  "primary_audit_notes": [
+    null
+  ],
+  "decision": {
+    "reason": "授权源边界闭合，原卡仍为章名驱动的泛化占位；独立复核补全事实字段并标记needs_revision，不修改原卡，不进入训练库。",
+    "source_conflict": false,
+    "failure": false
+  }
+}

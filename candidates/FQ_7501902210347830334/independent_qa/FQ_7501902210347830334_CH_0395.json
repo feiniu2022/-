@@ -1,0 +1,98 @@
+{
+  "qa_type": "independent_qa",
+  "qa_version": "independent_qa_v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0395",
+  "chapter_no": 395,
+  "chapter_title": "第395章 拿捏",
+  "status": "needs_revision",
+  "training_eligible": false,
+  "original_card_untouched": true,
+  "source": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "line_range": [
+      36583,
+      36671
+    ],
+    "source_refs_boundary": {
+      "status": "verified",
+      "evidence": "章节首行为36583、末行为36671；候选卡 source_refs 与授权源 main blob 一致，范围未跨章。"
+    }
+  },
+  "compared_records": {
+    "candidate_card_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0395.json",
+    "candidate_card_baseline_commit": "6d0d202408e4353484776043eacc2094e05abedf",
+    "primary_audit_path": "candidates/FQ_7501902210347830334/semantic_review/chapter_audits/FQ_7501902210347830334_CH_0395.json",
+    "primary_audit_status": "primary_source_evidence_audit",
+    "primary_audit_semantic_match": "候选卡没有抓住李修远以话术取得庞志峰配合、保密和接班安排。",
+    "primary_audit_commit": "0e933d4b548f48e4d0a02cf47cec21c49c563d78"
+  },
+  "field_evidence": {
+    "perspective_or_decision_owner": {
+      "status": "supported",
+      "evidence": "李修远／云彦昌／庞志峰"
+    },
+    "protagonist_and_action": {
+      "status": "supported",
+      "evidence": "李修远接住云彦昌对“避免选择性下基层”的指示，并向庞志峰转达，随后把李博阳跟随接班、黄伟代管综合科的安排一起提出。"
+    },
+    "obstacle_or_resistance": {
+      "status": "supported",
+      "evidence": "庞志峰等待李修远表态且不愿失去主任权；李修远需让其配合名单和交接，同时不让赵慧兰提前反应。"
+    },
+    "action_reaction": {
+      "status": "supported",
+      "evidence": "李修远先用离任感慨吊起庞志峰注意，再转达县长口径；庞志峰从对抗转为配合，并同意暂让黄伟代管综合科。"
+    },
+    "gain_cost": {
+      "status": "supported",
+      "evidence": "庞志峰接受最艰苦地点的原则并承诺配合；李修远获得继任/代管的口头支持。代价是依赖庞志峰执行、且名单仍有程序风险。"
+    },
+    "relationship_change": {
+      "status": "supported",
+      "evidence": "两人的关系从敌对转为利益性合作；李博阳的继任培养和黄伟的代管安排被提出，但尚未形成正式任命。"
+    },
+    "information_change": {
+      "status": "supported",
+      "evidence": "云彦昌只要求避免选择性下基层和政府办做表率；庞志峰知道李修远要去中心镇和要保密；赵慧兰仍不知真实名额。"
+    },
+    "ending_change": {
+      "status": "supported",
+      "evidence": "章末庞志峰准备配合，下一压力是名单确定、组织考察和李修远离岗交接。"
+    },
+    "next_pressure": {
+      "status": "supported",
+      "evidence": "李修远、庞志峰掌握交接计划；李博阳只在后续被带教，尚不知道所有人事安排；赵慧兰被有意隔离。"
+    },
+    "character_knowledge_scope": {
+      "status": "supported",
+      "evidence": "李修远、庞志峰掌握交接计划；李博阳只在后续被带教，尚不知道所有人事安排；赵慧兰被有意隔离。"
+    },
+    "future_information_leakage": {
+      "status": "none_detected",
+      "evidence": "把口头同意写成正式任命黄伟/李博阳；把保密安排写成名单已公开。"
+    },
+    "reversal_or_out_of_order": {
+      "status": "none_detected",
+      "evidence": "先谈县长指示再谈庞志峰配合及代管，顺序正常。"
+    },
+    "source_refs_boundary": {
+      "status": "verified",
+      "evidence": "候选卡 source_refs 与授权源 36583-36671 边界一致。"
+    }
+  },
+  "candidate_card_gaps": [
+    "首轮 chapter_card 仍是章名驱动的通用占位，未准确记录本章主动选择、具体阻力、行动/反应、收益/代价、关系与信息变化、章末状态、下一压力、知情范围。"
+  ],
+  "primary_audit_notes": [
+    null
+  ],
+  "decision": {
+    "reason": "授权源边界闭合，原卡仍为章名驱动的泛化占位；独立复核补全事实字段并标记needs_revision，不修改原卡，不进入训练库。",
+    "source_conflict": false,
+    "failure": false
+  }
+}

@@ -1,0 +1,98 @@
+{
+  "qa_type": "independent_qa",
+  "qa_version": "independent_qa_v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0409",
+  "chapter_no": 409,
+  "chapter_title": "第409章 离开",
+  "status": "needs_revision",
+  "training_eligible": false,
+  "original_card_untouched": true,
+  "source": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "line_range": [
+      37871,
+      37977
+    ],
+    "source_refs_boundary": {
+      "status": "verified",
+      "evidence": "章节首行为37871、末行为37977；候选卡 source_refs 与授权源 main blob 一致，范围未跨章。"
+    }
+  },
+  "compared_records": {
+    "candidate_card_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0409.json",
+    "candidate_card_baseline_commit": "6d0d202408e4353484776043eacc2094e05abedf",
+    "primary_audit_path": "candidates/FQ_7501902210347830334/semantic_review/chapter_audits/FQ_7501902210347830334_CH_0409.json",
+    "primary_audit_status": "primary_source_evidence_audit",
+    "primary_audit_semantic_match": "候选卡泛化为离开，遗漏组织部长送任、合法性背书和车未抵达的边界。",
+    "primary_audit_commit": "0e933d4b548f48e4d0a02cf47cec21c49c563d78"
+  },
+  "field_evidence": {
+    "perspective_or_decision_owner": {
+      "status": "supported",
+      "evidence": "李修远／云彦昌／王启东／中心镇干部"
+    },
+    "protagonist_and_action": {
+      "status": "supported",
+      "evidence": "李修远告别家人后到县政府，接到组织部电话并按云彦昌安排由组织部长王启东亲自送往中心镇报到。"
+    },
+    "obstacle_or_resistance": {
+      "status": "supported",
+      "evidence": "离开直属领导和熟悉单位的情感成本；作为年轻副科级干部需要通过组织部长站台获得新岗位的合法性。"
+    },
+    "action_reaction": {
+      "status": "supported",
+      "evidence": "李修远提前交代家人，接到电话后感谢云彦昌；到组织部报到并跟随王启东上车。中心镇提前通知干部准备接待。"
+    },
+    "gain_cost": {
+      "status": "supported",
+      "evidence": "组织部长亲自送行强化了任命信号，李修远从政府办离开并进入正式报到流程；代价是必须在中心镇证明自己，面对空降引发的不满。"
+    },
+    "relationship_change": {
+      "status": "supported",
+      "evidence": "云彦昌与李修远完成直属告别；王启东成为送任程序的公开背书；中心镇干部从等待进入迎接状态。"
+    },
+    "information_change": {
+      "status": "supported",
+      "evidence": "亲自送任和电话报到意味着正式上任流程正在执行，但本章末车尚未抵达、未完成会议宣布或具体职责交接。"
+    },
+    "ending_change": {
+      "status": "supported",
+      "evidence": "下一章是中心镇门口迎接、组织任命介绍及王志行的抵触。"
+    },
+    "next_pressure": {
+      "status": "supported",
+      "evidence": "李修远知道被送任；王启东知道组织安排；中心镇干部知道部长要宣布人事但尚未与李修远见面；王志行只知道空降消息。"
+    },
+    "character_knowledge_scope": {
+      "status": "supported",
+      "evidence": "李修远知道被送任；王启东知道组织安排；中心镇干部知道部长要宣布人事但尚未与李修远见面；王志行只知道空降消息。"
+    },
+    "future_information_leakage": {
+      "status": "none_detected",
+      "evidence": "把组织部长送任写成煤林村项目已成功；把迎接准备写成全镇已接受；把王志行抱怨写成公开抵抗。"
+    },
+    "reversal_or_out_of_order": {
+      "status": "none_detected",
+      "evidence": "电话报到、到组织部、上车、中心镇准备接待按顺序发生，无跨章。"
+    },
+    "source_refs_boundary": {
+      "status": "verified",
+      "evidence": "候选卡 source_refs 与授权源 37871-37977 边界一致。"
+    }
+  },
+  "candidate_card_gaps": [
+    "首轮 chapter_card 仍是章名驱动的通用占位，未准确记录本章主动选择、具体阻力、行动/反应、收益/代价、关系与信息变化、章末状态、下一压力、知情范围。"
+  ],
+  "primary_audit_notes": [
+    null
+  ],
+  "decision": {
+    "reason": "授权源边界闭合，原卡仍为章名驱动的泛化占位；独立复核补全事实字段并标记needs_revision，不修改原卡，不进入训练库。",
+    "source_conflict": false,
+    "failure": false
+  }
+}

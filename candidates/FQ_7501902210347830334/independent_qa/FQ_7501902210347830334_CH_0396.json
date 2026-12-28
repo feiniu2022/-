@@ -1,0 +1,98 @@
+{
+  "qa_type": "independent_qa",
+  "qa_version": "independent_qa_v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0396",
+  "chapter_no": 396,
+  "chapter_title": "第396章 羚羊挂角，无迹可寻",
+  "status": "needs_revision",
+  "training_eligible": false,
+  "original_card_untouched": true,
+  "source": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "line_range": [
+      36672,
+      36752
+    ],
+    "source_refs_boundary": {
+      "status": "verified",
+      "evidence": "章节首行为36672、末行为36752；候选卡 source_refs 与授权源 main blob 一致，范围未跨章。"
+    }
+  },
+  "compared_records": {
+    "candidate_card_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0396.json",
+    "candidate_card_baseline_commit": "6d0d202408e4353484776043eacc2094e05abedf",
+    "primary_audit_path": "candidates/FQ_7501902210347830334/semantic_review/chapter_audits/FQ_7501902210347830334_CH_0396.json",
+    "primary_audit_status": "primary_source_evidence_audit",
+    "primary_audit_semantic_match": "候选卡仅泛化为人事压力，遗漏保密、烟雾弹及两条继任安排。",
+    "primary_audit_commit": "0e933d4b548f48e4d0a02cf47cec21c49c563d78"
+  },
+  "field_evidence": {
+    "perspective_or_decision_owner": {
+      "status": "supported",
+      "evidence": "李修远／庞志峰"
+    },
+    "protagonist_and_action": {
+      "status": "supported",
+      "evidence": "李修远明确政府办应去龙挂沟，并要求庞志峰暂不泄露人选；同时安排李博阳逐步接手秘书工作、黄伟代管综合科。"
+    },
+    "obstacle_or_resistance": {
+      "status": "supported",
+      "evidence": "名单提前泄露会让赵慧兰反应并制造变数，庞志峰担心赵慧兰会查问；李修远需让烟雾弹可信。"
+    },
+    "action_reaction": {
+      "status": "supported",
+      "evidence": "李修远以“李博阳跟着我”对外制造自己下乡的烟雾弹；庞志峰从中读出李修远将去中心镇，答应保密并配合黄伟代管。"
+    },
+    "gain_cost": {
+      "status": "supported",
+      "evidence": "保密与烟雾弹暂时保护了最后的名单操作，继任/代管关系得到主任支持。代价是李修远让自己承受被误解和被看笑话的风险。"
+    },
+    "relationship_change": {
+      "status": "supported",
+      "evidence": "李修远与庞志峰形成阶段性合作；庞志峰也确认直属秘书交接方向；赵慧兰仍被蒙在鼓里。"
+    },
+    "information_change": {
+      "status": "supported",
+      "evidence": "本章没有公布赵慧兰，也没有正式公布李博阳接任秘书或黄伟接任科长；只是安排与口头承诺。"
+    },
+    "ending_change": {
+      "status": "supported",
+      "evidence": "章末名单仍需上报，下一压力是赵慧兰是否相信烟雾弹、组织程序和后续交接。"
+    },
+    "next_pressure": {
+      "status": "supported",
+      "evidence": "李修远知道完整布局；庞志峰知道烟雾弹和交接意向；李博阳、赵慧兰及外部人员不知道其真实目的。"
+    },
+    "character_knowledge_scope": {
+      "status": "supported",
+      "evidence": "李修远知道完整布局；庞志峰知道烟雾弹和交接意向；李博阳、赵慧兰及外部人员不知道其真实目的。"
+    },
+    "future_information_leakage": {
+      "status": "none_detected",
+      "evidence": "把烟雾弹当成真实组织通知；把李博阳/黄伟的口头安排写成已任命。"
+    },
+    "reversal_or_out_of_order": {
+      "status": "none_detected",
+      "evidence": "秘密安排、对外传言和实际计划的层次清晰，无跨章或倒置。"
+    },
+    "source_refs_boundary": {
+      "status": "verified",
+      "evidence": "候选卡 source_refs 与授权源 36672-36752 边界一致。"
+    }
+  },
+  "candidate_card_gaps": [
+    "首轮 chapter_card 仍是章名驱动的通用占位，未准确记录本章主动选择、具体阻力、行动/反应、收益/代价、关系与信息变化、章末状态、下一压力、知情范围。"
+  ],
+  "primary_audit_notes": [
+    null
+  ],
+  "decision": {
+    "reason": "授权源边界闭合，原卡仍为章名驱动的泛化占位；独立复核补全事实字段并标记needs_revision，不修改原卡，不进入训练库。",
+    "source_conflict": false,
+    "failure": false
+  }
+}

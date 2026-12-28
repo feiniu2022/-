@@ -1,0 +1,98 @@
+{
+  "qa_type": "independent_qa",
+  "qa_version": "independent_qa_v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0404",
+  "chapter_no": 404,
+  "chapter_title": "第404章 这能一样吗？",
+  "status": "needs_revision",
+  "training_eligible": false,
+  "original_card_untouched": true,
+  "source": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "line_range": [
+      37408,
+      37494
+    ],
+    "source_refs_boundary": {
+      "status": "verified",
+      "evidence": "章节首行为37408、末行为37494；候选卡 source_refs 与授权源 main blob 一致，范围未跨章。"
+    }
+  },
+  "compared_records": {
+    "candidate_card_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0404.json",
+    "candidate_card_baseline_commit": "6d0d202408e4353484776043eacc2094e05abedf",
+    "primary_audit_path": "candidates/FQ_7501902210347830334/semantic_review/chapter_audits/FQ_7501902210347830334_CH_0404.json",
+    "primary_audit_status": "primary_source_evidence_audit",
+    "primary_audit_semantic_match": "候选卡没有具体呈现父母误解、李修远解释和“公示结束但尚未报到”的程序边界。",
+    "primary_audit_commit": "0e933d4b548f48e4d0a02cf47cec21c49c563d78"
+  },
+  "field_evidence": {
+    "perspective_or_decision_owner": {
+      "status": "supported",
+      "evidence": "李修远／李建国／张秋荷"
+    },
+    "protagonist_and_action": {
+      "status": "supported",
+      "evidence": "公示期结束后李修远向父母说明已决定去中心镇担任常务副镇长，并说明周一报到、以后住镇上。"
+    },
+    "obstacle_or_resistance": {
+      "status": "supported",
+      "evidence": "父母把科员/秘书与副镇长区分不开，担心他是不是犯错；李修远需要把职业跃迁翻译成家庭可理解的稳定计划。"
+    },
+    "action_reaction": {
+      "status": "supported",
+      "evidence": "他先说工作变动制造紧张，随后明确常务副镇长和公示已过，并承诺努力回报领导、周末再回家。"
+    },
+    "gain_cost": {
+      "status": "supported",
+      "evidence": "家庭从震惊转为接受他的领导身份和离家安排；代价是家庭陪伴减少、需承担副镇长实际责任。"
+    },
+    "relationship_change": {
+      "status": "supported",
+      "evidence": "父母第一次明确知道并接受李修远从县政府办去中心镇的职位变化，家庭关系进入支持但不舍的阶段。"
+    },
+    "information_change": {
+      "status": "supported",
+      "evidence": "公示已结束、周一报到是明确计划；本章未写他已经到中心镇履职，也未写具体任命文件/项目成果。"
+    },
+    "ending_change": {
+      "status": "supported",
+      "evidence": "章末父母尚未买车，下一压力是收拾行李、交通安排及最后的工作/饭局。"
+    },
+    "next_pressure": {
+      "status": "supported",
+      "evidence": "李修远知道公示和报到安排；父母只在本章得知职位，不掌握政治布局；中心镇干部尚未见到他。"
+    },
+    "character_knowledge_scope": {
+      "status": "supported",
+      "evidence": "李修远知道公示和报到安排；父母只在本章得知职位，不掌握政治布局；中心镇干部尚未见到他。"
+    },
+    "future_information_leakage": {
+      "status": "none_detected",
+      "evidence": "把家庭得知消息写成已经履职或完成项目；把“公示期过”与“已报到”混为一谈。"
+    },
+    "reversal_or_out_of_order": {
+      "status": "none_detected",
+      "evidence": "公示结束、家庭谈话、计划报到顺序正常，无跨章。"
+    },
+    "source_refs_boundary": {
+      "status": "verified",
+      "evidence": "候选卡 source_refs 与授权源 37408-37494 边界一致。"
+    }
+  },
+  "candidate_card_gaps": [
+    "首轮 chapter_card 仍是章名驱动的通用占位，未准确记录本章主动选择、具体阻力、行动/反应、收益/代价、关系与信息变化、章末状态、下一压力、知情范围。"
+  ],
+  "primary_audit_notes": [
+    null
+  ],
+  "decision": {
+    "reason": "授权源边界闭合，原卡仍为章名驱动的泛化占位；独立复核补全事实字段并标记needs_revision，不修改原卡，不进入训练库。",
+    "source_conflict": false,
+    "failure": false
+  }
+}

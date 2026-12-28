@@ -1,0 +1,98 @@
+{
+  "qa_type": "independent_qa",
+  "qa_version": "independent_qa_v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0400",
+  "chapter_no": 400,
+  "chapter_title": "第400章 早就帮过你了",
+  "status": "needs_revision",
+  "training_eligible": false,
+  "original_card_untouched": true,
+  "source": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "line_range": [
+      37034,
+      37116
+    ],
+    "source_refs_boundary": {
+      "status": "verified",
+      "evidence": "章节首行为37034、末行为37116；候选卡 source_refs 与授权源 main blob 一致，范围未跨章。"
+    }
+  },
+  "compared_records": {
+    "candidate_card_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0400.json",
+    "candidate_card_baseline_commit": "6d0d202408e4353484776043eacc2094e05abedf",
+    "primary_audit_path": "candidates/FQ_7501902210347830334/semantic_review/chapter_audits/FQ_7501902210347830334_CH_0400.json",
+    "primary_audit_status": "primary_source_evidence_audit",
+    "primary_audit_semantic_match": "候选卡未记录赵慧兰被正式通知、吴依依拒绝求情和指控仍属主观。",
+    "primary_audit_commit": "0e933d4b548f48e4d0a02cf47cec21c49c563d78"
+  },
+  "field_evidence": {
+    "perspective_or_decision_owner": {
+      "status": "supported",
+      "evidence": "赵慧兰／庞志峰／吴依依"
+    },
+    "protagonist_and_action": {
+      "status": "supported",
+      "evidence": "庞志峰通知赵慧兰她被选为县政府办下基层副科干部，要求交接并次日出发；她先求庞志峰，后求吴依依。"
+    },
+    "obstacle_or_resistance": {
+      "status": "supported",
+      "evidence": "组织政策和“政府办做表率”的统一口径让赵慧兰没有可反对的空间；她试图把责任归给李修远并寻找谷副县长救援。"
+    },
+    "action_reaction": {
+      "status": "supported",
+      "evidence": "庞志峰用政策帽子压住争辩，同时提曲辉在龙挂沟的熟人关系让赵慧兰意识到李修远可能在布局；吴依依拒绝越级求情，提醒评优时已帮过她。"
+    },
+    "gain_cost": {
+      "status": "supported",
+      "evidence": "赵慧兰的远赴龙挂沟和工作交接成为明确代价；吴依依与她的亲情式称呼转为有边界的政治关系。代价是她失去县政府办副主任位置的舒适性。"
+    },
+    "relationship_change": {
+      "status": "supported",
+      "evidence": "赵慧兰从“被选风险”进入被通知和必须出发状态；她对李修远的归因仍是主观判断，庞志峰没有承认幕后安排。"
+    },
+    "information_change": {
+      "status": "supported",
+      "evidence": "县政府办通知和组织部名单使赵慧兰需次日出发，但本章没有写她已经到龙挂沟，也没有把李修远的幕后意图变成正式文件。"
+    },
+    "ending_change": {
+      "status": "supported",
+      "evidence": "章末吴依依让她接受安排，下一压力是交接、欢送和次日集体下基层。"
+    },
+    "next_pressure": {
+      "status": "supported",
+      "evidence": "庞志峰、吴依依知道程序与政策；赵慧兰知道自己被选却不掌握李修远完整动机；李修远不在现场，未必知道她已被当面通知。"
+    },
+    "character_knowledge_scope": {
+      "status": "supported",
+      "evidence": "庞志峰、吴依依知道程序与政策；赵慧兰知道自己被选却不掌握李修远完整动机；李修远不在现场，未必知道她已被当面通知。"
+    },
+    "future_information_leakage": {
+      "status": "none_detected",
+      "evidence": "把赵慧兰的主观指控写成李修远已被组织承认的幕后事实；把她被通知写成已经到任。"
+    },
+    "reversal_or_out_of_order": {
+      "status": "none_detected",
+      "evidence": "通知、求情、拒绝求情的顺序闭合，无跨章。"
+    },
+    "source_refs_boundary": {
+      "status": "verified",
+      "evidence": "候选卡 source_refs 与授权源 37034-37116 边界一致。"
+    }
+  },
+  "candidate_card_gaps": [
+    "首轮 chapter_card 仍是章名驱动的通用占位，未准确记录本章主动选择、具体阻力、行动/反应、收益/代价、关系与信息变化、章末状态、下一压力、知情范围。"
+  ],
+  "primary_audit_notes": [
+    null
+  ],
+  "decision": {
+    "reason": "授权源边界闭合，原卡仍为章名驱动的泛化占位；独立复核补全事实字段并标记needs_revision，不修改原卡，不进入训练库。",
+    "source_conflict": false,
+    "failure": false
+  }
+}

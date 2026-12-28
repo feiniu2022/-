@@ -1,0 +1,98 @@
+{
+  "qa_type": "independent_qa",
+  "qa_version": "independent_qa_v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0401",
+  "chapter_no": 401,
+  "chapter_title": "第401章 通过",
+  "status": "needs_revision",
+  "training_eligible": false,
+  "original_card_untouched": true,
+  "source": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "line_range": [
+      37117,
+      37211
+    ],
+    "source_refs_boundary": {
+      "status": "verified",
+      "evidence": "章节首行为37117、末行为37211；候选卡 source_refs 与授权源 main blob 一致，范围未跨章。"
+    }
+  },
+  "compared_records": {
+    "candidate_card_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0401.json",
+    "candidate_card_baseline_commit": "6d0d202408e4353484776043eacc2094e05abedf",
+    "primary_audit_path": "candidates/FQ_7501902210347830334/semantic_review/chapter_audits/FQ_7501902210347830334_CH_0401.json",
+    "primary_audit_status": "primary_source_evidence_audit",
+    "primary_audit_semantic_match": "候选卡没有记录常委会全票通过、公示五天及“通过≠到任”的程序边界。",
+    "primary_audit_commit": "0e933d4b548f48e4d0a02cf47cec21c49c563d78"
+  },
+  "field_evidence": {
+    "perspective_or_decision_owner": {
+      "status": "supported",
+      "evidence": "县委常委会／组织部／李修远"
+    },
+    "protagonist_and_action": {
+      "status": "supported",
+      "evidence": "常委会讨论并全票通过李修远担任中心镇常务副镇长，组织部下午公示五天。"
+    },
+    "obstacle_or_resistance": {
+      "status": "supported",
+      "evidence": "主角年纪轻、任职时间短本可成为阻力，但救援、文章、新农村经验和提前转正等履历被组织部用来支撑推荐。"
+    },
+    "action_reaction": {
+      "status": "supported",
+      "evidence": "组织部部长介绍考察意见，常委举手表决；李修远对恭喜保持低调，提醒等公示结束。"
+    },
+    "gain_cost": {
+      "status": "supported",
+      "evidence": "李修远获得公开组织决定和公示资格，晋升从推荐进入正式程序。代价是即将离开县长秘书岗位并承担基层项目责任。"
+    },
+    "relationship_change": {
+      "status": "supported",
+      "evidence": "组织部、常委会与李修远的关系从考察转为正式公示对象；县里多数领导知道其任命方向。"
+    },
+    "information_change": {
+      "status": "supported",
+      "evidence": "全票通过和公示都已发生，但公示期五天尚未结束，未到中心镇报到，不能写成已履职。"
+    },
+    "ending_change": {
+      "status": "supported",
+      "evidence": "章末公示开始，下一压力是公示期、送行、交接与按时到中心镇上任。"
+    },
+    "next_pressure": {
+      "status": "supported",
+      "evidence": "组织部、常委知道决定；李修远知道公示和任命方向；政府办同事只听到消息；中心镇尚未正式接收他。"
+    },
+    "character_knowledge_scope": {
+      "status": "supported",
+      "evidence": "组织部、常委知道决定；李修远知道公示和任命方向；政府办同事只听到消息；中心镇尚未正式接收他。"
+    },
+    "future_information_leakage": {
+      "status": "none_detected",
+      "evidence": "把公示期内的通过写成已到任；把恭喜电话写成任职已完全生效。"
+    },
+    "reversal_or_out_of_order": {
+      "status": "none_detected",
+      "evidence": "常委会表决、公示、恭喜按顺序发生，无倒置。"
+    },
+    "source_refs_boundary": {
+      "status": "verified",
+      "evidence": "候选卡 source_refs 与授权源 37117-37211 边界一致。"
+    }
+  },
+  "candidate_card_gaps": [
+    "首轮 chapter_card 仍是章名驱动的通用占位，未准确记录本章主动选择、具体阻力、行动/反应、收益/代价、关系与信息变化、章末状态、下一压力、知情范围。"
+  ],
+  "primary_audit_notes": [
+    null
+  ],
+  "decision": {
+    "reason": "授权源边界闭合，原卡仍为章名驱动的泛化占位；独立复核补全事实字段并标记needs_revision，不修改原卡，不进入训练库。",
+    "source_conflict": false,
+    "failure": false
+  }
+}

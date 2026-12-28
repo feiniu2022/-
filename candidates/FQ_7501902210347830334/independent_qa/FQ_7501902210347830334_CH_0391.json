@@ -1,0 +1,98 @@
+{
+  "qa_type": "independent_qa",
+  "qa_version": "independent_qa_v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0391",
+  "chapter_no": 391,
+  "chapter_title": "第391章 选一个人",
+  "status": "needs_revision",
+  "training_eligible": false,
+  "original_card_untouched": true,
+  "source": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "line_range": [
+      36221,
+      36309
+    ],
+    "source_refs_boundary": {
+      "status": "verified",
+      "evidence": "章节首行为36221、末行为36309；候选卡 source_refs 与授权源 main blob 一致，范围未跨章。"
+    }
+  },
+  "compared_records": {
+    "candidate_card_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0391.json",
+    "candidate_card_baseline_commit": "6d0d202408e4353484776043eacc2094e05abedf",
+    "primary_audit_path": "candidates/FQ_7501902210347830334/semantic_review/chapter_audits/FQ_7501902210347830334_CH_0391.json",
+    "primary_audit_status": "primary_source_evidence_audit",
+    "primary_audit_semantic_match": "候选卡泛化为工作政治压力，未记录李修远引荐李博阳、县长观察和政策尚未落地。",
+    "primary_audit_commit": "0e933d4b548f48e4d0a02cf47cec21c49c563d78"
+  },
+  "field_evidence": {
+    "perspective_or_decision_owner": {
+      "status": "supported",
+      "evidence": "李博阳／云彦昌／李修远"
+    },
+    "protagonist_and_action": {
+      "status": "supported",
+      "evidence": "李修远带李博阳见云彦昌，让李博阳回答乡村振兴文章；随后把县政府办报名情况和自己将被考察的安排接住。"
+    },
+    "obstacle_or_resistance": {
+      "status": "supported",
+      "evidence": "李博阳面对县长紧张、答复中规中矩；李修远既要替继任者铺路，又要维持秘书对领导的谨慎。"
+    },
+    "action_reaction": {
+      "status": "supported",
+      "evidence": "李修远先以敲门和轻松寒暄控制场面，再由李博阳应答；云彦昌认可稿件但未把功劳直接转成任命。"
+    },
+    "gain_cost": {
+      "status": "supported",
+      "evidence": "李博阳进入县长直接观察范围；李修远得到下乡考察的明确预告。代价是离开直属领导和原岗位的确定性增强。"
+    },
+    "relationship_change": {
+      "status": "supported",
+      "evidence": "云彦昌开始把李博阳视为可培养对象；李修远与云彦昌的直属关系出现即将转段的信号。"
+    },
+    "information_change": {
+      "status": "supported",
+      "evidence": "县长只看过文章并表示满意，李博阳只是被观察，尚未成为秘书或获得职务；干部下基层仍在沟通阶段。"
+    },
+    "ending_change": {
+      "status": "supported",
+      "evidence": "章末县委书记同意以县委、县政府名义发文件，政府办六名班子成员报名；下一章将进入人事推荐和中心镇人选讨论。"
+    },
+    "next_pressure": {
+      "status": "supported",
+      "evidence": "云彦昌知道李博阳参与成稿、李修远将被考察；李博阳只知道自己被召见；赵慧兰等只知道报名/政策线，不知最终安排。"
+    },
+    "character_knowledge_scope": {
+      "status": "supported",
+      "evidence": "云彦昌知道李博阳参与成稿、李修远将被考察；李博阳只知道自己被召见；赵慧兰等只知道报名/政策线，不知最终安排。"
+    },
+    "future_information_leakage": {
+      "status": "none_detected",
+      "evidence": "把县长认可写成任命或把下乡写成已完成；把书记同意发文写成文件已经发布。"
+    },
+    "reversal_or_out_of_order": {
+      "status": "none_detected",
+      "evidence": "李博阳的面谈、文件构想、下乡讨论按正文顺序展开，无跨章拼接。"
+    },
+    "source_refs_boundary": {
+      "status": "verified",
+      "evidence": "候选卡 source_refs 与授权源 36221-36309 边界一致。"
+    }
+  },
+  "candidate_card_gaps": [
+    "首轮 chapter_card 仍是章名驱动的通用占位，未准确记录本章主动选择、具体阻力、行动/反应、收益/代价、关系与信息变化、章末状态、下一压力、知情范围。"
+  ],
+  "primary_audit_notes": [
+    null
+  ],
+  "decision": {
+    "reason": "授权源边界闭合，原卡仍为章名驱动的泛化占位；独立复核补全事实字段并标记needs_revision，不修改原卡，不进入训练库。",
+    "source_conflict": false,
+    "failure": false
+  }
+}

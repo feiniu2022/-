@@ -1,0 +1,98 @@
+{
+  "qa_type": "independent_qa",
+  "qa_version": "independent_qa_v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0399",
+  "chapter_no": 399,
+  "chapter_title": "第399章 都是大善人",
+  "status": "needs_revision",
+  "training_eligible": false,
+  "original_card_untouched": true,
+  "source": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "line_range": [
+      36937,
+      37033
+    ],
+    "source_refs_boundary": {
+      "status": "verified",
+      "evidence": "章节首行为36937、末行为37033；候选卡 source_refs 与授权源 main blob 一致，范围未跨章。"
+    }
+  },
+  "compared_records": {
+    "candidate_card_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0399.json",
+    "candidate_card_baseline_commit": "6d0d202408e4353484776043eacc2094e05abedf",
+    "primary_audit_path": "candidates/FQ_7501902210347830334/semantic_review/chapter_audits/FQ_7501902210347830334_CH_0399.json",
+    "primary_audit_status": "primary_source_evidence_audit",
+    "primary_audit_semantic_match": "候选卡未记录名单已列名但尚未通知的关键信息边界及庞志峰延迟通知行动。",
+    "primary_audit_commit": "0e933d4b548f48e4d0a02cf47cec21c49c563d78"
+  },
+  "field_evidence": {
+    "perspective_or_decision_owner": {
+      "status": "supported",
+      "evidence": "林静雅／李修远／赵慧兰／庞志峰"
+    },
+    "protagonist_and_action": {
+      "status": "supported",
+      "evidence": "林静雅乘车先行；县政府办最终名单上交，赵慧兰名字在副科下基层一栏；庞志峰故意延到周一才通知她。"
+    },
+    "obstacle_or_resistance": {
+      "status": "supported",
+      "evidence": "名单上交后仍有人可能打探或反应，赵慧兰沉浸在李修远离开的假象中；庞志峰选择隐瞒通知时点。"
+    },
+    "action_reaction": {
+      "status": "supported",
+      "evidence": "李修远不向杨少妇说明自己去向；庞志峰不提前通知赵慧兰；周一他才直接宣布赵慧兰明天出发。"
+    },
+    "gain_cost": {
+      "status": "supported",
+      "evidence": "下基层名单从内部统计变成可执行通知，林静雅真正离开；赵慧兰在章末仍享受错误安全感。代价是赵慧兰即将被迫远赴龙挂沟。"
+    },
+    "relationship_change": {
+      "status": "supported",
+      "evidence": "庞志峰通过延迟通知完成最后的信息控制；李修远仍未向家人公开自己的去向；林静雅与李修远的基层线路分开。"
+    },
+    "information_change": {
+      "status": "supported",
+      "evidence": "名单已上交且赵慧兰被列名，但本章末她尚未接到通知；李修远中心镇任命也尚未公示结束。"
+    },
+    "ending_change": {
+      "status": "supported",
+      "evidence": "章末庞志峰叫赵慧兰谈工作，下一压力是当面公布名单并要求交接。"
+    },
+    "next_pressure": {
+      "status": "supported",
+      "evidence": "庞志峰知道最终名单并有意延迟；赵慧兰只知道传言李修远要走；李修远知道名单进展；林静雅已经知道自己在路上。"
+    },
+    "character_knowledge_scope": {
+      "status": "supported",
+      "evidence": "庞志峰知道最终名单并有意延迟；赵慧兰只知道传言李修远要走；李修远知道名单进展；林静雅已经知道自己在路上。"
+    },
+    "future_information_leakage": {
+      "status": "none_detected",
+      "evidence": "把赵慧兰已收到任命通知写进本章；把李修远已离开政府办写成事实。"
+    },
+    "reversal_or_out_of_order": {
+      "status": "none_detected",
+      "evidence": "林静雅出发、名单上交、赵慧兰周一被召见依次发生，无跨章。"
+    },
+    "source_refs_boundary": {
+      "status": "verified",
+      "evidence": "候选卡 source_refs 与授权源 36937-37033 边界一致。"
+    }
+  },
+  "candidate_card_gaps": [
+    "首轮 chapter_card 仍是章名驱动的通用占位，未准确记录本章主动选择、具体阻力、行动/反应、收益/代价、关系与信息变化、章末状态、下一压力、知情范围。"
+  ],
+  "primary_audit_notes": [
+    null
+  ],
+  "decision": {
+    "reason": "授权源边界闭合，原卡仍为章名驱动的泛化占位；独立复核补全事实字段并标记needs_revision，不修改原卡，不进入训练库。",
+    "source_conflict": false,
+    "failure": false
+  }
+}

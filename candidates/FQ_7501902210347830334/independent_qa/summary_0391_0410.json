@@ -1,0 +1,46 @@
+{
+  "qa_type": "independent_qa_summary",
+  "qa_version": "independent_qa_v1",
+  "book_id": "FQ_7501902210347830334",
+  "range": {
+    "chapter_start": 391,
+    "chapter_end": 410,
+    "count": 20
+  },
+  "status_counts": {
+    "verified": 0,
+    "needs_revision": 20,
+    "source_conflict": 0,
+    "failed": 0
+  },
+  "training_eligible_count": 0,
+  "original_cards_modified": false,
+  "source": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "line_ranges_verified": "CH391-410；20个候选卡 source_refs 均与授权源章节首尾行闭合，未发现倒置或跨章。"
+  },
+  "baseline_commits": {
+    "chapter_cards_CH391_410": "6d0d202408e4353484776043eacc2094e05abedf",
+    "primary_audits_CH391_410": "0e933d4b548f48e4d0a02cf47cec21c49c563d78"
+  },
+  "primary_audit": {
+    "path_pattern": "candidates/FQ_7501902210347830334/semantic_review/chapter_audits/FQ_7501902210347830334_CH_NNNN.json",
+    "status": "primary_source_evidence_audit",
+    "independent_review": "completed_for_CH391_410",
+    "semantic_match_counts": {
+      "not_supported": 0,
+      "partial": 20,
+      "supported": 0
+    }
+  },
+  "findings": [
+    "20张首轮chapter_cards均为candidate_needs_model_review通用占位，不能进入训练库；每章QA补充了主动选择、阻力、行动/反应、收益/代价、关系/信息、章末/下一压力、知情范围和未来泄漏检查。",
+    "CH391-410的source_refs全部边界闭合；没有发现倒置、跨章拼接或章节身份冲突。",
+    "首轮primary_audit均只提供粗粒度事件线，独立复核补足了推荐/任命、公示/到任、挽留/送行、饭局支持/正式资源、欢迎/实际接管等边界；没有把后续结果倒灌到当前章。",
+    "本批主线从李博阳接班与李修远被推荐，经政策布局、赵慧兰被选、公示和家庭成本，推进到组织部长送任及中心镇初次欢迎；每个阶段均区分了口头共识、正式程序和实际履职。"
+  ],
+  "decisions": "不改原卡、不修改首轮审计、不复制长原文、不进入训练库；仅新增20份independent_qa与本summary。"
+}

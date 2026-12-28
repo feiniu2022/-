@@ -1,0 +1,98 @@
+{
+  "qa_type": "independent_qa",
+  "qa_version": "independent_qa_v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0392",
+  "chapter_no": 392,
+  "chapter_title": "第392章 得力干将",
+  "status": "needs_revision",
+  "training_eligible": false,
+  "original_card_untouched": true,
+  "source": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "line_range": [
+      36310,
+      36394
+    ],
+    "source_refs_boundary": {
+      "status": "verified",
+      "evidence": "章节首行为36310、末行为36394；候选卡 source_refs 与授权源 main blob 一致，范围未跨章。"
+    }
+  },
+  "compared_records": {
+    "candidate_card_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0392.json",
+    "candidate_card_baseline_commit": "6d0d202408e4353484776043eacc2094e05abedf",
+    "primary_audit_path": "candidates/FQ_7501902210347830334/semantic_review/chapter_audits/FQ_7501902210347830334_CH_0392.json",
+    "primary_audit_status": "primary_source_evidence_audit",
+    "primary_audit_semantic_match": "候选卡未记录“推荐李修远去常务副镇长”和书记顾虑，只用章名替代事件。",
+    "primary_audit_commit": "0e933d4b548f48e4d0a02cf47cec21c49c563d78"
+  },
+  "field_evidence": {
+    "perspective_or_decision_owner": {
+      "status": "supported",
+      "evidence": "俞宏宇／云彦昌／李修远"
+    },
+    "protagonist_and_action": {
+      "status": "supported",
+      "evidence": "云彦昌在书记询问人事时推荐李修远去中心镇常务副镇长空缺处，负责盯煤林村新农村建设。"
+    },
+    "obstacle_or_resistance": {
+      "status": "supported",
+      "evidence": "书记担心李修远年轻、基层经验不足；云彦昌需要在舍不得和放手培养之间作选择。"
+    },
+    "action_reaction": {
+      "status": "supported",
+      "evidence": "云彦昌先说明人事分寸，再明确推荐李修远；俞宏宇从顾虑转为原则同意，但没有在本章完成组织任命。"
+    },
+    "gain_cost": {
+      "status": "supported",
+      "evidence": "李修远获得县长和书记层面的推荐共识，成长路径从秘书培养转向基层历练。代价是离开安全的县政府办、直面中心镇复杂人事。"
+    },
+    "relationship_change": {
+      "status": "supported",
+      "evidence": "书记、县长对李修远的评价和去向形成正面共识；李修远本人尚未参加考察或接到正式任命。"
+    },
+    "information_change": {
+      "status": "supported",
+      "evidence": "此章确认的是推荐方向和书记的口头同意，中心镇常务副镇长仍需组织部考察、常委会/公示等程序。"
+    },
+    "ending_change": {
+      "status": "supported",
+      "evidence": "下一步是书记县长继续处理人事及下基层文件，李修远的推荐需进入组织程序。"
+    },
+    "next_pressure": {
+      "status": "supported",
+      "evidence": "书记与县长知道推荐意向；李修远并未在场，不知道本章谈话细节；其他干部更不知道最终人选。"
+    },
+    "character_knowledge_scope": {
+      "status": "supported",
+      "evidence": "书记与县长知道推荐意向；李修远并未在场，不知道本章谈话细节；其他干部更不知道最终人选。"
+    },
+    "future_information_leakage": {
+      "status": "none_detected",
+      "evidence": "把云彦昌推荐、俞书记同意写成已任命或已到中心镇；把“得力干将”当作正式身份。"
+    },
+    "reversal_or_out_of_order": {
+      "status": "none_detected",
+      "evidence": "推荐先于后续程序，顺序正常，无倒置或跨章。"
+    },
+    "source_refs_boundary": {
+      "status": "verified",
+      "evidence": "候选卡 source_refs 与授权源 36310-36394 边界一致。"
+    }
+  },
+  "candidate_card_gaps": [
+    "首轮 chapter_card 仍是章名驱动的通用占位，未准确记录本章主动选择、具体阻力、行动/反应、收益/代价、关系与信息变化、章末状态、下一压力、知情范围。"
+  ],
+  "primary_audit_notes": [
+    null
+  ],
+  "decision": {
+    "reason": "授权源边界闭合，原卡仍为章名驱动的泛化占位；独立复核补全事实字段并标记needs_revision，不修改原卡，不进入训练库。",
+    "source_conflict": false,
+    "failure": false
+  }
+}
