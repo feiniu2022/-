@@ -21,20 +21,23 @@
     "existing_checkpoint": "checkpoint_structural.json"
   },
   "semantic_primary_layer": {
-    "reviewed_chapters": 80,
+    "reviewed_chapters": 90,
     "semantic_cards": [
       "semantic_review/first30_semantic_cards.jsonl",
       "semantic_review/semantic_cards_0031_0045.jsonl",
       "semantic_review/semantic_cards_0046_0060.jsonl",
       "semantic_review/semantic_cards_0061_0075.jsonl",
-      "semantic_review/semantic_cards_0076_0080.jsonl"
+      "semantic_review/semantic_cards_0076_0080.jsonl",
+      "semantic_review/semantic_cards_0081_0085.jsonl",
+      "semantic_review/semantic_cards_0086_0090.jsonl"
     ],
     "stage_cards": [
       "semantic_review/semantic_stage_cards_0031_0060.jsonl",
-      "semantic_review/semantic_stage_cards_0061_0080.jsonl"
+      "semantic_review/semantic_stage_cards_0061_0080.jsonl",
+      "semantic_review/semantic_stage_cards_0081_0090.jsonl"
     ],
     "failed_chapters": 0,
-    "review_status": "partial_source_grounded_primary_through_80",
+    "review_status": "partial_source_grounded_primary_through_90",
     "independent_review": "pending"
   },
   "metadata_conflicts": [
