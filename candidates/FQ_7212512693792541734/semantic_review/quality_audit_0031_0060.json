@@ -1,0 +1,51 @@
+{
+  "schema_version": "semantic_review_report.v1",
+  "book_id": "FQ_7212512693792541734",
+  "scope": {
+    "chapters": "31-60",
+    "count": 30,
+    "source_repository": "feiniu2022/fanqie-novel-fulltext",
+    "source_ref": "5b1f8a5773e67ddb0aa11c18eef9ae29d080eef7",
+    "source_blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "existing_structural_cards_reused": true,
+    "structural_cards_regenerated": false
+  },
+  "review": {
+    "semantic_cards_written": 30,
+    "semantic_card_parts": [
+      "semantic_cards_0031_0045.jsonl",
+      "semantic_cards_0046_0060.jsonl"
+    ],
+    "stage_cards_written": 2,
+    "semantic_review_status": "completed_source_grounded_primary",
+    "reviewer": "subagent book01 semantic pass",
+    "model_identity": "not_asserted",
+    "independent_second_model_review": "pending",
+    "raw_text_copied": false
+  },
+  "audit": {
+    "structural_cards_with_semantic_audit": 30,
+    "structural_fidelity": "low_to_medium",
+    "common_defects": [
+      "generic template beats",
+      "generic conflict/ending/hook",
+      "underidentified participants",
+      "no causal chain",
+      "no explicit information changes"
+    ],
+    "high_priority": [
+      "chapters34-38专项资金挪用与群众发放需程序/证据复核",
+      "chapters41-49相亲与情感关系存在自愿边界和权力差异，需人审",
+      "chapters50-60火灾责任、疑似纵火、停职程序和媒体策略需独立核验"
+    ]
+  },
+  "coverage": {
+    "reviewed_in_batch": 30,
+    "failed": 0,
+    "book_semantic_reviewed_total": 60,
+    "remaining_chapters": 3572
+  },
+  "status": "partial_semantic_review_through_chapter60",
+  "next_step": "独立二审31-60，随后按30章边界继续61-90；不得将结构卡或单次语义主审视为训练合格。",
+  "updated_at": "2026-12-28T00:00:00Z"
+}
