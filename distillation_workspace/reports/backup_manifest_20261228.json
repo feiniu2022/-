@@ -1,0 +1,28 @@
+{
+  "backup_type": "WritingOS-Agent distillation backup pointer",
+  "created_at": "2026-12-28T09:57:25+08:00",
+  "repository": "feiniu2022/-",
+  "branch": "distill-book02-20261228",
+  "source_repository": "feiniu2022/fanqie-novel-fulltext",
+  "source_ref": "main",
+  "book_id": "FQ_7501902210347830334",
+  "title": "公考逆袭：从面试开始一路攀登",
+  "source_blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+  "checkpoint_path": "candidates/FQ_7501902210347830334/checkpoint.json",
+  "checkpoint_sha": "04cce99fda712b3b4092f268132832b6ba665a93",
+  "structural_cards": "1764/1764",
+  "semantic_first_pass": "1674/1764",
+  "semantic_remaining": 0,
+  "failed_chapters": 0,
+  "status": "partial",
+  "independent_review": "pending",
+  "training_eligible": false,
+  "human_approved": false,
+  "note": "All available distillation candidates and independent-QA candidates are retained on the branch. This file is a recovery pointer, not a claim that the book is completed or training-approved.",
+  "restore_paths": [
+    "candidates/FQ_7501902210347830334/",
+    "candidates/FQ_7501902210347830334/checkpoint.json",
+    "candidates/FQ_7501902210347830334/semantic_review/",
+    "candidates/FQ_7501902210347830334/independent_qa/"
+  ]
+}
