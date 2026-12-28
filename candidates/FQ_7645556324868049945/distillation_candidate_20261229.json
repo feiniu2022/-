@@ -1,0 +1,193 @@
+{
+  "book_id": "FQ_7645556324868049945",
+  "status": "candidate_structural",
+  "semantic_reviewed": false,
+  "training_eligible": false,
+  "source_coverage": "317/317 physical sections",
+  "phase_ranges": [
+    {
+      "range": "1-31",
+      "function": "穿书/邻居与初始改命"
+    },
+    {
+      "range": "32-71",
+      "function": "校园相处/互助升温"
+    },
+    {
+      "range": "72-120",
+      "function": "剧情干预、家庭日常、猫与游乐园"
+    },
+    {
+      "range": "121-136",
+      "function": "关系异常、治疗与冲突"
+    },
+    {
+      "range": "137-173",
+      "function": "暑期实践、志愿服务、关系深化"
+    },
+    {
+      "range": "174-211",
+      "function": "家庭认亲、心理、职场与竞争"
+    },
+    {
+      "range": "212-240",
+      "function": "源排序异常夹入重复章节后合作、绑架/爆炸危险"
+    },
+    {
+      "range": "241-280",
+      "function": "毕业后生活、职业商业、调查与赌石"
+    },
+    {
+      "range": "281-300",
+      "function": "对峙、分离、复合、婚礼前"
+    },
+    {
+      "range": "301-317",
+      "function": "蜜月、回京、婚礼完结"
+    }
+  ],
+  "character_candidates": [
+    {
+      "name": "祁南",
+      "role": "protagonist/transmigrated former villain",
+      "evidence": "physical sequences 1-317"
+    },
+    {
+      "name": "夏柠柒",
+      "role": "female lead/hidden heiress/possessive-growth",
+      "evidence": "physical sequences 1-317"
+    },
+    {
+      "name": "叶凡",
+      "role": "original male-lead candidate",
+      "evidence": "physical sequences 6-300"
+    },
+    {
+      "name": "林小小",
+      "role": "antagonist candidate",
+      "evidence": "physical sequences 1-298"
+    },
+    {
+      "name": "叶安苒",
+      "role": "family ally",
+      "evidence": "physical sequences 32-317"
+    },
+    {
+      "name": "夏清河",
+      "role": "father/household head",
+      "evidence": "physical sequences 37-317"
+    },
+    {
+      "name": "沈婉萍",
+      "role": "mother/missing-daughter arc",
+      "evidence": "physical sequences 42-313"
+    },
+    {
+      "name": "夏淮",
+      "role": "elder brother candidate",
+      "evidence": "physical sequences 42-314"
+    },
+    {
+      "name": "姜琴",
+      "role": "祁南母亲 candidate",
+      "evidence": "physical sequences 9-317"
+    },
+    {
+      "name": "苏晴",
+      "role": "rescued child/ally",
+      "evidence": "physical sequences 17-317"
+    },
+    {
+      "name": "苏青山",
+      "role": "苏晴父亲",
+      "evidence": "physical sequences 17-317"
+    },
+    {
+      "name": "煤团",
+      "role": "black cat",
+      "evidence": "physical sequences 87-317"
+    },
+    {
+      "name": "王庆",
+      "role": "supporting character",
+      "evidence": "physical sequences 95-317"
+    },
+    {
+      "name": "秦时雨",
+      "role": "supporting character",
+      "evidence": "physical sequences 35-317"
+    },
+    {
+      "name": "玲雅",
+      "role": "supporting character",
+      "evidence": "physical sequences 47-317"
+    },
+    {
+      "name": "李昭年",
+      "role": "rich competitor candidate",
+      "evidence": "physical sequences 94-275"
+    },
+    {
+      "name": "傅文轩",
+      "role": "business competitor/executive",
+      "evidence": "physical sequences 209-317"
+    }
+  ],
+  "foreshadowing_candidates": [
+    {
+      "topic": "原书《京枝归根》/祁南反派死局及改命",
+      "source_refs": [
+        "简介",
+        "CH1"
+      ]
+    },
+    {
+      "topic": "夏柠柒隐性家世/失散认亲",
+      "source_refs": [
+        "CH37-42",
+        "CH94-103"
+      ]
+    },
+    {
+      "topic": "依恋、占有、病爱成长与边界",
+      "source_refs": [
+        "CH108",
+        "CH118",
+        "CH163",
+        "CH182",
+        "CH194"
+      ]
+    },
+    {
+      "topic": "绑匪/绑架/爆炸危险链",
+      "source_refs": [
+        "CH15-17",
+        "CH84-86",
+        "CH238-240"
+      ]
+    },
+    {
+      "topic": "叶凡预定线与祁南改写",
+      "source_refs": [
+        "CH6",
+        "CH10-11"
+      ]
+    },
+    {
+      "topic": "婚礼兑现",
+      "source_refs": [
+        "CH291-317"
+      ]
+    }
+  ],
+  "conflict_candidates": [
+    "命定剧情vs主角选择",
+    "祁南反派身份/死亡风险vs救赎",
+    "夏柠柒依恋占有vs边界",
+    "亲生家庭认亲/失散愧疚",
+    "校园/豪门竞争",
+    "外部绑架爆炸",
+    "毕业职场/商业合作"
+  ],
+  "note": "以上是候选结构蒸馏，必须经过独立语义审核；不得晋级训练库。"
+}
