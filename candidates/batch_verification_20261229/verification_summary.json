@@ -1,0 +1,96 @@
+{
+  "schema_version": "batch_verification.v1",
+  "verification_run_id": "batch_verification_20261229",
+  "generated_at_utc": "2026-12-28T19:48:35Z",
+  "source_repository": "feiniu2022/fanqie-novel-fulltext",
+  "source_ref": "main",
+  "candidate_repository": "feiniu2022/-",
+  "target_branch": "batch-verification-20261229",
+  "scope": "identity, source chapter counts, missing/duplicate numbering, source coverage and completion-label audit only; no prose distillation",
+  "global_training_eligible": false,
+  "books": [
+    {
+      "book_id": "FQ_7212512693792541734",
+      "source_title": "官场之绝对权力",
+      "candidate_branch": "distill-book02-20261228",
+      "candidate_commit": "d822b7dd60c3cc1be28da61833b4644499f4f2d6",
+      "disposition": "hold_structural_only",
+      "source_parsed_chapters": 3632,
+      "source_declared_chapters": 3082,
+      "semantic_coverage": "0",
+      "status": "structural_verified_semantic_pending",
+      "training_eligible": false,
+      "blocking_reasons": [
+        "title conflict: catalog 宦海官途 vs TXT 官场之绝对权力",
+        "chapter count conflict: TXT header 3082 vs CSV 3629 vs parsed 3632",
+        "source is serial/current snapshot; no final-completion inference"
+      ]
+    },
+    {
+      "book_id": "FQ_7501902210347830334",
+      "source_title": "她上岸提分手，我转身成领导秘书",
+      "candidate_branch": "distill-book02-20261228",
+      "candidate_commit": "d822b7dd60c3cc1be28da61833b4644499f4f2d6",
+      "disposition": "hold_independent_review",
+      "source_parsed_chapters": 1764,
+      "source_declared_chapters": 1764,
+      "semantic_coverage": "1674",
+      "status": "partial; primary source-evidence audit, independent review pending",
+      "training_eligible": false,
+      "blocking_reasons": [
+        "title alias: catalog title differs from TXT header title",
+        "chapter count: CSV 1761 vs TXT header/parsed 1764",
+        "serial/current snapshot: source completion unknown"
+      ]
+    },
+    {
+      "book_id": "FQ_7259957689197792297",
+      "source_title": "开局停职？我转投纪委调查组",
+      "candidate_branch": "distill-book03-20261229",
+      "candidate_commit": "efa1636da4682f96cafc8f723674d4a737f33277",
+      "disposition": "hold_structural_only",
+      "source_parsed_chapters": 3387,
+      "source_declared_chapters": 3387,
+      "semantic_coverage": "0",
+      "status": "completed_structural_needs_model_review",
+      "training_eligible": false,
+      "blocking_reasons": [
+        "TXT 字数 7,869,113 vs download_summary.csv 9,333,407 (metadata only)",
+        "serial source; do not infer final ending"
+      ]
+    },
+    {
+      "book_id": "FQ_7326876174989134910",
+      "source_title": "天眼风水师",
+      "candidate_branch": "distill-book04-20261229",
+      "candidate_commit": "c5ffd0e3e033a735ffafcab13b3f4e89c2e916a2",
+      "disposition": "parked_count_and_heading_conflict",
+      "source_declared_chapters": 982,
+      "semantic_coverage": "none",
+      "status": "structural_complete_semantic_unreviewed",
+      "training_eligible": false,
+      "blocking_reasons": [
+        "TXT/CSV declares 982 but strict audit has 909 canonical + 7 malformed numbered headings + 3 standalone extras (919 structural heading records); 63-record discrepancy unresolved",
+        "three truly absent numeric chapters under lenient parse: 223, 229, 255",
+        "seven malformed headings lose standard '章' marker: 514,518,697,717,747,759,869"
+      ]
+    },
+    {
+      "book_id": "FQ_7645556324868049945",
+      "source_title": "穿书反派，把阴湿女主养成病娇了",
+      "candidate_branch": "distill-book05-20261229",
+      "candidate_commit": "8a1adf3b7a2ea17bb2581ddb4680526c3666c231",
+      "disposition": "parked_numbering_conflict",
+      "source_parsed_chapters": 317,
+      "source_declared_chapters": 317,
+      "semantic_coverage": "0/317",
+      "status": "completed_structural_needs_model_review",
+      "training_eligible": false,
+      "blocking_reasons": [
+        "numbering disorder: 301 unique IDs over max declared 312",
+        "16 duplicate number groups produce 317 physical sections",
+        "11 missing numbers within 1..312"
+      ]
+    }
+  ]
+}
