@@ -12,15 +12,48 @@
     "declared_downloaded": 982
   },
   "parser": {
-    "rule": "^第\\s*(\\d+)\\s*章\\s*(.*?)\\s*$",
-    "strict_numbered_physical": 910,
+    "rule": "strict heading audit",
+    "canonical_numbered_heads": 909,
     "unique_number_ids": 909,
     "max_number": 919
   },
-  "extra_sections": {
-    "standalone_extra_headings": 3,
-    "late_extra_marked_numbered_count": 67
-  },
+  "malformed_numbered_heads": [
+    {
+      "chapter_no": 514,
+      "line": 31135,
+      "raw": "第514 交个朋友"
+    },
+    {
+      "chapter_no": 518,
+      "line": 31337,
+      "raw": "第518 断子绝孙"
+    },
+    {
+      "chapter_no": 697,
+      "line": 41661,
+      "raw": "第697 决心和愿力"
+    },
+    {
+      "chapter_no": 717,
+      "line": 42719,
+      "raw": "第717 井喷式爆发的爱情"
+    },
+    {
+      "chapter_no": 747,
+      "line": 44228,
+      "raw": "第747 篇外：爱是所有问题的答案"
+    },
+    {
+      "chapter_no": 759,
+      "line": 45196,
+      "raw": "第759 篇外：打破禁锢"
+    },
+    {
+      "chapter_no": 869,
+      "line": 52637,
+      "raw": "第869篇【篇外：胜境】"
+    }
+  ],
   "missing_numbers": [
     223,
     229,
@@ -33,43 +66,22 @@
     759,
     869
   ],
-  "duplicate_number_groups": [
-    {
-      "number": 55,
-      "count": 2
-    }
+  "duplicate_number_groups": [],
+  "false_positive_not_chapter": {
+    "line": 53653,
+    "raw": "第55章讲到无优禅师...",
+    "reason": "正文回指，位于CH884正文内，不建卡"
+  },
+  "standalone_extra_headings": [
+    "番外1-1 象数疗法腰",
+    "番外1-2 象数疗法肠胃",
+    "番外1-3 象数疗法眼头心"
   ],
-  "malformed_numbered_lines": [
-    {
-      "line": 31135,
-      "raw": "第514 交个朋友"
-    },
-    {
-      "line": 31337,
-      "raw": "第518 断子绝孙"
-    },
-    {
-      "line": 41661,
-      "raw": "第697 决心和愿力"
-    },
-    {
-      "line": 42719,
-      "raw": "第717 井喷式爆发的爱情"
-    },
-    {
-      "line": 44228,
-      "raw": "第747 篇外：爱是所有问题的答案"
-    },
-    {
-      "line": 45196,
-      "raw": "第759 篇外：打破禁锢"
-    }
-  ],
+  "legacy_977_reproducible": false,
   "source_coverage": "full_blob_fetch",
   "semantic_coverage": "none",
-  "legacy_977_reproducible": false,
   "status": "structural_complete_semantic_unreviewed",
   "training_eligible": false,
   "rights_review_required": true,
-  "note": "严格证据为910个编号记录+3个独立番外；不把67个篇外/番外编号重复计入。缺号不补写。"
+  "note": "严格证据为909个规范连续编号记录+7个缺少标准章标记但可定位的标题+3个独立番外；其中223/229/255为完全缺失。正文回指不得建章节卡。"
 }
