@@ -1,0 +1,98 @@
+{
+  "qa_type": "independent_qa",
+  "qa_version": "independent_qa_v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0426",
+  "chapter_no": 426,
+  "chapter_title": "第426章 说媒拉纤",
+  "status": "needs_revision",
+  "training_eligible": false,
+  "original_card_untouched": true,
+  "source": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "line_range": [
+      39430,
+      39522
+    ],
+    "source_refs_boundary": {
+      "status": "verified",
+      "evidence": "章节首行为39430、末行为39522；候选卡 source_refs 与授权源 main blob 一致，范围未跨章。"
+    }
+  },
+  "compared_records": {
+    "candidate_card_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0426.json",
+    "candidate_card_baseline_commit": "98750d88e326e9107e7f568250ee5cd0f12a9eea",
+    "primary_audit_path": "candidates/FQ_7501902210347830334/semantic_review/chapter_audits/FQ_7501902210347830334_CH_0426.json",
+    "primary_audit_status": "primary_source_evidence_audit",
+    "primary_audit_semantic_match": "候选卡只保留章名驱动的泛化事件线，未记录本章具体选择、阻力、程序边界和未完成状态。",
+    "primary_audit_commit": "c98e384715b647c5a8235ca395b9794909dcdf8b"
+  },
+  "field_evidence": {
+    "perspective_or_decision_owner": {
+      "status": "supported",
+      "evidence": "李修远／张兴东／王志涛"
+    },
+    "protagonist_and_action": {
+      "status": "supported",
+      "evidence": "李修远识别到项目办公室是破局关键，暂不抽调人员，先让王志涛理顺经发办；对张兴东送来的支教活动，他压缩形式并改为座谈，再要求相关部门下午开会。"
+    },
+    "obstacle_or_resistance": {
+      "status": "supported",
+      "evidence": "项目办公室人员和政府分工尚未形成；李修远担心卢振海家庭关系可能改变王志涛的忠诚，因此对相亲玩笑保持警惕。"
+    },
+    "action_reaction": {
+      "status": "supported",
+      "evidence": "张兴东提出支教老师活动与介绍对象话题；李修远先回应玩笑，再立即转入工作，要求经发、综治及分管部门开会。"
+    },
+    "gain_cost": {
+      "status": "supported",
+      "evidence": "获得一个跨部门建立信息和控制面的行动入口；代价是仍未公开办公室方案，且需要处理下属关系与站队猜疑。"
+    },
+    "relationship_change": {
+      "status": "supported",
+      "evidence": "李修远与张兴东互动加深但不等于联盟；王志涛被要求先稳住经发办；支教活动成为教育分工的首个事务。"
+    },
+    "information_change": {
+      "status": "supported",
+      "evidence": "支教座谈、部门会议和项目办公室都只是安排，未开始执行；介绍对象是玩笑/试探，不是婚事。"
+    },
+    "ending_change": {
+      "status": "supported",
+      "evidence": "下午跨部门会议被通知，项目办公室仍未宣布，教育走访临近。"
+    },
+    "next_pressure": {
+      "status": "supported",
+      "evidence": "下一压力是跨部门会议和教育走访；李修远知道张兴东的提议，张兴东知道自己被动员，王志涛不知道完整的办公室谋划。"
+    },
+    "character_knowledge_scope": {
+      "status": "supported",
+      "evidence": "李修远知道自己要观察卢振海再决定是否撮合；张兴东只知道活动与玩笑；王志涛只听到是否相亲，不掌握站队推理。"
+    },
+    "future_information_leakage": {
+      "status": "none_detected",
+      "evidence": "把介绍对象写成正式媒妁/关系承诺、把办公室写成已抽调，或把教育活动写成已完成。"
+    },
+    "reversal_or_out_of_order": {
+      "status": "none_detected",
+      "evidence": "对话、文件安排、工作会议通知依次发生，无跨章。"
+    },
+    "source_refs_boundary": {
+      "status": "verified",
+      "evidence": "候选卡 source_refs 与授权源 39430-39522 边界一致。"
+    }
+  },
+  "candidate_card_gaps": [
+    "首轮 chapter_card 仍是章名驱动的通用占位，未准确记录本章主动选择、具体阻力、行动/反应、收益/代价、关系与信息变化、章末状态、下一压力、知情范围。"
+  ],
+  "primary_audit_notes": [
+    null
+  ],
+  "decision": {
+    "reason": "授权源边界闭合，原卡仍为章名驱动的泛化占位；独立复核补全事实字段并标记needs_revision，不修改原卡，不进入训练库。",
+    "source_conflict": false,
+    "failure": false
+  }
+}

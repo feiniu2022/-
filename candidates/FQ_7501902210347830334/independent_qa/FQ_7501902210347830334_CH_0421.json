@@ -1,0 +1,98 @@
+{
+  "qa_type": "independent_qa",
+  "qa_version": "independent_qa_v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0421",
+  "chapter_no": 421,
+  "chapter_title": "第421章 缓办",
+  "status": "needs_revision",
+  "training_eligible": false,
+  "original_card_untouched": true,
+  "source": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "line_range": [
+      38989,
+      39079
+    ],
+    "source_refs_boundary": {
+      "status": "verified",
+      "evidence": "章节首行为38989、末行为39079；候选卡 source_refs 与授权源 main blob 一致，范围未跨章。"
+    }
+  },
+  "compared_records": {
+    "candidate_card_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0421.json",
+    "candidate_card_baseline_commit": "98750d88e326e9107e7f568250ee5cd0f12a9eea",
+    "primary_audit_path": "candidates/FQ_7501902210347830334/semantic_review/chapter_audits/FQ_7501902210347830334_CH_0421.json",
+    "primary_audit_status": "primary_source_evidence_audit",
+    "primary_audit_semantic_match": "候选卡只保留章名驱动的泛化事件线，未记录本章具体选择、阻力、程序边界和未完成状态。",
+    "primary_audit_commit": "c98e384715b647c5a8235ca395b9794909dcdf8b"
+  },
+  "field_evidence": {
+    "perspective_or_decision_owner": {
+      "status": "supported",
+      "evidence": "李修远／王志涛／于少华／侯鹏"
+    },
+    "protagonist_and_action": {
+      "status": "supported",
+      "evidence": "李修远让王志涛把审批建议转成实际流程：于少华的洗煤厂文件暂缓审查，周毅的文件先获签，借此制造可观察的利益差异。"
+    },
+    "obstacle_or_resistance": {
+      "status": "supported",
+      "evidence": "于少华的材料看似齐全且有侯鹏关注；王志涛需在合法审核和拖延之间找边界，不能明示违法卡项目。"
+    },
+    "action_reaction": {
+      "status": "supported",
+      "evidence": "王志涛以‘再看看’暂存于少华文件，面对催办仍不签；周毅文件获签；于少华转向侯鹏，侯鹏决定先等党委会。"
+    },
+    "gain_cost": {
+      "status": "supported",
+      "evidence": "获得第一次可见的行政杠杆和对经发办的影响；代价是审批延迟可能引发投诉、侯鹏感到镇政府控制力被分走。"
+    },
+    "relationship_change": {
+      "status": "supported",
+      "evidence": "王志涛开始执行李修远建议并旗帜鲜明靠近；于少华从张扬转为求助；侯鹏意识到经发办出现新控制中心。"
+    },
+    "information_change": {
+      "status": "supported",
+      "evidence": "本章没有判定手续违法、项目被否或最终批准；只是暂存/缓办，会议通知留到章末。"
+    },
+    "ending_change": {
+      "status": "supported",
+      "evidence": "洗煤厂文件被暂缓、周毅文件获签，于少华向侯鹏求助，党委会通知发出。"
+    },
+    "next_pressure": {
+      "status": "supported",
+      "evidence": "下一压力是次日党委会分工和煤林村项目讨论；李修远知道王志涛已行动，侯鹏知道变化但未决定介入。"
+    },
+    "character_knowledge_scope": {
+      "status": "supported",
+      "evidence": "李修远与王志涛知道审批操作；于少华知道自己的文件被拖；侯鹏只知道结果和靠山变化，不知道全部授意。"
+    },
+    "future_information_leakage": {
+      "status": "none_detected",
+      "evidence": "把缓办写成违法否决、把周毅签字写成利益输送，或把侯鹏的等待写成支持李修远。"
+    },
+    "reversal_or_out_of_order": {
+      "status": "none_detected",
+      "evidence": "建议、文件提交、暂缓、周毅签字、于少华求助按顺序发生，无跨章。"
+    },
+    "source_refs_boundary": {
+      "status": "verified",
+      "evidence": "候选卡 source_refs 与授权源 38989-39079 边界一致。"
+    }
+  },
+  "candidate_card_gaps": [
+    "首轮 chapter_card 仍是章名驱动的通用占位，未准确记录本章主动选择、具体阻力、行动/反应、收益/代价、关系与信息变化、章末状态、下一压力、知情范围。"
+  ],
+  "primary_audit_notes": [
+    null
+  ],
+  "decision": {
+    "reason": "授权源边界闭合，原卡仍为章名驱动的泛化占位；独立复核补全事实字段并标记needs_revision，不修改原卡，不进入训练库。",
+    "source_conflict": false,
+    "failure": false
+  }
+}

@@ -1,0 +1,98 @@
+{
+  "qa_type": "independent_qa",
+  "qa_version": "independent_qa_v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0414",
+  "chapter_no": 414,
+  "chapter_title": "第414章 生活成本",
+  "status": "needs_revision",
+  "training_eligible": false,
+  "original_card_untouched": true,
+  "source": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "line_range": [
+      38346,
+      38442
+    ],
+    "source_refs_boundary": {
+      "status": "verified",
+      "evidence": "章节首行为38346、末行为38442；候选卡 source_refs 与授权源 main blob 一致，范围未跨章。"
+    }
+  },
+  "compared_records": {
+    "candidate_card_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0414.json",
+    "candidate_card_baseline_commit": "6d0d202408e4353484776043eacc2094e05abedf",
+    "primary_audit_path": "candidates/FQ_7501902210347830334/semantic_review/chapter_audits/FQ_7501902210347830334_CH_0414.json",
+    "primary_audit_status": "primary_source_evidence_audit",
+    "primary_audit_semantic_match": "候选卡只保留章名驱动的泛化事件线，未记录本章具体选择、阻力、程序边界和未完成状态。",
+    "primary_audit_commit": "98750d88e326e9107e7f568250ee5cd0f12a9eea"
+  },
+  "field_evidence": {
+    "perspective_or_decision_owner": {
+      "status": "supported",
+      "evidence": "李修远／张兴国／侯鹏／王志涛"
+    },
+    "protagonist_and_action": {
+      "status": "supported",
+      "evidence": "李修远接受张兴东安排宿舍，向张兴国汇报并表示服从中心镇党委，向侯鹏询问工作却不强行争执，同时让王志涛取车后观察镇情。"
+    },
+    "obstacle_or_resistance": {
+      "status": "supported",
+      "evidence": "侯鹏只让其熟悉环境、不安排具体分工；李修远需要在服从组织和争取实际权力之间保持平衡。"
+    },
+    "action_reaction": {
+      "status": "supported",
+      "evidence": "张兴东送资料并办理宿舍；李修远向两位领导汇报、查看财政与生活条件；王志涛亲自取回车辆后赶来。"
+    },
+    "gain_cost": {
+      "status": "supported",
+      "evidence": "获得宿舍、食堂和中心镇人口/产业等基础条件，确认生活成本低；代价是上午结束仍无正式分工，项目权力处于悬空。"
+    },
+    "relationship_change": {
+      "status": "supported",
+      "evidence": "张兴国同意煤林村项目上会研究但未授权；侯鹏维持模糊安排；李修远与王志涛保持亲信联系。"
+    },
+    "information_change": {
+      "status": "supported",
+      "evidence": "章末王志涛气喘吁吁回来，尚未完成工作分工或项目会议；‘生活成本低’是观察，不是待遇承诺。"
+    },
+    "ending_change": {
+      "status": "supported",
+      "evidence": "李修远结束首日上午仍无具体分工，王志涛返回，下午汇报和后续安排成为悬念。"
+    },
+    "next_pressure": {
+      "status": "supported",
+      "evidence": "下一压力是王志涛汇报、侯鹏分工拖延和中心镇食堂/宿舍中的公开形象；各领导知道的分工意图不同。"
+    },
+    "character_knowledge_scope": {
+      "status": "supported",
+      "evidence": "李修远知道自己被暂缓安排、掌握基础资料；张兴国知道其态度和项目愿望；侯鹏知道自己可用分工拖延；王志涛只知道被召回帮忙。"
+    },
+    "future_information_leakage": {
+      "status": "none_detected",
+      "evidence": "把书记的‘上会研究’写成项目批准、把食堂福利写成正式津贴，或把侯鹏的模糊安排写成已决定。"
+    },
+    "reversal_or_out_of_order": {
+      "status": "none_detected",
+      "evidence": "宿舍/汇报/查看资料/等待王志涛按时间推进，无跨章。"
+    },
+    "source_refs_boundary": {
+      "status": "verified",
+      "evidence": "候选卡 source_refs 与授权源 38346-38442 边界一致。"
+    }
+  },
+  "candidate_card_gaps": [
+    "首轮 chapter_card 仍是章名驱动的通用占位，未准确记录本章主动选择、具体阻力、行动/反应、收益/代价、关系与信息变化、章末状态、下一压力、知情范围。"
+  ],
+  "primary_audit_notes": [
+    null
+  ],
+  "decision": {
+    "reason": "授权源边界闭合，原卡仍为章名驱动的泛化占位；独立复核补全事实字段并标记needs_revision，不修改原卡，不进入训练库。",
+    "source_conflict": false,
+    "failure": false
+  }
+}

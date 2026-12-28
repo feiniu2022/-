@@ -1,0 +1,98 @@
+{
+  "qa_type": "independent_qa",
+  "qa_version": "independent_qa_v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0419",
+  "chapter_no": 419,
+  "chapter_title": "第419章 年轻人很有范啊！",
+  "status": "needs_revision",
+  "training_eligible": false,
+  "original_card_untouched": true,
+  "source": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "line_range": [
+      38807,
+      38903
+    ],
+    "source_refs_boundary": {
+      "status": "verified",
+      "evidence": "章节首行为38807、末行为38903；候选卡 source_refs 与授权源 main blob 一致，范围未跨章。"
+    }
+  },
+  "compared_records": {
+    "candidate_card_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0419.json",
+    "candidate_card_baseline_commit": "6d0d202408e4353484776043eacc2094e05abedf",
+    "primary_audit_path": "candidates/FQ_7501902210347830334/semantic_review/chapter_audits/FQ_7501902210347830334_CH_0419.json",
+    "primary_audit_status": "primary_source_evidence_audit",
+    "primary_audit_semantic_match": "候选卡只保留章名驱动的泛化事件线，未记录本章具体选择、阻力、程序边界和未完成状态。",
+    "primary_audit_commit": "98750d88e326e9107e7f568250ee5cd0f12a9eea"
+  },
+  "field_evidence": {
+    "perspective_or_decision_owner": {
+      "status": "supported",
+      "evidence": "张兴国／康勇／李修远／于少华"
+    },
+    "protagonist_and_action": {
+      "status": "supported",
+      "evidence": "张兴国阵营先讨论利用侯鹏矛盾牵制李修远但暂不动手；李修远晨练熟悉环境、发现学校门禁情况，并在早餐后用含蓄话语敲打于少华。"
+    },
+    "obstacle_or_resistance": {
+      "status": "supported",
+      "evidence": "对手想以基层琐事消耗主角；经发办刺头于少华公开姿态轻浮，王志涛又缺乏管理抓手。"
+    },
+    "action_reaction": {
+      "status": "supported",
+      "evidence": "李修远选择不急着抽调人员、保持观察；晨练进入学校操场；面对于少华的轻浮姿态，用反话让其收敛，随即离开。"
+    },
+    "gain_cost": {
+      "status": "supported",
+      "evidence": "获得经发办人员的第一印象和一轮非正式权威展示；代价是于少华及其同伴会把李修远视为对立面，尚不等于服从。"
+    },
+    "relationship_change": {
+      "status": "supported",
+      "evidence": "对手仅形成观察/推波助澜意向；李修远与王志涛继续结盟；于少华从张扬转为尴尬警惕。"
+    },
+    "information_change": {
+      "status": "supported",
+      "evidence": "张兴国密谈的计划没有执行，操场门是否安全也未由李修远核实；经发办秩序没有被改变。"
+    },
+    "ending_change": {
+      "status": "supported",
+      "evidence": "于少华被公开敲打后留下声誉波纹，王志涛管理方案待传授。"
+    },
+    "next_pressure": {
+      "status": "supported",
+      "evidence": "下一压力是李修远给王志涛传授管理办法，以及于少华如何应对；对手知道他的晨练与公开敲打，但不知道其全部部署。"
+    },
+    "character_knowledge_scope": {
+      "status": "supported",
+      "evidence": "张兴国/康勇知道牵制设想；李修远只通过观察感知氛围，不知道密谈；于少华知道被点名但不知主角的长期计划。"
+    },
+    "future_information_leakage": {
+      "status": "none_detected",
+      "evidence": "把‘有范’的反话写成处分、把对手讨论写成已经联手行动或把学校门当成整改结果。"
+    },
+    "reversal_or_out_of_order": {
+      "status": "none_detected",
+      "evidence": "夜间密谈、晨练、早餐相遇、言语敲打按顺序发生，无跨章。"
+    },
+    "source_refs_boundary": {
+      "status": "verified",
+      "evidence": "候选卡 source_refs 与授权源 38807-38903 边界一致。"
+    }
+  },
+  "candidate_card_gaps": [
+    "首轮 chapter_card 仍是章名驱动的通用占位，未准确记录本章主动选择、具体阻力、行动/反应、收益/代价、关系与信息变化、章末状态、下一压力、知情范围。"
+  ],
+  "primary_audit_notes": [
+    null
+  ],
+  "decision": {
+    "reason": "授权源边界闭合，原卡仍为章名驱动的泛化占位；独立复核补全事实字段并标记needs_revision，不修改原卡，不进入训练库。",
+    "source_conflict": false,
+    "failure": false
+  }
+}

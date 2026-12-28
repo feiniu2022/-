@@ -1,0 +1,98 @@
+{
+  "qa_type": "independent_qa",
+  "qa_version": "independent_qa_v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0428",
+  "chapter_no": 428,
+  "chapter_title": "第428章 打起十二分精神",
+  "status": "needs_revision",
+  "training_eligible": false,
+  "original_card_untouched": true,
+  "source": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "line_range": [
+      39614,
+      39702
+    ],
+    "source_refs_boundary": {
+      "status": "verified",
+      "evidence": "章节首行为39614、末行为39702；候选卡 source_refs 与授权源 main blob 一致，范围未跨章。"
+    }
+  },
+  "compared_records": {
+    "candidate_card_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0428.json",
+    "candidate_card_baseline_commit": "98750d88e326e9107e7f568250ee5cd0f12a9eea",
+    "primary_audit_path": "candidates/FQ_7501902210347830334/semantic_review/chapter_audits/FQ_7501902210347830334_CH_0428.json",
+    "primary_audit_status": "primary_source_evidence_audit",
+    "primary_audit_semantic_match": "候选卡只保留章名驱动的泛化事件线，未记录本章具体选择、阻力、程序边界和未完成状态。",
+    "primary_audit_commit": "c98e384715b647c5a8235ca395b9794909dcdf8b"
+  },
+  "field_evidence": {
+    "perspective_or_decision_owner": {
+      "status": "supported",
+      "evidence": "皮楷／肖吕平／苏子莹／王怡"
+    },
+    "protagonist_and_action": {
+      "status": "supported",
+      "evidence": "李修远尚未入校；学校因即将接待常务副镇长而提高卫生、座位和食堂标准，校长安排村支教代表到场并提醒办公室主任不得出错。"
+    },
+    "obstacle_or_resistance": {
+      "status": "supported",
+      "evidence": "学校担心镇里财政和教育资源影响，且知道李修远与县教育局有关系；支教老师对领导来访并不掌握完整背景。"
+    },
+    "action_reaction": {
+      "status": "supported",
+      "evidence": "皮楷让肖吕平确认代表、布置食堂并提前迎接；苏子莹和王怡讨论操场小门，苏子莹准备按普通状态参加座谈。"
+    },
+    "gain_cost": {
+      "status": "supported",
+      "evidence": "主角本章未直接行动；学校获得一次向新分管领导展示秩序的准备窗口，代价是过度接待暴露了对资源和考核的依赖。"
+    },
+    "relationship_change": {
+      "status": "supported",
+      "evidence": "学校对李修远形成‘需认真对待’的预期；苏子莹与王怡仍只是室友/同事；尚无李修远与老师的现场关系。"
+    },
+    "information_change": {
+      "status": "supported",
+      "evidence": "本章只有接待准备，支教老师名单与座谈结果未发生；操场小门来历是听说，非已核实制度。"
+    },
+    "ending_change": {
+      "status": "supported",
+      "evidence": "学校接待准备达到高标准，李修远尚未到场，座谈成为下一压力。"
+    },
+    "next_pressure": {
+      "status": "supported",
+      "evidence": "下一压力是李修远到校、座谈和现场提出什么要求；校方知道其即将到访，李修远尚不知道学校具体过度准备。"
+    },
+    "character_knowledge_scope": {
+      "status": "supported",
+      "evidence": "皮楷知道学校财政现实并听说李修远背景；肖吕平知道接待指令；苏子莹只知道镇领导要来，不知道关系网络；李修远本章未入校。"
+    },
+    "future_information_leakage": {
+      "status": "none_detected",
+      "evidence": "把学校准备写成李修远已检查、把苏子莹的询问写成已确认门禁政策，或把教育资源承诺倒灌。"
+    },
+    "reversal_or_out_of_order": {
+      "status": "none_detected",
+      "evidence": "学校布置、校长交代、老师讨论按顺序发生，无跨章。"
+    },
+    "source_refs_boundary": {
+      "status": "verified",
+      "evidence": "候选卡 source_refs 与授权源 39614-39702 边界一致。"
+    }
+  },
+  "candidate_card_gaps": [
+    "首轮 chapter_card 仍是章名驱动的通用占位，未准确记录本章主动选择、具体阻力、行动/反应、收益/代价、关系与信息变化、章末状态、下一压力、知情范围。"
+  ],
+  "primary_audit_notes": [
+    null
+  ],
+  "decision": {
+    "reason": "授权源边界闭合，原卡仍为章名驱动的泛化占位；独立复核补全事实字段并标记needs_revision，不修改原卡，不进入训练库。",
+    "source_conflict": false,
+    "failure": false
+  }
+}

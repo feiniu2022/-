@@ -1,0 +1,98 @@
+{
+  "qa_type": "independent_qa",
+  "qa_version": "independent_qa_v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0429",
+  "chapter_no": 429,
+  "chapter_title": "第429章 一起跑步吧",
+  "status": "needs_revision",
+  "training_eligible": false,
+  "original_card_untouched": true,
+  "source": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "line_range": [
+      39703,
+      39795
+    ],
+    "source_refs_boundary": {
+      "status": "verified",
+      "evidence": "章节首行为39703、末行为39795；候选卡 source_refs 与授权源 main blob 一致，范围未跨章。"
+    }
+  },
+  "compared_records": {
+    "candidate_card_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0429.json",
+    "candidate_card_baseline_commit": "98750d88e326e9107e7f568250ee5cd0f12a9eea",
+    "primary_audit_path": "candidates/FQ_7501902210347830334/semantic_review/chapter_audits/FQ_7501902210347830334_CH_0429.json",
+    "primary_audit_status": "primary_source_evidence_audit",
+    "primary_audit_semantic_match": "候选卡只保留章名驱动的泛化事件线，未记录本章具体选择、阻力、程序边界和未完成状态。",
+    "primary_audit_commit": "c98e384715b647c5a8235ca395b9794909dcdf8b"
+  },
+  "field_evidence": {
+    "perspective_or_decision_owner": {
+      "status": "supported",
+      "evidence": "李修远／张兴东"
+    },
+    "protagonist_and_action": {
+      "status": "supported",
+      "evidence": "李修远让张兴东陪同去学校并把手包交给他，借并行步伐和次日晨练邀请迫使观望者面对站队含义；张兴东没有立即表态。"
+    },
+    "obstacle_or_resistance": {
+      "status": "supported",
+      "evidence": "张兴东担心公开拎包和跑步会被视为投靠，但又不能当场拒绝领导安排；李修远需要把服务行为转成可见信号。"
+    },
+    "action_reaction": {
+      "status": "supported",
+      "evidence": "张兴东接受拎包、跟随并含蓄表达犹豫；李修远放慢脚步却继续邀请次日跑步。"
+    },
+    "gain_cost": {
+      "status": "supported",
+      "evidence": "获得党政办主任公开服务和一次可观察的站队信号；代价是关系被外界解读、张兴东的真实立场仍未确定。"
+    },
+    "relationship_change": {
+      "status": "supported",
+      "evidence": "张兴东与李修远的距离缩短但仍保留回旋；王志涛的明确跟随被作为对照。"
+    },
+    "information_change": {
+      "status": "supported",
+      "evidence": "章节结束在赴学校途中，未发生学校座谈、正式支持或跑步承诺兑现。"
+    },
+    "ending_change": {
+      "status": "supported",
+      "evidence": "张兴东在途中被迫拎包并面对跑步邀请，学校门口接待留待下一章。"
+    },
+    "next_pressure": {
+      "status": "supported",
+      "evidence": "下一压力是张兴东是否真正跟随、学校迎接和教育分工落地；张兴东知道手包会造成政治解读，其他人只能看到表面。"
+    },
+    "character_knowledge_scope": {
+      "status": "supported",
+      "evidence": "李修远知道自己在施压和制造信号；张兴东知道风险但未决定下注；学校尚未见到两人。"
+    },
+    "future_information_leakage": {
+      "status": "none_detected",
+      "evidence": "把拎包写成张兴东已公开站队、把跑步邀请写成已完成，或把学校会议结果提前。"
+    },
+    "reversal_or_out_of_order": {
+      "status": "none_detected",
+      "evidence": "出发、提包、楼道被看见、步行邀请按顺序，校门到达留在下一章。"
+    },
+    "source_refs_boundary": {
+      "status": "verified",
+      "evidence": "候选卡 source_refs 与授权源 39703-39795 边界一致。"
+    }
+  },
+  "candidate_card_gaps": [
+    "首轮 chapter_card 仍是章名驱动的通用占位，未准确记录本章主动选择、具体阻力、行动/反应、收益/代价、关系与信息变化、章末状态、下一压力、知情范围。"
+  ],
+  "primary_audit_notes": [
+    null
+  ],
+  "decision": {
+    "reason": "授权源边界闭合，原卡仍为章名驱动的泛化占位；独立复核补全事实字段并标记needs_revision，不修改原卡，不进入训练库。",
+    "source_conflict": false,
+    "failure": false
+  }
+}

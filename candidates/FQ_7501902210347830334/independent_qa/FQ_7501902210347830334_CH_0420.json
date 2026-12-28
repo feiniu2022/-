@@ -1,0 +1,98 @@
+{
+  "qa_type": "independent_qa",
+  "qa_version": "independent_qa_v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0420",
+  "chapter_no": 420,
+  "chapter_title": "第420章 传授经验",
+  "status": "needs_revision",
+  "training_eligible": false,
+  "original_card_untouched": true,
+  "source": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "line_range": [
+      38904,
+      38988
+    ],
+    "source_refs_boundary": {
+      "status": "verified",
+      "evidence": "章节首行为38904、末行为38988；候选卡 source_refs 与授权源 main blob 一致，范围未跨章。"
+    }
+  },
+  "compared_records": {
+    "candidate_card_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0420.json",
+    "candidate_card_baseline_commit": "6d0d202408e4353484776043eacc2094e05abedf",
+    "primary_audit_path": "candidates/FQ_7501902210347830334/semantic_review/chapter_audits/FQ_7501902210347830334_CH_0420.json",
+    "primary_audit_status": "primary_source_evidence_audit",
+    "primary_audit_semantic_match": "候选卡只保留章名驱动的泛化事件线，未记录本章具体选择、阻力、程序边界和未完成状态。",
+    "primary_audit_commit": "98750d88e326e9107e7f568250ee5cd0f12a9eea"
+  },
+  "field_evidence": {
+    "perspective_or_decision_owner": {
+      "status": "supported",
+      "evidence": "李修远／王志涛／于少华"
+    },
+    "protagonist_and_action": {
+      "status": "supported",
+      "evidence": "李修远把于少华的交锋转成管理课，要求王志涛利用经发办审批权和利益差异建立秩序，但明确不亲自替他管理。"
+    },
+    "obstacle_or_resistance": {
+      "status": "supported",
+      "evidence": "经发办成员抱团、王志涛缺乏威信；分化策略有越权和程序风险，不能把未验证方法当成结果。"
+    },
+    "action_reaction": {
+      "status": "supported",
+      "evidence": "李修远解释书记/镇长的权力边界，建议优先处理项目审批、形成差异化激励；王志涛从困惑转为理解。"
+    },
+    "gain_cost": {
+      "status": "supported",
+      "evidence": "获得一套可执行的管理思路和王志涛的行动意愿；代价是策略可能制造部门冲突，且尚未经过实际验证。"
+    },
+    "relationship_change": {
+      "status": "supported",
+      "evidence": "李修远从直接敲打转为培养代理人；王志涛的依附增强，但经发办仍未被他掌控。"
+    },
+    "information_change": {
+      "status": "supported",
+      "evidence": "章末只完成传授，未发生审批或人员倒向；‘拉一派打一派’是建议，不是事实。"
+    },
+    "ending_change": {
+      "status": "supported",
+      "evidence": "管理建议完成传递，审批执行尚未发生。"
+    },
+    "next_pressure": {
+      "status": "supported",
+      "evidence": "下一压力是王志涛落实策略、于少华反弹及侯鹏是否介入；李修远知道方案，王志涛知道部分执行思路，于少华只知道被敲打。"
+    },
+    "character_knowledge_scope": {
+      "status": "supported",
+      "evidence": "李修远知道经发办权力和自己不宜越权；王志涛知道具体建议；侯鹏只看到经发办变化迹象，不知道谈话内容。"
+    },
+    "future_information_leakage": {
+      "status": "none_detected",
+      "evidence": "把建议写成已通过项目审批、把王志涛写成已控制部门，或把于少华的名声损害扩大成正式处分。"
+    },
+    "reversal_or_out_of_order": {
+      "status": "none_detected",
+      "evidence": "早餐敲打后回办公室授课，策略讨论结束于未执行状态，无跨章。"
+    },
+    "source_refs_boundary": {
+      "status": "verified",
+      "evidence": "候选卡 source_refs 与授权源 38904-38988 边界一致。"
+    }
+  },
+  "candidate_card_gaps": [
+    "首轮 chapter_card 仍是章名驱动的通用占位，未准确记录本章主动选择、具体阻力、行动/反应、收益/代价、关系与信息变化、章末状态、下一压力、知情范围。"
+  ],
+  "primary_audit_notes": [
+    null
+  ],
+  "decision": {
+    "reason": "授权源边界闭合，原卡仍为章名驱动的泛化占位；独立复核补全事实字段并标记needs_revision，不修改原卡，不进入训练库。",
+    "source_conflict": false,
+    "failure": false
+  }
+}

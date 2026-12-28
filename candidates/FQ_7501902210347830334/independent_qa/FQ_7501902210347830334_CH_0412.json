@@ -1,0 +1,98 @@
+{
+  "qa_type": "independent_qa",
+  "qa_version": "independent_qa_v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0412",
+  "chapter_no": 412,
+  "chapter_title": "第412章 有成见",
+  "status": "needs_revision",
+  "training_eligible": false,
+  "original_card_untouched": true,
+  "source": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "line_range": [
+      38162,
+      38260
+    ],
+    "source_refs_boundary": {
+      "status": "verified",
+      "evidence": "章节首行为38162、末行为38260；候选卡 source_refs 与授权源 main blob 一致，范围未跨章。"
+    }
+  },
+  "compared_records": {
+    "candidate_card_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0412.json",
+    "candidate_card_baseline_commit": "6d0d202408e4353484776043eacc2094e05abedf",
+    "primary_audit_path": "candidates/FQ_7501902210347830334/semantic_review/chapter_audits/FQ_7501902210347830334_CH_0412.json",
+    "primary_audit_status": "primary_source_evidence_audit",
+    "primary_audit_semantic_match": "候选卡只保留章名驱动的泛化事件线，未记录本章具体选择、阻力、程序边界和未完成状态。",
+    "primary_audit_commit": "98750d88e326e9107e7f568250ee5cd0f12a9eea"
+  },
+  "field_evidence": {
+    "perspective_or_decision_owner": {
+      "status": "supported",
+      "evidence": "侯鹏／李修远／张兴东"
+    },
+    "protagonist_and_action": {
+      "status": "supported",
+      "evidence": "李修远不与侯鹏正面冲突，先接受书记安排、要求张兴东协助，再用称呼和措辞判断侯鹏是否有成见，并选择原田志军办公室。"
+    },
+    "obstacle_or_resistance": {
+      "status": "supported",
+      "evidence": "侯鹏连续使用旧称呼、保持镇长架子；乡镇书记对办公楼和三楼门禁有实际控制感，李修远尚无正式工作分工。"
+    },
+    "action_reaction": {
+      "status": "supported",
+      "evidence": "会议结束王启东离开；张兴国让其先安顿并汇报；李修远提醒侯鹏称呼修远，接受张兴东带看办公室，拒绝更换原办公室。"
+    },
+    "gain_cost": {
+      "status": "supported",
+      "evidence": "获得可用办公室和对办公层级、门禁、书记话语权的第一手信息；代价是确认自己是下属且暂时受书记/镇长安排。"
+    },
+    "relationship_change": {
+      "status": "supported",
+      "evidence": "侯鹏从礼貌转为可疑的成见信号；李修远与张兴东建立工作接触，但没有形成站队。"
+    },
+    "information_change": {
+      "status": "supported",
+      "evidence": "章末只是办公室落位和门禁解释，未完成宿舍、分工或项目授权；‘李秘’仍可能只是习惯称呼，不可直接定性为敌对。"
+    },
+    "ending_change": {
+      "status": "supported",
+      "evidence": "办公室确定在原田志军房间，侯鹏的成见留作隐性压力，工作分工未定。"
+    },
+    "next_pressure": {
+      "status": "supported",
+      "evidence": "下一压力是张兴东是否可靠、宿舍安顿和侯鹏不给具体工作的可能性；侯鹏知道李修远在观察，李修远只确认态度异常。"
+    },
+    "character_knowledge_scope": {
+      "status": "supported",
+      "evidence": "李修远知道自己是下属、侯鹏重复旧称呼；张兴东只知道服务安排和少量背景，不知道李修远已在试探联盟。"
+    },
+    "future_information_leakage": {
+      "status": "none_detected",
+      "evidence": "把侯鹏的称呼直接写成公开打压、把门禁写成针对李修远，或把办公室落位写成获得权力。"
+    },
+    "reversal_or_out_of_order": {
+      "status": "none_detected",
+      "evidence": "会议散场、汇报安排、楼层介绍、办公室开门按顺序发生，无倒置。"
+    },
+    "source_refs_boundary": {
+      "status": "verified",
+      "evidence": "候选卡 source_refs 与授权源 38162-38260 边界一致。"
+    }
+  },
+  "candidate_card_gaps": [
+    "首轮 chapter_card 仍是章名驱动的通用占位，未准确记录本章主动选择、具体阻力、行动/反应、收益/代价、关系与信息变化、章末状态、下一压力、知情范围。"
+  ],
+  "primary_audit_notes": [
+    null
+  ],
+  "decision": {
+    "reason": "授权源边界闭合，原卡仍为章名驱动的泛化占位；独立复核补全事实字段并标记needs_revision，不修改原卡，不进入训练库。",
+    "source_conflict": false,
+    "failure": false
+  }
+}

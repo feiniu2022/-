@@ -1,0 +1,98 @@
+{
+  "qa_type": "independent_qa",
+  "qa_version": "independent_qa_v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0411",
+  "chapter_no": 411,
+  "chapter_title": "第411章 麻雀虽小五脏俱全",
+  "status": "needs_revision",
+  "training_eligible": false,
+  "original_card_untouched": true,
+  "source": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "line_range": [
+      38071,
+      38161
+    ],
+    "source_refs_boundary": {
+      "status": "verified",
+      "evidence": "章节首行为38071、末行为38161；候选卡 source_refs 与授权源 main blob 一致，范围未跨章。"
+    }
+  },
+  "compared_records": {
+    "candidate_card_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0411.json",
+    "candidate_card_baseline_commit": "6d0d202408e4353484776043eacc2094e05abedf",
+    "primary_audit_path": "candidates/FQ_7501902210347830334/semantic_review/chapter_audits/FQ_7501902210347830334_CH_0411.json",
+    "primary_audit_status": "primary_source_evidence_audit",
+    "primary_audit_semantic_match": "候选卡只保留章名驱动的泛化事件线，未记录本章具体选择、阻力、程序边界和未完成状态。",
+    "primary_audit_commit": "98750d88e326e9107e7f568250ee5cd0f12a9eea"
+  },
+  "field_evidence": {
+    "perspective_or_decision_owner": {
+      "status": "supported",
+      "evidence": "李修远／中心镇党委会"
+    },
+    "protagonist_and_action": {
+      "status": "supported",
+      "evidence": "李修远接受公开任命并用就职讲话强调熟悉中心镇、带着煤林村任务而来，同时观察台下反应。"
+    },
+    "obstacle_or_resistance": {
+      "status": "supported",
+      "evidence": "年轻空降干部受到好奇、轻视和部分敌意；副镇长候选人仍需人大程序正式落位。"
+    },
+    "action_reaction": {
+      "status": "supported",
+      "evidence": "王启东宣读任命，李修远起立致意并发言；张兴国代表中心镇欢迎，台下礼仪性鼓掌。"
+    },
+    "gain_cost": {
+      "status": "supported",
+      "evidence": "获得常务副镇长岗位的公开落点和项目任务；代价是立刻暴露背景、年龄与政治目标，成为班子观察对象。"
+    },
+    "relationship_change": {
+      "status": "supported",
+      "evidence": "公开身份从县政府办秘书转成中心镇党委成员/副镇长候选人；张兴国、侯鹏开始评估其能力和背景，敌意尚停留在观察层。"
+    },
+    "information_change": {
+      "status": "supported",
+      "evidence": "任命已在会上宣布但人大正式选举未完成；煤林村是任务，不等于项目控制权已经交付。"
+    },
+    "ending_change": {
+      "status": "supported",
+      "evidence": "公开任命与讲话结束，李修远进入安顿阶段，项目与分工尚未落地。"
+    },
+    "next_pressure": {
+      "status": "supported",
+      "evidence": "下一压力是办公室安顿、分工谈判和项目权限争夺；李修远只看到会场表情，未掌握各人的完整关系网络。"
+    },
+    "character_knowledge_scope": {
+      "status": "supported",
+      "evidence": "李修远知道自己被任命、带项目且有人轻视；张兴国/侯鹏知道其县长背景和组织背书；台下多数只知道年轻空降。"
+    },
+    "future_information_leakage": {
+      "status": "none_detected",
+      "evidence": "把欢迎写成全镇认同或把项目主导权写成已经取得；把台下敌意写成公开反抗。"
+    },
+    "reversal_or_out_of_order": {
+      "status": "none_detected",
+      "evidence": "上任介绍、讲话、掌声与观察按正文顺序发生，无跨章。"
+    },
+    "source_refs_boundary": {
+      "status": "verified",
+      "evidence": "候选卡 source_refs 与授权源 38071-38161 边界一致。"
+    }
+  },
+  "candidate_card_gaps": [
+    "首轮 chapter_card 仍是章名驱动的通用占位，未准确记录本章主动选择、具体阻力、行动/反应、收益/代价、关系与信息变化、章末状态、下一压力、知情范围。"
+  ],
+  "primary_audit_notes": [
+    null
+  ],
+  "decision": {
+    "reason": "授权源边界闭合，原卡仍为章名驱动的泛化占位；独立复核补全事实字段并标记needs_revision，不修改原卡，不进入训练库。",
+    "source_conflict": false,
+    "failure": false
+  }
+}

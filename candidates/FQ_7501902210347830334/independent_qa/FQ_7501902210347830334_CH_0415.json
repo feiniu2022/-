@@ -1,0 +1,98 @@
+{
+  "qa_type": "independent_qa",
+  "qa_version": "independent_qa_v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0415",
+  "chapter_no": 415,
+  "chapter_title": "第415章 分工的考虑",
+  "status": "needs_revision",
+  "training_eligible": false,
+  "original_card_untouched": true,
+  "source": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "line_range": [
+      38443,
+      38545
+    ],
+    "source_refs_boundary": {
+      "status": "verified",
+      "evidence": "章节首行为38443、末行为38545；候选卡 source_refs 与授权源 main blob 一致，范围未跨章。"
+    }
+  },
+  "compared_records": {
+    "candidate_card_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0415.json",
+    "candidate_card_baseline_commit": "6d0d202408e4353484776043eacc2094e05abedf",
+    "primary_audit_path": "candidates/FQ_7501902210347830334/semantic_review/chapter_audits/FQ_7501902210347830334_CH_0415.json",
+    "primary_audit_status": "primary_source_evidence_audit",
+    "primary_audit_semantic_match": "候选卡只保留章名驱动的泛化事件线，未记录本章具体选择、阻力、程序边界和未完成状态。",
+    "primary_audit_commit": "98750d88e326e9107e7f568250ee5cd0f12a9eea"
+  },
+  "field_evidence": {
+    "perspective_or_decision_owner": {
+      "status": "supported",
+      "evidence": "李修远／侯鹏／张兴国／王志涛"
+    },
+    "protagonist_and_action": {
+      "status": "supported",
+      "evidence": "李修远与王志涛吃饭并要求其带回车辆，接受张兴东陪同；暗中通过侯鹏与王志行的饭局得知分工将被拖延，并把煤林村项目看成唯一可压住他的口子。"
+    },
+    "obstacle_or_resistance": {
+      "status": "supported",
+      "evidence": "侯鹏不能不给常务副镇长分工，却想用‘熟悉环境’和项目名义限制其权力；王志行等人觊觎项目利益。"
+    },
+    "action_reaction": {
+      "status": "supported",
+      "evidence": "张兴东因李修远拉住同行而被迫公开靠近；侯鹏向王志行说明不宜无理由压制，只想用煤林村项目限制其他分工。"
+    },
+    "gain_cost": {
+      "status": "supported",
+      "evidence": "获得侯鹏阵营的分工逻辑和项目利益图景（读者/旁观叙事层面）；代价是确认对手会以规则包装限制，无法靠一次谈话解决。"
+    },
+    "relationship_change": {
+      "status": "supported",
+      "evidence": "李修远与张兴东的公开接触增加；侯鹏、王志行形成限制策略，但尚未正式执行；王志涛仍无权威。"
+    },
+    "information_change": {
+      "status": "supported",
+      "evidence": "侯鹏的限制意图尚在私下讨论，李修远本章未听见；煤林村项目也未正式交给他。"
+    },
+    "ending_change": {
+      "status": "supported",
+      "evidence": "侯鹏阵营决定以项目作为限制工具，党委会讨论分工迫在眉睫。"
+    },
+    "next_pressure": {
+      "status": "supported",
+      "evidence": "下一压力是党委会讨论分工和项目；侯鹏知道县里不会容忍完全不给分工，但李修远尚不知道其私下方案。"
+    },
+    "character_knowledge_scope": {
+      "status": "supported",
+      "evidence": "侯鹏/王志行知道项目利益与分工策略；张兴东只知道同行可能造成站队误会；李修远只感到拖延，不知饭局细节。"
+    },
+    "future_information_leakage": {
+      "status": "none_detected",
+      "evidence": "把私下饭局的策略当成已生效分工，或把项目利益讨论写成已经挪款。"
+    },
+    "reversal_or_out_of_order": {
+      "status": "none_detected",
+      "evidence": "食堂同行、饭局谈分工和限制意图按场景顺序出现，无跨章。"
+    },
+    "source_refs_boundary": {
+      "status": "verified",
+      "evidence": "候选卡 source_refs 与授权源 38443-38545 边界一致。"
+    }
+  },
+  "candidate_card_gaps": [
+    "首轮 chapter_card 仍是章名驱动的通用占位，未准确记录本章主动选择、具体阻力、行动/反应、收益/代价、关系与信息变化、章末状态、下一压力、知情范围。"
+  ],
+  "primary_audit_notes": [
+    null
+  ],
+  "decision": {
+    "reason": "授权源边界闭合，原卡仍为章名驱动的泛化占位；独立复核补全事实字段并标记needs_revision，不修改原卡，不进入训练库。",
+    "source_conflict": false,
+    "failure": false
+  }
+}

@@ -1,0 +1,98 @@
+{
+  "qa_type": "independent_qa",
+  "qa_version": "independent_qa_v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0427",
+  "chapter_no": 427,
+  "chapter_title": "第427章 苏子莹",
+  "status": "needs_revision",
+  "training_eligible": false,
+  "original_card_untouched": true,
+  "source": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "line_range": [
+      39523,
+      39613
+    ],
+    "source_refs_boundary": {
+      "status": "verified",
+      "evidence": "章节首行为39523、末行为39613；候选卡 source_refs 与授权源 main blob 一致，范围未跨章。"
+    }
+  },
+  "compared_records": {
+    "candidate_card_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0427.json",
+    "candidate_card_baseline_commit": "98750d88e326e9107e7f568250ee5cd0f12a9eea",
+    "primary_audit_path": "candidates/FQ_7501902210347830334/semantic_review/chapter_audits/FQ_7501902210347830334_CH_0427.json",
+    "primary_audit_status": "primary_source_evidence_audit",
+    "primary_audit_semantic_match": "候选卡只保留章名驱动的泛化事件线，未记录本章具体选择、阻力、程序边界和未完成状态。",
+    "primary_audit_commit": "c98e384715b647c5a8235ca395b9794909dcdf8b"
+  },
+  "field_evidence": {
+    "perspective_or_decision_owner": {
+      "status": "supported",
+      "evidence": "李修远／苏子莹／张兴东"
+    },
+    "protagonist_and_action": {
+      "status": "supported",
+      "evidence": "李修远主持分管部门见面会但刻意只听汇报、不公布项目办公室人选；次日晨练遇到苏子莹时说明自己是镇政府人员并尊重学校规则。"
+    },
+    "obstacle_or_resistance": {
+      "status": "supported",
+      "evidence": "他需要先摸清人员再动手，不能把偶遇的支教老师关系误当资源；苏子莹对陌生男性进入操场保持警惕。"
+    },
+    "action_reaction": {
+      "status": "supported",
+      "evidence": "李修远选择延迟抽调、让各部门先暴露情况；面对苏子莹，他解释来源并准备在不允许时离开，苏子莹确认可以锻炼。"
+    },
+    "gain_cost": {
+      "status": "supported",
+      "evidence": "获得各部门初步汇报和对苏子莹身份的印象；代价是项目办公室仍无进展，偶遇只建立了礼貌接触。"
+    },
+    "relationship_change": {
+      "status": "supported",
+      "evidence": "王志涛期待被抽调但暂未得到承诺；李修远与苏子莹只有一次短暂对话，没有恋爱或利益关系。"
+    },
+    "information_change": {
+      "status": "supported",
+      "evidence": "晨练和座谈发生在后续学校正式接待前；苏子莹是支教老师的推测，需到学校通知才确认。"
+    },
+    "ending_change": {
+      "status": "supported",
+      "evidence": "见面会未宣布抽调，苏子莹与李修远仅完成礼貌接触，学校座谈将发生。"
+    },
+    "next_pressure": {
+      "status": "supported",
+      "evidence": "下一压力是支教老师座谈和学校如何迎接；李修远知道自己未公布人选，苏子莹只知道他在镇政府工作。"
+    },
+    "character_knowledge_scope": {
+      "status": "supported",
+      "evidence": "李修远知道会议未定人选和操场门情况；苏子莹不知道他的政治计划，只确认其身份和礼貌；部门人员只知道等待。"
+    },
+    "future_information_leakage": {
+      "status": "none_detected",
+      "evidence": "把偶遇写成建立亲密关系，把苏子莹身份提前写成正式任职确认，或把见面会写成项目办公室成立。"
+    },
+    "reversal_or_out_of_order": {
+      "status": "none_detected",
+      "evidence": "见面会、延迟抽调、次日晨练和偶遇按顺序发生，无跨章。"
+    },
+    "source_refs_boundary": {
+      "status": "verified",
+      "evidence": "候选卡 source_refs 与授权源 39523-39613 边界一致。"
+    }
+  },
+  "candidate_card_gaps": [
+    "首轮 chapter_card 仍是章名驱动的通用占位，未准确记录本章主动选择、具体阻力、行动/反应、收益/代价、关系与信息变化、章末状态、下一压力、知情范围。"
+  ],
+  "primary_audit_notes": [
+    null
+  ],
+  "decision": {
+    "reason": "授权源边界闭合，原卡仍为章名驱动的泛化占位；独立复核补全事实字段并标记needs_revision，不修改原卡，不进入训练库。",
+    "source_conflict": false,
+    "failure": false
+  }
+}
