@@ -1,5 +1,5 @@
 {
-  "schema_version": "book_manifest.semantic_primary.v1",
+  "schema_version": "book_manifest.semantic_primary.v2",
   "book_id": "FQ_7212512693792541734",
   "title": "官场之绝对权力",
   "catalog_title": "宦海官途",
@@ -21,17 +21,20 @@
     "existing_checkpoint": "checkpoint_structural.json"
   },
   "semantic_primary_layer": {
-    "reviewed_chapters": 60,
+    "reviewed_chapters": 80,
     "semantic_cards": [
       "semantic_review/first30_semantic_cards.jsonl",
       "semantic_review/semantic_cards_0031_0045.jsonl",
-      "semantic_review/semantic_cards_0046_0060.jsonl"
+      "semantic_review/semantic_cards_0046_0060.jsonl",
+      "semantic_review/semantic_cards_0061_0075.jsonl",
+      "semantic_review/semantic_cards_0076_0080.jsonl"
     ],
     "stage_cards": [
-      "semantic_review/semantic_stage_cards_0031_0060.jsonl"
+      "semantic_review/semantic_stage_cards_0031_0060.jsonl",
+      "semantic_review/semantic_stage_cards_0061_0080.jsonl"
     ],
     "failed_chapters": 0,
-    "review_status": "partial_source_grounded_primary_through_60",
+    "review_status": "partial_source_grounded_primary_through_80",
     "independent_review": "pending"
   },
   "metadata_conflicts": [
