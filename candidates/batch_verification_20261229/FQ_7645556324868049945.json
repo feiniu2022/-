@@ -1,0 +1,78 @@
+{
+  "schema_version": "book_verification.v1",
+  "verification_run_id": "batch_verification_20261229",
+  "source_repository": "feiniu2022/fanqie-novel-fulltext",
+  "source_ref": "main",
+  "candidate_repository": "feiniu2022/-",
+  "target_branch": "batch-verification-20261229",
+  "training_eligible": false,
+  "book_id": "FQ_7645556324868049945",
+  "identity": {
+    "catalog_title": "穿书反派，把阴湿女主养成病娇了",
+    "source_title": "穿书反派，把阴湿女主养成病娇了",
+    "author": "二次元的猫",
+    "source_path": "fulltext/read_urban_daily_都市日常/07_穿书反派，把阴湿女主养成病娇了_7645556324868049945.txt",
+    "source_blob_sha": "55ff33f1770bdabaa2d2eb546428e0de4b9931f5",
+    "source_bytes": 2084547
+  },
+  "source": {
+    "ref": "main",
+    "status": "完结",
+    "header_chapters": 317,
+    "csv_chapters": 317,
+    "physical_headings": 317,
+    "unique_numbered_titles": 301,
+    "max_number": 312,
+    "missing_numbers": [
+      212,
+      213,
+      235,
+      242,
+      243,
+      244,
+      245,
+      246,
+      258,
+      273,
+      274
+    ],
+    "duplicate_group_count": 16,
+    "source_identity_match": true,
+    "source_blob_match": true
+  },
+  "candidate": {
+    "branch": "distill-book05-20261229",
+    "commit": "8a1adf3b7a2ea17bb2581ddb4680526c3666c231",
+    "paths": [
+      "candidates/FQ_7645556324868049945/metadata_audit_20261229.json",
+      "candidates/FQ_7645556324868049945/checkpoint_20261229.json",
+      "candidates/FQ_7645556324868049945/distillation_candidate_20261229.json"
+    ],
+    "source_coverage": "317/317 physical sections; full_blob_read_for_heading/body-char audit only",
+    "semantic_coverage": "0/317",
+    "duplicate_group_count": 16,
+    "missing_numbers": [
+      212,
+      213,
+      235,
+      242,
+      243,
+      244,
+      245,
+      246,
+      258,
+      273,
+      274
+    ],
+    "status": "completed_structural_needs_model_review",
+    "training_eligible": false,
+    "rights_review_required": true
+  },
+  "conflicts": [
+    "numbering disorder: 301 unique IDs over max declared 312",
+    "16 duplicate number groups produce 317 physical sections",
+    "11 missing numbers within 1..312"
+  ],
+  "disposition": "parked_numbering_conflict",
+  "verdict": "identity and physical-section count match 317, but numbering is materially disordered; preserve physical_seq and park. No semantic review."
+}
