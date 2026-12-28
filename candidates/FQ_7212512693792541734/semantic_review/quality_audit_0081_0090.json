@@ -1,0 +1,51 @@
+{
+  "schema_version": "semantic_review_report.v1",
+  "book_id": "FQ_7212512693792541734",
+  "scope": {
+    "chapters": "81-90",
+    "count": 10,
+    "source_repository": "feiniu2022/fanqie-novel-fulltext",
+    "source_ref": "5b1f8a5773e67ddb0aa11c18eef9ae29d080eef7",
+    "source_blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "existing_structural_cards_reused": true,
+    "structural_cards_regenerated": false
+  },
+  "review": {
+    "semantic_cards_written": 10,
+    "semantic_card_parts": [
+      "semantic_cards_0081_0085.jsonl",
+      "semantic_cards_0086_0090.jsonl"
+    ],
+    "stage_cards_written": 1,
+    "semantic_review_status": "completed_source_grounded_primary",
+    "reviewer": "subagent book01 semantic pass",
+    "model_identity": "not_asserted",
+    "independent_second_model_review": "pending",
+    "raw_text_copied": false
+  },
+  "audit": {
+    "structural_cards_with_semantic_audit": 10,
+    "structural_fidelity": "low_to_medium",
+    "common_defects": [
+      "generic template beats",
+      "generic conflict/ending/hook",
+      "underidentified participants",
+      "no causal chain",
+      "no explicit information changes"
+    ],
+    "high_priority": [
+      "chapters81-83李奶奶救助与橘子外销动机需独立核验",
+      "chapters84-88偷拍、同住及专访交换涉及同意边界，需人审",
+      "chapters89-90县乡人事调整与交通局拒签的程序责任链需独立核验"
+    ]
+  },
+  "coverage": {
+    "reviewed_in_batch": 10,
+    "failed": 0,
+    "book_semantic_reviewed_total": 90,
+    "remaining_chapters": 3542
+  },
+  "status": "partial_semantic_review_through_chapter90",
+  "next_step": "独立二审81-90；继续读取91-100后再更新，不得把单次语义主审视为训练合格。",
+  "updated_at": "2026-12-28T00:00:00Z"
+}
