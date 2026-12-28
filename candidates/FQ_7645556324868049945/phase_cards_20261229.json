@@ -1,0 +1,141 @@
+{
+  "book_id": "FQ_7645556324868049945",
+  "status": "candidate_structural",
+  "phases": [
+    {
+      "phase_id": "P01",
+      "physical_seq_start": 1,
+      "physical_seq_end": 31,
+      "title": "穿书与初始改命/邻居关系",
+      "source_refs": [
+        "physical_seq:1-31"
+      ],
+      "confidence": "low_structural",
+      "semantic_reviewed": false,
+      "training_eligible": false,
+      "notes": [
+        "候选阶段划分，需独立语义审核"
+      ]
+    },
+    {
+      "phase_id": "P02",
+      "physical_seq_start": 32,
+      "physical_seq_end": 71,
+      "title": "校园相处与关系升温",
+      "source_refs": [
+        "physical_seq:32-71"
+      ],
+      "confidence": "low_structural",
+      "semantic_reviewed": false,
+      "training_eligible": false,
+      "notes": [
+        "候选阶段划分，需独立语义审核"
+      ]
+    },
+    {
+      "phase_id": "P03",
+      "physical_seq_start": 72,
+      "physical_seq_end": 120,
+      "title": "剧情干预、家庭日常与病爱线",
+      "source_refs": [
+        "physical_seq:72-120"
+      ],
+      "confidence": "low_structural",
+      "semantic_reviewed": false,
+      "training_eligible": false,
+      "notes": [
+        "候选阶段划分，需独立语义审核"
+      ]
+    },
+    {
+      "phase_id": "P04",
+      "physical_seq_start": 121,
+      "physical_seq_end": 136,
+      "title": "关系异常、治疗与冲突",
+      "source_refs": [
+        "physical_seq:121-136"
+      ],
+      "confidence": "low_structural",
+      "semantic_reviewed": false,
+      "training_eligible": false,
+      "notes": [
+        "候选阶段划分，需独立语义审核"
+      ]
+    },
+    {
+      "phase_id": "P05",
+      "physical_seq_start": 137,
+      "physical_seq_end": 173,
+      "title": "暑期实践/志愿服务/关系深化",
+      "source_refs": [
+        "physical_seq:137-173"
+      ],
+      "confidence": "low_structural",
+      "semantic_reviewed": false,
+      "training_eligible": false,
+      "notes": [
+        "候选阶段划分，需独立语义审核"
+      ]
+    },
+    {
+      "phase_id": "P06",
+      "physical_seq_start": 174,
+      "physical_seq_end": 211,
+      "title": "家庭认亲、心理线、职场与竞争",
+      "source_refs": [
+        "physical_seq:174-211"
+      ],
+      "confidence": "low_structural",
+      "semantic_reviewed": false,
+      "training_eligible": false,
+      "notes": [
+        "候选阶段划分，需独立语义审核"
+      ]
+    },
+    {
+      "phase_id": "P07",
+      "physical_seq_start": 212,
+      "physical_seq_end": 240,
+      "title": "合作与外部危险（含源物理序213-214的重复112/113异常）",
+      "source_refs": [
+        "physical_seq:212-240"
+      ],
+      "confidence": "low_structural",
+      "semantic_reviewed": false,
+      "training_eligible": false,
+      "notes": [
+        "候选阶段划分，需独立语义审核"
+      ]
+    },
+    {
+      "phase_id": "P08",
+      "physical_seq_start": 241,
+      "physical_seq_end": 280,
+      "title": "毕业后生活、职业商业、调查/赌石",
+      "source_refs": [
+        "physical_seq:241-280"
+      ],
+      "confidence": "low_structural",
+      "semantic_reviewed": false,
+      "training_eligible": false,
+      "notes": [
+        "候选阶段划分，需独立语义审核"
+      ]
+    },
+    {
+      "phase_id": "P09",
+      "physical_seq_start": 281,
+      "physical_seq_end": 317,
+      "title": "对峙、分离复合、蜜月与婚礼完结",
+      "source_refs": [
+        "physical_seq:281-317"
+      ],
+      "confidence": "low_structural",
+      "semantic_reviewed": false,
+      "training_eligible": false,
+      "notes": [
+        "候选阶段划分，需独立语义审核"
+      ]
+    }
+  ]
+}
