@@ -1,0 +1,54 @@
+{
+  "schema_version": "book_verification.v1",
+  "verification_run_id": "batch_verification_20261229",
+  "source_repository": "feiniu2022/fanqie-novel-fulltext",
+  "source_ref": "main",
+  "candidate_repository": "feiniu2022/-",
+  "target_branch": "batch-verification-20261229",
+  "training_eligible": false,
+  "book_id": "FQ_7212512693792541734",
+  "identity": {
+    "catalog_title": "宦海官途",
+    "source_title": "官场之绝对权力",
+    "author": "风流小二",
+    "source_path": "fulltext/read_urban_daily_都市日常/06_宦海官途_7212512693792541734.txt",
+    "source_blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "source_bytes": 21361981
+  },
+  "source": {
+    "ref": "main",
+    "status": "连载",
+    "header_chapters": 3082,
+    "csv_chapters": 3629,
+    "parsed_chapters": 3632,
+    "number_range": "1-3632",
+    "missing_numbers": [],
+    "duplicate_numbers": [],
+    "source_identity_match": true,
+    "source_blob_match": true
+  },
+  "candidate": {
+    "branch": "distill-book02-20261228",
+    "commit": "d822b7dd60c3cc1be28da61833b4644499f4f2d6",
+    "paths": [
+      "candidates/FQ_7212512693792541734/book_manifest_structural.json",
+      "candidates/FQ_7212512693792541734/checkpoint.json",
+      "candidates/FQ_7212512693792541734/verification_report.json",
+      "metadata_audit/FQ_7212512693792541734.json"
+    ],
+    "pinned_source_ref": "5b1f8a5773e67ddb0aa11c18eef9ae29d080eef7",
+    "pinned_blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
+    "structural_coverage": "3632/3632",
+    "semantic_primary_audited": 0,
+    "independent_reviewed": 0,
+    "status": "structural_verified_semantic_pending",
+    "training_eligible": false
+  },
+  "conflicts": [
+    "title conflict: catalog 宦海官途 vs TXT 官场之绝对权力",
+    "chapter count conflict: TXT header 3082 vs CSV 3629 vs parsed 3632",
+    "source is serial/current snapshot; no final-completion inference"
+  ],
+  "disposition": "hold_structural_only",
+  "verdict": "identity and chapter boundaries agree with current main blob; no missing/duplicate numbered chapters. Candidate's completed labels are structural only, not semantic completion."
+}
