@@ -1,0 +1,96 @@
+{
+  "qa_type": "independent_qa",
+  "qa_version": "independent_qa_v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0432",
+  "chapter_no": 432,
+  "chapter_title": "第432章 这个主意好啊",
+  "status": "needs_revision",
+  "training_eligible": false,
+  "original_card_untouched": true,
+  "source": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "line_range": [
+      39978,
+      40062
+    ],
+    "source_refs_boundary": {
+      "status": "verified",
+      "evidence": "候选卡 source_refs 与授权源 main blob 的章节范围 39978-40062 一致；未发现跨章、倒置或章节身份冲突。"
+    }
+  },
+  "compared_records": {
+    "candidate_card_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0432.json",
+    "candidate_card_baseline_commit": "d9861152b41a8b28b1ec957e1ca88a442a489239",
+    "primary_audit_path": "candidates/FQ_7501902210347830334/semantic_review/chapter_audits/FQ_7501902210347830334_CH_0432.json",
+    "primary_audit_status": "primary_source_evidence_audit",
+    "primary_audit_semantic_match": "首轮卡仅为章名驱动的泛化占位；本独立 QA 依据授权源逐章补充具体动作、阻力、变化与知情边界。"
+  },
+  "field_evidence": {
+    "perspective_or_decision_owner": {
+      "status": "supported",
+      "evidence": "李修远／发言教师／皮楷／苏子莹／王怡"
+    },
+    "protagonist_and_action": {
+      "status": "supported",
+      "evidence": "主角提出由镇里联合煤矿、工厂给家长开会，并让技术员用实际收入说明读完初中和学技术的收益；随后肯定教师并要求校方重视，接受校园参观。"
+    },
+    "obstacle_or_resistance": {
+      "status": "supported",
+      "evidence": "必须在不额外拨款的情况下说服认为读书不如挖煤挣钱的家长；支教教师生活保障和教育管理仍待处理。"
+    },
+    "action_reaction": {
+      "status": "supported",
+      "evidence": "教师赞成方案并感谢主角，皮楷热烈响应；主角夸奖认真家访的教师并暗示校长培养他。"
+    },
+    "gain_cost": {
+      "status": "supported",
+      "evidence": "获得一个可执行的教育沟通方案和教师支持；代价是方案尚未组织实施，主角还要承担后续协调。"
+    },
+    "relationship_change": {
+      "status": "supported",
+      "evidence": "李修远与发言教师建立正向工作关系；皮楷更愿意配合；苏子莹对主角的反应和担当产生好奇，王怡开始核实他的身份。"
+    },
+    "information_change": {
+      "status": "supported",
+      "evidence": "会议解决思路已明确，学校参观完成；王怡得知他是刚任职的常务副镇长，但相亲关系的后续尚未展开。"
+    },
+    "ending_change": {
+      "status": "supported",
+      "evidence": "章末压力转向王怡与苏子莹对李修远身份的核实，以及教育方案的实际组织；不能把座谈会效果写成已完成。"
+    },
+    "next_pressure": {
+      "status": "supported",
+      "evidence": "李修远知道学校问题和支教生活需求；教师知道方案；苏子莹看到公开表现；王怡只从他人处核实任职信息。"
+    },
+    "character_knowledge_scope": {
+      "status": "supported",
+      "evidence": "不要把家长已经同意、项目已经执行、苏子莹已产生明确感情或王怡已后悔写成既成事实。"
+    },
+    "future_information_leakage": {
+      "status": "none_detected",
+      "evidence": "章节首尾为 39978–40062，先提出方案再参观、核实身份，顺序闭合。"
+    },
+    "reversal_or_out_of_order": {
+      "status": "none_detected"
+    },
+    "source_refs_boundary": {
+      "status": "verified",
+      "evidence": "章节首尾行 39978-40062 与授权源闭合，未跨章。"
+    }
+  },
+  "candidate_card_gaps": [
+    "首轮 chapter_card 仍为 chapter_goal／protagonist_choice／obstacle 等章名驱动的通用占位，未准确记录本章事实、状态变化、未完成项和角色知情范围。"
+  ],
+  "primary_audit_notes": [
+    null
+  ],
+  "decision": {
+    "reason": "授权源边界闭合；原卡为泛化占位。本独立 QA 仅新增事实候选并标记 needs_revision，不修改原卡、不进入训练库。",
+    "source_conflict": false,
+    "failure": false
+  }
+}

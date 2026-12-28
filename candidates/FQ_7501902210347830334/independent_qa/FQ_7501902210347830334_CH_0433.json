@@ -1,0 +1,97 @@
+{
+  "qa_type": "independent_qa",
+  "qa_version": "independent_qa_v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0433",
+  "chapter_no": 433,
+  "chapter_title": "第433章 你也没有看上人家",
+  "status": "needs_revision",
+  "training_eligible": false,
+  "original_card_untouched": true,
+  "source": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "line_range": [
+      40063,
+      40145
+    ],
+    "source_refs_boundary": {
+      "status": "verified",
+      "evidence": "候选卡 source_refs 与授权源 main blob 的章节范围 40063-40145 一致；未发现跨章、倒置或章节身份冲突。"
+    }
+  },
+  "compared_records": {
+    "candidate_card_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0433.json",
+    "candidate_card_baseline_commit": "d9861152b41a8b28b1ec957e1ca88a442a489239",
+    "primary_audit_path": "candidates/FQ_7501902210347830334/semantic_review/chapter_audits/FQ_7501902210347830334_CH_0433.json",
+    "primary_audit_status": "primary_source_evidence_audit",
+    "primary_audit_semantic_match": "首轮卡仅为章名驱动的泛化占位；本独立 QA 依据授权源逐章补充具体动作、阻力、变化与知情边界。"
+  },
+  "field_evidence": {
+    "perspective_or_decision_owner": {
+      "status": "supported",
+      "evidence": "李修远／王怡／苏子莹／张耀宗"
+    },
+    "protagonist_and_action": {
+      "status": "supported",
+      "evidence": "主角拒绝用身份给王怡额外照顾，离校前把已答应的教育活动交给张兴东；下午召见综治办主任张耀宗询问煤林村项目，并判断其含糊作风不能靠普通拉拢改变。"
+    },
+    "obstacle_or_resistance": {
+      "status": "supported",
+      "evidence": "王怡曾拒绝相亲且主角不愿主动攀关系；张耀宗对项目只说听领导安排、回避明确判断。"
+    },
+    "action_reaction": {
+      "status": "supported",
+      "evidence": "王怡与苏子莹讨论相亲误会；李修远完成学校查看、拒绝午饭并回镇，随后对张耀宗进行试探。"
+    },
+    "gain_cost": {
+      "status": "supported",
+      "evidence": "教育活动有了联系人；代价是张耀宗没有给出立场，主角必须另想办法促使其表态。"
+    },
+    "relationship_change": {
+      "status": "supported",
+      "evidence": "张兴东接下教育活动；主角与张耀宗的关系从礼貌接触转为观察和策略性对峙。"
+    },
+    "information_change": {
+      "status": "supported",
+      "evidence": "王怡确认李修远就是相亲对象；李修远确认张耀宗的回避模式，但没有得到项目实质方案。"
+    },
+    "ending_change": {
+      "status": "supported",
+      "evidence": "章末形成对张耀宗采取更强措施的意图，煤林村项目仍未启动执行。"
+    },
+    "next_pressure": {
+      "status": "supported",
+      "evidence": "下一压力是如何在不直接撕破脸的情况下逼张耀宗表态，并推动教育活动；不要把后续河堤表态提前。"
+    },
+    "character_knowledge_scope": {
+      "status": "supported",
+      "evidence": "李修远知道王怡身份、教育承诺和张耀宗的含糊态度；王怡、苏子莹只知道公开身份和相亲关系；张耀宗知道被试探，不知主角后续策略。"
+    },
+    "future_information_leakage": {
+      "status": "none_detected",
+      "evidence": "不要把张耀宗写成已经投靠、把王怡写成重新追求或把校园活动写成已完成。"
+    },
+    "reversal_or_out_of_order": {
+      "status": "none_detected",
+      "evidence": "章节首尾为 40063–40145，学校离开、工作试探和策略判断均在本章内，无跨章倒置。"
+    },
+    "source_refs_boundary": {
+      "status": "verified",
+      "evidence": "章节首尾行 40063-40145 与授权源闭合，未跨章。"
+    }
+  },
+  "candidate_card_gaps": [
+    "首轮 chapter_card 仍为 chapter_goal／protagonist_choice／obstacle 等章名驱动的通用占位，未准确记录本章事实、状态变化、未完成项和角色知情范围。"
+  ],
+  "primary_audit_notes": [
+    null
+  ],
+  "decision": {
+    "reason": "授权源边界闭合；原卡为泛化占位。本独立 QA 仅新增事实候选并标记 needs_revision，不修改原卡、不进入训练库。",
+    "source_conflict": false,
+    "failure": false
+  }
+}

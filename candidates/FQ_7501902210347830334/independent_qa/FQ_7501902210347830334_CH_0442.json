@@ -1,0 +1,96 @@
+{
+  "qa_type": "independent_qa",
+  "qa_version": "independent_qa_v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0442",
+  "chapter_no": 442,
+  "chapter_title": "第442章 好欺负",
+  "status": "needs_revision",
+  "training_eligible": false,
+  "original_card_untouched": true,
+  "source": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "line_range": [
+      40906,
+      40998
+    ],
+    "source_refs_boundary": {
+      "status": "verified",
+      "evidence": "候选卡 source_refs 与授权源 main blob 的章节范围 40906-40998 一致；未发现跨章、倒置或章节身份冲突。"
+    }
+  },
+  "compared_records": {
+    "candidate_card_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0442.json",
+    "candidate_card_baseline_commit": "d9861152b41a8b28b1ec957e1ca88a442a489239",
+    "primary_audit_path": "candidates/FQ_7501902210347830334/semantic_review/chapter_audits/FQ_7501902210347830334_CH_0442.json",
+    "primary_audit_status": "primary_source_evidence_audit",
+    "primary_audit_semantic_match": "首轮卡仅为章名驱动的泛化占位；本独立 QA 依据授权源逐章补充具体动作、阻力、变化与知情边界。"
+  },
+  "field_evidence": {
+    "perspective_or_decision_owner": {
+      "status": "supported",
+      "evidence": "侯鹏／王志行／张耀宗／李修远"
+    },
+    "protagonist_and_action": {
+      "status": "supported",
+      "evidence": "侯鹏拒绝替王志行收拾面子，转而允许从综治办抽调；王志行向张耀宗要走三人，李修远听闻后只以玩笑方式提醒王志涛不要越权。"
+    },
+    "obstacle_or_resistance": {
+      "status": "supported",
+      "evidence": "王志行被程序拖住后想向侯鹏告状；综治办本就人少，抽走三名正式科员会令张耀宗几乎独自工作。"
+    },
+    "action_reaction": {
+      "status": "supported",
+      "evidence": "侯鹏让王志行改从综治办抽调，张耀宗被迫答应；李修远得知后没有马上出面，只考虑如何敲打张耀宗并答应晚上为王志涛撑场。"
+    },
+    "gain_cost": {
+      "status": "supported",
+      "evidence": "王志行完成了补贴任务的人手调配，但综治办工作能力被削弱；代价是张耀宗被迫卷入政治选择。"
+    },
+    "relationship_change": {
+      "status": "supported",
+      "evidence": "张耀宗被当成易于施压的对象；李修远与王志涛关系继续靠拢，侯鹏开始重新评估王志行。"
+    },
+    "information_change": {
+      "status": "supported",
+      "evidence": "三名人员被带走、综治办只剩少数人是本章已发生结果；李修远仍未正式批准或否决抽调。"
+    },
+    "ending_change": {
+      "status": "supported",
+      "evidence": "章末压力是综治办如何继续工作以及李修远如何处理分管权限，不能把敲打写成已完成。"
+    },
+    "next_pressure": {
+      "status": "supported",
+      "evidence": "侯鹏和王志行知道抽调安排；张耀宗知道人手被带走；李修远从王志涛处得知情况，但未向张耀宗发出正式指令。"
+    },
+    "character_knowledge_scope": {
+      "status": "supported",
+      "evidence": "不要把综治办写成已经停摆或把李修远的后续谈话提前成处分。"
+    },
+    "future_information_leakage": {
+      "status": "none_detected",
+      "evidence": "章节首尾为 40906–40998，侯鹏决策、抽调和李修远获悉按因果顺序闭合。"
+    },
+    "reversal_or_out_of_order": {
+      "status": "none_detected"
+    },
+    "source_refs_boundary": {
+      "status": "verified",
+      "evidence": "章节首尾行 40906-40998 与授权源闭合，未跨章。"
+    }
+  },
+  "candidate_card_gaps": [
+    "首轮 chapter_card 仍为 chapter_goal／protagonist_choice／obstacle 等章名驱动的通用占位，未准确记录本章事实、状态变化、未完成项和角色知情范围。"
+  ],
+  "primary_audit_notes": [
+    null
+  ],
+  "decision": {
+    "reason": "授权源边界闭合；原卡为泛化占位。本独立 QA 仅新增事实候选并标记 needs_revision，不修改原卡、不进入训练库。",
+    "source_conflict": false,
+    "failure": false
+  }
+}

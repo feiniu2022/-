@@ -1,0 +1,96 @@
+{
+  "qa_type": "independent_qa",
+  "qa_version": "independent_qa_v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0439",
+  "chapter_no": 439,
+  "chapter_title": "第439章 温润如玉",
+  "status": "needs_revision",
+  "training_eligible": false,
+  "original_card_untouched": true,
+  "source": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "line_range": [
+      40633,
+      40721
+    ],
+    "source_refs_boundary": {
+      "status": "verified",
+      "evidence": "候选卡 source_refs 与授权源 main blob 的章节范围 40633-40721 一致；未发现跨章、倒置或章节身份冲突。"
+    }
+  },
+  "compared_records": {
+    "candidate_card_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0439.json",
+    "candidate_card_baseline_commit": "d9861152b41a8b28b1ec957e1ca88a442a489239",
+    "primary_audit_path": "candidates/FQ_7501902210347830334/semantic_review/chapter_audits/FQ_7501902210347830334_CH_0439.json",
+    "primary_audit_status": "primary_source_evidence_audit",
+    "primary_audit_semantic_match": "首轮卡仅为章名驱动的泛化占位；本独立 QA 依据授权源逐章补充具体动作、阻力、变化与知情边界。"
+  },
+  "field_evidence": {
+    "perspective_or_decision_owner": {
+      "status": "supported",
+      "evidence": "李修远／苏子莹／王志涛／王志行"
+    },
+    "protagonist_and_action": {
+      "status": "supported",
+      "evidence": "主角与苏子莹晨练交谈后，在种粮补贴收尾任务上让王志涛以“先请示分管领导”暂缓抽调，借程序保住经发办自主权。"
+    },
+    "obstacle_or_resistance": {
+      "status": "supported",
+      "evidence": "四个村的补贴登记尚未完成，王志行奉命抽调经发办两人；王志涛过去习惯被抽调，缺乏正面拒绝的底气。"
+    },
+    "action_reaction": {
+      "status": "supported",
+      "evidence": "李修远给出模糊但合规的请示口径，王志涛照做；王志行随后直接到办公室和主角交涉，主角答应原则上的配合但没有立即出人。"
+    },
+    "gain_cost": {
+      "status": "supported",
+      "evidence": "经发办暂时避免立即抽调并学会程序性防守；代价是王志行可能把任务责任继续上推，冲突尚未结束。"
+    },
+    "relationship_change": {
+      "status": "supported",
+      "evidence": "王志涛开始把主角视为策略导师；苏子莹只感知其温和自律；王志行确认主角是阻力来源但尚未得到明确拒绝。"
+    },
+    "information_change": {
+      "status": "supported",
+      "evidence": "补贴任务、抽调要求和程序拖延已发生；经发办最终出人数量仍未知。"
+    },
+    "ending_change": {
+      "status": "supported",
+      "evidence": "章末王志行等待答复，主角的明确安排尚未给出，下一压力是如何收束抽调责任。"
+    },
+    "next_pressure": {
+      "status": "supported",
+      "evidence": "李修远、王志涛知道请示口径；王志行知道自己被要求等待；苏子莹只知道晨练互动，不知镇内冲突。"
+    },
+    "character_knowledge_scope": {
+      "status": "supported",
+      "evidence": "不要把经发办写成已经拒绝任务或把四村补贴写成已完成；不要把苏子莹对主角的好感升级为恋爱。"
+    },
+    "future_information_leakage": {
+      "status": "none_detected",
+      "evidence": "章节首尾为 40633–40721，晨练、补贴会议与抽调冲突按顺序推进。"
+    },
+    "reversal_or_out_of_order": {
+      "status": "none_detected"
+    },
+    "source_refs_boundary": {
+      "status": "verified",
+      "evidence": "章节首尾行 40633-40721 与授权源闭合，未跨章。"
+    }
+  },
+  "candidate_card_gaps": [
+    "首轮 chapter_card 仍为 chapter_goal／protagonist_choice／obstacle 等章名驱动的通用占位，未准确记录本章事实、状态变化、未完成项和角色知情范围。"
+  ],
+  "primary_audit_notes": [
+    null
+  ],
+  "decision": {
+    "reason": "授权源边界闭合；原卡为泛化占位。本独立 QA 仅新增事实候选并标记 needs_revision，不修改原卡、不进入训练库。",
+    "source_conflict": false,
+    "failure": false
+  }
+}

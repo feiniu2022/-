@@ -1,0 +1,96 @@
+{
+  "qa_type": "independent_qa",
+  "qa_version": "independent_qa_v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0447",
+  "chapter_no": 447,
+  "chapter_title": "第447章 前后呼应上了",
+  "status": "needs_revision",
+  "training_eligible": false,
+  "original_card_untouched": true,
+  "source": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "line_range": [
+      41351,
+      41431
+    ],
+    "source_refs_boundary": {
+      "status": "verified",
+      "evidence": "候选卡 source_refs 与授权源 main blob 的章节范围 41351-41431 一致；未发现跨章、倒置或章节身份冲突。"
+    }
+  },
+  "compared_records": {
+    "candidate_card_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0447.json",
+    "candidate_card_baseline_commit": "d9861152b41a8b28b1ec957e1ca88a442a489239",
+    "primary_audit_path": "candidates/FQ_7501902210347830334/semantic_review/chapter_audits/FQ_7501902210347830334_CH_0447.json",
+    "primary_audit_status": "primary_source_evidence_audit",
+    "primary_audit_semantic_match": "首轮卡仅为章名驱动的泛化占位；本独立 QA 依据授权源逐章补充具体动作、阻力、变化与知情边界。"
+  },
+  "field_evidence": {
+    "perspective_or_decision_owner": {
+      "status": "supported",
+      "evidence": "李修远／张耀宗／王志涛／周毅／张兴国／侯鹏"
+    },
+    "protagonist_and_action": {
+      "status": "supported",
+      "evidence": "主角带三人考察煤林村并讲解清淤、梯田、农家乐、光伏滴灌和煤渣山治理蓝图；临走时提醒张耀宗未带综治办同事，安排周毅去补位并要求张耀宗找办公室。"
+    },
+    "obstacle_or_resistance": {
+      "status": "supported",
+      "evidence": "张耀宗此前被抽走三名科员且没有提前告知，想保持回避；主角用“给面子/帮忙”的方式既敲打又保护他。"
+    },
+    "action_reaction": {
+      "status": "supported",
+      "evidence": "张耀宗接受提醒和周毅支援，王志涛负责下午整理名单，牌子和开会地点被交代，周毅答应到综治办干活。"
+    },
+    "gain_cost": {
+      "status": "supported",
+      "evidence": "项目蓝图从口头设想变成现场分工；代价是张耀宗被纳入主角的执行链，原有中立空间明显缩小。"
+    },
+    "relationship_change": {
+      "status": "supported",
+      "evidence": "张耀宗从有限支持转为被动配合；王志涛和周毅承担具体组织任务；张兴国、侯鹏从消息中得知项目启动。"
+    },
+    "information_change": {
+      "status": "supported",
+      "evidence": "已形成名单整理、挂牌和周一会议的待办，但未完成挂牌、正式通知或会议。"
+    },
+    "ending_change": {
+      "status": "supported",
+      "evidence": "下一压力是发名单、定地点、召开周一会议，以及侯鹏可能利用财政资金制造阻力。"
+    },
+    "next_pressure": {
+      "status": "supported",
+      "evidence": "现场四人知道蓝图和支援安排；张兴国、侯鹏只通过消息知道项目启动和抽调，不知道所有现场谈话细节。"
+    },
+    "character_knowledge_scope": {
+      "status": "supported",
+      "evidence": "不要把办公室已挂牌、会议已召开或财政资金已被挪用写成结果；不要把张耀宗写成主动归队。"
+    },
+    "future_information_leakage": {
+      "status": "none_detected",
+      "evidence": "章节首尾为 41351–41431，现场考察后车上交办按顺序闭合。"
+    },
+    "reversal_or_out_of_order": {
+      "status": "none_detected"
+    },
+    "source_refs_boundary": {
+      "status": "verified",
+      "evidence": "章节首尾行 41351-41431 与授权源闭合，未跨章。"
+    }
+  },
+  "candidate_card_gaps": [
+    "首轮 chapter_card 仍为 chapter_goal／protagonist_choice／obstacle 等章名驱动的通用占位，未准确记录本章事实、状态变化、未完成项和角色知情范围。"
+  ],
+  "primary_audit_notes": [
+    null
+  ],
+  "decision": {
+    "reason": "授权源边界闭合；原卡为泛化占位。本独立 QA 仅新增事实候选并标记 needs_revision，不修改原卡、不进入训练库。",
+    "source_conflict": false,
+    "failure": false
+  }
+}

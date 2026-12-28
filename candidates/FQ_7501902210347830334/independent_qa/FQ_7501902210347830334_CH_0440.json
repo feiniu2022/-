@@ -1,0 +1,96 @@
+{
+  "qa_type": "independent_qa",
+  "qa_version": "independent_qa_v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0440",
+  "chapter_no": 440,
+  "chapter_title": "第440章 看人下菜碟啊？",
+  "status": "needs_revision",
+  "training_eligible": false,
+  "original_card_untouched": true,
+  "source": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "line_range": [
+      40722,
+      40816
+    ],
+    "source_refs_boundary": {
+      "status": "verified",
+      "evidence": "候选卡 source_refs 与授权源 main blob 的章节范围 40722-40816 一致；未发现跨章、倒置或章节身份冲突。"
+    }
+  },
+  "compared_records": {
+    "candidate_card_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0440.json",
+    "candidate_card_baseline_commit": "d9861152b41a8b28b1ec957e1ca88a442a489239",
+    "primary_audit_path": "candidates/FQ_7501902210347830334/semantic_review/chapter_audits/FQ_7501902210347830334_CH_0440.json",
+    "primary_audit_status": "primary_source_evidence_audit",
+    "primary_audit_semantic_match": "首轮卡仅为章名驱动的泛化占位；本独立 QA 依据授权源逐章补充具体动作、阻力、变化与知情边界。"
+  },
+  "field_evidence": {
+    "perspective_or_decision_owner": {
+      "status": "supported",
+      "evidence": "王志涛／周毅／小刘／于少华／王志行"
+    },
+    "protagonist_and_action": {
+      "status": "supported",
+      "evidence": "经发办内部因抽调两人产生抱怨，周毅公开反驳于少华对王志涛的轻蔑，并主动带小刘表示愿意承担驻村录入任务。"
+    },
+    "obstacle_or_resistance": {
+      "status": "supported",
+      "evidence": "部门长期被当作抽调对象；于少华挑衅，周毅又担心王志涛和经发办失去主导权。"
+    },
+    "action_reaction": {
+      "status": "supported",
+      "evidence": "周毅从观望转为站到王志涛一边，带小刘去提出人选；王志涛尚未正式答复，王志行的任务压力仍在。"
+    },
+    "gain_cost": {
+      "status": "supported",
+      "evidence": "王志涛获得潜在的执行支持和威信；代价是周毅与于少华关系破裂，人员安排仍未落定。"
+    },
+    "relationship_change": {
+      "status": "supported",
+      "evidence": "周毅和小刘对王志涛的态度明显转向，办公室内“看人下菜碟”的权力观被公开点破。"
+    },
+    "information_change": {
+      "status": "supported",
+      "evidence": "已知经发办被要求出两人、周毅愿意去；李修远尚未在本章给出最终决定。"
+    },
+    "ending_change": {
+      "status": "supported",
+      "evidence": "章末压力是王志涛如何处理主动报名与上级抽调的冲突，不要把两人已下乡写成既成事实。"
+    },
+    "next_pressure": {
+      "status": "supported",
+      "evidence": "周毅、于少华知道办公室争执；王志涛知道两人主动来表态；李修远的策略只通过前章口径被间接影响，未在现场出现。"
+    },
+    "character_knowledge_scope": {
+      "status": "supported",
+      "evidence": "不要把周毅的主动承担写成已获得职务，也不要把王志行写成已拿到人员名单。"
+    },
+    "future_information_leakage": {
+      "status": "none_detected",
+      "evidence": "章节首尾为 40722–40816，争执、主动报名和待决的人事安排均在本章内。"
+    },
+    "reversal_or_out_of_order": {
+      "status": "none_detected"
+    },
+    "source_refs_boundary": {
+      "status": "verified",
+      "evidence": "章节首尾行 40722-40816 与授权源闭合，未跨章。"
+    }
+  },
+  "candidate_card_gaps": [
+    "首轮 chapter_card 仍为 chapter_goal／protagonist_choice／obstacle 等章名驱动的通用占位，未准确记录本章事实、状态变化、未完成项和角色知情范围。"
+  ],
+  "primary_audit_notes": [
+    null
+  ],
+  "decision": {
+    "reason": "授权源边界闭合；原卡为泛化占位。本独立 QA 仅新增事实候选并标记 needs_revision，不修改原卡、不进入训练库。",
+    "source_conflict": false,
+    "failure": false
+  }
+}

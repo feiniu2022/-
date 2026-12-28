@@ -1,0 +1,96 @@
+{
+  "qa_type": "independent_qa",
+  "qa_version": "independent_qa_v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0445",
+  "chapter_no": 445,
+  "chapter_title": "第445章 正式启动",
+  "status": "needs_revision",
+  "training_eligible": false,
+  "original_card_untouched": true,
+  "source": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "line_range": [
+      41183,
+      41269
+    ],
+    "source_refs_boundary": {
+      "status": "verified",
+      "evidence": "候选卡 source_refs 与授权源 main blob 的章节范围 41183-41269 一致；未发现跨章、倒置或章节身份冲突。"
+    }
+  },
+  "compared_records": {
+    "candidate_card_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0445.json",
+    "candidate_card_baseline_commit": "d9861152b41a8b28b1ec957e1ca88a442a489239",
+    "primary_audit_path": "candidates/FQ_7501902210347830334/semantic_review/chapter_audits/FQ_7501902210347830334_CH_0445.json",
+    "primary_audit_status": "primary_source_evidence_audit",
+    "primary_audit_semantic_match": "首轮卡仅为章名驱动的泛化占位；本独立 QA 依据授权源逐章补充具体动作、阻力、变化与知情边界。"
+  },
+  "field_evidence": {
+    "perspective_or_decision_owner": {
+      "status": "supported",
+      "evidence": "李修远／苏子莹／皮楷／张兴国／侯鹏／王志涛／张耀宗"
+    },
+    "protagonist_and_action": {
+      "status": "supported",
+      "evidence": "主角与苏子莹早餐后参加教育座谈，要求学校和煤矿、工厂一起劝阻学生辍学并考虑职业教育；随后在黑水河河堤宣布正式抽调人员、成立新农示范村指导小组并召开首次会议。"
+    },
+    "obstacle_or_resistance": {
+      "status": "supported",
+      "evidence": "家长想让学生提前挣钱，学校教育问题需要现实说服；煤林村项目还缺人员、办公室和执行链。"
+    },
+    "action_reaction": {
+      "status": "supported",
+      "evidence": "教育座谈落实了前章的沟通方案，主角又在河堤向王志涛、张耀宗说明项目使命和时间表。"
+    },
+    "gain_cost": {
+      "status": "supported",
+      "evidence": "教育线形成后续职业教育方向，项目从口头承诺转为组织启动；代价是要面对镇内人员调配和财政/权力阻力。"
+    },
+    "relationship_change": {
+      "status": "supported",
+      "evidence": "苏子莹看到主角在学校的工作方式；王志涛、张耀宗被纳入指导小组启动讨论，但正式名单尚未形成。"
+    },
+    "information_change": {
+      "status": "supported",
+      "evidence": "教育家长会和“正式启动”宣告已发生；项目成果、资金和人员名单仍是未来信息。"
+    },
+    "ending_change": {
+      "status": "supported",
+      "evidence": "章末压力是迅速抽调合适人员并在周一召开第一次会议，不能把办公室已挂牌写入本章。"
+    },
+    "next_pressure": {
+      "status": "supported",
+      "evidence": "李修远知道项目使命和教育安排；学校、教师和企业代表知道教育会谈内容；镇内其他领导对河堤决定的掌握程度要留到后文。"
+    },
+    "character_knowledge_scope": {
+      "status": "supported",
+      "evidence": "不要把学生已全部返校、示范村已建设或指导小组已完成挂牌写成结果。"
+    },
+    "future_information_leakage": {
+      "status": "none_detected",
+      "evidence": "章节首尾为 41183–41269，早餐、教育座谈、河堤宣告连续，组织落实留到 CH446–448。"
+    },
+    "reversal_or_out_of_order": {
+      "status": "none_detected"
+    },
+    "source_refs_boundary": {
+      "status": "verified",
+      "evidence": "章节首尾行 41183-41269 与授权源闭合，未跨章。"
+    }
+  },
+  "candidate_card_gaps": [
+    "首轮 chapter_card 仍为 chapter_goal／protagonist_choice／obstacle 等章名驱动的通用占位，未准确记录本章事实、状态变化、未完成项和角色知情范围。"
+  ],
+  "primary_audit_notes": [
+    null
+  ],
+  "decision": {
+    "reason": "授权源边界闭合；原卡为泛化占位。本独立 QA 仅新增事实候选并标记 needs_revision，不修改原卡、不进入训练库。",
+    "source_conflict": false,
+    "failure": false
+  }
+}

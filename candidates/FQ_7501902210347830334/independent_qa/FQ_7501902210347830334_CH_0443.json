@@ -1,0 +1,96 @@
+{
+  "qa_type": "independent_qa",
+  "qa_version": "independent_qa_v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0443",
+  "chapter_no": 443,
+  "chapter_title": "第443章 钱怎么花，您说了算",
+  "status": "needs_revision",
+  "training_eligible": false,
+  "original_card_untouched": true,
+  "source": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "line_range": [
+      40999,
+      41087
+    ],
+    "source_refs_boundary": {
+      "status": "verified",
+      "evidence": "候选卡 source_refs 与授权源 main blob 的章节范围 40999-41087 一致；未发现跨章、倒置或章节身份冲突。"
+    }
+  },
+  "compared_records": {
+    "candidate_card_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0443.json",
+    "candidate_card_baseline_commit": "d9861152b41a8b28b1ec957e1ca88a442a489239",
+    "primary_audit_path": "candidates/FQ_7501902210347830334/semantic_review/chapter_audits/FQ_7501902210347830334_CH_0443.json",
+    "primary_audit_status": "primary_source_evidence_audit",
+    "primary_audit_semantic_match": "首轮卡仅为章名驱动的泛化占位；本独立 QA 依据授权源逐章补充具体动作、阻力、变化与知情边界。"
+  },
+  "field_evidence": {
+    "perspective_or_decision_owner": {
+      "status": "supported",
+      "evidence": "李修远／王志涛／周毅／小刘／侯鹏／雷毅"
+    },
+    "protagonist_and_action": {
+      "status": "supported",
+      "evidence": "主角在饭局中给王志涛撑场并以副主任机会鼓励周毅、小刘；另一饭局上侯鹏要求财政所所长把新示范村资金先挪发教师工资。"
+    },
+    "obstacle_or_resistance": {
+      "status": "supported",
+      "evidence": "王志涛需要巩固新支持者；侯鹏缺财政，试图用项目资金牵制李修远，雷毅又受县局专款专用要求约束。"
+    },
+    "action_reaction": {
+      "status": "supported",
+      "evidence": "周毅、小刘接受主角的笼络；雷毅表面听从侯鹏但内心犹豫，专款是否实际挪用尚未确定。"
+    },
+    "gain_cost": {
+      "status": "supported",
+      "evidence": "李修远获得经发办两名年轻干事的初步支持；代价是财政资金被提出不当使用的风险进入主线。"
+    },
+    "relationship_change": {
+      "status": "supported",
+      "evidence": "周毅、小刘开始把李修远与王志涛视为共同领导；雷毅在侯鹏与县局之间保持表面服从、实际观望。"
+    },
+    "information_change": {
+      "status": "supported",
+      "evidence": "主角撑场和侯鹏提出挪款均已发生；资金尚未到账或发出，雷毅的执行态度只是私下计划。"
+    },
+    "ending_change": {
+      "status": "supported",
+      "evidence": "章末压力是资金到位后是否被挪用、李修远如何应对财政掣肘，不要把挪款结果提前。"
+    },
+    "next_pressure": {
+      "status": "supported",
+      "evidence": "两场饭局人物各自知道本场谈话；李修远不知道雷毅私下拒绝，雷毅也不知道李修远已在拉拢经发办。"
+    },
+    "character_knowledge_scope": {
+      "status": "supported",
+      "evidence": "不要把副主任任命、资金挪用、教师工资发放或项目受阻写成既成事实。"
+    },
+    "future_information_leakage": {
+      "status": "none_detected",
+      "evidence": "章节首尾为 40999–41087，两场饭局并行但信息不互通，无跨线倒置。"
+    },
+    "reversal_or_out_of_order": {
+      "status": "none_detected"
+    },
+    "source_refs_boundary": {
+      "status": "verified",
+      "evidence": "章节首尾行 40999-41087 与授权源闭合，未跨章。"
+    }
+  },
+  "candidate_card_gaps": [
+    "首轮 chapter_card 仍为 chapter_goal／protagonist_choice／obstacle 等章名驱动的通用占位，未准确记录本章事实、状态变化、未完成项和角色知情范围。"
+  ],
+  "primary_audit_notes": [
+    null
+  ],
+  "decision": {
+    "reason": "授权源边界闭合；原卡为泛化占位。本独立 QA 仅新增事实候选并标记 needs_revision，不修改原卡、不进入训练库。",
+    "source_conflict": false,
+    "failure": false
+  }
+}

@@ -1,0 +1,96 @@
+{
+  "qa_type": "independent_qa",
+  "qa_version": "independent_qa_v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0448",
+  "chapter_no": 448,
+  "chapter_title": "第448章 八点钟的会议",
+  "status": "needs_revision",
+  "training_eligible": false,
+  "original_card_untouched": true,
+  "source": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "line_range": [
+      41432,
+      41522
+    ],
+    "source_refs_boundary": {
+      "status": "verified",
+      "evidence": "候选卡 source_refs 与授权源 main blob 的章节范围 41432-41522 一致；未发现跨章、倒置或章节身份冲突。"
+    }
+  },
+  "compared_records": {
+    "candidate_card_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0448.json",
+    "candidate_card_baseline_commit": "d9861152b41a8b28b1ec957e1ca88a442a489239",
+    "primary_audit_path": "candidates/FQ_7501902210347830334/semantic_review/chapter_audits/FQ_7501902210347830334_CH_0448.json",
+    "primary_audit_status": "primary_source_evidence_audit",
+    "primary_audit_semantic_match": "首轮卡仅为章名驱动的泛化占位；本独立 QA 依据授权源逐章补充具体动作、阻力、变化与知情边界。"
+  },
+  "field_evidence": {
+    "perspective_or_decision_owner": {
+      "status": "supported",
+      "evidence": "李修远／王志涛／张兴国／侯鹏／张耀宗／王志涛"
+    },
+    "protagonist_and_action": {
+      "status": "supported",
+      "evidence": "主角审阅人员名单并要求党政办通知周一八点开会，暂不确定地点；张兴国把早到会议解读为权威安排，侯鹏则准备以项目款控制执行；指导小组办公室随后挂牌。"
+    },
+    "obstacle_or_resistance": {
+      "status": "supported",
+      "evidence": "人员抽调、会议地点和项目资金仍受镇内权力制衡，主角需要在张兴国和侯鹏的既有边界中建立节奏。"
+    },
+    "action_reaction": {
+      "status": "supported",
+      "evidence": "王志涛把名单交给张兴东通知，张耀宗找会议室并加装档案柜，办公室完成挂牌；侯鹏仍未参加会议且资金争夺未解决。"
+    },
+    "gain_cost": {
+      "status": "supported",
+      "evidence": "项目拥有明确会议时间和实体办公地点；代价是侯鹏准备以财政款卡住项目，张兴国可能介入并重新解释权力。"
+    },
+    "relationship_change": {
+      "status": "supported",
+      "evidence": "张兴国认可主角执行力但计划做总结性发言；侯鹏因未被通知而不满；张耀宗承担办公室落地。"
+    },
+    "information_change": {
+      "status": "supported",
+      "evidence": "会议时间已通知，地点先留待确定后落实；挂牌完成，但首次会议尚未召开。"
+    },
+    "ending_change": {
+      "status": "supported",
+      "evidence": "下一压力是周一八点会议的权力排序和财政资金，不要写成会议已经开完。"
+    },
+    "next_pressure": {
+      "status": "supported",
+      "evidence": "李修远、王志涛、张兴东、张耀宗知道通知和地点安排；张兴国、侯鹏各自基于消息形成判断，但不知道全部操作细节。"
+    },
+    "character_knowledge_scope": {
+      "status": "supported",
+      "evidence": "不要把侯鹏的挪款计划写成已执行，也不要把张兴国的总结发言写成已发生。"
+    },
+    "future_information_leakage": {
+      "status": "none_detected",
+      "evidence": "章节首尾为 41432–41522，通知、权力解读、挂牌和晚餐前收束连续。"
+    },
+    "reversal_or_out_of_order": {
+      "status": "none_detected"
+    },
+    "source_refs_boundary": {
+      "status": "verified",
+      "evidence": "章节首尾行 41432-41522 与授权源闭合，未跨章。"
+    }
+  },
+  "candidate_card_gaps": [
+    "首轮 chapter_card 仍为 chapter_goal／protagonist_choice／obstacle 等章名驱动的通用占位，未准确记录本章事实、状态变化、未完成项和角色知情范围。"
+  ],
+  "primary_audit_notes": [
+    null
+  ],
+  "decision": {
+    "reason": "授权源边界闭合；原卡为泛化占位。本独立 QA 仅新增事实候选并标记 needs_revision，不修改原卡、不进入训练库。",
+    "source_conflict": false,
+    "failure": false
+  }
+}

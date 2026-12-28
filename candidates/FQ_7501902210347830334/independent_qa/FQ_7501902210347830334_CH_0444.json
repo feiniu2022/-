@@ -1,0 +1,97 @@
+{
+  "qa_type": "independent_qa",
+  "qa_version": "independent_qa_v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0444",
+  "chapter_no": 444,
+  "chapter_title": "第444章 早餐",
+  "status": "needs_revision",
+  "training_eligible": false,
+  "original_card_untouched": true,
+  "source": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "line_range": [
+      41088,
+      41182
+    ],
+    "source_refs_boundary": {
+      "status": "verified",
+      "evidence": "候选卡 source_refs 与授权源 main blob 的章节范围 41088-41182 一致；未发现跨章、倒置或章节身份冲突。"
+    }
+  },
+  "compared_records": {
+    "candidate_card_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0444.json",
+    "candidate_card_baseline_commit": "d9861152b41a8b28b1ec957e1ca88a442a489239",
+    "primary_audit_path": "candidates/FQ_7501902210347830334/semantic_review/chapter_audits/FQ_7501902210347830334_CH_0444.json",
+    "primary_audit_status": "primary_source_evidence_audit",
+    "primary_audit_semantic_match": "首轮卡仅为章名驱动的泛化占位；本独立 QA 依据授权源逐章补充具体动作、阻力、变化与知情边界。"
+  },
+  "field_evidence": {
+    "perspective_or_decision_owner": {
+      "status": "supported",
+      "evidence": "李修远／苏子莹／侯鹏／雷毅"
+    },
+    "protagonist_and_action": {
+      "status": "supported",
+      "evidence": "主角与苏子莹晨练并接受早餐邀请；财政饭局后雷毅明确只会表面拖延，不会擅自挪用县局要求专款专用的项目资金。"
+    },
+    "obstacle_or_resistance": {
+      "status": "supported",
+      "evidence": "侯鹏要求先拿示范村拨款发教师工资；雷毅受垂直财政管理和局长交代约束，只能拖延应付。"
+    },
+    "action_reaction": {
+      "status": "supported",
+      "evidence": "雷毅对侯鹏口头答应、私下决定拖字诀；李修远与苏子莹在早餐店形成更自然的日常互动。"
+    },
+    "gain_cost": {
+      "status": "supported",
+      "evidence": "项目资金暂时保住专款边界，主角与苏子莹关系增加日常接触；代价是侯鹏仍可能施压，财政问题未解。"
+    },
+    "relationship_change": {
+      "status": "supported",
+      "evidence": "雷毅与侯鹏形成表面配合、实际保留；苏子莹与李修远开始有共同早餐，但没有明确关系表态。"
+    },
+    "information_change": {
+      "status": "supported",
+      "evidence": "雷毅的私下态度只有雷毅和副所长知道；李修远知道自己要推进项目，不知道这次饭局的细节。"
+    },
+    "ending_change": {
+      "status": "supported",
+      "evidence": "章末停在早餐和熟人误会，资金未挪、教师工资未发、感情未确认。"
+    },
+    "next_pressure": {
+      "status": "supported",
+      "evidence": "下一压力是教育座谈和煤林村项目执行；不要把雷毅拖延写成已经拒绝侯鹏。"
+    },
+    "character_knowledge_scope": {
+      "status": "supported",
+      "evidence": "李修远、苏子莹知道晨练和早餐；侯鹏知道自己提出了挪款；雷毅知道专款边界及私下拖延策略，彼此信息不共享。"
+    },
+    "future_information_leakage": {
+      "status": "none_detected",
+      "evidence": "不要把早餐误会写成恋爱关系，也不要把项目资金写成已安全落地或已被挪走。"
+    },
+    "reversal_or_out_of_order": {
+      "status": "none_detected",
+      "evidence": "章节首尾为 41088–41182，财政饭局后接晨练早餐，两条线各自闭合。"
+    },
+    "source_refs_boundary": {
+      "status": "verified",
+      "evidence": "章节首尾行 41088-41182 与授权源闭合，未跨章。"
+    }
+  },
+  "candidate_card_gaps": [
+    "首轮 chapter_card 仍为 chapter_goal／protagonist_choice／obstacle 等章名驱动的通用占位，未准确记录本章事实、状态变化、未完成项和角色知情范围。"
+  ],
+  "primary_audit_notes": [
+    null
+  ],
+  "decision": {
+    "reason": "授权源边界闭合；原卡为泛化占位。本独立 QA 仅新增事实候选并标记 needs_revision，不修改原卡、不进入训练库。",
+    "source_conflict": false,
+    "failure": false
+  }
+}

@@ -1,0 +1,96 @@
+{
+  "qa_type": "independent_qa",
+  "qa_version": "independent_qa_v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0441",
+  "chapter_no": 441,
+  "chapter_title": "第441章 畅快",
+  "status": "needs_revision",
+  "training_eligible": false,
+  "original_card_untouched": true,
+  "source": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "line_range": [
+      40817,
+      40905
+    ],
+    "source_refs_boundary": {
+      "status": "verified",
+      "evidence": "候选卡 source_refs 与授权源 main blob 的章节范围 40817-40905 一致；未发现跨章、倒置或章节身份冲突。"
+    }
+  },
+  "compared_records": {
+    "candidate_card_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0441.json",
+    "candidate_card_baseline_commit": "d9861152b41a8b28b1ec957e1ca88a442a489239",
+    "primary_audit_path": "candidates/FQ_7501902210347830334/semantic_review/chapter_audits/FQ_7501902210347830334_CH_0441.json",
+    "primary_audit_status": "primary_source_evidence_audit",
+    "primary_audit_semantic_match": "首轮卡仅为章名驱动的泛化占位；本独立 QA 依据授权源逐章补充具体动作、阻力、变化与知情边界。"
+  },
+  "field_evidence": {
+    "perspective_or_decision_owner": {
+      "status": "supported",
+      "evidence": "王志涛／王志行／李修远"
+    },
+    "protagonist_and_action": {
+      "status": "supported",
+      "evidence": "王志涛面对周毅主动分担而获得管理信心；李修远对王志行以“已知但待请示”的方式回应，随后避开当面确认，使王志行无法形成明确责任链。"
+    },
+    "obstacle_or_resistance": {
+      "status": "supported",
+      "evidence": "王志行拿侯鹏的命令逼迫出人，王志涛需要既不背锅又不公开顶撞；李修远不愿给出可被转述的直接拒绝。"
+    },
+    "action_reaction": {
+      "status": "supported",
+      "evidence": "周毅和小刘继续等待；王志行在王志涛、李修远办公室之间往返，最后意识到自己被程序拖住，李修远在别处与张兴东谈教育会谈。"
+    },
+    "gain_cost": {
+      "status": "supported",
+      "evidence": "王志涛第一次感到下属主动为领导分忧，王志行的面子受损；代价是抽调任务仍未解决。"
+    },
+    "relationship_change": {
+      "status": "supported",
+      "evidence": "王志涛对李修远的依赖和敬畏增加；王志行与李修远的直接对抗升级为程序博弈。"
+    },
+    "information_change": {
+      "status": "supported",
+      "evidence": "主角没有拒绝任务，只是没有给王志行一条可执行的即时通知；王志行没有拿到经发办人员。"
+    },
+    "ending_change": {
+      "status": "supported",
+      "evidence": "章末王志行只能吞下闷亏，后续可能向侯鹏告状或转向其他部门。"
+    },
+    "next_pressure": {
+      "status": "supported",
+      "evidence": "李修远知道自己在规避王志行；王志行知道被拖延但不知主角具体意图；张兴东只知道主角来讨论学校三方会谈。"
+    },
+    "character_knowledge_scope": {
+      "status": "supported",
+      "evidence": "不要把王志行已经被处分、侯鹏已支持李修远或经发办已正式免于抽调写成事实。"
+    },
+    "future_information_leakage": {
+      "status": "none_detected",
+      "evidence": "章节首尾为 40817–40905，王志行往返和主角避开确认按顺序闭合。"
+    },
+    "reversal_or_out_of_order": {
+      "status": "none_detected"
+    },
+    "source_refs_boundary": {
+      "status": "verified",
+      "evidence": "章节首尾行 40817-40905 与授权源闭合，未跨章。"
+    }
+  },
+  "candidate_card_gaps": [
+    "首轮 chapter_card 仍为 chapter_goal／protagonist_choice／obstacle 等章名驱动的通用占位，未准确记录本章事实、状态变化、未完成项和角色知情范围。"
+  ],
+  "primary_audit_notes": [
+    null
+  ],
+  "decision": {
+    "reason": "授权源边界闭合；原卡为泛化占位。本独立 QA 仅新增事实候选并标记 needs_revision，不修改原卡、不进入训练库。",
+    "source_conflict": false,
+    "failure": false
+  }
+}

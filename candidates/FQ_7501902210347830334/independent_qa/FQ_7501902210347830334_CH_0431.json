@@ -1,0 +1,97 @@
+{
+  "qa_type": "independent_qa",
+  "qa_version": "independent_qa_v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0431",
+  "chapter_no": 431,
+  "chapter_title": "第431章 小动作比学生上课都多",
+  "status": "needs_revision",
+  "training_eligible": false,
+  "original_card_untouched": true,
+  "source": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "line_range": [
+      39897,
+      39977
+    ],
+    "source_refs_boundary": {
+      "status": "verified",
+      "evidence": "候选卡 source_refs 与授权源 main blob 的章节范围 39897-39977 一致；未发现跨章、倒置或章节身份冲突。"
+    }
+  },
+  "compared_records": {
+    "candidate_card_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0431.json",
+    "candidate_card_baseline_commit": "d9861152b41a8b28b1ec957e1ca88a442a489239",
+    "primary_audit_path": "candidates/FQ_7501902210347830334/semantic_review/chapter_audits/FQ_7501902210347830334_CH_0431.json",
+    "primary_audit_status": "primary_source_evidence_audit",
+    "primary_audit_semantic_match": "首轮卡仅为章名驱动的泛化占位；本独立 QA 依据授权源逐章补充具体动作、阻力、变化与知情边界。"
+  },
+  "field_evidence": {
+    "perspective_or_decision_owner": {
+      "status": "supported",
+      "evidence": "李修远／年轻教师／皮楷／镇中学"
+    },
+    "protagonist_and_action": {
+      "status": "supported",
+      "evidence": "座谈会中主角主动请欲言又止的年轻教师说明困难，并承认学生辍学与地方经济、镇领导责任有关，没有用场面话回避。"
+    },
+    "obstacle_or_resistance": {
+      "status": "supported",
+      "evidence": "家长以煤矿收入为由要求三名学生退学且拒绝晚自习；校方原本只准备听好话，皮楷当场替主角减责。"
+    },
+    "action_reaction": {
+      "status": "supported",
+      "evidence": "教师把真实问题公开化，李修远承担责任，皮楷试图缓和；解决办法尚未提出或落地。"
+    },
+    "gain_cost": {
+      "status": "supported",
+      "evidence": "获得了教育线的真实需求入口；代价是主角在公开场合背负教育责任，会议气氛变得凝重。"
+    },
+    "relationship_change": {
+      "status": "supported",
+      "evidence": "教师看到主角允许说真话，但尚未形成正式承诺或站队。"
+    },
+    "information_change": {
+      "status": "supported",
+      "evidence": "教育观念、家庭收入和辍学风险成为已知问题；煤矿就业与晚自习限制已被提出。"
+    },
+    "ending_change": {
+      "status": "supported",
+      "evidence": "章末问题仍未解决，座谈会停在责任承认与讨论阶段。"
+    },
+    "next_pressure": {
+      "status": "supported",
+      "evidence": "下一压力是给家长一个可执行、能与挣钱比较的继续读书理由；不得把后章方案提前写入本章。"
+    },
+    "character_knowledge_scope": {
+      "status": "supported",
+      "evidence": "李修远、发言教师和皮楷知道辍学问题；学生家长的具体态度只由教师转述，苏子莹等旁观者看到公开发言。"
+    },
+    "future_information_leakage": {
+      "status": "none_detected",
+      "evidence": "不要把本章写成已召开矿企说明会、家长已改变或学生已回校。"
+    },
+    "reversal_or_out_of_order": {
+      "status": "none_detected",
+      "evidence": "章节首尾为 39897–39977，未跨入 CH432；问题提出后按公开座谈会顺序收束。"
+    },
+    "source_refs_boundary": {
+      "status": "verified",
+      "evidence": "章节首尾行 39897-39977 与授权源闭合，未跨章。"
+    }
+  },
+  "candidate_card_gaps": [
+    "首轮 chapter_card 仍为 chapter_goal／protagonist_choice／obstacle 等章名驱动的通用占位，未准确记录本章事实、状态变化、未完成项和角色知情范围。"
+  ],
+  "primary_audit_notes": [
+    null
+  ],
+  "decision": {
+    "reason": "授权源边界闭合；原卡为泛化占位。本独立 QA 仅新增事实候选并标记 needs_revision，不修改原卡、不进入训练库。",
+    "source_conflict": false,
+    "failure": false
+  }
+}

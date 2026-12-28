@@ -1,0 +1,96 @@
+{
+  "qa_type": "independent_qa",
+  "qa_version": "independent_qa_v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0438",
+  "chapter_no": 438,
+  "chapter_title": "第438章 用力过猛",
+  "status": "needs_revision",
+  "training_eligible": false,
+  "original_card_untouched": true,
+  "source": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "line_range": [
+      40536,
+      40632
+    ],
+    "source_refs_boundary": {
+      "status": "verified",
+      "evidence": "候选卡 source_refs 与授权源 main blob 的章节范围 40536-40632 一致；未发现跨章、倒置或章节身份冲突。"
+    }
+  },
+  "compared_records": {
+    "candidate_card_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0438.json",
+    "candidate_card_baseline_commit": "d9861152b41a8b28b1ec957e1ca88a442a489239",
+    "primary_audit_path": "candidates/FQ_7501902210347830334/semantic_review/chapter_audits/FQ_7501902210347830334_CH_0438.json",
+    "primary_audit_status": "primary_source_evidence_audit",
+    "primary_audit_semantic_match": "首轮卡仅为章名驱动的泛化占位；本独立 QA 依据授权源逐章补充具体动作、阻力、变化与知情边界。"
+  },
+  "field_evidence": {
+    "perspective_or_decision_owner": {
+      "status": "supported",
+      "evidence": "王怡／王磊／何美丽／张育才／张志豪／李清清／苏子莹"
+    },
+    "protagonist_and_action": {
+      "status": "supported",
+      "evidence": "王怡拒绝父母因职位而重新撮合的建议；张家在饭后讨论对李修远过度热情的功利逻辑；周一早晨主角与支教老师初次正式互报姓名。"
+    },
+    "obstacle_or_resistance": {
+      "status": "supported",
+      "evidence": "王怡已有男朋友且不愿因职位改变选择；张志豪担心父亲巴结过度；苏子莹与李修远尚未建立熟悉关系。"
+    },
+    "action_reaction": {
+      "status": "supported",
+      "evidence": "王怡坚持不喜欢就不接受；张育才解释亲戚关系需要经营；李修远在晨练场与苏子莹相识但只完成自我介绍。"
+    },
+    "gain_cost": {
+      "status": "supported",
+      "evidence": "王怡立场暂时明确，苏子莹成为新的教育线人物；代价是张家关系出现功利阴影，情感方向仍未定。"
+    },
+    "relationship_change": {
+      "status": "supported",
+      "evidence": "王怡与父母因李修远身份产生分歧；张家形成“要经营关系”的观念；苏子莹与主角首次建立称呼关系。"
+    },
+    "information_change": {
+      "status": "supported",
+      "evidence": "主角身份及张家接待动机已被各自线索确认；苏子莹只知道他是李镇长，不知道其家庭或感情。"
+    },
+    "ending_change": {
+      "status": "supported",
+      "evidence": "章末新一周开始、苏子莹刚自我介绍，下一压力是晨练交流和镇政府工作，不是感情确定。"
+    },
+    "next_pressure": {
+      "status": "supported",
+      "evidence": "王怡、父母知道任职但不知李修远态度；张家知道主角拒绝留宿；李修远只知道苏子莹姓名已介绍。"
+    },
+    "character_knowledge_scope": {
+      "status": "supported",
+      "evidence": "不要把苏子莹写成已表白或把王怡写成改变决定；张育才的关系观也不等于主角接受其求助。"
+    },
+    "future_information_leakage": {
+      "status": "none_detected",
+      "evidence": "章节首尾为 40536–40632，家庭讨论到晨练相识连续，未把后章工作会议倒填进本章。"
+    },
+    "reversal_or_out_of_order": {
+      "status": "none_detected"
+    },
+    "source_refs_boundary": {
+      "status": "verified",
+      "evidence": "章节首尾行 40536-40632 与授权源闭合，未跨章。"
+    }
+  },
+  "candidate_card_gaps": [
+    "首轮 chapter_card 仍为 chapter_goal／protagonist_choice／obstacle 等章名驱动的通用占位，未准确记录本章事实、状态变化、未完成项和角色知情范围。"
+  ],
+  "primary_audit_notes": [
+    null
+  ],
+  "decision": {
+    "reason": "授权源边界闭合；原卡为泛化占位。本独立 QA 仅新增事实候选并标记 needs_revision，不修改原卡、不进入训练库。",
+    "source_conflict": false,
+    "failure": false
+  }
+}

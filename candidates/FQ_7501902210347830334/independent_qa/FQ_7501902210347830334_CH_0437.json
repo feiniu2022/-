@@ -1,0 +1,96 @@
+{
+  "qa_type": "independent_qa",
+  "qa_version": "independent_qa_v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0437",
+  "chapter_no": 437,
+  "chapter_title": "第437章 碰见他了",
+  "status": "needs_revision",
+  "training_eligible": false,
+  "original_card_untouched": true,
+  "source": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "line_range": [
+      40439,
+      40535
+    ],
+    "source_refs_boundary": {
+      "status": "verified",
+      "evidence": "候选卡 source_refs 与授权源 main blob 的章节范围 40439-40535 一致；未发现跨章、倒置或章节身份冲突。"
+    }
+  },
+  "compared_records": {
+    "candidate_card_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0437.json",
+    "candidate_card_baseline_commit": "d9861152b41a8b28b1ec957e1ca88a442a489239",
+    "primary_audit_path": "candidates/FQ_7501902210347830334/semantic_review/chapter_audits/FQ_7501902210347830334_CH_0437.json",
+    "primary_audit_status": "primary_source_evidence_audit",
+    "primary_audit_semantic_match": "首轮卡仅为章名驱动的泛化占位；本独立 QA 依据授权源逐章补充具体动作、阻力、变化与知情边界。"
+  },
+  "field_evidence": {
+    "perspective_or_decision_owner": {
+      "status": "supported",
+      "evidence": "李修远／张育才／李清清／王怡／王磊／何美丽"
+    },
+    "protagonist_and_action": {
+      "status": "supported",
+      "evidence": "主角到姐姐婆家吃饭并要求亲属仍按旧称呼相处；另一条线中，王怡询问李修远背景并在父母追问下承认自己在学校座谈会遇见他。"
+    },
+    "obstacle_or_resistance": {
+      "status": "supported",
+      "evidence": "张育才因主角任职而过度恭敬，李修远感到不自在；王怡无法解释一个普通家庭出身的同龄人为何成为常务副镇长。"
+    },
+    "action_reaction": {
+      "status": "supported",
+      "evidence": "主角主动压低亲属间的官场距离；王怡开始重新核实相亲对象，但仍有男朋友且未表示后悔。"
+    },
+    "gain_cost": {
+      "status": "supported",
+      "evidence": "李修远完成一次家庭拜访；代价是亲属关系被职位重新包装，王怡的迟来关注增加复杂性。"
+    },
+    "relationship_change": {
+      "status": "supported",
+      "evidence": "张育才把李修远称作领导又被纠正；王怡父母开始怀疑李家有背景，王怡则确认他就是学校见到的副镇长。"
+    },
+    "information_change": {
+      "status": "supported",
+      "evidence": "已知主角去了姐姐家、王怡知道其身份；背景来源仍是猜测。"
+    },
+    "ending_change": {
+      "status": "supported",
+      "evidence": "章末压力是王怡家庭如何回应这一身份落差，不是重新撮合成功。"
+    },
+    "next_pressure": {
+      "status": "supported",
+      "evidence": "李修远知道张家过度客气，不知道王怡家在议论他；王怡知道公开身份和相亲事实，父母知道她见到李修远。"
+    },
+    "character_knowledge_scope": {
+      "status": "supported",
+      "evidence": "不要把王怡写成已经后悔或复合，也不要把李修远写成主动关注王怡家庭议论。"
+    },
+    "future_information_leakage": {
+      "status": "none_detected",
+      "evidence": "章节首尾为 40439–40535，主角拜访与王怡家庭晚餐两条线并行，未互相泄露。"
+    },
+    "reversal_or_out_of_order": {
+      "status": "none_detected"
+    },
+    "source_refs_boundary": {
+      "status": "verified",
+      "evidence": "章节首尾行 40439-40535 与授权源闭合，未跨章。"
+    }
+  },
+  "candidate_card_gaps": [
+    "首轮 chapter_card 仍为 chapter_goal／protagonist_choice／obstacle 等章名驱动的通用占位，未准确记录本章事实、状态变化、未完成项和角色知情范围。"
+  ],
+  "primary_audit_notes": [
+    null
+  ],
+  "decision": {
+    "reason": "授权源边界闭合；原卡为泛化占位。本独立 QA 仅新增事实候选并标记 needs_revision，不修改原卡、不进入训练库。",
+    "source_conflict": false,
+    "failure": false
+  }
+}

@@ -1,0 +1,96 @@
+{
+  "qa_type": "independent_qa",
+  "qa_version": "independent_qa_v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0435",
+  "chapter_no": 435,
+  "chapter_title": "第435章 万一呢？",
+  "status": "needs_revision",
+  "training_eligible": false,
+  "original_card_untouched": true,
+  "source": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "line_range": [
+      40237,
+      40337
+    ],
+    "source_refs_boundary": {
+      "status": "verified",
+      "evidence": "候选卡 source_refs 与授权源 main blob 的章节范围 40237-40337 一致；未发现跨章、倒置或章节身份冲突。"
+    }
+  },
+  "compared_records": {
+    "candidate_card_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0435.json",
+    "candidate_card_baseline_commit": "d9861152b41a8b28b1ec957e1ca88a442a489239",
+    "primary_audit_path": "candidates/FQ_7501902210347830334/semantic_review/chapter_audits/FQ_7501902210347830334_CH_0435.json",
+    "primary_audit_status": "primary_source_evidence_audit",
+    "primary_audit_semantic_match": "首轮卡仅为章名驱动的泛化占位；本独立 QA 依据授权源逐章补充具体动作、阻力、变化与知情边界。"
+  },
+  "field_evidence": {
+    "perspective_or_decision_owner": {
+      "status": "supported",
+      "evidence": "李清清／张育才／张志豪／张秋荷"
+    },
+    "protagonist_and_action": {
+      "status": "supported",
+      "evidence": "主角本章不在场；张育才追问李清清并坚持电话核实，李清清联系母亲后确认李修远已到中心镇任常务副镇长。"
+    },
+    "obstacle_or_resistance": {
+      "status": "supported",
+      "evidence": "家人最初认为李修远工作时间太短不可能升职，张育才又担心直接询问会尴尬；职位消息在亲属圈中尚未同步。"
+    },
+    "action_reaction": {
+      "status": "supported",
+      "evidence": "张秋荷在电话中确认任职，李清清和张志豪震惊，张育才把这看成家里有了当领导的亲戚。"
+    },
+    "gain_cost": {
+      "status": "supported",
+      "evidence": "亲属获得了真实任职信息；代价是家人开始以职位和可求助性重新衡量关系，李修远本人尚未表达态度。"
+    },
+    "relationship_change": {
+      "status": "supported",
+      "evidence": "姻亲对李修远的称呼和期待发生变化；李清清仍以弟弟视角理解他，没有形成正式求助。"
+    },
+    "information_change": {
+      "status": "supported",
+      "evidence": "任职地点、常务副镇长身份和上任时间被确认；升职原因只是家人猜测，不能当作来源事实。"
+    },
+    "ending_change": {
+      "status": "supported",
+      "evidence": "章末家人已确认消息但尚未庆祝或接待主角，下一压力是如何邀请和招待这位新领导亲戚。"
+    },
+    "next_pressure": {
+      "status": "supported",
+      "evidence": "李清清、张志豪、张育才、张秋荷知道任职消息；李修远并不知道张家正在围绕其职位重新布置关系。"
+    },
+    "character_knowledge_scope": {
+      "status": "supported",
+      "evidence": "不要把家人猜测的背景关系、未来升迁或已获得帮助写成事实，也不要让李修远知晓本章电话内容。"
+    },
+    "future_information_leakage": {
+      "status": "none_detected",
+      "evidence": "章节首尾为 40237–40337，电话确认与家庭反应连续，主角缺席是本章视角边界。"
+    },
+    "reversal_or_out_of_order": {
+      "status": "none_detected"
+    },
+    "source_refs_boundary": {
+      "status": "verified",
+      "evidence": "章节首尾行 40237-40337 与授权源闭合，未跨章。"
+    }
+  },
+  "candidate_card_gaps": [
+    "首轮 chapter_card 仍为 chapter_goal／protagonist_choice／obstacle 等章名驱动的通用占位，未准确记录本章事实、状态变化、未完成项和角色知情范围。"
+  ],
+  "primary_audit_notes": [
+    null
+  ],
+  "decision": {
+    "reason": "授权源边界闭合；原卡为泛化占位。本独立 QA 仅新增事实候选并标记 needs_revision，不修改原卡、不进入训练库。",
+    "source_conflict": false,
+    "failure": false
+  }
+}

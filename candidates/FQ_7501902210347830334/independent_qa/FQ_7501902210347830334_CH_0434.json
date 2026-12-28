@@ -1,0 +1,96 @@
+{
+  "qa_type": "independent_qa",
+  "qa_version": "independent_qa_v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0434",
+  "chapter_no": 434,
+  "chapter_title": "第434章 到底要问什么？",
+  "status": "needs_revision",
+  "training_eligible": false,
+  "original_card_untouched": true,
+  "source": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "line_range": [
+      40146,
+      40236
+    ],
+    "source_refs_boundary": {
+      "status": "verified",
+      "evidence": "候选卡 source_refs 与授权源 main blob 的章节范围 40146-40236 一致；未发现跨章、倒置或章节身份冲突。"
+    }
+  },
+  "compared_records": {
+    "candidate_card_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0434.json",
+    "candidate_card_baseline_commit": "d9861152b41a8b28b1ec957e1ca88a442a489239",
+    "primary_audit_path": "candidates/FQ_7501902210347830334/semantic_review/chapter_audits/FQ_7501902210347830334_CH_0434.json",
+    "primary_audit_status": "primary_source_evidence_audit",
+    "primary_audit_semantic_match": "首轮卡仅为章名驱动的泛化占位；本独立 QA 依据授权源逐章补充具体动作、阻力、变化与知情边界。"
+  },
+  "field_evidence": {
+    "perspective_or_decision_owner": {
+      "status": "supported",
+      "evidence": "李修远／李博阳／庞志峰／邵志行／张俊材／张育才"
+    },
+    "protagonist_and_action": {
+      "status": "supported",
+      "evidence": "主角观察张耀宗后决定以后下重手；周末带县长秘书李博阳参加饭局，向邵志行、张俊材展示自己离开县政府办后仍有影响力，并接受两人支持。"
+    },
+    "obstacle_or_resistance": {
+      "status": "supported",
+      "evidence": "离开县政府办后需要证明旧关系仍有效，同时不能把饭局支持当成已经兑现的资源；章末张育才急于向李清清打听新副镇长的身份。"
+    },
+    "action_reaction": {
+      "status": "supported",
+      "evidence": "李修远安排李博阳加入饭局并让王志涛接送，邵、张两人主动表示可提供支持；张育才开始准备询问家人。"
+    },
+    "gain_cost": {
+      "status": "supported",
+      "evidence": "维持了与县政府办的关系入口；代价是需要继续经营旧圈子，且家庭亲属开始按职位重新评估他。"
+    },
+    "relationship_change": {
+      "status": "supported",
+      "evidence": "李博阳对主角保持恭敬，邵志行和张俊材对主角更重视；张育才对李修远身份产生强烈兴趣，但尚未确认。"
+    },
+    "information_change": {
+      "status": "supported",
+      "evidence": "李修远的县政府影响力得到饭局层面的公开信号；新副镇长是否为李修远在章末仍待家人核实。"
+    },
+    "ending_change": {
+      "status": "supported",
+      "evidence": "章末压力是确认任职消息并承受姻亲关系的变化，不是已经得到家庭宴请或资源兑现。"
+    },
+    "next_pressure": {
+      "status": "supported",
+      "evidence": "李修远知道自己正在经营旧关系；李博阳、邵志行、张俊材知道彼此的饭局立场；张育才只听到模糊的年轻副镇长消息。"
+    },
+    "character_knowledge_scope": {
+      "status": "supported",
+      "evidence": "不要把支持承诺写成已调动资源，也不要把张育才的猜测写成已确认任命。"
+    },
+    "future_information_leakage": {
+      "status": "none_detected",
+      "evidence": "章节首尾为 40146–40236，先县城饭局后张家询问起头，确认过程留到 CH435。"
+    },
+    "reversal_or_out_of_order": {
+      "status": "none_detected"
+    },
+    "source_refs_boundary": {
+      "status": "verified",
+      "evidence": "章节首尾行 40146-40236 与授权源闭合，未跨章。"
+    }
+  },
+  "candidate_card_gaps": [
+    "首轮 chapter_card 仍为 chapter_goal／protagonist_choice／obstacle 等章名驱动的通用占位，未准确记录本章事实、状态变化、未完成项和角色知情范围。"
+  ],
+  "primary_audit_notes": [
+    null
+  ],
+  "decision": {
+    "reason": "授权源边界闭合；原卡为泛化占位。本独立 QA 仅新增事实候选并标记 needs_revision，不修改原卡、不进入训练库。",
+    "source_conflict": false,
+    "failure": false
+  }
+}

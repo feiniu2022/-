@@ -1,0 +1,96 @@
+{
+  "qa_type": "independent_qa",
+  "qa_version": "independent_qa_v1",
+  "book_id": "FQ_7501902210347830334",
+  "chapter_id": "FQ_7501902210347830334_CH_0436",
+  "chapter_no": 436,
+  "chapter_title": "第436章 贵客",
+  "status": "needs_revision",
+  "training_eligible": false,
+  "original_card_untouched": true,
+  "source": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/02_公考逆袭：从面试开始一路攀登_7501902210347830334.txt",
+    "blob_sha": "4670912851de6d73fdea896b865a3ab027e9689a",
+    "line_range": [
+      40338,
+      40438
+    ],
+    "source_refs_boundary": {
+      "status": "verified",
+      "evidence": "候选卡 source_refs 与授权源 main blob 的章节范围 40338-40438 一致；未发现跨章、倒置或章节身份冲突。"
+    }
+  },
+  "compared_records": {
+    "candidate_card_path": "candidates/FQ_7501902210347830334/chapter_cards/FQ_7501902210347830334_CH_0436.json",
+    "candidate_card_baseline_commit": "d9861152b41a8b28b1ec957e1ca88a442a489239",
+    "primary_audit_path": "candidates/FQ_7501902210347830334/semantic_review/chapter_audits/FQ_7501902210347830334_CH_0436.json",
+    "primary_audit_status": "primary_source_evidence_audit",
+    "primary_audit_semantic_match": "首轮卡仅为章名驱动的泛化占位；本独立 QA 依据授权源逐章补充具体动作、阻力、变化与知情边界。"
+  },
+  "field_evidence": {
+    "perspective_or_decision_owner": {
+      "status": "supported",
+      "evidence": "李修远／李清清／张育才／张志豪／王志涛"
+    },
+    "protagonist_and_action": {
+      "status": "supported",
+      "evidence": "主角接受姐姐晚餐邀请并回宿舍休息；张育才一家为接待他过度准备，王志涛主动买礼品送到主角手中，主角认可其人情意识。"
+    },
+    "obstacle_or_resistance": {
+      "status": "supported",
+      "evidence": "张家想把家常拜访升级为领导接待，主角还在醉后休息且不愿造成见外；王志涛需要在新关系中表现出分寸。"
+    },
+    "action_reaction": {
+      "status": "supported",
+      "evidence": "李修远答应晚上过去但拒绝接送，王志涛提前准备礼品；张育才准备房间、茶水和宴席。"
+    },
+    "gain_cost": {
+      "status": "supported",
+      "evidence": "主角获得一次与姐姐家重新接触的机会，王志涛展示成长；代价是张家关系明显功利化，主角感到不自在的风险上升。"
+    },
+    "relationship_change": {
+      "status": "supported",
+      "evidence": "王志涛从只执行安排转为主动考虑上门礼数；张育才把李修远当作贵客，但主角尚未到场。"
+    },
+    "information_change": {
+      "status": "supported",
+      "evidence": "拜访和礼品已安排，李修远仍未进入张家，也没有接受任何求助。"
+    },
+    "ending_change": {
+      "status": "supported",
+      "evidence": "下一压力是晚餐现场的亲疏和称呼如何变化，不要提前写接待结果。"
+    },
+    "next_pressure": {
+      "status": "supported",
+      "evidence": "李修远知道姐姐邀请和礼品来源；张家知道他将来拜访；王志涛知道主角需要礼品但不知道张家真正动机。"
+    },
+    "character_knowledge_scope": {
+      "status": "supported",
+      "evidence": "不要把主角已经吃饭、留宿或被张家求办事项写进本章。"
+    },
+    "future_information_leakage": {
+      "status": "none_detected",
+      "evidence": "章节首尾为 40338–40438，接受邀请、家中准备、王志涛送礼后收束，拜访发生在 CH437。"
+    },
+    "reversal_or_out_of_order": {
+      "status": "none_detected"
+    },
+    "source_refs_boundary": {
+      "status": "verified",
+      "evidence": "章节首尾行 40338-40438 与授权源闭合，未跨章。"
+    }
+  },
+  "candidate_card_gaps": [
+    "首轮 chapter_card 仍为 chapter_goal／protagonist_choice／obstacle 等章名驱动的通用占位，未准确记录本章事实、状态变化、未完成项和角色知情范围。"
+  ],
+  "primary_audit_notes": [
+    null
+  ],
+  "decision": {
+    "reason": "授权源边界闭合；原卡为泛化占位。本独立 QA 仅新增事实候选并标记 needs_revision，不修改原卡、不进入训练库。",
+    "source_conflict": false,
+    "failure": false
+  }
+}
