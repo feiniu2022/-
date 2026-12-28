@@ -1,0 +1,30 @@
+{
+  "book_id": "FQ_7645556324868049945",
+  "phase": "structural_audit",
+  "structural_count": 317,
+  "semantic_primary_audited_count": 0,
+  "independent_reviewed_count": 0,
+  "human_approved": false,
+  "failed": 0,
+  "missing_chapter_numbers": [
+    212,
+    213,
+    235,
+    242,
+    243,
+    244,
+    245,
+    246,
+    258,
+    273,
+    274
+  ],
+  "duplicate_group_count": 16,
+  "source_read_coverage": "full_blob_read_for_heading_body_char_audit_only",
+  "status": "completed_structural_needs_model_review",
+  "next": "independent semantic review",
+  "training_eligible": false,
+  "rights_review_required": true,
+  "source_blob_sha": "55ff33f1770bdabaa2d2eb546428e0de4b9931f5",
+  "updated_at": "2026-12-28T19:45:40Z"
+}
