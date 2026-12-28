@@ -60,22 +60,23 @@
     },
     "ending_change": {
       "status": "supported",
-      "evidence": "章末压力是确认任职消息并承受姻亲关系的变化，不是已经得到家庭宴请或资源兑现。"
+      "evidence": "饭局结束，邵志行和张俊材仅口头表示支持；章末张育才开始准备向李清清核实副镇长消息。"
     },
     "next_pressure": {
       "status": "supported",
-      "evidence": "李修远知道自己正在经营旧关系；李博阳、邵志行、张俊材知道彼此的饭局立场；张育才只听到模糊的年轻副镇长消息。"
+      "evidence": "张家核实任职消息以及李修远承受姻亲关系变化。"
     },
     "character_knowledge_scope": {
       "status": "supported",
-      "evidence": "不要把支持承诺写成已调动资源，也不要把张育才的猜测写成已确认任命。"
+      "evidence": "李修远知道自己正在经营旧关系；李博阳、邵志行、张俊材知道彼此的饭局立场；张育才只听到模糊的年轻副镇长消息。"
     },
     "future_information_leakage": {
       "status": "none_detected",
-      "evidence": "章节首尾为 40146–40236，先县城饭局后张家询问起头，确认过程留到 CH435。"
+      "evidence": "不要把支持承诺写成已调动资源，也不要把张育才的猜测写成已确认任命。"
     },
     "reversal_or_out_of_order": {
-      "status": "none_detected"
+      "status": "none_detected",
+      "evidence": "章节首尾为 40146–40236，按源文时间与视角顺序收束，未跨章倒置。"
     },
     "source_refs_boundary": {
       "status": "verified",

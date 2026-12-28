@@ -60,22 +60,23 @@
     },
     "ending_change": {
       "status": "supported",
-      "evidence": "章末家人已确认消息但尚未庆祝或接待主角，下一压力是如何邀请和招待这位新领导亲戚。"
+      "evidence": "张秋荷电话确认李修远已任副镇长；家人震惊并重新评估关系，尚未庆祝或接待。"
     },
     "next_pressure": {
       "status": "supported",
-      "evidence": "李清清、张志豪、张育才、张秋荷知道任职消息；李修远并不知道张家正在围绕其职位重新布置关系。"
+      "evidence": "邀请主角到家和如何招待这位新领导亲戚。"
     },
     "character_knowledge_scope": {
       "status": "supported",
-      "evidence": "不要把家人猜测的背景关系、未来升迁或已获得帮助写成事实，也不要让李修远知晓本章电话内容。"
+      "evidence": "李清清、张志豪、张育才、张秋荷知道任职消息；李修远并不知道张家正在围绕其职位重新布置关系。"
     },
     "future_information_leakage": {
       "status": "none_detected",
-      "evidence": "章节首尾为 40237–40337，电话确认与家庭反应连续，主角缺席是本章视角边界。"
+      "evidence": "不要把家人猜测的背景关系、未来升迁或已获得帮助写成事实，也不要让李修远知晓本章电话内容。"
     },
     "reversal_or_out_of_order": {
-      "status": "none_detected"
+      "status": "none_detected",
+      "evidence": "章节首尾为 40237–40337，按源文时间与视角顺序收束，未跨章倒置。"
     },
     "source_refs_boundary": {
       "status": "verified",

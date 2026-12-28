@@ -60,22 +60,23 @@
     },
     "ending_change": {
       "status": "supported",
-      "evidence": "章末压力是王志涛如何处理主动报名与上级抽调的冲突，不要把两人已下乡写成既成事实。"
+      "evidence": "周毅带小刘到王志涛办公室主动报名，王志涛尚未决定是否接收，驻村安排未落地。"
     },
     "next_pressure": {
       "status": "supported",
-      "evidence": "周毅、于少华知道办公室争执；王志涛知道两人主动来表态；李修远的策略只通过前章口径被间接影响，未在现场出现。"
+      "evidence": "王志涛与王志行的直接交涉及人员是否出发。"
     },
     "character_knowledge_scope": {
       "status": "supported",
-      "evidence": "不要把周毅的主动承担写成已获得职务，也不要把王志行写成已拿到人员名单。"
+      "evidence": "周毅、于少华知道办公室争执；王志涛知道两人主动来表态；李修远的策略只通过前章口径被间接影响，未在现场出现。"
     },
     "future_information_leakage": {
       "status": "none_detected",
-      "evidence": "章节首尾为 40722–40816，争执、主动报名和待决的人事安排均在本章内。"
+      "evidence": "不要把周毅的主动承担写成已获得职务，也不要把王志行写成已拿到人员名单。"
     },
     "reversal_or_out_of_order": {
-      "status": "none_detected"
+      "status": "none_detected",
+      "evidence": "章节首尾为 40722–40816，按源文时间与视角顺序收束，未跨章倒置。"
     },
     "source_refs_boundary": {
       "status": "verified",

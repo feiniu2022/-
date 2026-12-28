@@ -60,22 +60,23 @@
     },
     "ending_change": {
       "status": "supported",
-      "evidence": "章末压力是新增领导关系如何影响财政执行和周一会议，不要把项目资金或会议结果提前。"
+      "evidence": "县级关系饭局中雷毅表态支持李修远；会议、资金和实际执行尚未发生。"
     },
     "next_pressure": {
       "status": "supported",
-      "evidence": "李修远知道自己在协调会议和财政支持；雷毅知道邵志行要求支持但不了解主角全部项目计划；镇内侯鹏等人尚未看到这场饭局。"
+      "evidence": "周一会议和财政所支持是否转成实际执行."
     },
     "character_knowledge_scope": {
       "status": "supported",
-      "evidence": "不要把雷毅写成已经拨款或把县级支持写成正式任命；“多了个领导”是关系安排，不是制度文件。"
+      "evidence": "李修远知道自己在协调会议和财政支持；雷毅知道邵志行要求支持但不了解主角全部项目计划；镇内侯鹏等人尚未看到这场饭局。"
     },
     "future_information_leakage": {
       "status": "none_detected",
-      "evidence": "章节首尾为 41620–41710，周末协调到饭局表态连续，信息边界闭合。"
+      "evidence": "不要把雷毅写成已经拨款或把县级支持写成正式任命；“多了个领导”是关系安排，不是制度文件。"
     },
     "reversal_or_out_of_order": {
-      "status": "none_detected"
+      "status": "none_detected",
+      "evidence": "章节首尾为 41620–41710，按源文时间与视角顺序收束，未跨章倒置。"
     },
     "source_refs_boundary": {
       "status": "verified",

@@ -60,22 +60,23 @@
     },
     "ending_change": {
       "status": "supported",
-      "evidence": "章末压力转向王怡与苏子莹对李修远身份的核实，以及教育方案的实际组织；不能把座谈会效果写成已完成。"
+      "evidence": "主角完成教育方案说明、教师表态与校园参观；王怡仅完成身份核实，座谈成效与相亲后续未展开。"
     },
     "next_pressure": {
       "status": "supported",
-      "evidence": "李修远知道学校问题和支教生活需求；教师知道方案；苏子莹看到公开表现；王怡只从他人处核实任职信息。"
+      "evidence": "教育方案实际组织、支教生活保障及王怡、苏子莹对身份的进一步判断。"
     },
     "character_knowledge_scope": {
       "status": "supported",
-      "evidence": "不要把家长已经同意、项目已经执行、苏子莹已产生明确感情或王怡已后悔写成既成事实。"
+      "evidence": "李修远知道学校问题和支教生活需求；教师知道方案；苏子莹看到公开表现；王怡只从他人处核实任职信息。"
     },
     "future_information_leakage": {
       "status": "none_detected",
-      "evidence": "章节首尾为 39978–40062，先提出方案再参观、核实身份，顺序闭合。"
+      "evidence": "不要把家长已经同意、项目已经执行、苏子莹已产生明确感情或王怡已后悔写成既成事实。"
     },
     "reversal_or_out_of_order": {
-      "status": "none_detected"
+      "status": "none_detected",
+      "evidence": "章节首尾为 39978–40062，按源文时间与视角顺序收束，未跨章倒置。"
     },
     "source_refs_boundary": {
       "status": "verified",

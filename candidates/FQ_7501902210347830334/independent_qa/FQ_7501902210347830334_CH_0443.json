@@ -60,22 +60,23 @@
     },
     "ending_change": {
       "status": "supported",
-      "evidence": "章末压力是资金到位后是否被挪用、李修远如何应对财政掣肘，不要把挪款结果提前。"
+      "evidence": "两场饭局结束；雷毅只在表面应承，项目款尚未挪用或发放。"
     },
     "next_pressure": {
       "status": "supported",
-      "evidence": "两场饭局人物各自知道本场谈话；李修远不知道雷毅私下拒绝，雷毅也不知道李修远已在拉拢经发办。"
+      "evidence": "项目款到账后的执行边界和李修远对财政掣肘的应对。"
     },
     "character_knowledge_scope": {
       "status": "supported",
-      "evidence": "不要把副主任任命、资金挪用、教师工资发放或项目受阻写成既成事实。"
+      "evidence": "两场饭局人物各自知道本场谈话；李修远不知道雷毅私下拒绝，雷毅也不知道李修远已在拉拢经发办。"
     },
     "future_information_leakage": {
       "status": "none_detected",
-      "evidence": "章节首尾为 40999–41087，两场饭局并行但信息不互通，无跨线倒置。"
+      "evidence": "不要把副主任任命、资金挪用、教师工资发放或项目受阻写成既成事实。"
     },
     "reversal_or_out_of_order": {
-      "status": "none_detected"
+      "status": "none_detected",
+      "evidence": "章节首尾为 40999–41087，按源文时间与视角顺序收束，未跨章倒置。"
     },
     "source_refs_boundary": {
       "status": "verified",

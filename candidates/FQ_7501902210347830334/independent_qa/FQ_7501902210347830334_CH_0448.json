@@ -60,22 +60,23 @@
     },
     "ending_change": {
       "status": "supported",
-      "evidence": "下一压力是周一八点会议的权力排序和财政资金，不要写成会议已经开完。"
+      "evidence": "名单已通知周一八点开会，地点后来落实并挂牌，但首次会议仍未召开，资金争夺未解决。"
     },
     "next_pressure": {
       "status": "supported",
-      "evidence": "李修远、王志涛、张兴东、张耀宗知道通知和地点安排；张兴国、侯鹏各自基于消息形成判断，但不知道全部操作细节。"
+      "evidence": "周一会议的权力排序、侯鹏是否用财政款卡项目。"
     },
     "character_knowledge_scope": {
       "status": "supported",
-      "evidence": "不要把侯鹏的挪款计划写成已执行，也不要把张兴国的总结发言写成已发生。"
+      "evidence": "李修远、王志涛、张兴东、张耀宗知道通知和地点安排；张兴国、侯鹏各自基于消息形成判断，但不知道全部操作细节。"
     },
     "future_information_leakage": {
       "status": "none_detected",
-      "evidence": "章节首尾为 41432–41522，通知、权力解读、挂牌和晚餐前收束连续。"
+      "evidence": "不要把侯鹏的挪款计划写成已执行，也不要把张兴国的总结发言写成已发生。"
     },
     "reversal_or_out_of_order": {
-      "status": "none_detected"
+      "status": "none_detected",
+      "evidence": "章节首尾为 41432–41522，按源文时间与视角顺序收束，未跨章倒置。"
     },
     "source_refs_boundary": {
       "status": "verified",

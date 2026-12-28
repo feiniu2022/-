@@ -60,22 +60,23 @@
     },
     "ending_change": {
       "status": "supported",
-      "evidence": "章末新一周开始、苏子莹刚自我介绍，下一压力是晨练交流和镇政府工作，不是感情确定。"
+      "evidence": "王怡拒绝因职位而重启相亲，李修远离开张家；章末只到苏子莹自我介绍，未形成关系确认。"
     },
     "next_pressure": {
       "status": "supported",
-      "evidence": "王怡、父母知道任职但不知李修远态度；张家知道主角拒绝留宿；李修远只知道苏子莹姓名已介绍。"
+      "evidence": "晨练交流和种粮补贴工作冲突，不得把后章任务倒填。"
     },
     "character_knowledge_scope": {
       "status": "supported",
-      "evidence": "不要把苏子莹写成已表白或把王怡写成改变决定；张育才的关系观也不等于主角接受其求助。"
+      "evidence": "王怡、父母知道任职但不知李修远态度；张家知道主角拒绝留宿；李修远只知道苏子莹姓名已介绍。"
     },
     "future_information_leakage": {
       "status": "none_detected",
-      "evidence": "章节首尾为 40536–40632，家庭讨论到晨练相识连续，未把后章工作会议倒填进本章。"
+      "evidence": "不要把苏子莹写成已表白或把王怡写成改变决定；张育才的关系观也不等于主角接受其求助。"
     },
     "reversal_or_out_of_order": {
-      "status": "none_detected"
+      "status": "none_detected",
+      "evidence": "章节首尾为 40536–40632，按源文时间与视角顺序收束，未跨章倒置。"
     },
     "source_refs_boundary": {
       "status": "verified",

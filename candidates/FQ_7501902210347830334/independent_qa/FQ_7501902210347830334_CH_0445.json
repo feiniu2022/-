@@ -60,22 +60,23 @@
     },
     "ending_change": {
       "status": "supported",
-      "evidence": "章末压力是迅速抽调合适人员并在周一召开第一次会议，不能把办公室已挂牌写入本章。"
+      "evidence": "教育座谈完成并提出职业教育方向，河堤上宣布项目正式启动；名单、办公室、成果均未落实。"
     },
     "next_pressure": {
       "status": "supported",
-      "evidence": "李修远知道项目使命和教育安排；学校、教师和企业代表知道教育会谈内容；镇内其他领导对河堤决定的掌握程度要留到后文。"
+      "evidence": "抽调人员、确定办公室和召开周一首次会议。"
     },
     "character_knowledge_scope": {
       "status": "supported",
-      "evidence": "不要把学生已全部返校、示范村已建设或指导小组已完成挂牌写成结果。"
+      "evidence": "李修远知道项目使命和教育安排；学校、教师和企业代表知道教育会谈内容；镇内其他领导对河堤决定的掌握程度要留到后文。"
     },
     "future_information_leakage": {
       "status": "none_detected",
-      "evidence": "章节首尾为 41183–41269，早餐、教育座谈、河堤宣告连续，组织落实留到 CH446–448。"
+      "evidence": "不要把学生已全部返校、示范村已建设或指导小组已完成挂牌写成结果。"
     },
     "reversal_or_out_of_order": {
-      "status": "none_detected"
+      "status": "none_detected",
+      "evidence": "章节首尾为 41183–41269，按源文时间与视角顺序收束，未跨章倒置。"
     },
     "source_refs_boundary": {
       "status": "verified",

@@ -60,22 +60,23 @@
     },
     "ending_change": {
       "status": "supported",
-      "evidence": "下一压力是晚餐现场的亲疏和称呼如何变化，不要提前写接待结果。"
+      "evidence": "李修远接受晚餐但仍未到张家，王志涛送礼结束本章，接待结果留待下章。"
     },
     "next_pressure": {
       "status": "supported",
-      "evidence": "李修远知道姐姐邀请和礼品来源；张家知道他将来拜访；王志涛知道主角需要礼品但不知道张家真正动机。"
+      "evidence": "晚餐现场的称呼、亲疏和主角对过度接待的反应。"
     },
     "character_knowledge_scope": {
       "status": "supported",
-      "evidence": "不要把主角已经吃饭、留宿或被张家求办事项写进本章。"
+      "evidence": "李修远知道姐姐邀请和礼品来源；张家知道他将来拜访；王志涛知道主角需要礼品但不知道张家真正动机。"
     },
     "future_information_leakage": {
       "status": "none_detected",
-      "evidence": "章节首尾为 40338–40438，接受邀请、家中准备、王志涛送礼后收束，拜访发生在 CH437。"
+      "evidence": "不要把主角已经吃饭、留宿或被张家求办事项写进本章。"
     },
     "reversal_or_out_of_order": {
-      "status": "none_detected"
+      "status": "none_detected",
+      "evidence": "章节首尾为 40338–40438，按源文时间与视角顺序收束，未跨章倒置。"
     },
     "source_refs_boundary": {
       "status": "verified",

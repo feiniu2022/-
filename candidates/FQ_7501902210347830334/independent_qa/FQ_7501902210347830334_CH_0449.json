@@ -60,22 +60,23 @@
     },
     "ending_change": {
       "status": "supported",
-      "evidence": "章末压力是苏子莹如何理解这段关系，以及周一项目会议如何推进，不是情感确定。"
+      "evidence": "亲属饭局结束；苏子莹在周末独自晨练时意识到与主角仍未谈及私生活。"
     },
     "next_pressure": {
       "status": "supported",
-      "evidence": "饭局亲属知道主角的家庭和影响；苏子莹只知道日常跑步和主角不在镇上，互不共享私生活。"
+      "evidence": "苏子莹对关系的后续判断及周一项目会议。"
     },
     "character_knowledge_scope": {
       "status": "supported",
-      "evidence": "不要把“情绪价值”写成主角承诺继续提拔，也不要把苏子莹的波澜写成恋爱结果。"
+      "evidence": "饭局亲属知道主角的家庭和影响；苏子莹只知道日常跑步和主角不在镇上，互不共享私生活。"
     },
     "future_information_leakage": {
       "status": "none_detected",
-      "evidence": "章节首尾为 41523–41619，亲属饭局后切到周六晨练，时间线清楚。"
+      "evidence": "不要把“情绪价值”写成主角承诺继续提拔，也不要把苏子莹的波澜写成恋爱结果。"
     },
     "reversal_or_out_of_order": {
-      "status": "none_detected"
+      "status": "none_detected",
+      "evidence": "章节首尾为 41523–41619，按源文时间与视角顺序收束，未跨章倒置。"
     },
     "source_refs_boundary": {
       "status": "verified",
