@@ -1,0 +1,56 @@
+{
+  "book_id": "FQ_7259957689197792297",
+  "source_identity": {
+    "book_id": "FQ_7259957689197792297",
+    "source_book_id": "7259957689197792297",
+    "catalog_title": "开局停职？我转投纪委调查组",
+    "source_title": "开局停职？我转投纪委调查组",
+    "author": "江门二爷",
+    "category": "read_urban_daily",
+    "source_repository": "feiniu2022/fanqie-novel-fulltext",
+    "source_ref": "main",
+    "source_path": "fulltext/read_urban_daily_都市日常/03_开局停职？我转投纪委调查组_7259957689197792297.txt",
+    "source_blob_sha": "b354e75b735e971db51f828f4c7c069055f74a74",
+    "declared_chapters": 3387,
+    "parsed_chapters": 3387,
+    "parsed_min_chapter": 1,
+    "parsed_max_chapter": 3387,
+    "missing_chapters": [],
+    "duplicate_chapters": [],
+    "chapter_numbering_continuous": true,
+    "prior_artifacts_found": false,
+    "training_eligible": false,
+    "rights_status": "repository README claims open-source AI-training permission; independently unverified; keep non-training",
+    "semantic_model_calls": 0,
+    "semantic_reviewed_chapters": 0,
+    "generated_at": "2026-12-29",
+    "notes": [
+      "Source identity and chapter boundaries parsed from GitHub main.",
+      "No chapter prose copied into artifacts; chapter cards are structural index candidates only.",
+      "Do not infer final ending from连载 status."
+    ]
+  },
+  "structural_summary": {
+    "volume_count": 7,
+    "chapter_count": 3387,
+    "chapter_title_indexed": true,
+    "chapter_cards_mode": "structural_index_only",
+    "continuity": "pass",
+    "missing_count": 0,
+    "duplicate_group_count": 0
+  },
+  "stage_cards_path": "books/FQ_7259957689197792297/stage_cards.json",
+  "chapter_cards_path": "books/FQ_7259957689197792297/chapter_cards.jsonl",
+  "review": {
+    "source_grounded_primary_count": 0,
+    "independently_verified_count": 0,
+    "human_approved_count": 0,
+    "training_eligible": false
+  },
+  "status": "completed_structural_needs_model_review",
+  "provenance": [
+    "Parsed from source blob b354e75b735e971db51f828f4c7c069055f74a74 on main.",
+    "No model call was made by this pass.",
+    "Existing structural outputs were not found on target branch; no prior artifact was overwritten."
+  ]
+}
