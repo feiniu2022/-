@@ -37,7 +37,15 @@
     "chapter_cards_mode": "structural_index_only",
     "continuity": "pass",
     "missing_count": 0,
-    "duplicate_group_count": 0
+    "duplicate_group_count": 0,
+    "metadata_conflicts": [
+      {
+        "field": "chars",
+        "txt_header": "7869113",
+        "download_summary_csv": "9333407",
+        "impact": "metadata-only; source blob chapter scan and declared chapter count agree, so continuity is unaffected"
+      }
+    ]
   },
   "stage_cards_path": "books/FQ_7259957689197792297/stage_cards.json",
   "chapter_cards_path": "books/FQ_7259957689197792297/chapter_cards.jsonl",
@@ -51,6 +59,7 @@
   "provenance": [
     "Parsed from source blob b354e75b735e971db51f828f4c7c069055f74a74 on main.",
     "No model call was made by this pass.",
-    "Existing structural outputs were not found on target branch; no prior artifact was overwritten."
+    "Existing structural outputs were not found on target branch; no prior artifact was overwritten.",
+    "TXT header chars (7869113) conflicts with download_summary.csv chars (9333407); metadata only."
   ]
 }
