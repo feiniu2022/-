@@ -1,22 +1,28 @@
 {
-  "schema_version": "semantic_review_checkpoint.v2",
+  "schema_version": "semantic_review_checkpoint.v3",
   "book_id": "FQ_7212512693792541734",
   "source_blob_sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
-  "scope": "chapters_1_60",
-  "last_reviewed_chapter": 60,
-  "reviewed_chapters": 60,
+  "scope": "chapters_1_80",
+  "last_reviewed_chapter": 80,
+  "reviewed_chapters": 80,
   "failed_chapters": 0,
   "semantic_cards_paths": [
     "semantic_review/first30_semantic_cards.jsonl",
     "semantic_review/semantic_cards_0031_0045.jsonl",
-    "semantic_review/semantic_cards_0046_0060.jsonl"
+    "semantic_review/semantic_cards_0046_0060.jsonl",
+    "semantic_review/semantic_cards_0061_0075.jsonl",
+    "semantic_review/semantic_cards_0076_0080.jsonl"
   ],
-  "stage_cards_path": "semantic_review/semantic_stage_cards_0031_0060.jsonl",
+  "stage_cards_paths": [
+    "semantic_review/semantic_stage_cards_0031_0060.jsonl",
+    "semantic_review/semantic_stage_cards_0061_0080.jsonl"
+  ],
   "report_paths": [
     "semantic_review/quality_audit.json",
-    "semantic_review/quality_audit_0031_0060.json"
+    "semantic_review/quality_audit_0031_0060.json",
+    "semantic_review/quality_audit_0061_0080.json"
   ],
-  "semantic_review_status": "completed_through_60_source_grounded_primary",
+  "semantic_review_status": "completed_through_80_source_grounded_primary",
   "model_identity": "not_asserted",
   "independent_review": "pending",
   "training_eligible": false,
@@ -27,6 +33,6 @@
     "catalog_chapter_count_outdated",
     "serial_snapshot"
   ],
-  "next_step": "independent second pass for chapters 31-60; continue bounded semantic batches; do not promote to training",
+  "next_step": "独立二审61-80；继续读取81-90并补卡后再推进；不得晋级训练",
   "updated_at": "2026-12-28T00:00:00Z"
 }
