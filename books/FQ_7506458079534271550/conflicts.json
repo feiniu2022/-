@@ -1,0 +1,121 @@
+{
+  "book_id": "FQ_7506458079534271550",
+  "metadata_conflicts": [
+    {
+      "type": "title_alias",
+      "catalog_title": "我真不想修仙啊！",
+      "source_title": "剑起白玉京",
+      "resolution": "保留catalog_title与source_title，不合并其他书"
+    }
+  ],
+  "chapter_number_conflicts": {
+    "duplicates": [
+      {
+        "chapter_no": 187,
+        "occurrences": 2
+      },
+      {
+        "chapter_no": 215,
+        "occurrences": 2
+      },
+      {
+        "chapter_no": 367,
+        "occurrences": 2
+      },
+      {
+        "chapter_no": 368,
+        "occurrences": 3
+      },
+      {
+        "chapter_no": 369,
+        "occurrences": 2
+      },
+      {
+        "chapter_no": 633,
+        "occurrences": 2
+      },
+      {
+        "chapter_no": 714,
+        "occurrences": 2
+      },
+      {
+        "chapter_no": 936,
+        "occurrences": 2
+      },
+      {
+        "chapter_no": 948,
+        "occurrences": 2
+      },
+      {
+        "chapter_no": 1031,
+        "occurrences": 2
+      },
+      {
+        "chapter_no": 1058,
+        "occurrences": 2
+      },
+      {
+        "chapter_no": 1097,
+        "occurrences": 2
+      },
+      {
+        "chapter_no": 1112,
+        "occurrences": 2
+      },
+      {
+        "chapter_no": 1125,
+        "occurrences": 2
+      },
+      {
+        "chapter_no": 1194,
+        "occurrences": 2
+      },
+      {
+        "chapter_no": 1249,
+        "occurrences": 2
+      },
+      {
+        "chapter_no": 1343,
+        "occurrences": 2
+      },
+      {
+        "chapter_no": 1659,
+        "occurrences": 2
+      },
+      {
+        "chapter_no": 1727,
+        "occurrences": 2
+      }
+    ],
+    "missing": [
+      188,
+      214,
+      266,
+      267,
+      347,
+      348,
+      349,
+      358,
+      632,
+      713,
+      831,
+      937,
+      949,
+      1032,
+      1059,
+      1096,
+      1113,
+      1228,
+      1250,
+      1344,
+      1351,
+      1419,
+      1612,
+      1661,
+      1728,
+      1750
+    ]
+  },
+  "status": "needs_review",
+  "training_eligible": false
+}
