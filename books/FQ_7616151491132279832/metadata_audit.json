@@ -1,0 +1,99 @@
+{
+  "book_id": "FQ_7616151491132279832",
+  "catalog_title": "持械入宋",
+  "source_title": "持械入宋",
+  "author": "茶根儿",
+  "declared_chapters_csv": 604,
+  "declared_chapters_header": 606,
+  "parsed_chapters": 606,
+  "processed_chapters": 606,
+  "failed_chapters": 0,
+  "skipped_chapters": 0,
+  "declared_chars_csv": 2373667,
+  "declared_chars_header": 2105231,
+  "measured_chars": 2373667,
+  "non_whitespace_chars": 2135191,
+  "source_completion": "连载",
+  "metadata_conflicts": [
+    {
+      "type": "catalog_chapter_count_outdated",
+      "severity": "medium",
+      "declared_csv": 604,
+      "declared_header": 606,
+      "parsed": 606,
+      "resolution": "以正文锚定章节标题解析结果606为处理依据，保留CSV604与头部606。"
+    },
+    {
+      "type": "character_count_method_conflict",
+      "severity": "medium",
+      "declared_chars_csv": 2373667,
+      "declared_chars_header": 2105231,
+      "measured_chars": 2373667,
+      "resolution": "分开保存CSV/header/measured，不覆盖。"
+    },
+    {
+      "type": "serial_snapshot",
+      "severity": "low",
+      "source_status": "连载",
+      "resolution": "按连载快照处理，不推断最终结局。"
+    },
+    {
+      "type": "duplicate_chapter_number",
+      "severity": "low",
+      "resolution": "五卷章节号在卷内重置；physical_index与volume_no隔离，不视为重复物理章节。"
+    }
+  ],
+  "missing_by_volume": [
+    {
+      "volume_no": 1,
+      "chapter_count": 88,
+      "min": 1,
+      "max": 88,
+      "missing": [],
+      "duplicate_local_numbers": []
+    },
+    {
+      "volume_no": 2,
+      "chapter_count": 100,
+      "min": 1,
+      "max": 100,
+      "missing": [],
+      "duplicate_local_numbers": []
+    },
+    {
+      "volume_no": 3,
+      "chapter_count": 133,
+      "min": 1,
+      "max": 132,
+      "missing": [],
+      "duplicate_local_numbers": [
+        53
+      ]
+    },
+    {
+      "volume_no": 4,
+      "chapter_count": 230,
+      "min": 1,
+      "max": 230,
+      "missing": [],
+      "duplicate_local_numbers": []
+    },
+    {
+      "volume_no": 5,
+      "chapter_count": 55,
+      "min": 1,
+      "max": 55,
+      "missing": [],
+      "duplicate_local_numbers": []
+    }
+  ],
+  "duplicate_physical_chapters": 0,
+  "parser_version": "anchored-line-v1",
+  "prompt_version": "structural-v1",
+  "distillation_mode": "structural_only",
+  "source_blob_sha": "b29878b166f6742738a7ab4c1a14dd82ea490c04",
+  "source_read_coverage": 1,
+  "status": "completed_with_metadata_note",
+  "training_eligible": false,
+  "semantic_review_status": "pending_independent_review"
+}
