@@ -1,0 +1,7 @@
+{
+  "book_id": "FQ_7077546460056652803",
+  "status": "blocked_source_fetch",
+  "training_eligible": false,
+  "reason": "github.fetch_file transport closed while fetching 11MB source; full-text source not available to this agent",
+  "next_action": "retry with writable/local source materialization; do not count as distilled"
+}
