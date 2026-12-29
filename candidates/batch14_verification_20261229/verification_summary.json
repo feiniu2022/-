@@ -1,0 +1,148 @@
+{
+  "schema_version": "batch_verification.v1",
+  "verification_run_id": "batch14_verification_20261229_retry",
+  "generated_at_utc": "2026-12-29",
+  "source_repository": "feiniu2022/fanqie-novel-fulltext",
+  "source_ref": "main",
+  "candidate_repository": "feiniu2022/-",
+  "target_branch": "batch14-verification-20261229",
+  "scope": "identity/book_id, source blob, physical chapter units, duplicate/missing numbering, manifest/card/arc coverage, source_refs, visibility and training gate; no semantic distillation or human approval",
+  "global_training_eligible": false,
+  "parser_notes": [
+    "All checks used GitHub connector against the five specified final candidate commits.",
+    "Physical unit counts are taken from candidate chapter_manifest when present; book05 lacks that manifest and is therefore needs_revision.",
+    "Arc coverage is checked by summing chapter_refs and comparing to candidate chapter-card records.",
+    "Structural cards are not semantic evidence; all five remain training_eligible=false."
+  ],
+  "totals": {
+    "books": 5,
+    "source_conflict": 4,
+    "needs_revision": 1,
+    "verified": 0,
+    "failed": 0,
+    "physical_chapter_units": 6261,
+    "chapter_cards": 6261,
+    "chapter_cards_coverage": "6261/6261 where manifests exist; book05 card chunks total 752",
+    "arc_count": 212,
+    "arc_refs": 6261,
+    "source_coverage_books": "5/5 at 1.0",
+    "duplicate_number_records": 7,
+    "missing_number_records": 6,
+    "visibility_missing_in_observed_cards": 4,
+    "training_eligible": 0
+  },
+  "books": [
+    {
+      "book_id": "FQ_7623686597409508376",
+      "title": "全球死考：刚下刑场你让我去考试",
+      "candidate_branch": "batch14-book01-20261229",
+      "candidate_commit": "803e738ff6604f5aa88ce7ad389df2331b2378d9",
+      "source_blob_sha": "0ea8829a973df8d5a4c5c60b09f57cdc2a23f92c",
+      "physical_units": 544,
+      "chapter_cards": 544,
+      "arc_count": 19,
+      "arc_refs": 544,
+      "duplicate_numbers": [
+        219,
+        326,
+        339,
+        390,
+        391
+      ],
+      "missing_numbers": [
+        354,
+        355,
+        388,
+        455,
+        458
+      ],
+      "candidate_label": "needs_review",
+      "verification_status": "source_conflict",
+      "visibility_observed": "author_visible",
+      "training_eligible": false
+    },
+    {
+      "book_id": "FQ_7143038691944959011",
+      "title": "十日终焉",
+      "candidate_branch": "batch14-book02-20261229",
+      "candidate_commit": "b82824c10a93ab479ab06aec19f60b8e7ff35bba",
+      "source_blob_sha": "6c1c01046971889a6200c3e881672d712890485c",
+      "physical_units": 1495,
+      "chapter_cards": 1495,
+      "arc_count": 50,
+      "arc_refs": 1495,
+      "main_chapters": 1359,
+      "extra_chapters": 136,
+      "duplicate_numbers": [
+        1357
+      ],
+      "missing_numbers": [],
+      "candidate_label": "completed_with_metadata_note",
+      "verification_status": "source_conflict",
+      "visibility_observed": "missing",
+      "training_eligible": false
+    },
+    {
+      "book_id": "FQ_7357975803398720537",
+      "title": "死亡游戏：开局欺诈师，假扮神明",
+      "candidate_branch": "batch14-book03-20261229",
+      "candidate_commit": "0cc7e4cf27b2969defb69123587b66e37f47612e",
+      "source_blob_sha": "86028d384d8eedb5f281d5b649236c1fb1662489",
+      "physical_units": 2269,
+      "chapter_cards": 2269,
+      "arc_count": 76,
+      "arc_refs": 2269,
+      "duplicate_numbers": [
+        1574
+      ],
+      "missing_numbers": [
+        1575
+      ],
+      "candidate_label": "completed_with_metadata_note",
+      "verification_status": "source_conflict",
+      "visibility_observed": "missing",
+      "training_eligible": false
+    },
+    {
+      "book_id": "FQ_7590221243043826712",
+      "title": "这个游戏不对劲，我挖矿成神！",
+      "candidate_branch": "batch14-book04-20261229",
+      "candidate_commit": "78f9e58041020c3c5619bd804dd259740c93d66b",
+      "source_blob_sha": "e42772d46c13fd1bfa0fddc94f05c83b65fc08c8",
+      "physical_units": 1201,
+      "chapter_cards": 1201,
+      "arc_count": 41,
+      "arc_refs": 1201,
+      "duplicate_numbers": [],
+      "missing_numbers": [],
+      "candidate_label": "completed_with_metadata_note",
+      "verification_status": "source_conflict",
+      "visibility_observed": "missing",
+      "training_eligible": false
+    },
+    {
+      "book_id": "FQ_7636702239288986649",
+      "title": "文字武侠：开局破庙夜会帮主夫人",
+      "candidate_branch": "batch14-book05-20261229",
+      "candidate_commit": "a62b094fdfec58553b5f7f4795c1dd70a57611dc",
+      "source_blob_sha": "91809a601f2876acd066495d3ff5e5f2673dd048",
+      "physical_units": 752,
+      "chapter_cards": 752,
+      "arc_count": 26,
+      "arc_refs": 752,
+      "duplicate_numbers": [],
+      "missing_numbers": [],
+      "candidate_label": "completed_with_metadata_note",
+      "verification_status": "needs_revision",
+      "visibility_observed": "missing",
+      "training_eligible": false
+    }
+  ],
+  "overall_verdict": "No book passes independent verification. Four books are source_conflict because numbering or metadata conflicts remain; book05 is needs_revision because its chapter_manifest.jsonl is absent. All five are structural-only, semantic_status=not_run, and must remain excluded from training/RAG promotion until independently reviewed and human-approved.",
+  "next_actions": [
+    "Do not promote any batch14 result.",
+    "Resolve duplicate/missing numbering and title/count metadata conflicts for books01-04.",
+    "Regenerate or restore books05/chapter_manifest.jsonl and add explicit visibility fields to card schemas where absent.",
+    "Run independent semantic QA only after the structural issues are resolved."
+  ]
+}
