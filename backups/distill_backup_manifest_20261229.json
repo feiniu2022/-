@@ -1,6 +1,6 @@
 {
   "backup_id": "distill-backup-20261229",
-  "updated_at": "2026-12-29T11:55:00Z",
+  "updated_at": "2026-12-29T11:58:00Z",
   "repository": "feiniu2022/-",
   "backup_branch": "distill-backup-20261229",
   "previous_backup_commit": "2eff7c76659ae8c7bfd75036e97f407562db72df",
@@ -575,38 +575,13 @@
     }
   ],
   "counts": {
-    "structural_distilled_books": 45,
-    "structural_chapter_cards_estimate": 44552,
+    "structural_distilled_books": 39,
+    "structural_chapter_cards_estimate": 41878,
     "semantic_training_ready_books": 0,
     "independent_verified_books": 0,
     "human_approved_books": 0,
     "training_eligible_books": 0,
-    "pending_books": [
-      {
-        "book_id": "FQ_7363901972950305854",
-        "reason": "two agents produced only README/no candidate artifacts",
-        "status": "parked_pending",
-        "source_blob_sha": "b5f0ccea00a640ff54a926eba94701eaf0827346"
-      },
-      {
-        "book_id": "FQ_7077516958534470656",
-        "reason": "partial only: manifest/metadata/identity, processed=0, no cards/stages",
-        "status": "parked_pending",
-        "source_blob_sha": "eb3fec3dfdf74a2532f245c4e4aa51c75b57ddb5"
-      },
-      {
-        "book_id": "FQ_7382148713285684286",
-        "reason": "partial only: checkpoint_partial, strict reparse unfinished",
-        "status": "parked_pending",
-        "source_blob_sha": "f0a0a8922a52d6069a381acc170e526fa7c7f6b7"
-      },
-      {
-        "book_id": "FQ_7180279419959774247",
-        "reason": "branch contains only README; no candidate artifacts",
-        "status": "parked_pending",
-        "source_blob_sha": "unknown"
-      }
-    ]
+    "pending_books": 5
   },
   "pending_books": [
     {
