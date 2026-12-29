@@ -1,0 +1,28 @@
+{
+  "book_id": "FQ_7665193065501445145",
+  "catalog_title": "神通者",
+  "source_title": "神通者",
+  "author": "天蚕土豆",
+  "source_repo": "feiniu2022/fanqie-novel-fulltext",
+  "source_path": "fulltext/war_都市战神/04_神通者_7665193065501445145.txt",
+  "source_blob_sha": "21803d351bd51e5ee28d5191f9a3692408ebb503",
+  "declared_chapters_csv": 286,
+  "declared_chapters_header": 288,
+  "downloaded_chapters": 288,
+  "parsed_chapters": 288,
+  "unique_chapters": 288,
+  "processed_chapters": 288,
+  "failed_chapters": 0,
+  "duplicate_chapter_numbers": [],
+  "missing_chapter_numbers": [],
+  "source_read_coverage": 1,
+  "stage_count": 15,
+  "semantic_status": "not_run",
+  "training_eligible": false,
+  "status": "completed_with_metadata_note",
+  "metadata_conflicts": [
+    "CSV chapters=286 vs TXT header/downloaded=288"
+  ],
+  "prompt_version": "distill-v1.0-structural-index",
+  "parser_version": "heading-scan-v2"
+}
