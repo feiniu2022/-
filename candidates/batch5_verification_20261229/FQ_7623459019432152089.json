@@ -1,0 +1,80 @@
+{
+  "schema_version": "book_verification.v1",
+  "verification_run_id": "batch5_verification_20261229",
+  "source_repository": "feiniu2022/fanqie-novel-fulltext",
+  "source_ref": "main",
+  "candidate_repository": "feiniu2022/-",
+  "target_branch": "batch5-verification-20261229",
+  "training_eligible": false,
+  "book_id": "FQ_7623459019432152089",
+  "identity": {
+    "catalog_title": "我家世代提刀，到我这儿提笔了！",
+    "source_title": "状元是买的，但才华是真的！",
+    "author": "牧野横舟",
+    "source_path": "fulltext/history_历史古代/08_我家世代提刀，到我这儿提笔了！_7623459019432152089.txt",
+    "source_blob_sha": "c2f6b511ac87c350ca1fc749b2c4aa65117fbb5",
+    "source_blob_size_bytes": 2103186,
+    "header_evidence": "书名：状元是买的，但才华是真的！；作者：牧野横舟；book_id=7623459019432152089；章节：791；状态：连载"
+  },
+  "source": {
+    "status": "连载",
+    "header_chapters": 791,
+    "parsed_physical_chapters": 791,
+    "chapter_number_range": "1-791",
+    "missing_numbers": [],
+    "duplicate_numbers": [],
+    "raw_heading_scan_count": 791,
+    "raw_heading_duplicate_numbers": [],
+    "nonempty_physical_chapters": 791,
+    "offset_continuity": true,
+    "first_offset": [
+      351,
+      3207
+    ],
+    "final_offset": [
+      2100669,
+      2103186
+    ],
+    "source_identity_match": "book_id+author match; title alias retained",
+    "source_blob_match": true,
+    "source_coverage": "full source indexed; endpoint SHA and offset coverage independently checked",
+    "source_end_evidence": "manifest final end_offset equals source file size (2103186)"
+  },
+  "candidate": {
+    "branch": "batch5-book03-20261229",
+    "commit": "be50b0a5343c5b1daa31000253287445b1ebd140",
+    "paths": [
+      "books/FQ_7623459019432152089/chapter_manifest.jsonl",
+      "books/FQ_7623459019432152089/chapter_cards.jsonl",
+      "books/FQ_7623459019432152089/arc_cards.jsonl",
+      "books/FQ_7623459019432152089/metadata_audit.json",
+      "books/FQ_7623459019432152089/checkpoint.json",
+      "books/FQ_7623459019432152089/book_manifest.json"
+    ],
+    "structural_coverage": "791/791",
+    "chapter_manifest_line_count": 791,
+    "chapter_card_count": 791,
+    "stage_card_count": 27,
+    "chapter_manifest_sha": "8c2e30b4ba3e6a3d3ba7f97ffe71558a32b8ce76",
+    "chapter_cards_sha": "a7e9403299b73fc2b91b91197d31cefb166d5dcf",
+    "source_primary_audited": 0,
+    "independent_reviewed": 0,
+    "human_approved": false,
+    "candidate_label": "completed_with_metadata_note",
+    "training_eligible": false
+  },
+  "completion_label_audit": {
+    "candidate_label": "completed_with_metadata_note",
+    "structural_integrity": "1-791 contiguous; 791 unique; no missing/duplicate/empty; offsets continuous; 27 arc cards",
+    "title_alias_required": true,
+    "label_is_safe": true,
+    "semantic_completion_claim": false
+  },
+  "metadata_conflicts": [
+    "catalog title differs from TXT header title; preserved as title alias",
+    "CSV chars 2103186 vs header chars 1717774; measured/non-whitespace retained separately",
+    "rights_status=source_license_requires_review"
+  ],
+  "disposition": "hold_structural_only",
+  "verdict": "Source SHA and candidate references match. Candidate covers 791/791 chapters with contiguous offsets and no structural anomalies. Structural-only; no semantic review or promotion."
+}
