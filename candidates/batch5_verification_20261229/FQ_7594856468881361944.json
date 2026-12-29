@@ -1,0 +1,87 @@
+{
+  "schema_version": "book_verification.v1",
+  "verification_run_id": "batch5_verification_20261229",
+  "source_repository": "feiniu2022/fanqie-novel-fulltext",
+  "source_ref": "main",
+  "candidate_repository": "feiniu2022/-",
+  "target_branch": "batch5-verification-20261229",
+  "training_eligible": false,
+  "book_id": "FQ_7594856468881361944",
+  "identity": {
+    "catalog_title": "冒名入仕，我熬成了大明权臣",
+    "source_title": "大明：冒名九品官，熬死五任皇帝",
+    "author": "东方笑笑生",
+    "source_path": "fulltext/history_历史古代/10_冒名入仕，我熬成了大明权臣_7594856468881361944.txt",
+    "source_blob_sha": "ca67802e5fff5f6611317db3189324709151e41e",
+    "source_blob_size_bytes": 3219583,
+    "header_evidence": "书名：大明：冒名九品官，熬死五任皇帝；作者：东方笑笑生；book_id=7594856468881361944；章节：1210"
+  },
+  "source": {
+    "status": "连载",
+    "header_chapters": 1210,
+    "parsed_physical_chapters": 1210,
+    "chapter_number_range": "1-1210",
+    "missing_numbers": [
+      779
+    ],
+    "duplicate_numbers": [
+      {
+        "chapter_no": 751,
+        "count": 2
+      }
+    ],
+    "raw_heading_scan_count": 1210,
+    "raw_heading_duplicate_numbers": [
+      751
+    ],
+    "nonempty_physical_chapters": 1210,
+    "offset_overlap": false,
+    "first_offset": [
+      430,
+      4642
+    ],
+    "final_offset": [
+      3217334,
+      3219583
+    ],
+    "source_identity_match": "book_id+author match; catalog/source title alias retained",
+    "source_blob_match": true,
+    "source_coverage": "full source indexed; endpoint SHA and manifest counts independently checked",
+    "source_end_evidence": "max end_offset equals measured source size 3219583"
+  },
+  "candidate": {
+    "branch": "batch5-book05-20261229",
+    "commit": "8619365f16fdf151b4a2eb4d9d0a3b3c4e6f45ec",
+    "paths": [
+      "books/FQ_7594856468881361944/book_manifest.json",
+      "books/FQ_7594856468881361944/chapter_manifest.jsonl",
+      "books/FQ_7594856468881361944/chapter_cards.jsonl",
+      "books/FQ_7594856468881361944/arc_cards.jsonl",
+      "books/FQ_7594856468881361944/metadata_audit.json",
+      "books/FQ_7594856468881361944/checkpoint.json"
+    ],
+    "structural_coverage": "1210/1210 physical chapters",
+    "chapter_manifest_line_count": 1210,
+    "chapter_card_count": 1210,
+    "stage_card_count": 41,
+    "source_primary_audited": 0,
+    "independent_reviewed": 0,
+    "human_approved": false,
+    "candidate_label": "completed_with_metadata_note",
+    "training_eligible": false
+  },
+  "completion_label_audit": {
+    "candidate_label": "completed_with_metadata_note",
+    "candidate_structural_integrity": "1210 physical records; 1209 unique chapter numbers; missing 779 and duplicate 751 retained; no empty chapters; 41 arc cards",
+    "label_is_safe": true,
+    "semantic_completion_claim": false
+  },
+  "metadata_conflicts": [
+    "catalog title differs from TXT header title; title alias retained",
+    "chapter number anomaly: missing 779 and duplicate 751×2; do not fill or merge automatically",
+    "CSV declared chars 3219603 vs measured 3219583 and header declared 2757498; preserve all methods",
+    "rights_status=source_repo_license_requires_review"
+  ],
+  "disposition": "hold_structural_only_needs_review",
+  "verdict": "Source SHA/header and candidate references match. Candidate physically covers 1210/1210 records but has missing chapter number 779 and duplicate 751; title alias and metadata conflicts retained. Structural-only, needs review; no semantic review or promotion."
+}
