@@ -6,13 +6,13 @@
   "author": "城区哲学家",
   "source_blob_sha": "7cf8d46b4d713c04b71c08b00940d548791a7bfe",
   "candidate_branch": "batch6-book04-20261229",
-  "candidate_head": null,
+  "candidate_head": "454daadf61a1df74514d93c7445d115808224017",
   "declared_chapters_csv": 492,
   "declared_chapters_header": 492,
   "parsed_chapters": 488,
-  "processed_chapters": 0,
-  "chapter_card_count": 0,
-  "failed_chapters": null,
+  "processed_chapters": 488,
+  "chapter_card_count": 488,
+  "failed_chapters": 0,
   "empty_chapters": [],
   "missing_chapter_numbers": [
     489,
@@ -21,19 +21,22 @@
     492
   ],
   "duplicate_chapter_numbers": [],
-  "source_coverage": 0,
+  "source_coverage": 1,
   "title_alias": true,
   "metadata_conflicts": [
     "title_alias",
-    "chapter_count_mismatch"
+    "catalog_chapter_count_outdated",
+    "character_count_method_conflict"
   ],
-  "structural_audit_pass": false,
+  "structural_audit_pass": true,
   "semantic_verified": false,
   "human_approved": false,
   "training_eligible": false,
-  "status": "pending_candidate",
+  "status": "completed_with_metadata_note",
   "notes": [
-    "Source scan observed 488 unique sequential chapter headings (1-488), while download_summary and source header declare 492. Requires metadata review; no candidate branch/artifacts available at verification time."
+    "Manifest/card counts 488/488 and source blob match; source snapshot contains headings 1-488 only, no empty chapters.",
+    "CSV/header declare 492, but source contains no headings 489-492; recorded as metadata conflict, not fabricated.",
+    "Title alias and character-count method conflict retained; semantic independent verification and human approval not run."
   ],
-  "verified_at": "2026-12-29T00:00:00Z"
+  "verified_at": "2026-12-29T10:55:00Z"
 }
