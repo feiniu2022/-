@@ -1,0 +1,47 @@
+{
+  "schema_version": "distillation_report.v1",
+  "book_id": "FQ_7654593151348247614",
+  "title": "人在诡异，靠第四天灾登顶至高",
+  "source": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "path": "fulltext/read_west_西方奇幻/01_人在诡异，靠第四天灾登顶至高_7654593151348247614.txt",
+    "blob_sha": "8822799fc735364bada8848c51b870aa989b096d",
+    "chars": 1328089,
+    "repo_reported_chapters": 519,
+    "header_chapters": 522
+  },
+  "parse": {
+    "parsed_chapters": 522,
+    "number_min": 1,
+    "number_max": 522,
+    "missing_numbers": [],
+    "duplicate_numbers": [],
+    "empty_chapters": []
+  },
+  "processing": {
+    "processed_chapters": 522,
+    "failed_chapters": 0,
+    "skipped_chapters": 0,
+    "arc_count": 18,
+    "arc_cards_complete": 18,
+    "source_coverage": 1
+  },
+  "outputs": {
+    "chapter_manifest": "books/FQ_7654593151348247614/chapter_manifest.jsonl",
+    "chapter_cards": "books/FQ_7654593151348247614/chapter_cards.jsonl",
+    "arc_cards": "books/FQ_7654593151348247614/arc_cards.jsonl",
+    "story_dna": "books/FQ_7654593151348247614/story_dna.json",
+    "metadata_audit": "books/FQ_7654593151348247614/metadata_audit.json"
+  },
+  "quality": {
+    "distillation_method": "structural_preparse_v1",
+    "semantic_status": "needs_model_review",
+    "raw_text_copied": false,
+    "future_info_filtered": true,
+    "human_review_required": true,
+    "training_eligible": false,
+    "note": "技术覆盖完整不等于语义质量验证；本轮为结构预蒸馏。"
+  },
+  "failures": [],
+  "updated_at": "2026-12-29T10:35:33.605Z"
+}
