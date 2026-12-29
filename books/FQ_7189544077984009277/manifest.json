@@ -1,0 +1,75 @@
+{
+  "schema_version": "batch2.manifest.v1",
+  "generated_at": "2026-12-29",
+  "batch": "batch2",
+  "branch": "batch2-book03-20261229",
+  "book_id": "FQ_7189544077984009277",
+  "source": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "path": "fulltext/high_martial_高武世界/04_入狱五年，归来仍是大佬_7189544077984009277.txt",
+    "ref": "main",
+    "blob_sha": "0f4a9c24ecbe032a4c032bd755069dec284580bb"
+  },
+  "identity_validation_path": "books/FQ_7189544077984009277/identity_validation.json",
+  "artifacts": {
+    "chapter_cards": "books/FQ_7189544077984009277/chapter_cards.jsonl",
+    "stage_cards": "books/FQ_7189544077984009277/stage_cards.jsonl",
+    "metadata_audit": "books/FQ_7189544077984009277/metadata_audit.json",
+    "story_dna": "books/FQ_7189544077984009277/story_dna.json",
+    "checkpoint": "books/FQ_7189544077984009277/checkpoint.json"
+  },
+  "counts": {
+    "declared_chapters": 2076,
+    "parsed_chapters": 2565,
+    "chapter_cards": 2565,
+    "stage_cards": 129
+  },
+  "metadata_conflicts": [
+    {
+      "field": "title",
+      "filename_stem": "入狱五年，归来仍是大佬",
+      "source_header_title": "军神出狱",
+      "classification": "title_alias_required"
+    },
+    {
+      "field": "chapters",
+      "declared": 2076,
+      "parsed": 2565,
+      "classification": "declared_count_mismatch"
+    },
+    {
+      "field": "chapter_number_range",
+      "declared_range": "1-2076",
+      "parsed_range": "1-2566",
+      "classification": "max_heading_exceeds_declared_and_gap_present"
+    },
+    {
+      "field": "chapter_numbers",
+      "missing": [
+        1271
+      ],
+      "classification": "noncontiguous_heading_numbers"
+    }
+  ],
+  "status": {
+    "structural": "complete_candidate",
+    "source_grounded_primary": "pending",
+    "independently_verified": "pending",
+    "human_approved": "pending",
+    "promoted": "blocked"
+  },
+  "training_eligible": false,
+  "rights_status": "source_license_requires_review",
+  "checks": {
+    "source_blob_sha_present": true,
+    "source_path_present": true,
+    "chapter_count_matches": false,
+    "chapters_contiguous_from_1": false,
+    "all_chapters_nonempty": true,
+    "source_read_mode": "full_file_via_github_fetch_file_in_contiguous_ranges"
+  },
+  "notes": [
+    "Structural pass only. No semantic model review, independent QA, or human approval is claimed.",
+    "Declared chapter count and heading continuity conflict with the parsed source; preserve this conflict for downstream review."
+  ]
+}

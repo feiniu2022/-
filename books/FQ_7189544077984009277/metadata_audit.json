@@ -1,0 +1,116 @@
+{
+  "schema_version": "batch2-source-audit-v1",
+  "generated_at": "2026-12-29",
+  "batch": "batch2",
+  "branch": "batch2-book03-20261229",
+  "book_id": "FQ_7189544077984009277",
+  "source_snapshot": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/high_martial_高武世界/04_入狱五年，归来仍是大佬_7189544077984009277.txt",
+    "blob_sha": "0f4a9c24ecbe032a4c032bd755069dec284580bb",
+    "requested_ranges": [
+      {
+        "start_line": 1,
+        "end_line": 100000,
+        "returned_char_count": 1570564,
+        "range_boundary_note": "first_chunk"
+      },
+      {
+        "start_line": 100001,
+        "end_line": 200000,
+        "returned_char_count": 1726828,
+        "range_boundary_note": "leading_boundary_newline_included"
+      },
+      {
+        "start_line": 200001,
+        "end_line": 300000,
+        "returned_char_count": 1699519,
+        "range_boundary_note": "leading_boundary_newline_included"
+      },
+      {
+        "start_line": 300001,
+        "end_line": 400000,
+        "returned_char_count": 1156834,
+        "range_boundary_note": "last_chunk"
+      }
+    ],
+    "source_line_count": 357822,
+    "source_char_count": 6153745
+  },
+  "header_metadata": {
+    "title": "军神出狱",
+    "author": "梭罗果",
+    "book_id_raw": "7189544077984009277",
+    "status": "完结",
+    "rating": "9.2",
+    "declared_word_count": "5315802",
+    "declared_chapters": 2076,
+    "category": "战神赘婿",
+    "tags": "奶爸",
+    "in_read": "22.9万人在读"
+  },
+  "parse_audit": {
+    "parser_version": "chapter-heading-v2",
+    "heading_pattern": "^第\\\\s*(\\\\d+)\\\\s*章?\\\\s*",
+    "parsed_chapters": 2565,
+    "expected_chapters": 2076,
+    "chapter_numbers_first": 1,
+    "chapter_numbers_last": 2566,
+    "unique_heading_numbers": 2565,
+    "missing_chapters": [
+      1271
+    ],
+    "duplicate_chapter_numbers": [],
+    "contiguous_1_to_declared": false,
+    "heading_number_sequence_matches_physical": false,
+    "nonempty_chapters": 2565,
+    "trailing_nonchapter_chars": 0,
+    "source_ended_after_chapter": 2566,
+    "source_end_evidence": "No 第2567章 or higher heading found; source ends after 第2566章 body."
+  },
+  "absence_check": {
+    "requested_chapter_range": "1-2076",
+    "absent_in_snapshot": [
+      "1271",
+      "2567+"
+    ],
+    "evidence": "Full source fetched in four contiguous GitHub ranges through merged line 357822; heading scan found no 第1271章 and no heading above 第2566章.",
+    "do_not_extrapolate": true
+  },
+  "metadata_conflicts": [
+    {
+      "field": "title",
+      "filename_stem": "入狱五年，归来仍是大佬",
+      "source_header_title": "军神出狱",
+      "classification": "title_alias_required"
+    },
+    {
+      "field": "chapters",
+      "declared": 2076,
+      "parsed": 2565,
+      "classification": "declared_count_mismatch"
+    },
+    {
+      "field": "chapter_number_range",
+      "declared_range": "1-2076",
+      "parsed_range": "1-2566",
+      "classification": "max_heading_exceeds_declared_and_gap_present"
+    },
+    {
+      "field": "chapter_numbers",
+      "missing": [
+        1271
+      ],
+      "classification": "noncontiguous_heading_numbers"
+    }
+  ],
+  "status": {
+    "structural_status": "complete_structural_needs_model_review",
+    "source_primary_audited_count": 0,
+    "semantic_model_reviewed": false,
+    "independent_review_status": "pending",
+    "training_eligible": false,
+    "rights_status": "source_license_requires_review"
+  }
+}

@@ -1,0 +1,123 @@
+{
+  "schema_version": "batch2.story_dna.v1",
+  "generated_at": "2026-12-29",
+  "batch": "batch2",
+  "branch": "batch2-book03-20261229",
+  "book_id": "FQ_7189544077984009277",
+  "source_blob_sha": "0f4a9c24ecbe032a4c032bd755069dec284580bb",
+  "source_refs": [
+    {
+      "repository": "feiniu2022/fanqie-novel-fulltext",
+      "path": "fulltext/high_martial_高武世界/04_入狱五年，归来仍是大佬_7189544077984009277.txt",
+      "ref": "main",
+      "blob_sha": "0f4a9c24ecbe032a4c032bd755069dec284580bb",
+      "start_line": 1,
+      "end_line": 26
+    }
+  ],
+  "metadata": {
+    "title": "军神出狱",
+    "filename_title": "入狱五年，归来仍是大佬",
+    "title_aliases": [
+      "入狱五年，归来仍是大佬",
+      "军神出狱"
+    ],
+    "author": "梭罗果",
+    "status": "完结",
+    "category": "战神赘婿",
+    "tags": "奶爸",
+    "declared_chapters": 2076,
+    "parsed_chapters": 2565
+  },
+  "dna": {
+    "premise": null,
+    "protagonist": null,
+    "setting": [],
+    "genre_signals": [
+      "战神赘婿",
+      "奶爸"
+    ],
+    "central_tension": null,
+    "reader_promise": null,
+    "recurring_motifs": [
+      {
+        "term": "叶峰",
+        "chapter_occurrence_count": 2342
+      },
+      {
+        "term": "家族",
+        "chapter_occurrence_count": 1223
+      },
+      {
+        "term": "武道",
+        "chapter_occurrence_count": 996
+      },
+      {
+        "term": "宗师",
+        "chapter_occurrence_count": 913
+      },
+      {
+        "term": "叶家",
+        "chapter_occurrence_count": 706
+      },
+      {
+        "term": "少爷",
+        "chapter_occurrence_count": 699
+      },
+      {
+        "term": "廉城",
+        "chapter_occurrence_count": 555
+      },
+      {
+        "term": "公司",
+        "chapter_occurrence_count": 509
+      },
+      {
+        "term": "小姐",
+        "chapter_occurrence_count": 480
+      },
+      {
+        "term": "别墅",
+        "chapter_occurrence_count": 427
+      },
+      {
+        "term": "老婆",
+        "chapter_occurrence_count": 312
+      },
+      {
+        "term": "集团",
+        "chapter_occurrence_count": 263
+      },
+      {
+        "term": "父亲",
+        "chapter_occurrence_count": 258
+      },
+      {
+        "term": "庄园",
+        "chapter_occurrence_count": 242
+      },
+      {
+        "term": "爷爷",
+        "chapter_occurrence_count": 218
+      }
+    ],
+    "structural_observations": {
+      "chapter_title_count": 2565,
+      "first_chapter_title": "五年归来",
+      "last_chapter_title": "扬我国威（完结）",
+      "fixed_stage_window_size": 20,
+      "stage_count": 129,
+      "missing_chapter_numbers": [
+        1271
+      ]
+    }
+  },
+  "provenance": {
+    "method": "source metadata + chapter headings + aggregate layout signals only",
+    "semantic_model_review": false,
+    "independent_source_review": false,
+    "human_review": false,
+    "copied_long_text": false
+  },
+  "training_eligible": false
+}
