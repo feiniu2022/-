@@ -1,0 +1,42 @@
+{
+  "schema_version": "batch2.checkpoint.v1",
+  "generated_at": "2026-12-29",
+  "batch": "batch2",
+  "branch": "batch2-book04-20261229",
+  "book_id": "FQ_7649291620185017369",
+  "source_blob_sha": "a603bbda939596f0dc0e712413ffc2e59147fe86",
+  "source_path": "fulltext/war_都市战神/01_出门捡垃圾，我被美女总裁强推了_7649291620185017369.txt",
+  "last_completed_chapter": 400,
+  "total_parsed_chapters": 400,
+  "stage_count": 20,
+  "completed_steps": [
+    "github_source_identity_check",
+    "full_source_fetch",
+    "chapter_heading_parse",
+    "structural_card_generation",
+    "fixed_window_stage_generation",
+    "story_dna_candidate_generation",
+    "manifest_write"
+  ],
+  "pending_steps": [
+    "source_grounded_semantic_review",
+    "independent_verification",
+    "human_approval",
+    "rights_review"
+  ],
+  "integrity": {
+    "directory_declared_chapters": 398,
+    "source_declared_chapters": 400,
+    "parsed_chapters": 400,
+    "chapter_card_count": 400,
+    "chapter_count_matches_source": true,
+    "sequential_ids": true,
+    "nonempty_bodies": true,
+    "source_refs_complete": true
+  },
+  "semantic_review_status": "not_run",
+  "independent_review_status": "pending",
+  "human_approval_status": "pending",
+  "training_eligible": false,
+  "next_action": "Run independent source-grounded review against source_refs; preserve structural cards and write revision candidates separately. Resolve the 398-directory versus 400-physical chapter discrepancy before any promotion."
+}
