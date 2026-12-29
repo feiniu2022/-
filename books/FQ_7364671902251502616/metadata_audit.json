@@ -1,0 +1,99 @@
+{
+  "book_id": "FQ_7364671902251502616",
+  "title": "符道之祖",
+  "catalog_title": "符道之祖",
+  "source_title": "凡人修仙之符祖",
+  "author": "番茄蘸大酱",
+  "declared_chapters_csv": 1926,
+  "declared_chapters_header": 1928,
+  "parsed_chapters": 1924,
+  "unique_chapters": 1920,
+  "processed_chapters": 1924,
+  "failed_chapters": 0,
+  "skipped_chapters": 0,
+  "declared_chars_csv": 4732700,
+  "declared_chars_header": 3968299,
+  "measured_chars": 4732696,
+  "non_whitespace_chars": 4066058,
+  "duplicates": [
+    {
+      "chapter_no": 319,
+      "count": 2
+    },
+    {
+      "chapter_no": 1120,
+      "count": 2
+    },
+    {
+      "chapter_no": 1171,
+      "count": 2
+    },
+    {
+      "chapter_no": 1193,
+      "count": 2
+    }
+  ],
+  "missing_chapters": [
+    1135,
+    1200,
+    1293,
+    1318,
+    1319,
+    1340,
+    1431,
+    1771
+  ],
+  "empty_chapters": [],
+  "source_completion": "serial_snapshot",
+  "parser_version": "line-heading-v1",
+  "prompt_version": "structural-index-v1",
+  "metadata_conflicts": [
+    {
+      "type": "title_conflict",
+      "catalog_title": "符道之祖",
+      "source_title": "凡人修仙之符祖",
+      "resolution": "title_alias_preserved_same_book_id"
+    },
+    {
+      "type": "catalog_chapter_count_outdated",
+      "declared_chapters_csv": 1926,
+      "declared_chapters_header": 1928,
+      "parsed_chapters": 1924,
+      "resolution": "retain declared values; use physical heading count for candidate index"
+    },
+    {
+      "type": "character_count_method_conflict",
+      "declared_chars_csv": 4732700,
+      "declared_chars_header": 3968299,
+      "measured_chars": 4732696,
+      "resolution": "retain all three metrics"
+    },
+    {
+      "type": "duplicate_chapter_number",
+      "chapters": [
+        319,
+        1120,
+        1171,
+        1193
+      ]
+    },
+    {
+      "type": "missing_chapter_number",
+      "chapters": [
+        1135,
+        1200,
+        1293,
+        1318,
+        1319,
+        1340,
+        1431,
+        1771
+      ]
+    }
+  ],
+  "status": "needs_review",
+  "training_eligible": false,
+  "semantic_reviewed": false,
+  "source_blob_sha": "6bbceb13f676e30c21068578a039bb40d7507486",
+  "source_path": "fulltext/oriental_东方玄幻/09_符道之祖_7364671902251502616.txt"
+}
