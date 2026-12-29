@@ -1,0 +1,35 @@
+{
+  "batch_id": "batch4-verification-20261229",
+  "verification_mode": "independent_structural_and_metadata_audit",
+  "book_id": "FQ_7654593151348247614",
+  "candidate_branch": "batch4-book1-20261229",
+  "candidate_head": null,
+  "source": {
+    "catalog_title": "人在诡异，靠第四天灾登顶至高",
+    "source_title": "邪神懵了：这群玩家比我还诡异？",
+    "author": "我时糕手",
+    "declared_chapters_csv": 519,
+    "downloaded_chapters": 522,
+    "declared_chars": 1328089,
+    "source_blob_sha": "8822799fc735364bada8848c51b870aa989b096d",
+    "source_path": "fulltext/read_west_西方奇幻/01_人在诡异，靠第四天灾登顶至高_7654593151348247614.txt"
+  },
+  "audit": {
+    "artifact_complete": false,
+    "parsed_chapters": null,
+    "processed_chapters": null,
+    "failed_chapters": null,
+    "missing_chapters": [],
+    "duplicate_chapter_numbers": [],
+    "empty_chapters": [],
+    "source_coverage": null,
+    "metadata_conflicts": [],
+    "status": "pending_candidate"
+  },
+  "semantic_processed": false,
+  "verified": false,
+  "training_eligible": false,
+  "notes": [
+    "Awaiting candidate branch artifacts; structural candidates are not semantic training."
+  ]
+}
