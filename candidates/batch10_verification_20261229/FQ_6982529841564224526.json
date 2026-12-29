@@ -1,0 +1,15 @@
+{
+  "book_id": "FQ_6982529841564224526",
+  "status": "failed",
+  "training_eligible": false,
+  "source_branch": "batch10-book03-20261229",
+  "artifacts_present": false,
+  "parsed_chapters": 0,
+  "processed_chapters": 0,
+  "failed_chapters": 0,
+  "source_read_coverage": 0,
+  "metadata_conflicts": [
+    "分支只有README，未发现book_manifest/chapter_manifest/chapter_cards"
+  ],
+  "verification_notes": "本轮无法核验，需停车或重新分配。"
+}
