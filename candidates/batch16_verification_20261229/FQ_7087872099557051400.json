@@ -1,0 +1,114 @@
+{
+  "batch_id": "batch16",
+  "verification_run": "batch16-verification-20261229",
+  "verified_at": "2026-12-29",
+  "book_id": "FQ_7087872099557051400",
+  "title": "我以狐仙镇百鬼",
+  "author": "紫梦游龙",
+  "source": {
+    "branch": "batch16-book02-20261229",
+    "branch_head": "493be4af1818ee39082694ae3996c58eb1e5a391",
+    "source_path": "fulltext/spirit_悬疑灵异/02_我以狐仙镇百鬼_7087872099557051400.txt",
+    "source_blob_sha": "3857a0c32f748eed6c8b5fcfa7f2cd5422f228fe",
+    "source_blob_matches": true
+  },
+  "counts": {
+    "physical_chapters": 5193,
+    "unique_chapter_numbers": 5166,
+    "parsed_chapters": 5193,
+    "processed_chapters": 5193,
+    "failed_chapters": 0,
+    "chapter_cards": 5193,
+    "arc_count": 174,
+    "arc_refs": 5193,
+    "source_coverage": 1
+  },
+  "mechanical_checks": {
+    "book_id_consistent": true,
+    "chapter_ids_consistent": true,
+    "chapter_card_count_matches": true,
+    "arc_refs_cover_cards": true,
+    "missing_chapters": [
+      971,
+      2631,
+      2634,
+      4716,
+      4762,
+      4763,
+      4764,
+      4765,
+      4766,
+      4767,
+      4768,
+      4769,
+      4770,
+      4771,
+      4772,
+      4773,
+      4774,
+      4775,
+      4776,
+      4814,
+      4815,
+      4816,
+      4817,
+      4938
+    ],
+    "duplicate_chapters": [
+      2138,
+      2306,
+      2361,
+      2364,
+      3681,
+      3830,
+      4120,
+      4176,
+      4296,
+      4386,
+      4387,
+      4438,
+      4577,
+      4588,
+      4672,
+      4673,
+      4674,
+      4675,
+      4676,
+      4730,
+      4731,
+      4790,
+      4838,
+      4914,
+      4915,
+      4916,
+      4917
+    ],
+    "source_refs_present": 5193,
+    "visibility_values": [
+      "null"
+    ],
+    "manifest_consistent": true
+  },
+  "metadata_conflicts": [
+    {
+      "type": "catalog_title_alias_differs_from_header"
+    },
+    {
+      "type": "catalog_chapter_count_outdated",
+      "declared_chapters_csv": 5191,
+      "declared_chapters_header": 3811,
+      "parsed_chapters": 5193
+    },
+    {
+      "type": "duplicate_and_missing_chapter_numbers"
+    },
+    {
+      "type": "serial_snapshot"
+    }
+  ],
+  "semantic_status": "not_run",
+  "human_approved": false,
+  "training_eligible": false,
+  "status": "needs_revision",
+  "reason": "structural_index_only; 27 duplicate chapter-number groups and 24 missing number positions; all semantic fields empty; independent semantic verification and human approval pending"
+}
