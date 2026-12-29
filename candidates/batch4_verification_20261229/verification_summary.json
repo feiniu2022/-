@@ -1,6 +1,6 @@
 {
   "batch_id": "batch4-verification-20261229",
-  "generated_at": "2026-12-29T10:36:54.151Z",
+  "generated_at": "2026-12-29T10:38:50.682Z",
   "verification_mode": "independent_structural_and_metadata_audit",
   "source_repo": "feiniu2022/fanqie-novel-fulltext",
   "result_repo": "feiniu2022/-",
@@ -86,7 +86,8 @@
     "all_training_eligible_false": true
   },
   "notes": [
-    "Four candidate branches audited structurally; book05 candidate branch/artifacts pending.",
+    "Books 01-04 independently structurally audited and recorded.",
+    "Book05 branch exists but contains only README at last check; original worker was interrupted and replacement is running. It remains pending and is not counted as complete.",
     "Structural candidates are not semantic training or human-approved data.",
     "No book is eligible for training/RAG promotion; training_eligible=false for all."
   ],
