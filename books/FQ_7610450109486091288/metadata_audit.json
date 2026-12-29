@@ -1,0 +1,40 @@
+{
+  "catalog_title": "一觉醒来，朕的大明只剩十天了？",
+  "source_title": "大明亡国倒计时，先杀后抄再抢！",
+  "original_title_in_intro": "一觉醒来，朕的大明只剩十天了？",
+  "author": "土崩瓦解",
+  "declared_chapters_csv": 713,
+  "declared_chapters_header": 713,
+  "parsed_chapters": 713,
+  "processed_chapters": 713,
+  "failed_chapters": 0,
+  "skipped_chapters": 0,
+  "duplicate_chapter_numbers": [],
+  "missing_chapter_numbers": [],
+  "empty_chapters": [],
+  "declared_chars_header": 2031285,
+  "declared_chars_csv": 2413895,
+  "measured_chars": 2413895,
+  "non_whitespace_chars": 2071240,
+  "source_path": "fulltext/history_历史古代/09_一觉醒来，朕的大明只剩十天了？_7610450109486091288.txt",
+  "source_blob_sha": "3d13d77fe56f5987260b47327a582c697634cfe4",
+  "metadata_conflicts": [
+    {
+      "type": "title_conflict",
+      "description": "TXT header title differs from catalog filename title; header intro records the catalog title as original title.",
+      "status": "metadata_note"
+    },
+    {
+      "type": "character_count_method_conflict",
+      "description": "TXT header declares 2,031,285 chars while CSV and measured UTF-16 JS length are 2,413,895; preserve all values.",
+      "status": "metadata_note"
+    }
+  ],
+  "source_completion": "serial_snapshot",
+  "training_eligible": false,
+  "semantic_model_reviewed": false,
+  "status": "completed_with_metadata_note",
+  "completion_scope": "structural_index_only",
+  "parser_version": "strict_heading_v1",
+  "prompt_version": "structural-v1"
+}
