@@ -1,0 +1,35 @@
+{
+  "book_id": "FQ_7639662469333388313",
+  "title": "入赘三年，神医身份瞒不住了",
+  "author": "我才不会深情",
+  "source_repo": "feiniu2022/fanqie-novel-fulltext",
+  "source_path": "fulltext/high_martial_高武世界/06_入赘三年，神医身份瞒不住了_7639662469333388313.txt",
+  "source_blob_sha": "ff84eaed6b4494586dd7d702999e6b19d08e3bc7",
+  "source_header": {
+    "title": "入赘三年，神医身份瞒不住了",
+    "author": "我才不会深情",
+    "book_id": "7639662469333388313",
+    "status": "连载",
+    "chars": 1020077,
+    "chapters": 468
+  },
+  "declared_chapters_csv": 468,
+  "declared_chapters_header": 468,
+  "parsed_chapters": 468,
+  "unique_chapters": 467,
+  "processed_chapters": 468,
+  "failed_chapters": 0,
+  "missing_chapter_numbers": [],
+  "duplicate_chapter_numbers": [],
+  "stage_count": 16,
+  "source_read_coverage": 1,
+  "semantic_status": "not_run",
+  "training_eligible": false,
+  "status": "completed_with_metadata_note",
+  "metadata_conflicts": [
+    "source_completion=serial_snapshot",
+    "declared_chars=1020077 vs measured_chars=1260419"
+  ],
+  "prompt_version": "batch10-structural-v1",
+  "parser_version": "heading 第N章 v2"
+}
