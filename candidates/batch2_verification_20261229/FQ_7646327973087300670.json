@@ -1,20 +1,64 @@
 {
-  "id": "FQ_7646327973087300670",
-  "title": "公安局长之扫黑风暴",
-  "source_sha": "c45a71e46dbcfff232a982d3c4ac9e68f0df0418",
-  "declared": 412,
-  "parsed": 412,
-  "missing": [],
-  "duplicates": [],
-  "status": "verified_structural_with_malformed_headings",
-  "notes": [
-    "第233/234标题缺章后缀",
-    "源文件止于412章，413+不存在",
-    "semantic_review_pending"
+  "schema_version": "book_verification.v1",
+  "verification_run_id": "batch2_verification_20261229",
+  "source_repository": "feiniu2022/fanqie-novel-fulltext",
+  "source_ref": "main",
+  "candidate_repository": "feiniu2022/-",
+  "target_branch": "batch2-verification-20261229",
+  "training_eligible": false,
+  "book_id": "FQ_7646327973087300670",
+  "identity": {
+    "catalog_title": "公安局长之扫黑风暴",
+    "source_title": "公安局长之扫黑风暴",
+    "author": "南至",
+    "source_path": "fulltext/read_urban_daily_都市日常/01_公安局长之扫黑风暴_7646327973087300670.txt",
+    "source_blob_sha": "c45a71e46dbcfff232a982d3c4ac9e68f0df0418",
+    "source_blob_size_bytes": 2712583,
+    "source_line_count": 31185,
+    "source_char_length_utf16": 937991
+  },
+  "source": {
+    "status": "连载",
+    "header_chapters": 412,
+    "parsed_physical_chapters": 412,
+    "chapter_number_range": "1-412",
+    "missing_numbers": [],
+    "duplicate_numbers": [],
+    "raw_heading_scan_count": 412,
+    "raw_heading_duplicate_numbers": [],
+    "raw_duplicate_note": "第233、234章标题无“章”后缀，但位于章节分隔边界，计入章节",
+    "nonempty_physical_chapters": 412,
+    "source_identity_match": true,
+    "source_blob_match": true,
+    "source_coverage": "full source read via GitHub connector",
+    "source_end_evidence": "ends at declared/source final chapter; no higher heading"
+  },
+  "candidate": {
+    "branch": "batch2-book02-20261229",
+    "commit": "1846f38bd71f763d2fbfc464a5b614c47e43f162",
+    "paths": [
+      "candidates/FQ_7646327973087300670/chapter_manifest.jsonl",
+      "candidates/FQ_7646327973087300670/metadata_audit.json",
+      "candidates/FQ_7646327973087300670/checkpoint.json"
+    ],
+    "structural_coverage": "412/412",
+    "chapter_card_count": 412,
+    "stage_card_count": 21,
+    "source_primary_audited": 0,
+    "independent_reviewed": 0,
+    "human_approved": false,
+    "candidate_label": "completed_structural_needs_model_review",
+    "training_eligible": false
+  },
+  "completion_label_audit": {
+    "candidate_label": "completed_structural_needs_model_review",
+    "structural_integrity": "contiguous 1-412 under optional 章 suffix; all bodies nonempty",
+    "label_is_safe": true,
+    "semantic_completion_claim": false
+  },
+  "metadata_conflicts": [
+    "malformed suffixes in CH233/234 are retained, not omitted"
   ],
-  "verification_scope": "identity and chapter structure only",
-  "semantic_reviewed": false,
-  "independent_reviewed": false,
-  "human_approved": false,
-  "training_eligible": false
+  "disposition": "hold_structural_only",
+  "verdict": "Source and candidate cover 412/412. Malformed heading suffixes were handled. No semantic review or promotion."
 }
