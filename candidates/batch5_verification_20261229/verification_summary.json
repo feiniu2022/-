@@ -73,7 +73,22 @@
       "batch_slot": "batch5-book05",
       "title": "冒名入仕，我熬成了大明权臣",
       "candidate_branch": "batch5-book05-20261229",
-      "verification_status": "pending"
+      "verification_status": "structural_verified_hold_needs_review",
+      "stats": {
+        "chapters": "1210 physical / 1209 unique",
+        "failed": 0,
+        "missing": [
+          779
+        ],
+        "duplicates": [
+          751
+        ],
+        "empty": 0,
+        "arcs": 41,
+        "semantic_reviewed": 0,
+        "training_eligible": false,
+        "commit": "8619365f16fdf151b4a2eb4d9d0a3b3c4e6f45ec"
+      }
     }
   ],
   "checks": [
@@ -91,6 +106,6 @@
     "No training/RAG promotion is allowed in this batch.",
     "Numbers will be populated only from committed candidate manifests; no oral progress is accepted."
   ],
-  "completed_count": 3,
-  "pending_count": 2
+  "completed_count": 4,
+  "pending_count": 1
 }
