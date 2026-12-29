@@ -1,0 +1,20 @@
+{
+  "book_id": "FQ_7658933299099733017",
+  "source_repo": "feiniu2022/fanqie-novel-fulltext",
+  "source_path": "fulltext/farming_都市种田/02_全家逼我坐牢，出狱后我不孝了_7658933299099733017.txt",
+  "source_blob_sha": "8b7d784a71590fc85cfe60ad56b91c12ad773eb9",
+  "source_sha256": "not_computed_in_connector_runtime",
+  "catalog_title": "全家逼我坐牢，出狱后我不孝了",
+  "source_title_from_filename": "全家逼我坐牢，出狱后我不孝了",
+  "source_title_from_header": "1972，出狱后从送煤工开始",
+  "source_author": "喵白",
+  "identity_status": "confirmed_with_title_alias",
+  "title_alias_detected": true,
+  "evidence": [
+    "CSV title matches filename title",
+    "TXT header title differs but book_id and author match",
+    "正文章节连续且可解析"
+  ],
+  "rights_status": "source_license_declared_requires_review",
+  "training_eligible": false
+}
