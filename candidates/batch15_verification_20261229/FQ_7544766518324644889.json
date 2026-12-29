@@ -1,0 +1,51 @@
+{
+  "book_id": "FQ_7544766518324644889",
+  "title": "从变身少女开始斩妖除魔",
+  "branch": "batch15-book02-20261229",
+  "branch_head": "2eebd442aadeafefbb042340feb8d5adb7e591a7",
+  "status": "needs_revision",
+  "verification_stage": "independent_structure_audit",
+  "source_blob_sha": "49e079d84d1c9a9d26ccb6a66f73417746c7eb1d",
+  "source_path": "fulltext/fantasy_brain_玄幻脑洞/04_从变身少女开始斩妖除魔_7544766518324644889.txt",
+  "source_read_coverage": 1,
+  "declared_chapters_csv": 1264,
+  "declared_chapters_header": 1267,
+  "parsed_chapters": 1268,
+  "processed_chapters": 1268,
+  "failed_chapters": 0,
+  "chapter_card_count": 1268,
+  "unique_chapter_id_count": 1268,
+  "arc_count": 43,
+  "arc_chapter_ref_count": 1268,
+  "missing_chapter_numbers": [
+    1204,
+    1205
+  ],
+  "duplicate_chapter_numbers": [
+    {
+      "chapter_no": 1024,
+      "count": 2
+    },
+    {
+      "chapter_no": 1025,
+      "count": 2
+    },
+    {
+      "chapter_no": 1040,
+      "count": 2
+    }
+  ],
+  "empty_chapter_count": 0,
+  "source_refs_missing_visibility": 1268,
+  "artifact_path": "books/FQ_7544766518324644889/",
+  "findings": [
+    "上游源blob与fanqie源仓库文件SHA一致。",
+    "chapter_manifest与chapter_cards均1268，chapter_id唯一且一一对应，arc refs覆盖1268/1268。",
+    "章节编号存在缺号1204、1205及重复1024/1025/1040，CSV/header/parsed三种章节数量不一致，需保持needs_review。",
+    "章节卡与source_refs未提供visibility字段，违反当前隔离元数据要求。",
+    "语义蒸馏未运行，training_eligible=false。"
+  ],
+  "training_eligible": false,
+  "semantic_status": "not_run",
+  "next_action": "补齐visibility并保留编号冲突审计后再复核；不能晋级训练库。"
+}
