@@ -9,20 +9,20 @@
   "counts": {
     "total_books": 5,
     "verified": 0,
-    "needs_revision": 4,
+    "needs_revision": 5,
     "source_conflict": 0,
-    "failed": 1,
+    "failed": 0,
     "training_eligible": 0,
     "semantic_reviewed": 0,
-    "source_blob_matches": 4
+    "source_blob_matches": 5
   },
   "chapter_totals": {
-    "parsed_known": 7170,
-    "processed_known": 7170,
+    "parsed_known": 9252,
+    "processed_known": 9252,
     "failed_known": 0,
-    "cards_known": 7170,
-    "arc_count_known": 241,
-    "source_coverage_known": "4/4 materialized books; 1/5 artifact missing",
+    "cards_known": 9252,
+    "arc_count_known": 311,
+    "source_coverage_known": "5/5 materialized books",
     "coverage_known_books": "3/3 with artifacts; 2/5 artifacts missing"
   },
   "books": [
@@ -54,10 +54,15 @@
     {
       "book_id": "FQ_7097114126693960704",
       "title": "反派：我的弟弟是天选之子",
-      "status": "failed",
-      "reason": "artifact_missing",
+      "status": "needs_revision",
+      "reason": "structural_only_visibility_missing_semantic_not_run",
       "branch_head": "62f747b7ef538af13a5c601832dedd5e85b5608b",
-      "training_eligible": false
+      "training_eligible": false,
+      "parsed_chapters": 2082,
+      "processed_chapters": 2082,
+      "chapter_cards": 2082,
+      "arcs": 70,
+      "source_coverage": 1
     },
     {
       "book_id": "FQ_7147596144942517284",
@@ -95,7 +100,7 @@
     "record_dir": "candidates/batch15_verification_20261229/",
     "records_written": 5,
     "summary_path": "candidates/batch15_verification_20261229/verification_summary.json",
-    "last_updated": "book01 artifact incorporated"
+    "last_updated": "all five batch15 artifacts independently checked"
   },
   "release_gate": "BLOCKED: no book may enter training/RAG preference promotion until missing artifacts, visibility metadata, independent semantic verification, and human approval are resolved."
 }
