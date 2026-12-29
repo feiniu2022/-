@@ -1,0 +1,134 @@
+{
+  "schema_version": "batch2.story_dna.v1",
+  "generated_at": "2026-12-29",
+  "book_id": "FQ_7609931463961627710",
+  "source_blob_sha": "511b0e7568b39180a57b53bcca81f107523e321c",
+  "source_refs": [
+    {
+      "repository": "feiniu2022/fanqie-novel-fulltext",
+      "path": "fulltext/history2_历史脑洞/08_一心求死，反倒成为千古一帝？_7609931463961627710.txt",
+      "ref": "main",
+      "blob_sha": "511b0e7568b39180a57b53bcca81f107523e321c",
+      "start_line": 1,
+      "end_line": 28
+    }
+  ],
+  "metadata": {
+    "title": "怼父皇，打皇兄，有本事赐死我",
+    "filename_title": "一心求死，反倒成为千古一帝？",
+    "title_aliases": [
+      "一心求死，反倒成为千古一帝？",
+      "怼父皇，打皇兄，有本事赐死我"
+    ],
+    "author": "me小气猪",
+    "status": "连载",
+    "category": "历史脑洞",
+    "tags": "穿越|系统|架空|皇帝",
+    "declared_chapters": 847,
+    "parsed_chapters": 847
+  },
+  "dna": {
+    "premise": "现代普通人李承泽穿越成为架空王朝皇子，系统要求他合理求死才能回到现代并获得巨额回报；他反复主动挑战官府、世家与皇权，却在一次次求死中不断扩大自身影响力。",
+    "protagonist": {
+      "name": "李承泽",
+      "role": "穿越后的皇子、靖安王，核心视角人物",
+      "evidence": "简介与第1章结构信号",
+      "confidence": "structural_inference"
+    },
+    "setting": [
+      "架空古代王朝",
+      "皇室与京城官府",
+      "世家、朝廷与地方府衙",
+      "历史脑洞/爽文语境"
+    ],
+    "genre_signals": [
+      "历史脑洞",
+      "穿越",
+      "系统",
+      "架空皇帝",
+      "疯批反骨爽文"
+    ],
+    "central_tension": "主角以求死换取回归现代的目标，与皇子身份、家族权力、官府规则及世家皇权冲突形成持续拉扯。",
+    "reader_promise": "跟随李承泽用反常规、近乎求死的方式闯官府、怼父皇和皇兄，在权力博弈中不断反转并升级到更大的皇权与造反冲突。",
+    "recurring_motifs": [
+      {
+        "term": "李承泽",
+        "chapter_occurrence_count": 697
+      },
+      {
+        "term": "殿下",
+        "chapter_occurrence_count": 600
+      },
+      {
+        "term": "王丰飘",
+        "chapter_occurrence_count": 364
+      },
+      {
+        "term": "皇帝",
+        "chapter_occurrence_count": 316
+      },
+      {
+        "term": "靖安王",
+        "chapter_occurrence_count": 580
+      },
+      {
+        "term": "陛下",
+        "chapter_occurrence_count": 389
+      },
+      {
+        "term": "百姓",
+        "chapter_occurrence_count": 360
+      },
+      {
+        "term": "太子",
+        "chapter_occurrence_count": 147
+      },
+      {
+        "term": "江宁",
+        "chapter_occurrence_count": 244
+      },
+      {
+        "term": "尚书",
+        "chapter_occurrence_count": 172
+      },
+      {
+        "term": "京城",
+        "chapter_occurrence_count": 377
+      },
+      {
+        "term": "官员",
+        "chapter_occurrence_count": 223
+      },
+      {
+        "term": "王爷",
+        "chapter_occurrence_count": 194
+      },
+      {
+        "term": "朝廷",
+        "chapter_occurrence_count": 293
+      },
+      {
+        "term": "银子",
+        "chapter_occurrence_count": 192
+      }
+    ],
+    "structural_observations": {
+      "chapter_title_count": 847,
+      "first_chapter_title": "今天必须拿到卷宗，谁也拦不住我",
+      "last_chapter_title": "这不是白退位了吗？",
+      "fixed_stage_window_size": 20,
+      "stage_count": 43
+    }
+  },
+  "provenance": {
+    "method": "source metadata + synopsis + chapter headings + aggregate structural signals",
+    "semantic_model_review": false,
+    "independent_source_review": false,
+    "human_review": false,
+    "copied_long_text": false
+  },
+  "status": "candidate_structural_only",
+  "training_eligible": false,
+  "rights_status": "source_license_requires_review",
+  "next_gate": "independent source-grounded review, then human approval; do not promote to training/RAG"
+}
