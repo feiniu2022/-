@@ -1,0 +1,33 @@
+{
+  "book_id": "FQ_7662410067341233177",
+  "catalog_title": "刚进宗门，绝美师尊彻底沦陷了！",
+  "source_title": "刚进宗门，绝美师尊彻底沦陷了！",
+  "author": "南城遗址kl",
+  "declared_chapters_csv": 323,
+  "declared_chapters_header": 323,
+  "parsed_chapters": 323,
+  "processed_chapters": 323,
+  "failed_chapters": 0,
+  "skipped_chapters": 0,
+  "duplicate_chapters": [],
+  "missing_chapters": [],
+  "declared_chars_csv": 834949,
+  "declared_chars_header": 718300,
+  "measured_chars": 834949,
+  "non_whitespace_chars": 735255,
+  "metadata_conflicts": [
+    {
+      "type": "character_count_method_conflict",
+      "csv_value": 834949,
+      "header_value": 718300,
+      "measured_value": 834949,
+      "description": "CSV/header/measured character counts use different definitions"
+    }
+  ],
+  "source_completion": "连载",
+  "source_blob_sha": "622109f1070851bc3bd767426b687af1bc531abf",
+  "parser_version": "chapter-regex-v2",
+  "prompt_version": "structural-v1",
+  "training_eligible": false,
+  "status": "completed_with_metadata_note"
+}
