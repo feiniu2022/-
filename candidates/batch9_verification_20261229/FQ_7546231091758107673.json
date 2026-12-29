@@ -1,0 +1,25 @@
+{
+  "verification_version": "batch9-independent-v1",
+  "checked_at": "2026-12-29T12:30:00Z",
+  "book_id": "FQ_7546231091758107673",
+  "checked_branch": "batch9-book01-20261229",
+  "checked_commit": null,
+  "verification_state": "failed",
+  "structural_index_present": false,
+  "parsed_chapters": null,
+  "processed_chapters": 0,
+  "failed_chapters": null,
+  "source_read_coverage": 0,
+  "metadata_conflicts": [],
+  "semantic_verified_chapters": 0,
+  "independent_verified": false,
+  "human_approved": false,
+  "training_eligible": false,
+  "checks": [
+    "branch exists but contains only README.md",
+    "no book_manifest",
+    "no chapter cards",
+    "no stage cards",
+    "not completed; park/retry required"
+  ]
+}
