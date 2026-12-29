@@ -1,0 +1,67 @@
+{
+  "batch_id": "batch16",
+  "verification_run": "batch16-verification-20261229",
+  "verified_at": "2026-12-29",
+  "book_id": "FQ_7543933469701721112",
+  "title": "校花尸变咋办？不怕！我专业对口",
+  "source_title": "执法剑荡阴阳，我为世间唯一天师",
+  "author": "后端工程师",
+  "source": {
+    "branch": "batch16-book05-20261229",
+    "branch_head": "1aa4bd3a2031d31d22c7ce55c160b939b1174f7c",
+    "source_path": "fulltext/spirit_悬疑灵异/07_校花尸变咋办？不怕！我专业对口_7543933469701721112.txt",
+    "source_blob_sha": "735b996b7c4923e248ee0e0f2b606b3215ed068f",
+    "source_blob_matches": true
+  },
+  "counts": {
+    "physical_chapters": 875,
+    "unique_chapter_numbers": 875,
+    "parsed_chapters": 875,
+    "processed_chapters": 875,
+    "failed_chapters": 0,
+    "chapter_cards": 875,
+    "arc_count": 30,
+    "arc_refs": 875,
+    "source_coverage": 1
+  },
+  "mechanical_checks": {
+    "book_id_consistent": true,
+    "chapter_ids_consistent": true,
+    "chapter_card_count_matches": true,
+    "arc_refs_cover_cards": true,
+    "missing_chapters": [
+      876
+    ],
+    "duplicate_chapters": [],
+    "source_refs_present": 0,
+    "visibility_values": [
+      "null"
+    ],
+    "manifest_consistent": true,
+    "arc_source_coverage_all_one": false,
+    "arc_source_coverage_values": [
+      "0.03428571428571429",
+      "0.005714285714285714"
+    ]
+  },
+  "metadata_conflicts": [
+    {
+      "type": "title_alias",
+      "catalog_title": "校花尸变咋办？不怕！我专业对口",
+      "source_title": "执法剑荡阴阳，我为世间唯一天师"
+    },
+    {
+      "type": "chapter_range",
+      "missing_number": 876
+    },
+    {
+      "type": "non_numbered_end_matter",
+      "title": "完结感言，以及下本书......."
+    }
+  ],
+  "semantic_status": "not_run",
+  "human_approved": false,
+  "training_eligible": false,
+  "status": "needs_revision",
+  "reason": "structural_index_only; source title alias differs; arc source_coverage values are fractional rather than required 1.0; source_refs absent in all chapter cards; semantic verification and human approval pending"
+}
