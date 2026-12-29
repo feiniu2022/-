@@ -5,18 +5,17 @@
   "author": "忆临",
   "declared_chapters_csv": 399,
   "declared_chapters_header": 399,
-  "parsed_chapters": 398,
-  "processed_chapters": 398,
+  "parsed_chapters": 399,
+  "processed_chapters": 399,
   "failed_chapters": 0,
   "declared_chars": 829188,
   "measured_chars": 1060696,
   "non_whitespace_chars": 849516,
   "metadata_conflicts": [
-    "catalog_title differs from TXT source title",
-    "parsed_chapters 398 vs declared 399; missing chapter 367",
+    "catalog_title differs from TXT source title (alias/title rename)",
     "header declared chars 829188 vs measured UTF-16 chars 1060696"
   ],
   "source_completion": "serial_snapshot",
   "training_eligible": false,
-  "status": "needs_review"
+  "status": "completed_with_metadata_note"
 }
