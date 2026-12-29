@@ -1,0 +1,37 @@
+{
+  "book_id": "FQ_7658933299099733017",
+  "catalog_title": "全家逼我坐牢，出狱后我不孝了",
+  "source_title": "1972，出狱后从送煤工开始",
+  "author": "喵白",
+  "declared_chapters_csv": 283,
+  "declared_chapters_header": 283,
+  "parsed_chapters": 283,
+  "processed_chapters": 283,
+  "failed_chapters": 0,
+  "skipped_chapters": 0,
+  "declared_chars_csv": 700465,
+  "declared_chars_header": 566263,
+  "measured_chars": 700465,
+  "non_whitespace_chars": 581023,
+  "source_completion": "serial_snapshot",
+  "metadata_conflicts": [
+    {
+      "type": "title_alias",
+      "catalog_title": "全家逼我坐牢，出狱后我不孝了",
+      "header_title": "1972，出狱后从送煤工开始",
+      "status": "not_blocking_structure"
+    },
+    {
+      "type": "character_count_method_conflict",
+      "declared_chars_csv": 700465,
+      "declared_chars_header": 566263,
+      "measured_chars": 700465,
+      "status": "metadata_note"
+    }
+  ],
+  "parser_version": "line-heading-v1",
+  "prompt_version": "structural-index-v1",
+  "source_coverage": 0.9994046811760758,
+  "status": "completed_with_metadata_note",
+  "training_eligible": false
+}
