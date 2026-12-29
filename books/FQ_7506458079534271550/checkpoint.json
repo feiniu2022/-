@@ -1,0 +1,32 @@
+{
+  "book_id": "FQ_7506458079534271550",
+  "batch": "batch7",
+  "branch": "batch7-book05-20261229",
+  "source_path": "fulltext/oriental_东方玄幻/08_我真不想修仙啊！_7506458079534271550.txt",
+  "source_blob_sha": "7e39fcefb8eb900bc9c5cc5febb38e31c62517ee",
+  "parser_version": "chapter-regex-v1.0",
+  "prompt_version": "structural-index-v1.0",
+  "status": "completed_with_metadata_note",
+  "parsed_chapters": 1803,
+  "processed_chapters": 1803,
+  "failed_chapters": 0,
+  "coverage": 0.9966832504145937,
+  "artifacts": [
+    "identity_validation.json",
+    "metadata_audit.json",
+    "book_manifest.json",
+    "chapter_manifest.jsonl",
+    "chapter_cards.jsonl",
+    "stage_cards.jsonl",
+    "story_dna.json",
+    "distillation_report.json",
+    "characters.json",
+    "timeline.json",
+    "foreshadowing.json",
+    "conflicts.json",
+    "style_profile.json",
+    "book_summary.json",
+    "checkpoint.json"
+  ],
+  "training_eligible": false
+}
