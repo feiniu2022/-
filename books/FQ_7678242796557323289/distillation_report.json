@@ -1,0 +1,23 @@
+{
+  "book_id": "FQ_7678242796557323289",
+  "method": "full-source structural heuristic distillation",
+  "source_blob_sha": "af4bbdd7a20e46e41bc0b35b093cfb389b8e20c3",
+  "source_read_coverage": 1,
+  "total_chapters": 225,
+  "processed_chapters": 225,
+  "failed_chapters": 0,
+  "stage_count": 12,
+  "chapter_card_count": 225,
+  "metadata_conflicts": [
+    "catalog_title_vs_source_header_title",
+    "declared_chars_vs_measured_chars"
+  ],
+  "independent_verification": "pending",
+  "human_approval": false,
+  "training_eligible": false,
+  "status": "structural_candidate_needs_model_review",
+  "notes": [
+    "结构候选不等同于语义核验或训练晋级",
+    "连载快照未推断最终结局"
+  ]
+}
