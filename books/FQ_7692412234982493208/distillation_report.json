@@ -1,0 +1,47 @@
+{
+  "book_id": "FQ_7692412234982493208",
+  "title": "恐怖游戏：开局皮嫁骨吓哭全球！",
+  "author": "芝士黑桃",
+  "source_path": "fulltext/mystery_brain_悬疑脑洞/02_恐怖游戏：开局皮嫁骨吓哭全球！_7692412234982493208.txt",
+  "source_blob_sha": "490399973e4a3fee3cdf378b5738ea58eea0a394",
+  "declared_chapters": 264,
+  "parsed_chapters": 264,
+  "unique_chapters": 261,
+  "processed_chapters": 264,
+  "failed_chapters": 0,
+  "duplicate_chapters": [
+    119,
+    120,
+    209
+  ],
+  "missing_chapters": [
+    225,
+    226,
+    227
+  ],
+  "arc_count": 9,
+  "chapter_coverage": 1,
+  "source_read_coverage": 1,
+  "semantic_status": "not_run",
+  "training_eligible": false,
+  "status": "completed_with_metadata_note",
+  "rights_status": "source_license_requires_review",
+  "metadata_conflicts": [
+    "目录/文件标题与TXT头标题不同：文件名为恐怖游戏：开局皮嫁骨吓哭全球！，TXT头为皮嫁骨！三世镜！天拜我！烂肉佛",
+    "CSV声明字数972738与TXT头字数840649/实测字符数不一致"
+  ],
+  "outputs": [
+    "books/FQ_7692412234982493208/book_manifest.json",
+    "books/FQ_7692412234982493208/chapter_manifest.jsonl",
+    "books/FQ_7692412234982493208/chapter_cards.jsonl",
+    "books/FQ_7692412234982493208/arc_cards.json",
+    "books/FQ_7692412234982493208/story_dna.json",
+    "books/FQ_7692412234982493208/characters.json",
+    "books/FQ_7692412234982493208/timeline.json",
+    "books/FQ_7692412234982493208/foreshadowing.json",
+    "books/FQ_7692412234982493208/conflicts.json",
+    "books/FQ_7692412234982493208/metadata_audit.json",
+    "books/FQ_7692412234982493208/distillation_report.json"
+  ],
+  "note": "结构索引完成；未调用语义模型，不宣称内容事实或写作质量提升。"
+}
