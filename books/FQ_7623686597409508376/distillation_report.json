@@ -1,0 +1,41 @@
+{
+  "book_id": "FQ_7623686597409508376",
+  "title": "全球死考：刚下刑场你让我去考试",
+  "source_blob_sha": "0ea8829a973df8d5a4c5c60b09f57cdc2a23f92c",
+  "status": "needs_review",
+  "semantic_status": "not_run",
+  "independent_verification_status": "not_run",
+  "training_eligible": false,
+  "total_physical_chapters": 544,
+  "processed_chapters": 544,
+  "failed_chapters": 0,
+  "unique_chapter_numbers": 539,
+  "duplicate_chapter_numbers": [
+    219,
+    326,
+    339,
+    390,
+    391
+  ],
+  "missing_chapter_numbers": [
+    354,
+    355,
+    388,
+    455,
+    458
+  ],
+  "stage_count": 19,
+  "source_read_coverage": 1,
+  "chapter_segment_coverage": 0.99973164,
+  "declared_chars_header": 1214574,
+  "declared_chars_csv": 1419761,
+  "measured_chars": 1419761,
+  "non_whitespace_chars": 1243186,
+  "metadata_conflict_count": 5,
+  "unresolved_conflicts": 5,
+  "output_files": [],
+  "generated_at": "2026-12-29",
+  "notes": [
+    "本批仅机械结构候选；未调用外部模型；不宣称完整语义蒸馏或训练晋级。"
+  ]
+}
