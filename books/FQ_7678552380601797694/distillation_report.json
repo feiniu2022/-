@@ -1,0 +1,15 @@
+{
+  "book_id": "FQ_7678552380601797694",
+  "status": "completed_with_metadata_note",
+  "training_eligible": false,
+  "summary": "Structural index only; semantic distillation and independent approval are pending.",
+  "source_read_coverage": 1,
+  "physical_chapters": 259,
+  "unique_chapters": 259,
+  "processed_chapters": 259,
+  "failed_chapters": 0,
+  "stage_count": 9,
+  "metadata_conflicts": [
+    "CSV declared chapters 258 vs TXT header/parsed 259"
+  ]
+}
