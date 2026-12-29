@@ -1,0 +1,72 @@
+{
+  "schema_version": "batch2.manifest.v1",
+  "generated_at": "2026-12-29",
+  "batch": "batch2",
+  "branch": "batch2-book05-20261229",
+  "book_id": "FQ_7609931463961627710",
+  "source": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "path": "fulltext/history2_历史脑洞/08_一心求死，反倒成为千古一帝？_7609931463961627710.txt",
+    "ref": "main",
+    "blob_sha": "511b0e7568b39180a57b53bcca81f107523e321c"
+  },
+  "identity_validation_path": "books/FQ_7609931463961627710/identity_validation.json",
+  "artifacts": {
+    "chapter_cards": "books/FQ_7609931463961627710/chapter_cards.jsonl",
+    "stage_cards": "books/FQ_7609931463961627710/stage_cards.jsonl",
+    "story_dna": "books/FQ_7609931463961627710/story_dna.json",
+    "checkpoint": "books/FQ_7609931463961627710/checkpoint.json"
+  },
+  "counts": {
+    "declared_chapters": 847,
+    "parsed_chapters": 847,
+    "chapter_cards": 847,
+    "stage_cards": 43
+  },
+  "metadata_conflicts": [
+    {
+      "field": "book_id",
+      "expected": "FQ_7609931463961627710",
+      "source_header": "7609931463961627710",
+      "classification": "normalized_alias"
+    },
+    {
+      "field": "title",
+      "filename_stem": "一心求死，反倒成为千古一帝？",
+      "source_header_title": "怼父皇，打皇兄，有本事赐死我",
+      "classification": "title_alias_required"
+    },
+    {
+      "field": "chapters",
+      "declared": 847,
+      "parsed": 847,
+      "classification": "match"
+    },
+    {
+      "field": "status",
+      "value": "连载",
+      "classification": "source_metadata"
+    }
+  ],
+  "status": {
+    "structural": "complete_candidate",
+    "source_grounded_primary": "pending",
+    "independently_verified": "pending",
+    "human_approved": "pending",
+    "promoted": "blocked"
+  },
+  "training_eligible": false,
+  "rights_status": "source_license_requires_review",
+  "checks": {
+    "source_blob_sha_present": true,
+    "source_path_present": true,
+    "chapter_count_matches": true,
+    "chapters_contiguous_from_1": true,
+    "all_chapters_nonempty": true,
+    "source_read_mode": "full_file_via_github_fetch_file"
+  },
+  "notes": [
+    "Structural pass only. No semantic model review, independent QA, or human approval is claimed.",
+    "Title alias and normalized book_id are preserved for later reconciliation."
+  ]
+}
