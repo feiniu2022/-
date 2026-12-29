@@ -1,0 +1,28 @@
+{
+  "book_id": "FQ_7674269494105082942",
+  "conflicts": [
+    {
+      "type": "catalog_chapter_count_mismatch",
+      "declared_csv": 367,
+      "declared_header": 370,
+      "parsed": 370,
+      "severity": "medium",
+      "status": "needs_review"
+    },
+    {
+      "type": "declared_chars_mismatch",
+      "declared_chars": 827616,
+      "measured_utf16_chars": 967858,
+      "severity": "medium",
+      "status": "needs_review"
+    },
+    {
+      "type": "serial_snapshot",
+      "source_status": "连载",
+      "severity": "info",
+      "status": "recorded"
+    }
+  ],
+  "status": "needs_review",
+  "training_eligible": false
+}

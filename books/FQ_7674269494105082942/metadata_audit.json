@@ -1,0 +1,50 @@
+{
+  "book_id": "FQ_7674269494105082942",
+  "title": "双修就变强，苦修哪有双修香！",
+  "author": "山水墨色图",
+  "source_path": "fulltext/fantasy_brain_玄幻脑洞/09_双修就变强，苦修哪有双修香！_7674269494105082942.txt",
+  "source_blob_sha": "4f8f1894074febad8defbb91bede2ee38e3d9425",
+  "source_title": "双修就变强，苦修哪有双修香！",
+  "source_author": "山水墨色图",
+  "source_status": "连载",
+  "declared_chapters_csv": 367,
+  "declared_chapters_header": 370,
+  "parsed_chapters": 370,
+  "processed_chapters": 370,
+  "failed_chapters": 0,
+  "skipped_chapters": 0,
+  "measured_source_chars_utf16": 967858,
+  "measured_non_whitespace_chars": 845989,
+  "declared_chars": 827616,
+  "parser_version": "strict_heading_regex_v1",
+  "prompt_version": "structural-index-v1",
+  "semantic_status": "not_run",
+  "independent_review_status": "pending",
+  "training_eligible": false,
+  "rights_status": "source_license_requires_review",
+  "source_completion": "serial_snapshot",
+  "metadata_conflicts": [
+    {
+      "type": "catalog_chapter_count_mismatch",
+      "declared_csv": 367,
+      "declared_header": 370,
+      "parsed": 370,
+      "severity": "medium",
+      "status": "needs_review"
+    },
+    {
+      "type": "declared_chars_mismatch",
+      "declared_chars": 827616,
+      "measured_utf16_chars": 967858,
+      "severity": "medium",
+      "status": "needs_review"
+    },
+    {
+      "type": "serial_snapshot",
+      "source_status": "连载",
+      "severity": "info",
+      "status": "recorded"
+    }
+  ],
+  "status": "completed_with_metadata_note"
+}
