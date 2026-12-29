@@ -1,0 +1,28 @@
+{
+  "batch_id": "batch7",
+  "book_id": "FQ_7506458079534271550",
+  "book_title": "我真不想修仙啊！",
+  "source_title": "剑起白玉京",
+  "author": "吾欲证道",
+  "verification_mode": "independent_structural_audit",
+  "source_path": "fulltext/oriental_东方玄幻/08_我真不想修仙啊！_7506458079534271550.txt",
+  "source_blob_sha": "7e39fcefb8eb900bc9c5cc5febb38e31c62517ee",
+  "source_blob_match": true,
+  "distill_branch": "batch7-book05-20261229",
+  "distill_branch_exists": false,
+  "artifacts": {},
+  "catalog": {
+    "declared_chapters_csv": 1809,
+    "declared_chars_csv": 4747774
+  },
+  "semantic_reviewed": false,
+  "independent_semantic_verified": false,
+  "human_approved": false,
+  "training_eligible": false,
+  "structural_audit_pass": false,
+  "status": "pending_distiller_output",
+  "blockers": [
+    "Distiller branch not yet present on GitHub; no book_manifest/chapter_manifest/chapter_cards available to audit.",
+    "Do not infer processed counts from catalog metadata."
+  ]
+}
