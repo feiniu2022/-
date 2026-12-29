@@ -20,27 +20,32 @@
     "book_summary.json",
     "story_dna.json",
     "distillation_report.json",
-    "checkpoint.json"
-  ],
-  "structural_artifacts_missing": [
+    "checkpoint.json",
     "chapter_manifest.jsonl",
     "chapter_cards.jsonl",
-    "stage_cards.jsonl"
+    "stage_cards.jsonl",
+    "style_profile.json",
+    "characters.json",
+    "conflicts.json",
+    "foreshadowing.json",
+    "timeline.json"
   ],
   "semantic_reviewed": false,
   "human_approved": false,
   "training_eligible": false,
-  "status": "artifact_incomplete",
+  "status": "structural_verified_semantic_pending",
   "verification": [
-    "metadata reports parsed/processed 207/207, failed 0, unique 207",
-    "branch tree does not contain chapter manifest/cards/stage cards despite reported counts",
-    "title/author consistent"
+    "207 manifest/cards and 7 stage files present",
+    "chapter numbers 1..207 continuous, no duplicate/missing; stage refs cover 207 unique chapter IDs",
+    "all chapter cards semantic_status=structural_index_only and review_status=pending_independent_semantic_review",
+    "all chapter source refs carry source blob 177c...",
+    "stage source_coverage values are local fractions (30/207 etc.) rather than 1.0; aggregate refs nevertheless cover all 207"
   ],
   "blockers": [
-    "missing required chapter-level and stage-level files",
     "declared chapters 206 vs parsed 207",
     "CSV/header/measured char discrepancy",
     "semantic review not performed",
-    "rights source_license_requires_review"
+    "rights source_license_requires_review",
+    "per-stage source_coverage field is not normalized to local stage coverage"
   ]
 }
