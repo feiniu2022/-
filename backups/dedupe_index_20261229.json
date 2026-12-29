@@ -1,6 +1,6 @@
 {
   "backup_id": "distill-backup-20261229",
-  "updated_at": "2026-12-29T07:39:00Z",
+  "updated_at": "2026-12-29T07:47:00Z",
   "dedupe_key": "sha256-equivalent Git blob identity where available; otherwise Git commit+path pointer",
   "unique_artifact_groups": [
     {
@@ -84,6 +84,46 @@
       ]
     },
     {
+      "group_id": "src-e4846c8e",
+      "blob_sha": "e4846c8ef3bba4ae39a5b9b9258b95b7fd404912",
+      "book_id": "FQ_7490373272979115070",
+      "refs": [
+        "batch3-book01-20261229@089374a0c1fe7495f11245f13da620503b8ba638"
+      ]
+    },
+    {
+      "group_id": "src-fd3e2baf",
+      "blob_sha": "fd3e2baf85a3732f6c442ed6205b92af7c73835b",
+      "book_id": "FQ_7020290000730197029",
+      "refs": [
+        "batch3-book02-20261229@14df10661b1e0030fb61f6edf9c57b7f431f99fd"
+      ]
+    },
+    {
+      "group_id": "src-d1d28bb4",
+      "blob_sha": "d1d28bb49e888f819e1c230cd86819e828b307cc",
+      "book_id": "FQ_7650499837250522137",
+      "refs": [
+        "batch3-book03-20261229@fc2d71ef6821c626c117d177804229e0fc0f27a9"
+      ]
+    },
+    {
+      "group_id": "src-b9300216",
+      "blob_sha": "b93002165b18b1ad37ce20d7fa8867f9c61b15b3",
+      "book_id": "FQ_7573616392256097305",
+      "refs": [
+        "batch3-book04-20261229@9510890395af6b735a6d793f4d3b765aa4714b8d"
+      ]
+    },
+    {
+      "group_id": "src-26ff1df7",
+      "blob_sha": "26ff1df70dd0c896973eae5fc9121b75bf86bc29",
+      "book_id": "FQ_7624202089656241177",
+      "refs": [
+        "batch3-book05-20261229@b258eaceccf1bafc1c4292dcba11864e09ebdd6d"
+      ]
+    },
+    {
       "group_id": "qa-summary-1",
       "blob_sha": null,
       "book_id": null,
@@ -97,6 +137,14 @@
       "book_id": null,
       "refs": [
         "batch2-verification-20261229@002519bf2216afbcf569704f23f9229e802a6bb4"
+      ]
+    },
+    {
+      "group_id": "qa-summary-3",
+      "blob_sha": null,
+      "book_id": null,
+      "refs": [
+        "batch3-verification-20261229@7f069d4b761d54e3e2f8c65d71a12378191122bc"
       ]
     }
   ],
