@@ -1,0 +1,29 @@
+{
+  "book_id": "FQ_7612158980839722046",
+  "catalog_title": "魏家孽种成首辅，全族跪求我认祖",
+  "source_title": "魏逆生",
+  "author": "生活中的咸鱼",
+  "declared_chapters_csv": 833,
+  "declared_chapters_header": 835,
+  "downloaded_chapters_csv": 835,
+  "parsed_chapters": 835,
+  "processed_chapters": 835,
+  "failed_chapters": 0,
+  "empty_chapters": 0,
+  "missing_chapter_numbers": [],
+  "duplicate_chapter_numbers": [],
+  "declared_chars": 2368128,
+  "measured_chars": 2368128,
+  "non_whitespace_chars": 1952587,
+  "source_blob_sha": "de0db1db6d5a509047505daaf22c629eb6c742e3",
+  "source_completion": "serial_snapshot",
+  "source_coverage": 1,
+  "metadata_conflicts": [
+    "CSV total_chapters=833 differs from TXT header/parsed 835",
+    "CSV chars may differ from measured UTF-16 length"
+  ],
+  "status": "completed_structural_candidate_needs_semantic_review",
+  "training_eligible": false,
+  "distillation_mode": "structural_index_only",
+  "semantic_model_reviewed": false
+}
