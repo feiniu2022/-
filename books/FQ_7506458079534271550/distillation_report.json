@@ -2,7 +2,7 @@
   "book_id": "FQ_7506458079534271550",
   "book_title": "我真不想修仙啊！",
   "source_title": "剑起白玉京",
-  "status": "completed_with_metadata_note",
+  "status": "needs_review",
   "parsed_chapters": 1803,
   "processed_chapters": 1803,
   "failed_chapters": 0,
@@ -133,5 +133,7 @@
   "notes": [
     "完整读取TXT并建立物理章节索引；未调用外部模型；未复制正文。",
     "重复/缺号章节号按物理出现保留，需独立核验。"
-  ]
+  ],
+  "task_status": "needs_review",
+  "review_reason": "duplicate and missing chapter numbers require independent review"
 }
