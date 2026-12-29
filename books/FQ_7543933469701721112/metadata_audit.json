@@ -1,0 +1,49 @@
+{
+  "book_id": "FQ_7543933469701721112",
+  "catalog_title": "校花尸变咋办？不怕！我专业对口",
+  "source_title": "执法剑荡阴阳，我为世间唯一天师",
+  "author": "后端工程师",
+  "declared_chapters_csv": 876,
+  "declared_chapters_header": 876,
+  "parsed_chapters": 875,
+  "processed_chapters": 875,
+  "failed_chapters": 0,
+  "declared_chars": 2488751,
+  "measured_chars": 2488750,
+  "non_whitespace_chars": 1977342,
+  "metadata_conflicts": [
+    {
+      "type": "title_conflict",
+      "description": "CSV/filename title differs from TXT header title",
+      "catalog_title": "校花尸变咋办？不怕！我专业对口",
+      "source_title": "执法剑荡阴阳，我为世间唯一天师",
+      "status": "needs_review"
+    },
+    {
+      "type": "catalog_chapter_count_outdated",
+      "description": "CSV声明876章，TXT头声明876章，正文严格章节解析875章；以正文解析为处理依据，保留声明值。",
+      "declared_chapters_csv": 876,
+      "declared_chapters_header": 876,
+      "parsed_chapters": 875,
+      "status": "metadata_note"
+    },
+    {
+      "type": "missing_chapter_number",
+      "description": "声明876章，但未发现第876章标题；末尾存在未编号的完结感言区段。",
+      "missing_numbers": [
+        876
+      ],
+      "status": "needs_review"
+    }
+  ],
+  "source_completion": "complete_snapshot",
+  "training_eligible": false,
+  "status": "completed_with_metadata_note",
+  "extra_sections": [
+    {
+      "title": "完结感言，以及下本书.......",
+      "start_offset": 2486744,
+      "status": "non_numbered_end_matter"
+    }
+  ]
+}

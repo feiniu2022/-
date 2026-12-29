@@ -1,0 +1,25 @@
+{
+  "book_id": "FQ_7543933469701721112",
+  "title": "执法剑荡阴阳，我为世间唯一天师",
+  "alias_titles": [
+    "校花尸变咋办？不怕！我专业对口"
+  ],
+  "author": "后端工程师",
+  "genre": "悬疑灵异",
+  "source_completion": "complete_snapshot",
+  "chapter_count": 875,
+  "structure_pattern": {
+    "parser": "anchored 第N章 headings",
+    "arc_size": 30,
+    "duplicate_numbers": [],
+    "missing_numbers": [
+      876
+    ],
+    "non_numbered_end_matter": true
+  },
+  "semantic_status": "not_run",
+  "source_coverage": 1,
+  "confidence": 0.99,
+  "training_eligible": false,
+  "note": "仅生成章节/阶段结构索引，未生成剧情语义摘要，避免把推测写成事实。"
+}
