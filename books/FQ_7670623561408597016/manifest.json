@@ -1,0 +1,72 @@
+{
+  "schema_version": "batch2.manifest.v1",
+  "generated_at": "2026-12-29",
+  "batch": "batch2",
+  "branch": "batch2-book01-20261229",
+  "book_id": "FQ_7670623561408597016",
+  "source": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "path": "fulltext/read_urban_daily_都市日常/04_放弃顶级选调，你说想要去乡镇？_7670623561408597016.txt",
+    "ref": "main",
+    "blob_sha": "16b9dc5f2cf5116606fe3f0d7b15c1815282f27d"
+  },
+  "identity_validation_path": "books/FQ_7670623561408597016/identity_validation.json",
+  "artifacts": {
+    "chapter_cards": "books/FQ_7670623561408597016/chapter_cards.jsonl",
+    "stage_cards": "books/FQ_7670623561408597016/stage_cards.jsonl",
+    "story_dna": "books/FQ_7670623561408597016/story_dna.json",
+    "checkpoint": "books/FQ_7670623561408597016/checkpoint.json"
+  },
+  "counts": {
+    "declared_chapters": 280,
+    "parsed_chapters": 280,
+    "chapter_cards": 280,
+    "stage_cards": 14
+  },
+  "metadata_conflicts": [
+    {
+      "field": "book_id",
+      "expected": "FQ_7670623561408597016",
+      "source_header": "7670623561408597016",
+      "classification": "normalized_alias"
+    },
+    {
+      "field": "title",
+      "filename_stem": "放弃顶级选调，你说想要去乡镇？",
+      "source_header_title": "开局放弃选调？组织不允许",
+      "classification": "title_alias_required"
+    },
+    {
+      "field": "chapters",
+      "declared": 280,
+      "parsed": 280,
+      "classification": "match"
+    },
+    {
+      "field": "status",
+      "value": "连载",
+      "classification": "source_metadata"
+    }
+  ],
+  "status": {
+    "structural": "complete_candidate",
+    "source_grounded_primary": "pending",
+    "independently_verified": "pending",
+    "human_approved": "pending",
+    "promoted": "blocked"
+  },
+  "training_eligible": false,
+  "rights_status": "source_license_requires_review",
+  "checks": {
+    "source_blob_sha_present": true,
+    "source_path_present": true,
+    "chapter_count_matches": true,
+    "chapters_contiguous_from_1": true,
+    "all_chapters_nonempty": true,
+    "source_read_mode": "full_file_via_github_fetch_file"
+  },
+  "notes": [
+    "Structural pass only. No semantic model review, independent QA, or human approval is claimed.",
+    "Title alias and normalized book_id are preserved for later reconciliation."
+  ]
+}
