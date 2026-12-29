@@ -1,6 +1,6 @@
 {
   "backup_id": "distill-backup-20261229",
-  "updated_at": "2026-12-29T11:00:30Z",
+  "updated_at": "2026-12-29T11:02:00Z",
   "repository": "feiniu2022/-",
   "backup_branch": "distill-backup-20261229",
   "previous_backup_commit": "cf0de6ddb5a9d247cdd1db7d49756e12a96bb77f",
@@ -62,13 +62,12 @@
     },
     {
       "batch_id": "batch8-20261229",
-      "books": 3,
+      "books": 4,
       "pending_books": [
-        "FQ_7681239069396831294",
         "FQ_7180279419959774247"
       ],
       "verification_branch": "batch8-verification-20261229",
-      "verification_head": "e38e6cd7672e5dd3d9adc1143ed9a365c95693e4"
+      "verification_head": "e391ef43707972bef3da10d140d6338f21486231"
     }
   ],
   "branches": [
@@ -497,18 +496,28 @@
     },
     {
       "branch": "batch8-verification-20261229",
-      "head_commit": "e38e6cd7672e5dd3d9adc1143ed9a365c95693e4",
+      "head_commit": "e391ef43707972bef3da10d140d6338f21486231",
       "book_id": null,
-      "status": "verification_summary_three_of_five_training_false",
+      "status": "verification_summary_four_of_five_training_false",
       "source_blob_sha": null,
       "paths": [
         "candidates/batch8_verification_20261229/"
       ]
+    },
+    {
+      "branch": "batch8-book02-20261229",
+      "head_commit": "b1cc34cf556f0a8247e7ebaf3813ab970a79331a",
+      "book_id": "FQ_7681239069396831294",
+      "status": "completed_with_metadata_note_structural_only",
+      "source_blob_sha": "177c52add984d3ecdf4fd84dfa25745f71868f8a",
+      "paths": [
+        "books/FQ_7681239069396831294/"
+      ]
     }
   ],
   "counts": {
-    "structural_distilled_books": 40,
-    "structural_chapter_cards_estimate": 38757,
+    "structural_distilled_books": 41,
+    "structural_chapter_cards_estimate": 38964,
     "semantic_training_ready_books": 0,
     "independent_verified_books": 0,
     "human_approved_books": 0,
@@ -533,12 +542,6 @@
       "reason": "partial only: checkpoint_partial, strict reparse unfinished",
       "status": "parked_pending",
       "source_blob_sha": "f0a0a8922a52d6069a381acc170e526fa7c7f6b7"
-    },
-    {
-      "book_id": "FQ_7681239069396831294",
-      "reason": "manifest reports 207 but chapter_cards/manifest/stages absent on branch",
-      "status": "parked_pending",
-      "source_blob_sha": "177c52add984d3ecdf4fd84dfa25745f71868f8a"
     },
     {
       "book_id": "FQ_7180279419959774247",
@@ -687,6 +690,10 @@
     {
       "sha": "7e39fcefb8eb900bc9c5cc5febb38e31c62517ee",
       "book_id": "FQ_7506458079534271550"
+    },
+    {
+      "sha": "177c52add984d3ecdf4fd84dfa25745f71868f8a",
+      "book_id": "FQ_7681239069396831294"
     }
   ],
   "global_policy": {
