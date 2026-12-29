@@ -10,6 +10,8 @@
 - source coverage: 1.0 by strict heading scan
 - semantic distillation: not run
 - training_eligible: false
-- status: completed_with_metadata_note
+- status: needs_review
+- review_required: true
+- review_reason: 24 missing chapter numbers and 27 duplicate chapter-number groups; no auto repair
 
 This batch stores abstract structural indexes only and does not copy long original passages.
