@@ -5,7 +5,7 @@
   "role": "independent_structural_verification",
   "training_eligible": false,
   "semantic_review": false,
-  "status": "pending_candidate_artifacts",
+  "status": "partial_candidates_verified",
   "books": [
     {
       "book_id": "FQ_7694087107047869465",
@@ -26,7 +26,18 @@
       "batch_slot": "batch5-book03",
       "title": "我家世代提刀，到我这儿提笔了！",
       "candidate_branch": "batch5-book03-20261229",
-      "verification_status": "pending"
+      "verification_status": "structural_verified_hold",
+      "stats": {
+        "chapters": "791/791",
+        "failed": 0,
+        "missing": 0,
+        "duplicates": 0,
+        "empty": 0,
+        "arcs": 27,
+        "semantic_reviewed": 0,
+        "training_eligible": false,
+        "commit": "be50b0a5343c5b1daa31000253287445b1ebd140"
+      }
     },
     {
       "book_id": "FQ_7610450109486091288",
@@ -57,5 +68,7 @@
     "Structural candidate is not source-grounded primary, independently verified, human approved, or promoted.",
     "No training/RAG promotion is allowed in this batch.",
     "Numbers will be populated only from committed candidate manifests; no oral progress is accepted."
-  ]
+  ],
+  "completed_count": 1,
+  "pending_count": 4
 }
