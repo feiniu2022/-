@@ -1,0 +1,21 @@
+{
+  "book_id": "FQ_7077546460056652803",
+  "catalog_title": "一剑霸天",
+  "author": "永夜星河",
+  "source_repo": "feiniu2022/fanqie-novel-fulltext",
+  "source_path": "fulltext/war_都市战神/10_一剑霸天_7077546460056652803.txt",
+  "declared_chapters_csv": 4183,
+  "parsed_chapters": null,
+  "processed_chapters": 0,
+  "failed_chapters": 1,
+  "source_read_coverage": 0,
+  "status": "blocked_source_fetch",
+  "training_eligible": false,
+  "semantic_status": "not_run",
+  "blocker": "github.fetch_file transport closed while fetching 11MB source; full-text source not available to this agent",
+  "metadata_conflicts": [
+    "source_not_read"
+  ],
+  "prompt_version": "batch12-structural-v1",
+  "parser_version": "strict_heading_regex_v2"
+}
