@@ -1,9 +1,9 @@
 {
   "backup_id": "distill-backup-20261229",
-  "updated_at": "2026-12-29T10:39:30Z",
+  "updated_at": "2026-12-29T10:40:30Z",
   "repository": "feiniu2022/-",
   "backup_branch": "distill-backup-20261229",
-  "previous_backup_commit": "3eeb2e520ed3d2a95918f90e62428ebd7f7b8e79",
+  "previous_backup_commit": "90bce9516fe712039494d54195835f31d6dec32f",
   "dedupe_strategy": {
     "unit": "Git blob SHA + source blob SHA",
     "policy": "保留各结果分支最新commit引用，不重复复制已有文件",
@@ -36,7 +36,7 @@
         "FQ_7363901972950305854"
       ],
       "verification_branch": "batch4-verification-20261229",
-      "verification_head": "b26ab7a76a09525f945f07654fcca364a85c9fc9"
+      "verification_head": "08e6a50416963e96fb1affcd37a571dfa90d0cc4"
     }
   ],
   "branches": [
@@ -265,7 +265,7 @@
     },
     {
       "branch": "batch4-verification-20261229",
-      "head_commit": "b26ab7a76a09525f945f07654fcca364a85c9fc9",
+      "head_commit": "08e6a50416963e96fb1affcd37a571dfa90d0cc4",
       "book_id": null,
       "status": "verification_summary_four_of_five_training_false",
       "source_blob_sha": null,
