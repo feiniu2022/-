@@ -1,0 +1,26 @@
+{
+  "book_id": "FQ_7647038285822299198",
+  "version": "batch6-book05-20261229-v1",
+  "branch": "batch6-book05-20261229",
+  "status": "completed_with_metadata_note",
+  "source": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "path": "fulltext/farming_都市种田/10_三年不圆房，另娶旺夫知青你悔啥_7647038285822299198.txt",
+    "blob_sha": "6c414cdfd00dcb700cc8c7350e149686b4f88291"
+  },
+  "structural_status": "candidate_structural_index_only",
+  "semantic_status": "pending",
+  "training_eligible": false,
+  "totals": {
+    "parsed": 453,
+    "processed": 453,
+    "failed": 0,
+    "unique": 453,
+    "missing": 0,
+    "duplicate_groups": 0,
+    "empty": 0,
+    "arcs": 16
+  },
+  "next_action": "独立语义蒸馏、身份与元数据复核后再考虑人工批准",
+  "generated_at": "2026-12-29"
+}
