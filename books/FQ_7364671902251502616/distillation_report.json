@@ -1,0 +1,60 @@
+{
+  "book_id": "FQ_7364671902251502616",
+  "status": "needs_review",
+  "training_eligible": false,
+  "source_read_coverage": 1,
+  "chapter_heading_matches": 1924,
+  "unique_chapter_numbers": 1920,
+  "declared_chapters_csv": 1926,
+  "declared_chapters_header": 1928,
+  "missing_chapters": [
+    1135,
+    1200,
+    1293,
+    1318,
+    1319,
+    1340,
+    1431,
+    1771
+  ],
+  "duplicates": [
+    {
+      "chapter_no": 319,
+      "count": 2
+    },
+    {
+      "chapter_no": 1120,
+      "count": 2
+    },
+    {
+      "chapter_no": 1171,
+      "count": 2
+    },
+    {
+      "chapter_no": 1193,
+      "count": 2
+    }
+  ],
+  "stage_count": 65,
+  "semantic_reviewed": false,
+  "artifacts": [
+    "identity_validation.json",
+    "metadata_audit.json",
+    "book_manifest.json",
+    "chapter_manifest.jsonl",
+    "chapter_cards.jsonl",
+    "stage_cards.jsonl",
+    "story_dna.json",
+    "checkpoint.json",
+    "distillation_report.json"
+  ],
+  "anomalies": [
+    "title alias",
+    "declared chapter count conflict",
+    "duplicate chapter numbers",
+    "missing chapter numbers"
+  ],
+  "notes": [
+    "Structural candidate only; no raw prose copied; no training promotion."
+  ]
+}
