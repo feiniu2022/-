@@ -1,0 +1,36 @@
+{
+  "book_id": "FQ_7506458079534271550",
+  "catalog_title": "我真不想修仙啊！",
+  "source_title": "剑起白玉京",
+  "author": "吾欲证道",
+  "title_alias_detected": true,
+  "identity_status": "confirmed_with_title_alias",
+  "source_path": "fulltext/oriental_东方玄幻/08_我真不想修仙啊！_7506458079534271550.txt",
+  "source_blob_sha": "7e39fcefb8eb900bc9c5cc5febb38e31c62517ee",
+  "source_ref": "main",
+  "source_header": {
+    "status": "连载",
+    "chars": 3909951,
+    "chapters": 1809,
+    "category": "东方仙侠"
+  },
+  "catalog_row": {
+    "title": "我真不想修仙啊！",
+    "author": "吾欲证道",
+    "category": "oriental",
+    "rank": 8,
+    "declared_chapters": 1809,
+    "downloaded_chapters": 1809,
+    "declared_chars": 4747774
+  },
+  "identity_conflicts": [
+    {
+      "type": "title_alias",
+      "catalog_title": "我真不想修仙啊！",
+      "source_title": "剑起白玉京",
+      "resolution": "保留catalog_title与source_title，不合并其他书"
+    }
+  ],
+  "rights_status": "source_license_declaration_present_not_independently_verified",
+  "training_eligible": false
+}
