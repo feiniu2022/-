@@ -1,0 +1,81 @@
+{
+  "schema_version": "batch2.identity_validation.v1",
+  "generated_at": "2026-12-29",
+  "branch": "batch2-book04-20261229",
+  "book_id": "FQ_7649291620185017369",
+  "source": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "path": "fulltext/war_都市战神/01_出门捡垃圾，我被美女总裁强推了_7649291620185017369.txt",
+    "ref": "main",
+    "blob_sha": "a603bbda939596f0dc0e712413ffc2e59147fe86",
+    "line_count": 52917,
+    "first_heading_line": 17,
+    "declared_header": {
+      "book_id": "7649291620185017369",
+      "title": "流浪两年，我兵王身份曝光了！",
+      "author": "花纸桃",
+      "status": "连载",
+      "score": "9.1",
+      "word_count": "843083",
+      "chapters": 400,
+      "category": "战神赘婿",
+      "tags": "特种兵",
+      "read_count": "9.7万人在读"
+    },
+    "source_char_length_utf16": 967447,
+    "encoding": "utf-8"
+  },
+  "parsed": {
+    "chapter_heading_count": 400,
+    "min_chapter_no": 1,
+    "max_chapter_no": 400,
+    "unique_heading_numbers": 400,
+    "sequential_1_to_n": true
+  },
+  "metadata_conflicts": [
+    {
+      "field": "book_id",
+      "expected": "FQ_7649291620185017369",
+      "source_header": "7649291620185017369",
+      "classification": "normalized_alias"
+    },
+    {
+      "field": "title",
+      "filename_stem": "出门捡垃圾，我被美女总裁强推了",
+      "source_header_title": "流浪两年，我兵王身份曝光了！",
+      "classification": "title_alias_required"
+    },
+    {
+      "field": "chapters",
+      "directory_declared": 398,
+      "source_declared": 400,
+      "parsed_physical": 400,
+      "classification": "directory_count_mismatch"
+    },
+    {
+      "field": "chapters",
+      "declared": 400,
+      "parsed": 400,
+      "classification": "source_header_match"
+    },
+    {
+      "field": "status",
+      "value": "连载",
+      "classification": "source_metadata"
+    }
+  ],
+  "checks": {
+    "source_blob_sha_present": true,
+    "source_path_present": true,
+    "chapter_count_matches": true,
+    "chapters_contiguous_from_1": true,
+    "all_chapters_nonempty": true,
+    "source_read_mode": "full_file_via_github_fetch_file",
+    "source_length_note": "Length is JavaScript UTF-16 code units; blob_sha is authoritative for source identity.",
+    "directory_count_note": "Catalog/directory reports 398 while physical source contains 400 contiguous chapters; preserve both values and do not silently normalize."
+  },
+  "status": "identity_and_structure_input_validated",
+  "semantic_review_status": "not_run",
+  "independent_review_status": "pending",
+  "training_eligible": false
+}
