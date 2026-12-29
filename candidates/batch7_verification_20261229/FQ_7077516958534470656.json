@@ -9,20 +9,48 @@
   "source_blob_sha": "eb3fec3dfdf74a2532f245c4e4aa51c75b57ddb5",
   "source_blob_match": true,
   "distill_branch": "batch7-book01-20261229",
-  "distill_branch_exists": false,
-  "artifacts": {},
-  "catalog": {
-    "declared_chapters_csv": 4045,
-    "declared_chars_csv": 9910527
+  "distill_head": "5bd118306d732bc84fbaeaf53d80bb5af39d9713",
+  "artifacts": {
+    "book_manifest": "books/FQ_7077516958534470656/book_manifest.json",
+    "metadata_audit": "books/FQ_7077516958534470656/metadata_audit.json",
+    "identity_validation": "books/FQ_7077516958534470656/identity_validation.json"
   },
+  "counts": {
+    "declared_chapters_csv": 4045,
+    "declared_chapters_header": 2665,
+    "parsed_chapters": 3016,
+    "processed_chapters": 0,
+    "failed_chapters": 0,
+    "stage_cards": 0,
+    "source_read_coverage": null
+  },
+  "metadata_conflicts": [
+    {
+      "type": "catalog_vs_header_chapter_count",
+      "csv": 4045,
+      "header": 2665
+    },
+    {
+      "type": "parsed_vs_header_pending",
+      "parsed": 3016,
+      "header": 2665
+    }
+  ],
+  "identity_status": "confirmed_source_header",
+  "source_completion": "completed_source_snapshot_claimed_by_header_not_independently_verified",
+  "rights_status": "source_license_requires_review",
   "semantic_reviewed": false,
   "independent_semantic_verified": false,
   "human_approved": false,
   "training_eligible": false,
   "structural_audit_pass": false,
-  "status": "pending_distiller_output",
+  "status": "partial",
   "blockers": [
-    "Distiller branch not yet present on GitHub; no book_manifest/chapter_manifest/chapter_cards available to audit.",
-    "Do not infer processed counts from catalog metadata."
+    "Distiller processed_chapters=0; no chapter_manifest/chapter_cards/stages available.",
+    "Full scan pending; first 480000 lines found 3016 headings while CSV/header counts disagree.",
+    "Possible chapter-number reset across volumes; cannot infer coverage."
+  ],
+  "notes": [
+    "No completion claim; do not promote to training/RAG."
   ]
 }
