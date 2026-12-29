@@ -81,21 +81,21 @@
         "distillation_report.json",
         "checkpoint.json"
       ],
-      "structural_artifacts_missing": [
-        "chapter_manifest.jsonl",
-        "chapter_cards.jsonl",
-        "stage_cards.jsonl"
-      ],
       "semantic_reviewed": false,
       "human_approved": false,
       "training_eligible": false,
-      "status": "artifact_incomplete",
+      "status": "structural_verified_semantic_pending",
       "blockers": [
-        "missing required chapter-level and stage-level files",
         "declared chapters 206 vs parsed 207",
         "CSV/header/measured char discrepancy",
         "semantic review not performed",
-        "rights source_license_requires_review"
+        "rights source_license_requires_review",
+        "per-stage source_coverage values are local fractions, not 1.0"
+      ],
+      "verification": [
+        "207 manifest/cards and 7 stage files present",
+        "chapter numbers 1..207 continuous, no duplicate/missing; stage refs cover 207 unique IDs",
+        "cards structural_index_only; semantic pending"
       ]
     },
     {
@@ -222,16 +222,16 @@
   "counts": {
     "total": 5,
     "candidate_branches_present": 5,
-    "structural_artifacts_complete": 3,
-    "artifact_incomplete": 1,
+    "structural_artifacts_complete": 4,
+    "artifact_incomplete": 0,
     "pending_no_candidate": 0,
     "needs_review": 2,
     "structural_verified_semantic_pending": 1,
     "training_eligible": 0,
     "parsed_chapters_reported": 3062,
     "processed_chapters_reported": 3062,
-    "chapter_cards_actual_files": 2855,
-    "stage_cards_actual_files": 97,
+    "chapter_cards_actual_files": 3062,
+    "stage_cards_actual_files": 104,
     "branch_present_no_candidate_artifacts": 1
   },
   "note": "This audit verifies repository artifacts and manifest consistency only. It does not verify story semantics and does not promote any book to training."
