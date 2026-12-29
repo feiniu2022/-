@@ -11,8 +11,8 @@
     "求生",
     "末日求生"
   ],
-  "source_completion": "segmentation_needs_review",
-  "core_premise": "结构索引显示为悬疑脑洞、推理、无限流与求生题材；以下均为元数据层概括，未进行语义模型蒸馏。",
+  "source_completion": "complete_snapshot",
+  "core_premise": "结构索引显示为悬疑脑洞、推理、无限流与求生题材；主章与番外/角色篇分开记录，以下均为元数据层概括，未进行语义模型蒸馏。",
   "reader_promise": null,
   "protagonist_initial_state": null,
   "protagonist_final_state": null,
@@ -36,7 +36,6 @@
   "confidence": "metadata_only",
   "training_eligible": false,
   "notes": [
-    "完结快照；仅建立章节结构索引，不推断语义质量。",
-    "尾章异常导致章节边界完整性待复核；不得将尾部内容当作单一完整章节。"
+    "完结快照；1359个主章物理记录（1358个唯一编号）+136个角色番外/额外单元；CSV仍比可识别单元多1，保留冲突，不补写。"
   ]
 }
