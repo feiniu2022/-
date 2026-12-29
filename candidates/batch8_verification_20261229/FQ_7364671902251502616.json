@@ -1,0 +1,56 @@
+{
+  "book_id": "FQ_7364671902251502616",
+  "branch": "batch8-book01-20261229",
+  "branch_head": "772a479876c30d53f0b8c1f2a22cdd893ab8d467",
+  "source_blob_sha": "6bbceb13f676e30c21068578a039bb40d7507486",
+  "title": "符道之祖",
+  "source_title": "凡人修仙之符祖",
+  "parsed_chapters": 1924,
+  "processed_chapters": 1924,
+  "unique_chapters": 1920,
+  "chapter_cards": 1924,
+  "stages": 65,
+  "missing_chapters": [
+    1135,
+    1200,
+    1293,
+    1318,
+    1319,
+    1340,
+    1431,
+    1771
+  ],
+  "duplicate_chapters": [
+    319,
+    1120,
+    1171,
+    1193
+  ],
+  "source_read_coverage": 1,
+  "structural_artifacts_present": [
+    "book_manifest.json",
+    "metadata_audit.json",
+    "chapter_manifest.jsonl",
+    "chapter_cards.jsonl",
+    "stage_cards.jsonl",
+    "story_dna.json",
+    "distillation_report.json"
+  ],
+  "semantic_reviewed": false,
+  "human_approved": false,
+  "training_eligible": false,
+  "status": "needs_review",
+  "verification": [
+    "manifest/cards counts match physical=1924",
+    "stage refs cover 1924 unique chapter IDs",
+    "all card book_id/source blob consistent",
+    "title alias and chapter/char metadata conflicts retained"
+  ],
+  "blockers": [
+    "4 duplicate chapter numbers",
+    "8 missing chapter numbers within declared range",
+    "catalog/source title alias",
+    "CSV/header/measured char discrepancy",
+    "semantic review not performed"
+  ]
+}
