@@ -1,6 +1,6 @@
 {
   "backup_id": "distill-backup-20261229",
-  "updated_at": "2026-12-29T12:20:00Z",
+  "updated_at": "2026-12-29T12:35:00Z",
   "dedupe_key": "sha256-equivalent Git blob identity where available; otherwise Git commit+path pointer",
   "unique_artifact_groups": [
     {
@@ -442,6 +442,46 @@
       "refs": [
         "batch10-book03-20261229@61a6c4e9816bbdd45a67d7c19fa68f17fe53b616"
       ]
+    },
+    {
+      "group_id": "src-dbebb589",
+      "blob_sha": "dbebb58912ca8d84993138d9f5069669155f74f8",
+      "book_id": "FQ_7591492894649748542",
+      "refs": [
+        "batch11-book01-20261229@e5c4b311bd816a9b88b9517ced31a103156f1e3d"
+      ]
+    },
+    {
+      "group_id": "src-e18c497b",
+      "blob_sha": "e18c497bbdaca8d973ab2bc46aeae0e1ea456e85",
+      "book_id": "FQ_7678552380601797694",
+      "refs": [
+        "batch11-book02-20261229@cdb0b81cb1ed35992d6e036e24f6e6d59aa82e4d"
+      ]
+    },
+    {
+      "group_id": "src-a6d6988a",
+      "blob_sha": "a6d6988a8a9799436c2c378115c08ffd828c4fce",
+      "book_id": "FQ_7596370684335361048",
+      "refs": [
+        "batch11-book03-20261229@b28d5dbfae181036de36132f9d0e72dfd774f3cf"
+      ]
+    },
+    {
+      "group_id": "src-21803d35",
+      "blob_sha": "21803d351bd51e5ee28d5191f9a3692408ebb503",
+      "book_id": "FQ_7665193065501445145",
+      "refs": [
+        "batch11-book04-20261229@70e340c72b9e166565b651e6a0b7d4bd98418f25"
+      ]
+    },
+    {
+      "group_id": "verify-batch11",
+      "blob_sha": null,
+      "book_id": null,
+      "refs": [
+        "batch11-verification-20261229@187074e6cb303d3cb567555d1550911cfccc00f1"
+      ]
     }
   ],
   "pending_refs": [
@@ -451,5 +491,5 @@
     "FQ_7180279419959774247@batch8-book04-20261229"
   ],
   "note": "不复制已存在的候选文件；此索引集中记录恢复点、源blob、分支HEAD和待处理书籍。",
-  "backup_manifest_commit": "f26e6aebcc38bb15d7fe5c039b28f8d1b3b8a9aa"
+  "backup_manifest_commit": "2804245c807076adb944871e248ba4bb84c135ef"
 }
