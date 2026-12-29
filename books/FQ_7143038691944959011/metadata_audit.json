@@ -25,11 +25,18 @@
     "catalog_chapter_count_outdated",
     "header_chapter_count_outdated",
     "header_char_count_outdated",
-    "duplicate_chapter_number"
+    "duplicate_chapter_number",
+    "oversized_unsegmented_tail"
   ],
-  "source_completion": "complete_snapshot",
+  "source_completion": "segmentation_needs_review",
   "rights_status": "source_license_requires_review",
   "semantic_status": "not_run",
   "training_eligible": false,
-  "status": "completed_with_metadata_note"
+  "status": "needs_review",
+  "tail_anomaly": {
+    "chapter_id": "CH1359",
+    "char_count": 344975,
+    "median_chapter_chars": 2384,
+    "ratio": 145
+  }
 }
