@@ -1,7 +1,7 @@
 {
   "batch_id": "batch7",
   "verification_branch": "batch7-verification-20261229",
-  "verification_head": "38ca88d74331a32d62c0b971eb02e30dbc74cfce",
+  "verification_head": "f26abe0dd4e6a70240b8a2c09ad5c674a03f42b1",
   "generated_at": "2026-12-29",
   "policy": {
     "all_training_eligible": false,
@@ -58,15 +58,23 @@
       "book_id": "FQ_7506458079534271550",
       "title": "我真不想修仙啊！",
       "distill_branch": "batch7-book05-20261229",
-      "status": "pending_distiller_output",
-      "training_eligible": false
+      "status": "needs_review",
+      "training_eligible": false,
+      "distill_head": "7f9cfe1e7b33aec50c0e438dab71855bafa57baa",
+      "parsed_chapters": 1803,
+      "unique_chapters": 1783,
+      "failed_chapters": 0,
+      "duplicate_groups": 19,
+      "missing_chapters": 26,
+      "stages": 61,
+      "semantic_verified": 0
     }
   ],
   "counts": {
-    "distiller_branches_seen": 2,
-    "distiller_branches_missing": 3,
-    "structural_audits_written": 2,
-    "pending": 3,
+    "distiller_branches_seen": 3,
+    "distiller_branches_missing": 2,
+    "structural_audits_written": 3,
+    "pending": 2,
     "semantic_verified": 0,
     "human_approved": 0,
     "training_eligible": 0
