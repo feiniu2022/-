@@ -1,7 +1,7 @@
 {
   "batch_id": "batch7",
   "verification_branch": "batch7-verification-20261229",
-  "verification_head": "f26abe0dd4e6a70240b8a2c09ad5c674a03f42b1",
+  "verification_head": "ca4c2481c3e24f20b195737df3a772cee9c0700b",
   "generated_at": "2026-12-29",
   "policy": {
     "all_training_eligible": false,
@@ -14,15 +14,24 @@
       "book_id": "FQ_7077516958534470656",
       "title": "凡骨",
       "distill_branch": "batch7-book01-20261229",
-      "status": "pending_distiller_output",
-      "training_eligible": false
+      "status": "partial",
+      "training_eligible": false,
+      "distill_head": "5bd118306d732bc84fbaeaf53d80bb5af39d9713",
+      "parsed_chapters": 3016,
+      "processed_chapters": 0,
+      "declared_csv": 4045,
+      "declared_header": 2665
     },
     {
       "book_id": "FQ_7382148713285684286",
       "title": "凡人仙葫",
       "distill_branch": "batch7-book02-20261229",
-      "status": "pending_distiller_output",
-      "training_eligible": false
+      "status": "partial",
+      "training_eligible": false,
+      "distill_head": "80bfb3a8f5180f23f5bd97276b1a7714e17e19b5",
+      "parsed_candidates": 1867,
+      "processed_chapters": 0,
+      "declared_csv": 1865
     },
     {
       "book_id": "FQ_7445188900496083992",
@@ -60,7 +69,7 @@
       "distill_branch": "batch7-book05-20261229",
       "status": "needs_review",
       "training_eligible": false,
-      "distill_head": "7f9cfe1e7b33aec50c0e438dab71855bafa57baa",
+      "distill_head": "b4b6dcaec128f9770173d175835128ff406d54b6",
       "parsed_chapters": 1803,
       "unique_chapters": 1783,
       "failed_chapters": 0,
@@ -71,10 +80,13 @@
     }
   ],
   "counts": {
-    "distiller_branches_seen": 3,
-    "distiller_branches_missing": 2,
-    "structural_audits_written": 3,
-    "pending": 2,
+    "distiller_branches_seen": 5,
+    "distiller_branches_missing": 0,
+    "structural_audits_written": 5,
+    "pending": 0,
+    "partial": 2,
+    "needs_review": 2,
+    "completed_with_metadata_note": 1,
     "semantic_verified": 0,
     "human_approved": 0,
     "training_eligible": 0
@@ -82,6 +94,7 @@
   "notes": [
     "Book03 report uses corrected declared-range audit: 8 missing within 1..2504 and extra CH2528; do not report naive max-range missing 31.",
     "Book04 structural artifacts are complete but all cards are structural_index_only and metadata char counts conflict.",
-    "Missing distiller branches are not treated as completed or failed; recheck after agents commit."
+    "Missing distiller branches are not treated as completed or failed; recheck after agents commit.",
+    "Books01/02 branches exist but only partial checkpoints; no chapter cards, so not completed."
   ]
 }
