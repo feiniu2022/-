@@ -1,0 +1,57 @@
+[
+  {
+    "conflict_id": "FQ_7434480377638439960_CONFLICT_001",
+    "type": "metadata_or_parser_conflict",
+    "description": "CSV declared chapters=632 vs physical numeric headings=634",
+    "severity": "medium",
+    "status": "needs_review",
+    "resolution": null,
+    "source_refs": [
+      "fulltext/high_martial_高武世界/05_从零开始，打造华夏首支特种部队_7434480377638439960.txt"
+    ]
+  },
+  {
+    "conflict_id": "FQ_7434480377638439960_CONFLICT_002",
+    "type": "metadata_or_parser_conflict",
+    "description": "unique declared chapter numbers=585; maximum=605",
+    "severity": "medium",
+    "status": "needs_review",
+    "resolution": null,
+    "source_refs": [
+      "fulltext/high_martial_高武世界/05_从零开始，打造华夏首支特种部队_7434480377638439960.txt"
+    ]
+  },
+  {
+    "conflict_id": "FQ_7434480377638439960_CONFLICT_003",
+    "type": "metadata_or_parser_conflict",
+    "description": "missing declared chapter numbers include 80-88,175,536-544,577,606-632",
+    "severity": "medium",
+    "status": "needs_review",
+    "resolution": null,
+    "source_refs": [
+      "fulltext/high_martial_高武世界/05_从零开始，打造华夏首支特种部队_7434480377638439960.txt"
+    ]
+  },
+  {
+    "conflict_id": "FQ_7434480377638439960_CONFLICT_004",
+    "type": "metadata_or_parser_conflict",
+    "description": "duplicate/noise numeric headings detected; semantic chapter boundary review required",
+    "severity": "medium",
+    "status": "needs_review",
+    "resolution": null,
+    "source_refs": [
+      "fulltext/high_martial_高武世界/05_从零开始，打造华夏首支特种部队_7434480377638439960.txt"
+    ]
+  },
+  {
+    "conflict_id": "FQ_7434480377638439960_CONFLICT_005",
+    "type": "metadata_or_parser_conflict",
+    "description": "TXT header title differs from catalog title",
+    "severity": "medium",
+    "status": "needs_review",
+    "resolution": null,
+    "source_refs": [
+      "fulltext/high_martial_高武世界/05_从零开始，打造华夏首支特种部队_7434480377638439960.txt"
+    ]
+  }
+]

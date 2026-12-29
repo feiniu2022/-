@@ -1,0 +1,19 @@
+{
+  "book_id": "FQ_7434480377638439960",
+  "status": "needs_review",
+  "semantic_status": "not_run",
+  "training_eligible": false,
+  "source_read_coverage": 1,
+  "physical_heading_records": 634,
+  "unique_declared_chapters": 585,
+  "failed_chapters": 0,
+  "stage_count": 22,
+  "metadata_conflicts": [
+    "CSV declared chapters=632 vs physical numeric headings=634",
+    "unique declared chapter numbers=585; maximum=605",
+    "missing declared chapter numbers include 80-88,175,536-544,577,606-632",
+    "duplicate/noise numeric headings detected; semantic chapter boundary review required",
+    "TXT header title differs from catalog title"
+  ],
+  "next_action": "独立核验章节边界后再做语义蒸馏"
+}

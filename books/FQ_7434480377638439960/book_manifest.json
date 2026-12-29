@@ -1,0 +1,32 @@
+{
+  "book_id": "FQ_7434480377638439960",
+  "catalog_title": "从零开始，打造华夏首支特种部队",
+  "source_title": "军区给我十三人，我还你全球兵王",
+  "author": "KID大魔王",
+  "source_repo": "feiniu2022/fanqie-novel-fulltext",
+  "source_path": "fulltext/high_martial_高武世界/05_从零开始，打造华夏首支特种部队_7434480377638439960.txt",
+  "source_blob_sha": "490fb2522f8e3b59cd5dfdff645386fbd8d96e63",
+  "declared_chapters_csv": 632,
+  "declared_chapters_header": 632,
+  "physical_heading_records": 634,
+  "unique_declared_chapters": 585,
+  "parsed_chapters": 634,
+  "processed_chapters": 634,
+  "failed_chapters": 0,
+  "stage_count": 22,
+  "source_chars": 2244593,
+  "source_read_coverage": 1,
+  "source_completion": "serial_snapshot",
+  "metadata_conflicts": [
+    "CSV declared chapters=632 vs physical numeric headings=634",
+    "unique declared chapter numbers=585; maximum=605",
+    "missing declared chapter numbers include 80-88,175,536-544,577,606-632",
+    "duplicate/noise numeric headings detected; semantic chapter boundary review required",
+    "TXT header title differs from catalog title"
+  ],
+  "semantic_status": "not_run",
+  "training_eligible": false,
+  "status": "needs_review",
+  "prompt_version": "batch10-structural-index-v1",
+  "parser_version": "numeric-heading-scan-v1"
+}
