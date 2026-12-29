@@ -94,11 +94,12 @@
     "source_identity_match": "book_id+author match; title alias retained",
     "source_blob_match": true,
     "source_coverage": "full source indexed; endpoint SHA and composite manifest independently checked",
-    "source_end_evidence": "max end_offset equals measured source size 3766756"
+    "source_end_evidence": "max end_offset equals measured source size 3766756",
+    "non_whitespace_chars": 3196494
   },
   "candidate": {
     "branch": "batch5-book02-20261229",
-    "commit": "1878783eab07e71cf218a09d5f6b6f3b8fc16005",
+    "commit": "73b01d96798da533050703f4b7ccb9795d2c4181",
     "paths": [
       "books/FQ_7477576232578599998/book_manifest.json",
       "books/FQ_7477576232578599998/chapter_manifest.jsonl",
@@ -117,7 +118,8 @@
     "independent_reviewed": 0,
     "human_approved": false,
     "candidate_label": "completed_with_metadata_note",
-    "training_eligible": false
+    "training_eligible": false,
+    "metadata_audit_sha": "7695c772dd555a2097019b0750789b9a226af060"
   },
   "completion_label_audit": {
     "candidate_label": "completed_with_metadata_note",
@@ -129,7 +131,8 @@
     "catalog title differs from TXT header title; title alias retained",
     "downloaded chapters 912 vs parsed/header 908 retained",
     "header chars 3150545 vs measured chars 3766756 retained",
-    "rights_status=source_repo_license_requires_review"
+    "rights_status=source_repo_license_requires_review",
+    "candidate metadata updated after initial verification to record non_whitespace_chars=3196494"
   ],
   "disposition": "hold_structural_only",
   "verdict": "Source SHA/header and candidate references match. Candidate covers 908/908 physical chapters with volume-aware composite keys, preserving 10 resets and no structural anomalies. Structural-only; no semantic review or promotion."
