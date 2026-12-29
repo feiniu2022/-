@@ -1,0 +1,50 @@
+{
+  "book_id": "FQ_7663700682670623768",
+  "title": "末世选择：开局一亿只美洲大蠊",
+  "branch": "batch8-book03-20261229",
+  "source_blob_sha": "8deef5d1fa67617a3340fd2a04ac0ff83cd54240",
+  "status": "needs_review",
+  "training_eligible": false,
+  "semantic_reviewed": false,
+  "human_approved": false,
+  "parser": {
+    "physical_records": 398,
+    "unique_chapter_numbers": 398,
+    "declared": 399,
+    "missing": [
+      367
+    ],
+    "duplicates": [],
+    "empty_body_chapters": []
+  },
+  "coverage": {
+    "parsed_chapters": 398,
+    "processed_chapters": 398,
+    "verified_chapters": 0,
+    "failed_chapters": 0,
+    "source_coverage": 0.9974937343358395
+  },
+  "metadata_conflicts": [
+    "catalog_title differs from TXT source title",
+    "parsed_chapters 398 vs declared 399; missing chapter 367",
+    "header declared chars 829188 vs measured UTF-16 chars 1060696"
+  ],
+  "output_files": [
+    "identity_validation.json",
+    "metadata_audit.json",
+    "book_manifest.json",
+    "chapter_manifest.jsonl",
+    "chapter_cards.jsonl",
+    "stage_cards.jsonl",
+    "story_dna.json",
+    "distillation_report.json",
+    "characters.json",
+    "timeline.json",
+    "foreshadowing.json",
+    "conflicts.json",
+    "style_profile.json",
+    "book_summary.json",
+    "checkpoint.json"
+  ],
+  "disclaimer": "本批次为结构候选索引，不是语义蒸馏、独立核验或训练数据晋级"
+}
