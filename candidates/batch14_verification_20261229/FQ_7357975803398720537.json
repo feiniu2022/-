@@ -1,0 +1,67 @@
+{
+  "schema_version": "batch14_independent_verification.v1",
+  "verification_run_id": "batch14_verification_20261229_retry",
+  "generated_at_utc": "2026-12-29",
+  "scope": "independent structural audit only: book identity, source blob, chapter units, duplicate/missing numbering, manifests, arc coverage, source_refs, visibility, and training gate; no semantic approval and no source text reproduction",
+  "book_id": "FQ_7357975803398720537",
+  "candidate_branch": "batch14-book03-20261229",
+  "candidate_commit": "0cc7e4cf27b2969defb69123587b66e37f47612e",
+  "source_blob_sha_expected": "86028d384d8eedb5f281d5b649236c1fb1662489",
+  "candidate_paths": {
+    "book_manifest": "manifests/FQ_7357975803398720537_book_manifest.json",
+    "chapter_manifest": "manifests/FQ_7357975803398720537_chapter_manifest.jsonl",
+    "chapter_cards": "chapter_cards/FQ_7357975803398720537/chapter_cards.jsonl",
+    "arc_cards": "arc_cards/FQ_7357975803398720537/arc_cards.json"
+  },
+  "checks": {
+    "candidate_status": "completed_with_metadata_note",
+    "manifest_present": true,
+    "manifest_book_id_match": true,
+    "manifest_source_blob_match": true,
+    "chapter_manifest_present": true,
+    "chapter_manifest_records": 2269,
+    "chapter_cards_present": true,
+    "chapter_cards_records": 2269,
+    "processed_chapters": 2269,
+    "failed_chapters": 0,
+    "unique_chapter_numbers": 2268,
+    "duplicate_numbers": [
+      {
+        "chapter_no": 1574,
+        "count": 2
+      }
+    ],
+    "missing_numbers": [
+      1575
+    ],
+    "arc_cards_present": true,
+    "arc_count": 76,
+    "arc_chapter_refs": 2269,
+    "arc_refs_match_chapter_cards": true,
+    "arc_source_coverage": 1,
+    "source_refs_sample_source_blob_match": true,
+    "visibility_sample": "missing",
+    "training_false_manifest": true,
+    "training_false_cards_sample": true,
+    "source_read_coverage": 1
+  },
+  "metadata_conflicts": [
+    "FQ_7357975803398720537_META_001",
+    "FQ_7357975803398720537_META_002",
+    "FQ_7357975803398720537_STRUCT_001",
+    "FQ_7357975803398720537_META_003"
+  ],
+  "candidate_status": "completed_with_metadata_note",
+  "verification_status": "source_conflict",
+  "disposition": "hold_structural_only",
+  "semantic_status": "not_run",
+  "human_approval_status": "pending",
+  "training_eligible": false,
+  "notes": [
+    "2269 physical units are present and processed; no failed or skipped units.",
+    "Chapter number 1574 is duplicated and 1575 is missing, leaving 2268 unique chapter numbers.",
+    "CSV/header counts and character counts disagree, and catalog title differs from TXT title.",
+    "Chapter-card sample has training_eligible=false and matching source paths; visibility is absent from the observed chapter-card schema.",
+    "76 arcs reference all 2269 physical chapter cards with source_coverage=1.0; semantic coverage remains 0."
+  ]
+}
