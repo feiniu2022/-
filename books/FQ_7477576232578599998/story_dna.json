@@ -1,0 +1,36 @@
+{
+  "book_id": "FQ_7477576232578599998",
+  "core_premise": null,
+  "reader_promise": null,
+  "protagonist_initial_state": null,
+  "protagonist_end_state": null,
+  "main_conflict": null,
+  "world_rules": [],
+  "ability_or_resource_system": [],
+  "escalation_ladder": [],
+  "character_arcs": [],
+  "relationship_network": [],
+  "timeline_refs": [],
+  "foreshadowing_refs": [],
+  "payoff_patterns": [],
+  "emotion_curve": [],
+  "chapter_progression_rules": [],
+  "ending_hook_rules": [],
+  "style_abstract_rules": [],
+  "failure_patterns": [],
+  "generalizable_rules": [],
+  "source_refs": [
+    {
+      "path": "fulltext/history_历史古代/07_哈哈哈，大明_7477576232578599998.txt",
+      "source_blob": "c897b62e2adfb85b15ce892ed91546299864b899"
+    }
+  ],
+  "source_coverage": 1,
+  "confidence": 0,
+  "distillation_mode": "structural_index_only",
+  "semantic_model_reviewed": false,
+  "training_eligible": false,
+  "notes": [
+    "本轮只建立章节/卷/阶段结构索引，未从原文生成语义结论；不得进入正式训练库。"
+  ]
+}

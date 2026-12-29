@@ -1,0 +1,47 @@
+{
+  "book_id": "FQ_7477576232578599998",
+  "catalog_title": "哈哈哈，大明",
+  "source_title": "混账，谁说我不是阉党",
+  "author": "微微的薇",
+  "declared_chapters_csv": 908,
+  "declared_chapters_header": 908,
+  "downloaded_chapters_csv": 912,
+  "parsed_chapters": 908,
+  "processed_chapters": 908,
+  "failed_chapters": 0,
+  "declared_chars_header": 3150545,
+  "measured_chars": 3766756,
+  "non_whitespace_chars": 0,
+  "source_blob": "c897b62e2adfb85b15ce892ed91546299864b899",
+  "source_completion": "source_marked_complete",
+  "metadata_conflicts": [
+    {
+      "type": "title_conflict",
+      "severity": "medium",
+      "resolution": "resolved_title_alias",
+      "catalog": "哈哈哈，大明",
+      "source": "混账，谁说我不是阉党"
+    },
+    {
+      "type": "download_count_conflict",
+      "severity": "low",
+      "resolution": "retain_audit_field",
+      "declared": 912,
+      "parsed": 908
+    },
+    {
+      "type": "char_count_conflict",
+      "severity": "medium",
+      "resolution": "retain_separate_metrics",
+      "declared": 3150545,
+      "measured": 3766756
+    }
+  ],
+  "volume_count": 10,
+  "volume_resets": 10,
+  "missing_local_numbers": [],
+  "duplicate_local_numbers": [],
+  "status": "completed_with_metadata_note",
+  "training_eligible": false,
+  "semantic_model_reviewed": false
+}
