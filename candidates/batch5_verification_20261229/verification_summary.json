@@ -44,7 +44,18 @@
       "batch_slot": "batch5-book04",
       "title": "一觉醒来，朕的大明只剩十天了？",
       "candidate_branch": "batch5-book04-20261229",
-      "verification_status": "pending"
+      "verification_status": "structural_verified_hold",
+      "stats": {
+        "chapters": "713/713",
+        "failed": 0,
+        "missing": 0,
+        "duplicates": 0,
+        "empty": 0,
+        "arcs": 24,
+        "semantic_reviewed": 0,
+        "training_eligible": false,
+        "commit": "f528bce5746d6917139bb8254bd638534c242fbf"
+      }
     },
     {
       "book_id": "FQ_7594856468881361944",
@@ -69,6 +80,6 @@
     "No training/RAG promotion is allowed in this batch.",
     "Numbers will be populated only from committed candidate manifests; no oral progress is accepted."
   ],
-  "completed_count": 1,
-  "pending_count": 4
+  "completed_count": 2,
+  "pending_count": 3
 }
