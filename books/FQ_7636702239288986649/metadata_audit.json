@@ -1,0 +1,36 @@
+{
+  "book_id": "FQ_7636702239288986649",
+  "catalog_title": "文字武侠：开局破庙夜会帮主夫人",
+  "source_title": "我能看到所有奇遇",
+  "author": "我想下海",
+  "declared_chapters_csv": 749,
+  "declared_chapters_header": 752,
+  "parsed_chapters": 752,
+  "processed_chapters": 752,
+  "failed_chapters": 0,
+  "declared_chars": 1725909,
+  "measured_chars": 1978017,
+  "non_whitespace_chars": null,
+  "metadata_conflicts": [
+    {
+      "type": "title_conflict",
+      "severity": "medium",
+      "status": "needs_review",
+      "catalog_title": "文字武侠：开局破庙夜会帮主夫人",
+      "source_title": "我能看到所有奇遇",
+      "resolution": "保留目录题名与正文头题名，按同一source_blob记录为待核验别名"
+    },
+    {
+      "type": "catalog_chapter_count_outdated",
+      "severity": "medium",
+      "status": "needs_review",
+      "declared_chapters_csv": 749,
+      "declared_chapters_header": 752,
+      "parsed_chapters": 752,
+      "resolution": "以正文严格解析752为索引依据，保留CSV声明749"
+    }
+  ],
+  "source_completion": "serial_snapshot",
+  "training_eligible": false,
+  "status": "completed_with_metadata_note"
+}
