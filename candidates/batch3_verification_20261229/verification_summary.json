@@ -1,14 +1,14 @@
 {
   "schema_version": "batch3-verification-v1",
   "batch_id": "batch3-20261229",
-  "generated_at": "2026-12-29T07:55:00Z",
+  "generated_at": "2026-12-29T07:47:00Z",
   "verification_branch": "batch3-verification-20261229",
   "verification_mode": "structural_invariant_audit_only",
   "policy": "不将结构卡视为语义验证或训练数据；training_eligible固定为false，待独立语义核验和人工批准。",
   "counts": {
     "total_books": 5,
     "candidate_branches_found": 5,
-    "artifact_complete": 4,
+    "artifact_complete": 5,
     "structural_audit_pass": 2,
     "verification_ready": 0,
     "verified": 0,
@@ -61,16 +61,16 @@
       "book_id": "FQ_7624202089656241177",
       "catalog_title": "顶级大医：从羊水栓塞到国医圣手",
       "candidate_branch": "batch3-book05-20261229",
-      "candidate_head": "62f747b7ef538af13a5c601832dedd5e85b5608b",
-      "verification_status": "pending_candidate_artifacts",
+      "candidate_head": "b258eaceccf1bafc1c4292dcba11864e09ebdd6d",
+      "verification_status": "structural_candidate_needs_review",
       "structural_audit_pass": false,
       "training_eligible": false,
-      "blocker": "仅初始化README，尚无书籍产物。"
+      "blocker": "861/861结构索引、44 stage；缺52-60/253、超声明862-871，manifest缺失，semantic=0。"
     }
   ],
   "global_blockers": [
-    "书05尚未落盘正式产物；书01-04均尚无独立语义核验。",
-    "所有training_eligible保持false。"
+    "五本均未独立语义核验，verified=0；所有training_eligible保持false。",
+    "书02/03/05存在缺号/重复或声明范围冲突，需元数据复核。"
   ],
-  "next_action": "等待书05候选；对书01-04执行独立语义抽核及元数据问题复核，随后再汇总。"
+  "next_action": "完成书01-05独立语义抽核、元数据冲突复核和人工晋级前检查；不得因结构覆盖而晋级训练。"
 }
