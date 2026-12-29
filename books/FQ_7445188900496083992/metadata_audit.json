@@ -1,0 +1,102 @@
+{
+  "book_id": "FQ_7445188900496083992",
+  "title": "聚宝仙盆",
+  "catalog_title": "聚宝仙盆",
+  "source_title": "仙界闭关小能手",
+  "author": "香果味奶茶",
+  "declared_chapters_csv": 2504,
+  "declared_chapters_header": 2504,
+  "parsed_chapters": 2504,
+  "unique_chapters": 2497,
+  "processed_chapters": 2504,
+  "failed_chapters": 0,
+  "skipped_chapters": 0,
+  "declared_chars": 6369929,
+  "declared_chars_header": 5301118,
+  "measured_chars": 6369928,
+  "non_whitespace_chars": 5428546,
+  "duplicates": [
+    {
+      "chapter_no": 164,
+      "count": 2
+    },
+    {
+      "chapter_no": 511,
+      "count": 2
+    },
+    {
+      "chapter_no": 1175,
+      "count": 2
+    },
+    {
+      "chapter_no": 1460,
+      "count": 2
+    },
+    {
+      "chapter_no": 1676,
+      "count": 2
+    },
+    {
+      "chapter_no": 1947,
+      "count": 2
+    },
+    {
+      "chapter_no": 2026,
+      "count": 2
+    }
+  ],
+  "missing_chapters": [
+    163,
+    611,
+    1047,
+    1640,
+    1677,
+    1775,
+    2062,
+    2428,
+    2505,
+    2506,
+    2507,
+    2508,
+    2509,
+    2510,
+    2511,
+    2512,
+    2513,
+    2514,
+    2515,
+    2516,
+    2517,
+    2518,
+    2519,
+    2520,
+    2521,
+    2522,
+    2523,
+    2524,
+    2525,
+    2526,
+    2527
+  ],
+  "empty_chapters": [],
+  "source_completion": "serial_snapshot",
+  "parser_version": "line-heading-v1",
+  "prompt_version": "structural-index-v1",
+  "metadata_conflicts": [
+    {
+      "type": "title_conflict",
+      "catalog_title": "聚宝仙盆",
+      "source_title": "仙界闭关小能手",
+      "resolution": "title_alias_preserved_same_book_id"
+    },
+    {
+      "type": "character_count_method_conflict",
+      "declared_chars_csv": 6369929,
+      "declared_chars_header": 5301118,
+      "measured_chars": 6369928
+    }
+  ],
+  "status": "needs_review",
+  "training_eligible": false,
+  "semantic_reviewed": false
+}
