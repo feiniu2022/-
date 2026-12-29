@@ -1,24 +1,48 @@
 {
   "book_id": "FQ_7650499837250522137",
-  "source_refs": [
-    {
-      "source_blob_sha": "d1d28bb49e888f819e1c230cd86819e828b307cc"
-    }
+  "catalog_title": "系统想害我，我选择上交国家",
+  "source_title": "系统任务太难？国家：放着我来",
+  "source_completion": "serial_snapshot",
+  "source_repo": "feiniu2022/fanqie-novel-fulltext",
+  "source_path": "fulltext/read_urban_brain_都市脑洞/01_系统想害我，我选择上交国家_7650499837250522137.txt",
+  "source_blob_sha": "d1d28bb49e888f819e1c230cd86819e828b307cc",
+  "title_aliases": [
+    "系统想害我，我选择上交国家",
+    "系统任务太难？国家：放着我来"
   ],
-  "title": "系统任务太难？国家：放着我来",
-  "author": "超级吹宝泡泡糖",
-  "genre": "都市脑洞",
-  "reader_promise": "系统异常与国家协作的成长型上交文（待语义核验）",
-  "protagonist_initial_state": null,
-  "core_conflict": null,
-  "world_rules": [],
-  "escalation_path": [],
-  "character_arcs": [],
+  "structural_summary": {
+    "physical_heading_records": 647,
+    "primary_chapters": 643,
+    "missing_chapter_numbers": [
+      8
+    ],
+    "duplicate_chapter_numbers": [
+      1,
+      180,
+      187,
+      223
+    ],
+    "stage_count": 33
+  },
+  "core_premise": null,
+  "reader_promise": null,
+  "protagonist_arc": null,
+  "conflict_escalation": [],
+  "relationship_arcs": [],
+  "timeline": [],
+  "foreshadowing": [],
   "payoff_patterns": [],
-  "ending_state": null,
+  "chapter_progression_rules": [],
+  "ending_hook_patterns": [],
+  "style_rules": [],
+  "failure_patterns": [
+    "章节编号/附录重复必须隔离",
+    "不能把标题信号当成正文事实"
+  ],
+  "generalized_rules": [],
   "source_coverage": 1,
-  "confidence": 0.25,
-  "semantic_model_reviewed": false,
+  "semantic_confidence": 0,
+  "status": "needs_review_structural_only",
   "training_eligible": false,
-  "note": "本轮生成的是章节覆盖完整的结构骨架，尚未做模型语义复核，不得直接进入训练库。"
+  "notes": "仅保存结构边界和元数据；未复制正文、长段落或独特表达。"
 }
