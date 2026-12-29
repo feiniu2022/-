@@ -17,12 +17,13 @@
   "independent_reviewed_chapters": 0,
   "human_approved_chapters": 0,
   "training_eligible": false,
-  "status": "completed_with_metadata_note",
+  "status": "needs_review",
   "metadata_conflicts": [
     "catalog_chapter_count_outdated",
     "header_chapter_count_outdated",
     "header_char_count_outdated",
-    "duplicate_chapter_number"
+    "duplicate_chapter_number",
+    "oversized_unsegmented_tail"
   ],
   "output_files": [
     "book_manifest.json",
@@ -38,6 +39,7 @@
     "distillation_report.json"
   ],
   "notes": [
-    "完整读取TXT并建立1359个物理章节结构索引，unique=1358；CSV声明1496、TXT头声明940、TXT头字数3201288；未调用真实外部模型，未做语义蒸馏或独立核验；不进入训练库。"
+    "完整读取TXT并建立1359个物理章节结构索引，unique=1358；CSV声明1496、TXT头声明940、TXT头字数3201288；未调用真实外部模型，未做语义蒸馏或独立核验；不进入训练库。",
+    "CH1359尾部异常：344,975字符（中位章节2,384，约145倍），不能确认CSV与正文的全部章节边界，已停在needs_review，不进入训练。"
   ]
 }
