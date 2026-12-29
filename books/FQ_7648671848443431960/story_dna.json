@@ -1,0 +1,36 @@
+{
+  "book_id": "FQ_7648671848443431960",
+  "source_refs": [
+    {
+      "source_path": "fulltext/history2_历史脑洞/02_秦始皇：朕有华夏全明星阵容_7648671848443431960.txt",
+      "source_blob_sha": "21bc4f8836ffd6984f3284e627e594d5c65e103e"
+    }
+  ],
+  "distillation_mode": "structural_index_only",
+  "semantic_status": "not_run",
+  "core_premise": null,
+  "reader_promise": null,
+  "protagonist_initial_state": null,
+  "protagonist_final_state": null,
+  "main_conflict": null,
+  "world_rules": [],
+  "ability_or_resource_system": null,
+  "conflict_escalation_ladder": [],
+  "character_arcs": [],
+  "relationship_network": [],
+  "timeline_ref": "books/FQ_7648671848443431960/timeline.json",
+  "foreshadowing_ref": "books/FQ_7648671848443431960/foreshadowing.json",
+  "payoff_patterns": [],
+  "emotion_curve": [],
+  "chapter_progression_rules": [],
+  "ending_hook_rules": [],
+  "style_rules": [],
+  "failure_patterns": [
+    "Semantic distillation was not run; no story facts inferred."
+  ],
+  "generalizable_rules": [],
+  "source_coverage": 1,
+  "confidence": 0,
+  "training_eligible": false,
+  "status": "needs_review"
+}

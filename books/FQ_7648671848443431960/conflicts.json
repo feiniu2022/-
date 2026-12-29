@@ -1,0 +1,85 @@
+{
+  "book_id": "FQ_7648671848443431960",
+  "source_refs": [
+    {
+      "source_path": "fulltext/history2_历史脑洞/02_秦始皇：朕有华夏全明星阵容_7648671848443431960.txt",
+      "source_blob_sha": "21bc4f8836ffd6984f3284e627e594d5c65e103e"
+    }
+  ],
+  "conflicts": [
+    {
+      "conflict_id": "FQ_7648671848443431960_CONFLICT_001",
+      "conflict_type": "title_alias",
+      "source_a": "catalog_or_filename",
+      "source_b": "txt_header_or_parser",
+      "description": "Filename/CSV title differs from TXT header title; content identity not semantically verified.",
+      "severity": "medium",
+      "status": "needs_review",
+      "resolution": null,
+      "details": {
+        "type": "title_alias",
+        "severity": "medium",
+        "catalog_title": "秦始皇：朕有华夏全明星阵容",
+        "source_title": "大秦，从摇诸葛亮开始",
+        "description": "Filename/CSV title differs from TXT header title; content identity not semantically verified.",
+        "status": "needs_review"
+      }
+    },
+    {
+      "conflict_id": "FQ_7648671848443431960_CONFLICT_002",
+      "conflict_type": "catalog_chapter_count_outdated",
+      "source_a": "catalog_or_filename",
+      "source_b": "txt_header_or_parser",
+      "description": "CSV declares 325, TXT header declares 327, strict parser found 326 physical headings and 325 unique numbers.",
+      "severity": "medium",
+      "status": "needs_review",
+      "resolution": null,
+      "details": {
+        "type": "catalog_chapter_count_outdated",
+        "severity": "medium",
+        "declared_chapters_csv": 325,
+        "declared_chapters_header": 327,
+        "parsed_physical_chapters": 326,
+        "parsed_unique_chapter_numbers": 325,
+        "description": "CSV declares 325, TXT header declares 327, strict parser found 326 physical headings and 325 unique numbers.",
+        "status": "needs_review"
+      }
+    },
+    {
+      "conflict_id": "FQ_7648671848443431960_CONFLICT_003",
+      "conflict_type": "duplicate_chapter_number",
+      "source_a": "catalog_or_filename",
+      "source_b": "txt_header_or_parser",
+      "description": "Chapter 138 appears twice with distinct titles; retained as separate physical records.",
+      "severity": "medium",
+      "status": "needs_review",
+      "resolution": null,
+      "details": {
+        "type": "duplicate_chapter_number",
+        "severity": "medium",
+        "chapter_no": 138,
+        "occurrences": 2,
+        "description": "Chapter 138 appears twice with distinct titles; retained as separate physical records.",
+        "status": "needs_review"
+      }
+    },
+    {
+      "conflict_id": "FQ_7648671848443431960_CONFLICT_004",
+      "conflict_type": "source_identity_unknown",
+      "source_a": "catalog_or_filename",
+      "source_b": "txt_header_or_parser",
+      "description": "Repository license/rights statement requires independent verification before training use.",
+      "severity": "low",
+      "status": "needs_review",
+      "resolution": null,
+      "details": {
+        "type": "source_identity_unknown",
+        "severity": "low",
+        "description": "Repository license/rights statement requires independent verification before training use.",
+        "status": "needs_review"
+      }
+    }
+  ],
+  "training_eligible": false,
+  "status": "needs_review"
+}
