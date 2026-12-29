@@ -1,0 +1,39 @@
+{
+  "book_id": "FQ_7573616392256097305",
+  "title": "改运奇书",
+  "author": "写小说的斯巴达",
+  "source_completion": "complete_snapshot",
+  "core_premise": null,
+  "reader_promise": null,
+  "protagonist_initial_state": null,
+  "protagonist_final_state": null,
+  "main_conflict": null,
+  "world_rules": [],
+  "ability_or_resource_system": [],
+  "escalation_ladder": [],
+  "character_arcs": [],
+  "relationship_network": [],
+  "timeline": [],
+  "foreshadowing_system": [],
+  "payoff_cycle": [],
+  "emotion_curve": null,
+  "chapter_progression_pattern": {
+    "chapter_count": 727,
+    "length_buckets": {
+      "short": 0,
+      "medium": 533,
+      "long": 194,
+      "very_long": 0
+    }
+  },
+  "ending_hook_patterns": null,
+  "style_rules": [],
+  "failure_patterns": [
+    "semantic distillation not run"
+  ],
+  "generalizable_rules": [],
+  "source_coverage": 1,
+  "confidence": 0,
+  "distillation_mode": "structural_only",
+  "training_eligible": false
+}
