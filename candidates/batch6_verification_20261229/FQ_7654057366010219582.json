@@ -1,0 +1,39 @@
+{
+  "book_id": "FQ_7654057366010219582",
+  "batch_label": "batch6-book04",
+  "title": "重生后，姐姐非要嫁给我",
+  "source_title": "重生前后，姐姐天天给我找老婆",
+  "author": "城区哲学家",
+  "source_blob_sha": "7cf8d46b4d713c04b71c08b00940d548791a7bfe",
+  "candidate_branch": "batch6-book04-20261229",
+  "candidate_head": null,
+  "declared_chapters_csv": 492,
+  "declared_chapters_header": 492,
+  "parsed_chapters": 488,
+  "processed_chapters": 0,
+  "chapter_card_count": 0,
+  "failed_chapters": null,
+  "empty_chapters": [],
+  "missing_chapter_numbers": [
+    489,
+    490,
+    491,
+    492
+  ],
+  "duplicate_chapter_numbers": [],
+  "source_coverage": 0,
+  "title_alias": true,
+  "metadata_conflicts": [
+    "title_alias",
+    "chapter_count_mismatch"
+  ],
+  "structural_audit_pass": false,
+  "semantic_verified": false,
+  "human_approved": false,
+  "training_eligible": false,
+  "status": "pending_candidate",
+  "notes": [
+    "Source scan observed 488 unique sequential chapter headings (1-488), while download_summary and source header declare 492. Requires metadata review; no candidate branch/artifacts available at verification time."
+  ],
+  "verified_at": "2026-12-29T00:00:00Z"
+}
