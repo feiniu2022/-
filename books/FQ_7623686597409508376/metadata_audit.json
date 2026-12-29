@@ -1,0 +1,85 @@
+{
+  "book_id": "FQ_7623686597409508376",
+  "catalog_title": "全球死考：刚下刑场你让我去考试",
+  "source_title": "罪名不朽",
+  "author": "我爱吃猫片哇",
+  "declared_chapters_csv": 542,
+  "declared_chapters_header": 544,
+  "parsed_chapters": 544,
+  "processed_chapters": 544,
+  "failed_chapters": 0,
+  "declared_chars": 1214574,
+  "declared_chars_csv": 1419761,
+  "measured_chars": 1419761,
+  "non_whitespace_chars": 1243186,
+  "metadata_conflicts": [
+    {
+      "conflict_id": "FQ_7623686597409508376_META_001",
+      "conflict_type": "title_alias",
+      "severity": "medium",
+      "source_a": "CSV/file title: 全球死考：刚下刑场你让我去考试",
+      "source_b": "TXT header: 罪名不朽",
+      "description": "目录题名与正文头部题名不同，可能为改名/别名；按用户规则保留并继续结构索引，未经核验不写入公共规则。",
+      "status": "needs_review",
+      "resolution": null,
+      "source_refs": [
+        "fulltext/mystery_brain_悬疑脑洞/03_全球死考：刚下刑场你让我去考试_7623686597409508376.txt"
+      ]
+    },
+    {
+      "conflict_id": "FQ_7623686597409508376_META_002",
+      "conflict_type": "catalog_chapter_count_outdated",
+      "severity": "medium",
+      "source_a": "CSV declared_chapters=542",
+      "source_b": "TXT header chapters=544; parsed physical headings=544",
+      "description": "CSV章节数低于正文头部和严格标题解析结果。",
+      "status": "needs_review",
+      "resolution": "以正文物理章节数544保存；保留CSV值542。",
+      "source_refs": [
+        "fulltext/mystery_brain_悬疑脑洞/03_全球死考：刚下刑场你让我去考试_7623686597409508376.txt"
+      ]
+    },
+    {
+      "conflict_id": "FQ_7623686597409508376_META_003",
+      "conflict_type": "duplicate_chapter_number",
+      "severity": "medium",
+      "source_a": "parsed headings",
+      "source_b": "chapter number sequence",
+      "description": "重复章节号：219, 326, 339, 390, 391；物理章节卡按出现顺序分配唯一chapter_id。",
+      "status": "needs_review",
+      "resolution": "不丢弃正文；使用physical_index+occurrence区分。",
+      "source_refs": [
+        "fulltext/mystery_brain_悬疑脑洞/03_全球死考：刚下刑场你让我去考试_7623686597409508376.txt"
+      ]
+    },
+    {
+      "conflict_id": "FQ_7623686597409508376_META_004",
+      "conflict_type": "missing_chapter_number",
+      "severity": "medium",
+      "source_a": "parsed headings",
+      "source_b": "expected 1..544 sequence",
+      "description": "缺失编号：354, 355, 388, 455, 458；未自行补写。",
+      "status": "needs_review",
+      "resolution": null,
+      "source_refs": [
+        "fulltext/mystery_brain_悬疑脑洞/03_全球死考：刚下刑场你让我去考试_7623686597409508376.txt"
+      ]
+    },
+    {
+      "conflict_id": "FQ_7623686597409508376_META_005",
+      "conflict_type": "character_count_method_conflict",
+      "severity": "low",
+      "source_a": "TXT header declared_chars=1214574",
+      "source_b": "measured UTF-16 chars=1419761; CSV chars=1419761",
+      "description": "TXT头部字数声明与实际文件长度/CSV值不一致。",
+      "status": "needs_review",
+      "resolution": "manifest同时保存declared/measured/non_whitespace字段。",
+      "source_refs": [
+        "fulltext/mystery_brain_悬疑脑洞/03_全球死考：刚下刑场你让我去考试_7623686597409508376.txt"
+      ]
+    }
+  ],
+  "status": "needs_review",
+  "source_completion": "serial_snapshot",
+  "training_eligible": false
+}
