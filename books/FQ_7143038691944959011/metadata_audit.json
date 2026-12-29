@@ -1,0 +1,32 @@
+{
+  "schema_version": "batch14.metadata_audit.v1",
+  "book_id": "FQ_7143038691944959011",
+  "catalog_title": "十日终焉",
+  "source_title": "十日终焉",
+  "author": "杀虫队队员",
+  "source_path": "fulltext/mystery_brain_悬疑脑洞/04_十日终焉_7143038691944959011.txt",
+  "source_blob_sha": "6c1c01046971889a6200c3e881672d712890485c",
+  "declared_chapters_csv": 1496,
+  "declared_chapters_header": 940,
+  "parsed_chapters": 1359,
+  "unique_chapters": 1358,
+  "processed_chapters": 1359,
+  "failed_chapters": 0,
+  "missing_chapter_numbers": [],
+  "duplicate_chapter_numbers": [
+    1357
+  ],
+  "source_chars": 3644969,
+  "non_whitespace_chars": 3274275,
+  "source_read_coverage": 1,
+  "metadata_conflicts": [
+    "catalog_chapter_count_outdated",
+    "header_chapter_count_outdated",
+    "duplicate_chapter_number"
+  ],
+  "source_completion": "complete_snapshot",
+  "rights_status": "source_license_requires_review",
+  "semantic_status": "not_run",
+  "training_eligible": false,
+  "status": "completed_with_metadata_note"
+}
