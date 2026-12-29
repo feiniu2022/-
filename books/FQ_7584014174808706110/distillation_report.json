@@ -34,5 +34,19 @@
     "missing_chapter_numbers": [],
     "duplicate_chapter_numbers": []
   },
-  "output_paths": []
+  "output_paths": [
+    "books/FQ_7584014174808706110/identity_validation.json",
+    "books/FQ_7584014174808706110/metadata_audit.json",
+    "books/FQ_7584014174808706110/book_manifest.json",
+    "books/FQ_7584014174808706110/chapter_manifest.jsonl",
+    "books/FQ_7584014174808706110/chapter_cards.jsonl",
+    "books/FQ_7584014174808706110/arc_cards.jsonl",
+    "books/FQ_7584014174808706110/story_dna.json",
+    "books/FQ_7584014174808706110/characters.json",
+    "books/FQ_7584014174808706110/timeline.json",
+    "books/FQ_7584014174808706110/foreshadowing.json",
+    "books/FQ_7584014174808706110/conflicts.json",
+    "books/FQ_7584014174808706110/distillation_report.json",
+    "books/FQ_7584014174808706110/checkpoint.json"
+  ]
 }
