@@ -1,0 +1,48 @@
+{
+  "book_id": "FQ_7616151491132279832",
+  "title": "持械入宋",
+  "source_title": "持械入宋",
+  "author": "茶根儿",
+  "genre": "历史古代",
+  "reader_promise": null,
+  "core_premise": null,
+  "source_completion": "连载",
+  "chapter_count": 606,
+  "volume_count": 5,
+  "volumes": [
+    {
+      "volume_no": 1,
+      "title": "清河扬威",
+      "chapter_count": 88
+    },
+    {
+      "volume_no": 2,
+      "title": "陇城风云",
+      "chapter_count": 100
+    },
+    {
+      "volume_no": 3,
+      "title": "知秦州、灭西夏",
+      "chapter_count": 133
+    },
+    {
+      "volume_no": 4,
+      "title": "靖康无耻",
+      "chapter_count": 230
+    },
+    {
+      "volume_no": 5,
+      "title": "鹰落帆扬",
+      "chapter_count": 55
+    }
+  ],
+  "source_coverage": 1,
+  "distillation_mode": "structural_only",
+  "semantic_review_required": true,
+  "source_blob_sha": "b29878b166f6742738a7ab4c1a14dd82ea490c04",
+  "training_eligible": false,
+  "generalized_rules": [],
+  "failure_patterns": [],
+  "confidence": 0,
+  "note": "仅依据章节锚点、卷标题与元数据建立结构候选，未复制正文，须独立语义核验。"
+}
