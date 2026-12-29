@@ -1,0 +1,19 @@
+{
+  "book_id": "FQ_7434480377638439960",
+  "status": "source_conflict",
+  "training_eligible": false,
+  "source_branch": "batch10-book04-20261229",
+  "artifacts_present": true,
+  "parsed_chapters": 634,
+  "unique_chapters": 585,
+  "processed_chapters": 634,
+  "failed_chapters": 0,
+  "source_read_coverage": 1,
+  "metadata_conflicts": [
+    "CSV declared 632 vs physical headings 634",
+    "unique declared chapters 585",
+    "title alias: catalog vs source title",
+    "duplicate/noise numeric headings"
+  ],
+  "verification_notes": "结构文件存在，但章节边界/编号冲突严重，不能标记完成。"
+}
