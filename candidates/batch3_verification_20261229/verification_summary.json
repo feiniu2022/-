@@ -1,0 +1,76 @@
+{
+  "schema_version": "batch3-verification-v1",
+  "batch_id": "batch3-20261229",
+  "generated_at": "2026-12-29T07:45:00Z",
+  "verification_branch": "batch3-verification-20261229",
+  "verification_mode": "structural_invariant_audit_only",
+  "policy": "不将结构卡视为语义验证或训练数据；training_eligible固定为false，待独立语义核验和人工批准。",
+  "counts": {
+    "total_books": 5,
+    "candidate_branches_found": 5,
+    "artifact_complete": 1,
+    "structural_audit_pass": 1,
+    "verification_ready": 0,
+    "verified": 0,
+    "pending": 5,
+    "failed": 0,
+    "training_eligible": 0
+  },
+  "books": [
+    {
+      "book_id": "FQ_7490373272979115070",
+      "catalog_title": "青梅暗恋我十年，还好我重生了",
+      "candidate_branch": "batch3-book01-20261229",
+      "candidate_head": "089374a0c1fe7495f11245f13da620503b8ba638",
+      "verification_status": "structural_invariants_pass_pending_independent_semantic_review",
+      "structural_audit_pass": true,
+      "training_eligible": false,
+      "blocker": "结构文件齐全，但尚未进行独立语义核验与人工批准；不能进入训练库。"
+    },
+    {
+      "book_id": "FQ_7020290000730197029",
+      "catalog_title": "我做老千的那些年",
+      "candidate_branch": "batch3-book02-20261229",
+      "candidate_head": "62f747b7ef538af13a5c601832dedd5e85b5608b",
+      "verification_status": "pending_candidate_artifacts",
+      "structural_audit_pass": false,
+      "training_eligible": false,
+      "blocker": "分支只有初始化README，未发现该书蒸馏产物，无法核验章节覆盖或源blob。"
+    },
+    {
+      "book_id": "FQ_7650499837250522137",
+      "catalog_title": "系统想害我，我选择上交国家",
+      "candidate_branch": "batch3-book03-20261229",
+      "candidate_head": "2827953f422766ed4559e7a63a3c9f5d7d8c7896",
+      "verification_status": "pending_candidate_artifacts",
+      "structural_audit_pass": false,
+      "training_eligible": false,
+      "blocker": "分支有空的candidates目录和README，未发现书籍正式产物，无法核验。"
+    },
+    {
+      "book_id": "FQ_7573616392256097305",
+      "catalog_title": "改运奇书",
+      "candidate_branch": "batch3-book04-20261229",
+      "candidate_head": "62f747b7ef538af13a5c601832dedd5e85b5608b",
+      "verification_status": "pending_candidate_artifacts",
+      "structural_audit_pass": false,
+      "training_eligible": false,
+      "blocker": "分支只有初始化README和空distillation_workspace目录，未发现书籍正式产物，无法核验。"
+    },
+    {
+      "book_id": "FQ_7624202089656241177",
+      "catalog_title": "顶级大医：从羊水栓塞到国医圣手",
+      "candidate_branch": "batch3-book05-20261229",
+      "candidate_head": "62f747b7ef538af13a5c601832dedd5e85b5608b",
+      "verification_status": "pending_candidate_artifacts",
+      "structural_audit_pass": false,
+      "training_eligible": false,
+      "blocker": "分支只有初始化README，未发现该书蒸馏产物，无法核验章节覆盖或源blob。"
+    }
+  ],
+  "global_blockers": [
+    "4本分支尚未落盘任何书籍manifest/章节卡；1本虽结构文件齐全但尚无独立语义核验。",
+    "不能据分支存在或模型调用声称完成。"
+  ],
+  "next_action": "等待/轮询候选分支正式产物；逐本校验manifest、章节卡数量、stage/story文件、源blob与元数据冲突，随后进行独立语义抽核。"
+}
