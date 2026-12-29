@@ -1,6 +1,6 @@
 {
   "backup_id": "distill-backup-20261229",
-  "updated_at": "2026-12-29T10:40:30Z",
+  "updated_at": "2026-12-29T10:43:30Z",
   "dedupe_key": "sha256-equivalent Git blob identity where available; otherwise Git commit+path pointer",
   "unique_artifact_groups": [
     {
@@ -185,6 +185,54 @@
       "book_id": null,
       "refs": [
         "batch4-verification-20261229@08e6a50416963e96fb1affcd37a571dfa90d0cc4"
+      ]
+    },
+    {
+      "group_id": "src-a8c85a01",
+      "blob_sha": "a8c85a01f8c65503bf206e70e2ba3e381e8f1620",
+      "book_id": "FQ_7694087107047869465",
+      "refs": [
+        "batch5-book01-20261229@f3327dcfaa20f1578c9d4ecc75298c07904e4d86"
+      ]
+    },
+    {
+      "group_id": "src-c897b62e",
+      "blob_sha": "c897b62e2adfb85b15ce892ed91546299864b899",
+      "book_id": "FQ_7477576232578599998",
+      "refs": [
+        "batch5-book02-20261229@73b01d96798da533050703f4b7ccb9795d2c4181"
+      ]
+    },
+    {
+      "group_id": "src-c2f6b511",
+      "blob_sha": "c2f6b511ac87c350ca1fc749b2c4aa65117fbb5f",
+      "book_id": "FQ_7623459019432152089",
+      "refs": [
+        "batch5-book03-20261229@be50b0a5343c5b1daa31000253287445b1ebd140"
+      ]
+    },
+    {
+      "group_id": "src-3d13d77f",
+      "blob_sha": "3d13d77fe56f5987260b47327a582c697634cfe4",
+      "book_id": "FQ_7610450109486091288",
+      "refs": [
+        "batch5-book04-20261229@f528bce5746d6917139bb8254bd638534c242fbf"
+      ]
+    },
+    {
+      "group_id": "src-ca67802e",
+      "blob_sha": "ca67802e5fff5f6611317db3189324709151e41e",
+      "book_id": "FQ_7594856468881361944",
+      "refs": [
+        "batch5-book05-20261229@8619365f16fdf151b4a2eb4d9d0a3b3c4e6f45ec"
+      ]
+    },
+    {
+      "group_id": "qa-summary-5",
+      "blob_sha": null,
+      "book_id": null,
+      "refs": [
+        "batch5-verification-20261229@81e3f1564ec3dc9de3581730f36b1db6238ace88"
       ]
     }
   ],
