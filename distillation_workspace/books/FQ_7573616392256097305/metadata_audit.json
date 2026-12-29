@@ -1,0 +1,43 @@
+{
+  "book_id": "FQ_7573616392256097305",
+  "catalog_title": "改运奇书",
+  "source_title_from_filename": "改运奇书",
+  "source_title_from_header": "别看这本书我怕你逆天改命",
+  "author": "写小说的斯巴达",
+  "declared_chapters_csv": 727,
+  "declared_chapters_header": 727,
+  "parsed_chapters": 727,
+  "processed_chapters": 727,
+  "verified_chapters": 0,
+  "failed_chapters": 0,
+  "skipped_chapters": 0,
+  "declared_chars_csv": 2062882,
+  "declared_chars_header": 1735402,
+  "measured_chars": 2062882,
+  "non_whitespace_chars": 1773306,
+  "missing_chapter_numbers": [],
+  "duplicate_chapter_numbers": [],
+  "empty_chapters": [],
+  "metadata_conflicts": [
+    {
+      "type": "title_alias",
+      "field": "title",
+      "catalog": "改运奇书",
+      "source_header": "别看这本书我怕你逆天改命",
+      "resolution": "confirmed_alias"
+    },
+    {
+      "type": "character_count_method_conflict",
+      "field": "chars",
+      "declared_csv": 2062882,
+      "declared_header": 1735402,
+      "measured": 2062882,
+      "resolution": "retain_all_values"
+    }
+  ],
+  "source_completion": "complete_snapshot",
+  "training_eligible": false,
+  "status": "completed_with_metadata_note",
+  "semantic_review_status": "not_run",
+  "prompt_version": "batch3-structural-v1"
+}
