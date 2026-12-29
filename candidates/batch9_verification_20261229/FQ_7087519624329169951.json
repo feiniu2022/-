@@ -1,0 +1,39 @@
+{
+  "verification_version": "batch9-independent-v1",
+  "checked_at": "2026-12-29T12:30:00Z",
+  "book_id": "FQ_7087519624329169951",
+  "checked_branch": "batch9-book02-20261229",
+  "checked_commit": "73f768723aebd5c38a8b1205b6a205df1e607a1c",
+  "verification_state": "source_conflict",
+  "structural_index_present": true,
+  "parsed_chapters": 1551,
+  "unique_chapters": 1550,
+  "processed_chapters": 1551,
+  "failed_chapters": 0,
+  "source_read_coverage": 1,
+  "missing_chapter_numbers": [
+    115,
+    118,
+    356,
+    536,
+    1555
+  ],
+  "duplicate_chapter_numbers": [
+    535
+  ],
+  "metadata_conflicts": [
+    "CSV chapters=1555 vs TXT header chapters=613",
+    "parsed headings differ with missing/duplicate numbers"
+  ],
+  "semantic_verified_chapters": 0,
+  "independent_verified": false,
+  "human_approved": false,
+  "training_eligible": false,
+  "checks": [
+    "book_id/path present",
+    "manifest/report consistent",
+    "coverage=1.0",
+    "gaps and duplicate require review",
+    "semantic cards not independently verified"
+  ]
+}
