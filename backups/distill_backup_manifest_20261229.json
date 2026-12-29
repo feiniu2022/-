@@ -81,7 +81,9 @@
     {
       "batch_id": "batch10-20261229",
       "books": 5,
-      "pending_books": [],
+      "pending_books": [
+        "FQ_6982529841564224526"
+      ],
       "verification_branch": "batch10-verification-20261229",
       "verification_head": "8798a1f38b92f68781d3160436ef75ad52057900"
     }
@@ -622,9 +624,9 @@
     },
     {
       "branch": "batch10-verification-20261229",
-      "head_commit": "30f0f77b12d1daf26358cbc3582bd6396345e299",
+      "head_commit": "8798a1f38b92f68781d3160436ef75ad52057900",
       "book_id": null,
-      "status": "verification_summary_four_structural_one_failed_training_false",
+      "status": "verification_summary_two_needs_revision_three_source_conflict_training_false",
       "source_blob_sha": null,
       "paths": [
         "candidates/batch10_verification_20261229/"
