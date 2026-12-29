@@ -1,0 +1,79 @@
+{
+  "batch_id": "batch7",
+  "verification_branch": "batch7-verification-20261229",
+  "verification_head": "38ca88d74331a32d62c0b971eb02e30dbc74cfce",
+  "generated_at": "2026-12-29",
+  "policy": {
+    "all_training_eligible": false,
+    "semantic_promotion": false,
+    "human_approval_required": true,
+    "rights_review_required": true
+  },
+  "books": [
+    {
+      "book_id": "FQ_7077516958534470656",
+      "title": "凡骨",
+      "distill_branch": "batch7-book01-20261229",
+      "status": "pending_distiller_output",
+      "training_eligible": false
+    },
+    {
+      "book_id": "FQ_7382148713285684286",
+      "title": "凡人仙葫",
+      "distill_branch": "batch7-book02-20261229",
+      "status": "pending_distiller_output",
+      "training_eligible": false
+    },
+    {
+      "book_id": "FQ_7445188900496083992",
+      "title": "聚宝仙盆",
+      "source_title": "仙界闭关小能手",
+      "distill_branch": "batch7-book03-20261229",
+      "status": "needs_review",
+      "parsed_chapters": 2504,
+      "unique_chapters": 2497,
+      "failed_chapters": 0,
+      "duplicate_groups": 7,
+      "missing_within_declared": 8,
+      "extra_chapter": 2528,
+      "stages": 84,
+      "semantic_verified": 0,
+      "training_eligible": false
+    },
+    {
+      "book_id": "FQ_7662410067341233177",
+      "title": "刚进宗门，绝美师尊彻底沦陷了！",
+      "distill_branch": "batch7-book04-20261229",
+      "status": "completed_with_metadata_note",
+      "parsed_chapters": 323,
+      "chapter_cards": 323,
+      "failed_chapters": 0,
+      "duplicate_chapters": 0,
+      "missing_chapters": 0,
+      "stages": 11,
+      "semantic_verified": 0,
+      "training_eligible": false
+    },
+    {
+      "book_id": "FQ_7506458079534271550",
+      "title": "我真不想修仙啊！",
+      "distill_branch": "batch7-book05-20261229",
+      "status": "pending_distiller_output",
+      "training_eligible": false
+    }
+  ],
+  "counts": {
+    "distiller_branches_seen": 2,
+    "distiller_branches_missing": 3,
+    "structural_audits_written": 2,
+    "pending": 3,
+    "semantic_verified": 0,
+    "human_approved": 0,
+    "training_eligible": 0
+  },
+  "notes": [
+    "Book03 report uses corrected declared-range audit: 8 missing within 1..2504 and extra CH2528; do not report naive max-range missing 31.",
+    "Book04 structural artifacts are complete but all cards are structural_index_only and metadata char counts conflict.",
+    "Missing distiller branches are not treated as completed or failed; recheck after agents commit."
+  ]
+}
