@@ -2,8 +2,8 @@
   "batch_id": "batch4-verification-20261229",
   "verification_mode": "independent_structural_and_metadata_audit",
   "book_id": "FQ_7654593151348247614",
-  "candidate_branch": "batch4-book1-20261229",
-  "candidate_head": null,
+  "candidate_branch": "batch4-book01-20261229",
+  "candidate_head": "0cbbf0f5539f2684b904e3d13e2ebb4ba67f7680",
   "source": {
     "catalog_title": "人在诡异，靠第四天灾登顶至高",
     "source_title": "邪神懵了：这群玩家比我还诡异？",
@@ -15,21 +15,70 @@
     "source_path": "fulltext/read_west_西方奇幻/01_人在诡异，靠第四天灾登顶至高_7654593151348247614.txt"
   },
   "audit": {
-    "artifact_complete": false,
-    "parsed_chapters": null,
-    "processed_chapters": null,
-    "failed_chapters": null,
+    "artifact_complete": true,
+    "required_artifacts": [
+      "book_manifest.json",
+      "chapter_manifest.jsonl",
+      "chapter_cards.jsonl",
+      "arc_cards.jsonl",
+      "story_dna.json",
+      "character_states.json",
+      "timeline.json",
+      "foreshadowing.json",
+      "conflicts.json",
+      "distillation_report.json",
+      "identity_validation.json"
+    ],
+    "present_artifacts": [
+      "book_manifest.json",
+      "chapter_manifest.jsonl",
+      "chapter_cards.jsonl",
+      "arc_cards.jsonl",
+      "story_dna.json",
+      "character_states.json",
+      "timeline.json",
+      "foreshadowing.json",
+      "conflicts.json",
+      "distillation_report.json",
+      "identity_validation.json",
+      "checkpoint.json",
+      "README.md"
+    ],
+    "parsed_chapters": 522,
+    "processed_chapters": 522,
+    "failed_chapters": 0,
+    "skipped_chapters": 0,
     "missing_chapters": [],
     "duplicate_chapter_numbers": [],
     "empty_chapters": [],
-    "source_coverage": null,
-    "metadata_conflicts": [],
-    "status": "pending_candidate"
+    "source_coverage": 1,
+    "arc_count": 18,
+    "arc_coverage": 1,
+    "metadata_conflicts": [
+      {
+        "type": "title_conflict",
+        "catalog_title": "人在诡异，靠第四天灾登顶至高",
+        "source_title": "邪神懵了：这群玩家比我还诡异？",
+        "status": "needs_review"
+      },
+      {
+        "type": "catalog_chapter_count_outdated",
+        "declared_csv": 519,
+        "declared_header": 522,
+        "parsed": 522
+      }
+    ],
+    "status": "completed_with_metadata_note",
+    "semantic_status": "needs_model_review"
   },
   "semantic_processed": false,
   "verified": false,
   "training_eligible": false,
   "notes": [
-    "Awaiting candidate branch artifacts; structural candidates are not semantic training."
-  ]
+    "Independent structural audit matched source_blob_sha and all 522 chapter manifest/card records.",
+    "No missing, duplicate, or empty physical chapters found; 18 arc cards cover 522 chapters.",
+    "Catalog title differs from source title; alias retained and requires identity review.",
+    "Structural candidate only; no semantic independent review or human approval. training_eligible=false."
+  ],
+  "structural_audit_pass": true
 }
