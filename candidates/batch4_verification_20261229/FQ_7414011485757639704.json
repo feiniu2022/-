@@ -2,8 +2,8 @@
   "batch_id": "batch4-verification-20261229",
   "verification_mode": "independent_structural_and_metadata_audit",
   "book_id": "FQ_7414011485757639704",
-  "candidate_branch": "batch4-book4-20261229",
-  "candidate_head": null,
+  "candidate_branch": "batch4-book04-20261229",
+  "candidate_head": "e19015b703a09115466a7752412bab82067f68bc",
   "source": {
     "catalog_title": "冒姓琅琊",
     "source_title": "冒姓琅琊",
@@ -15,21 +15,60 @@
     "source_path": "fulltext/history_历史古代/03_冒姓琅琊_7414011485757639704.txt"
   },
   "audit": {
-    "artifact_complete": false,
-    "parsed_chapters": null,
-    "processed_chapters": null,
-    "failed_chapters": null,
+    "artifact_complete": true,
+    "structural_bundle": [
+      "book_manifest.json",
+      "chapter_manifest.jsonl",
+      "chapter_cards.jsonl",
+      "stage_cards.jsonl",
+      "story_dna.json",
+      "book_summary.json",
+      "characters.json",
+      "timeline.json",
+      "foreshadowing.json",
+      "conflicts.json",
+      "style_profile.json",
+      "metadata_audit.json",
+      "identity_validation.json",
+      "checkpoint.json",
+      "distillation_report.json"
+    ],
+    "derived_artifacts_missing": [],
+    "parsed_chapters": 529,
+    "processed_chapters": 529,
+    "failed_chapters": 0,
+    "skipped_chapters": 0,
     "missing_chapters": [],
     "duplicate_chapter_numbers": [],
     "empty_chapters": [],
-    "source_coverage": null,
-    "metadata_conflicts": [],
-    "status": "pending_candidate"
+    "source_coverage": 1,
+    "arc_count": 18,
+    "arc_coverage": 1,
+    "metadata_conflicts": [
+      {
+        "type": "character_count_method_conflict",
+        "declared_chars_header": 1630905,
+        "declared_chars_csv": 1850024,
+        "measured_chars": 1850025,
+        "resolution": "Preserve all measures; no overwrite."
+      },
+      {
+        "type": "serial_snapshot",
+        "source_completion": "连载",
+        "resolution": "Do not infer ending."
+      }
+    ],
+    "status": "completed_with_metadata_note",
+    "semantic_status": "pending_independent_review"
   },
   "semantic_processed": false,
   "verified": false,
   "training_eligible": false,
   "notes": [
-    "Awaiting candidate branch artifacts; structural candidates are not semantic training."
-  ]
+    "Independent structural audit: 529 manifest records and 529 chapter cards, all valid JSON and same book_id.",
+    "No missing, duplicate, or empty chapter records; 18 stage cards cover all chapters, source coverage 1.0.",
+    "Catalog/source title and author match; char-count metadata conflict retained (header 1,630,905; CSV 1,850,024; measured 1,850,025).",
+    "Structural-only placeholders; semantic review and human approval not performed. training_eligible=false."
+  ],
+  "structural_audit_pass": true
 }
