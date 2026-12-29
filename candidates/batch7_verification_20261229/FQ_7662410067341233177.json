@@ -1,0 +1,59 @@
+{
+  "batch_id": "batch7",
+  "book_id": "FQ_7662410067341233177",
+  "book_title": "刚进宗门，绝美师尊彻底沦陷了！",
+  "author": "南城遗址kl",
+  "verification_mode": "independent_structural_audit",
+  "source_path": "fulltext/oriental_东方玄幻/07_刚进宗门，绝美师尊彻底沦陷了！_7662410067341233177.txt",
+  "source_blob_sha": "622109f1070851bc3bd767426b687af1bc531abf",
+  "source_blob_match": true,
+  "distill_branch": "batch7-book04-20261229",
+  "distill_head": "d641e84f3f8d0bcfa82cde964bd294ed8c89ec3f",
+  "artifacts": {
+    "book_manifest": "books/FQ_7662410067341233177/book_manifest.json",
+    "chapter_manifest": "books/FQ_7662410067341233177/chapter_manifest.jsonl",
+    "chapter_cards": "books/FQ_7662410067341233177/chapter_cards.jsonl",
+    "stage_cards": "books/FQ_7662410067341233177/stage_cards.jsonl",
+    "metadata_audit": "books/FQ_7662410067341233177/metadata_audit.json",
+    "identity_validation": "books/FQ_7662410067341233177/identity_validation.json"
+  },
+  "counts": {
+    "declared_chapters_csv": 323,
+    "declared_chapters_header": 323,
+    "parsed_chapters": 323,
+    "chapter_manifest_records": 323,
+    "chapter_cards": 323,
+    "processed_chapters": 323,
+    "failed_chapters": 0,
+    "skipped_chapters": 0,
+    "duplicate_chapter_numbers": 0,
+    "missing_chapter_numbers": 0,
+    "empty_chapters": 0,
+    "stage_cards": 11,
+    "stage_refs": 323,
+    "missing_stage_refs": 0,
+    "duplicate_stage_refs": 0,
+    "source_read_coverage": 1
+  },
+  "metadata_conflicts": [
+    {
+      "type": "character_count_method_conflict",
+      "csv_value": 834949,
+      "header_value": 718300,
+      "measured_value": 834949
+    }
+  ],
+  "identity_status": "confirmed_title_matches_filename_and_csv",
+  "rights_status": "source_license_claim_requires_independent_review",
+  "semantic_reviewed": false,
+  "independent_semantic_verified": false,
+  "human_approved": false,
+  "training_eligible": false,
+  "structural_audit_pass": true,
+  "status": "completed_with_metadata_note",
+  "notes": [
+    "章节卡全部为 structural_index_only，semantic fields are null/empty; this is not semantic verification.",
+    "No missing, duplicate, or empty chapters detected.",
+    "Rights declaration remains unverified; do not promote to training/RAG."
+  ]
+}
