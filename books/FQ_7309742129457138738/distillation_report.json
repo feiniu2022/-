@@ -1,0 +1,24 @@
+{
+  "book_id": "FQ_7309742129457138738",
+  "status": "partial_source_unreadable",
+  "training_eligible": false,
+  "source_ref": {
+    "repo": "feiniu2022/fanqie-novel-fulltext",
+    "path": "fulltext/war_都市战神/09_武道长生，不死的我终将无敌_7309742129457138738.txt",
+    "blob_sha": "9e785b4d08bb663b7dfbb90e74a5d66b0f202b7b",
+    "size_bytes": 15126706
+  },
+  "declared_chapters": 2228,
+  "parsed_chapters": null,
+  "processed_chapters": 0,
+  "failed_chapters": 0,
+  "source_read_coverage": 0,
+  "output_files": [
+    "book_manifest.json",
+    "distillation_report.json",
+    "metadata_audit.json",
+    "chapter_manifest.jsonl"
+  ],
+  "blocker": "GitHub connector rejected the 15.1MB source file; no chapter cards were fabricated",
+  "next_action": "retry with a writable executor or chunked source material; do not enter training or cross-book rules"
+}
