@@ -1,0 +1,57 @@
+{
+  "book_id": "FQ_7414011485757639704",
+  "catalog_title": "冒姓琅琊",
+  "source_title": "冒姓琅琊",
+  "author": "东周公子南",
+  "declared_chapters_header": 529,
+  "declared_chapters_csv": 529,
+  "parsed_chapters": 529,
+  "processed_chapters": 529,
+  "failed_chapters": 0,
+  "skipped_chapters": 0,
+  "duplicate_chapter_numbers": [],
+  "missing_chapter_numbers": [],
+  "declared_chars_header": 1630905,
+  "declared_chars_csv": 1850024,
+  "measured_chars": 1850025,
+  "non_whitespace_chars": 1660707,
+  "metadata_conflicts": [
+    {
+      "type": "character_count_method_conflict",
+      "severity": "low",
+      "declared_chars_header": 1630905,
+      "declared_chars_csv": 1850024,
+      "measured_chars": 1850025,
+      "description": "TXT头、CSV与UTF-8读取长度统计口径不同；均保留，不覆盖。",
+      "status": "not_blocking"
+    },
+    {
+      "type": "serial_snapshot",
+      "severity": "info",
+      "description": "TXT头状态为连载；本次不得推断最终结局。",
+      "status": "recorded"
+    }
+  ],
+  "source_completion": "serial_snapshot",
+  "source_read_coverage": 1,
+  "chapter_coverage": 1,
+  "parser_version": "heading-line-v2",
+  "prompt_version": "structural-index-v1",
+  "structural_only": true,
+  "semantic_reviewed": false,
+  "training_eligible": false,
+  "status": "completed_with_metadata_note",
+  "notes": [
+    "529/529 headings parsed with no missing or duplicate chapter numbers. No semantic model calls; all content fields intentionally blank."
+  ],
+  "file_name": "03_冒姓琅琊_7414011485757639704.txt",
+  "file_path": "fulltext/history_历史古代/03_冒姓琅琊_7414011485757639704.txt",
+  "file_hash": "1bdaa399a3ea8d37f3ff37350ca80f8aa7a02fe9",
+  "source_repo": "feiniu2022/fanqie-novel-fulltext",
+  "source_blob_sha": "1bdaa399a3ea8d37f3ff37350ca80f8aa7a02fe9",
+  "branch": "batch4-book04-20261229",
+  "stage_count": 18,
+  "chapter_cards_path": "books/FQ_7414011485757639704/chapter_cards.jsonl",
+  "chapter_manifest_path": "books/FQ_7414011485757639704/chapter_manifest.jsonl",
+  "last_updated": "2026-12-29"
+}
