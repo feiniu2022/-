@@ -53,30 +53,7 @@
     1677,
     1775,
     2062,
-    2428,
-    2505,
-    2506,
-    2507,
-    2508,
-    2509,
-    2510,
-    2511,
-    2512,
-    2513,
-    2514,
-    2515,
-    2516,
-    2517,
-    2518,
-    2519,
-    2520,
-    2521,
-    2522,
-    2523,
-    2524,
-    2525,
-    2526,
-    2527
+    2428
   ],
   "empty_chapters": [],
   "source_completion": "serial_snapshot",
@@ -94,9 +71,24 @@
       "declared_chars_csv": 6369929,
       "declared_chars_header": 5301118,
       "measured_chars": 6369928
+    },
+    {
+      "type": "out_of_declared_range",
+      "declared_chapters": 2504,
+      "extra_chapters": [
+        2528
+      ]
     }
   ],
   "status": "needs_review",
   "training_eligible": false,
-  "semantic_reviewed": false
+  "semantic_reviewed": false,
+  "out_of_declared_range": [
+    {
+      "chapter_no": 2528,
+      "chapter_title": "乔慧珠神王",
+      "start_offset": 6173753,
+      "end_offset": 6176232
+    }
+  ]
 }
