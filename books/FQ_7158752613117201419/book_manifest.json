@@ -1,0 +1,29 @@
+{
+  "book_id": "FQ_7158752613117201419",
+  "catalog_title": "灵墟，剑棺，瞎剑客",
+  "source_title": "瞎子背剑，无眼窥天",
+  "author": "煮熟的来福鸽",
+  "source_repo": "feiniu2022/fanqie-novel-fulltext",
+  "source_path": "fulltext/war_都市战神/08_灵墟，剑棺，瞎剑客_7158752613117201419.txt",
+  "source_blob_sha": "d5a6849128322df663b25e26fc11d40fd61e3fcd",
+  "declared_chapters_csv": 4270,
+  "declared_chapters_header": 3814,
+  "parsed_chapters": 4270,
+  "unique_chapters": 4265,
+  "processed_chapters": 0,
+  "failed_chapters": 4270,
+  "missing_chapter_numbers": 6,
+  "duplicate_chapter_groups": 5,
+  "stage_count": 86,
+  "source_read_coverage": 0,
+  "status": "partial_source_blocked",
+  "semantic_status": "not_run",
+  "training_eligible": false,
+  "metadata_conflicts": [
+    "CSV/header chapter count conflict",
+    "catalog title vs source title alias"
+  ],
+  "block_reason": "GitHub connector refused full oversized file; ranged chunk extraction exceeded runtime before a complete source scan. No chapter cards were fabricated.",
+  "prompt_version": "batch12-structural-v1",
+  "parser_version": "ranged-fetch-not-completed"
+}
