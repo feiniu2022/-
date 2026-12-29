@@ -1,15 +1,15 @@
 {
   "schema_version": "batch3-verification-v1",
   "batch_id": "batch3-20261229",
-  "generated_at": "2026-12-29T07:50:00Z",
+  "generated_at": "2026-12-29T07:55:00Z",
   "verification_branch": "batch3-verification-20261229",
   "verification_mode": "structural_invariant_audit_only",
   "policy": "不将结构卡视为语义验证或训练数据；training_eligible固定为false，待独立语义核验和人工批准。",
   "counts": {
     "total_books": 5,
     "candidate_branches_found": 5,
-    "artifact_complete": 2,
-    "structural_audit_pass": 1,
+    "artifact_complete": 4,
+    "structural_audit_pass": 2,
     "verification_ready": 0,
     "verified": 0,
     "pending": 5,
@@ -25,7 +25,7 @@
       "verification_status": "structural_invariants_pass_pending_independent_semantic_review",
       "structural_audit_pass": true,
       "training_eligible": false,
-      "blocker": "结构文件齐全，但尚未独立语义核验/人工批准。"
+      "blocker": "590/590覆盖，无缺号/重复/空章；未独立语义核验。"
     },
     {
       "book_id": "FQ_7020290000730197029",
@@ -41,21 +41,21 @@
       "book_id": "FQ_7650499837250522137",
       "catalog_title": "系统想害我，我选择上交国家",
       "candidate_branch": "batch3-book03-20261229",
-      "candidate_head": "2827953f422766ed4559e7a63a3c9f5d7d8c7896",
-      "verification_status": "pending_candidate_artifacts",
+      "candidate_head": "fc2d71ef6821c626c117d177804229e0fc0f27a9",
+      "verification_status": "needs_review_structural_only",
       "structural_audit_pass": false,
       "training_eligible": false,
-      "blocker": "仅README和空candidates目录。"
+      "blocker": "643主序列，缺8、重复1/180/187/223，4物理记录跳过；标题别名待确认。"
     },
     {
       "book_id": "FQ_7573616392256097305",
       "catalog_title": "改运奇书",
       "candidate_branch": "batch3-book04-20261229",
-      "candidate_head": "62f747b7ef538af13a5c601832dedd5e85b5608b",
-      "verification_status": "pending_candidate_artifacts",
-      "structural_audit_pass": false,
+      "candidate_head": "9510890395af6b735a6d793f4d3b765aa4714b8d",
+      "verification_status": "structural_invariants_pass_pending_independent_semantic_review",
+      "structural_audit_pass": true,
       "training_eligible": false,
-      "blocker": "仅README和空distillation_workspace目录。"
+      "blocker": "727/727覆盖，无缺号/重复/空章；字数声明冲突已记录，未语义核验。"
     },
     {
       "book_id": "FQ_7624202089656241177",
@@ -65,12 +65,12 @@
       "verification_status": "pending_candidate_artifacts",
       "structural_audit_pass": false,
       "training_eligible": false,
-      "blocker": "仅README，未发现书籍产物。"
+      "blocker": "仅初始化README，尚无书籍产物。"
     }
   ],
   "global_blockers": [
-    "book03-05尚未落盘正式产物；book01-02均未进行独立语义核验。",
-    "book02章节编号与声明元数据存在冲突，需人工/独立解析复核。"
+    "书05尚未落盘正式产物；书01-04均尚无独立语义核验。",
+    "所有training_eligible保持false。"
   ],
-  "next_action": "等待并轮询book03-05候选产物；对book01-02执行独立语义抽核与元数据复核，维持training_eligible=false。"
+  "next_action": "等待书05候选；对书01-04执行独立语义抽核及元数据问题复核，随后再汇总。"
 }
