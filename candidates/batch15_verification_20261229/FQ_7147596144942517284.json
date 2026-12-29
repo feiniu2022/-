@@ -1,0 +1,44 @@
+{
+  "book_id": "FQ_7147596144942517284",
+  "title": "开局长生万古，苟到天荒地老",
+  "branch": "batch15-book04-20261229",
+  "branch_head": "c4d682ed20952a8afdd1cce83f7f9be53b238d53",
+  "status": "needs_revision",
+  "verification_stage": "independent_structure_audit",
+  "source_blob_sha": "c8dedc76463549164fd045079fa4bc6973f49a5f",
+  "source_path": "fulltext/fantasy_brain_玄幻脑洞/08_开局长生万古，苟到天荒地老_7147596144942517284.txt",
+  "source_read_coverage": 1,
+  "parsed_chapters": 2712,
+  "processed_chapters": 2712,
+  "failed_chapters": 0,
+  "physical_chapters": 2712,
+  "unique_chapter_numbers": 2710,
+  "chapter_card_count": 2712,
+  "unique_chapter_id_count": 2712,
+  "arc_count": 91,
+  "arc_chapter_ref_count": 2712,
+  "missing_chapter_numbers": [],
+  "duplicate_chapter_numbers": [
+    {
+      "chapter_no": 2178,
+      "count": 2
+    },
+    {
+      "chapter_no": 2249,
+      "count": 2
+    }
+  ],
+  "empty_chapter_count": 0,
+  "source_refs_missing_visibility": 2712,
+  "artifact_path": "books/FQ_7147596144942517284/",
+  "findings": [
+    "上游源blob与fanqie源仓库文件SHA一致。",
+    "chapter_manifest与chapter_cards均2712，chapter_id唯一且一一对应，arc refs覆盖2712/2712；源文覆盖率1.0。",
+    "物理记录存在重复章节编号2178、2249，唯一编号2710；TXT/目录章节元数据冲突，需needs_review。",
+    "章节卡source_refs未提供visibility字段，违反当前隔离元数据要求。",
+    "语义蒸馏未运行，training_eligible=false。"
+  ],
+  "training_eligible": false,
+  "semantic_status": "not_run",
+  "next_action": "补齐visibility并处理重复编号审计后再复核；不能晋级训练库。"
+}
