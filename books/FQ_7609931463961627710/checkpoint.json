@@ -1,0 +1,38 @@
+{
+  "schema_version": "batch2.checkpoint.v1",
+  "generated_at": "2026-12-29",
+  "batch": "batch2",
+  "branch": "batch2-book05-20261229",
+  "book_id": "FQ_7609931463961627710",
+  "source_blob_sha": "511b0e7568b39180a57b53bcca81f107523e321c",
+  "source_path": "fulltext/history2_历史脑洞/08_一心求死，反倒成为千古一帝？_7609931463961627710.txt",
+  "last_completed_chapter": 847,
+  "total_parsed_chapters": 847,
+  "stage_count": 43,
+  "completed_steps": [
+    "github_source_identity_check",
+    "full_source_fetch",
+    "chapter_heading_parse",
+    "structural_card_generation",
+    "fixed_window_stage_generation",
+    "story_dna_candidate_generation",
+    "manifest_write"
+  ],
+  "pending_steps": [
+    "source_grounded_semantic_review",
+    "independent_verification",
+    "human_approval",
+    "rights_review"
+  ],
+  "integrity": {
+    "chapter_count_matches": true,
+    "sequential_ids": true,
+    "nonempty_bodies": true,
+    "source_refs_complete": true
+  },
+  "semantic_review_status": "not_run",
+  "independent_review_status": "pending",
+  "human_approval_status": "pending",
+  "training_eligible": false,
+  "next_action": "Run independent source-grounded review against source_refs; preserve original cards and write revision candidates separately."
+}
