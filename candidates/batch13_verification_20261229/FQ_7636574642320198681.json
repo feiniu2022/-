@@ -1,0 +1,49 @@
+{
+  "book_id": "FQ_7636574642320198681",
+  "candidate_branch": "batch13-book02-20261229",
+  "candidate_head": "ccadfface3f50869f049cca1d59fb013be03d71d",
+  "artifact_root": "books/FQ_7636574642320198681",
+  "catalog_title": "别人夺嫡偷偷来，我家皇帝下圣旨",
+  "source_title": "夺嫡开局？我，囤粮囤银囤宗师",
+  "source_blob_sha": "ad2e7a86196c1fb697379b9a94b939286b3e6536",
+  "source_sha_verified": true,
+  "status": "source_conflict",
+  "reason": "标题别名与CSV/header章节声明冲突（606/608，正文608）；完整结构文件存在，但semantic_status=not_run，身份/元数据未独立确认。",
+  "parsed_chapters": 608,
+  "unique_chapters": 608,
+  "processed_chapters": 608,
+  "failed_chapters": 0,
+  "missing_chapter_numbers": [],
+  "duplicate_chapter_numbers": [],
+  "arc_count": 21,
+  "arc_refs": 608,
+  "arc_unique_refs": 608,
+  "source_coverage": 1,
+  "semantic_status": "not_run",
+  "training_eligible": false,
+  "review_mode": "independent_structural",
+  "checks": {
+    "manifest_exists": true,
+    "chapter_manifest_exists": true,
+    "chapter_cards_exists": true,
+    "arc_cards_exists": true,
+    "book_level_artifacts_exist": true,
+    "chapter_card_jsonl_valid": true,
+    "chapter_manifest_jsonl_valid": true,
+    "chapter_card_count_matches_manifest": true,
+    "chapter_id_set_matches": true,
+    "arc_refs_cover_physical_cards": true,
+    "book_id_isolated": true,
+    "source_blob_matches_source_repo": true,
+    "source_coverage_is_one": true,
+    "training_eligible_false": true
+  },
+  "metadata_conflicts": [
+    "title_conflict",
+    "catalog_chapter_count_outdated"
+  ],
+  "notes": [
+    "章节卡为结构索引，model_calls=0。",
+    "独立核验没有把标题别名自动合并为同一本。"
+  ]
+}
