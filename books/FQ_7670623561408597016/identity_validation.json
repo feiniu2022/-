@@ -8,7 +8,6 @@
     "path": "fulltext/read_urban_daily_都市日常/04_放弃顶级选调，你说想要去乡镇？_7670623561408597016.txt",
     "ref": "main",
     "blob_sha": "16b9dc5f2cf5116606fe3f0d7b15c1815282f27d",
-    "bytes": 654149,
     "line_count": 49944,
     "first_heading_line": 22,
     "declared_header": {
@@ -22,7 +21,9 @@
       "category": "都市日常",
       "tags": "重生",
       "read_count": "54.3万人在读"
-    }
+    },
+    "source_char_length_utf16": 654149,
+    "encoding": "utf-8"
   },
   "parsed": {
     "chapter_heading_count": 280,
@@ -62,7 +63,8 @@
     "chapter_count_matches": true,
     "chapters_contiguous_from_1": true,
     "all_chapters_nonempty": true,
-    "source_read_mode": "full_file_via_github_fetch_file"
+    "source_read_mode": "full_file_via_github_fetch_file",
+    "source_length_note": "Length is JavaScript UTF-16 code units; blob_sha is authoritative for source identity."
   },
   "status": "identity_and_structure_input_validated",
   "semantic_review_status": "not_run",
