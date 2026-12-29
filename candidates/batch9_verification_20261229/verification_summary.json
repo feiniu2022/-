@@ -1,0 +1,49 @@
+{
+  "verification_version": "batch9-independent-v1",
+  "batch_id": "batch9-20261229",
+  "verification_branch": "batch9-verification-20261229",
+  "checked_at": "2026-12-29T12:31:00Z",
+  "books_total": 5,
+  "states": {
+    "verified": 0,
+    "needs_revision": 2,
+    "source_conflict": 2,
+    "failed": 1
+  },
+  "training_eligible_books": 0,
+  "semantic_verified_chapters": 0,
+  "human_approved_books": 0,
+  "books": [
+    {
+      "book_id": "FQ_7546231091758107673",
+      "state": "failed",
+      "reason": "branch contains README only; no manifest/cards"
+    },
+    {
+      "book_id": "FQ_7087519624329169951",
+      "state": "source_conflict",
+      "reason": "1551 parsed/1550 unique; missing 5, duplicate 535; CSV/header conflict"
+    },
+    {
+      "book_id": "FQ_7112656623956397088",
+      "state": "source_conflict",
+      "reason": "2964 physical/2940 unique; missing 20, duplicate 24; processed=0; title/count conflicts"
+    },
+    {
+      "book_id": "FQ_7678242796557323289",
+      "state": "needs_revision",
+      "reason": "225/225 structural coverage; title/char metadata conflicts; semantic review pending"
+    },
+    {
+      "book_id": "FQ_7600765146167790617",
+      "state": "needs_revision",
+      "reason": "848/848 structural index; title alias and semantic review pending"
+    }
+  ],
+  "policy": [
+    "structural candidates are not source-grounded semantic training data",
+    "all training_eligible=false",
+    "no raw fulltext copied",
+    "human approval required before promotion"
+  ]
+}
