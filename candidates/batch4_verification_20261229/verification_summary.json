@@ -17,7 +17,10 @@
       "source_coverage": 1,
       "semantic_processed": false,
       "verified": false,
-      "training_eligible": false
+      "training_eligible": false,
+      "structural_audit_pass": true,
+      "semantic_verified": false,
+      "human_approved": false
     },
     {
       "book_id": "FQ_7616151491132279832",
@@ -31,7 +34,10 @@
       "source_coverage": 1,
       "semantic_processed": false,
       "verified": false,
-      "training_eligible": false
+      "training_eligible": false,
+      "structural_audit_pass": true,
+      "semantic_verified": false,
+      "human_approved": false
     },
     {
       "book_id": "FQ_7612158980839722046",
@@ -45,7 +51,10 @@
       "source_coverage": 1,
       "semantic_processed": false,
       "verified": false,
-      "training_eligible": false
+      "training_eligible": false,
+      "structural_audit_pass": true,
+      "semantic_verified": false,
+      "human_approved": false
     },
     {
       "book_id": "FQ_7414011485757639704",
@@ -59,7 +68,10 @@
       "source_coverage": 1,
       "semantic_processed": false,
       "verified": false,
-      "training_eligible": false
+      "training_eligible": false,
+      "structural_audit_pass": true,
+      "semantic_verified": false,
+      "human_approved": false
     },
     {
       "book_id": "FQ_7363901972950305854",
@@ -73,7 +85,10 @@
       "source_coverage": null,
       "semantic_processed": false,
       "verified": false,
-      "training_eligible": false
+      "training_eligible": false,
+      "structural_audit_pass": false,
+      "semantic_verified": false,
+      "human_approved": false
     }
   ],
   "counts": {
