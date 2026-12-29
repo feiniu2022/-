@@ -1,0 +1,36 @@
+{
+  "book_id": "FQ_7658933299099733017",
+  "batch_label": "batch6-book01",
+  "title": "全家逼我坐牢，出狱后我不孝了",
+  "source_title": "1972，出狱后从送煤工开始",
+  "author": "喵白",
+  "source_blob_sha": "8b7d784a71590fc85cfe60ad56b91c12ad773eb9",
+  "candidate_branch": "batch6-book01-20261229",
+  "candidate_head": "1cbb83cb0fdced7ffde4bf889bf387b3fc6ce1a7",
+  "declared_chapters_csv": 283,
+  "declared_chapters_header": 283,
+  "parsed_chapters": 283,
+  "processed_chapters": 283,
+  "chapter_card_count": 283,
+  "failed_chapters": 0,
+  "empty_chapters": [],
+  "missing_chapter_numbers": [],
+  "duplicate_chapter_numbers": [],
+  "source_coverage": 0.9994046811760758,
+  "title_alias": true,
+  "metadata_conflicts": [
+    "title_alias",
+    "character_count_method_conflict"
+  ],
+  "structural_audit_pass": false,
+  "semantic_verified": false,
+  "human_approved": false,
+  "training_eligible": false,
+  "status": "needs_review",
+  "notes": [
+    "Chapter count/card count/source blob match. Candidate reports source_coverage 0.9994046811760758, therefore independent structural gate not passed until coverage reconciled.",
+    "Catalog title differs from TXT header; alias is documented.",
+    "No chapter-number gaps/duplicates/empty chapters observed in source scan."
+  ],
+  "verified_at": "2026-12-29T00:00:00Z"
+}
