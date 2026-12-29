@@ -1,0 +1,39 @@
+{
+  "book_id": "FQ_6982529841564224526",
+  "catalog_title": "我在精神病院学斩神",
+  "source_title": "我在精神病院学斩神",
+  "author": "三九音域",
+  "source_repo": "feiniu2022/fanqie-novel-fulltext",
+  "source_path": "fulltext/high_martial_高武世界/03_我在精神病院学斩神_6982529841564224526.txt",
+  "source_blob_sha": "1128050a8bf4ff6a34a6a88677b2b5549b9d84eb",
+  "declared_chapters_csv": 2033,
+  "declared_chapters_header": 0,
+  "parsed_chapters": 2019,
+  "unique_chapters": 2017,
+  "processed_chapters": 2019,
+  "failed_chapters": 0,
+  "duplicate_chapter_numbers": [
+    1636,
+    1922
+  ],
+  "missing_chapter_numbers": [
+    795,
+    807,
+    877,
+    1255
+  ],
+  "source_line_count": 259818,
+  "source_chars": 4877661,
+  "source_read_coverage": 1,
+  "stage_count": 68,
+  "semantic_status": "not_run",
+  "training_eligible": false,
+  "status": "needs_review",
+  "metadata_conflicts": [
+    "CSV chapters=2033 vs TXT header chapters=0",
+    "parsed headings differ from declared count",
+    "duplicate/missing chapter numbers"
+  ],
+  "prompt_version": "batch10-structural-v1",
+  "parser_version": "heading-scan-v2"
+}
