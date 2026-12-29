@@ -1,0 +1,24 @@
+{
+  "book_id": "FQ_7309742129457138738",
+  "catalog_title": "武道长生，不死的我终将无敌",
+  "author": "戒界",
+  "source_repo": "feiniu2022/fanqie-novel-fulltext",
+  "source_path": "fulltext/war_都市战神/09_武道长生，不死的我终将无敌_7309742129457138738.txt",
+  "source_blob_sha": "9e785b4d08bb663b7dfbb90e74a5d66b0f202b7b",
+  "source_size_bytes": 15126706,
+  "declared_chapters_csv": 2228,
+  "parsed_chapters": null,
+  "processed_chapters": 0,
+  "failed_chapters": 0,
+  "source_read_coverage": 0,
+  "stage_count": 0,
+  "semantic_status": "not_run",
+  "training_eligible": false,
+  "status": "partial_source_unreadable",
+  "blocker": "GitHub connector rejected the 15.1MB source file; no chapter cards were fabricated",
+  "metadata_conflicts": [
+    "source file could not be read by current connector; chapter count unverified"
+  ],
+  "prompt_version": "batch12-structural-v1",
+  "parser_version": "not_run"
+}
