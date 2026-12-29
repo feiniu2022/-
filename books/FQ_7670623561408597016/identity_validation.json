@@ -1,0 +1,71 @@
+{
+  "schema_version": "batch2.identity_validation.v1",
+  "generated_at": "2026-12-29",
+  "branch": "batch2-book01-20261229",
+  "book_id": "FQ_7670623561408597016",
+  "source": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "path": "fulltext/read_urban_daily_都市日常/04_放弃顶级选调，你说想要去乡镇？_7670623561408597016.txt",
+    "ref": "main",
+    "blob_sha": "16b9dc5f2cf5116606fe3f0d7b15c1815282f27d",
+    "bytes": 654149,
+    "line_count": 49944,
+    "first_heading_line": 22,
+    "declared_header": {
+      "book_id": "7670623561408597016",
+      "title": "开局放弃选调？组织不允许",
+      "author": "我饿饿饿饿饿了",
+      "status": "连载",
+      "score": "9.1",
+      "word_count": "541325",
+      "chapters": 280,
+      "category": "都市日常",
+      "tags": "重生",
+      "read_count": "54.3万人在读"
+    }
+  },
+  "parsed": {
+    "chapter_heading_count": 280,
+    "min_chapter_no": 1,
+    "max_chapter_no": 280,
+    "unique_heading_numbers": 280,
+    "sequential_1_to_n": true
+  },
+  "metadata_conflicts": [
+    {
+      "field": "book_id",
+      "expected": "FQ_7670623561408597016",
+      "source_header": "7670623561408597016",
+      "classification": "normalized_alias"
+    },
+    {
+      "field": "title",
+      "filename_stem": "放弃顶级选调，你说想要去乡镇？",
+      "source_header_title": "开局放弃选调？组织不允许",
+      "classification": "title_alias_required"
+    },
+    {
+      "field": "chapters",
+      "declared": 280,
+      "parsed": 280,
+      "classification": "match"
+    },
+    {
+      "field": "status",
+      "value": "连载",
+      "classification": "source_metadata"
+    }
+  ],
+  "checks": {
+    "source_blob_sha_present": true,
+    "source_path_present": true,
+    "chapter_count_matches": true,
+    "chapters_contiguous_from_1": true,
+    "all_chapters_nonempty": true,
+    "source_read_mode": "full_file_via_github_fetch_file"
+  },
+  "status": "identity_and_structure_input_validated",
+  "semantic_review_status": "not_run",
+  "independent_review_status": "pending",
+  "training_eligible": false
+}
