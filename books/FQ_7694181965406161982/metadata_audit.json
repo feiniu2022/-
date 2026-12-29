@@ -1,0 +1,34 @@
+{
+  "book_id": "FQ_7694181965406161982",
+  "catalog_title": "撞见黑白无常后，我成了走阴人",
+  "source_title": "撞见黑白无常后，我成了走阴人",
+  "author": "亓宜",
+  "declared_chapters_csv": 221,
+  "declared_chapters_header": 224,
+  "parsed_chapters": 224,
+  "processed_chapters": 224,
+  "failed_chapters": 0,
+  "skipped_chapters": 0,
+  "declared_chars": 465644,
+  "measured_chars": 549763,
+  "non_whitespace_chars": 477430,
+  "metadata_conflicts": [
+    {
+      "type": "catalog_chapter_count_outdated",
+      "declared_chapters_csv": 221,
+      "declared_chapters_header": 224,
+      "parsed_chapters": 224,
+      "description": "CSV声明221章，TXT头声明224章，正文严格章节解析224章；以正文解析为处理依据，保留声明值。",
+      "status": "metadata_note"
+    },
+    {
+      "type": "serial_snapshot",
+      "description": "TXT标记为连载，不能推断最终结局。",
+      "status": "noted"
+    }
+  ],
+  "source_completion": "serial_snapshot",
+  "source_read_coverage": 1,
+  "training_eligible": false,
+  "status": "completed_with_metadata_note"
+}
