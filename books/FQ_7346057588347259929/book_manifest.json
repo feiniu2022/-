@@ -1,0 +1,34 @@
+{
+  "book_id": "FQ_7346057588347259929",
+  "catalog_title": "序列：吃神者",
+  "source_title": "序列：吃神者",
+  "author": "不要大脑要小脑",
+  "source_repo": "feiniu2022/fanqie-novel-fulltext",
+  "source_path": "fulltext/high_martial_高武世界/02_序列：吃神者_7346057588347259929.txt",
+  "source_blob_sha": "32efff34f7fcb88ce46ea48f5e462ef7a80b8028",
+  "declared_chapters_csv": 2137,
+  "declared_chapters_header": 2138,
+  "parsed_chapters": 2138,
+  "unique_chapters": 2136,
+  "processed_chapters": 2138,
+  "failed_chapters": 0,
+  "missing_chapter_numbers": [
+    1861,
+    1968,
+    2138
+  ],
+  "duplicate_chapter_numbers": [
+    1862,
+    1967
+  ],
+  "source_read_coverage": 1,
+  "stage_count": 72,
+  "semantic_status": "not_run",
+  "training_eligible": false,
+  "status": "completed_with_metadata_note",
+  "metadata_conflicts": [
+    "CSV chapters=2137 vs TXT header chapters=2138"
+  ],
+  "prompt_version": "batch10-structural-index-v1",
+  "parser_version": "heading-scan-v2"
+}
