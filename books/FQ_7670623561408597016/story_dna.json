@@ -1,0 +1,132 @@
+{
+  "schema_version": "batch2.story_dna.v1",
+  "generated_at": "2026-12-29",
+  "book_id": "FQ_7670623561408597016",
+  "source_blob_sha": "16b9dc5f2cf5116606fe3f0d7b15c1815282f27d",
+  "source_refs": [
+    {
+      "repository": "feiniu2022/fanqie-novel-fulltext",
+      "path": "fulltext/read_urban_daily_都市日常/04_放弃顶级选调，你说想要去乡镇？_7670623561408597016.txt",
+      "ref": "main",
+      "blob_sha": "16b9dc5f2cf5116606fe3f0d7b15c1815282f27d",
+      "start_line": 1,
+      "end_line": 21
+    }
+  ],
+  "metadata": {
+    "title": "开局放弃选调？组织不允许",
+    "filename_title": "放弃顶级选调，你说想要去乡镇？",
+    "title_aliases": [
+      "放弃顶级选调，你说想要去乡镇？",
+      "开局放弃选调？组织不允许"
+    ],
+    "author": "我饿饿饿饿饿了",
+    "status": "连载",
+    "category": "都市日常",
+    "tags": "重生",
+    "declared_chapters": 280,
+    "parsed_chapters": 280
+  },
+  "dna": {
+    "premise": "苏鸣重回2005年，在中央选调面试前重新审视按部就班的仕途路径，试图主动选择更适合自己的基层与乡镇发展道路。",
+    "protagonist": {
+      "name": "苏鸣",
+      "role": "重生后的核心视角人物",
+      "evidence": "简介与第1章结构信号",
+      "confidence": "structural_inference"
+    },
+    "setting": [
+      "2005年",
+      "清北研究生与中央选调语境",
+      "基层/乡镇与组织系统",
+      "都市日常/官场职场"
+    ],
+    "genre_signals": [
+      "都市日常",
+      "重生",
+      "职场/官场成长"
+    ],
+    "central_tension": "稳定而可预期的部委/选调晋升路径，与主角主动选择基层、乡镇和个人发展道路之间的冲突。",
+    "reader_promise": "通过重生后的选择与组织环境变化，观察主角如何在基层与仕途系统中获得成长和机会。",
+    "recurring_motifs": [
+      {
+        "term": "苏鸣",
+        "chapter_occurrence_count": 280
+      },
+      {
+        "term": "书记",
+        "chapter_occurrence_count": 226
+      },
+      {
+        "term": "工作",
+        "chapter_occurrence_count": 224
+      },
+      {
+        "term": "干部",
+        "chapter_occurrence_count": 163
+      },
+      {
+        "term": "领导",
+        "chapter_occurrence_count": 146
+      },
+      {
+        "term": "乡镇",
+        "chapter_occurrence_count": 133
+      },
+      {
+        "term": "组织",
+        "chapter_occurrence_count": 104
+      },
+      {
+        "term": "纪委",
+        "chapter_occurrence_count": 104
+      },
+      {
+        "term": "县委",
+        "chapter_occurrence_count": 88
+      },
+      {
+        "term": "会议",
+        "chapter_occurrence_count": 84
+      },
+      {
+        "term": "市长",
+        "chapter_occurrence_count": 80
+      },
+      {
+        "term": "企业",
+        "chapter_occurrence_count": 79
+      },
+      {
+        "term": "经济",
+        "chapter_occurrence_count": 76
+      },
+      {
+        "term": "材料",
+        "chapter_occurrence_count": 65
+      },
+      {
+        "term": "县长",
+        "chapter_occurrence_count": 58
+      }
+    ],
+    "structural_observations": {
+      "chapter_title_count": 280,
+      "first_chapter_title": "2005",
+      "last_chapter_title": "弃车保帅",
+      "fixed_stage_window_size": 20,
+      "stage_count": 14
+    }
+  },
+  "provenance": {
+    "method": "source metadata + synopsis + chapter headings + aggregate structural signals",
+    "semantic_model_review": false,
+    "independent_source_review": false,
+    "human_review": false,
+    "copied_long_text": false
+  },
+  "status": "candidate_structural_only",
+  "training_eligible": false,
+  "rights_status": "source_license_requires_review",
+  "next_gate": "independent source-grounded review, then human approval; do not promote to training/RAG"
+}
