@@ -2,20 +2,41 @@
   "book_id": "FQ_7228940788351110182",
   "title": "系统赋我长生，我熬死了所有人",
   "branch": "batch15-book01-20261229",
-  "branch_head": "d5467904febf88b9a2add799d1ad4aa3e8f16813",
-  "status": "failed",
+  "branch_head": "5bdd0fc9a20edb64d4aebda7258ca15b206ffd38",
+  "status": "needs_revision",
   "verification_stage": "independent_structure_audit",
-  "source_blob_sha": null,
+  "source_blob_sha": "1af06a5f733bbb8c2f0e5d1f679fd3bf6255d157",
   "source_path": "fulltext/fantasy_brain_玄幻脑洞/03_系统赋我长生，我熬死了所有人_7228940788351110182.txt",
-  "source_read_coverage": null,
-  "expected_declared_chapters": 2818,
-  "observed_artifact": false,
-  "artifact_path": null,
+  "source_read_coverage": 1,
+  "declared_chapters_csv": 2818,
+  "declared_chapters_header": 2680,
+  "parsed_chapters": 2820,
+  "processed_chapters": 2820,
+  "failed_chapters": 0,
+  "chapter_card_count": 2820,
+  "unique_chapter_id_count": 2820,
+  "arc_count": 94,
+  "arc_chapter_ref_count": 2820,
+  "missing_chapter_numbers": [
+    1699
+  ],
+  "duplicate_chapter_numbers": [
+    {
+      "chapter_no": 1698,
+      "count": 2
+    }
+  ],
+  "empty_chapter_count": 0,
+  "source_refs_missing_visibility": 2820,
+  "artifact_path": "books/FQ_7228940788351110182/",
   "findings": [
-    "分支仍指向备份基线，未发现books/FQ_7228940788351110182/或可核验manifest/chapter_cards/arc_cards。",
-    "无法独立确认章节覆盖、source_refs、阶段覆盖和元数据一致性。"
+    "上游源blob与fanqie源仓库文件SHA一致。",
+    "book_manifest声明parsed/processed=2820、failed=0；chapter_cards JSONL含2820条且chapter_id唯一，arc refs覆盖2820/2820；源文覆盖率1.0。",
+    "CSV/header/parsed章节数量不一致；章节编号存在1698重复及1699缺号，需保留metadata审计并保持needs_revision。",
+    "chapter_cards使用source_ref但未提供visibility字段，违反当前隔离元数据要求。",
+    "语义蒸馏未运行，training_eligible=false。"
   ],
   "training_eligible": false,
   "semantic_status": "not_run",
-  "next_action": "等待蒸馏代理提交完整结构候选；提交后重新核验，不得把本次分支视为完成。"
+  "next_action": "补齐visibility并处理1698/1699编号审计后再复核；不能晋级训练库。"
 }
