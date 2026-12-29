@@ -1,0 +1,33 @@
+{
+  "book_id": "FQ_7112656623956397088",
+  "status": "needs_review",
+  "training_eligible": false,
+  "identity": {
+    "catalog_title": "高手下山，我家师姐太宠我了",
+    "source_title": "我百位无敌师父，你怎么跟我斗？",
+    "alias_detected": true
+  },
+  "coverage": {
+    "physical_heading_records": 2964,
+    "unique_chapter_numbers": 2940,
+    "duplicate_count": 24,
+    "missing_count": 20,
+    "semantic_processed": 0,
+    "source_coverage": 0
+  },
+  "metadata_conflicts": [
+    "header chapters=2116 vs CSV=2960 vs downloaded=2962"
+  ],
+  "outputs": [
+    "book_manifest.json",
+    "chapter_cards.jsonl",
+    "arc_cards.jsonl",
+    "story_dna.json"
+  ],
+  "limitations": [
+    "Only structural heading index generated; no semantic chapter cards yet",
+    "Full-text is not copied"
+  ],
+  "next_action": "independent verifier and semantic distillation pass",
+  "updated_at": "2026-12-29T11:34:24.704Z"
+}
