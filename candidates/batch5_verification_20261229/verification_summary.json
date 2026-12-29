@@ -1,0 +1,61 @@
+{
+  "batch": "batch5",
+  "verification_batch": "batch5-verification-20261229",
+  "created_at": "2026-12-29",
+  "role": "independent_structural_verification",
+  "training_eligible": false,
+  "semantic_review": false,
+  "status": "pending_candidate_artifacts",
+  "books": [
+    {
+      "book_id": "FQ_7694087107047869465",
+      "batch_slot": "batch5-book01",
+      "title": "我叫九江，李景隆那个九江！",
+      "candidate_branch": "batch5-book01-20261229",
+      "verification_status": "pending"
+    },
+    {
+      "book_id": "FQ_7477576232578599998",
+      "batch_slot": "batch5-book02",
+      "title": "哈哈哈，大明",
+      "candidate_branch": "batch5-book02-20261229",
+      "verification_status": "pending"
+    },
+    {
+      "book_id": "FQ_7623459019432152089",
+      "batch_slot": "batch5-book03",
+      "title": "我家世代提刀，到我这儿提笔了！",
+      "candidate_branch": "batch5-book03-20261229",
+      "verification_status": "pending"
+    },
+    {
+      "book_id": "FQ_7610450109486091288",
+      "batch_slot": "batch5-book04",
+      "title": "一觉醒来，朕的大明只剩十天了？",
+      "candidate_branch": "batch5-book04-20261229",
+      "verification_status": "pending"
+    },
+    {
+      "book_id": "FQ_7594856468881361944",
+      "batch_slot": "batch5-book05",
+      "title": "冒名入仕，我熬成了大明权臣",
+      "candidate_branch": "batch5-book05-20261229",
+      "verification_status": "pending"
+    }
+  ],
+  "checks": [
+    "source_blob",
+    "chapter_coverage",
+    "composite_volume_chapter_keys",
+    "missing_numbers",
+    "duplicate_numbers",
+    "empty_chapters",
+    "title_aliases",
+    "completion_label"
+  ],
+  "notes": [
+    "Structural candidate is not source-grounded primary, independently verified, human approved, or promoted.",
+    "No training/RAG promotion is allowed in this batch.",
+    "Numbers will be populated only from committed candidate manifests; no oral progress is accepted."
+  ]
+}
