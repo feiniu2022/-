@@ -1,0 +1,33 @@
+{
+  "book_id": "FQ_7596370684335361048",
+  "status": "source_conflict",
+  "verification": "independent_structural_check",
+  "training_eligible": false,
+  "branch": "batch11-book03-20261229",
+  "head_commit": "b28d5dbfae181036de36132f9d0e72dfd774f3cf",
+  "artifacts": [
+    "book_manifest.json",
+    "chapter_manifest.jsonl",
+    "chapter_cards.jsonl",
+    "arc_cards.json",
+    "story_dna.json",
+    "characters.json",
+    "timeline.json",
+    "foreshadowing.json",
+    "conflicts.json",
+    "distillation_report.json"
+  ],
+  "parsed_chapters": 473,
+  "unique_chapters": 473,
+  "processed_chapters": 473,
+  "failed_chapters": 0,
+  "source_read_coverage": 1,
+  "missing_chapter_numbers": [
+    98
+  ],
+  "duplicate_chapter_numbers": [],
+  "metadata_conflicts": [
+    "title_alias:catalog_vs_source_header"
+  ],
+  "reason": "结构文件齐全，但缺第98号且标题别名未核定。"
+}
