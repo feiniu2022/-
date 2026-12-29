@@ -7,7 +7,7 @@
   "author": "紫梦游龙",
   "source": {
     "branch": "batch16-book02-20261229",
-    "branch_head": "493be4af1818ee39082694ae3996c58eb1e5a391",
+    "branch_head": "9f4948c172f5f1ae528395ccc7e613e5b3f2df17",
     "source_path": "fulltext/spirit_悬疑灵异/02_我以狐仙镇百鬼_7087872099557051400.txt",
     "source_blob_sha": "3857a0c32f748eed6c8b5fcfa7f2cd5422f228fe",
     "source_blob_matches": true
@@ -110,5 +110,6 @@
   "human_approved": false,
   "training_eligible": false,
   "status": "needs_revision",
-  "reason": "structural_index_only; 27 duplicate chapter-number groups and 24 missing number positions; all semantic fields empty; independent semantic verification and human approval pending"
+  "reason": "structural_index_only; 27 duplicate chapter-number groups and 24 missing number positions; all semantic fields empty; independent semantic verification and human approval pending; source branch latest HEAD recorded",
+  "review_required": true
 }
