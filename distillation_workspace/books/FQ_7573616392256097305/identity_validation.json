@@ -1,0 +1,27 @@
+{
+  "book_id": "FQ_7573616392256097305",
+  "catalog_title": "改运奇书",
+  "source_title_from_filename": "改运奇书",
+  "source_title_from_header": "别看这本书我怕你逆天改命",
+  "title_aliases": [
+    "改运奇书",
+    "别看这本书我怕你逆天改命"
+  ],
+  "author": "写小说的斯巴达",
+  "source_repo": "feiniu2022/fanqie-novel-fulltext",
+  "source_path": "fulltext/read_urban_brain_都市脑洞/03_改运奇书_7573616392256097305.txt",
+  "source_blob_sha": "b93002165b18b1ad37ce20d7fa8867f9c61b15b3",
+  "identity_status": "confirmed_alias",
+  "identity_basis": [
+    "download_summary.csv",
+    "source TXT header",
+    "source path"
+  ],
+  "source_status": "complete_snapshot",
+  "rights_status": "repository_license_claim_pending_source_verification",
+  "training_eligible": false,
+  "notes": [
+    "正文书名与目录书名不同，但作者和book_id一致；按书名别名处理",
+    "本分支只生成结构候选，不将原文复制进训练库"
+  ]
+}
