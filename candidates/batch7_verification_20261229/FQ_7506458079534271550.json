@@ -9,7 +9,7 @@
   "source_blob_sha": "7e39fcefb8eb900bc9c5cc5febb38e31c62517ee",
   "source_blob_match": true,
   "distill_branch": "batch7-book05-20261229",
-  "distill_head": "44e656c4a61ebfc280f6cbdc7ecac73b6f14d121",
+  "distill_head": "7f9cfe1e7b33aec50c0e438dab71855bafa57baa",
   "artifacts": {
     "book_manifest.json": "books/FQ_7506458079534271550/book_manifest.json",
     "chapter_manifest.jsonl": "books/FQ_7506458079534271550/chapter_manifest.jsonl",
@@ -64,7 +64,8 @@
     "missing_stage_refs": 0,
     "duplicate_stage_refs": 0,
     "source_read_coverage": 1,
-    "parsed_vs_declared_coverage": 0.9966832504145937
+    "parsed_vs_declared_coverage": 0.9966832504145937,
+    "unique_chapters": 1783
   },
   "metadata_conflicts": [
     {
@@ -97,6 +98,7 @@
   ],
   "notes": [
     "Manifest reports empty_chapters=0; no body emptiness inferred from structural-only cards.",
-    "Do not promote to training/RAG."
+    "Do not promote to training/RAG.",
+    "Confirmed latest distiller checkpoint: 1803 physical records / 1783 unique (duplicate occurrence count 20)."
   ]
 }
