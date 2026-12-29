@@ -1,14 +1,14 @@
 {
   "schema_version": "batch3-verification-v1",
   "batch_id": "batch3-20261229",
-  "generated_at": "2026-12-29T07:45:00Z",
+  "generated_at": "2026-12-29T07:50:00Z",
   "verification_branch": "batch3-verification-20261229",
   "verification_mode": "structural_invariant_audit_only",
   "policy": "不将结构卡视为语义验证或训练数据；training_eligible固定为false，待独立语义核验和人工批准。",
   "counts": {
     "total_books": 5,
     "candidate_branches_found": 5,
-    "artifact_complete": 1,
+    "artifact_complete": 2,
     "structural_audit_pass": 1,
     "verification_ready": 0,
     "verified": 0,
@@ -25,17 +25,17 @@
       "verification_status": "structural_invariants_pass_pending_independent_semantic_review",
       "structural_audit_pass": true,
       "training_eligible": false,
-      "blocker": "结构文件齐全，但尚未进行独立语义核验与人工批准；不能进入训练库。"
+      "blocker": "结构文件齐全，但尚未独立语义核验/人工批准。"
     },
     {
       "book_id": "FQ_7020290000730197029",
       "catalog_title": "我做老千的那些年",
       "candidate_branch": "batch3-book02-20261229",
-      "candidate_head": "62f747b7ef538af13a5c601832dedd5e85b5608b",
-      "verification_status": "pending_candidate_artifacts",
+      "candidate_head": "14df10661b1e0030fb61f6edf9c57b7f431f99fd",
+      "verification_status": "structural_complete_with_metadata_conflicts_pending_semantic_review",
       "structural_audit_pass": false,
       "training_eligible": false,
-      "blocker": "分支只有初始化README，未发现该书蒸馏产物，无法核验章节覆盖或源blob。"
+      "blocker": "1991 parsed/processed，4组重复编号、112个缺号，声明数不一致；仅结构索引。"
     },
     {
       "book_id": "FQ_7650499837250522137",
@@ -45,7 +45,7 @@
       "verification_status": "pending_candidate_artifacts",
       "structural_audit_pass": false,
       "training_eligible": false,
-      "blocker": "分支有空的candidates目录和README，未发现书籍正式产物，无法核验。"
+      "blocker": "仅README和空candidates目录。"
     },
     {
       "book_id": "FQ_7573616392256097305",
@@ -55,7 +55,7 @@
       "verification_status": "pending_candidate_artifacts",
       "structural_audit_pass": false,
       "training_eligible": false,
-      "blocker": "分支只有初始化README和空distillation_workspace目录，未发现书籍正式产物，无法核验。"
+      "blocker": "仅README和空distillation_workspace目录。"
     },
     {
       "book_id": "FQ_7624202089656241177",
@@ -65,12 +65,12 @@
       "verification_status": "pending_candidate_artifacts",
       "structural_audit_pass": false,
       "training_eligible": false,
-      "blocker": "分支只有初始化README，未发现该书蒸馏产物，无法核验章节覆盖或源blob。"
+      "blocker": "仅README，未发现书籍产物。"
     }
   ],
   "global_blockers": [
-    "4本分支尚未落盘任何书籍manifest/章节卡；1本虽结构文件齐全但尚无独立语义核验。",
-    "不能据分支存在或模型调用声称完成。"
+    "book03-05尚未落盘正式产物；book01-02均未进行独立语义核验。",
+    "book02章节编号与声明元数据存在冲突，需人工/独立解析复核。"
   ],
-  "next_action": "等待/轮询候选分支正式产物；逐本校验manifest、章节卡数量、stage/story文件、源blob与元数据冲突，随后进行独立语义抽核。"
+  "next_action": "等待并轮询book03-05候选产物；对book01-02执行独立语义抽核与元数据复核，维持training_eligible=false。"
 }
