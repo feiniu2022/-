@@ -49,15 +49,9 @@
       "human_approved": false,
       "training_eligible": false,
       "status": "needs_review",
-      "verification": [
-        "manifest/cards counts match physical=1924",
-        "stage refs cover 1924 unique chapter IDs",
-        "all card book_id/source blob consistent",
-        "title alias and chapter/char metadata conflicts retained"
-      ],
       "blockers": [
         "4 duplicate chapter numbers",
-        "8 missing chapter numbers within declared range",
+        "8 missing chapter numbers",
         "catalog/source title alias",
         "CSV/header/measured char discrepancy",
         "semantic review not performed"
@@ -96,11 +90,6 @@
       "human_approved": false,
       "training_eligible": false,
       "status": "artifact_incomplete",
-      "verification": [
-        "metadata reports parsed/processed 207/207, failed 0, unique 207",
-        "branch tree does not contain chapter manifest/cards/stage cards despite reported counts",
-        "title/author consistent"
-      ],
       "blockers": [
         "missing required chapter-level and stage-level files",
         "declared chapters 206 vs parsed 207",
@@ -137,12 +126,6 @@
       "human_approved": false,
       "training_eligible": false,
       "status": "structural_verified_semantic_pending",
-      "verification": [
-        "latest HEAD parser v2 has 399 manifest/cards, no duplicates/missing/failed",
-        "stage refs cover 399 unique chapter IDs; all stage source_coverage=1",
-        "all cards structural_candidate and semantic_reviewed=false",
-        "title alias and char-count conflict retained"
-      ],
       "blockers": [
         "catalog/source title alias",
         "header/measured char discrepancy",
@@ -173,9 +156,6 @@
       "human_approved": false,
       "training_eligible": false,
       "status": "pending_no_candidate",
-      "verification": [
-        "no batch8-book04-20261229 branch found during two polls"
-      ],
       "blockers": [
         "candidate branch/files absent"
       ]
@@ -218,11 +198,6 @@
       "human_approved": false,
       "training_eligible": false,
       "status": "needs_review",
-      "verification": [
-        "chapter cards=532 and stage refs=532 unique IDs; all source blobs consistent",
-        "all cards structural_index_only with semantic_model_reviewed=false",
-        "missing/duplicate chapter numbers retained"
-      ],
       "blockers": [
         "4 duplicate chapter numbers",
         "4 missing chapter numbers",
@@ -235,16 +210,17 @@
   ],
   "counts": {
     "total": 5,
-    "structural_candidate_with_artifacts": 3,
+    "candidate_branches_present": 4,
+    "structural_artifacts_complete": 3,
     "artifact_incomplete": 1,
     "pending_no_candidate": 1,
     "needs_review": 2,
     "structural_verified_semantic_pending": 1,
     "training_eligible": 0,
-    "parsed_chapters_known": 3392,
-    "processed_chapters_known": 3392,
-    "chapter_cards_known": 3059,
-    "stage_cards_known": 97
+    "parsed_chapters_reported": 3062,
+    "processed_chapters_reported": 3062,
+    "chapter_cards_actual_files": 2855,
+    "stage_cards_actual_files": 97
   },
   "note": "This audit verifies repository artifacts and manifest consistency only. It does not verify story semantics and does not promote any book to training."
 }
