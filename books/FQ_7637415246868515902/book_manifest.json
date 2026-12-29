@@ -1,0 +1,36 @@
+{
+  "book_id": "FQ_7637415246868515902",
+  "title": "完美犯罪？在我的眼里全是破绽！",
+  "author": "只抽半颗烟的老登",
+  "source_path": "fulltext/spirit_悬疑灵异/05_完美犯罪？在我的眼里全是破绽！_7637415246868515902.txt",
+  "source_blob_sha": "d48737d9b0809b732865ed367c087343531a17d8",
+  "source_repo": "feiniu2022/fanqie-novel-fulltext",
+  "rights_status": "source_license_requires_review",
+  "training_eligible": false,
+  "semantic_status": "structural_index_only",
+  "created_at": "2026-12-29",
+  "file_chars": 1570967,
+  "declared_chars_header": 1343459,
+  "declared_chapters_csv": 707,
+  "declared_chapters_header": 710,
+  "parsed_physical_chapters": 710,
+  "parsed_unique_chapter_numbers": 708,
+  "processed_chapters": 710,
+  "failed_chapters": 0,
+  "duplicate_heading_instances": [
+    {
+      "chapter_no": 357,
+      "occurrences": 2
+    },
+    {
+      "chapter_no": 584,
+      "occurrences": 2
+    }
+  ],
+  "missing_chapter_numbers": [],
+  "source_completion": "serial_snapshot",
+  "status": "completed_with_metadata_note",
+  "prompt_version": "batch16-structural-v1",
+  "parser_version": "strict_heading_v1",
+  "source_read_coverage": 1
+}

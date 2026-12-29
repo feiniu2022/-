@@ -1,0 +1,37 @@
+{
+  "book_id": "FQ_7637415246868515902",
+  "conflicts": [
+    {
+      "conflict_id": "FQ_7637415246868515902_CONFLICT_001",
+      "type": "catalog_chapter_count_outdated",
+      "declared_chapters_csv": 707,
+      "declared_chapters_header": 710,
+      "parsed_physical_chapters": 710,
+      "parsed_unique_chapter_numbers": 708,
+      "resolution": "retain all physical headings; do not discard duplicate instances",
+      "status": "needs_review"
+    },
+    {
+      "conflict_id": "FQ_7637415246868515902_CONFLICT_002",
+      "type": "duplicate_chapter_number",
+      "chapter_no": 357,
+      "occurrences": 2,
+      "status": "needs_review"
+    },
+    {
+      "conflict_id": "FQ_7637415246868515902_CONFLICT_003",
+      "type": "duplicate_chapter_number",
+      "chapter_no": 584,
+      "occurrences": 2,
+      "status": "needs_review"
+    },
+    {
+      "conflict_id": "FQ_7637415246868515902_CONFLICT_004",
+      "type": "source_completion",
+      "header_status": "连载",
+      "resolution": "serial_snapshot; no ending inferred",
+      "status": "needs_review"
+    }
+  ],
+  "training_eligible": false
+}
