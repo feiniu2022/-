@@ -1,0 +1,28 @@
+{
+  "batch_id": "batch7",
+  "book_id": "FQ_7077516958534470656",
+  "book_title": "凡骨",
+  "source_title": "凡骨",
+  "author": "壹更大师",
+  "verification_mode": "independent_structural_audit",
+  "source_path": "fulltext/oriental_东方玄幻/01_凡骨_7077516958534470656.txt",
+  "source_blob_sha": "eb3fec3dfdf74a2532f245c4e4aa51c75b57ddb5",
+  "source_blob_match": true,
+  "distill_branch": "batch7-book01-20261229",
+  "distill_branch_exists": false,
+  "artifacts": {},
+  "catalog": {
+    "declared_chapters_csv": 4045,
+    "declared_chars_csv": 9910527
+  },
+  "semantic_reviewed": false,
+  "independent_semantic_verified": false,
+  "human_approved": false,
+  "training_eligible": false,
+  "structural_audit_pass": false,
+  "status": "pending_distiller_output",
+  "blockers": [
+    "Distiller branch not yet present on GitHub; no book_manifest/chapter_manifest/chapter_cards available to audit.",
+    "Do not infer processed counts from catalog metadata."
+  ]
+}
