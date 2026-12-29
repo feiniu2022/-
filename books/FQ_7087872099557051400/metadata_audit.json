@@ -1,0 +1,160 @@
+{
+  "book_id": "FQ_7087872099557051400",
+  "catalog_title": "我以狐仙镇百鬼",
+  "source_title": "风水之王",
+  "author": "紫梦游龙",
+  "declared_chapters_csv": 5191,
+  "declared_chapters_header": 3811,
+  "parsed_chapters": 5193,
+  "processed_chapters": 5193,
+  "failed_chapters": 0,
+  "declared_chars": 10568639,
+  "measured_chars_estimate": 11879061,
+  "non_whitespace_chars": null,
+  "metadata_conflicts": [
+    "catalog/file title alias differs from TXT header title",
+    "CSV declared chapter count 5191 differs from parsed physical heading count 5193",
+    "TXT header chapter count 3811 differs from parsed physical heading count 5193",
+    "serial snapshot; no final completion inferred"
+  ],
+  "source_completion": "serial_snapshot",
+  "training_eligible": false,
+  "status": "completed_with_metadata_note",
+  "missing_chapter_numbers": [
+    971,
+    2631,
+    2634,
+    4716,
+    4762,
+    4763,
+    4764,
+    4765,
+    4766,
+    4767,
+    4768,
+    4769,
+    4770,
+    4771,
+    4772,
+    4773,
+    4774,
+    4775,
+    4776,
+    4814,
+    4815,
+    4816,
+    4817,
+    4938
+  ],
+  "duplicate_chapter_numbers": [
+    {
+      "no": 2138,
+      "count": 2
+    },
+    {
+      "no": 2306,
+      "count": 2
+    },
+    {
+      "no": 2361,
+      "count": 2
+    },
+    {
+      "no": 2364,
+      "count": 2
+    },
+    {
+      "no": 3681,
+      "count": 2
+    },
+    {
+      "no": 3830,
+      "count": 2
+    },
+    {
+      "no": 4120,
+      "count": 2
+    },
+    {
+      "no": 4176,
+      "count": 2
+    },
+    {
+      "no": 4296,
+      "count": 2
+    },
+    {
+      "no": 4386,
+      "count": 2
+    },
+    {
+      "no": 4387,
+      "count": 2
+    },
+    {
+      "no": 4438,
+      "count": 2
+    },
+    {
+      "no": 4577,
+      "count": 2
+    },
+    {
+      "no": 4588,
+      "count": 2
+    },
+    {
+      "no": 4672,
+      "count": 2
+    },
+    {
+      "no": 4673,
+      "count": 2
+    },
+    {
+      "no": 4674,
+      "count": 2
+    },
+    {
+      "no": 4675,
+      "count": 2
+    },
+    {
+      "no": 4676,
+      "count": 2
+    },
+    {
+      "no": 4730,
+      "count": 2
+    },
+    {
+      "no": 4731,
+      "count": 2
+    },
+    {
+      "no": 4790,
+      "count": 2
+    },
+    {
+      "no": 4838,
+      "count": 2
+    },
+    {
+      "no": 4914,
+      "count": 2
+    },
+    {
+      "no": 4915,
+      "count": 2
+    },
+    {
+      "no": 4916,
+      "count": 2
+    },
+    {
+      "no": 4917,
+      "count": 2
+    }
+  ],
+  "semantic_status": "not_run"
+}
