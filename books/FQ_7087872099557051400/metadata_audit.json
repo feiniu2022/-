@@ -15,11 +15,12 @@
     "catalog/file title alias differs from TXT header title",
     "CSV declared chapter count 5191 differs from parsed physical heading count 5193",
     "TXT header chapter count 3811 differs from parsed physical heading count 5193",
-    "serial snapshot; no final completion inferred"
+    "serial snapshot; no final completion inferred",
+    "chapter number gaps/duplicate heading groups require review"
   ],
   "source_completion": "serial_snapshot",
   "training_eligible": false,
-  "status": "completed_with_metadata_note",
+  "status": "needs_review",
   "missing_chapter_numbers": [
     971,
     2631,
