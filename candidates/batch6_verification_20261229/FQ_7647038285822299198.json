@@ -6,28 +6,30 @@
   "author": "老五种田",
   "source_blob_sha": "6c414cdfd00dcb700cc8c7350e149686b4f88291",
   "candidate_branch": "batch6-book05-20261229",
-  "candidate_head": null,
+  "candidate_head": "38a8f5ba1feb70b3bc683351712b4d335de69c9d",
   "declared_chapters_csv": 453,
   "declared_chapters_header": 453,
   "parsed_chapters": 453,
-  "processed_chapters": 0,
-  "chapter_card_count": 0,
-  "failed_chapters": null,
+  "processed_chapters": 453,
+  "chapter_card_count": 453,
+  "failed_chapters": 0,
   "empty_chapters": [],
   "missing_chapter_numbers": [],
   "duplicate_chapter_numbers": [],
-  "source_coverage": 0,
+  "source_coverage": 1,
   "title_alias": true,
   "metadata_conflicts": [
     "title_alias"
   ],
-  "structural_audit_pass": false,
+  "structural_audit_pass": true,
   "semantic_verified": false,
   "human_approved": false,
   "training_eligible": false,
-  "status": "pending_candidate",
+  "status": "completed_with_metadata_note",
   "notes": [
-    "Source scan observed 453 unique sequential headings and no empty chapters. Distiller branch/artifacts not yet available at verification time; no completion claim."
+    "Manifest/card counts 453/453 and source blob match. No missing/duplicate/empty chapters in source scan.",
+    "Catalog title differs from source header title; alias retained. Source is serial_snapshot and rights require review.",
+    "Semantic independent verification and human approval not run."
   ],
-  "verified_at": "2026-12-29T00:00:00Z"
+  "verified_at": "2026-12-29T10:55:00Z"
 }
