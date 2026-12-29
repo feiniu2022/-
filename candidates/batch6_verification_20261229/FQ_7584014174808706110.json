@@ -1,0 +1,33 @@
+{
+  "book_id": "FQ_7584014174808706110",
+  "batch_label": "batch6-book03",
+  "title": "重生年代：我怎么多了三个前妻",
+  "source_title": "三个前妻：重生的我怎么选",
+  "author": "雨时梅花",
+  "source_blob_sha": "ddb7e5cae2e42677b29aaa246cb8baa370e9d837",
+  "candidate_branch": "batch6-book03-20261229",
+  "candidate_head": null,
+  "declared_chapters_csv": 970,
+  "declared_chapters_header": 970,
+  "parsed_chapters": 970,
+  "processed_chapters": 0,
+  "chapter_card_count": 0,
+  "failed_chapters": null,
+  "empty_chapters": [],
+  "missing_chapter_numbers": [],
+  "duplicate_chapter_numbers": [],
+  "source_coverage": 0,
+  "title_alias": true,
+  "metadata_conflicts": [
+    "title_alias"
+  ],
+  "structural_audit_pass": false,
+  "semantic_verified": false,
+  "human_approved": false,
+  "training_eligible": false,
+  "status": "pending_candidate",
+  "notes": [
+    "Source scan observed 970 unique sequential headings and no empty chapters. Distiller branch/artifacts not yet available at verification time; no completion claim."
+  ],
+  "verified_at": "2026-12-29T00:00:00Z"
+}
