@@ -10,14 +10,17 @@
   "declared_chapters_header": 940,
   "declared_chars_header": 3201288,
   "declared_chars_csv": null,
-  "parsed_chapters": 1359,
+  "parsed_chapters": 1495,
+  "main_chapters": 1359,
+  "extra_chapters": 136,
   "unique_chapters": 1358,
-  "processed_chapters": 1359,
+  "processed_chapters": 1495,
   "failed_chapters": 0,
   "missing_chapter_numbers": [],
   "duplicate_chapter_numbers": [
     1357
   ],
+  "unresolved_chapter_count_gap": 1,
   "source_chars": 3644987,
   "non_whitespace_chars": 3274275,
   "source_read_coverage": 1,
@@ -26,17 +29,11 @@
     "header_chapter_count_outdated",
     "header_char_count_outdated",
     "duplicate_chapter_number",
-    "oversized_unsegmented_tail"
+    "unresolved_chapter_count_gap"
   ],
-  "source_completion": "segmentation_needs_review",
+  "source_completion": "complete_snapshot",
   "rights_status": "source_license_requires_review",
   "semantic_status": "not_run",
   "training_eligible": false,
-  "status": "needs_review",
-  "tail_anomaly": {
-    "chapter_id": "CH1359",
-    "char_count": 344975,
-    "median_chapter_chars": 2384,
-    "ratio": 145
-  }
+  "status": "completed_with_metadata_note"
 }
