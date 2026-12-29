@@ -1,0 +1,26 @@
+{
+  "book_id": "FQ_7228940788351110182",
+  "title": "不死帝师",
+  "alias_titles": [
+    "系统赋我长生，我熬死了所有人"
+  ],
+  "author": "一只榴莲3号",
+  "genre": "玄幻脑洞",
+  "source_completion": "serial_snapshot",
+  "chapter_count": 2820,
+  "structure_pattern": {
+    "parser": "anchored 第N章 headings",
+    "arc_size": 30,
+    "duplicate_numbers": [
+      "1698"
+    ],
+    "missing_numbers": [
+      "1699"
+    ]
+  },
+  "semantic_status": "not_run",
+  "source_coverage": 1.0,
+  "confidence": 0.99,
+  "training_eligible": false,
+  "note": "仅生成章节/阶段结构索引，未生成剧情语义摘要，避免把推测写成事实。"
+}

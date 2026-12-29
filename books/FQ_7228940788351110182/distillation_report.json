@@ -1,0 +1,36 @@
+{
+  "book_id": "FQ_7228940788351110182",
+  "title": "系统赋我长生，我熬死了所有人",
+  "source_title": "不死帝师",
+  "status": "completed_with_metadata_note",
+  "training_eligible": false,
+  "model_calls": 0,
+  "semantic_distillation": false,
+  "independent_review": "pending",
+  "parsed_chapters": 2820,
+  "processed_chapters": 2820,
+  "failed_chapters": 0,
+  "empty_chapters": 0,
+  "duplicate_numbers": {
+    "1698": 2
+  },
+  "missing_numbers": [
+    1699
+  ],
+  "arc_count": 94,
+  "source_coverage": 1.0,
+  "source_blob": "1af06a5f733bbb8c2f0e5d1f679fd3bf6255d157",
+  "artifacts": [
+    "book_manifest.json",
+    "metadata_audit.json",
+    "chapter_manifest.jsonl",
+    "chapter_cards.jsonl",
+    "arc_cards.json",
+    "story_dna.json",
+    "characters.json",
+    "timeline.json",
+    "foreshadowing.json",
+    "conflicts.json"
+  ],
+  "note": "Structural index only; no long raw text or original prose copied."
+}

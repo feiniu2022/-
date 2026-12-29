@@ -1,0 +1,22 @@
+{
+  "book_id": "FQ_7228940788351110182",
+  "catalog_title": "系统赋我长生，我熬死了所有人",
+  "source_title": "不死帝师",
+  "author": "一只榴莲3号",
+  "declared_chapters_csv": 2818,
+  "declared_chapters_header": 2680,
+  "parsed_chapters": 2820,
+  "processed_chapters": 2820,
+  "failed_chapters": 0,
+  "declared_chars": 5809859,
+  "measured_chars": 6970905,
+  "non_whitespace_chars": 5971030,
+  "metadata_conflicts": [
+    "title_alias: filename/CSV differs from TXT header",
+    "chapter_count: CSV 2818 vs header 2680 vs parsed 2820",
+    "duplicate chapter 1698 and missing chapter 1699"
+  ],
+  "source_completion": "serial_snapshot",
+  "training_eligible": false,
+  "status": "completed_with_metadata_note"
+}

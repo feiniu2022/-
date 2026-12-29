@@ -1,0 +1,25 @@
+{
+  "book_id": "FQ_7228940788351110182",
+  "status": "metadata_review_required",
+  "conflicts": [
+    {
+      "conflict_id": "FQ_7228940788351110182_META_001",
+      "type": "title_conflict",
+      "description": "CSV/filename title differs from TXT header title",
+      "status": "needs_review"
+    },
+    {
+      "conflict_id": "FQ_7228940788351110182_META_002",
+      "type": "catalog_chapter_count_outdated",
+      "description": "CSV 2818, header 2680, parsed 2820",
+      "status": "needs_review"
+    },
+    {
+      "conflict_id": "FQ_7228940788351110182_CH_1698",
+      "type": "duplicate_chapter_number",
+      "description": "Chapter number 1698 appears twice; 1699 absent",
+      "status": "needs_review"
+    }
+  ],
+  "training_eligible": false
+}

@@ -1,0 +1,37 @@
+{
+  "book_id": "FQ_7228940788351110182",
+  "title": "系统赋我长生，我熬死了所有人",
+  "source_title": "不死帝师",
+  "author": "一只榴莲3号",
+  "source_path": "fulltext/fantasy_brain_玄幻脑洞/03_系统赋我长生，我熬死了所有人_7228940788351110182.txt",
+  "source_blob": "1af06a5f733bbb8c2f0e5d1f679fd3bf6255d157",
+  "source_sha256": "13fb350236d33eabdeaee2ce1ae7fdcd10f3e2305154a941e5b6bda5ecdc777f",
+  "source_bytes": 19562730,
+  "measured_chars": 6970905,
+  "non_whitespace_chars": 5971030,
+  "declared_chapters_csv": 2818,
+  "declared_chapters_header": 2680,
+  "parsed_chapters": 2820,
+  "processed_chapters": 2820,
+  "failed_chapters": 0,
+  "duplicate_chapter_numbers": {
+    "1698": 2
+  },
+  "missing_chapter_numbers": [
+    1699
+  ],
+  "empty_chapters": 0,
+  "source_completion": "serial_snapshot",
+  "parser_version": "anchored_heading_regex_v1",
+  "prompt_version": "structural-index-v1",
+  "semantic_status": "not_run",
+  "independent_review_status": "pending",
+  "training_eligible": false,
+  "status": "completed_with_metadata_note",
+  "source_coverage": 1.0,
+  "metadata_conflicts": [
+    "title_alias: filename/CSV differs from TXT header",
+    "chapter_count: CSV 2818 vs header 2680 vs parsed 2820",
+    "duplicate chapter 1698 and missing chapter 1699"
+  ]
+}
