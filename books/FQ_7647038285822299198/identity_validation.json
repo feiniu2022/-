@@ -1,0 +1,33 @@
+{
+  "book_id": "FQ_7647038285822299198",
+  "catalog_title": "三年不圆房，另娶旺夫知青你悔啥",
+  "source_title": "青梅嫌弃我文盲，我转头娶女知青",
+  "header_author": "老五种田",
+  "header_book_id": "7647038285822299198",
+  "filename_book_id": "FQ_7647038285822299198",
+  "identity_status": "alias",
+  "evidence": [
+    {
+      "type": "source_header",
+      "value": "青梅嫌弃我文盲，我转头娶女知青"
+    },
+    {
+      "type": "filename",
+      "value": "三年不圆房，另娶旺夫知青你悔啥"
+    },
+    {
+      "type": "book_id",
+      "value": "FQ_7647038285822299198"
+    }
+  ],
+  "conflicts": [
+    {
+      "type": "title_alias",
+      "catalog_title": "三年不圆房，另娶旺夫知青你悔啥",
+      "source_title": "青梅嫌弃我文盲，我转头娶女知青",
+      "status": "needs_review"
+    }
+  ],
+  "quarantine": false,
+  "training_eligible": false
+}
