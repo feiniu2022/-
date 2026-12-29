@@ -1,0 +1,18 @@
+{
+  "book_id": "FQ_7665193065501445145",
+  "status": "completed_with_metadata_note",
+  "structural_status": "complete_index_only",
+  "semantic_status": "not_run",
+  "training_eligible": false,
+  "parsed_chapters": 288,
+  "processed_chapters": 288,
+  "failed_chapters": 0,
+  "stage_count": 15,
+  "source_read_coverage": 1,
+  "metadata_conflicts": [
+    "CSV chapters=286 vs TXT header/downloaded=288"
+  ],
+  "notes": [
+    "结构索引已生成；未进行语义模型蒸馏，需独立核验和人工批准。"
+  ]
+}
