@@ -1,12 +1,24 @@
 {
   "schema_version": "batch14.conflicts.v1",
   "book_id": "FQ_7143038691944959011",
-  "conflicts": [],
+  "conflicts": [
+    {
+      "conflict_id": "FQ_7143038691944959011_TAIL_0001",
+      "conflict_type": "parser_coverage_anomaly",
+      "source_a": "CH1359",
+      "source_b": "CSV/header",
+      "description": "最后一个检测到的章节包含344975字符，远超中位章节2384字符，且CSV1496/头940/解析1359不一致，可能存在未识别章节边界。",
+      "severity": "high",
+      "status": "needs_review",
+      "resolution": null
+    }
+  ],
   "metadata_conflicts": [
     "catalog_chapter_count_outdated",
     "header_chapter_count_outdated",
     "header_char_count_outdated",
-    "duplicate_chapter_number"
+    "duplicate_chapter_number",
+    "oversized_unsegmented_tail"
   ],
   "semantic_status": "not_run",
   "source_coverage": 1
