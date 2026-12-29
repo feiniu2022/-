@@ -135,8 +135,8 @@
     },
     {
       "book_id": "FQ_7180279419959774247",
-      "branch": null,
-      "branch_head": null,
+      "branch": "batch8-book04-20261229",
+      "branch_head": "62f747b7ef538af13a5c601832dedd5e85b5608b",
       "source_blob_sha": null,
       "title": null,
       "source_title": null,
@@ -148,16 +148,27 @@
       "missing_chapters": null,
       "duplicate_chapters": null,
       "source_read_coverage": 0,
-      "structural_artifacts_present": [],
+      "structural_artifacts_present": [
+        "README.md"
+      ],
       "structural_artifacts_missing": [
-        "candidate branch not present at verification time"
+        "book_manifest.json",
+        "metadata_audit.json",
+        "chapter_manifest.jsonl",
+        "chapter_cards.jsonl",
+        "stage_cards.jsonl",
+        "story_dna.json",
+        "distillation_report.json"
       ],
       "semantic_reviewed": false,
       "human_approved": false,
       "training_eligible": false,
-      "status": "pending_no_candidate",
+      "status": "branch_present_no_candidate_artifacts",
       "blockers": [
-        "candidate branch/files absent"
+        "no book candidate artifacts available; cannot verify source or chapters"
+      ],
+      "verification": [
+        "branch exists but tree has only README.md"
       ]
     },
     {
@@ -210,17 +221,18 @@
   ],
   "counts": {
     "total": 5,
-    "candidate_branches_present": 4,
+    "candidate_branches_present": 5,
     "structural_artifacts_complete": 3,
     "artifact_incomplete": 1,
-    "pending_no_candidate": 1,
+    "pending_no_candidate": 0,
     "needs_review": 2,
     "structural_verified_semantic_pending": 1,
     "training_eligible": 0,
     "parsed_chapters_reported": 3062,
     "processed_chapters_reported": 3062,
     "chapter_cards_actual_files": 2855,
-    "stage_cards_actual_files": 97
+    "stage_cards_actual_files": 97,
+    "branch_present_no_candidate_artifacts": 1
   },
   "note": "This audit verifies repository artifacts and manifest consistency only. It does not verify story semantics and does not promote any book to training."
 }
