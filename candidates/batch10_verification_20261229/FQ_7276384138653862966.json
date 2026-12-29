@@ -1,0 +1,18 @@
+{
+  "book_id": "FQ_7276384138653862966",
+  "status": "source_conflict",
+  "training_eligible": false,
+  "source_branch": "batch10-book01-20261229",
+  "artifacts_present": true,
+  "parsed_chapters": 1923,
+  "unique_chapters": 1922,
+  "processed_chapters": 1923,
+  "failed_chapters": 0,
+  "source_read_coverage": 1,
+  "metadata_conflicts": [
+    "CSV/header declared 1928 vs parsed headings 1923",
+    "missing chapter numbers 1923-1928",
+    "duplicate chapter number count=1"
+  ],
+  "verification_notes": "结构文件存在；章节覆盖可核对，但章节编号与目录不一致，需人工/语义复核。"
+}
