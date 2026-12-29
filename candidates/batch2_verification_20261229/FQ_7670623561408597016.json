@@ -1,19 +1,66 @@
 {
-  "id": "FQ_7670623561408597016",
-  "title": "放弃顶级选调，你说想要去乡镇？",
-  "source_sha": "16b9dc5f2cf5116606fe3f0d7b15c1815282f27d",
-  "declared": 280,
-  "parsed": 280,
-  "missing": [],
-  "duplicates": [],
-  "status": "verified_structural_with_title_alias",
-  "notes": [
-    "源头/文件名书名别名",
-    "semantic_review_pending"
+  "schema_version": "book_verification.v1",
+  "verification_run_id": "batch2_verification_20261229",
+  "source_repository": "feiniu2022/fanqie-novel-fulltext",
+  "source_ref": "main",
+  "candidate_repository": "feiniu2022/-",
+  "target_branch": "batch2-verification-20261229",
+  "training_eligible": false,
+  "book_id": "FQ_7670623561408597016",
+  "identity": {
+    "catalog_title": "放弃顶级选调，你说想要去乡镇？",
+    "source_title": "开局放弃选调？组织不允许",
+    "author": "我饿饿饿饿饿了",
+    "source_path": "fulltext/read_urban_daily_都市日常/04_放弃顶级选调，你说想要去乡镇？_7670623561408597016.txt",
+    "source_blob_sha": "16b9dc5f2cf5116606fe3f0d7b15c1815282f27d",
+    "source_blob_size_bytes": 1834521,
+    "source_line_count": 49944,
+    "source_char_length_utf16": 654149
+  },
+  "source": {
+    "status": "连载",
+    "header_chapters": 280,
+    "parsed_physical_chapters": 280,
+    "chapter_number_range": "1-280",
+    "missing_numbers": [],
+    "duplicate_numbers": [],
+    "raw_heading_scan_count": 280,
+    "raw_heading_duplicate_numbers": [],
+    "raw_duplicate_note": "",
+    "nonempty_physical_chapters": 280,
+    "source_identity_match": true,
+    "source_blob_match": true,
+    "source_coverage": "full source read via GitHub connector",
+    "source_end_evidence": "ends at declared/source final chapter; no higher heading"
+  },
+  "candidate": {
+    "branch": "batch2-book01-20261229",
+    "commit": "4d075b178d9c07137eb1ca68642054448642df3d",
+    "paths": [
+      "books/FQ_7670623561408597016/chapter_cards.jsonl",
+      "books/FQ_7670623561408597016/manifest.json",
+      "books/FQ_7670623561408597016/identity_validation.json",
+      "books/FQ_7670623561408597016/checkpoint.json"
+    ],
+    "structural_coverage": "280/280",
+    "chapter_card_count": 280,
+    "stage_card_count": 14,
+    "source_primary_audited": 0,
+    "independent_reviewed": 0,
+    "human_approved": false,
+    "candidate_label": "complete_candidate (structural only)",
+    "training_eligible": false
+  },
+  "completion_label_audit": {
+    "candidate_label": "complete_candidate (structural only)",
+    "structural_integrity": "contiguous 1-280; all physical bodies nonempty",
+    "label_is_safe": true,
+    "semantic_completion_claim": false
+  },
+  "metadata_conflicts": [
+    "TXT title differs from filename/catalog title",
+    "numeric book_id in header normalized to FQ_ alias"
   ],
-  "verification_scope": "identity and chapter structure only",
-  "semantic_reviewed": false,
-  "independent_reviewed": false,
-  "human_approved": false,
-  "training_eligible": false
+  "disposition": "hold_structural_only",
+  "verdict": "Identity and physical structure match 280 chapters. Structural artifact only; semantic review, independent QA, human approval and rights review remain pending."
 }
