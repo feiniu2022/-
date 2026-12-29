@@ -1,0 +1,73 @@
+{
+  "schema_version": "batch2.identity_validation.v1",
+  "generated_at": "2026-12-29",
+  "branch": "batch2-book05-20261229",
+  "book_id": "FQ_7609931463961627710",
+  "source": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "path": "fulltext/history2_历史脑洞/08_一心求死，反倒成为千古一帝？_7609931463961627710.txt",
+    "ref": "main",
+    "blob_sha": "511b0e7568b39180a57b53bcca81f107523e321c",
+    "line_count": 155642,
+    "first_heading_line": 29,
+    "declared_header": {
+      "book_id": "7609931463961627710",
+      "title": "怼父皇，打皇兄，有本事赐死我",
+      "author": "me小气猪",
+      "status": "连载",
+      "score": "9.0",
+      "word_count": "1811537",
+      "chapters": 847,
+      "category": "历史脑洞",
+      "tags": "穿越|系统|架空|皇帝",
+      "read_count": "22.1万人在读"
+    },
+    "source_char_length_utf16": 2164643,
+    "encoding": "utf-8"
+  },
+  "parsed": {
+    "chapter_heading_count": 847,
+    "min_chapter_no": 1,
+    "max_chapter_no": 847,
+    "unique_heading_numbers": 847,
+    "sequential_1_to_n": true
+  },
+  "metadata_conflicts": [
+    {
+      "field": "book_id",
+      "expected": "FQ_7609931463961627710",
+      "source_header": "7609931463961627710",
+      "classification": "normalized_alias"
+    },
+    {
+      "field": "title",
+      "filename_stem": "一心求死，反倒成为千古一帝？",
+      "source_header_title": "怼父皇，打皇兄，有本事赐死我",
+      "classification": "title_alias_required"
+    },
+    {
+      "field": "chapters",
+      "declared": 847,
+      "parsed": 847,
+      "classification": "match"
+    },
+    {
+      "field": "status",
+      "value": "连载",
+      "classification": "source_metadata"
+    }
+  ],
+  "checks": {
+    "source_blob_sha_present": true,
+    "source_path_present": true,
+    "chapter_count_matches": true,
+    "chapters_contiguous_from_1": true,
+    "all_chapters_nonempty": true,
+    "source_read_mode": "full_file_via_github_fetch_file",
+    "source_length_note": "Length is JavaScript UTF-16 code units; blob_sha is authoritative for source identity."
+  },
+  "status": "identity_and_structure_input_validated",
+  "semantic_review_status": "not_run",
+  "independent_review_status": "pending",
+  "training_eligible": false
+}
