@@ -1,0 +1,17 @@
+{
+  "batch_id": "batch11-20261229",
+  "verification_branch": "batch11-verification-20261229",
+  "verification_status": "complete",
+  "verified": 0,
+  "needs_revision": 1,
+  "source_conflict": 3,
+  "failed": 1,
+  "training_eligible": 0,
+  "books_checked": 5,
+  "notes": [
+    "独立核验只检查结构、来源与元数据，不等同语义质量或训练资格",
+    "书01产物不完整",
+    "书05无产物，已失败停车",
+    "所有书均未进入训练库"
+  ]
+}
