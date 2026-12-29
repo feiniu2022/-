@@ -1,0 +1,18 @@
+{
+  "book_id": "FQ_7276384138653862966",
+  "conflicts": [
+    {
+      "conflict_id": "FQ_7276384138653862966_CONFLICT_1",
+      "type": "metadata_conflict",
+      "description": "CSV/header declared 1928 vs parsed headings 1923",
+      "status": "needs_review"
+    },
+    {
+      "conflict_id": "FQ_7276384138653862966_CONFLICT_2",
+      "type": "metadata_conflict",
+      "description": "missing chapter numbers: 1923,1924,1925,1926,1927,1928",
+      "status": "needs_review"
+    }
+  ],
+  "status": "needs_review"
+}

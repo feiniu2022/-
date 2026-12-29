@@ -1,0 +1,34 @@
+{
+  "book_id": "FQ_7276384138653862966",
+  "catalog_title": "我不是戏神",
+  "source_title": "我不是戏神",
+  "author": "三九音域",
+  "source_repo": "feiniu2022/fanqie-novel-fulltext",
+  "source_path": "fulltext/high_martial_高武世界/01_我不是戏神_7276384138653862966.txt",
+  "source_blob_sha": "e9baa7d620044a08b9343447e20ad5f38b8f5332",
+  "declared_chapters": 1928,
+  "parsed_chapters": 1923,
+  "unique_chapters": 1922,
+  "processed_chapters": 1923,
+  "failed_chapters": 0,
+  "duplicate_chapters": 1,
+  "missing_chapter_numbers": [
+    1923,
+    1924,
+    1925,
+    1926,
+    1927,
+    1928
+  ],
+  "source_read_coverage": 1,
+  "stage_count": 65,
+  "semantic_status": "not_run",
+  "training_eligible": false,
+  "status": "needs_review",
+  "metadata_conflicts": [
+    "CSV/header declared 1928 vs parsed headings 1923",
+    "missing chapter numbers: 1923,1924,1925,1926,1927,1928"
+  ],
+  "prompt_version": "batch10-structural-v1",
+  "parser_version": "heading 第N章 v2"
+}
