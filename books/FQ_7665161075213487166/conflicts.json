@@ -1,0 +1,27 @@
+{
+  "book_id": "FQ_7665161075213487166",
+  "conflicts": [
+    {
+      "conflict_id": "FQ_7665161075213487166_CONFLICT_1",
+      "type": "title_alias",
+      "catalog_title": "重生之我卖的真是高压锅",
+      "source_title": "开局一口高压锅，我成了全球霸主",
+      "status": "needs_review"
+    },
+    {
+      "conflict_id": "FQ_7665161075213487166_CONFLICT_2",
+      "type": "chapter_count_mismatch",
+      "declared_chapters_csv": 413,
+      "parsed_chapters": 416,
+      "status": "needs_review"
+    },
+    {
+      "conflict_id": "FQ_7665161075213487166_CONFLICT_3",
+      "type": "declared_chars_mismatch",
+      "declared_chars": 1412944,
+      "measured_chars": 1630694,
+      "status": "needs_review"
+    }
+  ],
+  "training_eligible": false
+}
