@@ -1,0 +1,51 @@
+{
+  "book_id": "FQ_7665161075213487166",
+  "title": "重生之我卖的真是高压锅",
+  "source_title": "开局一口高压锅，我成了全球霸主",
+  "source_blob_sha": "3492346c57ae55fb5bb914d7e22dde43eb6ab256",
+  "branch": "batch6-book02-20261229",
+  "source_completion": "serial_snapshot",
+  "total_physical_chapters": 416,
+  "parsed_chapters": 416,
+  "processed_chapters": 416,
+  "failed_chapters": 0,
+  "empty_chapters": [],
+  "duplicate_chapter_numbers": [
+    {
+      "chapter_no": 48,
+      "count": 2
+    }
+  ],
+  "missing_chapter_numbers": [
+    154
+  ],
+  "stage_count": 14,
+  "source_chars": 1630694,
+  "non_whitespace_chars": 1435725,
+  "semantic_reviewed_chapters": 0,
+  "independent_verification": "pending",
+  "training_eligible": false,
+  "status": "completed_with_metadata_note",
+  "metadata_conflicts": [
+    {
+      "type": "title_alias",
+      "catalog_title": "重生之我卖的真是高压锅",
+      "source_title": "开局一口高压锅，我成了全球霸主"
+    },
+    {
+      "type": "chapter_count_mismatch",
+      "declared_chapters_csv": 413,
+      "parsed_chapters": 416
+    },
+    {
+      "type": "declared_chars_mismatch",
+      "declared_chars": 1412944,
+      "measured_chars": 1630694
+    }
+  ],
+  "notes": [
+    "结构候选仅保留章节元数据与占位字段；未复制原文段落",
+    "章节号48重复、154缺失；CSV声明413但正文头/物理解析416",
+    "标题为目录别名，源标题来自TXT头"
+  ]
+}
