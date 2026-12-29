@@ -1,15 +1,19 @@
 {
   "book_id": "FQ_6982529841564224526",
-  "status": "failed",
+  "status": "needs_revision",
   "training_eligible": false,
   "source_branch": "batch10-book03-20261229",
-  "artifacts_present": false,
-  "parsed_chapters": 0,
-  "processed_chapters": 0,
+  "artifacts_present": true,
+  "parsed_chapters": 2019,
+  "processed_chapters": 2019,
   "failed_chapters": 0,
-  "source_read_coverage": 0,
+  "source_read_coverage": 1,
   "metadata_conflicts": [
-    "分支只有README，未发现book_manifest/chapter_manifest/chapter_cards"
+    "CSV chapters=2033 vs TXT header chapters=0",
+    "missing 795,807,877,1255",
+    "duplicate 1636,1922",
+    "chapter_cards/arc_cards absent at verification time"
   ],
-  "verification_notes": "本轮无法核验，需停车或重新分配。"
+  "verification_notes": "manifest与chapter_manifest存在，但章节卡、阶段卡、整书卡未齐，不得标记完成。",
+  "unique_chapters": 2017
 }
