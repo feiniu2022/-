@@ -1,0 +1,28 @@
+{
+  "schema_version": "batch13.conflicts.v1",
+  "book_id": "FQ_7636574642320198681",
+  "items": [
+    {
+      "conflict_id": "META_001",
+      "conflict_type": "title_conflict",
+      "source_a": "catalog_title",
+      "source_b": "source_header_title",
+      "description": "目录书名“别人夺嫡偷偷来，我家皇帝下圣旨”与TXT头“夺嫡开局？我，囤粮囤银囤宗师”不一致，可能为改名/别名。",
+      "severity": "medium",
+      "status": "needs_review",
+      "resolution": null
+    },
+    {
+      "conflict_id": "META_002",
+      "conflict_type": "catalog_chapter_count_outdated",
+      "source_a": "catalog_csv",
+      "source_b": "source_header_and_parse",
+      "description": "CSV声明606章；TXT头声明608章；严格章节解析得到608个连续唯一章节。",
+      "severity": "medium",
+      "status": "needs_review",
+      "resolution": "以正文解析608为处理覆盖，保留CSV606作为历史元数据。"
+    }
+  ],
+  "status": "needs_review",
+  "training_eligible": false
+}
