@@ -1,0 +1,13 @@
+{
+  "book_id": "FQ_7158752613117201419",
+  "status": "partial_source_blocked",
+  "training_eligible": false,
+  "source_read_coverage": 0,
+  "artifacts": [
+    "book_manifest.json",
+    "metadata_audit.json",
+    "distillation_report.json"
+  ],
+  "next_action": "retry with a writable/local materialized source; do not promote or merge into training rules",
+  "evidence": "Only bounded ranged fetches succeeded; full source scan did not complete."
+}
