@@ -1,0 +1,71 @@
+{
+  "book_id": "FQ_7544766518324644889",
+  "catalog_title": "从变身少女开始斩妖除魔",
+  "source_title": "那妖魔是姜大人！",
+  "author": "八爪触手怪",
+  "source_repo": "feiniu2022/fanqie-novel-fulltext",
+  "source_path": "fulltext/fantasy_brain_玄幻脑洞/04_从变身少女开始斩妖除魔_7544766518324644889.txt",
+  "source_blob_sha": "49e079d84d1c9a9d26ccb6a66f73417746c7eb1d",
+  "parser_version": "v1.0-line-heading-structural",
+  "prompt_version": "v1.0-structural-index",
+  "semantic_status": "not_run",
+  "training_eligible": false,
+  "rights_status": "source_license_requires_review",
+  "source_completion": "serial_snapshot",
+  "source_read_coverage": 1,
+  "declared_chapters_csv": 1264,
+  "declared_chapters_header": 1267,
+  "parsed_chapters": 1268,
+  "processed_chapters": 1268,
+  "failed_chapters": 0,
+  "duplicate_chapter_numbers": [
+    {
+      "chapter_no": 1024,
+      "count": 2
+    },
+    {
+      "chapter_no": 1025,
+      "count": 2
+    },
+    {
+      "chapter_no": 1040,
+      "count": 2
+    }
+  ],
+  "missing_chapter_numbers": [
+    1204,
+    1205
+  ],
+  "declared_chars_csv": 3338249,
+  "declared_chars_header": 2713760,
+  "measured_chars": 3338220,
+  "non_whitespace_chars": 2779173,
+  "metadata_conflicts": [
+    {
+      "type": "title_conflict",
+      "catalog_title": "从变身少女开始斩妖除魔",
+      "source_title": "那妖魔是姜大人！",
+      "resolution": "accepted_as_title_alias"
+    },
+    {
+      "type": "catalog_chapter_count_outdated",
+      "declared_csv": 1264,
+      "declared_header": 1267,
+      "parsed": 1268,
+      "resolution": "use_parsed_structure_preserve_declarations"
+    },
+    {
+      "type": "character_count_method_conflict",
+      "declared_chars_csv": 3338249,
+      "declared_chars_header": 2713760,
+      "measured_chars": 3338220,
+      "resolution": "preserve_all_methods"
+    },
+    {
+      "type": "serial_snapshot",
+      "status": "连载"
+    }
+  ],
+  "status": "needs_review",
+  "audited_at": "2026-12-29"
+}
