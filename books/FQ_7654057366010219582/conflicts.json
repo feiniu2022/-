@@ -1,0 +1,37 @@
+{
+  "book_id": "FQ_7654057366010219582",
+  "conflicts": [
+    {
+      "conflict_id": "FQ_7654057366010219582_META_001",
+      "conflict_type": "title_conflict",
+      "source_a": "download_summary.csv / TXT header",
+      "source_b": "parsed source",
+      "description": "{\"type\":\"title_conflict\",\"catalog_title\":\"重生后，姐姐非要嫁给我\",\"source_title\":\"重生前后，姐姐天天给我找老婆\",\"status\":\"title_alias_confirmed\"}",
+      "severity": "medium",
+      "status": "resolved_as_alias",
+      "resolution": "保留目录名与源标题双字段"
+    },
+    {
+      "conflict_id": "FQ_7654057366010219582_META_002",
+      "conflict_type": "catalog_chapter_count_outdated",
+      "source_a": "download_summary.csv / TXT header",
+      "source_b": "parsed source",
+      "description": "{\"type\":\"catalog_chapter_count_outdated\",\"declared_chapters_csv\":492,\"parsed_chapters\":488,\"missing_declared_chapters\":[489,490,491,492],\"status\":\"metadata_note\"}",
+      "severity": "medium",
+      "status": "needs_review",
+      "resolution": "保留两种统计，不覆盖原始声明"
+    },
+    {
+      "conflict_id": "FQ_7654057366010219582_META_003",
+      "conflict_type": "character_count_method_conflict",
+      "source_a": "download_summary.csv / TXT header",
+      "source_b": "parsed source",
+      "description": "{\"type\":\"character_count_method_conflict\",\"declared_chars_csv\":1460936,\"declared_chars_header\":1208260,\"measured_chars\":1460936,\"non_whitespace_chars\":1234929,\"status\":\"metadata_note\"}",
+      "severity": "medium",
+      "status": "needs_review",
+      "resolution": "保留两种统计，不覆盖原始声明"
+    }
+  ],
+  "source_coverage": 1,
+  "training_eligible": false
+}
