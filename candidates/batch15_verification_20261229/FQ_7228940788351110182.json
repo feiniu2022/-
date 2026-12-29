@@ -1,0 +1,21 @@
+{
+  "book_id": "FQ_7228940788351110182",
+  "title": "系统赋我长生，我熬死了所有人",
+  "branch": "batch15-book01-20261229",
+  "branch_head": "d5467904febf88b9a2add799d1ad4aa3e8f16813",
+  "status": "failed",
+  "verification_stage": "independent_structure_audit",
+  "source_blob_sha": null,
+  "source_path": "fulltext/fantasy_brain_玄幻脑洞/03_系统赋我长生，我熬死了所有人_7228940788351110182.txt",
+  "source_read_coverage": null,
+  "expected_declared_chapters": 2818,
+  "observed_artifact": false,
+  "artifact_path": null,
+  "findings": [
+    "分支仍指向备份基线，未发现books/FQ_7228940788351110182/或可核验manifest/chapter_cards/arc_cards。",
+    "无法独立确认章节覆盖、source_refs、阶段覆盖和元数据一致性。"
+  ],
+  "training_eligible": false,
+  "semantic_status": "not_run",
+  "next_action": "等待蒸馏代理提交完整结构候选；提交后重新核验，不得把本次分支视为完成。"
+}
