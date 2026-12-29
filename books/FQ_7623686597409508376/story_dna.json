@@ -1,0 +1,59 @@
+{
+  "book_id": "FQ_7623686597409508376",
+  "title": "全球死考：刚下刑场你让我去考试",
+  "source_refs": [
+    {
+      "path": "fulltext/mystery_brain_悬疑脑洞/03_全球死考：刚下刑场你让我去考试_7623686597409508376.txt",
+      "blob_sha": "0ea8829a973df8d5a4c5c60b09f57cdc2a23f92c",
+      "scope": "header+chapter headings"
+    }
+  ],
+  "semantic_status": "candidate_from_metadata_only",
+  "confidence": 0.42,
+  "genre": [
+    "悬疑脑洞",
+    "无限流",
+    "灵异",
+    "求生"
+  ],
+  "reader_promise": "在死亡考试与高风险副本中求生并逐步揭开系统真相（由来源简介抽象）",
+  "protagonist_candidate": {
+    "name": "夜林",
+    "initial_situation": "刑场/监狱背景的高观察力主角被强制带入死亡考试",
+    "source_refs": [
+      "FQ_7623686597409508376_CH_0001"
+    ]
+  },
+  "setting_rules": [
+    "考试场景替换为恐怖片/灾难式生存环境",
+    "考试失败存在致命后果",
+    "分数可兑换资源或能力"
+  ],
+  "progression_pattern": "unknown_pending_semantic_distillation",
+  "arc_count": 19,
+  "chapter_count": 544,
+  "duplicate_and_missing_numbers": {
+    "duplicates": [
+      219,
+      326,
+      339,
+      390,
+      391
+    ],
+    "missing": [
+      354,
+      355,
+      388,
+      455,
+      458
+    ]
+  },
+  "style_rules": [],
+  "failure_patterns": [],
+  "generalizable_rules": [],
+  "source_coverage": 1,
+  "training_eligible": false,
+  "notes": [
+    "仅完成机械章节索引与来源元数据候选，未执行模型语义蒸馏/独立复核；不得作为训练数据。"
+  ]
+}
