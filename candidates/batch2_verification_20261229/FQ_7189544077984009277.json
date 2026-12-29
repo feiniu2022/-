@@ -1,22 +1,70 @@
 {
-  "id": "FQ_7189544077984009277",
-  "title": "入狱五年，归来仍是大佬",
-  "source_sha": "0f4a9c24ecbe032a4c032bd755069dec284580bb",
-  "declared": 2076,
-  "parsed": 2565,
-  "missing": [
-    1271
+  "schema_version": "book_verification.v1",
+  "verification_run_id": "batch2_verification_20261229",
+  "source_repository": "feiniu2022/fanqie-novel-fulltext",
+  "source_ref": "main",
+  "candidate_repository": "feiniu2022/-",
+  "target_branch": "batch2-verification-20261229",
+  "training_eligible": false,
+  "book_id": "FQ_7189544077984009277",
+  "identity": {
+    "catalog_title": "入狱五年，归来仍是大佬",
+    "source_title": "军神出狱",
+    "author": "梭罗果",
+    "source_path": "fulltext/high_martial_高武世界/04_入狱五年，归来仍是大佬_7189544077984009277.txt",
+    "source_blob_sha": "0f4a9c24ecbe032a4c032bd755069dec284580bb",
+    "source_blob_size_bytes": 17458100,
+    "source_line_count": 357822,
+    "source_char_length_utf16": 6153745
+  },
+  "source": {
+    "status": "完结",
+    "header_chapters": 2076,
+    "parsed_physical_chapters": 2565,
+    "chapter_number_range": "1-2566",
+    "missing_numbers": [
+      1271
+    ],
+    "duplicate_numbers": [],
+    "raw_heading_scan_count": 2565,
+    "raw_heading_duplicate_numbers": [],
+    "raw_duplicate_note": "",
+    "nonempty_physical_chapters": 2565,
+    "source_identity_match": true,
+    "source_blob_match": true,
+    "source_coverage": "full source read via GitHub connector",
+    "source_end_evidence": "ends after CH2566 (完结), no CH2567+ heading"
+  },
+  "candidate": {
+    "branch": "batch2-book03-20261229",
+    "commit": "a98b0a5dba048dfb4f26734b1887342cc3e48748",
+    "paths": [
+      "books/FQ_7189544077984009277/chapter_cards.jsonl",
+      "books/FQ_7189544077984009277/manifest.json",
+      "books/FQ_7189544077984009277/identity_validation.json",
+      "books/FQ_7189544077984009277/metadata_audit.json",
+      "books/FQ_7189544077984009277/checkpoint.json"
+    ],
+    "structural_coverage": "2565/2565 physical records",
+    "chapter_card_count": 2565,
+    "stage_card_count": 129,
+    "source_primary_audited": 0,
+    "independent_reviewed": 0,
+    "human_approved": false,
+    "candidate_label": "complete_candidate (unsafe metadata conflict)",
+    "training_eligible": false
+  },
+  "completion_label_audit": {
+    "candidate_label": "complete_candidate (unsafe metadata conflict)",
+    "structural_integrity": "physical records extracted, but declared count 2076 != parsed 2565 and CH1271 is missing",
+    "label_is_safe": false,
+    "semantic_completion_claim": false
+  },
+  "metadata_conflicts": [
+    "filename/catalog title differs from TXT header title",
+    "header declares 2076 but physical parse yields 2565",
+    "numbering gap CH1271; max heading 2566"
   ],
-  "duplicates": [],
-  "status": "needs_review_metadata_conflict",
-  "notes": [
-    "编号范围1-2566",
-    "TXT头/CSV声明与物理解析冲突",
-    "semantic_review_pending"
-  ],
-  "verification_scope": "identity and chapter structure only",
-  "semantic_reviewed": false,
-  "independent_reviewed": false,
-  "human_approved": false,
-  "training_eligible": false
+  "disposition": "parked_count_and_heading_conflict",
+  "verdict": "Physical extraction is complete, but structural integrity is conflicted. The complete label is unsafe; park until declared-count and CH1271 conflicts are independently reconciled."
 }
