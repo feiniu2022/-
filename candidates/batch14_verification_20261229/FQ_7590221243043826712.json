@@ -1,0 +1,56 @@
+{
+  "schema_version": "batch14_independent_verification.v1",
+  "verification_run_id": "batch14_verification_20261229_retry",
+  "generated_at_utc": "2026-12-29",
+  "scope": "independent structural audit only: book identity, source blob, chapter units, duplicate/missing numbering, manifests, arc coverage, source_refs, visibility, and training gate; no semantic approval and no source text reproduction",
+  "book_id": "FQ_7590221243043826712",
+  "candidate_branch": "batch14-book04-20261229",
+  "candidate_commit": "78f9e58041020c3c5619bd804dd259740c93d66b",
+  "source_blob_sha_expected": "e42772d46c13fd1bfa0fddc94f05c83b65fc08c8",
+  "candidate_paths": {
+    "book_manifest": "books/FQ_7590221243043826712/book_manifest.json",
+    "chapter_manifest": "books/FQ_7590221243043826712/chapter_manifest.jsonl",
+    "chapter_cards": "books/FQ_7590221243043826712/chapter_cards.jsonl",
+    "arc_cards": "books/FQ_7590221243043826712/arc_cards.jsonl"
+  },
+  "checks": {
+    "candidate_status": "completed_with_metadata_note",
+    "manifest_present": true,
+    "manifest_book_id_match": true,
+    "manifest_source_blob_match": true,
+    "chapter_manifest_present": true,
+    "chapter_manifest_records": 1201,
+    "chapter_cards_present": true,
+    "chapter_cards_records": 1201,
+    "processed_chapters": 1201,
+    "failed_chapters": 0,
+    "duplicate_numbers": [],
+    "missing_numbers": [],
+    "arc_cards_present": true,
+    "arc_count": 41,
+    "arc_chapter_refs": 1201,
+    "arc_refs_match_chapter_cards": true,
+    "arc_source_coverage": 1,
+    "source_refs_sample_source_blob_match": true,
+    "visibility_sample": "missing",
+    "training_false_manifest": true,
+    "training_false_cards_sample": true,
+    "source_read_coverage": 1
+  },
+  "metadata_conflicts": [
+    "title_alias: filename/catalog title differs from TXT header (same book_id)",
+    "declared_vs_measured_character_count"
+  ],
+  "candidate_status": "completed_with_metadata_note",
+  "verification_status": "source_conflict",
+  "disposition": "hold_structural_only",
+  "semantic_status": "not_run",
+  "human_approval_status": "pending",
+  "training_eligible": false,
+  "notes": [
+    "1201 physical units are present and processed with no missing or duplicate chapter numbers.",
+    "The candidate catalog/TXT title is an alias pair (这个游戏不对劲，我挖矿成神！ / 神域囚徒！); measured characters exceed the declared header value.",
+    "Chapter-card sample source_refs match the source blob and training_eligible=false; visibility is absent from the observed card schema.",
+    "41 arcs reference all 1201 chapter cards with source_coverage=1.0, but semantic coverage is 0 and rights remain under review."
+  ]
+}
