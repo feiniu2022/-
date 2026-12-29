@@ -1,0 +1,35 @@
+{
+  "schema_version": "batch3-book-verification-v1",
+  "batch_id": "batch3-20261229",
+  "generated_at": "2026-12-29T07:45:00Z",
+  "verification_branch": "batch3-verification-20261229",
+  "book_id": "FQ_7020290000730197029",
+  "book_no": 2,
+  "catalog_title": "我做老千的那些年",
+  "candidate_branch": "batch3-book02-20261229",
+  "candidate_head": "62f747b7ef538af13a5c601832dedd5e85b5608b",
+  "branch_exists": true,
+  "files_present": [
+    "README.md"
+  ],
+  "files_missing": [
+    "manifest.json",
+    "metadata_audit.json",
+    "chapter_manifest.jsonl",
+    "chapter_cards.jsonl",
+    "stage_cards.jsonl",
+    "story_dna.json",
+    "checkpoint.json"
+  ],
+  "parsed_chapters": null,
+  "processed_chapters": null,
+  "failed_chapters": null,
+  "source_read_coverage": null,
+  "stage_cards": null,
+  "title_alias": null,
+  "metadata_conflicts": null,
+  "structural_audit_pass": false,
+  "verification_status": "pending_candidate_artifacts",
+  "training_eligible": false,
+  "blocker": "分支只有初始化README，未发现该书蒸馏产物，无法核验章节覆盖或源blob。"
+}
