@@ -1,7 +1,7 @@
 {
   "book_id": "FQ_7180279419959774247",
-  "branch": null,
-  "branch_head": null,
+  "branch": "batch8-book04-20261229",
+  "branch_head": "62f747b7ef538af13a5c601832dedd5e85b5608b",
   "source_blob_sha": null,
   "title": null,
   "source_title": null,
@@ -13,18 +13,26 @@
   "missing_chapters": null,
   "duplicate_chapters": null,
   "source_read_coverage": 0,
-  "structural_artifacts_present": [],
+  "structural_artifacts_present": [
+    "README.md"
+  ],
   "structural_artifacts_missing": [
-    "candidate branch not present at verification time"
+    "book_manifest.json",
+    "metadata_audit.json",
+    "chapter_manifest.jsonl",
+    "chapter_cards.jsonl",
+    "stage_cards.jsonl",
+    "story_dna.json",
+    "distillation_report.json"
   ],
   "semantic_reviewed": false,
   "human_approved": false,
   "training_eligible": false,
-  "status": "pending_no_candidate",
+  "status": "branch_present_no_candidate_artifacts",
   "verification": [
-    "no batch8-book04-20261229 branch found during two polls"
+    "branch exists but tree has only README.md"
   ],
   "blockers": [
-    "candidate branch/files absent"
+    "no book candidate artifacts available; cannot verify source or chapters"
   ]
 }
