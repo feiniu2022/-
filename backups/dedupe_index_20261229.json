@@ -1,6 +1,6 @@
 {
   "backup_id": "distill-backup-20261229",
-  "updated_at": "2026-12-29T20:34:00+08:00",
+  "updated_at": "2026-12-29T21:00:00+08:00",
   "dedupe_key": "sha256-equivalent Git blob identity where available; otherwise Git commit+path pointer",
   "unique_artifact_groups": [
     {
@@ -586,6 +586,54 @@
       "refs": [
         "batch14-verification-20261229@d72c34ba1f6d020825b63f542953c20ed59205b7"
       ]
+    },
+    {
+      "group_id": "src-1af06a5f",
+      "blob_sha": "1af06a5f733bbb8c2f0e5d1f679fd3bf6255d157",
+      "book_id": "FQ_7228940788351110182",
+      "refs": [
+        "batch15-book01-20261229@5bdd0fc9a20edb64d4aebda7258ca15b206ffd38"
+      ]
+    },
+    {
+      "group_id": "src-49e079d8",
+      "blob_sha": "49e079d84d1c9a9d26ccb6a66f73417746c7eb1d",
+      "book_id": "FQ_7544766518324644889",
+      "refs": [
+        "batch15-book02-20261229@2eebd442aadeafefbb042340feb8d5adb7e591a7"
+      ]
+    },
+    {
+      "group_id": "src-8ec37f7f",
+      "blob_sha": "8ec37f7f81cfcbe6de858b06105ead6354fd440f",
+      "book_id": "FQ_7097114126693960704",
+      "refs": [
+        "batch15-book03-20261229@7a2e2fb5bcc4a3a8e25b3511a8a0944f5bbbcec4"
+      ]
+    },
+    {
+      "group_id": "src-c8dedc76",
+      "blob_sha": "c8dedc76463549164fd045079fa4bc6973f49a5f",
+      "book_id": "FQ_7147596144942517284",
+      "refs": [
+        "batch15-book04-20261229@c4d682ed20952a8afdd1cce83f7f9be53b238d53"
+      ]
+    },
+    {
+      "group_id": "src-4f8f1894",
+      "blob_sha": "4f8f189407ebad8defbb91bede2ee38e3d9425",
+      "book_id": "FQ_7674269494105082942",
+      "refs": [
+        "batch15-book05-20261229@628cdd68e1126318bac2632473638834a2fa8708"
+      ]
+    },
+    {
+      "group_id": "verify-batch15",
+      "blob_sha": null,
+      "book_id": null,
+      "refs": [
+        "batch15-verification-20261229@52b09aeea337e465a0f76fd3d44a8dbed4920813"
+      ]
     }
   ],
   "pending_refs": [
@@ -595,5 +643,5 @@
     "FQ_7180279419959774247@batch8-book04-20261229"
   ],
   "note": "不复制已存在的候选文件；此索引集中记录恢复点、源blob、分支HEAD和待处理书籍。",
-  "backup_manifest_commit": "d8f57b3fc5b313c6607c80ffe1c36f4dcd67e5ab"
+  "backup_manifest_commit": "ce3e9251d3802bc1eb82568ace7fc26339752a7a"
 }
