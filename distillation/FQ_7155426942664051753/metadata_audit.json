@@ -1,0 +1,48 @@
+{
+  "book_id": "FQ_7155426942664051753",
+  "catalog_title": "从嬴政开始：历代皇帝陆续降临",
+  "source_title": "从嬴政开始：历代君王陆续降临",
+  "author": "来碗热干面",
+  "declared_chapters_csv": 513,
+  "declared_chapters_header": 0,
+  "parsed_chapters": 500,
+  "processed_chapters": 500,
+  "failed_chapters": 0,
+  "duplicate_chapter_numbers": [],
+  "missing_chapter_numbers": [],
+  "declared_chars": 1025901,
+  "measured_chars": 1251378,
+  "non_whitespace_chars": 1051689,
+  "metadata_conflicts": [
+    {
+      "type": "title_conflict",
+      "severity": "metadata",
+      "status": "needs_review",
+      "catalog_title": "从嬴政开始：历代皇帝陆续降临",
+      "source_title": "从嬴政开始：历代君王陆续降临",
+      "description": "目录题名与TXT头题名的‘皇帝/君王’用词不同；按book_id保留别名，不做内容合并。"
+    },
+    {
+      "type": "catalog_chapter_count_outdated",
+      "severity": "metadata",
+      "status": "needs_review",
+      "declared_csv": 513,
+      "declared_header": 0,
+      "parsed_chapters": 500,
+      "description": "CSV声明513章、TXT头声明0章，正文严格行首标题解析为500章。"
+    },
+    {
+      "type": "character_count_method_conflict",
+      "severity": "metadata",
+      "status": "needs_review",
+      "declared_chars_header": 1025901,
+      "measured_chars": 1251378,
+      "non_whitespace_chars": 1051689,
+      "description": "声明字数与UTF-16字符串长度/非空白长度口径不同。"
+    }
+  ],
+  "source_completion": "完结",
+  "source_read_coverage": 1,
+  "training_eligible": false,
+  "status": "completed_with_metadata_note"
+}
