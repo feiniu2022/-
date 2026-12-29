@@ -1,0 +1,33 @@
+{
+  "book_id": "FQ_7674269494105082942",
+  "title": "双修就变强，苦修哪有双修香！",
+  "branch": "batch15-book05-20261229",
+  "branch_head": "628cdd68e1126318bac2632473638834a2fa8708",
+  "status": "needs_revision",
+  "verification_stage": "independent_structure_audit",
+  "source_blob_sha": "4f8f1894074febad8defbb91bede2ee38e3d9425",
+  "source_path": "fulltext/fantasy_brain_玄幻脑洞/09_双修就变强，苦修哪有双修香！_7674269494105082942.txt",
+  "source_read_coverage": 1,
+  "parsed_chapters": 370,
+  "processed_chapters": 370,
+  "failed_chapters": 0,
+  "chapter_card_count": 370,
+  "unique_chapter_id_count": 370,
+  "arc_count": 13,
+  "arc_chapter_ref_count": 370,
+  "missing_chapter_numbers": [],
+  "duplicate_chapter_numbers": [],
+  "empty_chapter_count": 0,
+  "source_refs_missing_visibility": 370,
+  "artifact_path": "books/FQ_7674269494105082942/",
+  "findings": [
+    "上游源blob与fanqie源仓库文件SHA一致。",
+    "chapter_manifest与chapter_cards均370，chapter_id唯一且一一对应，arc refs覆盖370/370；源文覆盖率1.0。",
+    "CSV声明367章而正文解析370章，且字数元数据存在差异，保留completed_with_metadata_note语义。",
+    "章节卡source_refs未提供visibility字段，违反当前隔离元数据要求。",
+    "语义人物/时间线/伏笔抽取未运行或为空，training_eligible=false。"
+  ],
+  "training_eligible": false,
+  "semantic_status": "not_run",
+  "next_action": "补齐visibility、保留元数据差异并重新复核；不能晋级训练库。"
+}
