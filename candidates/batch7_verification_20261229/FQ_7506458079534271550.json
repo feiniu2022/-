@@ -9,7 +9,7 @@
   "source_blob_sha": "7e39fcefb8eb900bc9c5cc5febb38e31c62517ee",
   "source_blob_match": true,
   "distill_branch": "batch7-book05-20261229",
-  "distill_head": "7f9cfe1e7b33aec50c0e438dab71855bafa57baa",
+  "distill_head": "b4b6dcaec128f9770173d175835128ff406d54b6",
   "artifacts": {
     "book_manifest.json": "books/FQ_7506458079534271550/book_manifest.json",
     "chapter_manifest.jsonl": "books/FQ_7506458079534271550/chapter_manifest.jsonl",
@@ -99,6 +99,7 @@
   "notes": [
     "Manifest reports empty_chapters=0; no body emptiness inferred from structural-only cards.",
     "Do not promote to training/RAG.",
-    "Confirmed latest distiller checkpoint: 1803 physical records / 1783 unique (duplicate occurrence count 20)."
+    "Confirmed latest distiller checkpoint: 1803 physical records / 1783 unique (duplicate occurrence count 20).",
+    "Final distiller checkpoint: all four status files are needs_review due duplicate/missing chapter anomalies."
   ]
 }
