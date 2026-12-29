@@ -1,0 +1,67 @@
+{
+  "batch_id": "batch4-verification-20261229",
+  "generated_at": "2026-12-29T10:35:08.750Z",
+  "verification_mode": "independent_structural_and_metadata_audit",
+  "source_repo": "feiniu2022/fanqie-novel-fulltext",
+  "result_repo": "feiniu2022/-",
+  "candidate_books": [
+    {
+      "book_id": "FQ_7654593151348247614",
+      "candidate_branch": "batch4-book01-20261229",
+      "candidate_head": null,
+      "status": "pending_candidate",
+      "training_eligible": false,
+      "semantic_processed": false,
+      "verified": false
+    },
+    {
+      "book_id": "FQ_7616151491132279832",
+      "candidate_branch": "batch4-book02-20261229",
+      "candidate_head": null,
+      "status": "pending_candidate",
+      "training_eligible": false,
+      "semantic_processed": false,
+      "verified": false
+    },
+    {
+      "book_id": "FQ_7612158980839722046",
+      "candidate_branch": "batch4-book03-20261229",
+      "candidate_head": null,
+      "status": "pending_candidate",
+      "training_eligible": false,
+      "semantic_processed": false,
+      "verified": false
+    },
+    {
+      "book_id": "FQ_7414011485757639704",
+      "candidate_branch": "batch4-book04-20261229",
+      "candidate_head": null,
+      "status": "pending_candidate",
+      "training_eligible": false,
+      "semantic_processed": false,
+      "verified": false
+    },
+    {
+      "book_id": "FQ_7363901972950305854",
+      "candidate_branch": "batch4-book05-20261229",
+      "candidate_head": null,
+      "status": "pending_candidate",
+      "training_eligible": false,
+      "semantic_processed": false,
+      "verified": false
+    }
+  ],
+  "counts": {
+    "candidate_books": 5,
+    "artifact_complete": 0,
+    "structural_audit_pass": 0,
+    "verified": 0,
+    "pending": 5,
+    "training_eligible": 0,
+    "all_training_eligible_false": true
+  },
+  "notes": [
+    "Initial verifier checkpoint; candidate branches not all present yet.",
+    "Structural candidate output is not semantic training or human-approved data."
+  ]
+}
