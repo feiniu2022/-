@@ -1,0 +1,61 @@
+{
+  "book_id": "FQ_7654057366010219582",
+  "version": "batch6-structural-v1",
+  "prompt_version": "structural-only-v1",
+  "rights_status": "source_license_requires_review",
+  "training_eligible": false,
+  "semantic_reviewed": false,
+  "catalog_title": "重生后，姐姐非要嫁给我",
+  "source_title": "重生前后，姐姐天天给我找老婆",
+  "author": "城区哲学家",
+  "declared_chapters_csv": 492,
+  "declared_chapters_header": 492,
+  "parsed_chapters": 488,
+  "processed_chapters": 488,
+  "verified_chapters": 0,
+  "failed_chapters": 0,
+  "skipped_chapters": 0,
+  "declared_chars_csv": 1460936,
+  "declared_chars_header": 1208260,
+  "measured_chars": 1460936,
+  "non_whitespace_chars": 1234929,
+  "metadata_conflicts": [
+    {
+      "type": "title_conflict",
+      "catalog_title": "重生后，姐姐非要嫁给我",
+      "source_title": "重生前后，姐姐天天给我找老婆",
+      "status": "title_alias_confirmed"
+    },
+    {
+      "type": "catalog_chapter_count_outdated",
+      "declared_chapters_csv": 492,
+      "parsed_chapters": 488,
+      "missing_declared_chapters": [
+        489,
+        490,
+        491,
+        492
+      ],
+      "status": "metadata_note"
+    },
+    {
+      "type": "character_count_method_conflict",
+      "declared_chars_csv": 1460936,
+      "declared_chars_header": 1208260,
+      "measured_chars": 1460936,
+      "non_whitespace_chars": 1234929,
+      "status": "metadata_note"
+    }
+  ],
+  "missing_chapter_numbers": [
+    489,
+    490,
+    491,
+    492
+  ],
+  "duplicate_chapter_numbers": [],
+  "empty_chapters": [],
+  "source_completion": "serial_snapshot",
+  "source_coverage": 1,
+  "status": "completed_with_metadata_note"
+}
