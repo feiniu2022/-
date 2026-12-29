@@ -1,0 +1,79 @@
+{
+  "batch": "batch6",
+  "verification_branch": "batch6-verification-20261229",
+  "verifier_mode": "independent_structural_audit_only",
+  "generated_at": "2026-12-29T10:56:00Z",
+  "artifact_complete": 5,
+  "structural_audit_pass_count": 5,
+  "verified": 0,
+  "pending": 5,
+  "training_eligible": 0,
+  "semantic_verification_policy": "not_run; structural candidates cannot be promoted without source-grounded semantic review and human approval",
+  "books": [
+    {
+      "book_id": "FQ_7658933299099733017",
+      "status": "completed_with_metadata_note",
+      "structural_audit_pass": true,
+      "parsed_chapters": 283,
+      "processed_chapters": 283,
+      "missing": [],
+      "duplicates": [],
+      "source_coverage": 0.9994046811760758
+    },
+    {
+      "book_id": "FQ_7665161075213487166",
+      "status": "completed_with_metadata_note",
+      "structural_audit_pass": true,
+      "parsed_chapters": 416,
+      "processed_chapters": 416,
+      "missing": [
+        154
+      ],
+      "duplicates": [
+        48
+      ],
+      "source_coverage": 1
+    },
+    {
+      "book_id": "FQ_7584014174808706110",
+      "status": "completed_with_metadata_note",
+      "structural_audit_pass": true,
+      "parsed_chapters": 970,
+      "processed_chapters": 970,
+      "missing": [],
+      "duplicates": [],
+      "source_coverage": 1
+    },
+    {
+      "book_id": "FQ_7654057366010219582",
+      "status": "completed_with_metadata_note",
+      "structural_audit_pass": true,
+      "parsed_chapters": 488,
+      "processed_chapters": 488,
+      "missing": [
+        489,
+        490,
+        491,
+        492
+      ],
+      "duplicates": [],
+      "source_coverage": 1
+    },
+    {
+      "book_id": "FQ_7647038285822299198",
+      "status": "completed_with_metadata_note",
+      "structural_audit_pass": true,
+      "parsed_chapters": 453,
+      "processed_chapters": 453,
+      "missing": [],
+      "duplicates": [],
+      "source_coverage": 1
+    }
+  ],
+  "notes": [
+    "All source_blob_sha values were fetched directly from feiniu2022/fanqie-novel-fulltext main and matched candidate manifests.",
+    "Missing/duplicate chapter numbers are preserved as metadata findings; no chapter content was fabricated.",
+    "All five training_eligible=false due rights review and absence of semantic independent verification/human approval.",
+    "Per-book files live under candidates/batch6_verification_20261229/."
+  ]
+}
