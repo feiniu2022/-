@@ -1,0 +1,30 @@
+{
+  "book_id": "FQ_7662410067341233177",
+  "branch": "batch7-book04-20261229",
+  "source_blob_sha": "622109f1070851bc3bd767426b687af1bc531abf",
+  "prompt_version": "structural-v1",
+  "parser_version": "chapter-regex-v2",
+  "status": "success_structural_candidate",
+  "processed_chapters": 323,
+  "total_chapters": 323,
+  "source_read_coverage": 1,
+  "training_eligible": false,
+  "semantic_reviewed": false,
+  "artifacts_written": [
+    "identity_validation.json",
+    "metadata_audit.json",
+    "book_manifest.json",
+    "chapter_manifest.jsonl",
+    "chapter_cards.jsonl",
+    "stage_cards.jsonl",
+    "story_dna.json",
+    "distillation_report.json",
+    "characters.json",
+    "timeline.json",
+    "foreshadowing.json",
+    "conflicts.json",
+    "style_profile.json",
+    "book_summary.json",
+    "checkpoint.json"
+  ]
+}
