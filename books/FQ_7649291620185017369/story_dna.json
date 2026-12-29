@@ -1,0 +1,137 @@
+{
+  "schema_version": "batch2.story_dna.v1",
+  "generated_at": "2026-12-29",
+  "book_id": "FQ_7649291620185017369",
+  "source_blob_sha": "a603bbda939596f0dc0e712413ffc2e59147fe86",
+  "source_refs": [
+    {
+      "repository": "feiniu2022/fanqie-novel-fulltext",
+      "path": "fulltext/war_都市战神/01_出门捡垃圾，我被美女总裁强推了_7649291620185017369.txt",
+      "ref": "main",
+      "blob_sha": "a603bbda939596f0dc0e712413ffc2e59147fe86",
+      "start_line": 1,
+      "end_line": 16,
+      "char_start": 0,
+      "char_end": 252
+    }
+  ],
+  "metadata": {
+    "title": "流浪两年，我兵王身份曝光了！",
+    "filename_title": "出门捡垃圾，我被美女总裁强推了",
+    "title_aliases": [
+      "出门捡垃圾，我被美女总裁强推了",
+      "流浪两年，我兵王身份曝光了！"
+    ],
+    "author": "花纸桃",
+    "status": "连载",
+    "category": "战神赘婿",
+    "tags": "特种兵",
+    "declared_chapters": 400,
+    "directory_chapters": 398,
+    "parsed_chapters": 400
+  },
+  "dna": {
+    "premise": "林风曾带队执行任务却遭内部出卖，重伤潜回明海后以捡废品度日；一次雨夜救下孟清瑶，身份、旧案与实力逐步重新浮出水面。",
+    "protagonist": {
+      "name": "林风",
+      "role": "重伤退隐的前特战队长、核心视角人物",
+      "evidence": "简介与第1章结构信号",
+      "confidence": "structural_inference"
+    },
+    "setting": [
+      "明海市及都市家族/公司网络",
+      "现代都市与特种兵/武道语境",
+      "后段延伸至米国、拍卖会与跨国势力"
+    ],
+    "genre_signals": [
+      "都市战神",
+      "赘婿/婚约",
+      "特种兵",
+      "身份曝光",
+      "武道升级"
+    ],
+    "central_tension": "林风在身体重伤、身份隐匿与追查背叛真相之间周旋，同时应对孟清瑶婚约关系、都市家族势力及逐步升级的武道和跨国冲突。",
+    "reader_promise": "看一个被当作废人的退隐兵王在都市关系与危险势力中恢复实力、揭开身份并反击对手。",
+    "recurring_motifs": [
+      {
+        "term": "林风",
+        "chapter_occurrence_count": 376
+      },
+      {
+        "term": "孟清瑶",
+        "chapter_occurrence_count": 194
+      },
+      {
+        "term": "明海市",
+        "chapter_occurrence_count": 110
+      },
+      {
+        "term": "杀手",
+        "chapter_occurrence_count": 104
+      },
+      {
+        "term": "枭龙",
+        "chapter_occurrence_count": 99
+      },
+      {
+        "term": "宗师",
+        "chapter_occurrence_count": 82
+      },
+      {
+        "term": "苏家",
+        "chapter_occurrence_count": 80
+      },
+      {
+        "term": "武者",
+        "chapter_occurrence_count": 70
+      },
+      {
+        "term": "医院",
+        "chapter_occurrence_count": 62
+      },
+      {
+        "term": "爷爷",
+        "chapter_occurrence_count": 57
+      },
+      {
+        "term": "化气",
+        "chapter_occurrence_count": 54
+      },
+      {
+        "term": "公司",
+        "chapter_occurrence_count": 35
+      },
+      {
+        "term": "家族",
+        "chapter_occurrence_count": 31
+      },
+      {
+        "term": "妹妹",
+        "chapter_occurrence_count": 29
+      },
+      {
+        "term": "米国",
+        "chapter_occurrence_count": 26
+      }
+    ],
+    "structural_observations": {
+      "chapter_title_count": 400,
+      "first_chapter_title": "龙游浅滩",
+      "last_chapter_title": "极度危险的存在",
+      "fixed_stage_window_size": 20,
+      "stage_count": 20,
+      "directory_declared_chapters": 398
+    }
+  },
+  "provenance": {
+    "method": "source metadata + synopsis + chapter headings + aggregate structural signals",
+    "semantic_model_review": false,
+    "independent_source_review": false,
+    "human_review": false,
+    "copied_long_text": false
+  },
+  "status": "candidate_structural_only",
+  "training_eligible": false,
+  "rights_status": "source_license_requires_review",
+  "next_gate": "independent source-grounded review, then human approval; do not promote to training/RAG"
+}
