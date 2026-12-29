@@ -36,10 +36,9 @@
   "training_eligible": false,
   "status": "completed_with_metadata_note",
   "notes": [
-    "Chapter cards and manifest count 416/416; source blob matches source repository.",
-    "Chapter number 48 is duplicated and 154 is missing; retained as metadata conflict, not repaired.",
-    "Title alias confirmed by source header and filename.",
-    "Rights status requires review; no training eligibility."
+    "Chapter/card counts 416/416 and source blob match.",
+    "Chapter 48 duplicated and chapter 154 missing; retained as explicit conflicts.",
+    "Title alias and declared-vs-measured char mismatch retained; rights status requires review. No semantic verification or human approval."
   ],
-  "verified_at": "2026-12-29T00:00:00Z"
+  "verified_at": "2026-12-29T10:55:00Z"
 }
