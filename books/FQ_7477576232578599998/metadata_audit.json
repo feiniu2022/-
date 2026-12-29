@@ -11,7 +11,7 @@
   "failed_chapters": 0,
   "declared_chars_header": 3150545,
   "measured_chars": 3766756,
-  "non_whitespace_chars": 0,
+  "non_whitespace_chars": 3196494,
   "source_blob": "c897b62e2adfb85b15ce892ed91546299864b899",
   "source_completion": "source_marked_complete",
   "metadata_conflicts": [
@@ -43,5 +43,6 @@
   "duplicate_local_numbers": [],
   "status": "completed_with_metadata_note",
   "training_eligible": false,
-  "semantic_model_reviewed": false
+  "semantic_model_reviewed": false,
+  "metrics_note": "measured_chars uses source content plus 28 chunk-boundary newlines in assembled audit; non_whitespace_chars counts source text non-whitespace and excludes separators."
 }
