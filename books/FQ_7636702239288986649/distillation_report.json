@@ -1,0 +1,54 @@
+{
+  "book_id": "FQ_7636702239288986649",
+  "title": "文字武侠：开局破庙夜会帮主夫人",
+  "source_title": "我能看到所有奇遇",
+  "status": "completed_with_metadata_note",
+  "training_eligible": false,
+  "semantic_status": "not_run",
+  "total_chapters": 752,
+  "processed_chapters": 752,
+  "failed_chapters": 0,
+  "unique_chapters": 752,
+  "duplicate_chapter_numbers": [],
+  "missing_chapter_numbers": [],
+  "arc_count": 26,
+  "source_read_coverage": 1,
+  "source_blob_sha": "91809a601f2876acd066495d3ff5e5f2673dd048",
+  "source_bytes_utf8": 1978017,
+  "metadata_conflicts": [
+    {
+      "type": "title_conflict",
+      "severity": "medium",
+      "status": "needs_review",
+      "catalog_title": "文字武侠：开局破庙夜会帮主夫人",
+      "source_title": "我能看到所有奇遇",
+      "resolution": "保留目录题名与正文头题名，按同一source_blob记录为待核验别名"
+    },
+    {
+      "type": "catalog_chapter_count_outdated",
+      "severity": "medium",
+      "status": "needs_review",
+      "declared_chapters_csv": 749,
+      "declared_chapters_header": 752,
+      "parsed_chapters": 752,
+      "resolution": "以正文严格解析752为索引依据，保留CSV声明749"
+    }
+  ],
+  "files": [
+    "book_manifest.json",
+    "metadata_audit.json",
+    "chapter_cards/*.jsonl",
+    "arc_cards.jsonl",
+    "story_dna.json",
+    "characters.json",
+    "timeline.json",
+    "foreshadowing.json",
+    "conflicts.json",
+    "distillation_report.json"
+  ],
+  "limitations": [
+    "仅完成章节索引和阶段覆盖，未调用语义模型；不得作为训练或偏好数据",
+    "标题与CSV章节数量存在元数据差异，需独立核验"
+  ],
+  "generated_at": "2026-12-29T12:20:23.227Z"
+}
