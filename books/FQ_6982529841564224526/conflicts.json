@@ -1,0 +1,28 @@
+{
+  "book_id": "FQ_6982529841564224526",
+  "conflicts": [
+    {
+      "conflict_id": "FQ_6982529841564224526_META_001",
+      "type": "catalog_vs_header_chapter_count",
+      "declared_csv": 2033,
+      "declared_header": 0,
+      "parsed": 2019,
+      "status": "needs_review"
+    },
+    {
+      "conflict_id": "FQ_6982529841564224526_HEADING_001",
+      "type": "missing_or_duplicate_chapter_numbers",
+      "missing": [
+        795,
+        807,
+        877,
+        1255
+      ],
+      "duplicates": [
+        1636,
+        1922
+      ],
+      "status": "needs_review"
+    }
+  ]
+}
