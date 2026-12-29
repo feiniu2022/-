@@ -1,0 +1,32 @@
+{
+  "book_id": "FQ_7097114126693960704",
+  "conflicts": [
+    {
+      "conflict_id": "FQ_7097114126693960704_META_001",
+      "type": "title_conflict",
+      "catalog_title": "反派：我的弟弟是天选之子",
+      "source_title": "这个反派有点良心，但是不多！",
+      "description": "CSV/file title differs from TXT header title; treated as title alias pending source identity review.",
+      "status": "needs_review"
+    },
+    {
+      "conflict_id": "FQ_7097114126693960704_META_002",
+      "type": "catalog_chapter_count_outdated",
+      "declared_chapters_csv": 2095,
+      "declared_chapters_header": 1221,
+      "parsed_chapters": 2082,
+      "description": "CSV/header chapter counts differ from strict line-start chapter parse.",
+      "status": "needs_review"
+    },
+    {
+      "conflict_id": "FQ_7097114126693960704_META_003",
+      "type": "character_count_method_conflict",
+      "declared_chars": 5137016,
+      "header_chars": 4323513,
+      "measured_chars": 5137070,
+      "non_whitespace_chars": 4434291,
+      "description": "CSV, TXT header and normalized fetched content lengths use different measurement methods.",
+      "status": "needs_review"
+    }
+  ]
+}
