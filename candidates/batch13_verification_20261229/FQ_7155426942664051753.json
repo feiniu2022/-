@@ -1,0 +1,50 @@
+{
+  "book_id": "FQ_7155426942664051753",
+  "candidate_branch": "batch13-book03-20261229",
+  "candidate_head": "4fee8374defd889a0162998d4413a5a4efaa5182",
+  "artifact_root": "distillation/FQ_7155426942664051753",
+  "catalog_title": "从嬴政开始：历代皇帝陆续降临",
+  "source_title": "从嬴政开始：历代君王陆续降临",
+  "source_blob_sha": "546d67e6466bf26328ef7f8d32d12544f170e883",
+  "source_sha_verified": true,
+  "status": "source_conflict",
+  "reason": "标题、CSV/header章节数（513/0/500）和字数口径冲突；结构文件存在但semantic_status=not_run，需元数据复核。",
+  "parsed_chapters": 500,
+  "unique_chapters": 500,
+  "processed_chapters": 500,
+  "failed_chapters": 0,
+  "missing_chapter_numbers": [],
+  "duplicate_chapter_numbers": [],
+  "arc_count": 17,
+  "arc_refs": 500,
+  "arc_unique_refs": 500,
+  "source_coverage": 1,
+  "semantic_status": "not_run",
+  "training_eligible": false,
+  "review_mode": "independent_structural",
+  "checks": {
+    "manifest_exists": true,
+    "chapter_manifest_exists": true,
+    "chapter_cards_exists": true,
+    "arc_cards_exists": true,
+    "book_level_artifacts_exist": true,
+    "chapter_card_jsonl_valid": true,
+    "chapter_manifest_jsonl_valid": true,
+    "chapter_card_count_matches_manifest": true,
+    "chapter_id_set_matches": true,
+    "arc_refs_cover_physical_cards": true,
+    "book_id_isolated": true,
+    "source_blob_matches_source_repo": true,
+    "source_coverage_is_one": true,
+    "training_eligible_false": true
+  },
+  "metadata_conflicts": [
+    "title_conflict",
+    "catalog_chapter_count_outdated",
+    "character_count_method_conflict"
+  ],
+  "notes": [
+    "严格正文章节索引500章与CSV513不同，未补写或推断缺章。",
+    "结构索引不代表内容事实或写作质量。"
+  ]
+}
