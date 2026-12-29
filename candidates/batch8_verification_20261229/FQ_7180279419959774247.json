@@ -1,0 +1,30 @@
+{
+  "book_id": "FQ_7180279419959774247",
+  "branch": null,
+  "branch_head": null,
+  "source_blob_sha": null,
+  "title": null,
+  "source_title": null,
+  "parsed_chapters": null,
+  "processed_chapters": null,
+  "unique_chapters": null,
+  "chapter_cards": null,
+  "stages": null,
+  "missing_chapters": null,
+  "duplicate_chapters": null,
+  "source_read_coverage": 0,
+  "structural_artifacts_present": [],
+  "structural_artifacts_missing": [
+    "candidate branch not present at verification time"
+  ],
+  "semantic_reviewed": false,
+  "human_approved": false,
+  "training_eligible": false,
+  "status": "pending_no_candidate",
+  "verification": [
+    "no batch8-book04-20261229 branch found during two polls"
+  ],
+  "blockers": [
+    "candidate branch/files absent"
+  ]
+}
