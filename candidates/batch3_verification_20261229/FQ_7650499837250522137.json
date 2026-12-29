@@ -1,36 +1,59 @@
 {
   "schema_version": "batch3-book-verification-v1",
   "batch_id": "batch3-20261229",
-  "generated_at": "2026-12-29T07:45:00Z",
+  "generated_at": "2026-12-29T07:55:00Z",
   "verification_branch": "batch3-verification-20261229",
   "book_id": "FQ_7650499837250522137",
   "book_no": 3,
   "catalog_title": "系统想害我，我选择上交国家",
+  "source_title": "系统任务太难？国家：放着我来",
+  "author": "超级吹宝泡泡糖",
   "candidate_branch": "batch3-book03-20261229",
-  "candidate_head": "2827953f422766ed4559e7a63a3c9f5d7d8c7896",
-  "branch_exists": true,
+  "candidate_head": "fc2d71ef6821c626c117d177804229e0fc0f27a9",
+  "source_path": "fulltext/read_urban_brain_都市脑洞/01_系统想害我，我选择上交国家_7650499837250522137.txt",
+  "source_blob_sha": "d1d28bb49e888f819e1c230cd86819e828b307cc",
   "files_present": [
-    "README.md",
-    "candidates/"
-  ],
-  "files_missing": [
     "manifest.json",
     "metadata_audit.json",
+    "identity_validation.json",
     "chapter_manifest.jsonl",
     "chapter_cards.jsonl",
     "stage_cards.jsonl",
     "story_dna.json",
     "checkpoint.json"
   ],
-  "parsed_chapters": null,
-  "processed_chapters": null,
-  "failed_chapters": null,
-  "source_read_coverage": null,
-  "stage_cards": null,
-  "title_alias": null,
-  "metadata_conflicts": null,
+  "files_missing": [],
+  "physical_heading_records": 647,
+  "parsed_chapters": 643,
+  "processed_chapters": 643,
+  "failed_chapters": 0,
+  "skipped_chapters": 4,
+  "source_read_coverage": 1,
+  "stage_cards": 33,
+  "missing_chapter_numbers": [
+    8
+  ],
+  "duplicate_chapter_numbers": [
+    1,
+    180,
+    187,
+    223
+  ],
+  "empty_chapters": [],
+  "title_alias": true,
+  "metadata_conflicts": [
+    "title_conflict",
+    "catalog_chapter_count_outdated",
+    "duplicate_chapter_number",
+    "missing_chapter_number"
+  ],
+  "source_completion": "serial_snapshot",
+  "semantic_source_coverage": 0,
+  "semantic_model_reviewed": false,
+  "independent_reviewed": false,
+  "human_approved": false,
   "structural_audit_pass": false,
-  "verification_status": "pending_candidate_artifacts",
+  "verification_status": "needs_review_structural_only",
   "training_eligible": false,
-  "blocker": "分支有空的candidates目录和README，未发现书籍正式产物，无法核验。"
+  "blocker": "643/643主序列已建结构候选但存在1个缺号、4组重复章号、4条跳过物理记录，标题别名待确认；尚无语义核验。"
 }
