@@ -1,6 +1,6 @@
 {
   "backup_id": "distill-backup-20261229",
-  "updated_at": "2026-12-29T13:30:00Z",
+  "updated_at": "2026-12-29T20:34:00+08:00",
   "repository": "feiniu2022/-",
   "backup_branch": "distill-backup-20261229",
   "previous_backup_commit": "2eff7c76659ae8c7bfd75036e97f407562db72df",
@@ -122,6 +122,19 @@
       "pending_books": [],
       "verification_branch": "batch14-verification-20261229",
       "verification_head": "d72c34ba1f6d020825b63f542953c20ed59205b7"
+    },
+    {
+      "batch_id": "batch15-20261229",
+      "books": 0,
+      "pending_books": [
+        "FQ_7228940788351110182",
+        "FQ_7544766518324644889",
+        "FQ_7097114126693960704",
+        "FQ_7147596144942517284",
+        "FQ_7674269494105082942"
+      ],
+      "verification_branch": null,
+      "verification_head": null
     }
   ],
   "branches": [
@@ -896,7 +909,7 @@
     "independent_verified_books": 0,
     "human_approved_books": 0,
     "training_eligible_books": 0,
-    "pending_books": 11
+    "pending_books": 16
   },
   "pending_books": [
     {
@@ -962,6 +975,36 @@
     {
       "book_id": "FQ_7077546460056652803",
       "reason": "batch12 no usable source artifacts / source unreadable",
+      "status": "parked_pending",
+      "source_blob_sha": "unknown"
+    },
+    {
+      "book_id": "FQ_7228940788351110182",
+      "reason": "batch15 agents hit preview limit before producing artifacts; retry later",
+      "status": "parked_pending",
+      "source_blob_sha": "unknown"
+    },
+    {
+      "book_id": "FQ_7544766518324644889",
+      "reason": "batch15 agents hit preview limit before producing artifacts; retry later",
+      "status": "parked_pending",
+      "source_blob_sha": "unknown"
+    },
+    {
+      "book_id": "FQ_7097114126693960704",
+      "reason": "batch15 agents hit preview limit before producing artifacts; retry later",
+      "status": "parked_pending",
+      "source_blob_sha": "unknown"
+    },
+    {
+      "book_id": "FQ_7147596144942517284",
+      "reason": "batch15 agents hit preview limit before producing artifacts; retry later",
+      "status": "parked_pending",
+      "source_blob_sha": "unknown"
+    },
+    {
+      "book_id": "FQ_7674269494105082942",
+      "reason": "batch15 agents hit preview limit before producing artifacts; retry later",
       "status": "parked_pending",
       "source_blob_sha": "unknown"
     }
