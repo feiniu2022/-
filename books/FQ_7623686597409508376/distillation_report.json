@@ -33,9 +33,23 @@
   "non_whitespace_chars": 1243186,
   "metadata_conflict_count": 5,
   "unresolved_conflicts": 5,
-  "output_files": [],
+  "output_files": [
+    "books/FQ_7623686597409508376/book_manifest.json",
+    "books/FQ_7623686597409508376/metadata_audit.json",
+    "books/FQ_7623686597409508376/chapter_manifest.jsonl",
+    "books/FQ_7623686597409508376/chapter_cards.jsonl",
+    "books/FQ_7623686597409508376/arc_cards.jsonl",
+    "books/FQ_7623686597409508376/story_dna.json",
+    "books/FQ_7623686597409508376/characters.json",
+    "books/FQ_7623686597409508376/timeline.json",
+    "books/FQ_7623686597409508376/foreshadowing.json",
+    "books/FQ_7623686597409508376/conflicts.json",
+    "books/FQ_7623686597409508376/distillation_report.json",
+    "books/FQ_7623686597409508376/README.md"
+  ],
   "generated_at": "2026-12-29",
   "notes": [
     "本批仅机械结构候选；未调用外部模型；不宣称完整语义蒸馏或训练晋级。"
-  ]
+  ],
+  "updated_at": "2026-12-29"
 }
