@@ -51,7 +51,7 @@
   "parsed_vs_declared_coverage": 0.9966832504145937,
   "parser_version": "chapter-regex-v1.0",
   "prompt_version": "structural-index-v1.0",
-  "status": "completed_with_metadata_note",
+  "status": "needs_review",
   "semantic_reviewed": false,
   "independent_verified": false,
   "human_approved": false,
@@ -66,5 +66,7 @@
       "source_title": "剑起白玉京",
       "resolution": "保留catalog_title与source_title，不合并其他书"
     }
-  ]
+  ],
+  "task_status": "needs_review",
+  "review_reason": "duplicate and missing chapter numbers require independent review"
 }
