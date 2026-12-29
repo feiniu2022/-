@@ -1,0 +1,23 @@
+{
+  "book_id": "FQ_7658933299099733017",
+  "status": "completed_with_metadata_note",
+  "identity_status": "confirmed_with_title_alias",
+  "source_blob_sha": "8b7d784a71590fc85cfe60ad56b91c12ad773eb9",
+  "total_chapters": 283,
+  "processed_chapters": 283,
+  "failed_chapters": 0,
+  "stage_count": 10,
+  "chapter_cards_path": "books/FQ_7658933299099733017/chapter_cards.jsonl",
+  "chapter_manifest_path": "books/FQ_7658933299099733017/chapter_manifest.jsonl",
+  "source_coverage": 0.9994046811760758,
+  "model_calls": 0,
+  "semantic_reviewed": false,
+  "independent_verified": false,
+  "human_approved": false,
+  "training_eligible": false,
+  "notes": [
+    "结构索引候选；未复制正文",
+    "标题别名与字数统计差异已记录",
+    "连载快照不推断结局"
+  ]
+}
