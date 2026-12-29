@@ -1,0 +1,38 @@
+{
+  "book_id": "FQ_7681239069396831294",
+  "title": "废土黑作坊：从造一级弹开始",
+  "branch": "batch8-book02-20261229",
+  "source_path": "fulltext/science_科幻末世/01_废土黑作坊：从造一级弹开始_7681239069396831294.txt",
+  "source_blob_sha": "177c52add984d3ecdf4fd84dfa25745f71868f8a",
+  "parsed_chapters": 207,
+  "processed_chapters": 207,
+  "failed_chapters": 0,
+  "chapter_card_count": 207,
+  "stage_card_count": 7,
+  "source_coverage": 1,
+  "declared_chapters": 206,
+  "downloaded_chapters": 207,
+  "metadata_conflicts": [
+    {
+      "type": "catalog_chapter_count_outdated",
+      "declared": 206,
+      "parsed": 207,
+      "downloaded": 207
+    },
+    {
+      "type": "character_count_method_conflict",
+      "declared_chars_csv": 509518,
+      "declared_chars_header": 422422,
+      "measured_chars": 509518
+    }
+  ],
+  "duplicate_chapter_numbers": [],
+  "missing_chapter_numbers": [],
+  "source_completion": "serial_snapshot",
+  "semantic_reviewed": false,
+  "independent_verified": false,
+  "human_approved": false,
+  "training_eligible": false,
+  "status": "completed_with_metadata_note",
+  "safety": "Structural metadata only; no actionable weapon details."
+}
