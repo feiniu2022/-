@@ -1,0 +1,35 @@
+{
+  "batch_id": "batch4-verification-20261229",
+  "verification_mode": "independent_structural_and_metadata_audit",
+  "book_id": "FQ_7616151491132279832",
+  "candidate_branch": "batch4-book2-20261229",
+  "candidate_head": null,
+  "source": {
+    "catalog_title": "持械入宋",
+    "source_title": "持械入宋",
+    "author": "茶根儿",
+    "declared_chapters_csv": 604,
+    "downloaded_chapters": 606,
+    "declared_chars": 2373667,
+    "source_blob_sha": "b29878b166f6742738a7ab4c1a14dd82ea490c04",
+    "source_path": "fulltext/history_历史古代/01_持械入宋_7616151491132279832.txt"
+  },
+  "audit": {
+    "artifact_complete": false,
+    "parsed_chapters": null,
+    "processed_chapters": null,
+    "failed_chapters": null,
+    "missing_chapters": [],
+    "duplicate_chapter_numbers": [],
+    "empty_chapters": [],
+    "source_coverage": null,
+    "metadata_conflicts": [],
+    "status": "pending_candidate"
+  },
+  "semantic_processed": false,
+  "verified": false,
+  "training_eligible": false,
+  "notes": [
+    "Awaiting candidate branch artifacts; structural candidates are not semantic training."
+  ]
+}
