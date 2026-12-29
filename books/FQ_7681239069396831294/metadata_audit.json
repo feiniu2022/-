@@ -1,0 +1,49 @@
+{
+  "book_id": "FQ_7681239069396831294",
+  "catalog_title": "废土黑作坊：从造一级弹开始",
+  "source_title": "废土黑作坊：从造一级弹开始",
+  "author": "狗儿书",
+  "source_path": "fulltext/science_科幻末世/01_废土黑作坊：从造一级弹开始_7681239069396831294.txt",
+  "source_blob_sha": "177c52add984d3ecdf4fd84dfa25745f71868f8a",
+  "declared_chapters_csv": 206,
+  "declared_chapters_header": 206,
+  "downloaded_chapters": 207,
+  "parsed_chapters": 207,
+  "processed_chapters": 207,
+  "failed_chapters": 0,
+  "skipped_chapters": 0,
+  "physical_records": 207,
+  "unique_chapter_numbers": 207,
+  "duplicate_chapter_numbers": [],
+  "missing_chapter_numbers_within_declared_range": [],
+  "declared_chars_csv": 509518,
+  "declared_chars_header": 422422,
+  "measured_chars": 509518,
+  "non_whitespace_chars": 435706,
+  "metadata_conflicts": [
+    {
+      "type": "catalog_chapter_count_outdated",
+      "declared": 206,
+      "parsed": 207,
+      "downloaded": 207
+    },
+    {
+      "type": "character_count_method_conflict",
+      "declared_chars_csv": 509518,
+      "declared_chars_header": 422422,
+      "measured_chars": 509518
+    }
+  ],
+  "source_completion": "serial_snapshot",
+  "identity_status": "confirmed_title_author",
+  "rights_status": "source_license_requires_review",
+  "semantic_status": "structural_index_only",
+  "source_coverage": 1,
+  "training_eligible": false,
+  "status": "completed_with_metadata_note",
+  "notes": [
+    "All detected chapter boundaries indexed.",
+    "No long source passages, dialogue, or actionable technical details copied.",
+    "Independent semantic verification and human approval not performed."
+  ]
+}
