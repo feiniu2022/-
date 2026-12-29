@@ -1,0 +1,47 @@
+{
+  "batch_id": "batch10-20261229",
+  "verification_version": "v1",
+  "training_eligible": false,
+  "verified": 0,
+  "needs_revision": 1,
+  "source_conflict": 3,
+  "failed": 1,
+  "books": [
+    {
+      "book_id": "FQ_7276384138653862966",
+      "status": "source_conflict",
+      "artifacts_present": true,
+      "processed_chapters": 1923,
+      "source_read_coverage": 1
+    },
+    {
+      "book_id": "FQ_7346057588347259929",
+      "status": "source_conflict",
+      "artifacts_present": true,
+      "processed_chapters": 2138,
+      "source_read_coverage": 1
+    },
+    {
+      "book_id": "FQ_6982529841564224526",
+      "status": "failed",
+      "artifacts_present": false,
+      "processed_chapters": 0,
+      "source_read_coverage": 0
+    },
+    {
+      "book_id": "FQ_7434480377638439960",
+      "status": "source_conflict",
+      "artifacts_present": true,
+      "processed_chapters": 634,
+      "source_read_coverage": 1
+    },
+    {
+      "book_id": "FQ_7639662469333388313",
+      "status": "needs_revision",
+      "artifacts_present": true,
+      "processed_chapters": 468,
+      "source_read_coverage": 1
+    }
+  ],
+  "notes": "独立核验只检查结构/元数据/覆盖，不等同语义质量或训练批准。"
+}
