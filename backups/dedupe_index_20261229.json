@@ -1,6 +1,6 @@
 {
   "backup_id": "distill-backup-20261229",
-  "updated_at": "2026-12-29T10:49:30Z",
+  "updated_at": "2026-12-29T10:56:00Z",
   "dedupe_key": "sha256-equivalent Git blob identity where available; otherwise Git commit+path pointer",
   "unique_artifact_groups": [
     {
@@ -282,10 +282,44 @@
       "refs": [
         "batch6-verification-20261229@1201d271d6a56f51a1faf2e8bbec711ccc74cbd5"
       ]
+    },
+    {
+      "group_id": "src-175a176d",
+      "blob_sha": "175a176de99cea4c7cfd48ecf85f9673e5747dac",
+      "book_id": "FQ_7445188900496083992",
+      "refs": [
+        "batch7-book03-20261229@f5e810b28f9af3293368a809ef3f46850457c7af"
+      ]
+    },
+    {
+      "group_id": "src-622109f1",
+      "blob_sha": "622109f1070851bc3bd767426b687af1bc531abf",
+      "book_id": "FQ_7662410067341233177",
+      "refs": [
+        "batch7-book04-20261229@d641e84f3f8d0bcfa82cde964bd294ed8c89ec3f"
+      ]
+    },
+    {
+      "group_id": "src-7e39fcef",
+      "blob_sha": "7e39fcefb8eb900bc9c5cc5febb38e31c62517ee",
+      "book_id": "FQ_7506458079534271550",
+      "refs": [
+        "batch7-book05-20261229@b4b6dcaec128f9770173d175835128ff406d54b6"
+      ]
+    },
+    {
+      "group_id": "qa-summary-7",
+      "blob_sha": null,
+      "book_id": null,
+      "refs": [
+        "batch7-verification-20261229@1dda1ee4c6a47b17bec22295be4be7c0a5475b2a"
+      ]
     }
   ],
   "pending_refs": [
-    "FQ_7363901972950305854@batch4-book05-20261229"
+    "FQ_7363901972950305854@batch4-book05-20261229",
+    "FQ_7077516958534470656@batch7-book01-20261229",
+    "FQ_7382148713285684286@batch7-book02-20261229"
   ],
   "note": "不复制已存在的候选文件；此索引集中记录恢复点、源blob、分支HEAD和待处理书籍。"
 }
