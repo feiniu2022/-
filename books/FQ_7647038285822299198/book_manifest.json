@@ -1,0 +1,39 @@
+{
+  "book_id": "FQ_7647038285822299198",
+  "catalog_title": "三年不圆房，另娶旺夫知青你悔啥",
+  "source_title": "青梅嫌弃我文盲，我转头娶女知青",
+  "source_author": "老五种田",
+  "source_path": "fulltext/farming_都市种田/10_三年不圆房，另娶旺夫知青你悔啥_7647038285822299198.txt",
+  "source_blob_sha": "6c414cdfd00dcb700cc8c7350e149686b4f88291",
+  "declared_chapters": 453,
+  "parsed_chapters": 453,
+  "processed_chapters": 453,
+  "failed_chapters": 0,
+  "skipped_chapters": 0,
+  "unique_chapter_numbers": 453,
+  "missing_chapter_numbers": [],
+  "duplicate_chapter_numbers": [],
+  "empty_chapters": 0,
+  "declared_chars": 922252,
+  "measured_chars": 1044287,
+  "non_whitespace_chars": 945914,
+  "source_completion": "serial_snapshot",
+  "metadata_conflicts": [
+    {
+      "type": "title_alias",
+      "catalog_title": "三年不圆房，另娶旺夫知青你悔啥",
+      "source_title": "青梅嫌弃我文盲，我转头娶女知青",
+      "status": "needs_review"
+    }
+  ],
+  "identity_status": "title_alias; source header retained",
+  "training_eligible": false,
+  "status": "completed_with_metadata_note",
+  "rights_status": "source_repo_license_requires_review",
+  "semantic_review_status": "not_run",
+  "parser_version": "heading-regex-v1",
+  "prompt_version": "structural-index-v1",
+  "chapter_manifest_path": "books/FQ_7647038285822299198/chapter_manifest.jsonl",
+  "chapter_cards_path": "books/FQ_7647038285822299198/chapter_cards.jsonl",
+  "arc_cards_path": "books/FQ_7647038285822299198/arc_cards.jsonl"
+}
