@@ -1,0 +1,59 @@
+{
+  "schema_version": "batch14_independent_verification.v1",
+  "verification_run_id": "batch14_verification_20261229_retry",
+  "generated_at_utc": "2026-12-29",
+  "scope": "independent structural audit only: book identity, source blob, chapter units, duplicate/missing numbering, manifests, arc coverage, source_refs, visibility, and training gate; no semantic approval and no source text reproduction",
+  "book_id": "FQ_7636702239288986649",
+  "candidate_branch": "batch14-book05-20261229",
+  "candidate_commit": "a62b094fdfec58553b5f7f4795c1dd70a57611dc",
+  "source_blob_sha_expected": "91809a601f2876acd066495d3ff5e5f2673dd048",
+  "candidate_paths": {
+    "book_manifest": "books/FQ_7636702239288986649/book_manifest.json",
+    "chapter_manifest": "MISSING (expected books/FQ_7636702239288986649/chapter_manifest.jsonl)",
+    "chapter_cards": "books/FQ_7636702239288986649/chapter_cards/chapter_cards_0001-0100.jsonl … chapter_cards_0701-0752.jsonl",
+    "arc_cards": "books/FQ_7636702239288986649/arc_cards.jsonl"
+  },
+  "checks": {
+    "candidate_status": "completed_with_metadata_note",
+    "manifest_present": true,
+    "manifest_book_id_match": true,
+    "manifest_source_blob_match": true,
+    "chapter_manifest_present": false,
+    "chapter_manifest_records": null,
+    "chapter_cards_present": true,
+    "chapter_cards_records": 752,
+    "chapter_card_chunks": 8,
+    "processed_chapters": 752,
+    "failed_chapters": 0,
+    "duplicate_numbers": [],
+    "missing_numbers": [],
+    "arc_cards_present": true,
+    "arc_count": 26,
+    "arc_chapter_refs": 752,
+    "arc_refs_match_chapter_cards": true,
+    "arc_source_coverage": 1,
+    "source_refs_sample_source_blob_match": true,
+    "visibility_sample": "missing",
+    "training_false_manifest": true,
+    "training_false_cards_sample": true,
+    "source_read_coverage": 1
+  },
+  "metadata_conflicts": [
+    "title_conflict",
+    "catalog_chapter_count_outdated",
+    "missing_chapter_manifest"
+  ],
+  "candidate_status": "completed_with_metadata_note",
+  "verification_status": "needs_revision",
+  "disposition": "hold_structural_only",
+  "semantic_status": "not_run",
+  "human_approval_status": "pending",
+  "training_eligible": false,
+  "notes": [
+    "752 chapter cards are present across eight chunked JSONL files and 26 arcs reference all 752 cards with source_coverage=1.0.",
+    "The expected chapter_manifest.jsonl is absent from the candidate book directory, so chapter-unit offsets/parser evidence cannot be independently checked from the candidate output.",
+    "Catalog declares 749 while the TXT header/parser use 752; title is an alias pair (文字武侠：开局破庙夜会帮主夫人 / 我能看到所有奇遇).",
+    "Observed card samples have matching source blob refs and training_eligible=false; visibility is absent from the observed card/arc schema.",
+    "This remains a structural candidate only; do not promote or merge into training/RAG."
+  ]
+}
