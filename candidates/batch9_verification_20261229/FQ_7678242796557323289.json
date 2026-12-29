@@ -1,0 +1,28 @@
+{
+  "verification_version": "batch9-independent-v1",
+  "checked_at": "2026-12-29T12:30:00Z",
+  "book_id": "FQ_7678242796557323289",
+  "checked_branch": "batch9-book04-20261229",
+  "checked_commit": "dc00e2e62e367c1a1220ac8f13bdf61080795041",
+  "verification_state": "needs_revision",
+  "structural_index_present": true,
+  "parsed_chapters": 225,
+  "processed_chapters": 225,
+  "failed_chapters": 0,
+  "source_read_coverage": 1,
+  "stage_count": 12,
+  "metadata_conflicts": [
+    "catalog title differs from source header title",
+    "declared chars differ from measured chars"
+  ],
+  "semantic_verified_chapters": 0,
+  "independent_verified": false,
+  "human_approved": false,
+  "training_eligible": false,
+  "checks": [
+    "all chapter cards and stages present",
+    "coverage=1.0",
+    "metadata conflicts recorded",
+    "semantic review still required"
+  ]
+}
