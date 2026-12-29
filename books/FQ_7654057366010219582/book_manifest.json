@@ -1,0 +1,63 @@
+{
+  "book_id": "FQ_7654057366010219582",
+  "version": "batch6-structural-v1",
+  "prompt_version": "structural-only-v1",
+  "rights_status": "source_license_requires_review",
+  "training_eligible": false,
+  "semantic_reviewed": false,
+  "book_title": "重生后，姐姐非要嫁给我",
+  "source_title": "重生前后，姐姐天天给我找老婆",
+  "author": "城区哲学家",
+  "source_repository": "feiniu2022/fanqie-novel-fulltext",
+  "source_path": "fulltext/farming_都市种田/07_重生后，姐姐非要嫁给我_7654057366010219582.txt",
+  "source_blob": "7cf8d46b4d713c04b71c08b00940d548791a7bfe",
+  "file_size_chars": 1460936,
+  "source_chars": 1460936,
+  "declared_chapters": 492,
+  "parsed_chapters": 488,
+  "processed_chapters": 488,
+  "failed_chapters": 0,
+  "skipped_chapters": 0,
+  "missing_chapter_numbers": [
+    489,
+    490,
+    491,
+    492
+  ],
+  "duplicate_chapter_numbers": [],
+  "empty_chapters": [],
+  "arc_count": 17,
+  "source_completion": "serial_snapshot",
+  "status": "completed_with_metadata_note",
+  "metadata_conflicts": [
+    {
+      "type": "title_conflict",
+      "catalog_title": "重生后，姐姐非要嫁给我",
+      "source_title": "重生前后，姐姐天天给我找老婆",
+      "status": "title_alias_confirmed"
+    },
+    {
+      "type": "catalog_chapter_count_outdated",
+      "declared_chapters_csv": 492,
+      "parsed_chapters": 488,
+      "missing_declared_chapters": [
+        489,
+        490,
+        491,
+        492
+      ],
+      "status": "metadata_note"
+    },
+    {
+      "type": "character_count_method_conflict",
+      "declared_chars_csv": 1460936,
+      "declared_chars_header": 1208260,
+      "measured_chars": 1460936,
+      "non_whitespace_chars": 1234929,
+      "status": "metadata_note"
+    }
+  ],
+  "checkpoint_key": "FQ_7654057366010219582:7cf8d46b4d713c04b71c08b00940d548791a7bfe:batch6-structural-v1",
+  "created_at": "2026-12-29T10:47:41.095Z",
+  "updated_at": "2026-12-29T10:47:41.095Z"
+}
