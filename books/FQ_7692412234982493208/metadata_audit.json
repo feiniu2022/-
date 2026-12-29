@@ -1,0 +1,32 @@
+{
+  "book_id": "FQ_7692412234982493208",
+  "catalog_title": "恐怖游戏：开局皮嫁骨吓哭全球！",
+  "source_title": "皮嫁骨！三世镜！天拜我！烂肉佛",
+  "author": "芝士黑桃",
+  "declared_chapters": 264,
+  "parsed_chapters": 264,
+  "processed_chapters": 264,
+  "failed_chapters": 0,
+  "duplicate_chapters": [
+    119,
+    120,
+    209
+  ],
+  "missing_chapters": [
+    225,
+    226,
+    227
+  ],
+  "declared_chars_csv": 972738,
+  "declared_chars_header": 840649,
+  "measured_chars": 972738,
+  "non_whitespace_chars": 855322,
+  "metadata_conflicts": [
+    "目录/文件标题与TXT头标题不同：文件名为恐怖游戏：开局皮嫁骨吓哭全球！，TXT头为皮嫁骨！三世镜！天拜我！烂肉佛",
+    "CSV声明字数972738与TXT头字数840649/实测字符数不一致"
+  ],
+  "source_completion": "serial_snapshot",
+  "training_eligible": false,
+  "status": "completed_with_metadata_note",
+  "semantic_status": "not_run"
+}
