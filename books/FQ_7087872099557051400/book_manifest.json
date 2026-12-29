@@ -157,13 +157,16 @@
   "prompt_version": "structural-index-v1",
   "semantic_status": "not_run",
   "training_eligible": false,
-  "status": "completed_with_metadata_note",
+  "status": "needs_review",
   "source_coverage": 1,
   "metadata_conflicts": [
     "catalog/file title alias differs from TXT header title",
     "CSV declared chapter count 5191 differs from parsed physical heading count 5193",
     "TXT header chapter count 3811 differs from parsed physical heading count 5193",
-    "serial snapshot; no final completion inferred"
+    "serial snapshot; no final completion inferred",
+    "chapter number gaps/duplicate heading groups require review"
   ],
-  "generated_at": "2026-12-29T19:12:36.180Z"
+  "generated_at": "2026-12-29T19:12:36.180Z",
+  "review_required": true,
+  "review_reason": "24 missing chapter numbers and 27 duplicate chapter-number groups; no auto repair"
 }
