@@ -1,0 +1,55 @@
+{
+  "batch_id": "batch2-20261229",
+  "status": "verification_complete_structural_only",
+  "training_eligible": false,
+  "source_repository": "feiniu2022/fanqie-novel-fulltext",
+  "result_repository": "feiniu2022/-",
+  "books": [
+    {
+      "book_id": "FQ_7670623561408597016",
+      "status": "verified_structural_with_title_alias",
+      "declared_chapters": 280,
+      "parsed_chapters": 280,
+      "missing_chapters": 0,
+      "duplicate_groups": 0,
+      "training_eligible": false
+    },
+    {
+      "book_id": "FQ_7646327973087300670",
+      "status": "verified_structural_with_malformed_headings",
+      "declared_chapters": 412,
+      "parsed_chapters": 412,
+      "missing_chapters": 0,
+      "duplicate_groups": 0,
+      "training_eligible": false
+    },
+    {
+      "book_id": "FQ_7189544077984009277",
+      "status": "needs_review_metadata_conflict",
+      "declared_chapters": 2076,
+      "parsed_chapters": 2565,
+      "missing_chapters": 1,
+      "duplicate_groups": 0,
+      "training_eligible": false
+    },
+    {
+      "book_id": "FQ_7649291620185017369",
+      "status": "verified_structural_with_metadata_note",
+      "declared_chapters": 398,
+      "parsed_chapters": 400,
+      "missing_chapters": 0,
+      "duplicate_groups": 0,
+      "training_eligible": false
+    },
+    {
+      "book_id": "FQ_7609931463961627710",
+      "status": "verified_structural_with_title_alias",
+      "declared_chapters": 847,
+      "parsed_chapters": 847,
+      "missing_chapters": 0,
+      "duplicate_groups": 0,
+      "training_eligible": false
+    }
+  ],
+  "note": "核验只确认身份/章节/来源覆盖，不代表文学语义质量；所有书仍需语义复核、独立复核和人工批准。"
+}
