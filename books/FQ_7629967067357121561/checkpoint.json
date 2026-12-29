@@ -1,0 +1,53 @@
+{
+  "book_id": "FQ_7629967067357121561",
+  "status": "needs_review_metadata_conflict",
+  "source_read_coverage": 1,
+  "parsed_chapters": 532,
+  "unique_chapter_numbers": 528,
+  "chapter_cards": 532,
+  "stage_cards": 18,
+  "failed_chapters": 0,
+  "missing_chapters": [
+    220,
+    221,
+    222,
+    532
+  ],
+  "duplicate_chapters": [
+    {
+      "chapter_no": 210,
+      "physical_sequence_indices": [
+        210,
+        220
+      ]
+    },
+    {
+      "chapter_no": 211,
+      "physical_sequence_indices": [
+        211,
+        221
+      ]
+    },
+    {
+      "chapter_no": 212,
+      "physical_sequence_indices": [
+        212,
+        222
+      ]
+    },
+    {
+      "chapter_no": 489,
+      "physical_sequence_indices": [
+        489,
+        498
+      ]
+    }
+  ],
+  "empty_chapters": [],
+  "semantic_model_reviewed": false,
+  "independent_reviewed": false,
+  "training_eligible": false,
+  "source_blob_sha": "e517a3656fa1c014a735a04e787cc3750188309e",
+  "branch": "batch8-book05-20261229",
+  "prompt_version": "batch8-structural-v1"
+}

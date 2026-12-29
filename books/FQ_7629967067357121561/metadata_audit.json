@@ -1,0 +1,95 @@
+{
+  "book_id": "FQ_7629967067357121561",
+  "catalog_title": "死亡列车：开局SSS级天赋！",
+  "source_title": "这个SSS级天赋我真绷不住了！",
+  "author": "番茄酱油紫菜汤",
+  "category": "science_科幻末世",
+  "source_path": "fulltext/science_科幻末世/08_死亡列车：开局SSS级天赋！_7629967067357121561.txt",
+  "source_blob_sha": "e517a3656fa1c014a735a04e787cc3750188309e",
+  "source_chars_declared": 1138719,
+  "source_chars_measured": 1320542,
+  "source_chars_non_whitespace": 1167460,
+  "declared_chapters_csv": 532,
+  "declared_chapters_header": 532,
+  "parsed_chapters": 532,
+  "processed_chapters": 532,
+  "unique_chapter_numbers": 528,
+  "failed_chapters": 0,
+  "missing_chapter_numbers": [
+    220,
+    221,
+    222,
+    532
+  ],
+  "duplicate_chapter_numbers": [
+    {
+      "chapter_no": 210,
+      "physical_sequence_indices": [
+        210,
+        220
+      ]
+    },
+    {
+      "chapter_no": 211,
+      "physical_sequence_indices": [
+        211,
+        221
+      ]
+    },
+    {
+      "chapter_no": 212,
+      "physical_sequence_indices": [
+        212,
+        222
+      ]
+    },
+    {
+      "chapter_no": 489,
+      "physical_sequence_indices": [
+        489,
+        498
+      ]
+    }
+  ],
+  "empty_chapters": [],
+  "source_completion": "serial_snapshot",
+  "title_alias": true,
+  "rights_note": "来源仓库 LICENSE 声明需保留来源与作者信息；仍需人工复核训练使用范围",
+  "distillation_mode": "structural_index_only",
+  "semantic_model_reviewed": false,
+  "independent_reviewed": false,
+  "human_approved": false,
+  "training_eligible": false,
+  "status": "needs_review_metadata_conflict",
+  "prompt_version": "batch8-structural-v1",
+  "metadata_conflicts": [
+    {
+      "type": "title_conflict",
+      "catalog_title": "死亡列车：开局SSS级天赋！",
+      "source_title": "这个SSS级天赋我真绷不住了！",
+      "resolution": "recorded_as_title_alias"
+    },
+    {
+      "type": "duplicate_chapter_number",
+      "chapter_numbers": [
+        210,
+        211,
+        212,
+        489
+      ],
+      "resolution": "preserved_physical_records_needs_review"
+    },
+    {
+      "type": "missing_chapter_number",
+      "chapter_numbers": [
+        220,
+        221,
+        222,
+        532
+      ],
+      "resolution": "not_filled"
+    }
+  ],
+  "source_completion_note": "TXT header marks 连载; no final outcome inferred.",
+  "source_read_coverage": 1
+}

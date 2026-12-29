@@ -1,0 +1,59 @@
+{
+  "book_id": "FQ_7629967067357121561",
+  "status": "needs_review_metadata_conflict",
+  "distillation_mode": "structural_index_only",
+  "source_read_coverage": 1,
+  "source_chars_measured": 1320542,
+  "source_chars_non_whitespace": 1167460,
+  "declared_chapters": 532,
+  "physical_chapters": 532,
+  "unique_chapters": 528,
+  "chapter_cards": 532,
+  "stage_cards": 18,
+  "failed_chapters": 0,
+  "missing_chapter_numbers": [
+    220,
+    221,
+    222,
+    532
+  ],
+  "duplicate_chapter_numbers": [
+    {
+      "chapter_no": 210,
+      "physical_sequence_indices": [
+        210,
+        220
+      ]
+    },
+    {
+      "chapter_no": 211,
+      "physical_sequence_indices": [
+        211,
+        221
+      ]
+    },
+    {
+      "chapter_no": 212,
+      "physical_sequence_indices": [
+        212,
+        222
+      ]
+    },
+    {
+      "chapter_no": 489,
+      "physical_sequence_indices": [
+        489,
+        498
+      ]
+    }
+  ],
+  "semantic_model_reviewed": false,
+  "independent_reviewed": false,
+  "human_approved": false,
+  "training_eligible": false,
+  "notes": [
+    "仅生成结构索引候选，未调用真实模型",
+    "书名为目录别名，TXT正文标题已记录",
+    "连载快照不推断最终结局"
+  ]
+}
