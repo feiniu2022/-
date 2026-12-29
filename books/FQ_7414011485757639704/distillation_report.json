@@ -1,0 +1,30 @@
+{
+  "book_id": "FQ_7414011485757639704",
+  "title": "冒姓琅琊",
+  "source_repo": "feiniu2022/fanqie-novel-fulltext",
+  "source_path": "fulltext/history_历史古代/03_冒姓琅琊_7414011485757639704.txt",
+  "source_blob_sha": "1bdaa399a3ea8d37f3ff37350ca80f8aa7a02fe9",
+  "branch": "batch4-book04-20261229",
+  "parser_version": "heading-line-v2",
+  "prompt_version": "structural-index-v1",
+  "source_chars": 1850025,
+  "non_whitespace_chars": 1660707,
+  "declared_chapters": 529,
+  "parsed_chapters": 529,
+  "processed_chapters": 529,
+  "failed_chapters": 0,
+  "missing_chapters": [],
+  "duplicate_chapters": [],
+  "chapter_coverage": 1,
+  "source_read_coverage": 1,
+  "stage_count": 18,
+  "model_calls": 0,
+  "structural_only": true,
+  "semantic_reviewed": false,
+  "training_eligible": false,
+  "status": "completed_with_metadata_note",
+  "limitations": [
+    "未调用真实模型，章节卡仅含标题、边界、来源引用；需后续独立语义核验。",
+    "连载快照，不推断最终结局。"
+  ]
+}
