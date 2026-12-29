@@ -1,0 +1,28 @@
+{
+  "batch_id": "batch7",
+  "book_id": "FQ_7382148713285684286",
+  "book_title": "凡人仙葫",
+  "source_title": "灵葫芦修仙记",
+  "author": "西门卧雪",
+  "verification_mode": "independent_structural_audit",
+  "source_path": "fulltext/oriental_东方玄幻/04_凡人仙葫_7382148713285684286.txt",
+  "source_blob_sha": "f0a0a8922a52d6069a381acc170e526fa7c7f6b7",
+  "source_blob_match": true,
+  "distill_branch": "batch7-book02-20261229",
+  "distill_branch_exists": false,
+  "artifacts": {},
+  "catalog": {
+    "declared_chapters_csv": 1865,
+    "declared_chars_csv": 5378362
+  },
+  "semantic_reviewed": false,
+  "independent_semantic_verified": false,
+  "human_approved": false,
+  "training_eligible": false,
+  "structural_audit_pass": false,
+  "status": "pending_distiller_output",
+  "blockers": [
+    "Distiller branch not yet present on GitHub; no book_manifest/chapter_manifest/chapter_cards available to audit.",
+    "Do not infer processed counts from catalog metadata."
+  ]
+}
