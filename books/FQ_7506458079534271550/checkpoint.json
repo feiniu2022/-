@@ -6,7 +6,7 @@
   "source_blob_sha": "7e39fcefb8eb900bc9c5cc5febb38e31c62517ee",
   "parser_version": "chapter-regex-v1.0",
   "prompt_version": "structural-index-v1.0",
-  "status": "completed_with_metadata_note",
+  "status": "needs_review",
   "parsed_chapters": 1803,
   "processed_chapters": 1803,
   "failed_chapters": 0,
@@ -28,5 +28,7 @@
     "book_summary.json",
     "checkpoint.json"
   ],
-  "training_eligible": false
+  "training_eligible": false,
+  "task_status": "needs_review",
+  "review_reason": "duplicate and missing chapter numbers require independent review"
 }
