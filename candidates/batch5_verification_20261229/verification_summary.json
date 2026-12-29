@@ -5,7 +5,7 @@
   "role": "independent_structural_verification",
   "training_eligible": false,
   "semantic_review": false,
-  "status": "partial_candidates_verified",
+  "status": "completed_structural_verification_hold",
   "books": [
     {
       "book_id": "FQ_7694087107047869465",
@@ -30,7 +30,20 @@
       "batch_slot": "batch5-book02",
       "title": "哈哈哈，大明",
       "candidate_branch": "batch5-book02-20261229",
-      "verification_status": "pending"
+      "verification_status": "structural_verified_hold",
+      "stats": {
+        "chapters": "908/908",
+        "failed": 0,
+        "missing": 0,
+        "duplicates": 0,
+        "empty": 0,
+        "volumes": 10,
+        "volume_resets": 10,
+        "arcs": 31,
+        "semantic_reviewed": 0,
+        "training_eligible": false,
+        "commit": "73b01d96798da533050703f4b7ccb9795d2c4181"
+      }
     },
     {
       "book_id": "FQ_7623459019432152089",
@@ -106,6 +119,7 @@
     "No training/RAG promotion is allowed in this batch.",
     "Numbers will be populated only from committed candidate manifests; no oral progress is accepted."
   ],
-  "completed_count": 4,
-  "pending_count": 1
+  "completed_count": 5,
+  "pending_count": 0,
+  "final_verdict": "All five candidates have independently verified source/structural coverage. All remain structural-only; none is semantic-reviewed, human-approved, promoted, or training-eligible."
 }
