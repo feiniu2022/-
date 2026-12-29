@@ -9,7 +9,7 @@
   "source_blob_sha": "175a176de99cea4c7cfd48ecf85f9673e5747dac",
   "source_blob_match": true,
   "distill_branch": "batch7-book03-20261229",
-  "distill_head": "175a1d8b433aff46a7017aa7ef77ac1811a0a857",
+  "distill_head": "f5e810b28f9af3293368a809ef3f46850457c7af",
   "artifacts": {
     "book_manifest.json": "books/FQ_7445188900496083992/book_manifest.json",
     "chapter_manifest.jsonl": "books/FQ_7445188900496083992/chapter_manifest.jsonl",
@@ -18,7 +18,8 @@
     "identity_validation.json": "books/FQ_7445188900496083992/identity_validation.json",
     "metadata_audit.json": "books/FQ_7445188900496083992/metadata_audit.json",
     "story_dna.json": "books/FQ_7445188900496083992/story_dna.json",
-    "distillation_report.json": "books/FQ_7445188900496083992/distillation_report.json"
+    "distillation_report.json": "books/FQ_7445188900496083992/distillation_report.json",
+    "checkpoint.json": "books/FQ_7445188900496083992/checkpoint.json"
   },
   "counts": {
     "declared_chapters_csv": 2504,
@@ -39,7 +40,7 @@
       1947,
       2026
     ],
-    "missing_chapter_numbers": [
+    "missing_chapter_numbers_within_declared_range": [
       163,
       611,
       1047,
@@ -47,30 +48,10 @@
       1677,
       1775,
       2062,
-      2428,
-      2505,
-      2506,
-      2507,
-      2508,
-      2509,
-      2510,
-      2511,
-      2512,
-      2513,
-      2514,
-      2515,
-      2516,
-      2517,
-      2518,
-      2519,
-      2520,
-      2521,
-      2522,
-      2523,
-      2524,
-      2525,
-      2526,
-      2527
+      2428
+    ],
+    "out_of_declared_range": [
+      2528
     ],
     "empty_chapters": 0,
     "stage_cards": 84,
@@ -91,6 +72,13 @@
       "declared_chars_csv": 6369929,
       "declared_chars_header": 5301118,
       "measured_chars": 6369928
+    },
+    {
+      "type": "out_of_declared_range",
+      "declared_chapters": 2504,
+      "extra_chapters": [
+        2528
+      ]
     }
   ],
   "identity_status": "identity_confirmed_with_title_alias",
@@ -103,7 +91,7 @@
   "structural_audit_pass": false,
   "status": "needs_review",
   "blockers": [
-    "Duplicate chapter number groups and missing chapter numbers prevent structural completion.",
+    "Duplicate chapter number groups and 8 missing chapter numbers within declared 1..2504 plus extra chapter 2528 prevent structural completion.",
     "Title alias confirmed by same book_id but source title differs from catalog title.",
     "All chapter cards are structural_index_only with semantic extraction pending.",
     "Rights status requires independent review."
