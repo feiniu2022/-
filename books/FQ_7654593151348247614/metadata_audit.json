@@ -1,0 +1,30 @@
+{
+  "schema_version": "metadata_audit.v1",
+  "book_id": "FQ_7654593151348247614",
+  "catalog_title": "人在诡异，靠第四天灾登顶至高",
+  "source_title": "邪神懵了：这群玩家比我还诡异？",
+  "author": "我时糕手",
+  "declared_chapters_csv": 519,
+  "declared_chapters_header": 522,
+  "parsed_chapters": 522,
+  "processed_chapters": 522,
+  "failed_chapters": 0,
+  "skipped_chapters": 0,
+  "declared_chars": 1125376,
+  "measured_chars": 1328089,
+  "non_whitespace_chars": 1153502,
+  "source_blob_sha": "8822799fc735364bada8848c51b870aa989b096d",
+  "metadata_conflicts": [
+    {
+      "type": "title_conflict",
+      "catalog_title": "人在诡异，靠第四天灾登顶至高",
+      "source_title": "邪神懵了：这群玩家比我还诡异？",
+      "status": "needs_review"
+    }
+  ],
+  "source_completion": "serial_snapshot",
+  "training_eligible": false,
+  "status": "completed_with_metadata_note",
+  "semantic_status": "needs_model_review",
+  "note": "全文结构索引完整；仅保存结构候选，不复制原文。"
+}
