@@ -1,20 +1,66 @@
 {
-  "id": "FQ_7609931463961627710",
-  "title": "一心求死，反倒成为千古一帝？",
-  "source_sha": "511b0e7568b39180a57b53bcca81f107523e321c",
-  "declared": 847,
-  "parsed": 847,
-  "missing": [],
-  "duplicates": [],
-  "status": "verified_structural_with_title_alias",
-  "notes": [
-    "文件名/TXT头书名别名",
-    "连载快照",
-    "semantic_review_pending"
+  "schema_version": "book_verification.v1",
+  "verification_run_id": "batch2_verification_20261229",
+  "source_repository": "feiniu2022/fanqie-novel-fulltext",
+  "source_ref": "main",
+  "candidate_repository": "feiniu2022/-",
+  "target_branch": "batch2-verification-20261229",
+  "training_eligible": false,
+  "book_id": "FQ_7609931463961627710",
+  "identity": {
+    "catalog_title": "一心求死，反倒成为千古一帝？",
+    "source_title": "怼父皇，打皇兄，有本事赐死我",
+    "author": "me小气猪",
+    "source_path": "fulltext/history2_历史脑洞/08_一心求死，反倒成为千古一帝？_7609931463961627710.txt",
+    "source_blob_sha": "511b0e7568b39180a57b53bcca81f107523e321c",
+    "source_blob_size_bytes": 6106503,
+    "source_line_count": 155642,
+    "source_char_length_utf16": 2164643
+  },
+  "source": {
+    "status": "连载",
+    "header_chapters": 847,
+    "parsed_physical_chapters": 847,
+    "chapter_number_range": "1-847",
+    "missing_numbers": [],
+    "duplicate_numbers": [],
+    "raw_heading_scan_count": 847,
+    "raw_heading_duplicate_numbers": [],
+    "raw_duplicate_note": "",
+    "nonempty_physical_chapters": 847,
+    "source_identity_match": true,
+    "source_blob_match": true,
+    "source_coverage": "full source read via GitHub connector",
+    "source_end_evidence": "ends at declared/source final chapter; no higher heading"
+  },
+  "candidate": {
+    "branch": "batch2-book05-20261229",
+    "commit": "609017fe2d73b77c3fc7af3080f1273093009aed",
+    "paths": [
+      "books/FQ_7609931463961627710/chapter_cards.jsonl",
+      "books/FQ_7609931463961627710/manifest.json",
+      "books/FQ_7609931463961627710/identity_validation.json",
+      "books/FQ_7609931463961627710/checkpoint.json"
+    ],
+    "structural_coverage": "847/847",
+    "chapter_card_count": 847,
+    "stage_card_count": 43,
+    "source_primary_audited": 0,
+    "independent_reviewed": 0,
+    "human_approved": false,
+    "candidate_label": "complete_candidate (structural only)",
+    "training_eligible": false
+  },
+  "completion_label_audit": {
+    "candidate_label": "complete_candidate (structural only)",
+    "structural_integrity": "contiguous 1-847; all physical bodies nonempty",
+    "label_is_safe": true,
+    "semantic_completion_claim": false
+  },
+  "metadata_conflicts": [
+    "filename/catalog title differs from TXT header title",
+    "numeric book_id in header normalized to FQ_ alias"
   ],
-  "verification_scope": "identity and chapter structure only",
-  "semantic_reviewed": false,
-  "independent_reviewed": false,
-  "human_approved": false,
-  "training_eligible": false
+  "disposition": "hold_structural_only",
+  "verdict": "Identity and physical structure match 847 chapters. Source is serial; do not infer final completion. Semantic review and approval remain pending."
 }
