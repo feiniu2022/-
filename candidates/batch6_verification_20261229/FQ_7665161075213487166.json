@@ -1,0 +1,45 @@
+{
+  "book_id": "FQ_7665161075213487166",
+  "batch_label": "batch6-book02",
+  "title": "重生之我卖的真是高压锅",
+  "source_title": "开局一口高压锅，我成了全球霸主",
+  "author": "v桔梗",
+  "source_blob_sha": "3492346c57ae55fb5bb914d7e22dde43eb6ab256",
+  "candidate_branch": "batch6-book02-20261229",
+  "candidate_head": "a6d4223cc4e4904cd6137fa78f0289b0364fcd73",
+  "declared_chapters_csv": 413,
+  "declared_chapters_header": 416,
+  "parsed_chapters": 416,
+  "processed_chapters": 416,
+  "chapter_card_count": 416,
+  "failed_chapters": 0,
+  "empty_chapters": [],
+  "missing_chapter_numbers": [
+    154
+  ],
+  "duplicate_chapter_numbers": [
+    {
+      "chapter_no": 48,
+      "count": 2
+    }
+  ],
+  "source_coverage": 1,
+  "title_alias": true,
+  "metadata_conflicts": [
+    "title_alias",
+    "chapter_count_mismatch",
+    "declared_chars_mismatch"
+  ],
+  "structural_audit_pass": true,
+  "semantic_verified": false,
+  "human_approved": false,
+  "training_eligible": false,
+  "status": "completed_with_metadata_note",
+  "notes": [
+    "Chapter cards and manifest count 416/416; source blob matches source repository.",
+    "Chapter number 48 is duplicated and 154 is missing; retained as metadata conflict, not repaired.",
+    "Title alias confirmed by source header and filename.",
+    "Rights status requires review; no training eligibility."
+  ],
+  "verified_at": "2026-12-29T00:00:00Z"
+}
