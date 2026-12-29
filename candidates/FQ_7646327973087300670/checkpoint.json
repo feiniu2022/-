@@ -1,0 +1,41 @@
+{
+  "schema_version": "batch2-checkpoint-v1",
+  "book_id": "FQ_7646327973087300670",
+  "branch": "batch2-book02-20261229",
+  "source_repository": "feiniu2022/fanqie-novel-fulltext",
+  "source_ref": "main",
+  "source_path": "fulltext/read_urban_daily_都市日常/01_公安局长之扫黑风暴_7646327973087300670.txt",
+  "source_blob_sha": "c45a71e46dbcfff232a982d3c4ac9e68f0df0418",
+  "requested_ranges": [
+    {
+      "start_line": 1,
+      "end_line": 50000,
+      "actual_end_line": 31185,
+      "returned_char_count": 937990
+    }
+  ],
+  "declared_chapters": 412,
+  "parsed_chapters": 412,
+  "chapter_manifest_count": 412,
+  "phase_card_count": 21,
+  "source_line_count": 31185,
+  "source_char_count": 937990,
+  "source_end_chapter": 412,
+  "absent_in_snapshot": [
+    "413+"
+  ],
+  "title_suffix_exceptions": [
+    233,
+    234
+  ],
+  "coverage": {
+    "chapters": "1-412 contiguous",
+    "nonempty_chapters": 412,
+    "source_primary_audited_count": 0
+  },
+  "status": "completed_structural_needs_model_review",
+  "semantic_model_reviewed": false,
+  "independent_review_status": "pending",
+  "training_eligible": false,
+  "next_step": "independent source-grounded semantic review; preserve candidates and do not promote"
+}

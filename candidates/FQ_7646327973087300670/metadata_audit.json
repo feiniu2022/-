@@ -1,0 +1,67 @@
+{
+  "schema_version": "batch2-source-audit-v1",
+  "book_id": "FQ_7646327973087300670",
+  "source_snapshot": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_urban_daily_都市日常/01_公安局长之扫黑风暴_7646327973087300670.txt",
+    "blob_sha": "c45a71e46dbcfff232a982d3c4ac9e68f0df0418",
+    "requested_ranges": [
+      {
+        "start_line": 1,
+        "end_line": 50000,
+        "actual_end_line": 31185,
+        "returned_char_count": 937990
+      }
+    ],
+    "source_line_count": 31185,
+    "source_char_count": 937990
+  },
+  "header_metadata": {
+    "title": "公安局长之扫黑风暴",
+    "author": "南至",
+    "book_id_raw": "7646327973087300670",
+    "status": "连载",
+    "rating": "9.2",
+    "declared_word_count": "856977",
+    "declared_chapters": 412,
+    "category": "都市日常",
+    "tags": "特种兵",
+    "in_read": "74.1万人在读"
+  },
+  "parse_audit": {
+    "parser_version": "chapter-heading-v2",
+    "heading_pattern": "^第\\\\s*(\\\\d+)\\\\s*章?\\\\s*",
+    "parsed_chapters": 412,
+    "expected_chapters": 412,
+    "chapter_numbers_first": 1,
+    "chapter_numbers_last": 412,
+    "missing_chapters": [],
+    "duplicate_chapter_numbers": [],
+    "contiguous_1_to_412": true,
+    "title_suffix_exceptions": [
+      233,
+      234
+    ],
+    "nonempty_chapters": 412,
+    "trailing_nonchapter_chars": 0,
+    "source_ended_after_chapter": 412,
+    "source_end_evidence": "No chapter heading >412 found in fetched source; file ends after CH412 heading/body."
+  },
+  "absence_check": {
+    "requested_chapter_range": "1-412",
+    "absent_in_snapshot": [
+      "413+"
+    ],
+    "evidence": "Fetched source ended after CH412; no 第413章 or higher heading exists.",
+    "do_not_extrapolate": true
+  },
+  "status": {
+    "structural_status": "complete_structural_needs_model_review",
+    "source_primary_audited_count": 0,
+    "semantic_model_reviewed": false,
+    "independent_review_status": "pending",
+    "training_eligible": false,
+    "rights_status": "unverified"
+  }
+}

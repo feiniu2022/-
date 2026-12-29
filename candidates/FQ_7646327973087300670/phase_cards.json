@@ -1,0 +1,1567 @@
+{
+  "schema_version": "batch2-phase-cards-v1",
+  "book_id": "FQ_7646327973087300670",
+  "source_blob_sha": "c45a71e46dbcfff232a982d3c4ac9e68f0df0418",
+  "phase_card_count": 21,
+  "windowing": {
+    "method": "fixed_20_chapter_windows",
+    "final_window": "truncated_to_source_end"
+  },
+  "training_eligible": false,
+  "semantic_model_reviewed": false,
+  "phase_cards": [
+    {
+      "phase_id": "P01",
+      "chapter_range": {
+        "start": 1,
+        "end": 20
+      },
+      "chapter_ids": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20
+      ],
+      "title_first": "县长之死",
+      "title_last": "灭口",
+      "source_offsets": {
+        "start_line": 18,
+        "end_line": 1765,
+        "start_char": 285,
+        "end_char_exclusive": 46576
+      },
+      "stats": {
+        "chapter_count": 20,
+        "total_span_chars": 46291,
+        "total_body_chars": 46120,
+        "total_nonempty_lines": 824
+      },
+      "abstract_candidate": {
+        "stage_label_candidate": "章节窗口 1-20",
+        "arc_role_candidate": "opening_context_candidate",
+        "dominant_structural_signals": [
+          {
+            "signal": "dialogue_dense_layout",
+            "count": 19
+          },
+          {
+            "signal": "event_progression_signal",
+            "count": 13
+          },
+          {
+            "signal": "high_conflict_signal",
+            "count": 4
+          },
+          {
+            "signal": "institutional_power_signal",
+            "count": 3
+          },
+          {
+            "signal": "information_exchange_signal",
+            "count": 1
+          }
+        ],
+        "candidate_basis": [
+          "chapter_titles",
+          "layout_statistics"
+        ],
+        "inference_level": "weak",
+        "review_status": "needs_model_review",
+        "source_grounded_semantics": false
+      },
+      "training_eligible": false
+    },
+    {
+      "phase_id": "P02",
+      "chapter_range": {
+        "start": 21,
+        "end": 40
+      },
+      "chapter_ids": [
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40
+      ],
+      "title_first": "坐不住了",
+      "title_last": "抢人",
+      "source_offsets": {
+        "start_line": 1766,
+        "end_line": 3383,
+        "start_char": 46576,
+        "end_char_exclusive": 91843
+      },
+      "stats": {
+        "chapter_count": 20,
+        "total_span_chars": 45267,
+        "total_body_chars": 45096,
+        "total_nonempty_lines": 759
+      },
+      "abstract_candidate": {
+        "stage_label_candidate": "章节窗口 21-40",
+        "arc_role_candidate": "early_setup_or_inciting_candidate",
+        "dominant_structural_signals": [
+          {
+            "signal": "dialogue_dense_layout",
+            "count": 20
+          },
+          {
+            "signal": "event_progression_signal",
+            "count": 18
+          },
+          {
+            "signal": "investigation_signal",
+            "count": 1
+          },
+          {
+            "signal": "institutional_power_signal",
+            "count": 1
+          },
+          {
+            "signal": "governance_crime_signal",
+            "count": 1
+          }
+        ],
+        "candidate_basis": [
+          "chapter_titles",
+          "layout_statistics"
+        ],
+        "inference_level": "weak",
+        "review_status": "needs_model_review",
+        "source_grounded_semantics": false
+      },
+      "training_eligible": false
+    },
+    {
+      "phase_id": "P03",
+      "chapter_range": {
+        "start": 41,
+        "end": 60
+      },
+      "chapter_ids": [
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60
+      ],
+      "title_first": "剑拔驽张",
+      "title_last": "心急如焚",
+      "source_offsets": {
+        "start_line": 3384,
+        "end_line": 5091,
+        "start_char": 91843,
+        "end_char_exclusive": 137377
+      },
+      "stats": {
+        "chapter_count": 20,
+        "total_span_chars": 45534,
+        "total_body_chars": 45362,
+        "total_nonempty_lines": 804
+      },
+      "abstract_candidate": {
+        "stage_label_candidate": "章节窗口 41-60",
+        "arc_role_candidate": "early_setup_or_inciting_candidate",
+        "dominant_structural_signals": [
+          {
+            "signal": "dialogue_dense_layout",
+            "count": 20
+          },
+          {
+            "signal": "event_progression_signal",
+            "count": 15
+          },
+          {
+            "signal": "high_conflict_signal",
+            "count": 3
+          },
+          {
+            "signal": "institutional_power_signal",
+            "count": 1
+          },
+          {
+            "signal": "governance_crime_signal",
+            "count": 1
+          }
+        ],
+        "candidate_basis": [
+          "chapter_titles",
+          "layout_statistics"
+        ],
+        "inference_level": "weak",
+        "review_status": "needs_model_review",
+        "source_grounded_semantics": false
+      },
+      "training_eligible": false
+    },
+    {
+      "phase_id": "P04",
+      "chapter_range": {
+        "start": 61,
+        "end": 80
+      },
+      "chapter_ids": [
+        61,
+        62,
+        63,
+        64,
+        65,
+        66,
+        67,
+        68,
+        69,
+        70,
+        71,
+        72,
+        73,
+        74,
+        75,
+        76,
+        77,
+        78,
+        79,
+        80
+      ],
+      "title_first": "危机开始",
+      "title_last": "还不死心",
+      "source_offsets": {
+        "start_line": 5092,
+        "end_line": 6719,
+        "start_char": 137377,
+        "end_char_exclusive": 183181
+      },
+      "stats": {
+        "chapter_count": 20,
+        "total_span_chars": 45804,
+        "total_body_chars": 45627,
+        "total_nonempty_lines": 764
+      },
+      "abstract_candidate": {
+        "stage_label_candidate": "章节窗口 61-80",
+        "arc_role_candidate": "middle_progression_candidate",
+        "dominant_structural_signals": [
+          {
+            "signal": "dialogue_dense_layout",
+            "count": 19
+          },
+          {
+            "signal": "event_progression_signal",
+            "count": 14
+          },
+          {
+            "signal": "high_conflict_signal",
+            "count": 5
+          },
+          {
+            "signal": "information_exchange_signal",
+            "count": 1
+          }
+        ],
+        "candidate_basis": [
+          "chapter_titles",
+          "layout_statistics"
+        ],
+        "inference_level": "weak",
+        "review_status": "needs_model_review",
+        "source_grounded_semantics": false
+      },
+      "training_eligible": false
+    },
+    {
+      "phase_id": "P05",
+      "chapter_range": {
+        "start": 81,
+        "end": 100
+      },
+      "chapter_ids": [
+        81,
+        82,
+        83,
+        84,
+        85,
+        86,
+        87,
+        88,
+        89,
+        90,
+        91,
+        92,
+        93,
+        94,
+        95,
+        96,
+        97,
+        98,
+        99,
+        100
+      ],
+      "title_first": "一明一暗",
+      "title_last": "高调反击",
+      "source_offsets": {
+        "start_line": 6720,
+        "end_line": 8351,
+        "start_char": 183181,
+        "end_char_exclusive": 229343
+      },
+      "stats": {
+        "chapter_count": 20,
+        "total_span_chars": 46162,
+        "total_body_chars": 45979,
+        "total_nonempty_lines": 766
+      },
+      "abstract_candidate": {
+        "stage_label_candidate": "章节窗口 81-100",
+        "arc_role_candidate": "middle_progression_candidate",
+        "dominant_structural_signals": [
+          {
+            "signal": "dialogue_dense_layout",
+            "count": 18
+          },
+          {
+            "signal": "event_progression_signal",
+            "count": 15
+          },
+          {
+            "signal": "information_exchange_signal",
+            "count": 2
+          },
+          {
+            "signal": "high_conflict_signal",
+            "count": 2
+          },
+          {
+            "signal": "governance_crime_signal",
+            "count": 1
+          }
+        ],
+        "candidate_basis": [
+          "chapter_titles",
+          "layout_statistics"
+        ],
+        "inference_level": "weak",
+        "review_status": "needs_model_review",
+        "source_grounded_semantics": false
+      },
+      "training_eligible": false
+    },
+    {
+      "phase_id": "P06",
+      "chapter_range": {
+        "start": 101,
+        "end": 120
+      },
+      "chapter_ids": [
+        101,
+        102,
+        103,
+        104,
+        105,
+        106,
+        107,
+        108,
+        109,
+        110,
+        111,
+        112,
+        113,
+        114,
+        115,
+        116,
+        117,
+        118,
+        119,
+        120
+      ],
+      "title_first": "真假账目",
+      "title_last": "太可怕了",
+      "source_offsets": {
+        "start_line": 8352,
+        "end_line": 9807,
+        "start_char": 229343,
+        "end_char_exclusive": 274651
+      },
+      "stats": {
+        "chapter_count": 20,
+        "total_span_chars": 45308,
+        "total_body_chars": 45113,
+        "total_nonempty_lines": 678
+      },
+      "abstract_candidate": {
+        "stage_label_candidate": "章节窗口 101-120",
+        "arc_role_candidate": "middle_progression_candidate",
+        "dominant_structural_signals": [
+          {
+            "signal": "dialogue_dense_layout",
+            "count": 18
+          },
+          {
+            "signal": "event_progression_signal",
+            "count": 17
+          },
+          {
+            "signal": "high_conflict_signal",
+            "count": 2
+          },
+          {
+            "signal": "governance_crime_signal",
+            "count": 1
+          }
+        ],
+        "candidate_basis": [
+          "chapter_titles",
+          "layout_statistics"
+        ],
+        "inference_level": "weak",
+        "review_status": "needs_model_review",
+        "source_grounded_semantics": false
+      },
+      "training_eligible": false
+    },
+    {
+      "phase_id": "P07",
+      "chapter_range": {
+        "start": 121,
+        "end": 140
+      },
+      "chapter_ids": [
+        121,
+        122,
+        123,
+        124,
+        125,
+        126,
+        127,
+        128,
+        129,
+        130,
+        131,
+        132,
+        133,
+        134,
+        135,
+        136,
+        137,
+        138,
+        139,
+        140
+      ],
+      "title_first": "惊惧",
+      "title_last": "交锋一刻",
+      "source_offsets": {
+        "start_line": 9808,
+        "end_line": 11215,
+        "start_char": 274651,
+        "end_char_exclusive": 319540
+      },
+      "stats": {
+        "chapter_count": 20,
+        "total_span_chars": 44889,
+        "total_body_chars": 44695,
+        "total_nonempty_lines": 654
+      },
+      "abstract_candidate": {
+        "stage_label_candidate": "章节窗口 121-140",
+        "arc_role_candidate": "middle_progression_candidate",
+        "dominant_structural_signals": [
+          {
+            "signal": "event_progression_signal",
+            "count": 19
+          },
+          {
+            "signal": "dialogue_dense_layout",
+            "count": 19
+          },
+          {
+            "signal": "high_conflict_signal",
+            "count": 1
+          }
+        ],
+        "candidate_basis": [
+          "chapter_titles",
+          "layout_statistics"
+        ],
+        "inference_level": "weak",
+        "review_status": "needs_model_review",
+        "source_grounded_semantics": false
+      },
+      "training_eligible": false
+    },
+    {
+      "phase_id": "P08",
+      "chapter_range": {
+        "start": 141,
+        "end": 160
+      },
+      "chapter_ids": [
+        141,
+        142,
+        143,
+        144,
+        145,
+        146,
+        147,
+        148,
+        149,
+        150,
+        151,
+        152,
+        153,
+        154,
+        155,
+        156,
+        157,
+        158,
+        159,
+        160
+      ],
+      "title_first": "惊人战力",
+      "title_last": "意外",
+      "source_offsets": {
+        "start_line": 11216,
+        "end_line": 12683,
+        "start_char": 319540,
+        "end_char_exclusive": 364963
+      },
+      "stats": {
+        "chapter_count": 20,
+        "total_span_chars": 45423,
+        "total_body_chars": 45230,
+        "total_nonempty_lines": 684
+      },
+      "abstract_candidate": {
+        "stage_label_candidate": "章节窗口 141-160",
+        "arc_role_candidate": "middle_progression_candidate",
+        "dominant_structural_signals": [
+          {
+            "signal": "dialogue_dense_layout",
+            "count": 20
+          },
+          {
+            "signal": "event_progression_signal",
+            "count": 12
+          },
+          {
+            "signal": "high_conflict_signal",
+            "count": 5
+          },
+          {
+            "signal": "governance_crime_signal",
+            "count": 2
+          },
+          {
+            "signal": "investigation_signal",
+            "count": 1
+          }
+        ],
+        "candidate_basis": [
+          "chapter_titles",
+          "layout_statistics"
+        ],
+        "inference_level": "weak",
+        "review_status": "needs_model_review",
+        "source_grounded_semantics": false
+      },
+      "training_eligible": false
+    },
+    {
+      "phase_id": "P09",
+      "chapter_range": {
+        "start": 161,
+        "end": 180
+      },
+      "chapter_ids": [
+        161,
+        162,
+        163,
+        164,
+        165,
+        166,
+        167,
+        168,
+        169,
+        170,
+        171,
+        172,
+        173,
+        174,
+        175,
+        176,
+        177,
+        178,
+        179,
+        180
+      ],
+      "title_first": "要动手",
+      "title_last": "意外发现",
+      "source_offsets": {
+        "start_line": 12684,
+        "end_line": 14109,
+        "start_char": 364963,
+        "end_char_exclusive": 410605
+      },
+      "stats": {
+        "chapter_count": 20,
+        "total_span_chars": 45642,
+        "total_body_chars": 45446,
+        "total_nonempty_lines": 663
+      },
+      "abstract_candidate": {
+        "stage_label_candidate": "章节窗口 161-180",
+        "arc_role_candidate": "middle_progression_candidate",
+        "dominant_structural_signals": [
+          {
+            "signal": "dialogue_dense_layout",
+            "count": 19
+          },
+          {
+            "signal": "event_progression_signal",
+            "count": 15
+          },
+          {
+            "signal": "high_conflict_signal",
+            "count": 3
+          },
+          {
+            "signal": "information_exchange_signal",
+            "count": 1
+          },
+          {
+            "signal": "governance_crime_signal",
+            "count": 1
+          }
+        ],
+        "candidate_basis": [
+          "chapter_titles",
+          "layout_statistics"
+        ],
+        "inference_level": "weak",
+        "review_status": "needs_model_review",
+        "source_grounded_semantics": false
+      },
+      "training_eligible": false
+    },
+    {
+      "phase_id": "P10",
+      "chapter_range": {
+        "start": 181,
+        "end": 200
+      },
+      "chapter_ids": [
+        181,
+        182,
+        183,
+        184,
+        185,
+        186,
+        187,
+        188,
+        189,
+        190,
+        191,
+        192,
+        193,
+        194,
+        195,
+        196,
+        197,
+        198,
+        199,
+        200
+      ],
+      "title_first": "抓狂",
+      "title_last": "内哄开始",
+      "source_offsets": {
+        "start_line": 14110,
+        "end_line": 15497,
+        "start_char": 410605,
+        "end_char_exclusive": 455721
+      },
+      "stats": {
+        "chapter_count": 20,
+        "total_span_chars": 45116,
+        "total_body_chars": 44917,
+        "total_nonempty_lines": 644
+      },
+      "abstract_candidate": {
+        "stage_label_candidate": "章节窗口 181-200",
+        "arc_role_candidate": "middle_progression_candidate",
+        "dominant_structural_signals": [
+          {
+            "signal": "dialogue_dense_layout",
+            "count": 19
+          },
+          {
+            "signal": "event_progression_signal",
+            "count": 17
+          },
+          {
+            "signal": "high_conflict_signal",
+            "count": 3
+          }
+        ],
+        "candidate_basis": [
+          "chapter_titles",
+          "layout_statistics"
+        ],
+        "inference_level": "weak",
+        "review_status": "needs_model_review",
+        "source_grounded_semantics": false
+      },
+      "training_eligible": false
+    },
+    {
+      "phase_id": "P11",
+      "chapter_range": {
+        "start": 201,
+        "end": 220
+      },
+      "chapter_ids": [
+        201,
+        202,
+        203,
+        204,
+        205,
+        206,
+        207,
+        208,
+        209,
+        210,
+        211,
+        212,
+        213,
+        214,
+        215,
+        216,
+        217,
+        218,
+        219,
+        220
+      ],
+      "title_first": "挖坑",
+      "title_last": "震慑全场",
+      "source_offsets": {
+        "start_line": 15498,
+        "end_line": 16965,
+        "start_char": 455721,
+        "end_char_exclusive": 501451
+      },
+      "stats": {
+        "chapter_count": 20,
+        "total_span_chars": 45730,
+        "total_body_chars": 45538,
+        "total_nonempty_lines": 684
+      },
+      "abstract_candidate": {
+        "stage_label_candidate": "章节窗口 201-220",
+        "arc_role_candidate": "middle_progression_candidate",
+        "dominant_structural_signals": [
+          {
+            "signal": "dialogue_dense_layout",
+            "count": 20
+          },
+          {
+            "signal": "event_progression_signal",
+            "count": 13
+          },
+          {
+            "signal": "high_conflict_signal",
+            "count": 5
+          },
+          {
+            "signal": "governance_crime_signal",
+            "count": 1
+          },
+          {
+            "signal": "information_exchange_signal",
+            "count": 1
+          }
+        ],
+        "candidate_basis": [
+          "chapter_titles",
+          "layout_statistics"
+        ],
+        "inference_level": "weak",
+        "review_status": "needs_model_review",
+        "source_grounded_semantics": false
+      },
+      "training_eligible": false
+    },
+    {
+      "phase_id": "P12",
+      "chapter_range": {
+        "start": 221,
+        "end": 240
+      },
+      "chapter_ids": [
+        221,
+        222,
+        223,
+        224,
+        225,
+        226,
+        227,
+        228,
+        229,
+        230,
+        231,
+        232,
+        233,
+        234,
+        235,
+        236,
+        237,
+        238,
+        239,
+        240
+      ],
+      "title_first": "是他",
+      "title_last": "不等了",
+      "source_offsets": {
+        "start_line": 16966,
+        "end_line": 18445,
+        "start_char": 501451,
+        "end_char_exclusive": 546819
+      },
+      "stats": {
+        "chapter_count": 20,
+        "total_span_chars": 45368,
+        "total_body_chars": 45180,
+        "total_nonempty_lines": 690
+      },
+      "abstract_candidate": {
+        "stage_label_candidate": "章节窗口 221-240",
+        "arc_role_candidate": "middle_progression_candidate",
+        "dominant_structural_signals": [
+          {
+            "signal": "dialogue_dense_layout",
+            "count": 20
+          },
+          {
+            "signal": "event_progression_signal",
+            "count": 14
+          },
+          {
+            "signal": "high_conflict_signal",
+            "count": 5
+          },
+          {
+            "signal": "information_exchange_signal",
+            "count": 1
+          }
+        ],
+        "candidate_basis": [
+          "chapter_titles",
+          "layout_statistics"
+        ],
+        "inference_level": "weak",
+        "review_status": "needs_model_review",
+        "source_grounded_semantics": false
+      },
+      "training_eligible": false
+    },
+    {
+      "phase_id": "P13",
+      "chapter_range": {
+        "start": 241,
+        "end": 260
+      },
+      "chapter_ids": [
+        241,
+        242,
+        243,
+        244,
+        245,
+        246,
+        247,
+        248,
+        249,
+        250,
+        251,
+        252,
+        253,
+        254,
+        255,
+        256,
+        257,
+        258,
+        259,
+        260
+      ],
+      "title_first": "当场指认",
+      "title_last": "连锁反应",
+      "source_offsets": {
+        "start_line": 18446,
+        "end_line": 19927,
+        "start_char": 546819,
+        "end_char_exclusive": 592028
+      },
+      "stats": {
+        "chapter_count": 20,
+        "total_span_chars": 45209,
+        "total_body_chars": 45020,
+        "total_nonempty_lines": 691
+      },
+      "abstract_candidate": {
+        "stage_label_candidate": "章节窗口 241-260",
+        "arc_role_candidate": "middle_progression_candidate",
+        "dominant_structural_signals": [
+          {
+            "signal": "dialogue_dense_layout",
+            "count": 20
+          },
+          {
+            "signal": "event_progression_signal",
+            "count": 17
+          },
+          {
+            "signal": "high_conflict_signal",
+            "count": 2
+          },
+          {
+            "signal": "governance_crime_signal",
+            "count": 1
+          }
+        ],
+        "candidate_basis": [
+          "chapter_titles",
+          "layout_statistics"
+        ],
+        "inference_level": "weak",
+        "review_status": "needs_model_review",
+        "source_grounded_semantics": false
+      },
+      "training_eligible": false
+    },
+    {
+      "phase_id": "P14",
+      "chapter_range": {
+        "start": 261,
+        "end": 280
+      },
+      "chapter_ids": [
+        261,
+        262,
+        263,
+        264,
+        265,
+        266,
+        267,
+        268,
+        269,
+        270,
+        271,
+        272,
+        273,
+        274,
+        275,
+        276,
+        277,
+        278,
+        279,
+        280
+      ],
+      "title_first": "撞见",
+      "title_last": "突变",
+      "source_offsets": {
+        "start_line": 19928,
+        "end_line": 21369,
+        "start_char": 592028,
+        "end_char_exclusive": 637553
+      },
+      "stats": {
+        "chapter_count": 20,
+        "total_span_chars": 45525,
+        "total_body_chars": 45322,
+        "total_nonempty_lines": 671
+      },
+      "abstract_candidate": {
+        "stage_label_candidate": "章节窗口 261-280",
+        "arc_role_candidate": "middle_progression_candidate",
+        "dominant_structural_signals": [
+          {
+            "signal": "dialogue_dense_layout",
+            "count": 18
+          },
+          {
+            "signal": "event_progression_signal",
+            "count": 15
+          },
+          {
+            "signal": "high_conflict_signal",
+            "count": 3
+          },
+          {
+            "signal": "information_exchange_signal",
+            "count": 2
+          }
+        ],
+        "candidate_basis": [
+          "chapter_titles",
+          "layout_statistics"
+        ],
+        "inference_level": "weak",
+        "review_status": "needs_model_review",
+        "source_grounded_semantics": false
+      },
+      "training_eligible": false
+    },
+    {
+      "phase_id": "P15",
+      "chapter_range": {
+        "start": 281,
+        "end": 300
+      },
+      "chapter_ids": [
+        281,
+        282,
+        283,
+        284,
+        285,
+        286,
+        287,
+        288,
+        289,
+        290,
+        291,
+        292,
+        293,
+        294,
+        295,
+        296,
+        297,
+        298,
+        299,
+        300
+      ],
+      "title_first": "毒蛇",
+      "title_last": "惊慌失措",
+      "source_offsets": {
+        "start_line": 21370,
+        "end_line": 22833,
+        "start_char": 637553,
+        "end_char_exclusive": 683352
+      },
+      "stats": {
+        "chapter_count": 20,
+        "total_span_chars": 45799,
+        "total_body_chars": 45597,
+        "total_nonempty_lines": 682
+      },
+      "abstract_candidate": {
+        "stage_label_candidate": "章节窗口 281-300",
+        "arc_role_candidate": "middle_progression_candidate",
+        "dominant_structural_signals": [
+          {
+            "signal": "dialogue_dense_layout",
+            "count": 19
+          },
+          {
+            "signal": "event_progression_signal",
+            "count": 16
+          },
+          {
+            "signal": "high_conflict_signal",
+            "count": 3
+          },
+          {
+            "signal": "information_exchange_signal",
+            "count": 1
+          }
+        ],
+        "candidate_basis": [
+          "chapter_titles",
+          "layout_statistics"
+        ],
+        "inference_level": "weak",
+        "review_status": "needs_model_review",
+        "source_grounded_semantics": false
+      },
+      "training_eligible": false
+    },
+    {
+      "phase_id": "P16",
+      "chapter_range": {
+        "start": 301,
+        "end": 320
+      },
+      "chapter_ids": [
+        301,
+        302,
+        303,
+        304,
+        305,
+        306,
+        307,
+        308,
+        309,
+        310,
+        311,
+        312,
+        313,
+        314,
+        315,
+        316,
+        317,
+        318,
+        319,
+        320
+      ],
+      "title_first": "困兽",
+      "title_last": "施压",
+      "source_offsets": {
+        "start_line": 22834,
+        "end_line": 24267,
+        "start_char": 683352,
+        "end_char_exclusive": 728425
+      },
+      "stats": {
+        "chapter_count": 20,
+        "total_span_chars": 45073,
+        "total_body_chars": 44871,
+        "total_nonempty_lines": 667
+      },
+      "abstract_candidate": {
+        "stage_label_candidate": "章节窗口 301-320",
+        "arc_role_candidate": "middle_progression_candidate",
+        "dominant_structural_signals": [
+          {
+            "signal": "dialogue_dense_layout",
+            "count": 20
+          },
+          {
+            "signal": "event_progression_signal",
+            "count": 16
+          },
+          {
+            "signal": "high_conflict_signal",
+            "count": 3
+          },
+          {
+            "signal": "governance_crime_signal",
+            "count": 1
+          }
+        ],
+        "candidate_basis": [
+          "chapter_titles",
+          "layout_statistics"
+        ],
+        "inference_level": "weak",
+        "review_status": "needs_model_review",
+        "source_grounded_semantics": false
+      },
+      "training_eligible": false
+    },
+    {
+      "phase_id": "P17",
+      "chapter_range": {
+        "start": 321,
+        "end": 340
+      },
+      "chapter_ids": [
+        321,
+        322,
+        323,
+        324,
+        325,
+        326,
+        327,
+        328,
+        329,
+        330,
+        331,
+        332,
+        333,
+        334,
+        335,
+        336,
+        337,
+        338,
+        339,
+        340
+      ],
+      "title_first": "背后搞鬼",
+      "title_last": "她必须死",
+      "source_offsets": {
+        "start_line": 24268,
+        "end_line": 25771,
+        "start_char": 728425,
+        "end_char_exclusive": 773984
+      },
+      "stats": {
+        "chapter_count": 20,
+        "total_span_chars": 45559,
+        "total_body_chars": 45360,
+        "total_nonempty_lines": 702
+      },
+      "abstract_candidate": {
+        "stage_label_candidate": "章节窗口 321-340",
+        "arc_role_candidate": "middle_progression_candidate",
+        "dominant_structural_signals": [
+          {
+            "signal": "dialogue_dense_layout",
+            "count": 19
+          },
+          {
+            "signal": "event_progression_signal",
+            "count": 10
+          },
+          {
+            "signal": "high_conflict_signal",
+            "count": 8
+          },
+          {
+            "signal": "information_exchange_signal",
+            "count": 1
+          },
+          {
+            "signal": "governance_crime_signal",
+            "count": 1
+          }
+        ],
+        "candidate_basis": [
+          "chapter_titles",
+          "layout_statistics"
+        ],
+        "inference_level": "weak",
+        "review_status": "needs_model_review",
+        "source_grounded_semantics": false
+      },
+      "training_eligible": false
+    },
+    {
+      "phase_id": "P18",
+      "chapter_range": {
+        "start": 341,
+        "end": 360
+      },
+      "chapter_ids": [
+        341,
+        342,
+        343,
+        344,
+        345,
+        346,
+        347,
+        348,
+        349,
+        350,
+        351,
+        352,
+        353,
+        354,
+        355,
+        356,
+        357,
+        358,
+        359,
+        360
+      ],
+      "title_first": "惊险万分",
+      "title_last": "大佬震惊",
+      "source_offsets": {
+        "start_line": 25772,
+        "end_line": 27315,
+        "start_char": 773984,
+        "end_char_exclusive": 819848
+      },
+      "stats": {
+        "chapter_count": 20,
+        "total_span_chars": 45864,
+        "total_body_chars": 45665,
+        "total_nonempty_lines": 722
+      },
+      "abstract_candidate": {
+        "stage_label_candidate": "章节窗口 341-360",
+        "arc_role_candidate": "middle_progression_candidate",
+        "dominant_structural_signals": [
+          {
+            "signal": "dialogue_dense_layout",
+            "count": 19
+          },
+          {
+            "signal": "event_progression_signal",
+            "count": 16
+          },
+          {
+            "signal": "high_conflict_signal",
+            "count": 3
+          },
+          {
+            "signal": "governance_crime_signal",
+            "count": 1
+          }
+        ],
+        "candidate_basis": [
+          "chapter_titles",
+          "layout_statistics"
+        ],
+        "inference_level": "weak",
+        "review_status": "needs_model_review",
+        "source_grounded_semantics": false
+      },
+      "training_eligible": false
+    },
+    {
+      "phase_id": "P19",
+      "chapter_range": {
+        "start": 361,
+        "end": 380
+      },
+      "chapter_ids": [
+        361,
+        362,
+        363,
+        364,
+        365,
+        366,
+        367,
+        368,
+        369,
+        370,
+        371,
+        372,
+        373,
+        374,
+        375,
+        376,
+        377,
+        378,
+        379,
+        380
+      ],
+      "title_first": "林英的危机",
+      "title_last": "吓破胆",
+      "source_offsets": {
+        "start_line": 27316,
+        "end_line": 28679,
+        "start_char": 819848,
+        "end_char_exclusive": 865116
+      },
+      "stats": {
+        "chapter_count": 20,
+        "total_span_chars": 45268,
+        "total_body_chars": 45061,
+        "total_nonempty_lines": 632
+      },
+      "abstract_candidate": {
+        "stage_label_candidate": "章节窗口 361-380",
+        "arc_role_candidate": "middle_progression_candidate",
+        "dominant_structural_signals": [
+          {
+            "signal": "dialogue_dense_layout",
+            "count": 19
+          },
+          {
+            "signal": "event_progression_signal",
+            "count": 14
+          },
+          {
+            "signal": "high_conflict_signal",
+            "count": 3
+          },
+          {
+            "signal": "information_exchange_signal",
+            "count": 2
+          },
+          {
+            "signal": "governance_crime_signal",
+            "count": 1
+          }
+        ],
+        "candidate_basis": [
+          "chapter_titles",
+          "layout_statistics"
+        ],
+        "inference_level": "weak",
+        "review_status": "needs_model_review",
+        "source_grounded_semantics": false
+      },
+      "training_eligible": false
+    },
+    {
+      "phase_id": "P20",
+      "chapter_range": {
+        "start": 381,
+        "end": 400
+      },
+      "chapter_ids": [
+        381,
+        382,
+        383,
+        384,
+        385,
+        386,
+        387,
+        388,
+        389,
+        390,
+        391,
+        392,
+        393,
+        394,
+        395,
+        396,
+        397,
+        398,
+        399,
+        400
+      ],
+      "title_first": "招供",
+      "title_last": "又起算计",
+      "source_offsets": {
+        "start_line": 28680,
+        "end_line": 30193,
+        "start_char": 865116,
+        "end_char_exclusive": 910678
+      },
+      "stats": {
+        "chapter_count": 20,
+        "total_span_chars": 45562,
+        "total_body_chars": 45365,
+        "total_nonempty_lines": 707
+      },
+      "abstract_candidate": {
+        "stage_label_candidate": "章节窗口 381-400",
+        "arc_role_candidate": "late_escalation_or_endpoint_candidate",
+        "dominant_structural_signals": [
+          {
+            "signal": "event_progression_signal",
+            "count": 18
+          },
+          {
+            "signal": "dialogue_dense_layout",
+            "count": 18
+          },
+          {
+            "signal": "high_conflict_signal",
+            "count": 2
+          }
+        ],
+        "candidate_basis": [
+          "chapter_titles",
+          "layout_statistics"
+        ],
+        "inference_level": "weak",
+        "review_status": "needs_model_review",
+        "source_grounded_semantics": false
+      },
+      "training_eligible": false
+    },
+    {
+      "phase_id": "P21",
+      "chapter_range": {
+        "start": 401,
+        "end": 412
+      },
+      "chapter_ids": [
+        401,
+        402,
+        403,
+        404,
+        405,
+        406,
+        407,
+        408,
+        409,
+        410,
+        411,
+        412
+      ],
+      "title_first": "惶恐",
+      "title_last": "危险旧识",
+      "source_offsets": {
+        "start_line": 30194,
+        "end_line": 31185,
+        "start_char": 910678,
+        "end_char_exclusive": 937990
+      },
+      "stats": {
+        "chapter_count": 12,
+        "total_span_chars": 27312,
+        "total_body_chars": 27192,
+        "total_nonempty_lines": 466
+      },
+      "abstract_candidate": {
+        "stage_label_candidate": "章节窗口 401-412",
+        "arc_role_candidate": "late_escalation_or_endpoint_candidate",
+        "dominant_structural_signals": [
+          {
+            "signal": "dialogue_dense_layout",
+            "count": 12
+          },
+          {
+            "signal": "event_progression_signal",
+            "count": 8
+          },
+          {
+            "signal": "investigation_signal",
+            "count": 3
+          },
+          {
+            "signal": "governance_crime_signal",
+            "count": 1
+          },
+          {
+            "signal": "high_conflict_signal",
+            "count": 1
+          }
+        ],
+        "candidate_basis": [
+          "chapter_titles",
+          "layout_statistics"
+        ],
+        "inference_level": "weak",
+        "review_status": "needs_model_review",
+        "source_grounded_semantics": false
+      },
+      "training_eligible": false
+    }
+  ]
+}
