@@ -1,0 +1,43 @@
+{
+  "batch_id": "batch12-20261229",
+  "verification_branch": "batch12-verification-20261229",
+  "status": "completed",
+  "verified": 0,
+  "needs_revision": 2,
+  "source_conflict": 0,
+  "failed": 3,
+  "training_eligible": 0,
+  "books": [
+    {
+      "book_id": "FQ_6883748331202284558",
+      "status": "failed",
+      "reason": "no batch12-book01 branch/artifacts available at verification time",
+      "source_coverage": 0
+    },
+    {
+      "book_id": "FQ_7143134984532921382",
+      "status": "failed",
+      "reason": "no batch12-book02 branch/artifacts available at verification time",
+      "source_coverage": 0
+    },
+    {
+      "book_id": "FQ_7158752613117201419",
+      "status": "failed",
+      "reason": "no batch12-book03 branch/artifacts available at verification time",
+      "source_coverage": 0
+    },
+    {
+      "book_id": "FQ_7309742129457138738",
+      "status": "needs_revision",
+      "reason": "manifest exists but source 15.1MB unreadable; processed=0, no cards/stages",
+      "source_coverage": 0
+    },
+    {
+      "book_id": "FQ_7077546460056652803",
+      "status": "needs_revision",
+      "reason": "manifest exists but source 11MB transport closed; processed=0, no cards/stages",
+      "source_coverage": 0
+    }
+  ],
+  "notes": "Independent check only; no source text fabricated."
+}
