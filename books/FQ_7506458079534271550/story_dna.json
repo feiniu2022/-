@@ -1,0 +1,40 @@
+{
+  "book_id": "FQ_7506458079534271550",
+  "catalog_title": "我真不想修仙啊！",
+  "source_title": "剑起白玉京",
+  "author": "吾欲证道",
+  "distillation_mode": "structural_only",
+  "semantic_status": "not_run",
+  "source_completion": "serial_snapshot",
+  "source_refs": [
+    {
+      "path": "fulltext/oriental_东方玄幻/08_我真不想修仙啊！_7506458079534271550.txt",
+      "blob_sha": "7e39fcefb8eb900bc9c5cc5febb38e31c62517ee"
+    }
+  ],
+  "chapter_count": 1803,
+  "declared_chapter_count": 1809,
+  "source_coverage": 0.9966832504145937,
+  "title_alias": "catalog title differs from TXT title; preserved",
+  "core_selling_point": null,
+  "reader_promise": null,
+  "protagonist_initial_state": null,
+  "protagonist_terminal_state": null,
+  "main_conflict": null,
+  "world_rules": [],
+  "ability_system": null,
+  "escalation_ladder": [],
+  "character_arcs": [],
+  "timeline_ref": "books/FQ_7506458079534271550/timeline.json",
+  "foreshadowing_ref": "books/FQ_7506458079534271550/foreshadowing.json",
+  "payoff_patterns": [],
+  "chapter_progression_patterns": [],
+  "ending_hook_patterns": [],
+  "style_rules": [],
+  "failure_patterns": [
+    "chapter-number anomalies require review"
+  ],
+  "generalizable_rules": [],
+  "confidence": 0,
+  "training_eligible": false
+}
