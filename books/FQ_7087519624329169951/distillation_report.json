@@ -1,0 +1,17 @@
+{
+  "book_id": "FQ_7087519624329169951",
+  "status": "completed_with_metadata_note",
+  "summary": "全书已读取并建立章节/阶段索引；未执行语义卡片蒸馏。",
+  "source_coverage": 1,
+  "parsed_chapters": 1551,
+  "processed_chapters": 1551,
+  "failed_chapters": 0,
+  "semantic_verified_chapters": 0,
+  "independent_verified": false,
+  "human_approved": false,
+  "training_eligible": false,
+  "metadata_conflicts": [
+    "CSV chapters=1555 vs TXT header chapters=613",
+    "parsed headings=1551; missing 115,118,356,536,1555; duplicate 535"
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "book_id": "FQ_7087519624329169951",
+  "title": "都市：修仙十年，下山即无敌",
+  "author": "冯一病",
+  "source_repo": "feiniu2022/fanqie-novel-fulltext",
+  "source_path": "fulltext/urban_cult_都市修真/05_都市：修仙十年，下山即无敌_7087519624329169951.txt",
+  "source_blob_sha": "113a48c978a0ae551cf0ccb3e1c99b98ffc1f295",
+  "source_header": {
+    "title": "都市：修仙十年，下山即无敌",
+    "author": "冯一病",
+    "book_id": "7087519624329169951",
+    "status": "完结",
+    "chars": 3246201,
+    "chapters": 613
+  },
+  "declared_chapters_csv": 1555,
+  "parsed_chapters": 1551,
+  "unique_chapters": 1550,
+  "processed_chapters": 1551,
+  "failed_chapters": 0,
+  "missing_chapter_numbers": [
+    115,
+    118,
+    356,
+    536,
+    1555
+  ],
+  "duplicate_chapter_numbers": [
+    535
+  ],
+  "source_line_count": 346360,
+  "source_read_coverage": 1,
+  "stage_count": 52,
+  "semantic_status": "not_run",
+  "training_eligible": false,
+  "status": "completed_with_metadata_note",
+  "metadata_conflicts": [
+    "CSV chapters=1555 vs TXT header chapters=613",
+    "parsed headings=1551; missing 115,118,356,536,1555; duplicate 535"
+  ],
+  "prompt_version": "v1.0-structural-index",
+  "created_at": "2026-12-29T11:45:00Z"
+}

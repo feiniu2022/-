@@ -1,0 +1,30 @@
+{
+  "book_id": "FQ_7087519624329169951",
+  "items": [
+    {
+      "type": "catalog_chapter_count_outdated",
+      "declared_chapters_csv": 1555,
+      "declared_chapters_header": 613,
+      "parsed_chapters": 1551,
+      "status": "needs_review"
+    },
+    {
+      "type": "missing_chapter_number",
+      "numbers": [
+        115,
+        118,
+        356,
+        536,
+        1555
+      ],
+      "status": "needs_review"
+    },
+    {
+      "type": "duplicate_chapter_number",
+      "numbers": [
+        535
+      ],
+      "status": "needs_review"
+    }
+  ]
+}
