@@ -1,0 +1,59 @@
+{
+  "book_id": "FQ_7692412234982493208",
+  "candidate_branch": "batch13-book05-20261229",
+  "candidate_head": "0381bac16eb19502bc7a1c379f77d3e534324eac",
+  "artifact_root": "books/FQ_7692412234982493208",
+  "catalog_title": "恐怖游戏：开局皮嫁骨吓哭全球！",
+  "source_title": "皮嫁骨！三世镜！天拜我！烂肉佛",
+  "source_blob_sha": "490399973e4a3fee3cdf378b5738ea58eea0a394",
+  "source_sha_verified": true,
+  "status": "source_conflict",
+  "reason": "标题和字数口径冲突；存在3组重复章节号（119/120/209）及缺号225–227。结构文件完整但semantic_status=not_run，不能晋级。",
+  "parsed_chapters": 264,
+  "unique_chapters": 261,
+  "processed_chapters": 264,
+  "failed_chapters": 0,
+  "missing_chapter_numbers": [
+    225,
+    226,
+    227
+  ],
+  "duplicate_chapter_numbers": [
+    119,
+    120,
+    209
+  ],
+  "arc_count": 9,
+  "arc_refs": 264,
+  "arc_unique_refs": 264,
+  "source_coverage": 1,
+  "semantic_status": "not_run",
+  "training_eligible": false,
+  "review_mode": "independent_structural",
+  "checks": {
+    "manifest_exists": true,
+    "chapter_manifest_exists": true,
+    "chapter_cards_exists": true,
+    "arc_cards_exists": true,
+    "book_level_artifacts_exist": true,
+    "chapter_card_jsonl_valid": true,
+    "chapter_manifest_jsonl_valid": true,
+    "chapter_card_count_matches_manifest": true,
+    "chapter_id_set_matches": true,
+    "arc_refs_cover_physical_cards": true,
+    "book_id_isolated": true,
+    "source_blob_matches_source_repo": true,
+    "source_coverage_is_one": true,
+    "training_eligible_false": true
+  },
+  "metadata_conflicts": [
+    "title_conflict",
+    "character_count_method_conflict",
+    "duplicate_chapter_number",
+    "missing_chapter_number"
+  ],
+  "notes": [
+    "按物理记录保留重复章节，不擅自去重或补写缺章。",
+    "chapter_coverage=1仅表示已读取并索引物理记录，不表示编号连续或语义已核验。"
+  ]
+}
