@@ -1,0 +1,61 @@
+{
+  "book_id": "FQ_7623459019432152089",
+  "catalog_title": "我家世代提刀，到我这儿提笔了！",
+  "source_title": "状元是买的，但才华是真的！",
+  "author": "牧野横舟",
+  "category": "history",
+  "source_repo": "feiniu2022/fanqie-novel-fulltext",
+  "source_path": "fulltext/history_历史古代/08_我家世代提刀，到我这儿提笔了！_7623459019432152089.txt",
+  "source_ref": "main",
+  "source_blob_sha": "c2f6b511ac87c350ca1fc749b2c4aa65117fbb5f",
+  "parser_version": "chapter-heading-regex-v2",
+  "prompt_version": "distill-structural-v1",
+  "rights_status": "source_license_requires_review",
+  "training_eligible": false,
+  "created_at": "2026-12-29T00:00:00Z",
+  "source_completion": "serial_snapshot",
+  "title_aliases": [
+    "我家世代提刀，到我这儿提笔了！",
+    "状元是买的，但才华是真的！"
+  ],
+  "core_premise": "历史架空背景下，出身武门的侯府世子以诗文与科举才华应对杀机，并逐步卷入朝堂权谋。",
+  "reader_promise": "以才华破局、以选择换取生存与地位，持续升级外部压力。",
+  "protagonist": {
+    "name": "江小白",
+    "initial_state": "身份显赫但处境危险、被视作纨绔",
+    "trajectory": "从被动应对杀机转向主动入局",
+    "final_state": "未从连载快照推断"
+  },
+  "escalation_ladder": [
+    "身份危机",
+    "诗会与才名",
+    "科举与朝堂",
+    "权谋对抗",
+    "未完结后续"
+  ],
+  "setting_rules": [
+    "历史架空",
+    "科举/诗文作为权力与声望工具",
+    "武门家族与文官秩序存在张力"
+  ],
+  "character_candidates": [
+    {
+      "name": "江小白",
+      "role": "protagonist",
+      "source_basis": "简介及早期章节标题/索引",
+      "confidence": "low"
+    }
+  ],
+  "narrative_patterns": [
+    "章节以明确标题和连续编号组织",
+    "连载快照，不推断终局"
+  ],
+  "failure_patterns": [
+    "当前仅结构索引，未做语义判断"
+  ],
+  "source_coverage": 1,
+  "semantic_reviewed": false,
+  "independent_verified": false,
+  "human_approved": false,
+  "note": "仅保存抽象结构与索引，不保存原文段落、独特对白或长摘录。"
+}
