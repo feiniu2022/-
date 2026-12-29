@@ -1,6 +1,6 @@
 {
   "backup_id": "distill-backup-20261229",
-  "updated_at": "2026-12-29T10:39:30Z",
+  "updated_at": "2026-12-29T10:40:30Z",
   "dedupe_key": "sha256-equivalent Git blob identity where available; otherwise Git commit+path pointer",
   "unique_artifact_groups": [
     {
@@ -184,7 +184,7 @@
       "blob_sha": null,
       "book_id": null,
       "refs": [
-        "batch4-verification-20261229@b26ab7a76a09525f945f07654fcca364a85c9fc9"
+        "batch4-verification-20261229@08e6a50416963e96fb1affcd37a571dfa90d0cc4"
       ]
     }
   ],
