@@ -1,0 +1,33 @@
+{
+  "book_id": "FQ_7647038285822299198",
+  "batch_label": "batch6-book05",
+  "title": "三年不圆房，另娶旺夫知青你悔啥",
+  "source_title": "青梅嫌弃我文盲，我转头娶女知青",
+  "author": "老五种田",
+  "source_blob_sha": "6c414cdfd00dcb700cc8c7350e149686b4f88291",
+  "candidate_branch": "batch6-book05-20261229",
+  "candidate_head": null,
+  "declared_chapters_csv": 453,
+  "declared_chapters_header": 453,
+  "parsed_chapters": 453,
+  "processed_chapters": 0,
+  "chapter_card_count": 0,
+  "failed_chapters": null,
+  "empty_chapters": [],
+  "missing_chapter_numbers": [],
+  "duplicate_chapter_numbers": [],
+  "source_coverage": 0,
+  "title_alias": true,
+  "metadata_conflicts": [
+    "title_alias"
+  ],
+  "structural_audit_pass": false,
+  "semantic_verified": false,
+  "human_approved": false,
+  "training_eligible": false,
+  "status": "pending_candidate",
+  "notes": [
+    "Source scan observed 453 unique sequential headings and no empty chapters. Distiller branch/artifacts not yet available at verification time; no completion claim."
+  ],
+  "verified_at": "2026-12-29T00:00:00Z"
+}
