@@ -1,0 +1,47 @@
+{
+  "book_id": "FQ_7594856468881361944",
+  "title": "冒名入仕，我熬成了大明权臣",
+  "source_title": "大明：冒名九品官，熬死五任皇帝",
+  "author": "东方笑笑生",
+  "genre": "历史古代",
+  "status": "连载",
+  "source_completion": "serial_snapshot",
+  "structural_only": true,
+  "semantic_status": "pending",
+  "chapter_count": 1210,
+  "unique_chapter_numbers": 1209,
+  "arc_count": 41,
+  "chapter_number_anomalies": {
+    "missing": [
+      779
+    ],
+    "duplicates": [
+      {
+        "chapter_no": 751,
+        "count": 2
+      }
+    ]
+  },
+  "reader_promise": null,
+  "core_conflict": null,
+  "protagonist_initial_state": null,
+  "protagonist_end_state": null,
+  "escalation_ladder": [],
+  "character_arcs": [],
+  "timeline": [],
+  "foreshadowing": [],
+  "payoff_patterns": [],
+  "chapter_progression_rules": [],
+  "ending_hook_rules": [],
+  "style_rules": [],
+  "failure_patterns": [],
+  "generalizable_rules": [],
+  "source_refs": [
+    {
+      "path": "fulltext/history_历史古代/10_冒名入仕，我熬成了大明权臣_7594856468881361944.txt",
+      "blob_sha": "ca67802e5fff5f6611317db3189324709151e41e"
+    }
+  ],
+  "source_coverage": 1,
+  "confidence": "structural_only"
+}

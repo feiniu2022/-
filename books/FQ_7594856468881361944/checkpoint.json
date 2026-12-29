@@ -1,0 +1,26 @@
+{
+  "book_id": "FQ_7594856468881361944",
+  "version": "batch5-book05-20261229-v1",
+  "branch": "batch5-book05-20261229",
+  "source": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "path": "fulltext/history_历史古代/10_冒名入仕，我熬成了大明权臣_7594856468881361944.txt",
+    "blob_sha": "ca67802e5fff5f6611317db3189324709151e41e"
+  },
+  "status": "completed_with_metadata_note",
+  "structural_status": "candidate_structural_index_only",
+  "semantic_status": "pending",
+  "training_eligible": false,
+  "totals": {
+    "parsed": 1210,
+    "processed": 1210,
+    "failed": 0,
+    "unique": 1209,
+    "missing": 1,
+    "duplicate_groups": 1,
+    "empty": 0,
+    "arcs": 41
+  },
+  "next_action": "独立语义蒸馏、身份/章节异常复核后再考虑人工批准",
+  "generated_at": "2026-12-29"
+}
