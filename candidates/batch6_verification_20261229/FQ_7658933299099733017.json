@@ -22,15 +22,15 @@
     "title_alias",
     "character_count_method_conflict"
   ],
-  "structural_audit_pass": false,
+  "structural_audit_pass": true,
   "semantic_verified": false,
   "human_approved": false,
   "training_eligible": false,
-  "status": "needs_review",
+  "status": "completed_with_metadata_note",
   "notes": [
-    "Chapter count/card count/source blob match. Candidate reports source_coverage 0.9994046811760758, therefore independent structural gate not passed until coverage reconciled.",
-    "Catalog title differs from TXT header; alias is documented.",
-    "No chapter-number gaps/duplicates/empty chapters observed in source scan."
+    "Chapter/card counts 283/283 and source blob match. Source refs are ordered and non-overlapping; source_coverage 0.9994046812 reflects 417-character preamble excluded from chapter spans, not a missing chapter.",
+    "Catalog/header title alias and CSV/header character-count method conflict retained.",
+    "Semantic independent verification not run; training remains ineligible."
   ],
-  "verified_at": "2026-12-29T00:00:00Z"
+  "verified_at": "2026-12-29T10:55:00Z"
 }
