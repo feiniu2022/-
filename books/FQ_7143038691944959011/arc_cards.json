@@ -2598,9 +2598,10 @@
       "unresolved_threads": [],
       "arc_ending": null,
       "source_coverage": 1,
-      "status": "structural_index_only",
+      "status": "partial",
       "notes": [
-        "Arc boundaries are fixed 30-chapter windows; semantic arc synthesis not run."
+        "Arc boundaries are fixed 30-chapter windows; semantic arc synthesis not run.",
+        "尾章CH1359边界异常，阶段末尾需复核。"
       ]
     }
   ]
