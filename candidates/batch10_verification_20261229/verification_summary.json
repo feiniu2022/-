@@ -3,9 +3,9 @@
   "verification_version": "v1",
   "training_eligible": false,
   "verified": 0,
-  "needs_revision": 1,
+  "needs_revision": 2,
   "source_conflict": 3,
-  "failed": 1,
+  "failed": 0,
   "books": [
     {
       "book_id": "FQ_7276384138653862966",
@@ -23,10 +23,10 @@
     },
     {
       "book_id": "FQ_6982529841564224526",
-      "status": "failed",
-      "artifacts_present": false,
-      "processed_chapters": 0,
-      "source_read_coverage": 0
+      "status": "needs_revision",
+      "artifacts_present": true,
+      "processed_chapters": 2019,
+      "source_read_coverage": 1
     },
     {
       "book_id": "FQ_7434480377638439960",
@@ -43,5 +43,5 @@
       "source_read_coverage": 1
     }
   ],
-  "notes": "独立核验只检查结构/元数据/覆盖，不等同语义质量或训练批准。"
+  "notes": "书03后来补出manifest/chapter_manifest，但章节卡/阶段卡仍缺失；所有结果仍非训练批准。"
 }
