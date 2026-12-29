@@ -1,0 +1,20 @@
+{
+  "book_id": "FQ_7648671848443431960",
+  "status": "needs_review",
+  "training_eligible": false,
+  "source_blob_sha": "21bc4f8836ffd6984f3284e627e594d5c65e103e",
+  "parsed_chapters_physical": 326,
+  "parsed_chapters_unique": 325,
+  "processed_chapters": 326,
+  "failed_chapters": 0,
+  "chapter_cards": "chapter_cards.jsonl",
+  "stage_cards": "stage_cards.jsonl",
+  "story_dna": "story_dna.json",
+  "metadata_conflicts": [
+    "title_alias",
+    "catalog_chapter_count_outdated",
+    "duplicate_chapter_number_138",
+    "rights_review"
+  ],
+  "source_coverage": 1
+}
