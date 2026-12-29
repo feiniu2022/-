@@ -1,0 +1,72 @@
+{
+  "schema_version": "batch14_independent_verification.v1",
+  "verification_run_id": "batch14_verification_20261229_retry",
+  "generated_at_utc": "2026-12-29",
+  "scope": "independent structural audit only: book identity, source blob, chapter units, duplicate/missing numbering, manifests, arc coverage, source_refs, visibility, and training gate; no semantic approval and no source text reproduction",
+  "book_id": "FQ_7623686597409508376",
+  "candidate_branch": "batch14-book01-20261229",
+  "candidate_commit": "803e738ff6604f5aa88ce7ad389df2331b2378d9",
+  "source_blob_sha_expected": "0ea8829a973df8d5a4c5c60b09f57cdc2a23f92c",
+  "candidate_paths": {
+    "book_manifest": "books/FQ_7623686597409508376/book_manifest.json",
+    "chapter_manifest": "books/FQ_7623686597409508376/chapter_manifest.jsonl",
+    "chapter_cards": "books/FQ_7623686597409508376/chapter_cards.jsonl",
+    "arc_cards": "books/FQ_7623686597409508376/arc_cards.jsonl"
+  },
+  "checks": {
+    "candidate_status": "needs_review",
+    "manifest_present": true,
+    "manifest_book_id_match": true,
+    "manifest_source_blob_match": true,
+    "chapter_manifest_present": true,
+    "chapter_manifest_records": 544,
+    "chapter_cards_present": true,
+    "chapter_cards_records": 544,
+    "processed_chapters": 544,
+    "failed_chapters": 0,
+    "duplicate_numbers": [
+      219,
+      326,
+      339,
+      390,
+      391
+    ],
+    "missing_numbers": [
+      354,
+      355,
+      388,
+      455,
+      458
+    ],
+    "unique_chapter_numbers": 539,
+    "arc_cards_present": true,
+    "arc_count": 19,
+    "arc_chapter_refs": 544,
+    "arc_refs_match_chapter_cards": true,
+    "arc_source_coverage": 1,
+    "source_refs_sample_source_blob_match": true,
+    "visibility_sample": "author_visible",
+    "training_false_manifest": true,
+    "training_false_cards_sample": true,
+    "source_read_coverage": 1
+  },
+  "metadata_conflicts": [
+    "FQ_7623686597409508376_META_001",
+    "FQ_7623686597409508376_META_002",
+    "FQ_7623686597409508376_META_003",
+    "FQ_7623686597409508376_META_004",
+    "FQ_7623686597409508376_META_005"
+  ],
+  "candidate_status": "needs_review",
+  "verification_status": "source_conflict",
+  "disposition": "hold_structural_only",
+  "semantic_status": "not_run",
+  "human_approval_status": "pending",
+  "training_eligible": false,
+  "notes": [
+    "Manifest and chapter manifest agree on 544 physical units; no failed units.",
+    "Five duplicate chapter numbers and five missing numbers make unique numbering unsafe.",
+    "Candidate title/header alias and declared chapter/character counts conflict; no independent semantic review was run.",
+    "Chapter-card sample has visibility=author_visible and training_eligible=false; arc refs cover all 544 physical card refs."
+  ]
+}
