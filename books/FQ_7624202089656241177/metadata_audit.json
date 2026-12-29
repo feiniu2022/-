@@ -1,0 +1,48 @@
+{
+  "book_id": "FQ_7624202089656241177",
+  "catalog_title": "顶级大医：从羊水栓塞到国医圣手",
+  "source_title": "我妇科圣手，怎么挂号的全是大佬",
+  "author": "咸包谷",
+  "declared_chapters_csv": 861,
+  "declared_chapters_header": 861,
+  "parsed_chapters": 861,
+  "structural_indexed_chapters": 861,
+  "semantic_processed_chapters": 0,
+  "failed_chapters": 0,
+  "missing_chapter_numbers": [
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59,
+    60,
+    253
+  ],
+  "number_range_max": 871,
+  "out_of_declared_range": [
+    862,
+    863,
+    864,
+    865,
+    866,
+    867,
+    868,
+    869,
+    870,
+    871
+  ],
+  "declared_chars": 2269548,
+  "measured_chars": null,
+  "non_whitespace_chars": null,
+  "metadata_conflicts": [
+    "CSV/header declares 861, parsed heading numbers span 1-871 with missing 52-60 and 253 and out-of-declared-range 862-871",
+    "source/header title differs from catalog filename title"
+  ],
+  "source_completion": "serial_snapshot",
+  "training_eligible": false,
+  "status": "completed_structural_candidate_needs_semantic_review",
+  "prompt_version": "batch3-title-index-v1"
+}

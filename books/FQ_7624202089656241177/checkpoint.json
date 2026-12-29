@@ -1,0 +1,40 @@
+{
+  "book_id": "FQ_7624202089656241177",
+  "branch": "batch3-book05-20261229",
+  "source_path": "fulltext/read_urban_brain_都市脑洞/08_顶级大医：从羊水栓塞到国医圣手_7624202089656241177.txt",
+  "source_blob_sha": "26ff1df70dd0c896973eae5fc9121b75bf86bc29",
+  "declared_chapters": 861,
+  "parsed_chapters": 861,
+  "structural_indexed_chapters": 861,
+  "semantic_processed_chapters": 0,
+  "failed_chapters": 0,
+  "stage_cards": 44,
+  "missing_chapter_numbers": [
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59,
+    60,
+    253
+  ],
+  "out_of_declared_range": [
+    862,
+    863,
+    864,
+    865,
+    866,
+    867,
+    868,
+    869,
+    870,
+    871
+  ],
+  "title_alias": true,
+  "training_eligible": false,
+  "status": "completed_structural_candidate_needs_semantic_review",
+  "note": "本轮保存的是章节标题索引和结构候选，不宣称完成语义蒸馏或训练晋级。"
+}
