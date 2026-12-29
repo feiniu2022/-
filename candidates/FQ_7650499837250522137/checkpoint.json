@@ -1,0 +1,20 @@
+{
+  "book_id": "FQ_7650499837250522137",
+  "branch": "batch3-book03-20261229",
+  "source_blob_sha": "d1d28bb49e888f819e1c230cd86819e828b307cc",
+  "parser_version": "batch3-anchored-heading-v1",
+  "prompt_version": "structural-skeleton-v1",
+  "parsed_chapters": 647,
+  "processed_chapters": 647,
+  "stage_count": 33,
+  "source_coverage": 1,
+  "status": "completed_structural_needs_model_review",
+  "semantic_model_reviewed": false,
+  "training_eligible": false,
+  "notes": [
+    "full source read through GitHub connector",
+    "title alias retained",
+    "no raw prose copied",
+    "independent semantic review pending"
+  ]
+}
