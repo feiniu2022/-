@@ -9,20 +9,94 @@
   "source_blob_sha": "7e39fcefb8eb900bc9c5cc5febb38e31c62517ee",
   "source_blob_match": true,
   "distill_branch": "batch7-book05-20261229",
-  "distill_branch_exists": false,
-  "artifacts": {},
-  "catalog": {
-    "declared_chapters_csv": 1809,
-    "declared_chars_csv": 4747774
+  "distill_head": "44e656c4a61ebfc280f6cbdc7ecac73b6f14d121",
+  "artifacts": {
+    "book_manifest.json": "books/FQ_7506458079534271550/book_manifest.json",
+    "chapter_manifest.jsonl": "books/FQ_7506458079534271550/chapter_manifest.jsonl",
+    "chapter_cards.jsonl": "books/FQ_7506458079534271550/chapter_cards.jsonl",
+    "stage_cards.jsonl": "books/FQ_7506458079534271550/stage_cards.jsonl",
+    "identity_validation.json": "books/FQ_7506458079534271550/identity_validation.json",
+    "metadata_audit.json": "books/FQ_7506458079534271550/metadata_audit.json",
+    "story_dna.json": "books/FQ_7506458079534271550/story_dna.json",
+    "distillation_report.json": "books/FQ_7506458079534271550/distillation_report.json",
+    "characters.json": "books/FQ_7506458079534271550/characters.json"
   },
+  "counts": {
+    "declared_chapters_csv": 1809,
+    "declared_chapters_header": 1809,
+    "parsed_chapters": 1803,
+    "chapter_cards": 1803,
+    "processed_chapters": 1803,
+    "failed_chapters": 0,
+    "empty_chapters": 0,
+    "duplicate_chapter_number_groups": 19,
+    "duplicate_occurrence_count": 20,
+    "missing_chapter_numbers": [
+      188,
+      214,
+      266,
+      267,
+      347,
+      348,
+      349,
+      358,
+      632,
+      713,
+      831,
+      937,
+      949,
+      1032,
+      1059,
+      1096,
+      1113,
+      1228,
+      1250,
+      1344,
+      1351,
+      1419,
+      1612,
+      1661,
+      1728,
+      1750
+    ],
+    "stage_cards": 61,
+    "stage_refs": 1803,
+    "missing_stage_refs": 0,
+    "duplicate_stage_refs": 0,
+    "source_read_coverage": 1,
+    "parsed_vs_declared_coverage": 0.9966832504145937
+  },
+  "metadata_conflicts": [
+    {
+      "type": "title_alias",
+      "catalog_title": "我真不想修仙啊！",
+      "source_title": "剑起白玉京",
+      "resolution": "保留catalog_title与source_title，不合并其他书"
+    },
+    {
+      "type": "character_count_method_conflict",
+      "csv_value": 4747774,
+      "header_value": 3909951,
+      "measured_value": 4747774
+    }
+  ],
+  "identity_status": "confirmed_with_title_alias",
+  "source_completion": "serial_snapshot",
+  "rights_status": "source_license_declaration_present_not_independently_verified",
   "semantic_reviewed": false,
   "independent_semantic_verified": false,
   "human_approved": false,
   "training_eligible": false,
   "structural_audit_pass": false,
-  "status": "pending_distiller_output",
+  "status": "needs_review",
   "blockers": [
-    "Distiller branch not yet present on GitHub; no book_manifest/chapter_manifest/chapter_cards available to audit.",
-    "Do not infer processed counts from catalog metadata."
+    "Parsed/processed chapters 1803 vs declared 1809; 26 missing chapter numbers and 19 duplicate groups.",
+    "Title alias catalog/source differs; retained separately.",
+    "All cards structural_only; semantic extraction not performed.",
+    "Rights declaration not independently verified."
+  ],
+  "notes": [
+    "Manifest reports empty_chapters=0; no body emptiness inferred from structural-only cards.",
+    "Do not promote to training/RAG."
   ]
 }
