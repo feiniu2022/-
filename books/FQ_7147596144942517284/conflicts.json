@@ -1,0 +1,27 @@
+{
+  "book_id": "FQ_7147596144942517284",
+  "conflicts": [
+    {
+      "conflict_id": "FQ_7147596144942517284_CONFLICT_001",
+      "type": "metadata",
+      "description": "title_alias: filename/CSV title differs from TXT header title",
+      "status": "needs_review",
+      "source_a": "fulltext/fantasy_brain_玄幻脑洞/08_开局长生万古，苟到天荒地老_7147596144942517284.txt"
+    },
+    {
+      "conflict_id": "FQ_7147596144942517284_CONFLICT_002",
+      "type": "metadata",
+      "description": "catalog_chapters_2712_vs_header_2019",
+      "status": "needs_review",
+      "source_a": "fulltext/fantasy_brain_玄幻脑洞/08_开局长生万古，苟到天荒地老_7147596144942517284.txt"
+    },
+    {
+      "conflict_id": "FQ_7147596144942517284_CONFLICT_003",
+      "type": "metadata",
+      "description": "duplicate_chapter_numbers:2178,2249",
+      "status": "needs_review",
+      "source_a": "fulltext/fantasy_brain_玄幻脑洞/08_开局长生万古，苟到天荒地老_7147596144942517284.txt"
+    }
+  ],
+  "status": "needs_review"
+}
