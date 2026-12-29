@@ -1,0 +1,80 @@
+{
+  "schema_version": "book_verification.v1",
+  "verification_run_id": "batch5_verification_20261229",
+  "source_repository": "feiniu2022/fanqie-novel-fulltext",
+  "source_ref": "main",
+  "candidate_repository": "feiniu2022/-",
+  "target_branch": "batch5-verification-20261229",
+  "training_eligible": false,
+  "book_id": "FQ_7610450109486091288",
+  "identity": {
+    "catalog_title": "一觉醒来，朕的大明只剩十天了？",
+    "source_title": "大明亡国倒计时，先杀后抄再抢！",
+    "author": "土崩瓦解",
+    "source_path": "fulltext/history_历史古代/09_一觉醒来，朕的大明只剩十天了？_7610450109486091288.txt",
+    "source_blob_sha": "3d13d77fe56f5987260b47327a582c697634cfe4",
+    "source_blob_size_bytes": 2413895,
+    "header_evidence": "书名：大明亡国倒计时，先杀后抄再抢！；作者：土崩瓦解；book_id=7610450109486091288；章节：713；状态：连载"
+  },
+  "source": {
+    "status": "连载",
+    "header_chapters": 713,
+    "parsed_physical_chapters": 713,
+    "chapter_number_range": "1-713",
+    "missing_numbers": [],
+    "duplicate_numbers": [],
+    "raw_heading_scan_count": 713,
+    "raw_heading_duplicate_numbers": [],
+    "nonempty_physical_chapters": 713,
+    "offset_continuity": true,
+    "first_offset": [
+      446,
+      3343
+    ],
+    "final_offset": [
+      2411455,
+      2413895
+    ],
+    "source_identity_match": "book_id+author match; title alias retained",
+    "source_blob_match": true,
+    "source_coverage": "full source indexed; endpoint SHA and offsets independently checked",
+    "source_end_evidence": "manifest final end_offset equals source file size (2413895)"
+  },
+  "candidate": {
+    "branch": "batch5-book04-20261229",
+    "commit": "f528bce5746d6917139bb8254bd638534c242fbf",
+    "paths": [
+      "books/FQ_7610450109486091288/book_manifest.json",
+      "books/FQ_7610450109486091288/chapter_manifest.jsonl",
+      "books/FQ_7610450109486091288/chapter_cards.jsonl",
+      "books/FQ_7610450109486091288/stage_cards.jsonl",
+      "books/FQ_7610450109486091288/metadata_audit.json",
+      "books/FQ_7610450109486091288/checkpoint.json"
+    ],
+    "structural_coverage": "713/713",
+    "chapter_manifest_line_count": 713,
+    "chapter_card_count": 713,
+    "stage_card_count": 24,
+    "chapter_manifest_sha": "01405b9a8863d77739fa8895557916feb27cc2d3",
+    "chapter_cards_sha": "16f95db71ac13d02170e1e6f66141b67141a03d4",
+    "source_primary_audited": 0,
+    "independent_reviewed": 0,
+    "human_approved": false,
+    "candidate_label": "completed_with_metadata_note",
+    "training_eligible": false
+  },
+  "completion_label_audit": {
+    "candidate_label": "completed_with_metadata_note",
+    "candidate_structural_integrity": "1-713 contiguous; 713 unique; no missing/duplicate/empty; offsets continuous; 24 stage cards",
+    "title_alias_required": true,
+    "label_is_safe": true,
+    "semantic_completion_claim": false
+  },
+  "metadata_conflicts": [
+    "catalog title differs from TXT header title; original catalog title is retained in intro evidence",
+    "header chars 2031285 vs CSV/measured chars 2413895; all methods retained separately",
+    "rights_status=source_license_requires_review"
+  ],
+  "disposition": "hold_structural_only",
+  "verdict": "Source SHA/header and candidate references match. Candidate covers 713/713 chapters with contiguous offsets and no structural anomalies. Structural-only; no semantic review or promotion."
+}
