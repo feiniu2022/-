@@ -1,0 +1,23 @@
+{
+  "book_id": "FQ_7610450109486091288",
+  "title": "一觉醒来，朕的大明只剩十天了？",
+  "source_title": "大明亡国倒计时，先杀后抄再抢！",
+  "author": "土崩瓦解",
+  "chapter_count": 713,
+  "arc_count": 24,
+  "source_completion": "serial_snapshot",
+  "metadata_notes": [
+    {
+      "type": "title_conflict",
+      "description": "TXT header title differs from catalog filename title; header intro records the catalog title as original title.",
+      "status": "metadata_note"
+    },
+    {
+      "type": "character_count_method_conflict",
+      "description": "TXT header declares 2,031,285 chars while CSV and measured UTF-16 JS length are 2,413,895; preserve all values.",
+      "status": "metadata_note"
+    }
+  ],
+  "semantic_status": "not_run",
+  "training_eligible": false
+}
