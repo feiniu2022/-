@@ -1,0 +1,47 @@
+{
+  "book_id": "FQ_7654057366010219582",
+  "version": "batch6-structural-v1",
+  "prompt_version": "structural-only-v1",
+  "rights_status": "source_license_requires_review",
+  "training_eligible": false,
+  "semantic_reviewed": false,
+  "book_title": "重生后，姐姐非要嫁给我",
+  "source_title": "重生前后，姐姐天天给我找老婆",
+  "author": "城区哲学家",
+  "source_completion": "serial_snapshot",
+  "core_premise": "重生者回到2014年，在家庭关系与个人成长压力下重新安排人生，并围绕姐姐及家庭关系展开都市种田/生活线。",
+  "reader_promise": [
+    "重生后的主动选择",
+    "家庭关系与情感拉扯",
+    "个人能力与生活目标推进"
+  ],
+  "protagonist_initial_state": null,
+  "protagonist_final_state": null,
+  "main_conflict": null,
+  "world_rules": [],
+  "ability_or_resource_system": [],
+  "escalation_ladder": [],
+  "character_arcs": [],
+  "relationship_network": [],
+  "timeline_refs": [],
+  "foreshadowing_refs": [],
+  "payoff_cycle": [],
+  "emotion_curve": [],
+  "chapter_progression_rules": [],
+  "ending_hook_rules": [],
+  "style_rules": [],
+  "failure_patterns": [],
+  "generalizable_rules": [],
+  "source_refs": [
+    {
+      "source_path": "fulltext/farming_都市种田/07_重生后，姐姐非要嫁给我_7654057366010219582.txt",
+      "source_blob": "7cf8d46b4d713c04b71c08b00940d548791a7bfe"
+    }
+  ],
+  "source_coverage": 1,
+  "confidence": "structural_low",
+  "notes": [
+    "仅基于来源元数据、章节标题与偏移建立结构候选；未复制原文长段或独特对白。",
+    "TXT头部标记连载，禁止推断最终结局。"
+  ]
+}
