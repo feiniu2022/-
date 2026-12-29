@@ -1,0 +1,49 @@
+{
+  "book_id": "FQ_7617740782291651646",
+  "candidate_branch": "batch13-book04-20261229",
+  "candidate_head": "6a21c1480edf8f2a52e80b6f1cb87d1a698c9436",
+  "artifact_root": "books/FQ_7617740782291651646",
+  "catalog_title": "骇夜：我在恐怖游戏里暴富",
+  "source_title": "请活到天明时分",
+  "source_blob_sha": "6f8ecff379b1f86f38e584867ed116b64c990068",
+  "source_sha_verified": true,
+  "status": "source_conflict",
+  "reason": "书名别名与CSV/header章节数冲突（413/414/414）；结构完整但semantic_status=not_run，身份仍待独立确认。",
+  "parsed_chapters": 414,
+  "unique_chapters": 414,
+  "processed_chapters": 414,
+  "failed_chapters": 0,
+  "missing_chapter_numbers": [],
+  "duplicate_chapter_numbers": [],
+  "arc_count": 14,
+  "arc_refs": 414,
+  "arc_unique_refs": 414,
+  "source_coverage": 1,
+  "semantic_status": "not_run",
+  "training_eligible": false,
+  "review_mode": "independent_structural",
+  "checks": {
+    "manifest_exists": true,
+    "chapter_manifest_exists": true,
+    "chapter_cards_exists": true,
+    "arc_cards_exists": true,
+    "book_level_artifacts_exist": true,
+    "chapter_card_jsonl_valid": true,
+    "chapter_manifest_jsonl_valid": true,
+    "chapter_card_count_matches_manifest": true,
+    "chapter_id_set_matches": true,
+    "arc_refs_cover_physical_cards": true,
+    "book_id_isolated": true,
+    "source_blob_matches_source_repo": true,
+    "source_coverage_is_one": true,
+    "training_eligible_false": true
+  },
+  "metadata_conflicts": [
+    "title_conflict",
+    "catalog_chapter_count_outdated"
+  ],
+  "notes": [
+    "章节结构卡覆盖414个物理章节。",
+    "未将目录标题与TXT标题无证据地合并。"
+  ]
+}
