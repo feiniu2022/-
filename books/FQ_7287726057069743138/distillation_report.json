@@ -1,0 +1,59 @@
+{
+  "book_id": "FQ_7287726057069743138",
+  "title": "镇龙棺，阎王命",
+  "source_title": "民间第一禁忌",
+  "author": "匪夷",
+  "source_path": "fulltext/spirit_悬疑灵异/06_镇龙棺，阎王命_7287726057069743138.txt",
+  "source_blob_sha": "66ba338dc3bd4c4a2964203ab7e25a737899f6b8",
+  "source_completion": "serial_snapshot",
+  "counts": {
+    "declared_chapters": 2451,
+    "parsed_chapters": 2451,
+    "processed_chapters": 2451,
+    "verified_chapters": 0,
+    "failed_chapters": 0,
+    "physical_chapters": 2451,
+    "unique_chapters": 2451,
+    "arcs": 82
+  },
+  "coverage": {
+    "source_coverage": 1,
+    "heading_coverage": "2451/2451",
+    "semantic_coverage": 0
+  },
+  "metadata_conflicts": [
+    {
+      "conflict_id": "FQ_7287726057069743138_META_001",
+      "book_id": "FQ_7287726057069743138",
+      "type": "title_alias",
+      "catalog_title": "镇龙棺，阎王命",
+      "source_title": "民间第一禁忌",
+      "description": "目录/文件名题名与TXT正文头题名不同；正文作者与book_id一致，章节数量一致。按用户允许的改名场景保留别名关系，不把两书混合。",
+      "severity": "medium",
+      "status": "needs_review",
+      "resolution": null,
+      "source_refs": [
+        {
+          "path": "fulltext/spirit_悬疑灵异/06_镇龙棺，阎王命_7287726057069743138.txt",
+          "source_blob_sha": "66ba338dc3bd4c4a2964203ab7e25a737899f6b8"
+        }
+      ]
+    }
+  ],
+  "missing_chapters": [],
+  "duplicate_chapters": [],
+  "processing": {
+    "method": "connector line scan + structural index",
+    "model_calls": 0,
+    "semantic_status": "not_run"
+  },
+  "status": "completed_with_metadata_note",
+  "training_eligible": false,
+  "limitations": [
+    "未运行语义模型",
+    "未测量逐章字符数",
+    "标题别名需独立核验",
+    "来源授权声明仍需复核"
+  ],
+  "next_action": "独立核验题名别名与授权；如需语义蒸馏，另开候选版本，不覆盖本结构索引。"
+}

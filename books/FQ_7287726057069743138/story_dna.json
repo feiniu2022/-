@@ -1,0 +1,36 @@
+{
+  "book_id": "FQ_7287726057069743138",
+  "title_aliases": [
+    "镇龙棺，阎王命",
+    "民间第一禁忌"
+  ],
+  "author": "匪夷",
+  "genre": "悬疑灵异",
+  "tags": [
+    "悬疑",
+    "灵异",
+    "风水秘术"
+  ],
+  "source_completion": "serial_snapshot",
+  "source_refs": [
+    {
+      "path": "fulltext/spirit_悬疑灵异/06_镇龙棺，阎王命_7287726057069743138.txt",
+      "source_blob_sha": "66ba338dc3bd4c4a2964203ab7e25a737899f6b8"
+    }
+  ],
+  "structural_summary": "全源章节覆盖的结构索引；源文件简介指向民俗恐怖、风水秘术和阎王命格求生主题。",
+  "chapter_count": 2451,
+  "arc_count": 82,
+  "source_coverage": 1,
+  "semantic_status": "not_run",
+  "confidence": 0,
+  "training_eligible": false,
+  "rules": [
+    "不得把结构索引当作语义蒸馏",
+    "正文生成不得读取未来章节结果",
+    "按book_id隔离检索"
+  ],
+  "metadata_conflicts": [
+    "FQ_7287726057069743138_META_001"
+  ]
+}

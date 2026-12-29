@@ -1,0 +1,42 @@
+{
+  "book_id": "FQ_7287726057069743138",
+  "catalog_title": "镇龙棺，阎王命",
+  "source_title": "民间第一禁忌",
+  "author": "匪夷",
+  "source_path": "fulltext/spirit_悬疑灵异/06_镇龙棺，阎王命_7287726057069743138.txt",
+  "source_blob_sha": "66ba338dc3bd4c4a2964203ab7e25a737899f6b8",
+  "declared_chapters_csv": 2451,
+  "declared_chapters_header": 2451,
+  "parsed_chapters": 2451,
+  "processed_chapters": 2451,
+  "failed_chapters": 0,
+  "declared_chars": 5045940,
+  "measured_chars": null,
+  "non_whitespace_chars": null,
+  "metadata_conflicts": [
+    {
+      "conflict_id": "FQ_7287726057069743138_META_001",
+      "book_id": "FQ_7287726057069743138",
+      "type": "title_alias",
+      "catalog_title": "镇龙棺，阎王命",
+      "source_title": "民间第一禁忌",
+      "description": "目录/文件名题名与TXT正文头题名不同；正文作者与book_id一致，章节数量一致。按用户允许的改名场景保留别名关系，不把两书混合。",
+      "severity": "medium",
+      "status": "needs_review",
+      "resolution": null,
+      "source_refs": [
+        {
+          "path": "fulltext/spirit_悬疑灵异/06_镇龙棺，阎王命_7287726057069743138.txt",
+          "source_blob_sha": "66ba338dc3bd4c4a2964203ab7e25a737899f6b8"
+        }
+      ]
+    }
+  ],
+  "source_completion": "serial_snapshot",
+  "parser_version": "strict-chapter-regex-v2",
+  "coverage": 1,
+  "semantic_status": "not_run",
+  "training_eligible": false,
+  "status": "completed_with_metadata_note",
+  "note": "全2451章已按章节标题建立结构索引；未运行语义模型，故人物/时间线/伏笔等为空，不能视为训练集晋级。"
+}
