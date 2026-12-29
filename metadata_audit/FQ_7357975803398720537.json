@@ -1,0 +1,87 @@
+{
+  "book_id": "FQ_7357975803398720537",
+  "title": "死亡游戏：开局欺诈师，假扮神明",
+  "source_title": "欺神演出！",
+  "author": "暴力紫皮人",
+  "source_path": "fulltext/mystery_brain_悬疑脑洞/08_死亡游戏：开局欺诈师，假扮神明_7357975803398720537.txt",
+  "source_blob_sha": "86028d384d8eedb5f281d5b649236c1fb1662489",
+  "declared_chapters_csv": 2266,
+  "declared_chapters_header": 2269,
+  "parsed_chapters": 2269,
+  "unique_chapters": 2268,
+  "processed_chapters": 2269,
+  "failed_chapters": 0,
+  "skipped_chapters": 0,
+  "duplicate_chapter_numbers": [
+    {
+      "chapter_no": 1574,
+      "count": 2
+    }
+  ],
+  "missing_chapter_numbers": [
+    1575
+  ],
+  "declared_chars_header": 5663574,
+  "declared_chars_csv": 6494819,
+  "measured_chars": 6494783,
+  "non_whitespace_chars": 5787995,
+  "source_completion": "serial_snapshot",
+  "source_coverage": 1,
+  "semantic_source_coverage": 0,
+  "conflicts": [
+    "FQ_7357975803398720537_META_001",
+    "FQ_7357975803398720537_META_002",
+    "FQ_7357975803398720537_STRUCT_001",
+    "FQ_7357975803398720537_META_003"
+  ],
+  "parser_version": "strict_heading_line_v1",
+  "prompt_version": "structural-index-v1",
+  "distillation_status": "structural_index_only",
+  "status": "completed_with_metadata_note",
+  "training_eligible": false,
+  "updated_at": "2026-12-29T12:23:08.568Z",
+  "catalog_title": "死亡游戏：开局欺诈师，假扮神明",
+  "header_title": "欺神演出！",
+  "metadata_conflicts": [
+    {
+      "conflict_id": "FQ_7357975803398720537_META_001",
+      "type": "title_alias_required",
+      "severity": "medium",
+      "source_a": "catalog/file title: 死亡游戏：开局欺诈师，假扮神明",
+      "source_b": "TXT header: 欺神演出！",
+      "description": "文件名目录标题与正文头标题不同；按内容身份保留别名关系，未把标题差异当作错书。",
+      "status": "needs_review",
+      "resolution": null
+    },
+    {
+      "conflict_id": "FQ_7357975803398720537_META_002",
+      "type": "catalog_chapter_count_mismatch",
+      "severity": "medium",
+      "source_a": "CSV declared 2266",
+      "source_b": "TXT header 2269 / parsed physical 2269",
+      "description": "目录声明章节数少于正文头和严格解析数。",
+      "status": "needs_review",
+      "resolution": null
+    },
+    {
+      "conflict_id": "FQ_7357975803398720537_STRUCT_001",
+      "type": "duplicate_chapter_number",
+      "severity": "medium",
+      "source_a": "parsed chapter numbers",
+      "source_b": "parsed chapter numbers",
+      "description": "章节号1574出现2次；章节号1575未出现，未补写内容。",
+      "status": "needs_review",
+      "resolution": null
+    },
+    {
+      "conflict_id": "FQ_7357975803398720537_META_003",
+      "type": "character_count_method_conflict",
+      "severity": "low",
+      "source_a": "TXT header 5663574",
+      "source_b": "measured UTF-8 content 6494783",
+      "description": "字数口径不同；保存declared/header/measured/non_whitespace分开值。",
+      "status": "needs_review",
+      "resolution": null
+    }
+  ]
+}
