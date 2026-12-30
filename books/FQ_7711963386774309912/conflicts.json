@@ -1,0 +1,15 @@
+{
+  "book_id": "FQ_7711963386774309912",
+  "conflicts": [
+    {
+      "conflict_id": "FQ_7711963386774309912_CONFLICT_1",
+      "type": "character_count_method_conflict",
+      "status": "needs_review",
+      "description": "TXT头部声明226623；实际测量为264420（含元数据和章节正文），保留各值",
+      "source_a": "TXT header",
+      "source_b": "measured",
+      "resolution": null
+    }
+  ],
+  "training_eligible": false
+}
