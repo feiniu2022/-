@@ -1,0 +1,40 @@
+{
+  "book_id": "FQ_7706859894795668504",
+  "title": "每秒全属性加一，这求生不烧心",
+  "author": "新婚快乐",
+  "source_blob_sha": "c0f75c1fdc1561060afa32bbd70fa0c25070df42",
+  "source_completion": "serial_snapshot",
+  "structural_only": true,
+  "semantic_status": "not_run",
+  "training_eligible": false,
+  "genre": "科幻末世",
+  "tags": [
+    "穿越",
+    "系统",
+    "末世",
+    "求生"
+  ],
+  "reader_promise": null,
+  "protagonist_initial_state": null,
+  "protagonist_final_state": null,
+  "main_conflict": null,
+  "world_rules": [],
+  "power_system": [],
+  "escalation_ladder": [],
+  "character_arcs": [],
+  "relationship_network": [],
+  "timeline_ref": null,
+  "foreshadowing_ref": null,
+  "payoff_cycle": null,
+  "emotion_curve": null,
+  "chapter_progression_pattern": null,
+  "ending_hook_pattern": null,
+  "style_rules": [],
+  "failure_patterns": [],
+  "generalizable_rules": [],
+  "source_coverage": 1,
+  "confidence": null,
+  "notes": [
+    "仅根据章节标题和源元数据建立结构索引；未复制正文，未运行语义模型蒸馏"
+  ]
+}
