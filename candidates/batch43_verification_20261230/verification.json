@@ -28,7 +28,8 @@
       "conflicts.json",
       "style_profile.json",
       "distillation_report.json",
-      "README.md"
+      "README.md",
+      "chapter_verifications.jsonl"
     ],
     "training_eligible_required": false,
     "book_id_isolation_required": true
@@ -63,7 +64,9 @@
       "chapter_cards": 629,
       "chapter_manifest_records": 629,
       "standard_files_present": 14,
-      "standard_files_missing": [],
+      "standard_files_missing": [
+        "chapter_verifications.jsonl"
+      ],
       "book_id_isolation": true,
       "training_eligible": false,
       "structural_status": "completed_with_metadata_note",
@@ -131,7 +134,8 @@
       "standard_files_present": 12,
       "standard_files_missing": [
         "book_summary.json",
-        "style_profile.json"
+        "style_profile.json",
+        "chapter_verifications.jsonl"
       ],
       "book_id_isolation": true,
       "training_eligible": false,
@@ -170,7 +174,8 @@
         "timeline.json",
         "foreshadowing.json",
         "conflicts.json",
-        "style_profile.json"
+        "style_profile.json",
+        "chapter_verifications.jsonl"
       ],
       "book_id_isolation": true,
       "training_eligible": false,
@@ -203,7 +208,9 @@
       "chapter_manifest_records": 759,
       "verified_chapters": 0,
       "standard_files_present": 14,
-      "standard_files_missing": [],
+      "standard_files_missing": [
+        "chapter_verifications.jsonl"
+      ],
       "book_id_isolation": true,
       "training_eligible": false,
       "structural_status": "completed_with_metadata_note",
@@ -227,8 +234,8 @@
     "source_coverage_all_submitted": 1,
     "arc_cards": 102,
     "chapter_cards": 2799,
-    "standard_complete_books": 3,
-    "books_needing_review": 4,
+    "standard_complete_books": 1,
+    "books_needing_review": 5,
     "pending_missing_output_books": 0,
     "duplicate_number_books": 1,
     "training_eligible_books": 0,
@@ -239,6 +246,7 @@
     "五个book_id分支均存在且源文件SHA与manifest一致。",
     "五本均training_eligible=false；没有任何一本可进入正式训练库。",
     "书01有6组重复章节号；书02章节核验799条全部needs_revision；书03缺2个标准文件；书04缺7个标准文件；书05结构文件齐全但尚无语义核验。",
-    "上述问题均已保留为needs_review，不得把本批标记为全数completed。"
+    "上述问题均已保留为needs_review，不得把本批标记为全数completed。",
+    "chapter_verifications.jsonl为独立核验必需件；仅书02提交该文件且其799条全部needs_revision，其余四本均缺该文件。"
   ]
 }
