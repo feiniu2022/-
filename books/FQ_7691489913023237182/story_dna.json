@@ -1,0 +1,41 @@
+{
+  "book_id": "FQ_7691489913023237182",
+  "title": "农女谋春",
+  "source_blob_sha": "dbe704145616b848f46c8fdfbc5ae00c273b4620",
+  "source_completion": "serial_snapshot",
+  "source_coverage": 1,
+  "semantic_status": "not_run",
+  "candidate_type": "structural_index_only",
+  "genre_hints": [
+    "历史军事",
+    "穿越",
+    "种田",
+    "经商",
+    "美食"
+  ],
+  "core_premise": null,
+  "reader_promise": null,
+  "protagonist_initial_state": null,
+  "protagonist_final_state": null,
+  "main_conflict": null,
+  "world_rules": [],
+  "resource_system": [],
+  "escalation_ladder": [],
+  "character_arcs": [],
+  "relationship_network": [],
+  "timeline_refs": [],
+  "foreshadowing_refs": [],
+  "payoff_patterns": [],
+  "emotion_curve": [],
+  "chapter_progression_rules": [],
+  "ending_hook_rules": [],
+  "abstract_style_rules": [],
+  "failure_patterns": [
+    "尚未进行语义蒸馏"
+  ],
+  "generalizable_rules": [],
+  "unresolved_questions": [
+    "需要逐章语义蒸馏和独立核验"
+  ],
+  "training_eligible": false
+}
