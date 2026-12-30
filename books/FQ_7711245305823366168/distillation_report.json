@@ -1,0 +1,36 @@
+{
+  "book_id": "FQ_7711245305823366168",
+  "title": "穿书女频，冰山女总裁被我虐惨了",
+  "branch": "batch32-book02-20261230",
+  "status": "completed_with_metadata_note_structural_only",
+  "parsed_chapters": 98,
+  "processed_chapters": 98,
+  "failed_chapters": 0,
+  "chapter_coverage": 1,
+  "arc_count": 4,
+  "model_calls": 0,
+  "semantic_status": "not_run",
+  "independent_verified": false,
+  "human_approved": false,
+  "training_eligible": false,
+  "metadata_conflicts": [
+    "catalog declared chapters 95 differs from TXT header 98 and parsed 98",
+    "TXT header declared chars 222851 differs from CSV declared chars 259481 and measured chars 259481"
+  ],
+  "source_blob_sha": "2625a75d3e5da165038777aa5b7f91b69cc63b40",
+  "outputs": [
+    "book_manifest.json",
+    "chapter_manifest.jsonl",
+    "chapter_cards.jsonl",
+    "chapter_verifications.jsonl",
+    "arc_cards.json",
+    "story_dna.json",
+    "metadata_audit.json",
+    "distillation_report.json",
+    "characters.json",
+    "timeline.json",
+    "foreshadowing.json",
+    "conflicts.json",
+    "style_profile.json"
+  ]
+}
