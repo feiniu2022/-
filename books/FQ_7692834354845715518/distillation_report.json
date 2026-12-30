@@ -1,0 +1,49 @@
+{
+  "book_id": "FQ_7692834354845715518",
+  "title": "海贼：百兽海贼团的大日金乌",
+  "author": "阿飞的笔",
+  "status": "completed_with_metadata_note",
+  "source_ref": {
+    "source_repo": "feiniu2022/fanqie-novel-fulltext",
+    "source_path": "fulltext/anime_动漫衍生/03_海贼：百兽海贼团的大日金乌_7692834354845715518.txt",
+    "source_ref": "main",
+    "source_blob_sha": "1a34de43dbcf3256504f3fc374f64597157922b0",
+    "source_completion": "serial_snapshot"
+  },
+  "chapter_stats": {
+    "declared_csv": 232,
+    "declared_header": 235,
+    "parsed": 235,
+    "processed": 235,
+    "failed": 0,
+    "coverage": 1
+  },
+  "arc_stats": {
+    "count": 8,
+    "coverage": 1
+  },
+  "character_stats": {
+    "status": "not_run"
+  },
+  "timeline_stats": {
+    "status": "not_run"
+  },
+  "foreshadowing_stats": {
+    "status": "not_run"
+  },
+  "conflict_stats": {
+    "count": 2,
+    "unresolved": 2
+  },
+  "semantic_status": "not_run",
+  "semantic_verified": false,
+  "human_approved": false,
+  "training_eligible": false,
+  "raw_text_included": false,
+  "generated_at": "2026-12-30",
+  "limitations": [
+    "本提交仅结构索引候选；所有语义字段待独立核验",
+    "CSV/头部/正文章节数及字数存在元数据冲突",
+    "连载快照不可推断最终结局"
+  ]
+}
