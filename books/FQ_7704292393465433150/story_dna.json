@@ -1,0 +1,48 @@
+{
+  "book_id": "FQ_7704292393465433150",
+  "title": "高武：我死后，掀起诡异复苏",
+  "author": "真中合欢",
+  "source_completion": "serial_snapshot",
+  "core_premise": "普通人死亡后因系统复苏为诡异源头，诡异扩散与武道秩序发生对抗。",
+  "reader_promise": [
+    "死亡复苏",
+    "能力叠加",
+    "全球诡异危机",
+    "个人复仇与世界对抗"
+  ],
+  "protagonist": {
+    "name": "陈东",
+    "initial_state": "普通人且遭遇死亡与家庭失踪事件",
+    "future_state": "待后续章节核验，不推断终局"
+  },
+  "world_rules": [
+    "武道强者具备超常力量",
+    "诡异可复苏并形成能力",
+    "系统规则需按章节证据核验"
+  ],
+  "escalation_path": [
+    "个人死亡与复苏",
+    "个体诡异事件",
+    "组织/城市危机",
+    "全球性对抗（宣传性设定，需章节核验）"
+  ],
+  "chapter_progression_rules": [],
+  "ending_hook_patterns": [],
+  "failure_patterns": [],
+  "generalizable_rules": [
+    "每章记录主动选择、收益、代价和下一压力",
+    "正文模块不得读取未公开未来结局"
+  ],
+  "source_refs": [
+    "book_intro",
+    "FQ_7704292393465433150_CH_0001",
+    "FQ_7704292393465433150_CH_0002",
+    "FQ_7704292393465433150_CH_0003",
+    "FQ_7704292393465433150_CH_0004",
+    "FQ_7704292393465433150_CH_0005"
+  ],
+  "source_coverage": 1,
+  "confidence": 0.2,
+  "verification_status": "pending",
+  "training_eligible": false
+}
