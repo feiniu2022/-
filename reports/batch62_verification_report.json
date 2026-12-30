@@ -1,0 +1,309 @@
+{
+  "batch_id": "batch62-20261230",
+  "generated_at": "2026-12-30T00:00:00Z",
+  "verifier": "independent_artifact_verifier",
+  "policy": "structural artifacts only; no semantic or human approval",
+  "books": [
+    {
+      "book_id": "FQ_7697876616944290878",
+      "branch": "batch62-book01-20261230",
+      "head": "38487101fea2a496fc5a44efd6d823a512948f22",
+      "title": "逆徒！我才不要成为你的小娇妻",
+      "files": {
+        "required_15_present": true,
+        "missing": [],
+        "arc_file": "arc_cards.jsonl",
+        "schema_warnings": []
+      },
+      "source": {
+        "expected_blob_sha": "852dda7a6412518092af7ece10fa2c30f0a1866f",
+        "manifest_blob_sha": "852dda7a6412518092af7ece10fa2c30f0a1866f",
+        "match": true
+      },
+      "counts": {
+        "manifest_parsed": 93,
+        "manifest_processed": 93,
+        "manifest_failed": 0,
+        "manifest_skipped": 0,
+        "chapter_manifest": 93,
+        "chapter_cards": 93,
+        "chapter_verifications": 93,
+        "arc_cards": 4
+      },
+      "chapter_numbers": {
+        "min": 1,
+        "max": 93,
+        "unique": 93,
+        "duplicates": [],
+        "missing_cards": 0,
+        "missing_verifications": 0,
+        "duplicate_chapter_ids": []
+      },
+      "coverage": 1,
+      "count_consistent": true,
+      "no_failed": true,
+      "metadata": {
+        "declared_csv": 91,
+        "declared_header": 93,
+        "conflicts": 2,
+        "status": "completed_with_metadata_note_structural_only"
+      },
+      "verification": {
+        "statuses": [
+          "pending"
+        ],
+        "all_pending": true,
+        "semantic_status": "not_run",
+        "independent_verified": false,
+        "human_approved": false,
+        "training_eligible": false
+      },
+      "result_status": "verified_artifact"
+    },
+    {
+      "book_id": "FQ_7648467671373057048",
+      "branch": "batch62-book02-20261230",
+      "head": "b329dc5387d8362f41961c5261b9f8c090d13659",
+      "title": "妖狐书生：从进京赶考开始",
+      "files": {
+        "required_15_present": true,
+        "missing": [],
+        "arc_file": "arc_cards.jsonl",
+        "schema_warnings": []
+      },
+      "source": {
+        "expected_blob_sha": "c186d168a4a7cf016596de986713529eba63db56",
+        "manifest_blob_sha": "c186d168a4a7cf016596de986713529eba63db56",
+        "match": true
+      },
+      "counts": {
+        "manifest_parsed": 134,
+        "manifest_processed": 134,
+        "manifest_failed": 0,
+        "manifest_skipped": 0,
+        "chapter_manifest": 134,
+        "chapter_cards": 134,
+        "chapter_verifications": 134,
+        "arc_cards": 5
+      },
+      "chapter_numbers": {
+        "min": 1,
+        "max": 134,
+        "unique": 134,
+        "duplicates": [],
+        "missing_cards": 0,
+        "missing_verifications": 0,
+        "duplicate_chapter_ids": []
+      },
+      "coverage": 1,
+      "count_consistent": true,
+      "no_failed": true,
+      "metadata": {
+        "declared_csv": 133,
+        "declared_header": 134,
+        "conflicts": 2,
+        "status": "completed_with_metadata_note"
+      },
+      "verification": {
+        "statuses": [
+          "pending"
+        ],
+        "all_pending": true,
+        "semantic_status": "not_run",
+        "independent_verified": false,
+        "human_approved": false,
+        "training_eligible": false
+      },
+      "result_status": "verified_artifact"
+    },
+    {
+      "book_id": "FQ_7712801782883175448",
+      "branch": "batch62-book03-20261230",
+      "head": "beb1b179950cc0bd6880e89a8a77527d33d5c0cc",
+      "title": "入赘第一天，混沌种青莲",
+      "files": {
+        "required_15_present": true,
+        "missing": [],
+        "arc_file": "arc_cards.jsonl",
+        "schema_warnings": []
+      },
+      "source": {
+        "expected_blob_sha": "d17c8c3885b24733922d99dcd42d072df233d9b6",
+        "manifest_blob_sha": "d17c8c3885b24733922d99dcd42d072df233d9b6",
+        "match": true
+      },
+      "counts": {
+        "manifest_parsed": 114,
+        "manifest_processed": 114,
+        "manifest_failed": 0,
+        "manifest_skipped": 0,
+        "chapter_manifest": 114,
+        "chapter_cards": 114,
+        "chapter_verifications": 114,
+        "arc_cards": 4
+      },
+      "chapter_numbers": {
+        "min": 1,
+        "max": 114,
+        "unique": 114,
+        "duplicates": [],
+        "missing_cards": 0,
+        "missing_verifications": 0,
+        "duplicate_chapter_ids": []
+      },
+      "coverage": 1,
+      "count_consistent": true,
+      "no_failed": true,
+      "metadata": {
+        "declared_csv": 114,
+        "declared_header": 114,
+        "conflicts": 0,
+        "status": "partial"
+      },
+      "verification": {
+        "statuses": [
+          "pending"
+        ],
+        "all_pending": true,
+        "semantic_status": "not_run",
+        "independent_verified": false,
+        "human_approved": false,
+        "training_eligible": false
+      },
+      "result_status": "needs_review_artifact"
+    },
+    {
+      "book_id": "FQ_7714353665435241497",
+      "branch": "batch62-book04-20261230",
+      "head": "1d5f2a0f4f21d71c6769abf4ca0002b22df46b4d",
+      "title": "年代：一秒钟一美元，美利坚神豪",
+      "files": {
+        "required_15_present": true,
+        "missing": [],
+        "arc_file": "arc_cards.jsonl",
+        "schema_warnings": []
+      },
+      "source": {
+        "expected_blob_sha": "f6a13537f5783b2dc58ba0258a2b3b90e8b64e50",
+        "manifest_blob_sha": "f6a13537f5783b2dc58ba0258a2b3b90e8b64e50",
+        "match": true
+      },
+      "counts": {
+        "manifest_parsed": 84,
+        "manifest_processed": 84,
+        "manifest_failed": 0,
+        "manifest_skipped": 0,
+        "chapter_manifest": 84,
+        "chapter_cards": 84,
+        "chapter_verifications": 84,
+        "arc_cards": 3
+      },
+      "chapter_numbers": {
+        "min": 1,
+        "max": 84,
+        "unique": 84,
+        "duplicates": [],
+        "missing_cards": 0,
+        "missing_verifications": 0,
+        "duplicate_chapter_ids": []
+      },
+      "coverage": 1,
+      "count_consistent": true,
+      "no_failed": true,
+      "metadata": {
+        "declared_csv": 84,
+        "declared_header": 84,
+        "conflicts": 1,
+        "status": "needs_review"
+      },
+      "verification": {
+        "statuses": [
+          "pending"
+        ],
+        "all_pending": true,
+        "semantic_status": "not_run",
+        "independent_verified": false,
+        "human_approved": false,
+        "training_eligible": false
+      },
+      "result_status": "needs_review_artifact"
+    },
+    {
+      "book_id": "FQ_7713615269578427416",
+      "branch": "batch62-book05-20261230",
+      "head": "37509914a7b5f3ccb5ee42c84be69cae9be7a809",
+      "title": "年代：刚穿越，知青媳妇就回了城",
+      "files": {
+        "required_15_present": true,
+        "missing": [],
+        "arc_file": "arc_cards.json",
+        "schema_warnings": [
+          "arc_cards.json present; expected arc_cards.jsonl schema alias accepted"
+        ]
+      },
+      "source": {
+        "expected_blob_sha": "b83a151dfd6defe89fd5ba323eeb15273eaac689",
+        "manifest_blob_sha": "b83a151dfd6defe89fd5ba323eeb15273eaac689",
+        "match": true
+      },
+      "counts": {
+        "manifest_parsed": 66,
+        "manifest_processed": 66,
+        "manifest_failed": 0,
+        "manifest_skipped": null,
+        "chapter_manifest": 66,
+        "chapter_cards": 66,
+        "chapter_verifications": 66,
+        "arc_cards": 3
+      },
+      "chapter_numbers": {
+        "min": 1,
+        "max": 64,
+        "unique": 64,
+        "duplicates": [
+          "62",
+          "63"
+        ],
+        "missing_numbers": [
+          65,
+          66
+        ],
+        "missing_cards": 0,
+        "missing_verifications": 0,
+        "duplicate_chapter_ids": []
+      },
+      "coverage": 1,
+      "coverage_note": "physical chapter coverage; unique chapter-number coverage is 64/66 due duplicate 62/63 and absent 65/66",
+      "count_consistent": true,
+      "no_failed": true,
+      "metadata": {
+        "declared_csv": 63,
+        "declared_header": 66,
+        "conflicts": 4,
+        "status": "needs_review"
+      },
+      "verification": {
+        "statuses": [
+          "pending"
+        ],
+        "all_pending": true,
+        "semantic_status": "not_run",
+        "independent_verified": false,
+        "human_approved": false,
+        "training_eligible": false
+      },
+      "result_status": "needs_review_artifact"
+    }
+  ],
+  "totals": {
+    "books": 5,
+    "chapters": 491,
+    "failed": 0,
+    "coverage_all_1_0": true,
+    "source_sha_matches": 5,
+    "required_artifact_ok": 5,
+    "all_verification_pending": true,
+    "all_training_ineligible": true
+  },
+  "conclusion": "All five books have the required 15 structural artifacts, matching chapter manifest/card/verification counts, zero failed chapters, and source SHA matches. Book05 has duplicate chapter numbers 62/63 and missing numbers 65/66; physical coverage remains 1.0 but unique chapter-number coverage is 64/66. All verification records remain pending; semantic verification, independent approval, human approval, and training eligibility remain false."
+}
