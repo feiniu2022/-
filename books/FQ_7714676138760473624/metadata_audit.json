@@ -1,0 +1,47 @@
+{
+  "book_id": "FQ_7714676138760473624",
+  "catalog_title": "狼王归来之孟星",
+  "source_title": "狼王归来之孟星",
+  "author": "用户犟犟",
+  "category": "new_war",
+  "source_path": "fulltext/new_war_都市战神/08_狼王归来之孟星_7714676138760473624.txt",
+  "source_blob_sha": "b00389af0f35e998dc41c474ac1eed1ad0d286c0",
+  "declared_chapters_csv": 68,
+  "declared_chapters_header": 69,
+  "downloaded_chapters": 69,
+  "parsed_chapters": 69,
+  "processed_chapters": 69,
+  "failed_chapters": 0,
+  "physical_records": 69,
+  "unique_chapter_numbers": 69,
+  "duplicate_chapter_numbers": [],
+  "missing_chapter_numbers_within_declared_range": [],
+  "declared_chars_csv": 182194,
+  "declared_chars_header": 144915,
+  "measured_chars": 182194,
+  "non_whitespace_chars": 148718,
+  "metadata_conflicts": [
+    {
+      "type": "catalog_chapter_count_outdated",
+      "declared": 68,
+      "downloaded": 69,
+      "parsed": 69,
+      "resolution": "正文严格标题识别连续1..69；保留CSV声明68，不补写或删除章节"
+    },
+    {
+      "type": "character_count_method_conflict",
+      "declared_chars_csv": 182194,
+      "declared_chars_header": 144915,
+      "measured_chars": 182194,
+      "non_whitespace_chars": 148718,
+      "resolution": "同时保留CSV、TXT头和实测值；不覆盖来源字段"
+    }
+  ],
+  "source_completion": "serial_snapshot",
+  "status": "completed_with_metadata_note",
+  "semantic_status": "structural_index_only",
+  "training_eligible": false,
+  "rights_status": "source_license_requires_review",
+  "title_conflict": false,
+  "author_conflict": false
+}
