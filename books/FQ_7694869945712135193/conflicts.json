@@ -1,0 +1,20 @@
+{
+  "book_id": "FQ_7694869945712135193",
+  "conflicts": [
+    {
+      "type": "source_incomplete",
+      "severity": "high",
+      "description": "来源目录声明159章、下载157章且complete=false；当前文件仅代表不完整快照。",
+      "status": "needs_review"
+    },
+    {
+      "type": "catalog_chapter_count_outdated",
+      "severity": "medium",
+      "description": "CSV declared 159 vs parsed 157;以正文解析值记录，未补写缺失章节。",
+      "status": "needs_review"
+    }
+  ],
+  "status": "needs_review",
+  "source_incomplete": true,
+  "training_eligible": false
+}
