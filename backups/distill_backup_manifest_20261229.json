@@ -1,6 +1,6 @@
 {
   "backup_id": "distill-backup-20261229",
-  "updated_at": "2026-12-31T08:20:00+08:00",
+  "updated_at": "2026-12-31T08:25:00+08:00",
   "repository": "feiniu2022/-",
   "backup_branch": "distill-backup-20261229",
   "dedupe_strategy": {
@@ -4333,12 +4333,12 @@
     },
     {
       "branch": "batch63-book03-20261230",
-      "head_commit": "fdd4ec2002fe5a8e3a126fd3bc24a5a072072f29",
+      "head_commit": "995f665f6d4b792af34081157e829a4615185f61",
       "book_id": "FQ_7712743620821928984",
-      "status": "needs_review_missing_artifacts",
+      "status": "needs_review_structural_only",
       "source_blob_sha": "03652b743600d67f30fc127f2c849f648d58106d",
       "paths": [
-        "reports/FQ_7712743620821928984_distillation_report.md"
+        "books/FQ_7712743620821928984/"
       ]
     },
     {
@@ -4375,117 +4375,14 @@
   ],
   "counts": {
     "structural_distilled_books": 296,
-    "structural_chapter_cards_estimate": 145764,
+    "structural_chapter_cards_estimate": 145852,
     "semantic_training_ready_books": 0,
     "independent_verified_books": 0,
     "human_approved_books": 0,
     "training_eligible_books": 0,
     "pending_books": 18
   },
-  "pending_books": [
-    {
-      "book_id": "FQ_7363901972950305854",
-      "reason": "two agents produced only README/no candidate artifacts",
-      "status": "parked_pending",
-      "source_blob_sha": "b5f0ccea00a640ff54a926eba94701eaf0827346"
-    },
-    {
-      "book_id": "FQ_7077516958534470656",
-      "reason": "partial only: manifest/metadata/identity, processed=0, no cards/stages",
-      "status": "parked_pending",
-      "source_blob_sha": "eb3fec3dfdf74a2532f245c4e4aa51c75b57ddb5"
-    },
-    {
-      "book_id": "FQ_7382148713285684286",
-      "reason": "partial only: checkpoint_partial, strict reparse unfinished",
-      "status": "parked_pending",
-      "source_blob_sha": "f0a0a8922a52d6069a381acc170e526fa7c7f6b7"
-    },
-    {
-      "book_id": "FQ_7180279419959774247",
-      "reason": "branch contains only README; no candidate artifacts",
-      "status": "parked_pending",
-      "source_blob_sha": "unknown"
-    },
-    {
-      "book_id": "FQ_7546231091758107673",
-      "reason": "batch9 distiller produced README only; verifier failed",
-      "status": "parked_pending",
-      "source_blob_sha": "unknown"
-    },
-    {
-      "book_id": "FQ_7138249318909086727",
-      "reason": "batch11 book05 README-only and verifier failed",
-      "status": "parked_pending",
-      "source_blob_sha": "unknown"
-    },
-    {
-      "book_id": "FQ_6883748331202284558",
-      "reason": "batch12 no usable source artifacts / source unreadable",
-      "status": "parked_pending",
-      "source_blob_sha": "unknown"
-    },
-    {
-      "book_id": "FQ_7143134984532921382",
-      "reason": "batch12 no usable source artifacts / source unreadable",
-      "status": "parked_pending",
-      "source_blob_sha": "unknown"
-    },
-    {
-      "book_id": "FQ_7158752613117201419",
-      "reason": "batch12 no usable source artifacts / source unreadable",
-      "status": "parked_pending",
-      "source_blob_sha": "unknown"
-    },
-    {
-      "book_id": "FQ_7309742129457138738",
-      "reason": "batch12 no usable source artifacts / source unreadable",
-      "status": "parked_pending",
-      "source_blob_sha": "unknown"
-    },
-    {
-      "book_id": "FQ_7077546460056652803",
-      "reason": "batch12 no usable source artifacts / source unreadable",
-      "status": "parked_pending",
-      "source_blob_sha": "unknown"
-    },
-    {
-      "book_id": "FQ_7287726057069743138",
-      "reason": "batch16 book04 hit preview limit before artifacts",
-      "status": "parked_pending",
-      "source_blob_sha": "unknown"
-    },
-    {
-      "book_id": "FQ_7024903102301998111",
-      "reason": "CSV 2300 vs TXT header 431; source full read interrupted; parked without chapter cards",
-      "status": "parked_pending",
-      "source_blob_sha": "344d78e96c33969e4b2cfa3623fb4d436b9a174a"
-    },
-    {
-      "book_id": "FQ_7577210392514939929",
-      "reason": "source metadata consistent but full-text read unavailable in current environment; parked without full chapter cards",
-      "status": "parked_pending",
-      "source_blob_sha": "de75e4af3712ca17bd90adeac3dccac8b8c09981"
-    },
-    {
-      "book_id": "FQ_6911937135796816909",
-      "reason": "6.2MB source read transport closed; no full chapter cards",
-      "status": "parked_pending",
-      "source_blob_sha": "3b9859d12449d48048a138032105a5c7a0f255df"
-    },
-    {
-      "book_id": "FQ_7707970223730592792",
-      "reason": "partial source coverage 111/142; agent stalled, parked without completion",
-      "status": "parked_pending",
-      "source_blob_sha": "unknown"
-    },
-    {
-      "book_id": "FQ_7496026299845053465",
-      "reason": "batch41 book02 original and retry produced no artifact/commit after timeout",
-      "status": "parked_pending",
-      "source_blob_sha": "unknown"
-    }
-  ],
+  "pending_books": 18,
   "unique_source_blobs": [
     {
       "sha": "e0161035424f5a8dbf27aa76ea40fd6f46bfc8ec",
@@ -5399,5 +5296,5 @@
     "independent_review_required": true,
     "human_approval_required": true
   },
-  "previous_backup_commit": "9db42508ff5d903ceb6e37e4cf91ce19e06c7e3c"
+  "previous_backup_commit": "289bfe15e5f0c46825918eb0df0d4b955a77115d"
 }
