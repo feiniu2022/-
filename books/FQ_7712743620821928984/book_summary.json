@@ -1,0 +1,36 @@
+{
+  "book_id": "FQ_7712743620821928984",
+  "title": "穿越六零开局获得小偷传承",
+  "source_completion": "serial_snapshot",
+  "summary_status": "structural_index_only",
+  "chapter_count": 88,
+  "arc_count": 3,
+  "chapter_range": {
+    "min": 1,
+    "max": 89
+  },
+  "missing_chapter_numbers": [
+    82
+  ],
+  "metadata_conflicts": [
+    {
+      "type": "catalog_chapter_count_outdated",
+      "declared_chapters_csv": 85,
+      "declared_chapters_header": 88,
+      "parsed_chapters": 88
+    },
+    {
+      "type": "missing_chapter_number",
+      "missing_numbers": [
+        82
+      ]
+    }
+  ],
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/new_farming_都市种田/05_穿越六零开局获得小偷传承_7712743620821928984.txt",
+    "blob_sha": "03652b743600d67f30fc127f2c849f648d58106d"
+  },
+  "training_eligible": false
+}
