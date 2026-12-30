@@ -1,0 +1,55 @@
+{
+  "book_id": "FQ_7650314635018521625",
+  "catalog_title": "狐狸精下山，顶级万人迷训狗守则",
+  "source_title": "狐狸精下山，顶级万人迷训狗守则",
+  "author": "骑驴点灯",
+  "declared_chapters": 381,
+  "parsed_chapters": 381,
+  "processed_chapters": 381,
+  "failed_chapters": 0,
+  "declared_chars": {
+    "header": 797213,
+    "csv": 866797
+  },
+  "measured_chars": 896909,
+  "non_whitespace_chars": 801917,
+  "metadata_conflicts": [
+    {
+      "type": "duplicate_chapter_number",
+      "values": [
+        {
+          "chapter_no": 72,
+          "count": 2
+        },
+        {
+          "chapter_no": 293,
+          "count": 2
+        },
+        {
+          "chapter_no": 350,
+          "count": 2
+        }
+      ]
+    },
+    {
+      "type": "missing_chapter_number",
+      "values": [
+        74,
+        294,
+        349
+      ]
+    },
+    {
+      "type": "character_count_method_conflict",
+      "values": {
+        "header": 797213,
+        "csv": 866797,
+        "measured": 896909
+      }
+    }
+  ],
+  "source_completion": "serial_snapshot",
+  "training_eligible": false,
+  "status": "needs_review",
+  "source_blob_sha": "363dd15629b2350a456b3de3d3afb4199c31bd4c"
+}
