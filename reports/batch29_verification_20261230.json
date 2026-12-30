@@ -1,0 +1,230 @@
+{
+  "batch_id": "batch29-20261230",
+  "verification_mode": "independent_structural_audit",
+  "verification_agent": "batch29_verifier",
+  "generated_at": "2026-12-30T00:50:00Z",
+  "policy": {
+    "training_eligible": false,
+    "semantic_verification_performed": false,
+    "human_approval": false,
+    "raw_prose_copied": false,
+    "completion_scope": "structural candidates only"
+  },
+  "books": [
+    {
+      "ordinal": 1,
+      "book_id": "FQ_7712275865886788633",
+      "title": "盗墓：从日军地堡下挖出邪墓说起",
+      "branch": "batch29-book01-20261230",
+      "head_commit": "ca4d169b6a3248d88bb13c38610605e81404e7c3",
+      "source_blob_sha": "b23dbccceaa8f4673c1dff73a35ac4b54034b480",
+      "parsed_chapters": 71,
+      "processed_chapters": 71,
+      "failed_chapters": 0,
+      "unique_chapter_numbers": 71,
+      "missing_chapter_numbers": [],
+      "duplicate_chapter_numbers": [],
+      "arc_count": 8,
+      "source_coverage": 1,
+      "artifact_checks": {
+        "chapter_manifest": true,
+        "chapter_cards": true,
+        "arc_cards": true,
+        "story_dna": true,
+        "metadata_audit": true,
+        "book_manifest": true,
+        "source_ref_coverage": true,
+        "book_id_isolation": true
+      },
+      "metadata_conflicts": [
+        "CSV declared 70 vs TXT header/strict parse 71",
+        "CSV chars 190294 vs TXT header 166798"
+      ],
+      "schema_notes": [
+        "chapter_cards use singular source_ref object (with blob SHA and offsets), not plural source_refs array; source references are present and book-isolated"
+      ],
+      "status": "verified_structural_candidate_with_metadata_note",
+      "semantic_status": "not_run",
+      "human_approval": false,
+      "training_eligible": false
+    },
+    {
+      "ordinal": 2,
+      "book_id": "FQ_7234054600360201273",
+      "title": "蛇生子",
+      "branch": "batch29-book02-20261230",
+      "head_commit": "413c68430fe6e81bc4bc63b0e4e6ccdf6e748edb",
+      "source_blob_sha": "f24e33ab632f6a3ce78ff96d3400ad31646eeea1",
+      "parsed_chapters": 94,
+      "processed_chapters": 94,
+      "failed_chapters": 0,
+      "unique_chapter_numbers": 88,
+      "missing_chapter_numbers": [],
+      "duplicate_chapter_numbers": [],
+      "regular_chapters": 87,
+      "extra_chapters": 7,
+      "arc_count": 5,
+      "source_coverage": 1,
+      "artifact_checks": {
+        "chapter_manifest": true,
+        "chapter_cards": true,
+        "arc_cards": true,
+        "story_dna": true,
+        "metadata_audit": true,
+        "book_manifest": true,
+        "source_ref_coverage": true,
+        "book_id_isolation": true
+      },
+      "metadata_conflicts": [
+        "TXT header declared 49 vs CSV/strict parse 94",
+        "TXT header chars 190388 vs CSV/measured 220194"
+      ],
+      "schema_notes": [
+        "94 physical units, 88 unique chapter_no because extras reuse/non-numbered units; chapter_id values are unique and 94 manifest/card lines match"
+      ],
+      "status": "verified_structural_candidate_with_metadata_note",
+      "semantic_status": "not_run",
+      "human_approval": false,
+      "training_eligible": false
+    },
+    {
+      "ordinal": 3,
+      "book_id": "FQ_7715260883819039806",
+      "title": "午夜枕边书：一晚一个恐怖小故事",
+      "branch": "batch29-book03-20261230",
+      "head_commit": "c64f548be7e3649a384ac276344528955e7ef3fb",
+      "source_blob_sha": "6805a5f21e21143b05c3c906db3a1bf8d6acdc84",
+      "parsed_chapters": 110,
+      "processed_chapters": 110,
+      "failed_chapters": 0,
+      "unique_chapter_numbers": 108,
+      "missing_chapter_numbers": [
+        27,
+        28
+      ],
+      "duplicate_chapter_numbers": [
+        7,
+        9
+      ],
+      "arc_count": 6,
+      "source_coverage": 1,
+      "artifact_checks": {
+        "chapter_manifest": true,
+        "chapter_cards": true,
+        "arc_cards": true,
+        "story_dna": true,
+        "metadata_audit": true,
+        "book_manifest": true,
+        "source_ref_coverage": true,
+        "book_id_isolation": true
+      },
+      "metadata_conflicts": [
+        "CSV declared 108 vs physical parse 110",
+        "TXT header declared 110 vs unique chapter numbers 108",
+        "duplicate chapter_no 7/9",
+        "missing chapter_no 27/28",
+        "header chars 240796 vs CSV/measured 274491"
+      ],
+      "schema_notes": [
+        "Physical chapter IDs are unique despite duplicate numeric headings; no content synthesized for missing numbers"
+      ],
+      "status": "verified_structural_candidate_needs_review_metadata",
+      "semantic_status": "not_run",
+      "human_approval": false,
+      "training_eligible": false
+    },
+    {
+      "ordinal": 4,
+      "book_id": "FQ_7707970223730592792",
+      "title": "包青天",
+      "branch": "batch29-book04-20261230",
+      "head_commit": "c1f72e740f4c972c6678c5c8b0ed021c4de8b8c7",
+      "source_blob_sha": "a10cda9b8e97f6187f0d470bf247c759dcaf6ac1",
+      "parsed_chapters": 142,
+      "processed_chapters": 111,
+      "failed_chapters": null,
+      "physical_card_files": 111,
+      "missing_chapter_numbers": [],
+      "duplicate_chapter_numbers": [],
+      "arc_count": 5,
+      "source_coverage": 0.7816901408450704,
+      "artifact_checks": {
+        "chapter_manifest": true,
+        "chapter_cards": false,
+        "arc_cards": true,
+        "story_dna": true,
+        "metadata_audit": true,
+        "book_manifest": true,
+        "source_ref_coverage": "partial",
+        "book_id_isolation": "not_fully_checked"
+      },
+      "metadata_conflicts": [
+        "CSV declared 139 vs TXT header/strict parse 142",
+        "header chars 301797 vs measured 344475",
+        "serial snapshot"
+      ],
+      "schema_notes": [
+        "At audit time branch had per-chapter JSON files CH_0001–CH_0111, no chapter_cards.jsonl; candidate halted before 142/142"
+      ],
+      "status": "parked_partial_stopped_before_completion",
+      "semantic_status": "not_run",
+      "human_approval": false,
+      "training_eligible": false,
+      "blocker": "distiller stopped by parent after prolonged no final report; do not treat as completed"
+    },
+    {
+      "ordinal": 5,
+      "book_id": "FQ_7706356139822156824",
+      "title": "让你当法医，你把悬案全破了？",
+      "branch": "batch29-book05-20261230",
+      "head_commit": "0b8a9b775570cdc3718374852a9db4c3832e944d",
+      "source_blob_sha": "0150d7bec26f7f485582859f7751e1c2588c1302",
+      "parsed_chapters": 86,
+      "processed_chapters": 86,
+      "failed_chapters": 0,
+      "unique_chapter_numbers": 86,
+      "missing_chapter_numbers": [],
+      "duplicate_chapter_numbers": [],
+      "arc_count": 5,
+      "source_coverage": 1,
+      "artifact_checks": {
+        "chapter_manifest": true,
+        "chapter_cards": true,
+        "arc_cards": true,
+        "story_dna": true,
+        "metadata_audit": true,
+        "book_manifest": true,
+        "source_ref_coverage": true,
+        "book_id_isolation": true
+      },
+      "metadata_conflicts": [
+        "TXT header chars 205541 vs CSV/measured 232734"
+      ],
+      "schema_notes": [
+        "All 86 chapter IDs and numbers unique; source_refs present as path#offset strings"
+      ],
+      "status": "verified_structural_candidate_with_metadata_note",
+      "semantic_status": "not_run",
+      "human_approval": false,
+      "training_eligible": false
+    }
+  ],
+  "totals": {
+    "books": 5,
+    "verified_structural_candidates": 4,
+    "parked_partial": 1,
+    "parsed_chapters": 503,
+    "processed_chapters": 472,
+    "failed_chapters": 0,
+    "chapter_card_coverage": "472/503=0.9384",
+    "arc_count": 29,
+    "source_coverage_verified_books": "4/4=1.0",
+    "training_eligible": 0
+  },
+  "notes": [
+    "Book04 is intentionally parked and is not counted as complete; 111/142 cards existed at audit snapshot.",
+    "All four non-parked books are structural indexes only; semantic model calls=0, independent semantic verification=0, human approval=0.",
+    "Metadata conflicts are retained, not auto-resolved. Rights remain source_license_requires_review.",
+    "This summary does not recover or prove the earlier missing 75-book dataset."
+  ]
+}
