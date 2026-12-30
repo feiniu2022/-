@@ -1,0 +1,30 @@
+{
+  "book_id": "FQ_7328254987752983614",
+  "catalog_title": "综武：我是江湖乐子人",
+  "source_title": "综武：我是江湖乐子人",
+  "author": "吾与此鱼",
+  "declared_chapters_csv": 493,
+  "declared_chapters_header": 493,
+  "parsed_chapters": 493,
+  "processed_chapters": 493,
+  "verified_chapters": 0,
+  "failed_chapters": 0,
+  "skipped_chapters": 0,
+  "declared_chars": 1132024,
+  "measured_chars": 1132025,
+  "non_whitespace_chars": 1105821,
+  "duplicate_heading_candidates": 330,
+  "metadata_conflicts": [
+    {
+      "type": "character_count_method_conflict",
+      "declared_chars": 1132024,
+      "measured_chars": 1132025,
+      "non_whitespace_chars": 1105821
+    }
+  ],
+  "source_completion": "serial_snapshot",
+  "training_eligible": false,
+  "status": "completed_with_metadata_note",
+  "source_sha": "ea8c603cf3998a9fc393a9606a0694ee63b9de71",
+  "parser_version": "chapter-heading-first-v1"
+}

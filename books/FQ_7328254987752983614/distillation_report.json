@@ -1,0 +1,31 @@
+{
+  "book_id": "FQ_7328254987752983614",
+  "title": "综武：我是江湖乐子人",
+  "author": "吾与此鱼",
+  "source_repo": "feiniu2022/fanqie-novel-fulltext",
+  "source_path": "fulltext/male_deriv_男频衍生/11_综武：我是江湖乐子人_7328254987752983614.txt",
+  "source_sha": "ea8c603cf3998a9fc393a9606a0694ee63b9de71",
+  "declared_chapters": 493,
+  "parsed_chapters": 493,
+  "processed_chapters": 493,
+  "verified_chapters": 0,
+  "failed_chapters": 0,
+  "chapter_coverage": 1,
+  "source_coverage": 1,
+  "arc_count": 17,
+  "semantic_status": "not_run",
+  "structural_status": "completed_with_metadata_note",
+  "training_eligible": false,
+  "human_approved": false,
+  "metadata_conflicts": [
+    {
+      "type": "character_count_method_conflict",
+      "declared_chars": 1132024,
+      "measured_chars": 1132025,
+      "non_whitespace_chars": 1105821
+    }
+  ],
+  "output_files": 15,
+  "generated_at": "2026-12-30",
+  "notes": "Deterministic structural distillation only. No original prose copied."
+}

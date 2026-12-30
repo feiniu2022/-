@@ -1,0 +1,28 @@
+{
+  "book_id": "FQ_7328254987752983614",
+  "source_completion": "serial_snapshot",
+  "source_coverage": 1,
+  "confidence": 0,
+  "status": "pending",
+  "training_eligible": false,
+  "version": "distill-v1.0-structural",
+  "source_refs": [
+    {
+      "repository": "feiniu2022/fanqie-novel-fulltext",
+      "ref": "main",
+      "path": "fulltext/male_deriv_男频衍生/11_综武：我是江湖乐子人_7328254987752983614.txt",
+      "blob_sha": "ea8c603cf3998a9fc393a9606a0694ee63b9de71"
+    }
+  ],
+  "conflicts": [
+    {
+      "type": "character_count_method_conflict",
+      "declared_chars": 1132024,
+      "measured_chars": 1132025,
+      "non_whitespace_chars": 1105821,
+      "conflict_id": "FQ_7328254987752983614_CONFLICT_001",
+      "status": "needs_review",
+      "resolution": null
+    }
+  ]
+}
