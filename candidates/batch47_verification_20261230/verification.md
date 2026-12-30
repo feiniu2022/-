@@ -25,7 +25,7 @@
 
 ## 关键修复
 
-1. 补齐缺失标准文件，manifest不得虚列文件。
-2. 修复书04的章节号重复/缺失，并记录 metadata_audit。
-3. 统一各书 JSON/JSONL 的 book_id、source_blob_sha、training_eligible 字段。
+1. 修复书04的章节号重复/缺失，并记录 metadata_audit。
+2. 对5本完成真正的独立语义核验；当前章卡多为结构候选或 needs_review。
+3. 同步书05 manifest内 last_updated_commit 字段。
 4. 保持 training_eligible=false，直到独立语义核验和人工批准完成。
