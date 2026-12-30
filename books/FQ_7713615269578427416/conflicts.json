@@ -1,0 +1,45 @@
+{
+  "book_id": "FQ_7713615269578427416",
+  "conflicts": [
+    {
+      "conflict_id": "FQ_7713615269578427416_CONFLICT_001",
+      "type": "catalog_chapter_count_outdated",
+      "declared_csv": 63,
+      "parsed": 66,
+      "status": "needs_review",
+      "resolution": null
+    },
+    {
+      "conflict_id": "FQ_7713615269578427416_CONFLICT_002",
+      "type": "duplicate_chapter_number",
+      "numbers": [
+        "62",
+        "63"
+      ],
+      "physical_count": 66,
+      "unique_count": 64,
+      "status": "needs_review",
+      "resolution": null
+    },
+    {
+      "conflict_id": "FQ_7713615269578427416_CONFLICT_003",
+      "type": "missing_chapter_number",
+      "expected": [
+        65,
+        66
+      ],
+      "reason": "物理章节中未发现对应编号",
+      "status": "needs_review",
+      "resolution": null
+    },
+    {
+      "conflict_id": "FQ_7713615269578427416_CONFLICT_004",
+      "type": "character_count_method_conflict",
+      "declared_chars_header": 154415,
+      "measured_chars": 178832,
+      "non_whitespace_chars": 158079,
+      "status": "needs_review",
+      "resolution": null
+    }
+  ]
+}
