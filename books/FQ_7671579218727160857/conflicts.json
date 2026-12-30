@@ -1,0 +1,25 @@
+{
+  "book_id": "FQ_7671579218727160857",
+  "items": [
+    {
+      "conflict_id": "FQ_7671579218727160857_CONFLICT_001",
+      "type": "title_conflict",
+      "description": "filename/catalog \"门道修仙，我的体内有两座门\" vs TXT header \"如果空间不够强，那再加上禁术\"",
+      "severity": "medium",
+      "status": "needs_review",
+      "resolution": null,
+      "source_a": "filename/header",
+      "source_b": "TXT header"
+    },
+    {
+      "conflict_id": "FQ_7671579218727160857_CONFLICT_002",
+      "type": "character_count_method_conflict",
+      "description": "header declared 605415 vs measured 705983 characters",
+      "severity": "low",
+      "status": "needs_review",
+      "resolution": "以正文测量值作为解析覆盖依据，同时保留声明值",
+      "source_a": "TXT header",
+      "source_b": "measured text"
+    }
+  ]
+}
