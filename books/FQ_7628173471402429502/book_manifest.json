@@ -1,0 +1,51 @@
+{
+  "book_id": "FQ_7628173471402429502",
+  "catalog_title": "全民游戏：我的装备都是概念系",
+  "source_title": "全民游戏：左手数值，右手机制！",
+  "source_title_from_header": "全民游戏：左手数值，右手机制！",
+  "source_title_from_filename": "全民游戏：我的装备都是概念系",
+  "author": "秋天一条鱼",
+  "genre": "游戏体育",
+  "tags": [
+    "穿越"
+  ],
+  "source_repository": "feiniu2022/fanqie-novel-fulltext",
+  "source_path": "fulltext/game_游戏体育/08_全民游戏：我的装备都是概念系_7628173471402429502.txt",
+  "source_ref": "main",
+  "source_sha": "9817b89e79807f298b6444fd7a0fedf9d1a86949",
+  "declared_chapters_csv": 628,
+  "declared_chapters_header": 630,
+  "parsed_chapters": 630,
+  "physical_chapter_headings": 632,
+  "processed_chapters": 630,
+  "verified_chapters": 0,
+  "failed_chapters": 0,
+  "skipped_chapters": 0,
+  "duplicate_heading_numbers": [
+    1,
+    5
+  ],
+  "missing_chapter_numbers": [],
+  "declared_chars_csv": 1557273,
+  "declared_chars_header": 1321767,
+  "measured_chars": 1557273,
+  "non_whitespace_chars": 1355276,
+  "source_completion": "serial_snapshot",
+  "identity_status": "confirmed_with_metadata_note",
+  "metadata_conflicts": [
+    "catalog_title_differs_from_source_header",
+    "declared_chapters_csv_differs_from_parsed",
+    "duplicate_title_body_headings_for_chapters_1_and_5",
+    "header_char_count_differs_from_measured"
+  ],
+  "parser_version": "chapter-parser-v2.1",
+  "prompt_version": "structural-v1.0",
+  "semantic_status": "not_run",
+  "structural_status": "completed",
+  "independent_verified": false,
+  "human_approved": false,
+  "training_eligible": false,
+  "status": "completed_with_metadata_note",
+  "output_dir": "books/FQ_7628173471402429502",
+  "generated_at": "2026-12-30"
+}
