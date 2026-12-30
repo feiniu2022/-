@@ -1,0 +1,21 @@
+{
+  "book_id": "FQ_7454771512105520190",
+  "title": "龙隐7号",
+  "source_blob_sha": "f722d0a146f6f0039f5204403b871ae947fe0cd6",
+  "parsed_chapters": 111,
+  "processed_chapters": 111,
+  "failed_chapters": 0,
+  "chapter_coverage": 1,
+  "arc_count": 4,
+  "semantic_model_calls": 0,
+  "independent_verification": "pending",
+  "human_approval": false,
+  "training_eligible": false,
+  "rights_status": "source_license_requires_review",
+  "metadata_conflict_count": 1,
+  "status": "candidate_structural",
+  "notes": [
+    "仅生成结构索引和章节卡占位；未复制正文，未运行语义蒸馏。",
+    "CSV/文件头/实测字数口径不一致，保留并标记。"
+  ]
+}
