@@ -1,0 +1,50 @@
+{
+  "book_id": "FQ_7702274222105562136",
+  "catalog_title": "决战朝鲜之士兵为王",
+  "source_title": "抗美援朝：疯狂的汽车兵",
+  "author": "老猿摘秋果",
+  "declared_chapters_csv": 213,
+  "downloaded_chapters": 217,
+  "declared_chapters_header": 217,
+  "parsed_chapters": 217,
+  "processed_chapters": 217,
+  "failed_chapters": 0,
+  "skipped_chapters": 0,
+  "declared_chars": 461370,
+  "measured_chars": 518459,
+  "non_whitespace_chars": 472535,
+  "duplicate_heading_numbers": [],
+  "missing_heading_numbers": [],
+  "metadata_conflicts": [
+    {
+      "type": "title_conflict",
+      "severity": "medium",
+      "catalog_title": "决战朝鲜之士兵为王",
+      "source_title": "抗美援朝：疯狂的汽车兵",
+      "action": "retain_source_title_and_catalog_alias",
+      "status": "needs_review"
+    },
+    {
+      "type": "catalog_chapter_count_outdated",
+      "severity": "medium",
+      "declared_chapters_csv": 213,
+      "parsed_chapters": 217,
+      "status": "needs_review"
+    },
+    {
+      "type": "character_count_method_conflict",
+      "severity": "low",
+      "declared_chars": 461370,
+      "measured_chars": 518459,
+      "non_whitespace_chars": 472535,
+      "status": "needs_review"
+    }
+  ],
+  "source_completion": "serial_snapshot",
+  "training_eligible": false,
+  "status": "completed_with_metadata_note",
+  "notes": [
+    "源文件标题与目录标题不同，按用户规则保留为别名冲突并继续结构蒸馏",
+    "所有语义字段等待独立核验"
+  ]
+}
