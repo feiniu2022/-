@@ -1,3 +1,45 @@
 {
-  "test": "x"
+  "book_id": "FQ_7714046288341240856",
+  "catalog_title": "西幻领主：我的预知情报每天刷新",
+  "source_title": "西幻领主：我的预知情报每天刷新",
+  "source_author": "缄默滴滴",
+  "source_path": "fulltext/new_west_西方奇幻/07_西幻领主：我的预知情报每天刷新_7714046288341240856.txt",
+  "source_blob_sha": "f5ef730225fd88bd5c8460128f91afcf0b3edab6",
+  "declared_chapters_csv": 72,
+  "declared_chapters_header": 74,
+  "parsed_chapters": 74,
+  "processed_chapters": 74,
+  "failed_chapters": 0,
+  "skipped_chapters": 0,
+  "declared_chars_csv": 269884,
+  "declared_chars_header": 216176,
+  "measured_chars": 269884,
+  "non_whitespace_chars": 220702,
+  "source_completion": "serial_snapshot",
+  "metadata_conflicts": [
+    {
+      "type": "catalog_chapter_count_outdated",
+      "declared_chapters_csv": 72,
+      "parsed_chapters": 74,
+      "detail": "CSV declared 72 while正文严格标题识别为74; retain both values."
+    },
+    {
+      "type": "character_count_method_conflict",
+      "declared_chars_header": 216176,
+      "measured_chars": 269884,
+      "declared_chars_csv": 269884,
+      "detail": "TXT header 字数与CSV/UTF-16 measured count differ; retain separately."
+    },
+    {
+      "type": "serial_snapshot",
+      "detail": "TXT header states 连载; no final ending inferred."
+    }
+  ],
+  "semantic_status": "not_run",
+  "independent_verified": false,
+  "human_approved": false,
+  "training_eligible": false,
+  "status": "completed_with_metadata_note",
+  "prompt_version": "structural-index-v1",
+  "parser_version": "heading-regex-v1"
 }
