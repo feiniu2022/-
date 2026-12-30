@@ -1,0 +1,22 @@
+{
+  "book_id": "FQ_7663827077837098008",
+  "catalog_title": "美警：开局逮到局长千金酒驾超速",
+  "source_title": "人在美利坚，每周推进白妹路线",
+  "author": "森秋海阳",
+  "declared_chapters_csv": 297,
+  "declared_chapters_header": 297,
+  "parsed_chapters": 297,
+  "processed_chapters": 297,
+  "failed_chapters": 0,
+  "declared_chars": 747150,
+  "measured_chars": 864444,
+  "non_whitespace_chars": 762541,
+  "metadata_conflicts": [
+    "title_conflict: catalog/filename differs from TXT header",
+    "declared_chars_vs_measured_chars: header 747150 vs measured 864444"
+  ],
+  "source_completion": "serial_snapshot",
+  "training_eligible": false,
+  "status": "completed_with_metadata_note_structural_only",
+  "source_blob_sha": "4e45873b660795bc187e69fcfc49ee80ec8eba14"
+}
