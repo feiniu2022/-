@@ -3,12 +3,13 @@
   "conflicts": [
     {
       "conflict_id": "FQ_7711963386774309912_CONFLICT_1",
-      "type": "character_count_method_conflict",
+      "type": "duplicate_chapter_number",
+      "severity": "low",
       "status": "needs_review",
-      "description": "TXT头部声明226623；实际测量为264420（含元数据和章节正文），保留各值",
-      "source_a": "TXT header",
-      "source_b": "measured",
-      "resolution": null
+      "description": "第二卷开始章节编号在卷内重置；physical_index与volume_no隔离，不视为重复物理章节。",
+      "source_a": "TXT chapter headings",
+      "source_b": "physical sequence",
+      "resolution": "使用physical_index作为唯一章节键，保留卷内chapter_no。"
     }
   ],
   "training_eligible": false
