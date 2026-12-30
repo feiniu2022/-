@@ -1,0 +1,85 @@
+{
+  "book_id": "FQ_7684517695760387097",
+  "characters": [
+    {
+      "character_id": "FQ_7684517695760387097_CHAR_001",
+      "name": "陈远",
+      "role": "protagonist",
+      "goals": [
+        "生存",
+        "掌握命运",
+        "升级奇物"
+      ],
+      "fears": [
+        "被车队抛弃",
+        "诡异威胁"
+      ],
+      "beliefs": [
+        "命要掌握在自己手里"
+      ],
+      "misbeliefs": [],
+      "abilities": [
+        "系统融合",
+        "金属掌控者"
+      ],
+      "limitations": [
+        "资源和环境受限"
+      ],
+      "relationships": [],
+      "knowledge_scope": "当前已公开事实",
+      "state_changes": [],
+      "source_refs": [
+        {
+          "chapter_id": "FQ_7684517695760387097_CH_0001"
+        }
+      ],
+      "confidence": 0.6
+    },
+    {
+      "character_id": "FQ_7684517695760387097_CHAR_002",
+      "name": "苏晴",
+      "role": "ally",
+      "goals": [
+        "求生"
+      ],
+      "fears": [
+        "被车队抛弃"
+      ],
+      "beliefs": [],
+      "misbeliefs": [],
+      "abilities": [],
+      "limitations": [
+        "普通人阶段资源有限"
+      ],
+      "relationships": [],
+      "knowledge_scope": "当前已公开事实",
+      "state_changes": [],
+      "source_refs": [
+        {
+          "chapter_id": "FQ_7684517695760387097_CH_0001"
+        }
+      ],
+      "confidence": 0.5
+    },
+    {
+      "character_id": "FQ_7684517695760387097_CHAR_003",
+      "name": "江云溪",
+      "role": "ally",
+      "goals": [
+        "求生并帮助团队"
+      ],
+      "fears": [],
+      "beliefs": [],
+      "misbeliefs": [],
+      "abilities": [
+        "药剂相关能力"
+      ],
+      "limitations": [],
+      "relationships": [],
+      "knowledge_scope": "当前已公开事实",
+      "state_changes": [],
+      "source_refs": [],
+      "confidence": 0.4
+    }
+  ]
+}

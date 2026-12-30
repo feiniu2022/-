@@ -1,0 +1,51 @@
+{
+  "book_id": "FQ_7684517695760387097",
+  "core_hook": "诡异末世公路求生中，主角用系统无代价融合奇物并建立团队主动权",
+  "reader_promise": "持续升级、车队求生、诡异压迫与团队协作",
+  "protagonist_initial_state": "被车队当作断尾求生的普通人",
+  "protagonist_final_state": "连载快照未知，不推断终局",
+  "main_conflict": "人类车队在诡异世界中的生存与成长",
+  "world_rules": [
+    "不要直视红月",
+    "不要相信诡异",
+    "不要掉队",
+    "只有超凡者能有效对抗诡异"
+  ],
+  "power_system": "序列超凡、奇物、系统融合与代价改写",
+  "escalation_path": [
+    "被动求生",
+    "序列觉醒",
+    "奇物升级",
+    "团队协作",
+    "更大诡异威胁"
+  ],
+  "character_arcs": [
+    "陈远从被抛弃者转为主动求生者"
+  ],
+  "relationship_network": [],
+  "timeline_ref": "FQ_7684517695760387097/timeline.json",
+  "foreshadowing_ref": "FQ_7684517695760387097/foreshadowing.json",
+  "payoff_patterns": [
+    "危机压迫→系统/奇物选择→主动行动→局部收益→新压力"
+  ],
+  "chapter_progression_rules": [
+    "每章应包含目标、阻力、选择、行动、后果"
+  ],
+  "ending_hook_rules": [
+    "章末保留下一步生存压力"
+  ],
+  "style_rules": [
+    "快节奏网文叙事",
+    "系统信息与末世压迫交替"
+  ],
+  "failure_modes": [
+    "待语义核验"
+  ],
+  "generalizable_rules": [
+    "强调主角主动选择和能力代价变化"
+  ],
+  "source_coverage": 1,
+  "source_completion": "serial_snapshot",
+  "confidence": 0.55,
+  "training_eligible": false
+}

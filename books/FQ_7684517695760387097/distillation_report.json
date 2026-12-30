@@ -1,0 +1,26 @@
+{
+  "book_id": "FQ_7684517695760387097",
+  "status": "completed_with_metadata_note_structural_only",
+  "chapters": {
+    "declared_csv": 342,
+    "declared_header": 343,
+    "parsed": 343,
+    "processed": 343,
+    "verified": 0,
+    "failed": 0,
+    "coverage": 1
+  },
+  "metadata_conflicts": [
+    "catalog_chapters_342_vs_header_and_parsed_343",
+    "catalog_title_differs_from_txt_title"
+  ],
+  "artifacts_expected": 15,
+  "artifacts_generated": 15,
+  "semantic_verified": 0,
+  "human_approved": 0,
+  "training_eligible": false,
+  "notes": [
+    "结构候选，不是语义独立核验结论",
+    "连载快照不推断最终结局"
+  ]
+}

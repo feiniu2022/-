@@ -1,0 +1,21 @@
+{
+  "book_id": "FQ_7684517695760387097",
+  "catalog_title": "序列车队：我能无限升级奇物",
+  "source_title": "奇物之王：代价为零",
+  "author": "喜欢吃酸菜鱼",
+  "declared_chapters_csv": 342,
+  "declared_chapters_header": 343,
+  "parsed_chapters": 343,
+  "processed_chapters": 343,
+  "failed_chapters": 0,
+  "declared_chars": 0,
+  "measured_chars": 872741,
+  "non_whitespace_chars": 741076,
+  "metadata_conflicts": [
+    "catalog_chapters_342_vs_header_and_parsed_343",
+    "catalog_title_differs_from_txt_title"
+  ],
+  "source_completion": "serial_snapshot",
+  "training_eligible": false,
+  "status": "completed_with_metadata_note"
+}
