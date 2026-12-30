@@ -1,0 +1,298 @@
+{
+  "batch_id": "batch61-20261230",
+  "generated_at": "2026-12-30T00:00:00Z",
+  "verifier": "independent_artifact_verifier",
+  "policy": "structural artifacts only; no semantic or human approval",
+  "books": [
+    {
+      "book_id": "FQ_7698258949237132313",
+      "branch": "batch61-book01-20261230",
+      "head": "82d7cc21f988ae52b84d1559b9a1e7c8d88f77f6",
+      "title": "纨绔小侯爷？他可是镇国武侯！",
+      "files": {
+        "required_15_present": true,
+        "missing": [],
+        "arc_file": "arc_cards.jsonl",
+        "schema_warnings": []
+      },
+      "source": {
+        "expected_blob_sha": "8562add2252740fc18acdc2a5269f7ce42ebd6c2",
+        "manifest_blob_sha": "8562add2252740fc18acdc2a5269f7ce42ebd6c2",
+        "match": true
+      },
+      "counts": {
+        "manifest_parsed": 109,
+        "manifest_processed": 109,
+        "manifest_failed": 0,
+        "manifest_skipped": 0,
+        "chapter_manifest": 109,
+        "chapter_cards": 109,
+        "chapter_verifications": 109,
+        "arc_cards": 4
+      },
+      "chapter_numbers": {
+        "min": 1,
+        "max": 109,
+        "unique": 109,
+        "duplicates": [],
+        "missing_cards": 0,
+        "missing_verifications": 0,
+        "duplicate_chapter_ids": []
+      },
+      "coverage": 1,
+      "count_consistent": true,
+      "no_failed": true,
+      "metadata": {
+        "declared_csv": 108,
+        "declared_header": 109,
+        "conflicts": 1,
+        "status": "completed_with_metadata_note_structural_only"
+      },
+      "verification": {
+        "statuses": [
+          "pending"
+        ],
+        "all_pending": true,
+        "semantic_status": "not_run",
+        "independent_verified": false,
+        "human_approved": false,
+        "training_eligible": false
+      },
+      "result_status": "verified_artifact"
+    },
+    {
+      "book_id": "FQ_7711017187317648409",
+      "branch": "batch61-book02-20261230",
+      "head": "18a08a5e0fe59a4f8e5b22940fb52d0dfc6b64c8",
+      "title": "妖武乱世：从赶山娶妻开始",
+      "files": {
+        "required_15_present": true,
+        "missing": [],
+        "arc_file": "arc_cards.json",
+        "schema_warnings": [
+          "arc_cards.json present; expected arc_cards.jsonl schema alias accepted"
+        ]
+      },
+      "source": {
+        "expected_blob_sha": "39644a565b248c1217971b392d95f4d0e42caea4",
+        "manifest_blob_sha": "39644a565b248c1217971b392d95f4d0e42caea4",
+        "match": true
+      },
+      "counts": {
+        "manifest_parsed": 105,
+        "manifest_processed": 105,
+        "manifest_failed": 0,
+        "manifest_skipped": 0,
+        "chapter_manifest": 105,
+        "chapter_cards": 105,
+        "chapter_verifications": 105,
+        "arc_cards": 7
+      },
+      "chapter_numbers": {
+        "min": 1,
+        "max": 105,
+        "unique": 105,
+        "duplicates": [],
+        "missing_cards": 0,
+        "missing_verifications": 0,
+        "duplicate_chapter_ids": []
+      },
+      "coverage": 1,
+      "count_consistent": true,
+      "no_failed": true,
+      "metadata": {
+        "declared_csv": 103,
+        "declared_header": 105,
+        "conflicts": 2,
+        "status": "completed_with_metadata_note_structural_only"
+      },
+      "verification": {
+        "statuses": [
+          "pending"
+        ],
+        "all_pending": true,
+        "semantic_status": "not_run",
+        "independent_verified": false,
+        "human_approved": false,
+        "training_eligible": false
+      },
+      "result_status": "verified_artifact"
+    },
+    {
+      "book_id": "FQ_7706789157775150104",
+      "branch": "batch61-book03-20261230",
+      "head": "4c09c8a02f58ffcd4739ae32fa539173158fce01",
+      "title": "尸体换死士？我只是行侠仗义罢了",
+      "files": {
+        "required_15_present": true,
+        "missing": [],
+        "arc_file": "arc_cards.jsonl",
+        "schema_warnings": []
+      },
+      "source": {
+        "expected_blob_sha": "5bf55a17bbc7a224a534e18b59d5188acbe1014f",
+        "manifest_blob_sha": "5bf55a17bbc7a224a534e18b59d5188acbe1014f",
+        "match": true
+      },
+      "counts": {
+        "manifest_parsed": 79,
+        "manifest_processed": 79,
+        "manifest_failed": 0,
+        "manifest_skipped": 0,
+        "chapter_manifest": 79,
+        "chapter_cards": 79,
+        "chapter_verifications": 79,
+        "arc_cards": 3
+      },
+      "chapter_numbers": {
+        "min": 1,
+        "max": 79,
+        "unique": 79,
+        "duplicates": [],
+        "missing_cards": 0,
+        "missing_verifications": 0,
+        "duplicate_chapter_ids": []
+      },
+      "count_consistent": true,
+      "no_failed": true,
+      "metadata": {
+        "declared_csv": 77,
+        "declared_header": 79,
+        "conflicts": 2,
+        "status": "needs_review"
+      },
+      "verification": {
+        "statuses": [
+          "pending"
+        ],
+        "all_pending": true,
+        "semantic_status": "unknown",
+        "independent_verified": false,
+        "human_approved": false,
+        "training_eligible": false
+      },
+      "result_status": "needs_review_artifact"
+    },
+    {
+      "book_id": "FQ_7711358840805002302",
+      "branch": "batch61-book04-20261230",
+      "head": "a22bf03fe7beedfa9becfac0d75c7e02db5a49ee",
+      "title": "炼天炉：双修就变强，我横推无敌",
+      "files": {
+        "required_15_present": true,
+        "missing": [],
+        "arc_file": "arc_cards.jsonl",
+        "schema_warnings": []
+      },
+      "source": {
+        "expected_blob_sha": "def0de1ff6a80f6749e5338ccce4d31df83f2e25",
+        "manifest_blob_sha": "def0de1ff6a80f6749e5338ccce4d31df83f2e25",
+        "match": true
+      },
+      "counts": {
+        "manifest_parsed": 95,
+        "manifest_processed": 95,
+        "manifest_failed": 0,
+        "manifest_skipped": 0,
+        "chapter_manifest": 95,
+        "chapter_cards": 95,
+        "chapter_verifications": 95,
+        "arc_cards": 4
+      },
+      "chapter_numbers": {
+        "min": 1,
+        "max": 95,
+        "unique": 95,
+        "duplicates": [],
+        "missing_cards": 0,
+        "missing_verifications": 0,
+        "duplicate_chapter_ids": []
+      },
+      "count_consistent": true,
+      "no_failed": true,
+      "metadata": {
+        "declared_csv": 93,
+        "declared_header": 95,
+        "conflicts": 2,
+        "status": "completed_with_metadata_note"
+      },
+      "verification": {
+        "statuses": [
+          "pending"
+        ],
+        "all_pending": true,
+        "semantic_status": "unknown",
+        "independent_verified": false,
+        "human_approved": false,
+        "training_eligible": false
+      },
+      "result_status": "needs_review_artifact"
+    },
+    {
+      "book_id": "FQ_7697225042035231806",
+      "branch": "batch61-book05-20261230",
+      "head": "c205a9b62d5b24c420d6f4ac825ca5ebe500e2c1",
+      "title": "被神兽逆推后，我成了万道之源",
+      "files": {
+        "required_15_present": true,
+        "missing": [],
+        "arc_file": "arc_cards.jsonl",
+        "schema_warnings": []
+      },
+      "source": {
+        "expected_blob_sha": "3cfd1464a5e45dbcef263817fca4427fb4826500",
+        "manifest_blob_sha": "3cfd1464a5e45dbcef263817fca4427fb4826500",
+        "match": true
+      },
+      "counts": {
+        "manifest_parsed": 135,
+        "manifest_processed": 135,
+        "manifest_failed": 0,
+        "manifest_skipped": null,
+        "chapter_manifest": 135,
+        "chapter_cards": 135,
+        "chapter_verifications": 135,
+        "arc_cards": 5
+      },
+      "chapter_numbers": {
+        "min": 1,
+        "max": 135,
+        "unique": 135,
+        "duplicates": [],
+        "missing_cards": 0,
+        "missing_verifications": 0,
+        "duplicate_chapter_ids": []
+      },
+      "count_consistent": true,
+      "no_failed": true,
+      "metadata": {
+        "declared_csv": 130,
+        "declared_header": 135,
+        "conflicts": 2,
+        "status": "completed_with_metadata_note_structural_only"
+      },
+      "verification": {
+        "statuses": [
+          "pending"
+        ],
+        "all_pending": true,
+        "semantic_status": "unknown",
+        "independent_verified": false,
+        "human_approved": false,
+        "training_eligible": false
+      },
+      "result_status": "needs_review_artifact"
+    }
+  ],
+  "totals": {
+    "books": 5,
+    "chapters": 523,
+    "failed": 0,
+    "coverage_all_1_0": false,
+    "source_sha_matches": 5,
+    "required_artifact_ok": 5,
+    "all_verification_pending": true,
+    "all_training_ineligible": true
+  },
+  "conclusion": "All five books have complete chapter-card and verification record counts with continuous chapter numbers and zero failed chapters. Book02 uses arc_cards.json rather than arc_cards.jsonl and requires a schema/path note; source SHA is present at top-level and matches expected. All records remain pending semantic verification; no book is eligible for training."
+}
