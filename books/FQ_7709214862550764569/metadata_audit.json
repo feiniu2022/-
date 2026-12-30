@@ -1,0 +1,29 @@
+{
+  "book_id": "FQ_7709214862550764569",
+  "catalog_title": "后会友期：嘉宾怎么全是前女友？",
+  "source_title": "后会友期：嘉宾怎么全是前女友？",
+  "author": "有点不着调",
+  "declared_chapters_csv": 121,
+  "declared_chapters_header": 124,
+  "parsed_chapters": 124,
+  "processed_chapters": 124,
+  "failed_chapters": 0,
+  "declared_chars": 324236,
+  "declared_chars_header": 280483,
+  "measured_chars": 324236,
+  "non_whitespace_chars": 288865,
+  "metadata_conflicts": [
+    "CSV declared 121 vs TXT header/strict parsed 124",
+    "TXT header declared_chars 280483 vs measured source chars 324236 (CSV chars 324236)"
+  ],
+  "source_completion": "serial_snapshot",
+  "training_eligible": false,
+  "status": "completed_with_metadata_note_structural_only",
+  "source_blob_sha": "988779a3b4a678681eef5518f04ebf80531301f8",
+  "missing_chapters": [],
+  "duplicate_chapters": [],
+  "rights_status": "source_license_requires_review",
+  "semantic_status": "not_run",
+  "prompt_version": "structural-index-v1",
+  "parser_version": "heading_regex_v1"
+}
