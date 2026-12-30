@@ -1,6 +1,6 @@
 {
   "backup_id": "distill-backup-20261229",
-  "updated_at": "2026-12-30T08:10:00+08:00",
+  "updated_at": "2026-12-30T08:20:00+08:00",
   "repository": "feiniu2022/-",
   "backup_branch": "distill-backup-20261229",
   "previous_backup_commit": "2eff7c76659ae8c7bfd75036e97f407562db72df",
@@ -147,7 +147,7 @@
         "FQ_7577210392514939929"
       ],
       "verification_branch": "batch17-verification-20261230",
-      "verification_head": null
+      "verification_head": "e0a10f41e49f078d873fdb9f83d90a8cc7a569f6"
     }
   ],
   "branches": [
@@ -1074,12 +1074,12 @@
     },
     {
       "branch": "batch17-verification-20261230",
-      "head_commit": null,
+      "head_commit": "e0a10f41e49f078d873fdb9f83d90a8cc7a569f6",
       "book_id": null,
-      "status": "pending_after_book03_book04",
+      "status": "verification_summary_all_training_false",
       "source_blob_sha": null,
       "paths": [
-        "candidates/batch17_verification_20261230/"
+        "candidates/batch17_verification_20261230/verification_summary.json"
       ]
     }
   ],
