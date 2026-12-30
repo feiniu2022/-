@@ -1,6 +1,6 @@
 {
   "backup_id": "distill-backup-20261229",
-  "updated_at": "2026-12-31T00:45:00+08:00",
+  "updated_at": "2026-12-31T01:00:00+08:00",
   "dedupe_key": "sha256-equivalent Git blob identity where available; otherwise Git commit+path pointer",
   "unique_artifact_groups": [
     {
@@ -1817,6 +1817,46 @@
         "batch40-verification-20261230@16861c3d81409075a93eca064be5bf5cfae27dac",
         "batch40-verification-20261230@d88dc1a711755a002ff32b4601c78d705b39c621"
       ]
+    },
+    {
+      "group_id": "src-42b129ea",
+      "blob_sha": "42b129ea2ebdedeb9df868fc8e3bc9c6818d3d25",
+      "book_id": "FQ_7320218217488600126",
+      "refs": [
+        "batch41-book01-20261230@2f65f60307eac4e462911e9a02272acea7e307f4"
+      ]
+    },
+    {
+      "group_id": "src-3f90419e",
+      "blob_sha": "3f90419eecebb052449a1bc645b33e392d80e838",
+      "book_id": "FQ_7552067105378536473",
+      "refs": [
+        "batch41-book03-20261230@78c8970dd06b8a9ad7402a8d8fb9cfe4b53cfc1a"
+      ]
+    },
+    {
+      "group_id": "src-49b61ac8",
+      "blob_sha": "49b61ac87cae937cceee269697c23cd520b495b6",
+      "book_id": "FQ_7560536855758785598",
+      "refs": [
+        "batch41-book04-20261230@450d48354ecaf69339c380704ef26b3989a1ab34"
+      ]
+    },
+    {
+      "group_id": "src-1d460f0c",
+      "blob_sha": "1d460f0ce72ed1e0b83e1c710cbf8c95914c6479",
+      "book_id": "FQ_7583559580509031449",
+      "refs": [
+        "batch41-book05-20261230@dc8f7f718217b5b46c28c92915e8891d8afce5ae"
+      ]
+    },
+    {
+      "group_id": "verify-batch41",
+      "blob_sha": null,
+      "book_id": null,
+      "refs": [
+        "batch41-verification-20261230@062ce24188dbdb87500ff78fecc3b4bee1ab6401"
+      ]
     }
   ],
   "pending_refs": [
@@ -1832,5 +1872,5 @@
     "FQ_7709708265008925721@batch31-book05-20261230"
   ],
   "note": "不复制已存在的候选文件；此索引集中记录恢复点、源blob、分支HEAD和待处理书籍。",
-  "backup_manifest_commit": "d5319f50ce8a4b2440b7da3097dc4d8e3c06af9e"
+  "backup_manifest_commit": "303ecf7e4c42b116fb566c92f6bae1704069dedd"
 }
