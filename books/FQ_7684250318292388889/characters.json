@@ -1,0 +1,24 @@
+{
+  "book_id": "FQ_7684250318292388889",
+  "characters": [
+    {
+      "character_id": "FQ_7684250318292388889_CHAR_001",
+      "name": "林默",
+      "role": "主角（源简介识别）",
+      "goals": [
+        "生存",
+        "摆脱考奴身份",
+        "获得力量"
+      ],
+      "knowledge_scope": "仅按章节证据",
+      "source_refs": [
+        {
+          "chapter_id": "FQ_7684250318292388889_CH_0001"
+        }
+      ],
+      "confidence": 0.5
+    }
+  ],
+  "semantic_status": "not_run",
+  "training_eligible": false
+}
