@@ -1,0 +1,33 @@
+{
+  "book_id": "FQ_7648467671373057048",
+  "status": "needs_review",
+  "items": [
+    {
+      "type": "catalog_chapter_count_outdated",
+      "declared_chapters_csv": 133,
+      "downloaded_chapters": 134,
+      "parsed_chapters": 134,
+      "description": "CSV声明章节数133与下载/正文实际134不一致",
+      "status": "needs_review",
+      "conflict_id": "FQ_7648467671373057048_CONFLICT_001"
+    },
+    {
+      "type": "character_count_method_conflict",
+      "declared_chars_header": 285313,
+      "measured_chars": 348000,
+      "non_whitespace_chars": 292797,
+      "description": "正文头声明字数与文件实测字符数口径不同",
+      "status": "needs_review",
+      "conflict_id": "FQ_7648467671373057048_CONFLICT_002"
+    }
+  ],
+  "source_refs": [
+    {
+      "repository": "feiniu2022/fanqie-novel-fulltext",
+      "ref": "main",
+      "path": "fulltext/new_fantasy_传统玄幻/09_妖狐书生：从进京赶考开始_7648467671373057048.txt",
+      "blob_sha": "c186d168a4a7cf016596de986713529eba63db56"
+    }
+  ],
+  "training_eligible": false
+}
