@@ -1,0 +1,31 @@
+{
+  "book_id": "FQ_7643411396931095577",
+  "catalog_title": "无声1937",
+  "source_title": "绝密猎杀",
+  "author": "梦知隅",
+  "declared_chapters_csv": 409,
+  "declared_chapters_header": 411,
+  "parsed_chapters": 411,
+  "processed_chapters": 411,
+  "failed_chapters": 0,
+  "declared_chars": 1095751,
+  "measured_chars": 1095751,
+  "non_whitespace_chars": 1002974,
+  "metadata_conflicts": [
+    "CSV title/filename differs from TXT header title",
+    "CSV章节409与正文解析411不一致",
+    "TXT状态为连载快照，禁止推断最终结局"
+  ],
+  "source_completion": "serial_snapshot",
+  "source_blob_sha": "b32c4bd1858b95da2c0140bc5fef5669d5093df3",
+  "training_eligible": false,
+  "semantic_reviewed": false,
+  "human_approved": false,
+  "status": "completed_with_metadata_note_structural_only",
+  "chapter_counts": {
+    "physical": 411,
+    "unique": 411,
+    "duplicate_groups": [],
+    "missing_numbers": []
+  }
+}
