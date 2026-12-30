@@ -1,0 +1,57 @@
+{
+  "book_id": "FQ_7706859894795668504",
+  "title": "每秒全属性加一，这求生不烧心",
+  "author": "新婚快乐",
+  "source_path": "fulltext/new_science_科幻末世/02_每秒全属性加一，这求生不烧心_7706859894795668504.txt",
+  "source_blob_sha": "c0f75c1fdc1561060afa32bbd70fa0c25070df42",
+  "processed_at": "2026-12-30",
+  "parsed_chapters": 77,
+  "processed_chapters": 77,
+  "failed_chapters": 0,
+  "skipped_chapters": 0,
+  "arc_count": 4,
+  "source_chars": 206810,
+  "non_whitespace_chars": 163594,
+  "semantic_chapters": 0,
+  "verified_chapters": 0,
+  "independent_verification": false,
+  "human_approved": false,
+  "training_eligible": false,
+  "status": "completed_with_metadata_note_structural_only",
+  "metadata_conflicts": [
+    {
+      "type": "catalog_chapter_count_outdated",
+      "declared_csv": 75,
+      "declared_header": 77,
+      "parsed": 77,
+      "severity": "warning",
+      "status": "needs_review"
+    },
+    {
+      "type": "character_count_method_conflict",
+      "declared_csv": 206810,
+      "declared_header": 159494,
+      "measured_chars": 206810,
+      "non_whitespace_chars": 163594,
+      "severity": "warning",
+      "status": "needs_review"
+    }
+  ],
+  "outputs": [
+    "book_manifest.json",
+    "chapter_manifest.jsonl",
+    "chapter_cards.jsonl",
+    "arc_cards.json",
+    "story_dna.json",
+    "metadata_audit.json",
+    "distillation_report.json",
+    "characters.json",
+    "timeline.json",
+    "foreshadowing.json",
+    "conflicts.json",
+    "style_profile.json"
+  ],
+  "notes": [
+    "结构索引候选；不代表写作质量、语义蒸馏完成或训练资格"
+  ]
+}
