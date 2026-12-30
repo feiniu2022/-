@@ -1,0 +1,31 @@
+{
+  "book_id": "FQ_7709781727102651454",
+  "catalog_title": "死亡选择：我开局完美驾驭厉鬼！",
+  "source_title": "死亡选择：我开局完美驾驭厉鬼！",
+  "author": "东方迎",
+  "declared_chapters_csv": 130,
+  "declared_chapters_header": 133,
+  "parsed_chapters": 133,
+  "processed_chapters": 133,
+  "failed_chapters": 0,
+  "skipped_chapters": 0,
+  "declared_chars": 288470,
+  "declared_chars_csv": 348070,
+  "measured_chars": 348070,
+  "non_whitespace_chars": 296284,
+  "metadata_conflicts": [
+    "CSV total_chapters=130 differs from TXT header=133 and parsed_chapters=133",
+    "TXT header declared_chars=288470 differs from CSV chars=348070 and measured_chars=348070"
+  ],
+  "duplicate_chapters": [],
+  "missing_chapters": [],
+  "source_completion": "serial_snapshot",
+  "parser_version": "batch23-structural-v1",
+  "prompt_version": "structural-index-only-v1",
+  "status": "completed_with_metadata_note_structural_only",
+  "training_eligible": false,
+  "rights_status": "source_license_requires_review",
+  "semantic_reviewed": false,
+  "source_blob_sha": "d813f0e1674c87a885b847bd1a9d79e29ab757f2",
+  "source_path": "fulltext/new_mbrain_悬疑脑洞/03_死亡选择：我开局完美驾驭厉鬼！_7709781727102651454.txt"
+}
