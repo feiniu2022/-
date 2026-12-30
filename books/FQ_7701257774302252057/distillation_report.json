@@ -1,0 +1,46 @@
+{
+  "book_id": "FQ_7701257774302252057",
+  "title": "开局玄武门，系统让我保李渊？",
+  "author": "曾经也是个青涩的少年",
+  "artifacts": [
+    "book_manifest.json",
+    "chapter_manifest.jsonl",
+    "chapter_cards.jsonl",
+    "chapter_verifications.jsonl",
+    "metadata_audit.json",
+    "characters.json",
+    "timeline.json",
+    "foreshadowing.json",
+    "conflicts.json",
+    "arc_cards.jsonl",
+    "story_dna.json",
+    "book_summary.json",
+    "distillation_report.json",
+    "style_profile.json",
+    "README.md"
+  ],
+  "total_chapters": 175,
+  "parsed_chapters": 175,
+  "processed_chapters": 175,
+  "verified_chapters": 0,
+  "failed_chapters": 0,
+  "chapter_coverage": 1,
+  "arc_count": 18,
+  "source_chars": 475997,
+  "distilled_chars": 0,
+  "model_calls": 0,
+  "conflicts": [
+    {
+      "type": "character_count_method_conflict",
+      "measured_chapter_sum": 475263,
+      "raw_length": 475997,
+      "declared_chars": 401816
+    }
+  ],
+  "source_completion": "serial_snapshot",
+  "semantic_status": "pending",
+  "verification_status": "pending",
+  "training_eligible": false,
+  "status": "completed_with_metadata_note",
+  "version": "distill-v1.0"
+}
