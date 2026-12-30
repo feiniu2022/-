@@ -1,0 +1,228 @@
+{
+  "schema_version": "batch-verification-v1",
+  "batch_id": "batch63-20261230",
+  "verifier_branch": "batch63-verification-20261230",
+  "verification_mode": "read_only_artifact_and_metadata_check",
+  "generated_at": "2026-12-30",
+  "conclusion": "partial_blocked",
+  "disclaimer": "本报告只核验结构候选产物、元数据、章节覆盖和文件存在性；未进行语义蒸馏、独立语义核验或人工批准。所有 training_eligible 均为 false。",
+  "standard_file_set": [
+    "book_manifest.json",
+    "metadata_audit.json",
+    "chapter_manifest.jsonl",
+    "chapter_cards.jsonl",
+    "arc_cards.json|arc_cards.jsonl",
+    "story_dna.json",
+    "characters.json",
+    "timeline.json",
+    "foreshadowing.json",
+    "conflicts.json",
+    "style_profile.json",
+    "chapter_verifications.jsonl",
+    "distillation_report.json",
+    "README.md"
+  ],
+  "totals": {
+    "claimed_chapters": 435,
+    "chapter_manifest_entries": 347,
+    "chapter_card_entries": 347,
+    "artifact_missing_chapters": 88,
+    "reported_failed_chapters": 0,
+    "reported_source_coverage_all_present": 1,
+    "artifact_coverage_vs_claimed": 0.7977011494,
+    "independent_semantic_verified": 0,
+    "human_approved": 0,
+    "training_eligible": 0
+  },
+  "invariant_checks": {
+    "book_ids_unique": true,
+    "branch_heads_recorded": true,
+    "source_sha_present_in_book_level_metadata": "4/5 (book03 only external report; book04/book05 book-level source SHA present)",
+    "source_sha_card_level": "not_proven for book04/book05 because chapter cards omit explicit SHA; book01/book02 present; book03 absent",
+    "chapter_card_count_matches_manifest": "pass for books 01,02,04,05; unavailable for book03",
+    "verification_records": "book02 92 pending, book04 93 needs_revision, book05 55 pending; book01/book03 absent",
+    "cross_book_contamination": "not_detected in checked book_id fields; semantic verification not run",
+    "all_batch_complete": false,
+    "blocking_reason": "book03 branch contains only an external Markdown report; no standard book artifacts or chapter cards"
+  },
+  "books": [
+    {
+      "book_id": "FQ_7711963386774309912",
+      "title": "穿越六十年代成为老登的悠闲生活",
+      "branch": "batch63-book01-20261230",
+      "head": "33c5c112bd09300806e09f58281d46bd5a4669b6",
+      "source_sha": "14c4d913aa170c2ccf521f6868d11331bfb1bcb4",
+      "claimed_chapters": 107,
+      "manifest_chapters": 107,
+      "card_chapters": 107,
+      "verification_records": 0,
+      "coverage": 1,
+      "failed_chapters": 0,
+      "arc_cards": 6,
+      "file_presence": {
+        "present": 12,
+        "missing": [
+          "style_profile.json",
+          "chapter_verifications.jsonl",
+          "README.md"
+        ]
+      },
+      "metadata_status": "needs_review",
+      "verification_status": "blocked_missing_verification_artifact",
+      "chapter_anomalies": {
+        "duplicate_numbers": [
+          45
+        ],
+        "missing_numbers": [
+          21,
+          47
+        ],
+        "note": "卷内编号重置；physical_index唯一"
+      },
+      "semantic_independent": false,
+      "human_approved": false,
+      "training_eligible": false
+    },
+    {
+      "book_id": "FQ_7708581715547016254",
+      "title": "六零耀祖？不！我乃全家顶梁柱！",
+      "branch": "batch63-book02-20261230",
+      "head": "da3c416a0761e77832c50ef632e8ecf191e1068e",
+      "source_sha": "fe1bb721be4a320ae4208f23bc7ef59633bcf592",
+      "claimed_chapters": 92,
+      "manifest_chapters": 92,
+      "card_chapters": 92,
+      "verification_records": 92,
+      "coverage": 1,
+      "failed_chapters": 0,
+      "arc_cards": 4,
+      "file_presence": {
+        "present": 14,
+        "missing": []
+      },
+      "metadata_status": "completed_with_metadata_note",
+      "verification_status": "pending_all_92",
+      "chapter_anomalies": {
+        "csv_declared": 88,
+        "header_or_download": 92,
+        "conflicts": [
+          "catalog_chapter_count_outdated",
+          "character_count_method_conflict"
+        ]
+      },
+      "semantic_independent": false,
+      "human_approved": false,
+      "training_eligible": false
+    },
+    {
+      "book_id": "FQ_7712743620821928984",
+      "title": "穿越六零开局获得小偷传承",
+      "branch": "batch63-book03-20261230",
+      "head": "fdd4ec2002fe5a8e3a126fd3bc24a5a072072f29",
+      "source_sha": "03652b743600d67f30fc127f2c849f648d58106d",
+      "claimed_chapters": 88,
+      "manifest_chapters": 0,
+      "card_chapters": 0,
+      "verification_records": 0,
+      "coverage": null,
+      "failed_chapters": null,
+      "arc_cards": null,
+      "file_presence": {
+        "present": 0,
+        "missing": [
+          "book_manifest.json",
+          "metadata_audit.json",
+          "chapter_manifest.jsonl",
+          "chapter_cards.jsonl",
+          "arc_cards.json|arc_cards.jsonl",
+          "story_dna.json",
+          "characters.json",
+          "timeline.json",
+          "foreshadowing.json",
+          "conflicts.json",
+          "style_profile.json",
+          "chapter_verifications.jsonl",
+          "distillation_report.json",
+          "README.md"
+        ]
+      },
+      "external_report": "reports/FQ_7712743620821928984_distillation_report.md",
+      "metadata_status": "needs_review (external report only)",
+      "verification_status": "blocked_no_book_artifacts",
+      "chapter_anomalies": {
+        "missing_numbers": [
+          82
+        ],
+        "csv_declared": 85,
+        "downloaded_or_parsed_claimed": 88
+      },
+      "semantic_independent": false,
+      "human_approved": false,
+      "training_eligible": false
+    },
+    {
+      "book_id": "FQ_7695401568027298878",
+      "title": "断亲下乡，从搬空黑市开始逆袭",
+      "branch": "batch63-book04-20261230",
+      "head": "f2ec675b84acd5680d2f0410e212cf60acb7a294",
+      "source_sha": "3f07f68c78debeca06b0daa785e5751a13452103",
+      "claimed_chapters": 93,
+      "manifest_chapters": 93,
+      "card_chapters": 93,
+      "verification_records": 93,
+      "coverage": 1,
+      "failed_chapters": 0,
+      "arc_cards": 4,
+      "file_presence": {
+        "present": 14,
+        "missing": []
+      },
+      "metadata_status": "completed_with_metadata_note",
+      "verification_status": "needs_revision_all_93",
+      "chapter_anomalies": {
+        "csv_declared": 90,
+        "download_or_parsed": 93,
+        "conflicts": [
+          "catalog_chapter_count_outdated",
+          "character_count_method_conflict"
+        ]
+      },
+      "semantic_independent": false,
+      "human_approved": false,
+      "training_eligible": false
+    },
+    {
+      "book_id": "FQ_7715086787089026073",
+      "title": "开局投放敲门诡，吓哭国运恐怖",
+      "branch": "batch63-book05-20261230",
+      "head": "8591a451623fbe4571ff0c4a96a81375d781da0a",
+      "source_sha": "256c9c1577bf4e11d96301c2a6e897659ea53157",
+      "claimed_chapters": 55,
+      "manifest_chapters": 55,
+      "card_chapters": 55,
+      "verification_records": 55,
+      "coverage": 1,
+      "failed_chapters": 0,
+      "arc_cards": 7,
+      "file_presence": {
+        "present": 14,
+        "missing": []
+      },
+      "metadata_status": "completed_with_metadata_note_pending_verification",
+      "verification_status": "pending_all_55",
+      "chapter_anomalies": {
+        "csv_declared": 53,
+        "header_or_download": 55,
+        "conflicts": [
+          "catalog_chapter_count_outdated",
+          "character_count_method_conflict"
+        ],
+        "source_completion": "serial_snapshot"
+      },
+      "semantic_independent": false,
+      "human_approved": false,
+      "training_eligible": false
+    }
+  ],
+  "next_action": "不得备份为已核验完成；先补齐book03标准产物，并为book01生成chapter_verifications.jsonl与style_profile/README，再重新核验；book02/book04/book05可在独立语义核验完成前保持结构候选。"
+}
