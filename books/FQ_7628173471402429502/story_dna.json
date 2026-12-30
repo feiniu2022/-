@@ -1,0 +1,35 @@
+{
+  "book_id": "FQ_7628173471402429502",
+  "source_refs": [
+    {
+      "source_sha": "9817b89e79807f298b6444fd7a0fedf9d1a86949",
+      "path": "fulltext/game_游戏体育/08_全民游戏：我的装备都是概念系_7628173471402429502.txt"
+    }
+  ],
+  "core_selling_point": null,
+  "reader_promise": null,
+  "protagonist_initial_state": null,
+  "protagonist_final_state": null,
+  "main_conflict": null,
+  "world_rules": [],
+  "power_or_resource_system": [],
+  "escalation_ladder": [],
+  "character_arcs": [],
+  "relationship_network": [],
+  "timeline_ref": "books/FQ_7628173471402429502/timeline.json",
+  "foreshadowing_ref": "books/FQ_7628173471402429502/foreshadowing.json",
+  "payoff_cycle": null,
+  "emotion_curve": null,
+  "chapter_progression_rules": null,
+  "ending_hook_rules": null,
+  "abstract_style_rules": [],
+  "failure_patterns": [
+    "语义蒸馏未运行"
+  ],
+  "generalizable_rules": [],
+  "source_coverage": 1,
+  "confidence": 0,
+  "semantic_status": "not_run",
+  "method": "structural-index-only",
+  "training_eligible": false
+}
