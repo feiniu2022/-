@@ -1,6 +1,6 @@
 {
   "backup_id": "distill-backup-20261229",
-  "updated_at": "2026-12-31T08:35:00+08:00",
+  "updated_at": "2026-12-30T23:36:11.478Z",
   "repository": "feiniu2022/-",
   "backup_branch": "distill-backup-20261229",
   "dedupe_strategy": {
@@ -484,6 +484,18 @@
       ],
       "verification_branch": "batch63-reverification-20261230",
       "verification_head": "dd332587afa123ca749c30c12744fac1c591189e"
+    },
+    {
+      "batch_id": "batch64-20261230",
+      "books": 4,
+      "pending_books": [
+        "FQ_7360699965661776921",
+        "FQ_7707529610115697726",
+        "FQ_7709366822201461822",
+        "FQ_7698416106586770457"
+      ],
+      "verification_branch": "batch64-verification-20261230",
+      "verification_head": "3e6b0cc89844bd68a3e89e7a2795778365ae550a"
     }
   ],
   "branches": [
@@ -4312,16 +4324,6 @@
       ]
     },
     {
-      "branch": "batch63-book01-20261230",
-      "head_commit": "33c5c112bd09300806e09f58281d46bd5a4669b6",
-      "book_id": "FQ_7711963386774309912",
-      "status": "needs_review_missing_files_structural_only",
-      "source_blob_sha": "14c4d913aa170c2ccf521f6868d11331bfb1bcb4",
-      "paths": [
-        "books/FQ_7711963386774309912/"
-      ]
-    },
-    {
       "branch": "batch63-book02-20261230",
       "head_commit": "da3c416a0761e77832c50ef632e8ecf191e1068e",
       "book_id": "FQ_7708581715547016254",
@@ -4382,16 +4384,77 @@
         "reports/batch63_reverification_report.json",
         "reports/batch63_reverification_report.md"
       ]
+    },
+    {
+      "branch": "batch63-book01-repair-20261230",
+      "head_commit": "30d6c360b2bcfdc150c39f9f9d95b8e42ee85a20",
+      "book_id": "FQ_7711963386774309912",
+      "status": "needs_review_repaired_structural_only",
+      "source_blob_sha": "14c4d913aa170c2ccf521f6868d11331bfb1bcb4",
+      "paths": [
+        "books/FQ_7711963386774309912/"
+      ]
+    },
+    {
+      "branch": "batch64-book01-20261230",
+      "head_commit": "4fbbdb45c309145ccf526a21d5b2b6a05e79e2fa",
+      "book_id": "FQ_7360699965661776921",
+      "status": "partial_structural_candidate_needs_review",
+      "source_blob_sha": "ab7851b8380e91cd7b93de05232c8fdc6d5a0fbc",
+      "paths": [
+        "books/FQ_7360699965661776921/"
+      ]
+    },
+    {
+      "branch": "batch64-book02-20261230",
+      "head_commit": "c578bf258ed5b4ed8f83dcf768754ba0d413f172",
+      "book_id": "FQ_7707529610115697726",
+      "status": "completed_structural_metadata_note_needs_review",
+      "source_blob_sha": "79465bbe799ebac368fb6a6c74ab07088bb22924",
+      "paths": [
+        "books/FQ_7707529610115697726/"
+      ]
+    },
+    {
+      "branch": "batch64-book03-20261230",
+      "head_commit": "1765926b4bbb479930432b8b15c79b45391f0587",
+      "book_id": "FQ_7709366822201461822",
+      "status": "completed_structural_needs_review",
+      "source_blob_sha": "008863dabcf2035758a94ea6fa503db9fe16340e",
+      "paths": [
+        "books/FQ_7709366822201461822/"
+      ]
+    },
+    {
+      "branch": "batch64-book04-20261230",
+      "head_commit": "bce9a9fe61b5093c99da5de05fe82f544f8dc6b5",
+      "book_id": "FQ_7698416106586770457",
+      "status": "needs_review_metadata_conflict",
+      "source_blob_sha": "2a2ea70cb3bac5bab71d88d051e6f0c4475c6578",
+      "paths": [
+        "books/FQ_7698416106586770457/"
+      ]
+    },
+    {
+      "branch": "batch64-verification-20261230",
+      "head_commit": "3e6b0cc89844bd68a3e89e7a2795778365ae550a",
+      "book_id": null,
+      "status": "verification_all_training_false_blocked",
+      "source_blob_sha": null,
+      "paths": [
+        "reports/batch64_verification_20261230.json",
+        "reports/batch64_verification_20261230.md"
+      ]
     }
   ],
   "counts": {
-    "structural_distilled_books": 296,
-    "structural_chapter_cards_estimate": 145852,
+    "structural_distilled_books": 300,
+    "structural_chapter_cards_estimate": 146214,
     "semantic_training_ready_books": 0,
     "independent_verified_books": 0,
     "human_approved_books": 0,
     "training_eligible_books": 0,
-    "pending_books": 18
+    "pending_books": 22
   },
   "pending_books": 18,
   "unique_source_blobs": [
