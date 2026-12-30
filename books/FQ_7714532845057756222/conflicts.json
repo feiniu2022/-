@@ -3,9 +3,10 @@
   "items": [
     {
       "conflict_id": "FQ_7714532845057756222_CONFLICT_001",
-      "type": "catalog_chapter_count_outdated",
-      "declared": 114,
-      "parsed": 115,
+      "type": "character_count_method_conflict",
+      "declared_chars": 497085,
+      "measured_chars": 592446,
+      "non_whitespace_chars": 503525,
       "status": "needs_review",
       "resolution": null,
       "source_refs": [
