@@ -1,0 +1,57 @@
+{
+  "book_id": "FQ_7695111627095428120",
+  "title": "青梅恨我一辈子，放手后变病娇了",
+  "author": "蓝岚兰",
+  "source_repository": "feiniu2022/fanqie-novel-fulltext",
+  "source_path": "fulltext/new_urban_daily_都市日常/04_青梅恨我一辈子，放手后变病娇了_7695111627095428120.txt",
+  "source_ref": "main",
+  "source_blob_sha": "f171d60d3068a7e97001d31b7685e0333a8ada2d",
+  "source_completion": "serial_snapshot",
+  "captured_date": "2026-12-30",
+  "catalog": {
+    "category": "new_urban_daily",
+    "catalog_index": 4,
+    "declared_chapters": 92,
+    "downloaded_chapters": 93,
+    "declared_chars_csv": 234623,
+    "declared_chars_header": 184601,
+    "header_status": "连载"
+  },
+  "parsed_chapters": 93,
+  "processed_chapters": 93,
+  "failed_chapters": 0,
+  "skipped_chapters": 0,
+  "measured_chars": 234622,
+  "non_whitespace_chars": 189753,
+  "parser_version": "batch31-strict-chapter-v1",
+  "prompt_version": "structural-index-v1",
+  "metadata_conflicts": [
+    {
+      "type": "catalog_chapter_count_outdated",
+      "declared_chapters_csv": 92,
+      "declared_chapters_header": 93,
+      "parsed_chapters": 93,
+      "status": "recorded"
+    },
+    {
+      "type": "character_count_method_conflict",
+      "declared_chars_csv": 234623,
+      "declared_chars_header": 184601,
+      "measured_chars": 234622,
+      "non_whitespace_chars": 189753,
+      "status": "recorded"
+    },
+    {
+      "type": "title_alias_check",
+      "status": "no_conflict_observed"
+    }
+  ],
+  "task_status": "completed_with_metadata_note",
+  "structural_status": "structural_index_only",
+  "semantic_status": "not_run",
+  "independent_verification": "pending",
+  "human_approval": "pending",
+  "rights_status": "source_license_requires_review",
+  "training_eligible": false,
+  "source_coverage": 1
+}
