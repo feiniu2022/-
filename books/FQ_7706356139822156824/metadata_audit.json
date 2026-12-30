@@ -13,7 +13,17 @@
   "csv_chars": 232734,
   "measured_chars": 232734,
   "non_whitespace_chars": 210487,
-  "metadata_conflicts": [],
+  "metadata_conflicts": [
+    {
+      "type": "character_count_method_conflict",
+      "severity": "low",
+      "declared_chars_header": 205541,
+      "csv_chars": 232734,
+      "measured_chars": 232734,
+      "description": "TXT头部字数205541与CSV/UTF-8 measured 232734不一致；不影响章节覆盖，保留三种统计口径。",
+      "status": "metadata_only"
+    }
+  ],
   "source_completion": "serial_snapshot",
   "chapter_number_gaps": [],
   "duplicate_chapter_numbers": [],
