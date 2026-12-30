@@ -1,0 +1,41 @@
+{
+  "book_id": "FQ_7715800466243718206",
+  "catalog_title": "开局押送魔女，走一里涨一年修为",
+  "source_title": "开局押送魔女，走一里涨一年修为",
+  "author": "绿源竹子",
+  "file_path": "fulltext/new_west_西方奇幻/06_开局押送魔女，走一里涨一年修为_7715800466243718206.txt",
+  "source_blob_sha": "b3a8af3f9fae9d2fbcbb96ff982ef46a339f1d43",
+  "source_status": "complete",
+  "declared_chapters_csv": 111,
+  "declared_chapters_header": 111,
+  "parsed_chapters": 111,
+  "processed_chapters": 111,
+  "failed_chapters": 0,
+  "skipped_chapters": 0,
+  "duplicate_chapter_numbers": [],
+  "missing_chapter_numbers": [],
+  "declared_chars_csv": 311426,
+  "declared_chars_header": 244126,
+  "measured_chars": 311426,
+  "non_whitespace_chars": 250264,
+  "metadata_conflicts": [
+    {
+      "type": "character_count_method_conflict",
+      "fields": [
+        "declared_chars_csv",
+        "declared_chars_header",
+        "measured_chars"
+      ],
+      "details": "CSV/测量为311426；TXT头部声明244126，口径不一致，保留各值"
+    }
+  ],
+  "source_completion": "serial_snapshot",
+  "parser_version": "v1.0-line-heading",
+  "prompt_version": "structural-index-v1",
+  "rights_status": "source_license_requires_review",
+  "semantic_reviewed": false,
+  "independent_verified": false,
+  "human_approved": false,
+  "training_eligible": false,
+  "status": "completed_with_metadata_note"
+}
