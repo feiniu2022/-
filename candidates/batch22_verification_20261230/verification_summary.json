@@ -1,0 +1,183 @@
+{
+  "batch_id": "batch22",
+  "verification_id": "batch22-verification-20261230",
+  "verifier_role": "single independent structural/metadata verifier",
+  "verified_at": "2026-12-30T00:30:00Z",
+  "policy": {
+    "no_candidate_mutation": true,
+    "no_raw_prose_copied": true,
+    "semantic_promotion": false,
+    "training_eligible_all": false,
+    "human_approval_required": true
+  },
+  "result": "partial_pending_book05",
+  "note": "Four candidate outputs were independently read from GitHub and checked for book_id isolation, manifest/card coverage where artifacts existed, chapter continuity, duplicate/missing counts, source SHA consistency, and metadata conflicts. Book05 agent remained unresponsive and was stopped; no candidate output was verified for it.",
+  "totals": {
+    "assigned_books": 5,
+    "outputs_received": 4,
+    "outputs_pending_or_blocked": 1,
+    "chapters_parsed_received": 277,
+    "chapters_processed_received": 277,
+    "chapter_failures_received": 0,
+    "arcs_received": 14,
+    "source_coverage_received": 1,
+    "semantic_verified": 0,
+    "human_approved": 0,
+    "training_eligible": 0
+  },
+  "books": [
+    {
+      "book_id": "FQ_7710084069681269822",
+      "title": "大唐：开局诬告长孙无忌谋杀我！",
+      "candidate_branch": "distill-backup-20261229",
+      "candidate_commit": "1ae158bbb2f66e18cedf5be26d344749e467ed70",
+      "source_blob_sha": "580438f7e03ca9f0d25f34f66fa98f63545596ad",
+      "artifact_root": "books/FQ_7710084069681269822/",
+      "parsed_chapters": 75,
+      "processed_chapters": 75,
+      "failed_chapters": 0,
+      "missing_chapters": [],
+      "duplicate_chapters": [],
+      "arcs": 5,
+      "source_coverage": 1,
+      "direct_checks": {
+        "metadata_audit": true,
+        "chapter_manifest_lines": 75,
+        "chapter_card_lines": 75,
+        "book_id_mismatch_manifest": 0,
+        "book_id_mismatch_cards": 0,
+        "unique_manifest_ids": 75,
+        "unique_card_ids": 75,
+        "chapter_range": "1-75"
+      },
+      "metadata_conflicts": [
+        "character_count_method_conflict"
+      ],
+      "status": "verified_structural_only",
+      "semantic_status": "not_run",
+      "training_eligible": false
+    },
+    {
+      "book_id": "FQ_7579435685845666841",
+      "title": "大乾：开局按住女帝强行手术",
+      "candidate_branch": "batch22-book02-20261230",
+      "candidate_commit": "0c6ab6de936d9dedc696010a71d8d15e4488ef4e",
+      "source_blob_sha": "133dd8edbe6b32a87bb11308381004a352ce7938",
+      "artifact_root": "books/FQ_7579435685845666841/",
+      "parsed_chapters": 57,
+      "processed_chapters": 57,
+      "failed_chapters": 0,
+      "missing_chapters": [],
+      "duplicate_chapters": [],
+      "arcs": 2,
+      "source_coverage": 1,
+      "direct_checks": {
+        "metadata_audit": true,
+        "chapter_manifest_lines": 57,
+        "chapter_card_lines": 57,
+        "book_id_mismatch_manifest": 0,
+        "book_id_mismatch_cards": 0,
+        "unique_manifest_ids": 57,
+        "unique_card_ids": 57,
+        "chapter_range": "1-57"
+      },
+      "metadata_conflicts": [
+        "catalog_chapter_count_outdated:CSV55/header57/parsed57",
+        "character_count_method_conflict:header175899/CSV220558/measured220558"
+      ],
+      "status": "verified_structural_only",
+      "semantic_status": "not_run",
+      "training_eligible": false
+    },
+    {
+      "book_id": "FQ_7696710325696990233",
+      "title": "大明，怪力皇孙只想好好种地",
+      "candidate_branch": "batch22-book03-20261230",
+      "candidate_commit": "10d6642a073dd4a69d37f7713fe71e92c7473ebc",
+      "source_blob_sha": "64c272dfe803454806eb9b21afb32d26003185e6",
+      "artifact_root": "distillation/batch22/FQ_7696710325696990233/",
+      "parsed_chapters": 90,
+      "processed_chapters": 90,
+      "failed_chapters": 0,
+      "missing_chapters": [],
+      "duplicate_chapters": [],
+      "arcs": 3,
+      "source_coverage": 1,
+      "direct_checks": {
+        "metadata_audit": true,
+        "distillation_report": true,
+        "reported_chapter_total": 90,
+        "reported_chapter_processed": 90,
+        "reported_failed": 0,
+        "reported_source_coverage": 1,
+        "artifact_scope": "structural metadata/report fetched; chapter-card files not exposed at expected path"
+      },
+      "metadata_conflicts": [
+        "catalog_chapter_count_outdated:CSV89/header90/parsed90",
+        "character_count_method_conflict:CSV227054/header202434/measured226763"
+      ],
+      "status": "verified_metadata_report_only",
+      "semantic_status": "not_run",
+      "training_eligible": false
+    },
+    {
+      "book_id": "FQ_7713899683478768665",
+      "title": "盛唐：母后，我要做天策上将！",
+      "candidate_branch": "distill-backup-20261229",
+      "candidate_commit": "6090ac4a9f5ef1fa55de7c820469913d5968865d",
+      "source_blob_sha": "df3c2ebcccfa70a5b1b66d1a18c4debfa41db603",
+      "artifact_root": "books/FQ_7713899683478768665/",
+      "parsed_chapters": 55,
+      "processed_chapters": 55,
+      "failed_chapters": 0,
+      "missing_chapters": [],
+      "duplicate_chapters": [],
+      "arcs": 4,
+      "source_coverage": 1,
+      "direct_checks": {
+        "metadata_audit": true,
+        "chapter_manifest_lines": 55,
+        "chapter_card_lines": 55,
+        "book_id_mismatch_manifest": 0,
+        "book_id_mismatch_cards": 0,
+        "unique_manifest_ids": 55,
+        "unique_card_ids": 55,
+        "chapter_range": "1-55"
+      },
+      "metadata_conflicts": [
+        "catalog_chapter_count_outdated:CSV53/header55/parsed55"
+      ],
+      "status": "verified_structural_only",
+      "semantic_status": "not_run",
+      "training_eligible": false
+    },
+    {
+      "book_id": "FQ_7713217071084997656",
+      "title": "让你写温馨故事，你开局皮嫁骨？",
+      "candidate_branch": "batch22-book05-20261230",
+      "candidate_commit": null,
+      "source_blob_sha": null,
+      "artifact_root": null,
+      "parsed_chapters": null,
+      "processed_chapters": null,
+      "failed_chapters": null,
+      "missing_chapters": null,
+      "duplicate_chapters": null,
+      "arcs": null,
+      "source_coverage": null,
+      "direct_checks": {
+        "agent_status": "running_without_final_artifact; interrupted by verifier after repeated no-response"
+      },
+      "metadata_conflicts": [
+        "unverified"
+      ],
+      "status": "blocked_no_output",
+      "semantic_status": "not_run",
+      "training_eligible": false
+    }
+  ],
+  "verification_paths": {
+    "summary_json": "candidates/batch22_verification_20261230/verification_summary.json",
+    "branch": "batch22-verification-20261230"
+  }
+}
