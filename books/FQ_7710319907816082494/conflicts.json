@@ -1,0 +1,21 @@
+{
+  "book_id": "FQ_7710319907816082494",
+  "items": [
+    {
+      "type": "catalog_chapter_count_outdated",
+      "csv_declared": 106,
+      "header_declared": 108,
+      "parsed": 108,
+      "resolution": "正文锚定章节解析为108；保留CSV旧值，不补写"
+    },
+    {
+      "type": "character_count_method_conflict",
+      "csv_chars": 293697,
+      "header_chars": 246959,
+      "measured_chars": 293697,
+      "resolution": "以正文实测字符数293697为处理依据；保留CSV和TXT头声明"
+    }
+  ],
+  "semantic_status": "not_run",
+  "training_eligible": false
+}
