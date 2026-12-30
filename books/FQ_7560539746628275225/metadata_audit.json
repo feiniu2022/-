@@ -1,0 +1,38 @@
+{
+  "book_id": "FQ_7560539746628275225",
+  "catalog_title": "九叔：龙虎山天师，请雷祖降临",
+  "source_title": "九叔：龙虎山天师，请雷祖降临",
+  "source_author": "魅力四射的世界",
+  "declared_chapters_csv": 60,
+  "downloaded_chapters_csv": 65,
+  "declared_chapters_header": 65,
+  "parsed_chapters": 65,
+  "processed_chapters": 65,
+  "failed_chapters": 0,
+  "skipped_chapters": 0,
+  "declared_chars": 177355,
+  "measured_chars": 177355,
+  "non_whitespace_chars": 156126,
+  "source_blob_sha": "1450ceb6e89e6c79b661ecfb577211222bdd7696",
+  "source_path": "fulltext/new_spirit_悬疑灵异/04_九叔：龙虎山天师，请雷祖降临_7560539746628275225.txt",
+  "source_completion": "serial_snapshot",
+  "metadata_conflicts": [
+    {
+      "type": "catalog_chapter_count_outdated",
+      "declared": 60,
+      "downloaded": 65,
+      "parsed": 65,
+      "resolution": "以正文严格章节解析65为处理依据，保留CSV total_chapters=60"
+    }
+  ],
+  "missing_chapter_numbers": [],
+  "duplicate_chapter_numbers": [],
+  "rights_status": "source_license_requires_review",
+  "training_eligible": false,
+  "status": "completed_with_metadata_note_structural_only",
+  "semantic_verification": "not_run",
+  "notes": [
+    "仅生成结构索引候选，不含原文段落、对白或独特表达",
+    "连载快照不推断终局"
+  ]
+}
