@@ -12,3 +12,5 @@
 - rights_status: source_license_requires_review
 
 本目录只保存章节边界和标题的结构候选，不含正文摘录，不代表语义蒸馏、独立核验或训练晋级。
+
+- upload_checkpoint: batch28-book01-20261230
