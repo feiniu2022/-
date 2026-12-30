@@ -27,6 +27,9 @@
   "semantic_model_calls": 0,
   "semantic_review": "not_run",
   "training_eligible": false,
-  "final_status": "completed_with_metadata_note",
-  "output_type": "structural_candidate"
+  "final_status": "needs_review",
+  "output_type": "structural_candidate",
+  "review_blockers": [
+    "chapter numbering gaps/duplicates require verifier review"
+  ]
 }
