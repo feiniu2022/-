@@ -1,0 +1,29 @@
+{
+  "book_id": "FQ_7696710325696990233",
+  "title": "大明，怪力皇孙只想好好种地",
+  "source_blob_sha": "64c272dfe803454806eb9b21afb32d26003185e6",
+  "status": "completed_with_metadata_note",
+  "training_eligible": false,
+  "source_coverage": 1,
+  "chapter_total": 90,
+  "chapter_processed": 90,
+  "chapter_failed": 0,
+  "arc_count": 3,
+  "semantic_cards": 0,
+  "independent_verification": 0,
+  "human_approval": 0,
+  "metadata_conflicts": [
+    {
+      "type": "catalog_chapter_count_outdated",
+      "declared_csv": 89,
+      "declared_header": 90,
+      "parsed": 90,
+      "resolution": "正文严格章节解析作为处理依据；保留声明值"
+    }
+  ],
+  "notes": [
+    "All 90 headings parsed continuously from source blob.",
+    "Artifacts are structural index candidates only; no raw prose is stored.",
+    "Source is marked serial_snapshot per header; no final ending inferred."
+  ]
+}
