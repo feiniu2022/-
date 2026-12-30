@@ -1,0 +1,26 @@
+{
+  "book_id": "FQ_7671579218727160857",
+  "status": "structural_index_only",
+  "events": [
+    {
+      "event_id": "FQ_7671579218727160857_EV_001",
+      "event_time": "开篇",
+      "event_description": "墨渊在高中觉醒空间之门并被联盟关注",
+      "source_refs": [
+        "FQ_7671579218727160857_CH_0001",
+        "FQ_7671579218727160857_CH_0002"
+      ],
+      "confidence": 0.35
+    },
+    {
+      "event_id": "FQ_7671579218727160857_EV_002",
+      "event_time": "截至第288章",
+      "event_description": "墨渊在血煞沟等冲突中突破至化神中期",
+      "source_refs": [
+        "FQ_7671579218727160857_CH_0288"
+      ],
+      "confidence": 0.35
+    }
+  ],
+  "unresolved": "完整时间线需独立语义蒸馏"
+}
