@@ -1,0 +1,45 @@
+{
+  "book_id": "FQ_7709708265008925721",
+  "title": "不好意思，请离我前男友远点",
+  "author": "二次元的猫",
+  "source_path": "fulltext/new_urban_daily_都市日常/08_不好意思，请离我前男友远点_7709708265008925721.txt",
+  "source_blob_sha": "4196f094584250ad17fcee6580dac16b513c2d63",
+  "total_chapters": 67,
+  "parsed_chapters": 67,
+  "processed_chapters": 67,
+  "failed_chapters": 0,
+  "skipped_chapters": 0,
+  "duplicate_chapters": 0,
+  "missing_chapters": 0,
+  "arc_count": 4,
+  "source_chars": 162060,
+  "distilled_chars": 0,
+  "source_completion": "serial_snapshot",
+  "source_read_coverage": 1,
+  "metadata_conflicts": [
+    {
+      "conflict_id": "FQ_7709708265008925721_CONFLICT_001",
+      "type": "catalog_chapter_count_outdated",
+      "declared_chapters_csv": 65,
+      "declared_chapters_header": 67,
+      "parsed_chapters": 67,
+      "status": "resolved_for_processing",
+      "resolution": "正文严格章节解析为67；保留CSV旧值65"
+    },
+    {
+      "conflict_id": "FQ_7709708265008925721_CONFLICT_002",
+      "type": "character_count_method_conflict",
+      "declared_chars_header": 132495,
+      "declared_chars_csv": 162060,
+      "measured_chars": 162060,
+      "status": "needs_review",
+      "resolution": "分别保留header/CSV/measured，不覆盖"
+    }
+  ],
+  "status": "completed_with_metadata_note",
+  "semantic_status": "not_run",
+  "training_eligible": false,
+  "rights_status": "source_license_claim_not_independently_verified",
+  "prompt_version": "batch31-structural-v1",
+  "branch": "batch31-book05-20261230"
+}
