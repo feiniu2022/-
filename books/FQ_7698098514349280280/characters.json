@@ -1,0 +1,40 @@
+{
+  "book_id": "FQ_7698098514349280280",
+  "status": "pending_semantic_distillation",
+  "training_eligible": false,
+  "characters": [
+    {
+      "character_id": "FQ_7698098514349280280_CHAR_001",
+      "name": "张衡",
+      "role": "主角候选",
+      "source_refs": [
+        {
+          "chapter_no": 1
+        }
+      ],
+      "confidence": 0.4
+    },
+    {
+      "character_id": "FQ_7698098514349280280_CHAR_002",
+      "name": "苏曼卿",
+      "role": "案件关联人物候选",
+      "source_refs": [
+        {
+          "chapter_no": 1
+        }
+      ],
+      "confidence": 0.4
+    },
+    {
+      "character_id": "FQ_7698098514349280280_CHAR_003",
+      "name": "汤茉莉",
+      "role": "经纪人/关联人物候选",
+      "source_refs": [
+        {
+          "chapter_no": 1
+        }
+      ],
+      "confidence": 0.4
+    }
+  ]
+}
