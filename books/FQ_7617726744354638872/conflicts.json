@@ -1,0 +1,16 @@
+{
+  "book_id": "FQ_7617726744354638872",
+  "status": "needs_review",
+  "conflicts": [
+    {
+      "conflict_id": "FQ_7617726744354638872_META_001",
+      "conflict_type": "catalog_chapter_count_outdated",
+      "source_a": "CSV:166",
+      "source_b": "TXT header/parsed:168",
+      "severity": "medium",
+      "status": "needs_review",
+      "resolution": null
+    }
+  ],
+  "training_eligible": false
+}
