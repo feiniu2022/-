@@ -1,0 +1,65 @@
+{
+  "book_id": "FQ_7715260883819039806",
+  "catalog_title": "午夜枕边书：一晚一个恐怖小故事",
+  "source_title": "午夜枕边书：一晚一个恐怖小故事",
+  "author": "太阿秀",
+  "declared_chapters_csv": 108,
+  "declared_chapters_header": 110,
+  "parsed_chapters": 110,
+  "unique_chapter_numbers": 108,
+  "processed_chapters": 110,
+  "failed_chapters": 0,
+  "skipped_chapters": 0,
+  "declared_chars": 240796,
+  "declared_chars_csv": 274491,
+  "measured_chars": 274491,
+  "non_whitespace_chars": 246350,
+  "metadata_conflicts": [
+    {
+      "type": "catalog_chapter_count_outdated",
+      "declared_chapters_csv": 108,
+      "parsed_physical_chapters": 110,
+      "description": "CSV declares 108 while 110 physical headings parse."
+    },
+    {
+      "type": "duplicate_chapter_number",
+      "chapter_numbers": [
+        7,
+        9
+      ],
+      "description": "Chapter numbers 7 and 9 each occur twice; physical order retained."
+    },
+    {
+      "type": "missing_chapter_number",
+      "chapter_numbers": [
+        27,
+        28
+      ],
+      "description": "Numbers 27 and 28 absent from strict heading sequence; no content synthesized."
+    },
+    {
+      "type": "character_count_method_conflict",
+      "declared_chars_header": 240796,
+      "declared_chars_csv": 274491,
+      "measured_chars": 274491,
+      "non_whitespace_chars": 246350,
+      "description": "Header and CSV use different character counts; all values retained."
+    }
+  ],
+  "source_completion": "serial_snapshot",
+  "source_blob_sha": "6805a5f21e21143b05c3c906db3a1bf8d6acdc84",
+  "source_path": "fulltext/new_spirit_悬疑灵异/08_午夜枕边书：一晚一个恐怖小故事_7715260883819039806.txt",
+  "rights_status": "source_license_requires_review",
+  "training_eligible": false,
+  "status": "completed_with_metadata_note",
+  "semantic_status": "not_run",
+  "source_coverage": 1,
+  "chapter_manifest": "chapter_manifest.jsonl",
+  "chapter_cards": "chapter_cards.jsonl",
+  "arc_cards": "arc_cards.json",
+  "story_dna": "story_dna.json",
+  "metadata_audit": "metadata_audit.json",
+  "distillation_report": "distillation_report.json",
+  "prompt_version": "structural-index-v1",
+  "parser_version": "heading-regex-v1"
+}
