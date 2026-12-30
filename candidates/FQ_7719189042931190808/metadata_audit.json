@@ -1,0 +1,42 @@
+{
+  "book_id": "FQ_7719189042931190808",
+  "catalog_title": "首尔1979：从兵变到远东之王",
+  "source_title": "首尔1979：从兵变到远东之王",
+  "author": "天字第一等",
+  "declared_chapters_csv": 45,
+  "declared_chapters_header": 50,
+  "parsed_chapters": 50,
+  "processed_chapters": 50,
+  "failed_chapters": 0,
+  "declared_chars": {
+    "csv": 190906,
+    "header": 171784
+  },
+  "measured_chars": 190906,
+  "non_whitespace_chars": 174782,
+  "metadata_conflicts": [
+    {
+      "type": "catalog_chapter_count_outdated",
+      "declared_chapters_csv": 45,
+      "declared_chapters_header": 50,
+      "parsed_chapters": 50,
+      "description": "CSV total_chapters=45 differs from TXT header and strict parser count 50; use parsed count 50 while retaining declared values."
+    },
+    {
+      "type": "character_count_method_conflict",
+      "declared_chars_csv": 190906,
+      "declared_chars_header": 171784,
+      "measured_chars_utf16": 190906,
+      "non_whitespace_chars": 174782,
+      "description": "CSV chars matches measured UTF-16 length, while TXT header declares 171784; retain all fields."
+    },
+    {
+      "type": "serial_snapshot",
+      "description": "TXT header marks status=连载; no final outcome inferred."
+    }
+  ],
+  "source_completion": "serial_snapshot",
+  "training_eligible": false,
+  "status": "completed_with_metadata_note",
+  "semantic_status": "not_run"
+}
