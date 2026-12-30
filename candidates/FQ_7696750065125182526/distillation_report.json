@@ -1,0 +1,34 @@
+{
+  "book_id": "FQ_7696750065125182526",
+  "title": "这个王爷有点癫",
+  "author": "男人的烟",
+  "source_path": "fulltext/new_fantasy_传统玄幻/02_这个王爷有点癫_7696750065125182526.txt",
+  "source_blob_sha": "022174b44c21412bc7f3339ec74e176118c1ecc0",
+  "declared_chapters_csv": 132,
+  "declared_chapters_downloaded": 134,
+  "declared_chapters_header": 134,
+  "parsed_chapters": 134,
+  "processed_chapters": 134,
+  "failed_chapters": 0,
+  "chapter_coverage": 1,
+  "arc_count": 5,
+  "metadata_conflicts": [
+    {
+      "type": "catalog_chapter_count_outdated",
+      "declared_csv": 132,
+      "declared_downloaded": 134,
+      "declared_header": 134,
+      "parsed": 134,
+      "description": "CSV声明章节数低于下载正文和实际章节标题数量，以正文解析134章为处理依据，保留声明值。"
+    }
+  ],
+  "semantic_verified_chapters": 0,
+  "human_approved_chapters": 0,
+  "training_eligible": false,
+  "status": "completed_with_metadata_note",
+  "limitations": [
+    "本次只建立结构索引卡，未把模型生成内容当事实",
+    "独立语义核验待批次验证代理",
+    "连载快照不推断结局"
+  ]
+}
