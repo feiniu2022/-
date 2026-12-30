@@ -1,0 +1,46 @@
+{
+  "book_id": "FQ_7714354034458512408",
+  "title": "疯了吧！我三个校花室友都不正常",
+  "author": "路千阳",
+  "category": "都市日常",
+  "source_path": "fulltext/new_urban_daily_都市日常/07_疯了吧！我三个校花室友都不正常_7714354034458512408.txt",
+  "source_blob_sha": "aaf0680e0e2b261bb5c5a20831551ea0f55ae5d5",
+  "source_ref": "main",
+  "source_status": "连载",
+  "source_completion": "serial_snapshot",
+  "rights_status": "source_license_claim_unverified",
+  "prompt_version": "structural-index-v1",
+  "semantic_status": "not_run",
+  "independent_verification_status": "pending",
+  "training_eligible": false,
+  "source_title": "疯了吧！我三个校花室友都不正常",
+  "catalog_title": "疯了吧！我三个校花室友都不正常",
+  "declared_chapters_csv": 70,
+  "declared_chapters_header": 73,
+  "parsed_chapters": 73,
+  "processed_chapters": 73,
+  "failed_chapters": 0,
+  "skipped_chapters": 0,
+  "duplicate_chapters": 0,
+  "missing_chapters": [],
+  "source_chars_declared_header": 187977,
+  "source_chars_declared_csv": 214618,
+  "source_chars_measured": 214618,
+  "source_chars_non_whitespace": 192065,
+  "metadata_conflicts": [
+    {
+      "type": "declared_chars_vs_measured_chars",
+      "declared_header": 187977,
+      "measured_chars": 214618,
+      "declared_csv": 214618
+    }
+  ],
+  "status": "completed_with_metadata_note",
+  "created_at": "2026-12-30",
+  "updated_at": "2026-12-30",
+  "branch": "batch31-book04-20261230",
+  "notes": [
+    "结构候选仅基于章节索引/标题/长度与书籍元数据；未调用外部模型，未做独立语义核验。",
+    "不得把本卡、章节卡或风格卡直接当作训练数据；training_eligible=false。"
+  ]
+}
