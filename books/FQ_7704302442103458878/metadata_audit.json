@@ -1,0 +1,25 @@
+{
+  "book_id": "FQ_7704302442103458878",
+  "catalog_title": "年代：和老爹进城，结果他入赘了",
+  "source_title": "年代：和老爹进城，结果他入赘了",
+  "author": "张紫淇",
+  "declared_chapters_csv": 82,
+  "declared_chapters_header": 82,
+  "parsed_chapters": 82,
+  "processed_chapters": 82,
+  "failed_chapters": 0,
+  "missing_chapters": 0,
+  "duplicate_chapters": 0,
+  "declared_chars": 183161,
+  "measured_chars": 218506,
+  "non_whitespace_chars": 187555,
+  "metadata_conflicts": [
+    "declared_chars_183161_vs_measured_chars_218506",
+    "csv_chars_218506_equals_measured_but_header_differs"
+  ],
+  "source_completion": "serial_snapshot",
+  "source_blob_sha": "7966741628292ad2fafa85ceeb2a0d9819f4ab10",
+  "training_eligible": false,
+  "status": "completed_with_metadata_note_structural_only",
+  "note": "完整章节索引已生成；未调用语义模型，所有语义字段留空；不得进入正式训练库。"
+}
