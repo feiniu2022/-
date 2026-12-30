@@ -1,0 +1,21 @@
+{
+  "book_id": "FQ_7625275608922082329",
+  "status": "completed_with_metadata_note_structural_only",
+  "source_blob_sha": "3849bdd84b86a52681f915b47ada4e7e3fb3722e",
+  "total_physical_chapters": 552,
+  "total_unique_chapters": 551,
+  "processed_chapters": 552,
+  "failed_chapters": 0,
+  "arcs": 19,
+  "missing_chapter_numbers": [
+    28
+  ],
+  "duplicate_chapter_numbers": [
+    29
+  ],
+  "semantic_distillation": false,
+  "independent_verification": false,
+  "human_approval": false,
+  "training_eligible": false,
+  "note": "本批仅完成可追溯结构索引，未将原文送入长期训练。"
+}
