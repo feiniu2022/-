@@ -1,0 +1,45 @@
+{
+  "book_id": "FQ_7704929910019591192",
+  "catalog_title": "我在病娇重女修仙界杀出重围",
+  "source_title": "我在病娇重女修仙界杀出重围",
+  "author": "狐狸金波",
+  "source_path": "fulltext/new_oriental_东方玄幻/07_我在病娇重女修仙界杀出重围_7704929910019591192.txt",
+  "source_blob_sha": "f8b7bf212fd31f201d02c1677c0660255007bb4a",
+  "source_license_note": "仓库LICENSE声明可用于AI训练；未独立核验，training_eligible=false",
+  "declared_chapters_csv": 122,
+  "declared_chapters_header": 124,
+  "parsed_chapters": 124,
+  "processed_chapters": 124,
+  "failed_chapters": 0,
+  "missing_chapter_numbers": [],
+  "duplicate_chapter_numbers": [],
+  "declared_chars_csv": 315585,
+  "declared_chars_header": 263205,
+  "measured_chars": 315585,
+  "non_whitespace_chars": 270156,
+  "metadata_conflicts": [
+    {
+      "type": "catalog_chapter_count_outdated",
+      "csv": 122,
+      "header": 124,
+      "parsed": 124,
+      "description": "CSV目录章节数低于正文实际解析数；按正文124章建立结构索引，保留CSV旧值"
+    },
+    {
+      "type": "character_count_method_conflict",
+      "declared_chars_csv": 315585,
+      "declared_chars_header": 263205,
+      "measured_text_units": 315585,
+      "description": "CSV、TXT头和本次测量口径不同，均保留"
+    }
+  ],
+  "source_completion": "serial_snapshot",
+  "status": "completed_with_metadata_note",
+  "distillation_status": "structural_index_only",
+  "training_eligible": false,
+  "independent_review": false,
+  "human_approved": false,
+  "generated_at": "2026-12-30",
+  "prompt_version": "v1.0-structure-only",
+  "parser_version": "anchored-chapter-v2"
+}
