@@ -10,6 +10,12 @@
   "conflicts": [
     {
       "type": "duplicate_chapter_number",
+      "chapter_no": 5,
+      "occurrences": 2,
+      "status": "needs_review"
+    },
+    {
+      "type": "duplicate_chapter_number",
       "chapter_no": 58,
       "occurrences": 2,
       "status": "needs_review"

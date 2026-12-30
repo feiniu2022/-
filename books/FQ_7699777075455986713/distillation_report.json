@@ -24,6 +24,12 @@
   "conflicts": [
     {
       "type": "duplicate_chapter_number",
+      "chapter_no": 5,
+      "occurrences": 2,
+      "status": "needs_review"
+    },
+    {
+      "type": "duplicate_chapter_number",
       "chapter_no": 58,
       "occurrences": 2,
       "status": "needs_review"
@@ -55,5 +61,5 @@
   },
   "semantic_verified": false,
   "human_approved": false,
-  "next_action": "独立语义核验并处理重复/缺失章节；不得进入训练库"
+  "next_action": "独立语义核验并处理重复第5/58章与缺第246章；不得进入训练库"
 }
