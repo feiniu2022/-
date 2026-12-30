@@ -1,0 +1,37 @@
+{
+  "book_id": "FQ_7712425285085301784",
+  "catalog_title": "重生76，带着四个前妻发家致富",
+  "source_title": "重生76，带着四个前妻发家致富",
+  "author": "冒冒",
+  "declared_chapters_csv": 120,
+  "declared_chapters_header": 124,
+  "parsed_chapters": 124,
+  "processed_chapters": 116,
+  "failed_chapters": 8,
+  "skipped_chapters": 0,
+  "declared_chars_csv": 296751,
+  "declared_chars_header": 273092,
+  "measured_chars": 296751,
+  "non_whitespace_chars": 262226,
+  "source_sha": "3ba406dc6cd0ca44aff7c18d733ada5c459efeff",
+  "metadata_conflicts": [
+    "catalog_chapters_120_vs_header_124",
+    "header_chars_273092_vs_csv_chars_296751"
+  ],
+  "missing_chapters": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+  ],
+  "source_completion": "serial_snapshot",
+  "identity_status": "confirmed",
+  "status": "needs_review",
+  "training_eligible": false,
+  "semantic_verified": false,
+  "notes": "第1-8章原文均标记[本章下载失败]，已保留失败记录；其余116章已生成结构候选卡。未将推断写入高置信训练库。"
+}
