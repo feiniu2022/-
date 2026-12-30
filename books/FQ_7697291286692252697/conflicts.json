@@ -1,0 +1,16 @@
+{
+  "book_id": "FQ_7697291286692252697",
+  "conflicts": [
+    {
+      "conflict_id": "FQ_7697291286692252697_META_001",
+      "conflict_type": "catalog_chapter_count_outdated",
+      "source_a": "CSV:179",
+      "source_b": "正文/文件头:180",
+      "description": "CSV声明章节数与正文实际章节标题数不一致",
+      "severity": "medium",
+      "status": "needs_review",
+      "resolution": "按正文解析结果保留180章，同时保留CSV旧值"
+    }
+  ],
+  "training_eligible": false
+}
