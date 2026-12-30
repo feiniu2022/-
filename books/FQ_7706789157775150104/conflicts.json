@@ -1,0 +1,27 @@
+{
+  "book_id": "FQ_7706789157775150104",
+  "conflicts": [
+    {
+      "conflict_id": "FQ_7706789157775150104_META_001",
+      "conflict_type": "catalog_chapter_count_outdated",
+      "source_a": "CSV declaration:77",
+      "source_b": "TXT parsed headings:79",
+      "description": "CSV declared chapter count differs from parsed source headings.",
+      "severity": "medium",
+      "status": "needs_review",
+      "resolution": null
+    },
+    {
+      "conflict_id": "FQ_7706789157775150104_META_002",
+      "conflict_type": "character_count_method_conflict",
+      "source_a": "TXT header 字数:161616",
+      "source_b": "measured UTF-16 chars:199267",
+      "description": "Declared character count and measured file character count use different values/methods.",
+      "severity": "low",
+      "status": "needs_review",
+      "resolution": null
+    }
+  ],
+  "status": "needs_review",
+  "training_eligible": false
+}
