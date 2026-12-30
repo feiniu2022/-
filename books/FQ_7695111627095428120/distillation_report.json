@@ -1,0 +1,37 @@
+{
+  "book_id": "FQ_7695111627095428120",
+  "title": "青梅恨我一辈子，放手后变病娇了",
+  "status": "completed_with_metadata_note",
+  "source_blob_sha": "f171d60d3068a7e97001d31b7685e0333a8ada2d",
+  "source_path": "fulltext/new_urban_daily_都市日常/04_青梅恨我一辈子，放手后变病娇了_7695111627095428120.txt",
+  "source_completion": "serial_snapshot",
+  "parsed_chapters": 93,
+  "processed_chapters": 93,
+  "failed_chapters": 0,
+  "skipped_chapters": 0,
+  "chapter_coverage": 1,
+  "chapter_cards": 93,
+  "arc_cards": 4,
+  "measured_chars": 234622,
+  "non_whitespace_chars": 189753,
+  "metadata_conflict_count": 3,
+  "semantic_model_calls": 0,
+  "independent_verified_chapters": 0,
+  "human_approved_chapters": 0,
+  "training_eligible": false,
+  "blockers": [
+    "structural-only pass; semantic distillation and independent verification not run",
+    "rights/source-license review pending",
+    "CSV/header chapter and character counts differ"
+  ],
+  "output_files": [
+    "book_manifest.json",
+    "chapter_manifest.jsonl",
+    "chapter_cards.jsonl",
+    "arc_cards.json",
+    "story_dna.json",
+    "metadata_audit.json",
+    "distillation_report.json"
+  ],
+  "generated_at": "2026-12-30T00:00:00Z"
+}
