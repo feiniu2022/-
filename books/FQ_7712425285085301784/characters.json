@@ -1,0 +1,120 @@
+{
+  "book_id": "FQ_7712425285085301784",
+  "source_sha": "3ba406dc6cd0ca44aff7c18d733ada5c459efeff",
+  "distillation_level": "structural_candidate",
+  "semantic_verified": false,
+  "training_eligible": false,
+  "characters": [
+    {
+      "character_id": "zhou_weimin",
+      "name": "周卫民",
+      "role": "主角",
+      "goals": [
+        "避免前世悲剧",
+        "保护亲友",
+        "积累财富与选择权"
+      ],
+      "fears": [
+        "再次被陷害",
+        "家人受伤"
+      ],
+      "beliefs": [
+        "资源和行动可以改变命运"
+      ],
+      "knowledge_scope": "重生者视角，受当前章节信息隔离",
+      "state_changes": "由被动受害者转为资源组织者、收购站经营者和家族冲突主导者",
+      "source_refs": [
+        "story synopsis",
+        "chapter cards"
+      ],
+      "confidence": 0.55
+    },
+    {
+      "character_id": "lin_chutang",
+      "name": "林初棠",
+      "role": "妻子/重要关系",
+      "goals": [
+        "与周卫民共同生活",
+        "照顾娘家"
+      ],
+      "fears": [
+        "周卫民受伤或离开"
+      ],
+      "knowledge_scope": "当前公开事件",
+      "state_changes": "从依赖与支持转为事业和家庭网络中的协作者",
+      "source_refs": [
+        "CH9-10,CH122-124"
+      ],
+      "confidence": 0.45
+    },
+    {
+      "character_id": "wen_lanning",
+      "name": "温晚宁",
+      "role": "重要关系",
+      "goals": [
+        "家庭安全与共同生活"
+      ],
+      "fears": [
+        "失去家庭稳定"
+      ],
+      "knowledge_scope": "当前公开事件",
+      "state_changes": "关系线与家庭线并行推进",
+      "source_refs": [
+        "chapter cards"
+      ],
+      "confidence": 0.35
+    },
+    {
+      "character_id": "feng_yan",
+      "name": "冯妍",
+      "role": "招待所副所长/事业关系",
+      "goals": [
+        "职位与资源提升"
+      ],
+      "fears": [
+        "婚姻暴力与职业受限"
+      ],
+      "knowledge_scope": "自身经历和当前事件",
+      "state_changes": "从被救对象转为事业交易节点",
+      "source_refs": [
+        "CH9-11"
+      ],
+      "confidence": 0.5
+    },
+    {
+      "character_id": "zhou_jianhua_feng_baimei",
+      "name": "周建华、冯白妹",
+      "role": "家族对立方",
+      "goals": [
+        "从周卫民一家获利",
+        "获取收购站控制权"
+      ],
+      "fears": [
+        "失去养老钱和资源"
+      ],
+      "knowledge_scope": "家族旧事及当前公开信息",
+      "state_changes": "从隐性索取转为公开冲突并被追讨养老钱",
+      "source_refs": [
+        "CH7,CH13-14,CH119-124"
+      ],
+      "confidence": 0.55
+    },
+    {
+      "character_id": "zhou_baoguo",
+      "name": "周保国",
+      "role": "堂兄/家族利益代理",
+      "goals": [
+        "婚姻与职位上升"
+      ],
+      "fears": [
+        "流氓罪/前途受损"
+      ],
+      "knowledge_scope": "家族内部信息",
+      "state_changes": "成为家族冲突与资源争夺的受益目标",
+      "source_refs": [
+        "CH9,CH122"
+      ],
+      "confidence": 0.45
+    }
+  ]
+}
