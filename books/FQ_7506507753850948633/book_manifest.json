@@ -1,0 +1,34 @@
+{
+  "book_id": "FQ_7506507753850948633",
+  "catalog_title": "穿成农家长姐后，种田致富养娃娃",
+  "source_title": "穿成农家长姐后，种田致富养娃娃",
+  "author": "天莲噬鬼",
+  "declared_chapters_csv": 653,
+  "declared_chapters_header": 653,
+  "parsed_chapters": 652,
+  "processed_chapters": 652,
+  "failed_chapters": 0,
+  "duplicate_chapter_numbers": [],
+  "missing_chapter_numbers": [
+    631
+  ],
+  "declared_chars": 1185727,
+  "measured_chars": 1235432,
+  "non_whitespace_chars": 1085633,
+  "source_blob_sha": "f7f5b22ab1c239ec0d91d437db0c8efd3b7c5fa6",
+  "source_completion": "serial_snapshot",
+  "status": "needs_review",
+  "training_eligible": false,
+  "semantic_verified": false,
+  "human_approved": false,
+  "method": "structural-index-only",
+  "metadata_conflicts": [
+    "CSV/TXT声明653，正文章节解析652，缺第631章"
+  ],
+  "total_chapters": 653,
+  "source_chars": 1235432,
+  "chapter_cards": 652,
+  "arc_cards": 22,
+  "source_coverage": 0.998468606431853,
+  "standard_files_expected": 14
+}

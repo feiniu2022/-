@@ -1,0 +1,23 @@
+{
+  "book_id": "FQ_7506507753850948633",
+  "status": "needs_review",
+  "training_eligible": false,
+  "physical_chapters": 652,
+  "processed_chapters": 652,
+  "failed_chapters": 0,
+  "missing_chapters": [
+    631
+  ],
+  "duplicate_chapters": [],
+  "arc_count": 22,
+  "source_blob_sha": "f7f5b22ab1c239ec0d91d437db0c8efd3b7c5fa6",
+  "source_chars": 1235432,
+  "source_coverage": 0.998468606431853,
+  "standard_files_generated": 14,
+  "semantic_verified": false,
+  "human_approved": false,
+  "notes": [
+    "仅结构索引，未进行语义蒸馏",
+    "不得进入训练库"
+  ]
+}
