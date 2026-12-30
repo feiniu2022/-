@@ -8,7 +8,18 @@
   "coverage": 1,
   "verified_chapters": 0,
   "verification_status": "pending",
-  "metadata_conflicts": [],
+  "metadata_conflicts": [
+    {
+      "type": "character_count_method_conflict",
+      "field": "chars",
+      "declared_chars": 430209,
+      "measured_chars": 517099,
+      "non_whitespace_chars": 454223,
+      "status": "needs_review",
+      "source_ref": "fulltext header 字数 vs repository text measurement",
+      "note": "Declared catalog count is preserved; measured source length is computed from fetched UTF-8 text and is not used to infer chapter completeness."
+    }
+  ],
   "artifact_files": [],
   "source_blob_sha": "5961990e4dd04248e4bcc71e5a1d6aa76c821bda",
   "training_eligible": false,
