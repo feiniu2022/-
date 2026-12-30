@@ -1,6 +1,6 @@
 {
   "backup_id": "distill-backup-20261229",
-  "updated_at": "2026-12-31T06:20:30+08:00",
+  "updated_at": "2026-12-31T06:25:30+08:00",
   "dedupe_key": "sha256-equivalent Git blob identity where available; otherwise Git commit+path pointer",
   "unique_artifact_groups": [
     {
@@ -2511,7 +2511,7 @@
       "blob_sha": null,
       "book_id": null,
       "refs": [
-        "batch55-verification-20261230@1a1ec94534be74e72000bfaf0370cf421d6ac7e1"
+        "batch55-verification-20261230@5526a38f18e65803c14ab342fb0e5668435510b8"
       ]
     }
   ],
@@ -2528,5 +2528,5 @@
     "FQ_7709708265008925721@batch31-book05-20261230"
   ],
   "note": "不复制已存在的候选文件；此索引集中记录恢复点、源blob、分支HEAD和待处理书籍。",
-  "backup_manifest_commit": "92547e07eb1e98f605cb077d94f685d113c3aca4"
+  "backup_manifest_commit": "9f9375532d40f7e4d34bb3604d44a9f2a790e050"
 }
