@@ -1,0 +1,31 @@
+{
+  "book_id": "FQ_7672649076847954968",
+  "title": "网游：我的药剂永久持续",
+  "author": "小陆苍",
+  "source_path": "fulltext/game_游戏体育/10_网游：我的药剂永久持续_7672649076847954968.txt",
+  "source_blob_sha": "5b016e99eaf38b47bad6025fb2d7c7b578471e09",
+  "source_completion": "serial_snapshot",
+  "declared_chapters_csv": 294,
+  "declared_chapters_header": 296,
+  "parsed_chapters": 296,
+  "processed_chapters": 296,
+  "failed_chapters": 0,
+  "duplicate_chapters": 0,
+  "missing_chapters": [],
+  "declared_chars_csv": 1116809,
+  "declared_chars_header": 948133,
+  "measured_chars": 1116809,
+  "non_whitespace_chars": 965158,
+  "metadata_conflicts": [
+    "catalog declared 294 chapters vs TXT header/parsed 296",
+    "CSV chars differs from TXT header"
+  ],
+  "arc_count": 10,
+  "source_coverage": 1,
+  "training_eligible": false,
+  "semantic_verified": false,
+  "human_approved": false,
+  "status": "needs_review",
+  "prompt_version": "batch37-structural-v1",
+  "created_at": "2026-12-30T13:00:00+08:00"
+}

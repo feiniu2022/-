@@ -1,0 +1,19 @@
+{
+  "book_id": "FQ_7672649076847954968",
+  "title": "网游：我的药剂永久持续",
+  "source_blob_sha": "5b016e99eaf38b47bad6025fb2d7c7b578471e09",
+  "chapters_total": 296,
+  "chapters_processed": 296,
+  "chapters_failed": 0,
+  "coverage": 1,
+  "arc_count": 10,
+  "metadata_conflicts": [
+    "catalog declared 294 chapters vs TXT header/parsed 296",
+    "CSV chars differs from TXT header"
+  ],
+  "semantic_review_required": true,
+  "independent_review_required": true,
+  "training_eligible": false,
+  "status": "needs_review",
+  "generated_at": "2026-12-30T13:00:00+08:00"
+}
