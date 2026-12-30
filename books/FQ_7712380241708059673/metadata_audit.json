@@ -1,0 +1,45 @@
+{
+  "book_id": "FQ_7712380241708059673",
+  "catalog_title": "年代：每日盲盒，下乡前的一把火",
+  "source_title": "年代：每日盲盒，下乡前的一把火",
+  "author": "琉璃冰皇",
+  "category": "new_farming",
+  "source_path": "fulltext/new_farming_都市种田/09_年代：每日盲盒，下乡前的一把火_7712380241708059673.txt",
+  "source_blob_sha": "720098fd2746f2790d2ea4b0418e580f40b3685f",
+  "declared_chapters_csv": 68,
+  "declared_chapters_downloaded": 70,
+  "declared_chapters_header": 70,
+  "parsed_chapters": 70,
+  "processed_chapters": 70,
+  "failed_chapters": 0,
+  "skipped_chapters": 0,
+  "duplicate_chapters": [],
+  "missing_chapters": [],
+  "declared_chars_header": 156465,
+  "declared_chars_csv": 182947,
+  "measured_chars": 182947,
+  "non_whitespace_chars": 160514,
+  "metadata_conflicts": [
+    {
+      "type": "character_count_method_conflict",
+      "header_chars": 156465,
+      "csv_chars": 182947,
+      "measured_chars": 182947,
+      "impact": "metadata-only; chapter boundaries continuous"
+    }
+  ],
+  "source_completion": "serial_snapshot",
+  "parser_version": "chapter-heading-regex-v1",
+  "prompt_version": "structural-index-v1",
+  "source_coverage": 1,
+  "training_eligible": false,
+  "status": "completed_with_metadata_note",
+  "semantic_model_calls": 0,
+  "independent_verification": false,
+  "human_approved": false,
+  "notes": [
+    "正文状态为连载快照，不推断最终结局。",
+    "本轮只生成结构索引，不复制正文或独特表达。",
+    "标题与正文/CSV一致，章节正文实际解析70章；CSV声明68章属于元数据差异。"
+  ]
+}
