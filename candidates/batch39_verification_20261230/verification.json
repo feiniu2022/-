@@ -1,0 +1,234 @@
+{
+  "batch_id": "batch39-20261230",
+  "verification_branch": "batch39-verification-20261230",
+  "verified_at": "2026-12-30T18:19:38+08:00",
+  "policy": {
+    "training_eligible_all": false,
+    "semantic_verified_all": false,
+    "human_approved_all": false,
+    "no_raw_fulltext_copied": true,
+    "verifier_scope": "read-only independent verification; no chapter cards generated or overwritten",
+    "book_id_isolation": true,
+    "source_sha_checked": true
+  },
+  "totals": {
+    "books": 5,
+    "physical_units": 5251,
+    "processed_units": 5251,
+    "failed_units": 0,
+    "unique_chapter_numbers": 5233,
+    "arc_cards": 177,
+    "needs_review": 4,
+    "completed_with_metadata_note": 1,
+    "standard_files_complete": 3,
+    "training_eligible": 0
+  },
+  "checks": {
+    "branch_tip_checked": true,
+    "source_sha_identity_checked": true,
+    "chapter_manifest_line_counts_checked": true,
+    "chapter_card_line_counts_checked": true,
+    "arc_counts_checked": true,
+    "standard_file_presence_checked": true,
+    "cross_book_book_id_isolation": "passed",
+    "training_flags": "all false"
+  },
+  "books": [
+    {
+      "book_id": "FQ_7506507753850948633",
+      "title": "穿成农家长姐后，种田致富养娃娃",
+      "commit": "42d41dcc30706210a8c3eaed77e5498c030fa163",
+      "source_blob_sha": "f7f5b22ab1c239ec0d91d437db0c8efd3b7c5fa6",
+      "physical_chapters": 652,
+      "unique_chapters": 652,
+      "declared_chapters": 653,
+      "processed_chapters": 652,
+      "failed_chapters": 0,
+      "chapter_manifest_lines": 652,
+      "chapter_card_lines": 652,
+      "arc_count": 22,
+      "source_coverage": 0.998468606431853,
+      "missing_chapters": [
+        631
+      ],
+      "duplicate_chapters": [],
+      "standard_files": true,
+      "status": "needs_review",
+      "source_title_matches_catalog": true,
+      "training_eligible": false,
+      "reasons": [
+        "CSV/TXT声明653，实际解析/处理652",
+        "缺第631章；章节号末端出现653，非连续编号",
+        "仅structural-index-only；semantic_verified=false；human_approved=false"
+      ]
+    },
+    {
+      "book_id": "FQ_7660557904553987134",
+      "title": "重生妹妹抢亲？我换亲嫁糙汉暴富",
+      "commit": "d78f325441304dfa2661a7c82addbcac64812500",
+      "source_blob_sha": "5a24b6e6b122d1d20fde3e06f64d1ace06497d7d",
+      "physical_chapters": 193,
+      "unique_chapters": 193,
+      "declared_chapters": 193,
+      "processed_chapters": 193,
+      "failed_chapters": 0,
+      "chapter_manifest_lines": 193,
+      "chapter_card_lines": 193,
+      "arc_count": 7,
+      "source_coverage": 1,
+      "missing_chapters": [],
+      "duplicate_chapters": [],
+      "standard_files": true,
+      "status": "completed_with_metadata_note",
+      "source_title_matches_catalog": true,
+      "training_eligible": false,
+      "reasons": [
+        "声明字数969940、实测1119621、非空白971932，字数口径有差异",
+        "仅structural-index-only；semantic_verified=false；human_approved=false；不可进入训练库"
+      ]
+    },
+    {
+      "book_id": "FQ_7574739331256945726",
+      "title": "古代农家夫妻的红火小日子",
+      "commit": "fea7298e7292c1000cf2f74296d7ff9e3805f62a",
+      "source_blob_sha": "69feaae0d0902362793216080edf56fd49574da7",
+      "physical_chapters": 3028,
+      "unique_chapters": 3020,
+      "declared_chapters": 3028,
+      "processed_chapters": 3028,
+      "failed_chapters": 0,
+      "chapter_manifest_lines": 3028,
+      "chapter_card_lines": 3028,
+      "chapter_card_parts": 4,
+      "arc_count": 101,
+      "source_coverage": 1,
+      "missing_chapters": [
+        1980,
+        1981,
+        2005,
+        2032,
+        2110,
+        2126,
+        2161,
+        2678
+      ],
+      "duplicate_chapters": [
+        1977,
+        1978,
+        2003,
+        2034,
+        2100,
+        2124,
+        2162,
+        2673
+      ],
+      "standard_files": false,
+      "core_files_complete": true,
+      "missing_standard_files": [
+        "README.md"
+      ],
+      "status": "needs_review",
+      "source_title_matches_catalog": true,
+      "training_eligible": false,
+      "reasons": [
+        "独立重读chapter_manifest发现8组重复编号和8个缺号；book_manifest却声明duplicate=0/missing=[]，存在元数据与章节清单冲突",
+        "重复编号：1977、1978、2003、2034、2100、2124、2162、2673",
+        "缺号：1980、1981、2005、2032、2110、2126、2161、2678",
+        "文件头字数6125260与catalog字数6871981冲突",
+        "章节卡为4个分片文件，已核对合计3028行；README.md缺失",
+        "仅structural-index-only；semantic_verified=false；human_approved=false"
+      ]
+    },
+    {
+      "book_id": "FQ_7615591201386810393",
+      "title": "穿越农女断亲，有空间天天吃肉！",
+      "commit": "269ff6e72921d8135cd3bae0824a2b0b5928dd7e",
+      "source_blob_sha": "5a264b986472ae17b518aa8f993728d54dd4ba35",
+      "physical_chapters": 873,
+      "unique_chapters": 873,
+      "declared_chapters": 873,
+      "processed_chapters": 873,
+      "failed_chapters": 0,
+      "chapter_manifest_lines": 873,
+      "chapter_card_lines": 873,
+      "arc_count": 30,
+      "source_coverage": 1,
+      "missing_chapters": [
+        788
+      ],
+      "duplicate_chapters": [],
+      "standard_files": false,
+      "core_files_complete": true,
+      "missing_standard_files": [
+        "README.md"
+      ],
+      "status": "needs_review",
+      "source_title_matches_catalog": true,
+      "training_eligible": false,
+      "reasons": [
+        "缺第788章；末端章号出现874，章节编号不连续",
+        "声明字数1830356与实测2071222、非空白1840411不一致",
+        "README.md缺失",
+        "仅structural-index-only；semantic_verified=false；human_approved=false"
+      ]
+    },
+    {
+      "book_id": "FQ_7618605168099068990",
+      "title": "市井人家",
+      "commit": "6bfca812a65adf6c09194d1c00b7334c47fb2ce1",
+      "source_blob_sha": "94402a064e5c68357239de2b813b2c0fed491a53",
+      "physical_chapters": 505,
+      "unique_chapters": 495,
+      "declared_chapters": 505,
+      "processed_chapters": 505,
+      "failed_chapters": 0,
+      "chapter_manifest_lines": 505,
+      "chapter_card_lines": 505,
+      "arc_count": 17,
+      "source_coverage": 1,
+      "missing_chapters": [
+        323,
+        324,
+        325,
+        326,
+        327,
+        328,
+        329,
+        330,
+        331,
+        332
+      ],
+      "duplicate_chapters": [
+        380,
+        381,
+        382,
+        383,
+        384,
+        385,
+        386,
+        387,
+        388,
+        389
+      ],
+      "standard_files": true,
+      "status": "needs_review",
+      "source_title_matches_catalog": true,
+      "training_eligible": false,
+      "reasons": [
+        "物理505章但唯一编号495",
+        "重复编号380–389各出现2次；缺号323–332",
+        "声明字数1106828与实测1262189、非空白1106644不一致",
+        "已补齐chapter_manifest.jsonl和README.md；最新commit为6bfca812",
+        "仅structural-index-only；semantic_verified=false；human_approved=false"
+      ]
+    }
+  ],
+  "notes": [
+    "所有5本的源SHA与book_manifest一致，book_id隔离检查通过。",
+    "所有5本处理失败数为0，但这不等于章节语义正确；本批没有任何一本达到training_eligible。",
+    "书03的book_manifest与独立chapter_manifest存在直接冲突，按严格规则保持needs_review。",
+    "书01、书04的缺号伴随末端编号偏移；未补写或臆测缺失章节。",
+    "书03、书04仅缺README.md，核心结构文件存在；书03的chapter_cards以4个JSONL分片保存且合计3028行。",
+    "Book02虽标completed_with_metadata_note，仍仅为结构索引候选，不是已训练或人审通过数据。"
+  ]
+}
