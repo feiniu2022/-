@@ -1,0 +1,30 @@
+{
+  "book_id": "FQ_7684910133960264766",
+  "characters": [
+    {
+      "character_id": "protagonist_xiayu",
+      "name": "夏宇",
+      "role": "protagonist",
+      "goals": [
+        "生存",
+        "升级庇护所",
+        "获取资源"
+      ],
+      "fears": [
+        "鬼物和规则失误"
+      ],
+      "abilities": [
+        "阴德升级"
+      ],
+      "limitations": [
+        "依赖阴德与资源"
+      ],
+      "knowledge_scope": "reader_visible_current_snapshot",
+      "source_refs": [
+        "FQ_7684910133960264766_CH_0001"
+      ],
+      "confidence": 0.2
+    }
+  ],
+  "status": "structural_candidate_pending_semantic_review"
+}
