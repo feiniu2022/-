@@ -20,14 +20,16 @@
     "human_approved": 0,
     "training_eligible": 0,
     "verification_status": "pending_all",
-    "overall_status": "needs_review_structural_only"
+    "overall_status": "needs_review_structural_only",
+    "stage_card_records": 30,
+    "arc_card_records": 30
   },
   "standard_file_rule": {
     "expected_files_per_book": 15,
     "directory_entries_per_book": 15,
     "books_with_15_entries": 5,
     "missing_standard_entries": [],
-    "note": "Each directory has 15 entries including README.md. The report reads the 14 machine artifacts; book cards are present as book_summary/story_dna and related files."
+    "note": "Each directory has 15 entries including README.md. Machine artifact names differ by book: book03 uses arc_cards.json (array) while others use arc_cards.jsonl."
   },
   "books": [
     {
@@ -128,7 +130,7 @@
       "chapter_manifest_records": 180,
       "chapter_card_records": 180,
       "chapter_verification_records": 180,
-      "arc_card_records": 0,
+      "arc_card_records": 6,
       "missing_chapter_numbers": [],
       "duplicate_chapter_numbers": [],
       "verification_status_counts": {
@@ -141,9 +143,9 @@
         "catalog_chapter_count_outdated",
         "character_count_method_conflict"
       ],
-      "status": "needs_review_artifact_incomplete",
+      "status": "needs_review_structural_only",
       "blockers": [
-        "arc_cards.jsonl exists but contains 0 records, so stage coverage is incomplete.",
+        "arc_cards.json contains 6 records (30 chapters each), but every arc reports source_coverage=0.16666666666666666 rather than arc-local 1.0; stage coverage field requires review.",
         "All chapter cards are structural_index_only with null required fields/confidence 0.",
         "CSV declares 176 while parser finds 180; character count conflict unresolved.",
         "All independent verification records remain pending."
@@ -230,8 +232,8 @@
   "global_blockers": [
     "The 824 cards are structural indexes, not source-grounded semantic chapter distillations; required fields are null/empty and confidence is 0.",
     "All 824 chapter_verifications records are pending; semantic independent verification and human approval are both zero.",
-    "Book03 has zero arc-card records despite an arc_cards.jsonl file, so stage merge is incomplete.",
-    "Metadata conflicts remain unresolved for every book; title/count/character conflicts are preserved, not silently corrected."
+    "Metadata conflicts remain unresolved for every book; title/count/character conflicts are preserved, not silently corrected.",
+    "Book03 arc_cards.json contains six stage records, but each source_coverage is 0.16666666666666666; stage coverage semantics/values need review."
   ],
   "decision": "Do not promote any book to training, RAG, or approved preference data. Keep all five in needs_review/structural_only states."
 }
