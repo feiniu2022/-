@@ -1,0 +1,29 @@
+{
+  "book_id": "FQ_7698258949237132313",
+  "title": "纨绔小侯爷？他可是镇国武侯！",
+  "author": "六界三道",
+  "status": "completed_with_metadata_note_structural_only",
+  "structural_only": true,
+  "semantic_distillation_run": false,
+  "total_chapters": 109,
+  "processed_chapters": 109,
+  "verified_chapters": 0,
+  "failed_chapters": 0,
+  "chapter_coverage": 1,
+  "arc_count": 4,
+  "conflicts": 1,
+  "conflict_types": [
+    "catalog_chapter_count_outdated"
+  ],
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/new_fantasy_传统玄幻/03_纨绔小侯爷？他可是镇国武侯！_7698258949237132313.txt",
+    "blob_sha": "8562add2252740fc18acdc2a5269f7ce42ebd6c2",
+    "access": "github_connector",
+    "source_completion": "serial_snapshot"
+  },
+  "output_root": "books/FQ_7698258949237132313",
+  "training_eligible": false,
+  "human_approved": false
+}
