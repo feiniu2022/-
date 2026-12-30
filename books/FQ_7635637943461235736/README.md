@@ -5,7 +5,7 @@
 - book_id: FQ_7635637943461235736
 - source_blob_sha: dcf6e4b9e4b0e6e8546741aadc865b017c7ec750
 - chapters physical/unique/declared: 630/undefined/626; missing: 611; duplicate: 610
-- status: needs_review_structural_only
+- status: needs_review
 - semantic distillation: not run; independent verification: pending
 - training_eligible: false
 - Raw prose is not copied into outputs. Cards are source-indexed structural candidates only.
