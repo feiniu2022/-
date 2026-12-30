@@ -1,0 +1,24 @@
+{
+  "book_id": "FQ_7696706827848797209",
+  "core_premise": "在全民可创武学的世界里，主角凭借前世修仙知识实现跨体系成长。",
+  "reader_promise": "以知识差和修炼升级推动都市修真爽点。",
+  "protagonist_initial_state": "穿越到大夏星并进入全民练武体系",
+  "main_conflict": "武道体系与主角掌握的修仙知识之间的能力差",
+  "world_rules": [
+    "游戏化武学成长",
+    "现实与游戏互相影响"
+  ],
+  "escalation_path": [
+    "入门",
+    "能力验证",
+    "体系突破",
+    "阵营冲突"
+  ],
+  "source_completion": "serial_snapshot",
+  "source_coverage": 1,
+  "confidence": 0.35,
+  "failure_modes": [
+    "结构字段尚未语义核验"
+  ],
+  "training_eligible": false
+}
