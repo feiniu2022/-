@@ -1,0 +1,31 @@
+{
+  "book_id": "FQ_7701257774302252057",
+  "catalog_title": "开局玄武门，系统让我保李渊？",
+  "source_title": "开局玄武门，系统让我保李渊？",
+  "author": "曾经也是个青涩的少年",
+  "declared_chapters_csv": 175,
+  "declared_chapters_header": 175,
+  "parsed_chapters": 175,
+  "processed_chapters": 175,
+  "failed_chapters": 0,
+  "declared_chars": 401816,
+  "measured_chars": 475263,
+  "non_whitespace_chars": 411708,
+  "metadata_conflicts": [
+    {
+      "type": "character_count_method_conflict",
+      "measured_chapter_sum": 475263,
+      "raw_length": 475997,
+      "declared_chars": 401816
+    }
+  ],
+  "source_completion": "serial_snapshot",
+  "training_eligible": false,
+  "status": "completed_with_metadata_note",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/history2_历史脑洞/04_开局玄武门，系统让我保李渊？_7701257774302252057.txt"
+  },
+  "version": "distill-v1.0"
+}
