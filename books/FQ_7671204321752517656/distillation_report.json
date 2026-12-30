@@ -16,7 +16,8 @@
   "metadata_conflicts": [
     "catalog title differs from TXT header/source title",
     "CSV declared chapters 73 vs parsed 74",
-    "TXT header declares 74; measured UTF-16/Unicode char count recorded separately"
+    "TXT header declares 74; measured UTF-16/Unicode char count recorded separately",
+    "CSV declared chars 254483 vs TXT header declared chars 221646"
   ],
   "rights_status": "source_license_requires_review",
   "files": [
@@ -26,5 +27,9 @@
     "stage_cards.jsonl",
     "story_dna.json",
     "distillation_report.json"
-  ]
+  ],
+  "declared_chars_csv": 254483,
+  "declared_chars_header": 221646,
+  "measured_chars": 254483,
+  "non_whitespace_chars": 226024
 }
