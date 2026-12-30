@@ -29,12 +29,25 @@
       "source_refs": [
         "fulltext/female_fantasy_玄幻言情/03_我那柔弱可欺的夫君竟是大魔头？_7678244803783429144.txt"
       ]
+    },
+    {
+      "type": "character_count_method_conflict",
+      "declared_chars": 464944,
+      "measured_chars": 537850,
+      "non_whitespace_chars": 475107,
+      "resolution": "retain all three metrics; declared value likely excludes whitespace/formatting; semantic use pending verifier",
+      "status": "needs_review",
+      "source_refs": [
+        "book_manifest.json",
+        "source blob 7d70e186c5162337a44b11deba96f7659b4f17ae"
+      ]
     }
   ],
   "training_eligible": false,
   "status": "completed_with_metadata_note",
   "notes": [
     "Header title differs from catalog title; treated as renamed/alias source per instruction.",
-    "No chapter count conflict: header and CSV both 195; parser found 195."
+    "No chapter count conflict: header and CSV both 195; parser found 195.",
+    "Character count method conflict retained: declared_chars, measured_chars, non_whitespace_chars are separate."
   ]
 }
