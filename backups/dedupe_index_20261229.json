@@ -1,6 +1,6 @@
 {
   "backup_id": "distill-backup-20261229",
-  "updated_at": "2026-12-29T21:35:00+08:00",
+  "updated_at": "2026-12-30T08:10:00+08:00",
   "dedupe_key": "sha256-equivalent Git blob identity where available; otherwise Git commit+path pointer",
   "unique_artifact_groups": [
     {
@@ -666,14 +666,48 @@
       "refs": [
         "batch16-book05-20261229@1aa4bd3a2031d31d22c7ce55c160b939b1174f7c"
       ]
+    },
+    {
+      "group_id": "src-344d78e9",
+      "blob_sha": "344d78e96c33969e4b2cfa3623fb4d436b9a174a",
+      "book_id": "FQ_7024903102301998111",
+      "refs": [
+        "batch17-book01-20261230@4dfa167af97a066336ea6dc9c68b3f2ad03cf313"
+      ]
+    },
+    {
+      "group_id": "src-dceae1fc",
+      "blob_sha": "dceae1fce6e413094cdf61231bf6e7bcabd14e8d",
+      "book_id": "FQ_7659390162392075289",
+      "refs": [
+        "batch17-book02-20261230@c4dfca3be7f2f8fd751c9db4def4105d1bd5e27d"
+      ]
+    },
+    {
+      "group_id": "src-df0e2b50",
+      "blob_sha": "df0e2b50a3320caf16727e61f1d9aa1c83d1f7f8",
+      "book_id": "FQ_7571861395919096894",
+      "refs": [
+        "batch17-book03-20261230@1bb63967d85dee42a7844ae6a504d30352c158af"
+      ]
+    },
+    {
+      "group_id": "src-b32c4bd1",
+      "blob_sha": "b32c4bd1858b95da2c0140bc5fef5669d5093df3",
+      "book_id": "FQ_7643411396931095577",
+      "refs": [
+        "batch17-book04-20261230@c090407f8f4f4ebca2017cd978310e7632557bae"
+      ]
     }
   ],
   "pending_refs": [
     "FQ_7363901972950305854@batch4-book05-20261229",
     "FQ_7077516958534470656@batch7-book01-20261229",
     "FQ_7382148713285684286@batch7-book02-20261229",
-    "FQ_7180279419959774247@batch8-book04-20261229"
+    "FQ_7180279419959774247@batch8-book04-20261229",
+    "FQ_7577210392514939929@batch17-book05-20261230",
+    "FQ_7024903102301998111@batch17-book01-20261230"
   ],
   "note": "不复制已存在的候选文件；此索引集中记录恢复点、源blob、分支HEAD和待处理书籍。",
-  "backup_manifest_commit": "00efa77dd95c3264dedd616a09179b97124efbba"
+  "backup_manifest_commit": "4ead57c7a4204e1a16598d7f3499528ab0adad60"
 }
