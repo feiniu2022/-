@@ -1,0 +1,46 @@
+{
+  "book_id": "FQ_7597745757453569048",
+  "title": "大学没毕业，你怎么登上福布斯了",
+  "source_title": "大学没毕业，你怎么登上福布斯了",
+  "author": "与天竞自由",
+  "source_path": "fulltext/farming_都市种田/03_大学没毕业，你怎么登上福布斯了_7597745757453569048.txt",
+  "source_blob_sha": "32b716597ddd35d8ac01ce886c3dda574e0cba2e",
+  "source_completion": "serial_snapshot",
+  "status": "needs_review",
+  "declared_chapters_csv": null,
+  "declared_chapters_header": 947,
+  "parsed_chapters_physical": 947,
+  "parsed_chapters_unique": 944,
+  "processed_chapters": 947,
+  "failed_chapters": 0,
+  "failed_chapter_ids": [],
+  "source_chars": 2250704,
+  "declared_chars": 2011332,
+  "measured_chars": 2250704,
+  "non_whitespace_chars": 2059077,
+  "duplicate_chapter_numbers": [
+    {
+      "chapter_no": 1,
+      "occurrences": 2
+    },
+    {
+      "chapter_no": 52,
+      "occurrences": 2
+    },
+    {
+      "chapter_no": 184,
+      "occurrences": 2
+    }
+  ],
+  "missing_chapter_numbers": [],
+  "metadata_conflicts": [
+    "duplicate_chapter_number"
+  ],
+  "structural_index_only": true,
+  "semantic_status": "not_run",
+  "training_eligible": false,
+  "human_approved": false,
+  "prompt_version": "structural-index-v2",
+  "parser_version": "line-heading-v2",
+  "generated_at": "2026-12-30T10:32:01.514Z"
+}
