@@ -1,0 +1,849 @@
+{
+  "batch_id": "batch60-20261230",
+  "verification_branch": "batch60-verification-20261230",
+  "verified_at": "2026-12-30T21:37:56.487Z",
+  "method": "read-only GitHub branch verification; no book cards modified",
+  "totals": {
+    "books": 5,
+    "expected_chapters": 1066,
+    "manifest_records": 1066,
+    "card_records": 1066,
+    "verification_records": 1066,
+    "arc_records": 37,
+    "failed_chapters": 0,
+    "chapter_coverage": 1,
+    "verification_status_counts": {
+      "pending": 1066
+    },
+    "independent_verification_passed": 0,
+    "human_approved": 0,
+    "training_eligible": 0
+  },
+  "books": [
+    {
+      "book_id": "FQ_7670379661888588825",
+      "title": "听懂兽语，我把残疾夫君养成首辅",
+      "branch": "batch60-book01-20261230",
+      "output_root": "books/FQ_7670379661888588825",
+      "expected_chapters": 319,
+      "standard_file_count": 15,
+      "standard_files": {
+        "README.md": {
+          "exists": true,
+          "sha": "e3a9a8e1e37d60ee2578fc9783c08cda5e972cfb",
+          "bytes": 600
+        },
+        "book_manifest.json": {
+          "exists": true,
+          "sha": "a744e347364f59b6ac43f0c07c65a0a246b86484",
+          "bytes": 933
+        },
+        "book_summary.json": {
+          "exists": true,
+          "sha": "441c736413a42e936bea14ba18c18843ee7ef629",
+          "bytes": 235
+        },
+        "chapter_cards.jsonl": {
+          "exists": true,
+          "sha": "b74759a56165b5ba52fa4b576e09f03c43a425f4",
+          "bytes": 307917
+        },
+        "chapter_manifest.jsonl": {
+          "exists": true,
+          "sha": "54be98bdea70c5454a1cb8eca411fe3336247cb5",
+          "bytes": 142356
+        },
+        "chapter_verifications.jsonl": {
+          "exists": true,
+          "sha": "d8f0f7230986fb99796a91e92381e10524aeea08",
+          "bytes": 129514
+        },
+        "characters.json": {
+          "exists": true,
+          "sha": "8fccb478f44436e42073babc5ef314cf058982e8",
+          "bytes": 158
+        },
+        "conflicts.json": {
+          "exists": true,
+          "sha": "fa6dfa5713f60b46a8146bf09c6e34c6e20a4c75",
+          "bytes": 675
+        },
+        "distillation_report.json": {
+          "exists": true,
+          "sha": "0c26c3b1e5804488e54cef5e20e488e79c3716d6",
+          "bytes": 1323
+        },
+        "foreshadowing.json": {
+          "exists": true,
+          "sha": "e6780f22b4c1c1142dcd0a580a51ee8f1f4360ab",
+          "bytes": 153
+        },
+        "metadata_audit.json": {
+          "exists": true,
+          "sha": "4a1816f57a883d04474ba8e310ae90e380b1bddc",
+          "bytes": 1410
+        },
+        "story_dna.json": {
+          "exists": true,
+          "sha": "f4e067f89e641c10ab3d6051362f7d71d2e54829",
+          "bytes": 1069
+        },
+        "style_profile.json": {
+          "exists": true,
+          "sha": "a5f25c8618dfeb0c8ebc3a899960427012e79cff",
+          "bytes": 204
+        },
+        "timeline.json": {
+          "exists": true,
+          "sha": "164e027b298271fb51f6e587467159ff7d13bdac",
+          "bytes": 154
+        },
+        "arc_cards": {
+          "exists": true,
+          "file": "arc_cards.jsonl",
+          "sha": "2684e8a362ec047eb47a5cee71806cd30aa3d10b",
+          "records": 11
+        }
+      },
+      "source_sha": {
+        "expected": "9c429f87c4bbb7d0802f01c1c52287eabdb544e7",
+        "found": [
+          "9c429f87c4bbb7d0802f01c1c52287eabdb544e7"
+        ],
+        "match": true
+      },
+      "records": {
+        "manifest": 319,
+        "cards": 319,
+        "verifications": 319,
+        "arcs": 11
+      },
+      "jsonl_bad_lines": {
+        "manifest": 0,
+        "cards": 0,
+        "verifications": 0
+      },
+      "id_checks": {
+        "manifest": {
+          "count": 319,
+          "unique": 319,
+          "missing_expected": [],
+          "unexpected": []
+        },
+        "cards": {
+          "count": 319,
+          "unique": 319,
+          "missing_expected": [],
+          "unexpected": []
+        },
+        "verifications": {
+          "count": 319,
+          "unique": 319,
+          "missing_expected": [],
+          "unexpected": []
+        }
+      },
+      "chapter_numbers": {
+        "manifest_duplicates": [],
+        "manifest_missing": [],
+        "cards_duplicates": [],
+        "cards_missing": []
+      },
+      "status_counts": {
+        "pending": 319
+      },
+      "failed_chapters": 0,
+      "coverage": {
+        "manifest": null,
+        "metadata": 1,
+        "report": 1,
+        "arc_min": 1,
+        "arc_max": 1,
+        "arc_non1_count": 0,
+        "arc_bad_refs": 0
+      },
+      "metadata": {
+        "declared_chapters_csv": 313,
+        "declared_chapters_header": null,
+        "parsed_chapters": 319,
+        "processed_chapters": 319,
+        "metadata_conflict_count": 3,
+        "status": "completed_with_metadata_note",
+        "source_completion": "serial_snapshot",
+        "training_eligible": false
+      },
+      "semantic_independent": "not_run",
+      "human_approved": false,
+      "training_eligible": false,
+      "status": "needs_review",
+      "blockers": [
+        "verification_pending_or_placeholder"
+      ]
+    },
+    {
+      "book_id": "FQ_7690984351009360920",
+      "title": "两次被卖，冲喜丫鬟被婆家宠上天",
+      "branch": "batch60-book02-20261230",
+      "output_root": "books/FQ_7690984351009360920",
+      "expected_chapters": 177,
+      "standard_file_count": 15,
+      "standard_files": {
+        "README.md": {
+          "exists": true,
+          "sha": "eaa578d7e85c85538d993cf72ca9c7c173797648",
+          "bytes": 384
+        },
+        "book_manifest.json": {
+          "exists": true,
+          "sha": "cf080be5d595ef254c0a6c4a62e6d0de713534be",
+          "bytes": 1882
+        },
+        "book_summary.json": {
+          "exists": true,
+          "sha": "131155dd9685f5cad9d21f1adc64402b0fa6ff95",
+          "bytes": 265
+        },
+        "chapter_cards.jsonl": {
+          "exists": true,
+          "sha": "1a384855eb0859ae621966ec521ddd901b1ad0e6",
+          "bytes": 161993
+        },
+        "chapter_manifest.jsonl": {
+          "exists": true,
+          "sha": "0718b64419d0c1456373955f33c915c41528a1a8",
+          "bytes": 79688
+        },
+        "chapter_verifications.jsonl": {
+          "exists": true,
+          "sha": "7403f5f2f4fff30fecb4d237432ed08e24582ef5",
+          "bytes": 72816
+        },
+        "characters.json": {
+          "exists": true,
+          "sha": "3848b7dca5a57516d931a939a6e399c14236d68e",
+          "bytes": 254
+        },
+        "conflicts.json": {
+          "exists": true,
+          "sha": "a8f79cb4ae7e21acbafdaa36cb4b0b5eb4e8419c",
+          "bytes": 896
+        },
+        "distillation_report.json": {
+          "exists": true,
+          "sha": "5ffc9fd2155866115b04ba3dd85c1daf581b56fd",
+          "bytes": 873
+        },
+        "foreshadowing.json": {
+          "exists": true,
+          "sha": "05c54320a73753daeb4d6b917dc4b912bc56ea46",
+          "bytes": 223
+        },
+        "metadata_audit.json": {
+          "exists": true,
+          "sha": "7b1455d735929214d3b17ab118487a268d3df388",
+          "bytes": 1660
+        },
+        "story_dna.json": {
+          "exists": true,
+          "sha": "19b03a835c6295fd321dc4af8bacc725376fbfa2",
+          "bytes": 848
+        },
+        "style_profile.json": {
+          "exists": true,
+          "sha": "f6d1139c1dd92d0149c85919de83a2045ecd9623",
+          "bytes": 303
+        },
+        "timeline.json": {
+          "exists": true,
+          "sha": "c01a9ac89dad19dc23dc01a09db33dd2947def83",
+          "bytes": 224
+        },
+        "arc_cards": {
+          "exists": true,
+          "file": "arc_cards.json",
+          "sha": "897fab302aec432d15dd754438d29927f5889b21",
+          "records": 6
+        }
+      },
+      "source_sha": {
+        "expected": "83cea6ceef0088bd7ece85e08ef3fd0bc0801459",
+        "found": [
+          "83cea6ceef0088bd7ece85e08ef3fd0bc0801459"
+        ],
+        "match": true
+      },
+      "records": {
+        "manifest": 177,
+        "cards": 177,
+        "verifications": 177,
+        "arcs": 6
+      },
+      "jsonl_bad_lines": {
+        "manifest": 0,
+        "cards": 0,
+        "verifications": 0
+      },
+      "id_checks": {
+        "manifest": {
+          "count": 177,
+          "unique": 177,
+          "missing_expected": [],
+          "unexpected": []
+        },
+        "cards": {
+          "count": 177,
+          "unique": 177,
+          "missing_expected": [],
+          "unexpected": []
+        },
+        "verifications": {
+          "count": 177,
+          "unique": 177,
+          "missing_expected": [],
+          "unexpected": []
+        }
+      },
+      "chapter_numbers": {
+        "manifest_duplicates": [
+          {
+            "chapter_no": 140,
+            "count": 2
+          }
+        ],
+        "manifest_missing": [
+          141
+        ],
+        "cards_duplicates": [
+          {
+            "chapter_no": 140,
+            "count": 2
+          }
+        ],
+        "cards_missing": [
+          141
+        ]
+      },
+      "status_counts": {
+        "pending": 177
+      },
+      "failed_chapters": 0,
+      "coverage": {
+        "manifest": 1,
+        "metadata": null,
+        "report": 1,
+        "arc_min": 1,
+        "arc_max": 1,
+        "arc_non1_count": 0,
+        "arc_bad_refs": 0
+      },
+      "metadata": {
+        "declared_chapters_csv": 175,
+        "declared_chapters_header": 177,
+        "parsed_chapters": 177,
+        "processed_chapters": 177,
+        "metadata_conflict_count": 2,
+        "status": "completed_with_metadata_note_structural_only",
+        "source_completion": "serial_snapshot",
+        "training_eligible": false
+      },
+      "semantic_independent": "not_run",
+      "human_approved": false,
+      "training_eligible": false,
+      "status": "needs_review",
+      "blockers": [
+        "duplicate_chapter_numbers",
+        "missing_chapter_numbers",
+        "verification_pending_or_placeholder"
+      ]
+    },
+    {
+      "book_id": "FQ_7646451234378877976",
+      "title": "游戏入侵：我能无限装备",
+      "branch": "batch60-book03-20261230",
+      "output_root": "books/FQ_7646451234378877976",
+      "expected_chapters": 355,
+      "standard_file_count": 15,
+      "standard_files": {
+        "README.md": {
+          "exists": true,
+          "sha": "8ebcf9d12b33390da7262da6ade3c33988de609a",
+          "bytes": 626
+        },
+        "book_manifest.json": {
+          "exists": true,
+          "sha": "a0140b8de6456b0b8bcec8e7ee0daff765ae91a1",
+          "bytes": 1623
+        },
+        "book_summary.json": {
+          "exists": true,
+          "sha": "29e14f898d35481cf68bff96b0079749d43fe898",
+          "bytes": 325
+        },
+        "chapter_cards.jsonl": {
+          "exists": true,
+          "sha": "a7ec97f384529219379189b6547b625af0899439",
+          "bytes": 323375
+        },
+        "chapter_manifest.jsonl": {
+          "exists": true,
+          "sha": "e84fd68f5139849b79653ec2bc58d5c31e3ab502",
+          "bytes": 145767
+        },
+        "chapter_verifications.jsonl": {
+          "exists": true,
+          "sha": "8ea9f124d6501303461b73e71cf2b519a0e40cd2",
+          "bytes": 222394
+        },
+        "characters.json": {
+          "exists": true,
+          "sha": "187a41e3aefe5ffbf0d4d939f93c274707045a4b",
+          "bytes": 128
+        },
+        "conflicts.json": {
+          "exists": true,
+          "sha": "3f49e3d88cb687523aa0302a671f1ee34bf4fcad",
+          "bytes": 704
+        },
+        "distillation_report.json": {
+          "exists": true,
+          "sha": "fe81f08947f81bba3ee29af936fc27ddea4d407f",
+          "bytes": 1974
+        },
+        "foreshadowing.json": {
+          "exists": true,
+          "sha": "dcf6eac7542a97c0b7a12439496e5d219c9ca50a",
+          "bytes": 131
+        },
+        "metadata_audit.json": {
+          "exists": true,
+          "sha": "5226b9eb94e0ab6722571275598249b325e07a4f",
+          "bytes": 1428
+        },
+        "story_dna.json": {
+          "exists": true,
+          "sha": "18fdc3d3aa42917d992ff2591de7cfeee2a578df",
+          "bytes": 899
+        },
+        "style_profile.json": {
+          "exists": true,
+          "sha": "4d5305230b3c2f6b2243622a1ec38e704ce411df",
+          "bytes": 167
+        },
+        "timeline.json": {
+          "exists": true,
+          "sha": "912611fd520b8426b25835d03dce6e675c3bbeda",
+          "bytes": 124
+        },
+        "arc_cards": {
+          "exists": true,
+          "file": "arc_cards.json",
+          "sha": "0341d32718bc11c0736810171a789a302551a75e",
+          "records": 12
+        }
+      },
+      "source_sha": {
+        "expected": "2c7303389a3a49860f6680ff2376cfbdea8f0d92",
+        "found": [
+          "2c7303389a3a49860f6680ff2376cfbdea8f0d92"
+        ],
+        "match": true
+      },
+      "records": {
+        "manifest": 355,
+        "cards": 355,
+        "verifications": 355,
+        "arcs": 12
+      },
+      "jsonl_bad_lines": {
+        "manifest": 0,
+        "cards": 0,
+        "verifications": 0
+      },
+      "id_checks": {
+        "manifest": {
+          "count": 355,
+          "unique": 355,
+          "missing_expected": [],
+          "unexpected": []
+        },
+        "cards": {
+          "count": 355,
+          "unique": 355,
+          "missing_expected": [],
+          "unexpected": []
+        },
+        "verifications": {
+          "count": 355,
+          "unique": 355,
+          "missing_expected": [],
+          "unexpected": []
+        }
+      },
+      "chapter_numbers": {
+        "manifest_duplicates": [],
+        "manifest_missing": [],
+        "cards_duplicates": [],
+        "cards_missing": []
+      },
+      "status_counts": {
+        "pending": 355
+      },
+      "failed_chapters": 0,
+      "coverage": {
+        "manifest": 1,
+        "metadata": null,
+        "report": 1,
+        "arc_min": 0.07042253521126761,
+        "arc_max": 0.08450704225352113,
+        "arc_non1_count": 12,
+        "arc_bad_refs": 0
+      },
+      "metadata": {
+        "declared_chapters_csv": 354,
+        "declared_chapters_header": 355,
+        "parsed_chapters": 355,
+        "processed_chapters": 355,
+        "metadata_conflict_count": 2,
+        "status": "completed_with_metadata_note_structural_only",
+        "source_completion": "serial_snapshot",
+        "training_eligible": false
+      },
+      "semantic_independent": "not_run",
+      "human_approved": false,
+      "training_eligible": false,
+      "status": "needs_review",
+      "blockers": [
+        "verification_pending_or_placeholder",
+        "arc_source_coverage_not_1"
+      ]
+    },
+    {
+      "book_id": "FQ_7682352528746368025",
+      "title": "我成了兽耳娘们的小巫？",
+      "branch": "batch60-book04-20261230",
+      "output_root": "distillation/FQ_7682352528746368025",
+      "expected_chapters": 81,
+      "standard_file_count": 15,
+      "standard_files": {
+        "README.md": {
+          "exists": true,
+          "sha": "2543ab9cccdd1c536a81b313a33521a2c2ef383a",
+          "bytes": 415
+        },
+        "book_manifest.json": {
+          "exists": true,
+          "sha": "c24deaf35f20da843ca9b04347aa98c27424f8da",
+          "bytes": 1614
+        },
+        "book_summary.json": {
+          "exists": true,
+          "sha": "d8a04d3d8eef391d02afa978e8e01ebbfb05ac94",
+          "bytes": 649
+        },
+        "chapter_cards.jsonl": {
+          "exists": true,
+          "sha": "f6945711361575276478d5e1b3fa519d1923539f",
+          "bytes": 84239
+        },
+        "chapter_manifest.jsonl": {
+          "exists": true,
+          "sha": "8172ecdc26fb1d9512b361adcfeeec7fc4080574",
+          "bytes": 48923
+        },
+        "chapter_verifications.jsonl": {
+          "exists": true,
+          "sha": "aed820eb8b4c79299136f8bc09b6cfa592baca6a",
+          "bytes": 37584
+        },
+        "characters.json": {
+          "exists": true,
+          "sha": "47e34d2b12c1c8f4207f24de1c0d3daa4b7f1225",
+          "bytes": 128
+        },
+        "conflicts.json": {
+          "exists": true,
+          "sha": "e7aa0836e2bcf174105125e61b417491db4802ff",
+          "bytes": 532
+        },
+        "distillation_report.json": {
+          "exists": true,
+          "sha": "1fcc9876ab8b65c069172bbf5b4d27d62bf42c15",
+          "bytes": 1297
+        },
+        "foreshadowing.json": {
+          "exists": true,
+          "sha": "e7cbde8ee80ba88827f01f46395e2b7cb909c4a9",
+          "bytes": 123
+        },
+        "metadata_audit.json": {
+          "exists": true,
+          "sha": "2108e090118ed7e4767a6ec69a86e2a052f385bf",
+          "bytes": 1075
+        },
+        "story_dna.json": {
+          "exists": true,
+          "sha": "143dcaccb7edd0aafe6947a347490911f3fe717d",
+          "bytes": 1101
+        },
+        "style_profile.json": {
+          "exists": true,
+          "sha": "49804c1ee7ad4d602b5b12629689f3dfcddaf732",
+          "bytes": 587
+        },
+        "timeline.json": {
+          "exists": true,
+          "sha": "44ff57f512b3e362c9ac8df7be2d9c2b5cd412ce",
+          "bytes": 124
+        },
+        "arc_cards": {
+          "exists": true,
+          "file": "arc_cards.jsonl",
+          "sha": "3d5aaca5b6d7d8fba812e8a0a6fa4b695d61def9",
+          "records": 3
+        }
+      },
+      "source_sha": {
+        "expected": "9974bf0478f3cd9ce44036977aeefa4cc0f7c09a",
+        "found": [],
+        "match": false
+      },
+      "records": {
+        "manifest": 81,
+        "cards": 81,
+        "verifications": 81,
+        "arcs": 3
+      },
+      "jsonl_bad_lines": {
+        "manifest": 0,
+        "cards": 0,
+        "verifications": 0
+      },
+      "id_checks": {
+        "manifest": {
+          "count": 81,
+          "unique": 81,
+          "missing_expected": [],
+          "unexpected": []
+        },
+        "cards": {
+          "count": 81,
+          "unique": 81,
+          "missing_expected": [],
+          "unexpected": []
+        },
+        "verifications": {
+          "count": 81,
+          "unique": 81,
+          "missing_expected": [],
+          "unexpected": []
+        }
+      },
+      "chapter_numbers": {
+        "manifest_duplicates": [],
+        "manifest_missing": [],
+        "cards_duplicates": [],
+        "cards_missing": []
+      },
+      "status_counts": {
+        "pending": 81
+      },
+      "failed_chapters": 0,
+      "coverage": {
+        "manifest": 1,
+        "metadata": null,
+        "report": 1,
+        "arc_min": 1,
+        "arc_max": 1,
+        "arc_non1_count": 0,
+        "arc_bad_refs": 0
+      },
+      "metadata": {
+        "declared_chapters_csv": 80,
+        "declared_chapters_header": 81,
+        "parsed_chapters": 81,
+        "processed_chapters": 81,
+        "metadata_conflict_count": 2,
+        "status": "needs_review",
+        "source_completion": "serial_snapshot",
+        "training_eligible": false
+      },
+      "semantic_independent": "not_run",
+      "human_approved": false,
+      "training_eligible": false,
+      "status": "needs_review",
+      "blockers": [
+        "source_sha_mismatch_or_not_recorded",
+        "verification_pending_or_placeholder",
+        "nonstandard_output_path"
+      ]
+    },
+    {
+      "book_id": "FQ_7696750065125182526",
+      "title": "这个王爷有点癫",
+      "branch": "batch60-book05-20261230",
+      "output_root": "candidates/FQ_7696750065125182526",
+      "expected_chapters": 134,
+      "standard_file_count": 15,
+      "standard_files": {
+        "README.md": {
+          "exists": true,
+          "sha": "bb1657d73c5b8f2c3e185d0acb3fb72bd4d1f25c",
+          "bytes": 443
+        },
+        "book_manifest.json": {
+          "exists": true,
+          "sha": "b0d36bdbb6350995e19f683df227851957856faf",
+          "bytes": 1429
+        },
+        "book_summary.json": {
+          "exists": true,
+          "sha": "78f891fe58fedcbe4f8399f683fbf0a828de6528",
+          "bytes": 474
+        },
+        "chapter_cards.jsonl": {
+          "exists": true,
+          "sha": "9999948234cdd8099c48f7da2da999295cb68a30",
+          "bytes": 125359
+        },
+        "chapter_manifest.jsonl": {
+          "exists": true,
+          "sha": "c33c6f03572d3f222b44ec86ba45e1ab68bf1cf3",
+          "bytes": 41609
+        },
+        "chapter_verifications.jsonl": {
+          "exists": true,
+          "sha": "811f2a85bfba51699f6c2d5c3478600866f6c9a8",
+          "bytes": 42913
+        },
+        "characters.json": {
+          "exists": true,
+          "sha": "2b4c7a15e2dd180c35f05842dfb8fb21f46173dd",
+          "bytes": 134
+        },
+        "conflicts.json": {
+          "exists": true,
+          "sha": "3fe3fb44d961c2b84d4af7cab17a90bfd9eb09f0",
+          "bytes": 505
+        },
+        "distillation_report.json": {
+          "exists": true,
+          "sha": "76cbfea7e03f97e129d7734837eaff64c45fdb71",
+          "bytes": 961
+        },
+        "foreshadowing.json": {
+          "exists": true,
+          "sha": "4e2971fef144bc30f3f3c21d2a0a26494030274c",
+          "bytes": 137
+        },
+        "metadata_audit.json": {
+          "exists": true,
+          "sha": "c4637a229ef2a309cd0df51e453e814f9f97ee52",
+          "bytes": 1224
+        },
+        "story_dna.json": {
+          "exists": true,
+          "sha": "13d9f54f6616badc38b87ed05bfebf209f5603ff",
+          "bytes": 961
+        },
+        "style_profile.json": {
+          "exists": true,
+          "sha": "790ea51f5d51dd93467e70f70e260031b78c92be",
+          "bytes": 194
+        },
+        "timeline.json": {
+          "exists": true,
+          "sha": "3948a91942fde8cc00e8525e99354fb08fb70be6",
+          "bytes": 130
+        },
+        "arc_cards": {
+          "exists": true,
+          "file": "arc_cards.jsonl",
+          "sha": "6eb62c91c228f58a48a5cb5dcb9ea8ded7e98404",
+          "records": 5
+        }
+      },
+      "source_sha": {
+        "expected": "022174b44c21412bc7f3339ec74e176118c1ecc0",
+        "found": [
+          "022174b44c21412bc7f3339ec74e176118c1ecc0"
+        ],
+        "match": true
+      },
+      "records": {
+        "manifest": 134,
+        "cards": 134,
+        "verifications": 134,
+        "arcs": 5
+      },
+      "jsonl_bad_lines": {
+        "manifest": 0,
+        "cards": 0,
+        "verifications": 0
+      },
+      "id_checks": {
+        "manifest": {
+          "count": 134,
+          "unique": 134,
+          "missing_expected": [],
+          "unexpected": []
+        },
+        "cards": {
+          "count": 134,
+          "unique": 134,
+          "missing_expected": [],
+          "unexpected": []
+        },
+        "verifications": {
+          "count": 134,
+          "unique": 134,
+          "missing_expected": [],
+          "unexpected": []
+        }
+      },
+      "chapter_numbers": {
+        "manifest_duplicates": [],
+        "manifest_missing": [],
+        "cards_duplicates": [],
+        "cards_missing": []
+      },
+      "status_counts": {
+        "pending": 134
+      },
+      "failed_chapters": 0,
+      "coverage": {
+        "manifest": 1,
+        "metadata": 1,
+        "report": 1,
+        "arc_min": 0.1044776119402985,
+        "arc_max": 0.22388059701492538,
+        "arc_non1_count": 5,
+        "arc_bad_refs": 0
+      },
+      "metadata": {
+        "declared_chapters_csv": 132,
+        "declared_chapters_header": 134,
+        "parsed_chapters": 134,
+        "processed_chapters": 134,
+        "metadata_conflict_count": 1,
+        "status": "completed_with_metadata_note",
+        "source_completion": "serial_snapshot",
+        "training_eligible": false
+      },
+      "semantic_independent": "not_run",
+      "human_approved": false,
+      "training_eligible": false,
+      "status": "needs_review",
+      "blockers": [
+        "verification_pending_or_placeholder",
+        "nonstandard_output_path",
+        "arc_source_coverage_not_1"
+      ]
+    }
+  ],
+  "conclusion": "structural artifacts present but independent verification not passed; no training promotion",
+  "policy": {
+    "pending_verifications_are_not_verified": true,
+    "training_requires_independent_and_human_approval": true,
+    "nonstandard_paths_need_review": true
+  }
+}
