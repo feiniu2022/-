@@ -1,0 +1,28 @@
+{
+  "book_id": "FQ_7690134022562794558",
+  "catalog_title": "名义：重生祁同伟，九个一等功",
+  "source_title": "名义：身中十八枪，满身功勋章",
+  "author": "七里河摸鱼王",
+  "declared_chapters": 269,
+  "parsed_chapters": 269,
+  "processed_chapters": 269,
+  "failed_chapters": 0,
+  "declared_chars": 638189,
+  "measured_chars": 758054,
+  "non_whitespace_chars": 652453,
+  "metadata_conflicts": [
+    {
+      "type": "title_conflict",
+      "catalog_title": "名义：重生祁同伟，九个一等功",
+      "source_title": "名义：身中十八枪，满身功勋章"
+    },
+    {
+      "type": "character_count_method_conflict",
+      "declared_chars": 638189,
+      "measured_chars": 758054
+    }
+  ],
+  "source_completion": "serial_snapshot",
+  "training_eligible": false,
+  "status": "completed_with_metadata_note_structural_only"
+}

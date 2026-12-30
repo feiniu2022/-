@@ -1,0 +1,43 @@
+{
+  "book_id": "FQ_7690134022562794558",
+  "core_hook": "重生后的基层警察以真实行动和功勋重新夺回选择权",
+  "reader_promise": "看主角在制度压力、个人理想与权力关系中持续做出有代价的选择",
+  "protagonist_initial_state": "重生、处于职业与关系的早期阶段",
+  "protagonist_end_state": "连载快照，终局未知",
+  "main_conflict": "个人理想与组织秩序、利益关系的长期冲突",
+  "world_rules": [
+    "现实官场与刑侦组织规则"
+  ],
+  "escalation_path": [
+    "个人选择",
+    "案件与立功",
+    "组织竞争",
+    "更高层级冲突"
+  ],
+  "character_arcs": [],
+  "relationship_network": [],
+  "timeline_refs": [
+    "timeline.json"
+  ],
+  "foreshadowing_refs": [
+    "foreshadowing.json"
+  ],
+  "payoff_loop": "压制→选择→行动→结果→新压力",
+  "emotion_curve": "压抑与反击交替上升",
+  "chapter_progression": "每章以可见行动推动局面变化",
+  "ending_hook_pattern": "章末留下新的任务、关系或风险",
+  "style_rules": [
+    "现实题材",
+    "行动驱动",
+    "对话服务于冲突"
+  ],
+  "failure_modes": [
+    "待语义核验"
+  ],
+  "generalizable_rules": [
+    "必须让主角承担选择后果"
+  ],
+  "source_coverage": 1,
+  "confidence": 0.25,
+  "training_eligible": false
+}
