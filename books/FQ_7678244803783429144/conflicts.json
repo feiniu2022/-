@@ -1,0 +1,22 @@
+{
+  "book_id": "FQ_7678244803783429144",
+  "source_refs": [
+    "fulltext/female_fantasy_玄幻言情/03_我那柔弱可欺的夫君竟是大魔头？_7678244803783429144.txt"
+  ],
+  "status": "pending_review",
+  "items": [
+    {
+      "conflict_id": "FQ_7678244803783429144_CONFLICT_001",
+      "type": "title_conflict",
+      "catalog_title": "我那柔弱可欺的夫君竟是大魔头？",
+      "source_title": "夫君的尾巴今夜又在偷偷蹭我",
+      "resolution": "content/header title retained; catalog title retained as alias; user-approved renamed-source continuation",
+      "status": "not_blocking",
+      "source_refs": [
+        "fulltext/female_fantasy_玄幻言情/03_我那柔弱可欺的夫君竟是大魔头？_7678244803783429144.txt"
+      ],
+      "severity": "low"
+    }
+  ],
+  "training_eligible": false
+}
