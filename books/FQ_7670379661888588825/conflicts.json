@@ -1,0 +1,28 @@
+{
+  "book_id": "FQ_7670379661888588825",
+  "status": "needs_review",
+  "items": [
+    {
+      "type": "title_conflict",
+      "catalog_title": "听懂兽语，我把残疾夫君养成首辅",
+      "source_title": "两个小苦瓜翻身记",
+      "status": "needs_review"
+    },
+    {
+      "type": "catalog_chapter_count_outdated",
+      "declared_chapters": 313,
+      "downloaded_chapters": 319,
+      "parsed_chapters": 319,
+      "status": "needs_review"
+    },
+    {
+      "type": "character_count_method_conflict",
+      "declared_chars": 696178,
+      "measured_chars": 798529,
+      "non_whitespace_chars": 713353,
+      "status": "needs_review"
+    }
+  ],
+  "source_coverage": 1,
+  "training_eligible": false
+}
