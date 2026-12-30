@@ -1,0 +1,33 @@
+{
+  "book_id": "FQ_7708114408697777177",
+  "title": "开局架空班主任，你管这叫八岁？",
+  "author": "水是蓝色的",
+  "genre": "new_urban_brain",
+  "source_completion": "serial_snapshot",
+  "source_blob_sha": "58192b0340521e0bb96fe1b4e2376c528ea3365e",
+  "parsed_chapters": 105,
+  "source_coverage": 1,
+  "structural_only": true,
+  "semantic_status": "pending_model_review",
+  "training_eligible": false,
+  "reader_promise": null,
+  "core_premise": null,
+  "protagonist_arc": null,
+  "world_rules": [],
+  "escalation_ladder": [],
+  "payoff_patterns": [],
+  "chapter_progression": {
+    "arc_count": 11,
+    "window_size": 10,
+    "title_refs_only": true
+  },
+  "style_rules": [],
+  "failure_patterns": [],
+  "provenance": {
+    "source_refs": [
+      "fulltext/new_urban_brain_都市脑洞/01_开局架空班主任，你管这叫八岁？_7708114408697777177.txt"
+    ],
+    "prompt_version": "structural-index-v1"
+  },
+  "note": "仅结构索引，未调用语义模型；不得作为训练或正文检索资产。"
+}
