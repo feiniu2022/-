@@ -1,0 +1,43 @@
+{
+  "book_id": "FQ_7251115758850149436",
+  "title": "我法师加奶妈，用七把剑不过分吧",
+  "catalog_title": "我法师加奶妈，用七把剑不过分吧",
+  "source_title": "我法师加奶妈，用七把剑不过分吧",
+  "author": "暮回春",
+  "source_path": "fulltext/female_fantasy_玄幻言情/08_我法师加奶妈，用七把剑不过分吧_7251115758850149436.txt",
+  "source_blob_sha": "dade43fa022a0ddd9054d2bf5c761a293381391c",
+  "declared_chapters_csv": 1762,
+  "declared_chapters_header": 1762,
+  "parsed_chapters": 1761,
+  "processed_chapters": 1761,
+  "failed_chapters": 0,
+  "duplicate_chapter_numbers": [
+    1575,
+    1578,
+    1619,
+    1662
+  ],
+  "missing_chapter_numbers": [
+    633,
+    1293,
+    1577,
+    1579,
+    1616,
+    1670
+  ],
+  "source_chars": 4211301,
+  "non_whitespace_chars": 3649802,
+  "source_completion": "serial_snapshot",
+  "status": "needs_review",
+  "training_eligible": false,
+  "semantic_verified": false,
+  "human_approved": false,
+  "prompt_version": "structural-index-v1",
+  "parser_version": "heading-regex-v2",
+  "method": "structural-index-only",
+  "metadata_conflicts": [
+    "CSV/header declared 1762 vs parsed 1761",
+    "missing chapter numbers: 633,1293,1577,1579,1616,1670",
+    "training remains disabled until independent semantic review and human approval"
+  ]
+}

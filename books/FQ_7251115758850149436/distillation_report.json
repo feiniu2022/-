@@ -1,0 +1,26 @@
+{
+  "book_id": "FQ_7251115758850149436",
+  "method": "structural-index-only",
+  "source_sha": "dade43fa022a0ddd9054d2bf5c761a293381391c",
+  "physical_chapters": 1761,
+  "processed_chapters": 1761,
+  "failed_chapters": 0,
+  "missing_chapters": [
+    633,
+    1293,
+    1577,
+    1579,
+    1616,
+    1670
+  ],
+  "duplicate_chapters": [
+    1575,
+    1578,
+    1619,
+    1662
+  ],
+  "arc_count": 59,
+  "coverage": 0.9994324631101021,
+  "status": "needs_review",
+  "training_eligible": false
+}
