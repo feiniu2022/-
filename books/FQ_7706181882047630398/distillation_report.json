@@ -1,0 +1,48 @@
+{
+  "book_id": "FQ_7706181882047630398",
+  "title": "洪荒：三清法则证道，鸿钧他慌了",
+  "status": "completed_with_metadata_note",
+  "distillation_mode": "structural_index_only",
+  "source_blob_sha": "bc0dd0a93e32447409385b0c8ab8dcf813311b85",
+  "parsed_chapters": 124,
+  "processed_chapters": 124,
+  "failed_chapters": 0,
+  "chapter_coverage": 1,
+  "unique_chapters": 124,
+  "duplicate_chapter_numbers": 0,
+  "missing_chapter_numbers": 0,
+  "arc_count": 13,
+  "source_chars_utf16": 310147,
+  "distilled_result_chars": null,
+  "semantic_status": "not_run",
+  "independent_verification": "pending",
+  "training_eligible": false,
+  "metadata_conflicts": [
+    {
+      "type": "catalog_chapter_count_outdated",
+      "declared_csv": 121,
+      "declared_header": 124,
+      "parsed": 124,
+      "description": "CSV章节数低于TXT头和正文严格解析数量。"
+    },
+    {
+      "type": "character_count_method_conflict",
+      "declared_csv": 310147,
+      "declared_header": 264828,
+      "measured_chars_utf16": 310147,
+      "description": "CSV、TXT头与实际字符统计口径不同。"
+    }
+  ],
+  "output_files": [
+    "chapter_manifest.jsonl",
+    "chapter_cards.jsonl",
+    "arc_cards.json",
+    "story_dna.json",
+    "metadata_audit.json",
+    "distillation_report.json"
+  ],
+  "notes": [
+    "候选结构索引已生成；未将原文段落写入蒸馏结果。",
+    "本书源状态为连载快照，严禁推断最终结局。"
+  ]
+}
