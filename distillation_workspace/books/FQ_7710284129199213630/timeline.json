@@ -1,0 +1,44 @@
+{
+  "book_id": "FQ_7710284129199213630",
+  "events": [
+    {
+      "event_id": "FQ_7710284129199213630_EVT_001",
+      "event_time": null,
+      "event_description": "主角被帝国放逐至连续更换领主的边境黑鸦领",
+      "participating_characters": [
+        "FQ_7710284129199213630_CHAR_001"
+      ],
+      "consequences": null,
+      "source_refs": [
+        {
+          "source_ref": "fulltext/read_west_西方奇幻/07_西幻：我的女仆全是灭国级灾厄_7710284129199213630.txt",
+          "start_offset": 0,
+          "end_offset": 620
+        }
+      ],
+      "confidence": 0.55,
+      "status": "synopsis_candidate"
+    },
+    {
+      "event_id": "FQ_7710284129199213630_EVT_002",
+      "event_time": null,
+      "event_description": "帝国将多名高危女性随从交由主角管理",
+      "participating_characters": [
+        "FQ_7710284129199213630_CHAR_001",
+        "$BOOK_GROUP"
+      ],
+      "consequences": null,
+      "source_refs": [
+        {
+          "source_ref": "fulltext/read_west_西方奇幻/07_西幻：我的女仆全是灭国级灾厄_7710284129199213630.txt",
+          "start_offset": 0,
+          "end_offset": 620
+        }
+      ],
+      "confidence": 0.55,
+      "status": "synopsis_candidate"
+    }
+  ],
+  "source_completion": "serial_snapshot",
+  "training_eligible": false
+}
