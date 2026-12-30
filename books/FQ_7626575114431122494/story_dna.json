@@ -1,0 +1,42 @@
+{
+  "book_id": "FQ_7626575114431122494",
+  "title": "重回清冷权臣年少时，被亲哭！",
+  "author": "玫瑰不予你",
+  "mode": "structural_index_only",
+  "semantic_status": "not_run",
+  "core_premise": null,
+  "reader_promise": null,
+  "protagonist_arc": null,
+  "world_rules": [],
+  "conflict_escalation": [],
+  "character_arcs": [],
+  "timeline_ref": "books/FQ_7626575114431122494/timeline.json",
+  "foreshadowing_ref": "books/FQ_7626575114431122494/foreshadowing.json",
+  "payoff_patterns": [],
+  "chapter_progression_patterns": [],
+  "ending_hook_patterns": [],
+  "style_rules": [],
+  "failure_patterns": [],
+  "source_coverage": 1,
+  "confidence": 0,
+  "training_eligible": false,
+  "source_completion": "serial_snapshot",
+  "metadata_conflicts": [
+    {
+      "type": "catalog_chapter_count_outdated",
+      "declared_chapters_header": 253,
+      "parsed_chapters": 258
+    },
+    {
+      "type": "character_count_method_conflict",
+      "declared_chars": 528907,
+      "measured_chars": 644038,
+      "non_whitespace_chars": 542853
+    },
+    {
+      "type": "title_conflict",
+      "catalog_title": "重回清冷权臣年少时，被亲哭！",
+      "source_title": "男主不语，只一味拯救白月光"
+    }
+  ]
+}
