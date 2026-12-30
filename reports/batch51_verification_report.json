@@ -1,0 +1,277 @@
+{
+  "batch_id": "batch51-20261230",
+  "verification_branch": "batch51-verification-20261230",
+  "verification_scope": "structural_readonly",
+  "verified_at": "2026-12-30",
+  "all_training_eligible": false,
+  "semantic_independent_verified_books": 0,
+  "human_approved_books": 0,
+  "promoted_books": 0,
+  "verifier_policy": [
+    "只读核验，不修改源卡，不提升训练资格",
+    "章节核验文件中的 status=pending 不等同于独立语义核验",
+    "所有 training_eligible 固定为 false"
+  ],
+  "books": [
+    {
+      "slot": 1,
+      "book_id": "FQ_7693031409086123032",
+      "title": "港综：每日结算，从太极拳开始",
+      "branch": "batch51-book01-20261230",
+      "expected_head": "e12c2e6a3284d44d918284bba484868632779b45",
+      "actual_head": "e12c2e6a3284d44d918284bba484868632779b45",
+      "head_match": true,
+      "expected_source_sha": "e9bc5a459d741dc70675791ad188727baf3ae0cb",
+      "manifest_source_sha": "e9bc5a459d741dc70675791ad188727baf3ae0cb",
+      "source_sha_match": true,
+      "schema": "root_jsonl",
+      "root_file_count": 15,
+      "standard_files_present": 15,
+      "standard_files_missing": [],
+      "expected_chapters": 147,
+      "manifest_chapters": 147,
+      "processed_chapters": 147,
+      "failed_chapters": 0,
+      "chapter_manifest_lines": 147,
+      "chapter_card_lines": 147,
+      "chapter_verification_lines": 147,
+      "chapter_card_files": 147,
+      "chapter_verification_files": 147,
+      "arc_count": 10,
+      "missing_chapter_numbers": [],
+      "duplicate_chapter_numbers": [],
+      "coverage": 1,
+      "verification_status_counts": {
+        "pending": 147
+      },
+      "metadata_conflicts": [
+        "character_count_method_conflict"
+      ],
+      "semantic_independent_verified": 0,
+      "human_approved": 0,
+      "training_eligible": false,
+      "status": "structural_pass_needs_semantic_review",
+      "issues": [
+        "章节核验状态全部为pending，未完成独立语义核验"
+      ]
+    },
+    {
+      "slot": 2,
+      "book_id": "FQ_7693095249815538750",
+      "title": "开局公司出事，我升职加薪",
+      "branch": "batch51-book02-20261230",
+      "expected_head": "6d8bacd8ecc9d306c3dcf1e1f4c2565799636c0",
+      "actual_head": "6d8bacd8ecc9d306c3dcf1e1f4c2565799636c0e",
+      "head_match": false,
+      "expected_source_sha": "24502cca80816315b2d86ec2aa4be7d5a66f39c7",
+      "manifest_source_sha": "24502cca80816315b2d86ec2aa4be7d5a66f39c7",
+      "source_sha_match": true,
+      "schema": "root_jsonl",
+      "root_file_count": 15,
+      "standard_files_present": 15,
+      "standard_files_missing": [],
+      "expected_chapters": 243,
+      "manifest_chapters": 243,
+      "processed_chapters": 243,
+      "failed_chapters": 0,
+      "chapter_manifest_lines": 243,
+      "chapter_card_lines": 243,
+      "chapter_verification_lines": 243,
+      "chapter_card_files": 243,
+      "chapter_verification_files": 243,
+      "arc_count": 9,
+      "missing_chapter_numbers": [],
+      "duplicate_chapter_numbers": [],
+      "coverage": 1,
+      "verification_status_counts": {
+        "pending": 243
+      },
+      "metadata_conflicts": [
+        "title_conflict",
+        "catalog_chapter_count_outdated",
+        "character_count_method_conflict"
+      ],
+      "semantic_independent_verified": 0,
+      "human_approved": 0,
+      "training_eligible": false,
+      "status": "structural_pass_needs_semantic_review",
+      "issues": [
+        "提交的 expected_head 只有39位；GitHub branch 实际HEAD为40位 6d8bacd8ecc9d306c3dcf1e1f4c2565799636c0e",
+        "章节核验状态全部为pending，未完成独立语义核验"
+      ]
+    },
+    {
+      "slot": 3,
+      "book_id": "FQ_7693938460234632216",
+      "title": "恋综摆烂，却被京圈大小姐赖上了",
+      "branch": "batch51-book03-20261230",
+      "expected_head": "3ddd300d5d7d127df0b89253468589f2e966e448",
+      "actual_head": "d1d7ce0d0e99429feeb778f5ce64590600750eeb",
+      "head_match": false,
+      "expected_source_sha": "5934f2797c06c9b663dd79a1c6f87197063b8077",
+      "manifest_source_sha": null,
+      "source_sha_match": false,
+      "schema": "missing_target_directory",
+      "root_file_count": null,
+      "standard_files_present": 0,
+      "standard_files_missing": [
+        "README.md",
+        "arc_cards",
+        "book_manifest.json",
+        "book_summary.json",
+        "chapter_cards",
+        "chapter_manifest.jsonl",
+        "chapter_verifications",
+        "characters",
+        "conflicts",
+        "distillation_report.json",
+        "foreshadowing",
+        "metadata_audit.json",
+        "story_dna.json",
+        "style_profile.json",
+        "timeline"
+      ],
+      "expected_chapters": 162,
+      "manifest_chapters": 0,
+      "processed_chapters": 0,
+      "failed_chapters": null,
+      "chapter_manifest_lines": 0,
+      "chapter_card_lines": 0,
+      "chapter_verification_lines": 0,
+      "chapter_card_files": 0,
+      "chapter_verification_files": 0,
+      "arc_count": 0,
+      "missing_chapter_numbers": [
+        "all (artifacts absent)"
+      ],
+      "duplicate_chapter_numbers": [],
+      "coverage": 0,
+      "verification_status_counts": {},
+      "metadata_conflicts": [
+        "not_auditable_artifacts_absent"
+      ],
+      "semantic_independent_verified": 0,
+      "human_approved": 0,
+      "training_eligible": false,
+      "status": "failed_missing_artifacts",
+      "issues": [
+        "books/FQ_7693938460234632216/ 不存在；branch HEAD 指向 d1d7ce0d0e99429feeb778f5ce64590600750eeb（与提供的3ddd...不一致）",
+        "该分支 books/ 目录仅发现其他 book_id，未发现目标书；无法核验162章"
+      ]
+    },
+    {
+      "slot": 4,
+      "book_id": "FQ_7693955238708923417",
+      "title": "出狱即战神我带十三死囚横扫边境",
+      "branch": "batch51-book04-20261230",
+      "expected_head": "ce72e55fb2550ab6230bbd08064942004962a7e3",
+      "actual_head": "ce72e55fb2550ab6230bbd08064942004962a7e3",
+      "head_match": true,
+      "expected_source_sha": "ca7792ad36abcb09b27045cc721fcdecfef964c7",
+      "manifest_source_sha": "ca7792ad36abcb09b27045cc721fcdecfef964c7",
+      "source_sha_match": true,
+      "schema": "per_chapter_directories",
+      "root_file_count": 15,
+      "standard_files_present": 15,
+      "standard_files_missing": [
+        "root chapter_cards.jsonl",
+        "root chapter_verifications.jsonl"
+      ],
+      "chapter_manifest_lines": 123,
+      "chapter_card_lines": 0,
+      "chapter_verification_lines": 0,
+      "chapter_card_files": 123,
+      "chapter_verification_files": 123,
+      "arc_count": 7,
+      "expected_chapters": 123,
+      "manifest_chapters": 123,
+      "processed_chapters": 123,
+      "failed_chapters": 0,
+      "missing_chapter_numbers": [],
+      "duplicate_chapter_numbers": [],
+      "coverage": 1,
+      "verification_status_counts": {
+        "pending": 123
+      },
+      "metadata_conflicts": [
+        "catalog_chapter_count_outdated",
+        "character_count_method_conflict"
+      ],
+      "semantic_independent_verified": 0,
+      "human_approved": 0,
+      "training_eligible": false,
+      "status": "needs_review_artifact_schema",
+      "issues": [
+        "章节卡和章节核验使用目录内逐章JSON，而不是要求的根级JSONL；逐章文件数量与章节数一致",
+        "章节核验状态全部为pending，未完成独立语义核验"
+      ]
+    },
+    {
+      "slot": 5,
+      "book_id": "FQ_7694476687941061694",
+      "title": "穿越李元霸：大唐最强皇叔",
+      "branch": "batch51-book05-20261230",
+      "expected_head": "9fc843e0ea52881b7e8aea8ad945245817dd00dd",
+      "actual_head": "9fc843e0ea52881b7e8aea8ad945245817dd00dd",
+      "head_match": true,
+      "expected_source_sha": "ae9e356994c0668ba12fb6793db1ccd61b3521e1",
+      "manifest_source_sha": "ae9e356994c0668ba12fb6793db1ccd61b3521e1",
+      "source_sha_match": true,
+      "schema": "mixed_per_chapter_and_jsonl",
+      "root_file_count": 16,
+      "standard_files_present": 16,
+      "standard_files_missing": [
+        "root chapter_cards.jsonl",
+        "root arc_cards.jsonl (arc_manifest.jsonl is present instead)"
+      ],
+      "chapter_manifest_lines": 193,
+      "chapter_card_lines": 0,
+      "chapter_verification_lines": 193,
+      "chapter_card_files": 193,
+      "chapter_verification_files": 193,
+      "arc_count": 10,
+      "expected_chapters": 193,
+      "manifest_chapters": 193,
+      "processed_chapters": 193,
+      "failed_chapters": 0,
+      "missing_chapter_numbers": [],
+      "duplicate_chapter_numbers": [],
+      "coverage": 1,
+      "verification_status_counts": {
+        "pending": 193
+      },
+      "metadata_conflicts": [],
+      "semantic_independent_verified": 0,
+      "human_approved": 0,
+      "training_eligible": false,
+      "status": "needs_review_artifact_schema",
+      "issues": [
+        "章节卡使用逐章目录，章核验使用根级JSONL；arc_cards目录内为arc_manifest.jsonl，非标准根级arc_cards.jsonl",
+        "章节核验状态全部为pending，未完成独立语义核验"
+      ]
+    }
+  ],
+  "totals": {
+    "books": 5,
+    "expected_chapters": 868,
+    "manifest_chapters": 706,
+    "processed_chapters": 706,
+    "failed_chapters": 0,
+    "chapter_manifest_lines": 706,
+    "chapter_card_records": 706,
+    "chapter_verification_records": 706,
+    "artifact_missing_books": 1,
+    "structurally_complete_chapter_books": 4,
+    "needs_review_books": 2,
+    "coverage": 0.812,
+    "semantic_independent_verified_chapters": 0,
+    "human_approved_chapters": 0,
+    "training_eligible_books": 0
+  },
+  "blocking_items": [
+    "book03 分支未包含目标书目录，无法核验",
+    "book04/book05 文件布局与标准根级JSONL约定不一致",
+    "五本书的章节核验记录均为 pending，占位记录不构成独立语义核验",
+    "所有 training_eligible=false，不能进入正式训练库"
+  ]
+}
