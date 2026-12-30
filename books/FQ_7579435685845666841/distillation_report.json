@@ -1,0 +1,26 @@
+{
+  "book_id": "FQ_7579435685845666841",
+  "source_blob_sha": "133dd8edbe6b32a87bb11308381004a352ce7938",
+  "source_path": "fulltext/new_history_历史古代/03_大乾：开局按住女帝强行手术_7579435685845666841.txt",
+  "source_read_coverage": 1,
+  "total_chapters": 57,
+  "processed_chapters": 57,
+  "verified_chapters": 0,
+  "failed_chapters": 0,
+  "arc_count": 2,
+  "structural_cards": 57,
+  "semantic_cards": 0,
+  "conflict_count": 2,
+  "status": "completed_with_metadata_note",
+  "training_eligible": false,
+  "semantic_status": "not_run",
+  "outputs": [
+    "chapter_manifest.jsonl",
+    "chapter_cards.jsonl",
+    "arc_cards.json",
+    "story_dna.json",
+    "metadata_audit.json",
+    "distillation_report.json"
+  ],
+  "generated_at": "2026-12-30T00:00:00+08:00"
+}
