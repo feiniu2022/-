@@ -19,7 +19,8 @@
   "metadata_conflicts": [
     "catalog title differs from TXT header/source title",
     "CSV declared chapters 73 vs parsed 74",
-    "TXT header declares 74; measured UTF-16/Unicode char count recorded separately"
+    "TXT header declares 74; measured UTF-16/Unicode char count recorded separately",
+    "CSV declared chars 254483 vs TXT header declared chars 221646"
   ],
   "parser_version": "batch34-structural-v1",
   "prompt_version": "structural-only-v1",
@@ -27,5 +28,10 @@
   "independent_review_status": "pending",
   "training_eligible": false,
   "task_status": "structural_candidate",
-  "rights_status": "source_license_requires_review"
+  "rights_status": "source_license_requires_review",
+  "declared_chars_csv": 254483,
+  "declared_chars_header": 221646,
+  "measured_chars": 254483,
+  "non_whitespace_chars": 226024,
+  "source_chars": 254483
 }
