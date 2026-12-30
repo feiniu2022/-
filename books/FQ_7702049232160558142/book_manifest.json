@@ -1,0 +1,31 @@
+{
+  "schema_version": "batch30.book_manifest.v1",
+  "book_id": "FQ_7702049232160558142",
+  "title": "你一个厨子怎么混到恋综去了？",
+  "source_title": "：你一个厨子怎么混到恋综去了？",
+  "author": "：墨上人如人",
+  "source_path": "fulltext/new_urban_brain_都市脑洞/02_你一个厨子怎么混到恋综去了？_7702049232160558142.txt",
+  "source_blob_sha": "b1486869435d08fc94c5de26be1552a1d18b1942",
+  "source_chars": 308466,
+  "non_whitespace_chars": 271252,
+  "total_chapters": 127,
+  "processed_chapters": 127,
+  "failed_chapters": 0,
+  "skipped_chapters": 0,
+  "arc_count": 7,
+  "source_completion": "unknown",
+  "metadata_conflicts": [
+    {
+      "type": "character_count_method_conflict",
+      "declared_chars": 263882,
+      "measured_chars": 308466,
+      "method": "UTF-16 JS string length; non_whitespace_chars separately recorded"
+    }
+  ],
+  "rights_status": "source_license_requires_review",
+  "semantic_model_review": false,
+  "independent_review": false,
+  "human_approval": false,
+  "status": "completed_with_metadata_note_structural_only",
+  "training_eligible": false
+}
