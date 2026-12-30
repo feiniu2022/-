@@ -96,7 +96,7 @@
     {
       "ordinal": 3,
       "branch": "batch44-book03-20261230",
-      "commit": "c33f7a57e7c59ff55d2461df0b3a6e514bd8bbb0",
+      "commit": "69c09db27078e9a8c90f7489d6f9884a80bccb82",
       "book_id": "FQ_7628636985464196120",
       "catalog_title": "名义：汉东大舞台，没活米别来",
       "source_title": "名义：赵立春女婿，狙击沙瑞金",
@@ -114,19 +114,17 @@
       "source_coverage": 1,
       "chapter_manifest_lines": 588,
       "chapter_card_lines": 588,
-      "chapter_verification_lines": 0,
-      "standard_files_present": 14,
-      "standard_files_missing": [
-        "chapter_verifications.jsonl"
-      ],
+      "chapter_verification_lines": 588,
+      "standard_files_present": 15,
+      "standard_files_missing": [],
       "book_id_isolation": "passed",
       "metadata_status": "completed_with_metadata_note",
-      "verifier_status": "partial_pending_missing_verifications",
+      "verifier_status": "needs_review_metadata",
       "training_eligible": false,
       "notes": [
-        "章节清单与卡片齐全，但独立章节核验文件缺失，不能作为已核验完成",
+        "章节清单、卡片和独立核验文件均齐全（588行）；核验结果为needs_review/semantic not_run，不能当作语义质量证明",
         "标题别名、字数统计差异、连载快照均保留",
-        "需要补chapter_verifications.jsonl后再复核"
+        "结构索引/卡片，不是语义蒸馏或质量证明"
       ]
     },
     {
@@ -214,25 +212,25 @@
     "failed_chapters": 0,
     "chapter_manifest_lines": 3125,
     "chapter_card_lines": 3125,
-    "chapter_verification_lines": 2495,
-    "standard_files_present_sum": 74,
+    "chapter_verification_lines": 3083,
+    "standard_files_present_sum": 75,
     "standard_files_expected_sum": 75,
-    "books_with_all_15_standard_files": 4,
-    "books_missing_standard_files": 1,
+    "books_with_all_15_standard_files": 5,
+    "books_missing_standard_files": 0,
     "source_coverage_1_count": 5,
     "training_eligible": 0,
     "statuses": {
-      "needs_review_metadata": 3,
-      "partial_pending_missing_verifications": 1,
+      "needs_review_metadata": 4,
       "needs_review_numbering_and_title": 1
     }
   },
-  "final_status": "partial_pending",
+  "final_status": "completed_structural_audit_metadata_review",
   "final_notes": [
     "源SHA与source repo main逐一回读匹配，5/5通过。",
-    "所有已有JSON/JSONL结果的book_id均与目录book_id一致，未发现跨书污染。",
-    "书03缺chapter_verifications.jsonl，必须补齐后再视为结构验收通过。",
+    "所有JSON/JSONL结果的book_id均与目录book_id一致，未发现跨书污染。",
+    "五本均具备15项标准文件；章节manifest/cards/verifications行数分别为3125/3125/3083。",
     "所有候选均training_eligible=false；本报告不做语义质量、商业质量或人工采用判断。",
-    "书04的物理覆盖为1，但唯一章节号覆盖低是编号重置问题，不能直接等同漏章。"
+    "书04的物理覆盖为1，但唯一章节号覆盖低是编号重置问题，不能直接等同漏章。",
+    "书01/02/03/05仍保留标题或元数据备注；书04需针对编号重置与标题冲突人工复核。"
   ]
 }
