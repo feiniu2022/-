@@ -1,0 +1,51 @@
+{
+  "book_id": "FQ_7683726538491087897",
+  "catalog_title": "火影：从九尾之夜开始开挂",
+  "source_title": "火影：我靠摸尸横推忍界",
+  "source_author": "椒盐的黄豆",
+  "declared_chapters_csv": 320,
+  "declared_chapters_header": 320,
+  "parsed_chapters": 320,
+  "processed_chapters": 320,
+  "failed_chapters": 0,
+  "skipped_chapters": 0,
+  "declared_chars": 649551,
+  "measured_chars": 765580,
+  "non_whitespace_chars": 666433,
+  "source_blob_sha": "202eaa3dac2af6bac7de6a32644b1d8cd77316fc",
+  "metadata_conflicts": [
+    {
+      "type": "title_conflict",
+      "source_a": "filename/catalog:火影：从九尾之夜开始开挂",
+      "source_b": "TXT header:火影：我靠摸尸横推忍界",
+      "description": "文件名书名与TXT头书名不同，可能是改名/别名；内容源SHA一致，保留别名关系。",
+      "severity": "medium",
+      "status": "needs_review",
+      "resolution": null
+    },
+    {
+      "type": "character_count_method_conflict",
+      "declared_chars": 649551,
+      "measured_chars": 765580,
+      "non_whitespace_chars": 666433,
+      "description": "声明字数与实测口径不同，保留三种统计。",
+      "severity": "low",
+      "status": "needs_review",
+      "resolution": null
+    }
+  ],
+  "duplicate_chapter_numbers": [],
+  "missing_chapter_numbers": [],
+  "source_completion": "serial_snapshot",
+  "training_eligible": false,
+  "status": "needs_review",
+  "parser_version": "heading_regex_v2",
+  "prompt_version": "distill-v1.0-structural",
+  "source_path": "fulltext/anime_动漫衍生/01_火影：从九尾之夜开始开挂_7683726538491087897.txt",
+  "file_name": "01_火影：从九尾之夜开始开挂_7683726538491087897.txt",
+  "file_path": "fulltext/anime_动漫衍生/01_火影：从九尾之夜开始开挂_7683726538491087897.txt",
+  "chapter_coverage": 1,
+  "independent_verification": "needs_review",
+  "rights_status": "source_license_requires_review",
+  "schema_revision": "batch48-structural-v1"
+}
