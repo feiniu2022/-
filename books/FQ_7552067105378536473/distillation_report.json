@@ -48,7 +48,26 @@
       "catalog_title": "规则怪谈：无所谓，系统会出手",
       "source_title": "慈航市",
       "handling": "User rule permits renamed titles to continue structural distillation; retain both titles."
+    },
+    {
+      "type": "duplicate_chapter_number",
+      "chapter_numbers": [
+        1,
+        2,
+        3,
+        10,
+        262,
+        353
+      ]
+    },
+    {
+      "type": "missing_chapter_number",
+      "chapter_numbers": [
+        263
+      ]
     }
   ],
-  "status": "completed_with_metadata_note"
+  "status": "needs_review",
+  "review_reason": "Duplicate chapter numbers and missing chapter 263 require independent verification; all physical headings were indexed but normalized chapter continuity is unresolved.",
+  "needs_review": true
 }
