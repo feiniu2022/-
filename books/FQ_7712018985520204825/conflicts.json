@@ -1,0 +1,22 @@
+{
+  "book_id": "FQ_7712018985520204825",
+  "conflicts": [
+    {
+      "type": "title_conflict",
+      "catalog_title": "少女暴君的奴隶",
+      "source_title": "身为魔术师在魔法世界坑蒙拐骗",
+      "description": "CSV/file title differs from TXT header; likely renamed/alias, retained for audit.",
+      "status": "needs_review",
+      "resolution": "probable_alias_not_confirmed"
+    },
+    {
+      "type": "character_count_method_conflict",
+      "declared_chars": 379530,
+      "measured_chars": 415853,
+      "non_whitespace_chars": 385326,
+      "status": "record_only"
+    }
+  ],
+  "status": "needs_review",
+  "training_eligible": false
+}

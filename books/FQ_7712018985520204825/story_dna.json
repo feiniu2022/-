@@ -1,0 +1,51 @@
+{
+  "book_id": "FQ_7712018985520204825",
+  "title": "少女暴君的奴隶",
+  "source_title": "身为魔术师在魔法世界坑蒙拐骗",
+  "author": "矢禾",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_west_西方奇幻/05_少女暴君的奴隶_7712018985520204825.txt",
+    "blob_sha": "472e96d3a9a34be8c60e15308d591c4520e6403a"
+  },
+  "version": "batch56-book05-20261230",
+  "training_eligible": false,
+  "core_hook": "三流魔术师以魔术、契约与信息差在剑与魔法世界取得主动权",
+  "genre": "西方奇幻",
+  "reader_promise": [
+    "学院与剑魔法成长",
+    "契约能力与智谋反转",
+    "群像和慢热推进"
+  ],
+  "protagonist_initial_state": "缺乏契约反应的异世界底层/奴隶处境",
+  "world_rules": [
+    "一人通常只能使用一种契约魔法",
+    "魔法依赖契约书"
+  ],
+  "escalation_path": [
+    "生存与身份",
+    "学院与契约",
+    "能力边界与舞台化博弈"
+  ],
+  "serial_status": "连载",
+  "source_completion": "serial_snapshot",
+  "source_coverage": 1,
+  "confidence": 0.35,
+  "distillation_mode": "structural_index_only",
+  "semantic_status": "pending_independent_review",
+  "source_refs": [
+    {
+      "chapter_no": 1,
+      "chapter_id": "FQ_7712018985520204825_CH_0001"
+    },
+    {
+      "chapter_no": 2,
+      "chapter_id": "FQ_7712018985520204825_CH_0002"
+    },
+    {
+      "chapter_no": 3,
+      "chapter_id": "FQ_7712018985520204825_CH_0003"
+    }
+  ]
+}

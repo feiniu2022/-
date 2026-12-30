@@ -1,0 +1,48 @@
+{
+  "book_id": "FQ_7712018985520204825",
+  "title": "少女暴君的奴隶",
+  "source_title": "身为魔术师在魔法世界坑蒙拐骗",
+  "author": "矢禾",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/read_west_西方奇幻/05_少女暴君的奴隶_7712018985520204825.txt",
+    "blob_sha": "472e96d3a9a34be8c60e15308d591c4520e6403a"
+  },
+  "version": "batch56-book05-20261230",
+  "training_eligible": false,
+  "catalog_title": "少女暴君的奴隶",
+  "source_title_from_header": "身为魔术师在魔法世界坑蒙拐骗",
+  "source_author": "矢禾",
+  "declared_chapters_csv": 103,
+  "declared_chapters_header": 103,
+  "parsed_chapters": 103,
+  "processed_chapters": 103,
+  "failed_chapters": 0,
+  "skipped_chapters": 0,
+  "declared_chars": 379530,
+  "measured_chars": 415853,
+  "non_whitespace_chars": 385326,
+  "metadata_conflicts": [
+    {
+      "type": "title_conflict",
+      "catalog_title": "少女暴君的奴隶",
+      "source_title": "身为魔术师在魔法世界坑蒙拐骗",
+      "description": "CSV/file title differs from TXT header; likely renamed/alias, retained for audit.",
+      "status": "needs_review",
+      "resolution": "probable_alias_not_confirmed"
+    },
+    {
+      "type": "character_count_method_conflict",
+      "declared_chars": 379530,
+      "measured_chars": 415853,
+      "non_whitespace_chars": 385326,
+      "status": "record_only"
+    }
+  ],
+  "identity_resolution": "probable_alias",
+  "source_completion": "serial_snapshot",
+  "status": "completed_with_metadata_note",
+  "source_coverage": 1,
+  "semantic_status": "not_run"
+}
