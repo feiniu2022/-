@@ -1,0 +1,24 @@
+[
+  {
+    "conflict_id": "FQ_7648089735000230937_CONFLICT_001",
+    "book_id": "FQ_7648089735000230937",
+    "conflict_type": "title_alias",
+    "source_a": "header_or_filename",
+    "source_b": "parsed_body",
+    "description": "{\"type\":\"title_alias\",\"requested_title\":\"国考上岸，什么叫我考进了哪都通\",\"source_title\":\"考编上岸，你说我考上了哪都通\",\"resolution\":\"保留双标题；正文结构一致性待人工确认\"}",
+    "severity": "medium",
+    "status": "needs_review",
+    "resolution": null
+  },
+  {
+    "conflict_id": "FQ_7648089735000230937_CONFLICT_002",
+    "book_id": "FQ_7648089735000230937",
+    "conflict_type": "duplicate_chapter_number",
+    "source_a": "header_or_filename",
+    "source_b": "parsed_body",
+    "description": "{\"type\":\"duplicate_chapter_number\",\"numbers\":[86,186],\"resolution\":\"保留物理章节并使用occurrence后缀\"}",
+    "severity": "medium",
+    "status": "needs_review",
+    "resolution": null
+  }
+]
