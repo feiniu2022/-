@@ -1,0 +1,40 @@
+{
+  "book_id": "FQ_7357660681379793982",
+  "status": "candidate",
+  "training_eligible": false,
+  "events": [
+    {
+      "event_id": "FQ_7357660681379793982_EV_001",
+      "event_time": "开篇",
+      "event_description": "全民被置入航海求生游戏，主角恢复行动能力并接触航海日志。",
+      "participating_characters": [
+        "杨逸"
+      ],
+      "consequences": [
+        "进入海上求生规则体系"
+      ],
+      "source_refs": [
+        "FQ_7357660681379793982_CH_0001"
+      ],
+      "confidence": 0.35
+    },
+    {
+      "event_id": "FQ_7357660681379793982_EV_002",
+      "event_time": "待核验",
+      "event_description": "主角取得或使用幽灵船梦魇号相关资源。",
+      "participating_characters": [
+        "杨逸"
+      ],
+      "consequences": [
+        "开启航海与升级主线"
+      ],
+      "source_refs": [
+        "FQ_7357660681379793982_CH_0002"
+      ],
+      "confidence": 0.2
+    }
+  ],
+  "notes": [
+    "仅保留抽象事件，不推断最终结局。"
+  ]
+}

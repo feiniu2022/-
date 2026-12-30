@@ -1,0 +1,51 @@
+{
+  "book_id": "FQ_7357660681379793982",
+  "status": "candidate",
+  "training_eligible": false,
+  "characters": [
+    {
+      "character_id": "FQ_7357660681379793982_CHAR_001",
+      "name": "杨逸",
+      "role": "protagonist",
+      "goals": [
+        "求生",
+        "探索航海游戏"
+      ],
+      "fears": [],
+      "beliefs": [],
+      "misbeliefs": [],
+      "abilities": [
+        "钢铁意志（源章节索引未独立核验）"
+      ],
+      "limitations": [],
+      "relationships": [],
+      "knowledge_scope": "仅当前章节已公开信息",
+      "state_changes": [],
+      "source_refs": [
+        "FQ_7357660681379793982_CH_0001"
+      ],
+      "confidence": 0.35
+    },
+    {
+      "character_id": "FQ_7357660681379793982_CHAR_002",
+      "name": "苏娜",
+      "role": "supporting_character",
+      "goals": [],
+      "fears": [],
+      "beliefs": [],
+      "misbeliefs": [],
+      "abilities": [],
+      "limitations": [],
+      "relationships": [],
+      "knowledge_scope": "待核验",
+      "state_changes": [],
+      "source_refs": [
+        "FQ_7357660681379793982_CH_0001"
+      ],
+      "confidence": 0.2
+    }
+  ],
+  "notes": [
+    "本文件为结构候选；未从整书自动推断人物弧线，需独立语义核验。"
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "book_id": "FQ_7357660681379793982",
+  "status": "candidate",
+  "training_eligible": false,
+  "items": [
+    {
+      "foreshadow_id": "FQ_7357660681379793982_FS_001",
+      "planted_at": "FQ_7357660681379793982_CH_0001",
+      "planted_content": "黑雾追逐与海上生存规则",
+      "expected_function": "形成持续外部压力并限制停留",
+      "resolved_at": null,
+      "resolution": null,
+      "status": "planted_unverified",
+      "source_refs": [
+        "FQ_7357660681379793982_CH_0001"
+      ],
+      "confidence": 0.35
+    },
+    {
+      "foreshadow_id": "FQ_7357660681379793982_FS_002",
+      "planted_at": "FQ_7357660681379793982_CH_0001",
+      "planted_content": "航海日志规则与遗物体系",
+      "expected_function": "支撑后续资源、能力和世界规则展开",
+      "resolved_at": null,
+      "resolution": null,
+      "status": "planted_unverified",
+      "source_refs": [
+        "FQ_7357660681379793982_CH_0001"
+      ],
+      "confidence": 0.3
+    }
+  ],
+  "notes": [
+    "未对后续章节做语义回读，不能标记为已回收。"
+  ]
+}
