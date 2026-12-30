@@ -1,0 +1,19 @@
+{
+  "schema_version": "batch32.identity_validation.v1",
+  "book_id": "FQ_7461461906209917976",
+  "catalog_title": "既然重生，那就摆烂吧",
+  "source_title": "既然重生，那就摆烂吧",
+  "source_author": "纸壳狗",
+  "title_match": true,
+  "author_match": true,
+  "source_path": "fulltext/new_urban_daily_都市日常/10_既然重生，那就摆烂吧_7461461906209917976.txt",
+  "source_blob_sha": "bdbf7931387fb345fd02fed3d3c88febe160faf5",
+  "status": "confirmed_identity_with_metadata_note",
+  "confidence": 1,
+  "metadata_conflicts": [
+    "CSV/header declared chapter count 54 but 53 chapter headings parsed (numbering 0-52); source is a serial snapshot.",
+    "TXT header declared chars 234499 vs CSV/measured UTF-16 chars 276574."
+  ],
+  "rights_status": "source_license_requires_review",
+  "training_eligible": false
+}
