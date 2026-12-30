@@ -1,0 +1,32 @@
+{
+  "book_id": "FQ_7694869945712135193",
+  "catalog_title": "装纯，每晚都有人发狠想她",
+  "source_title": "装纯，每晚都有人发狠想她",
+  "source_author": "碧优",
+  "declared_chapters_csv": 159,
+  "downloaded_chapters": 157,
+  "parsed_chapters": 157,
+  "processed_chapters": 157,
+  "failed_chapters": 0,
+  "declared_chars": null,
+  "measured_chars": 337364,
+  "non_whitespace_chars": 327226,
+  "metadata_conflicts": [
+    {
+      "type": "source_incomplete",
+      "severity": "high",
+      "description": "来源目录声明159章、下载157章且complete=false；当前文件仅代表不完整快照。",
+      "status": "needs_review"
+    },
+    {
+      "type": "catalog_chapter_count_outdated",
+      "severity": "medium",
+      "description": "CSV declared 159 vs parsed 157;以正文解析值记录，未补写缺失章节。",
+      "status": "needs_review"
+    }
+  ],
+  "source_completion": "incomplete_snapshot",
+  "training_eligible": false,
+  "status": "needs_review",
+  "source_sha": "f69589a86f9fd2f0557d0b6f054db0311e05963a"
+}
