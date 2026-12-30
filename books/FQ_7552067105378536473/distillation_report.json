@@ -1,0 +1,54 @@
+{
+  "book_id": "FQ_7552067105378536473",
+  "title": "规则怪谈：无所谓，系统会出手",
+  "source_title": "慈航市",
+  "source_sha256": "3f90419eecebb052449a1bc645b33e392d80e838",
+  "method": "structural-index-only",
+  "semantic_status": "not_run",
+  "semantic_verified": false,
+  "human_approved": false,
+  "training_eligible": false,
+  "physical_chapters": 467,
+  "unique_chapters": 457,
+  "failed_chapters": 0,
+  "chapter_coverage": 1,
+  "arc_count": 16,
+  "duplicate_chapter_numbers": [
+    {
+      "chapter_no": 1,
+      "occurrences": 4
+    },
+    {
+      "chapter_no": 2,
+      "occurrences": 4
+    },
+    {
+      "chapter_no": 3,
+      "occurrences": 2
+    },
+    {
+      "chapter_no": 10,
+      "occurrences": 2
+    },
+    {
+      "chapter_no": 262,
+      "occurrences": 2
+    },
+    {
+      "chapter_no": 353,
+      "occurrences": 2
+    }
+  ],
+  "missing_chapter_numbers": [
+    263
+  ],
+  "metadata_conflicts": [
+    {
+      "type": "title_conflict",
+      "catalog_title": "规则怪谈：无所谓，系统会出手",
+      "source_title": "慈航市",
+      "handling": "User rule permits renamed titles to continue structural distillation; retain both titles."
+    }
+  ],
+  "status": "completed_with_metadata_note"
+}
