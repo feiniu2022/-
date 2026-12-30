@@ -1,0 +1,19 @@
+{
+  "book_id": "FQ_7714756471409675289",
+  "status": "completed_with_metadata_note_structural_only",
+  "parsed_chapters": 85,
+  "processed_chapters": 85,
+  "failed_chapters": 0,
+  "chapter_cards": 85,
+  "arc_cards": 9,
+  "source_coverage": 1,
+  "semantic_status": "not_run",
+  "independent_verification": "pending",
+  "human_approval": "pending",
+  "training_eligible": false,
+  "source_blob_sha": "d2da540db0ceea03866a9077bbdb8cea7525123a",
+  "metadata_conflicts": [
+    "CSV declared 81 vs TXT header/strict parsed 85",
+    "TXT header declared chars 254399 vs measured UTF-16 source chars 317087"
+  ]
+}
