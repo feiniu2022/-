@@ -1,0 +1,27 @@
+{
+  "book_id": "FQ_7710735295376804926",
+  "conflicts": [
+    {
+      "conflict_id": "FQ_7710735295376804926_CONFLICT_001",
+      "type": "catalog_chapter_count_outdated",
+      "declared_chapters_csv": 75,
+      "declared_chapters_header": 76,
+      "parsed_chapters": 76,
+      "description": "CSV目录值为75，正文标题严格解析为76；以正文解析为处理依据，保留CSV旧值。",
+      "status": "recorded_needs_review",
+      "resolution": null
+    },
+    {
+      "conflict_id": "FQ_7710735295376804926_CONFLICT_002",
+      "type": "character_count_method_conflict",
+      "declared_chars_header": 180052,
+      "measured_chars": 202024,
+      "non_whitespace_chars": 184736,
+      "description": "TXT头字数与文件字符统计口径不同。",
+      "status": "recorded_needs_review",
+      "resolution": null
+    }
+  ],
+  "status": "needs_review",
+  "training_eligible": false
+}
