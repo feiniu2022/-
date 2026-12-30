@@ -1,0 +1,182 @@
+{
+  "batch_id": "batch53",
+  "verification_branch": "batch53-verification-20261230",
+  "created_at": "2026-12-30T00:00:00Z",
+  "verification_mode": "read_only_independent_structural_audit",
+  "rules": {
+    "no_book_card_modification": true,
+    "semantic_independent_required": true,
+    "human_approval_required": true,
+    "training_promotion_requires_both": true
+  },
+  "books": [
+    {
+      "book_id": "FQ_7697291286692252697",
+      "title": "中奖一个亿，我回县城享受人生！",
+      "branch": "batch53-book01-20261230",
+      "head": "4aec28e501fe37e2c3467989927275204a8f67f3",
+      "expected": 180,
+      "source_sha": "b3f9abff81101af51698f64bb340bc37fee02a7f",
+      "manifest": 180,
+      "cards": 180,
+      "verifications": 180,
+      "arcs": 18,
+      "source_sha_match": true,
+      "metadata_conflicts": [
+        "catalog_chapter_count_outdated: CSV 179 vs header/parsed 180",
+        "character_count_method_conflict: declared 373253 vs measured 459622"
+      ],
+      "missing": [],
+      "duplicates": [],
+      "standard_files": 15,
+      "semantic_independent": 0,
+      "human_approved": 0,
+      "training_eligible": false,
+      "status": "needs_review_structural_only",
+      "blockers": [
+        "chapter_verifications all pending",
+        "metadata count/character conflict"
+      ]
+    },
+    {
+      "book_id": "FQ_7697566047599086654",
+      "title": "崩铁：寰宇最坚定命途行者",
+      "branch": "batch53-book02-20261230",
+      "head": "1ab0a89a7bfb8f634bda1d8c12a426c43e0bbbd1",
+      "expected": 211,
+      "source_sha": "f75f5d20b086db0e59e18da1d81ccaf102628ca1",
+      "manifest": 211,
+      "cards": 211,
+      "verifications": 211,
+      "arcs": 22,
+      "source_sha_match": true,
+      "metadata_conflicts": [
+        "catalog_chapter_count_outdated: CSV 208 vs downloaded/header/parsed 211"
+      ],
+      "missing": [],
+      "duplicates": [],
+      "standard_files": 15,
+      "semantic_independent": 0,
+      "human_approved": 0,
+      "training_eligible": false,
+      "status": "needs_review_structural_only",
+      "blockers": [
+        "chapter_verifications all pending",
+        "metadata count conflict"
+      ]
+    },
+    {
+      "book_id": "FQ_7697667630110362686",
+      "title": "穿越乱世，每天刷新十精兵！",
+      "branch": "batch53-book03-20261230",
+      "head": "ec8b8d534c1286717c6c570b0d5321ac32d5acbb",
+      "expected": 196,
+      "source_sha": "950947161346be0bfeae1bea598f63b22e9bbf33",
+      "manifest": 196,
+      "cards": 196,
+      "verifications": 196,
+      "arcs": 7,
+      "source_sha_match": true,
+      "metadata_conflicts": [
+        "title_conflict: catalog 《穿越乱世，每天刷新十精兵！》 vs source 《乱世？跟我的十万背嵬军说去吧》"
+      ],
+      "missing": [],
+      "duplicates": [],
+      "standard_files": 15,
+      "semantic_independent": 0,
+      "human_approved": 0,
+      "training_eligible": false,
+      "status": "needs_review_structural_only",
+      "blockers": [
+        "chapter_verifications all pending",
+        "title identity conflict"
+      ]
+    },
+    {
+      "book_id": "FQ_7697833578637298712",
+      "title": "全民求生：我，虫母？生崽崽？",
+      "branch": "batch53-book04-20261230",
+      "head": "c8abda4f9f7359390b694a9df9a81918d303168c",
+      "expected": 188,
+      "source_sha": "8f4664004cb23ea9a4ff0ef071cafc194aa74090",
+      "manifest": 188,
+      "cards": 188,
+      "verifications": 188,
+      "arcs": 7,
+      "source_sha_match": true,
+      "metadata_conflicts": [
+        "catalog_chapter_count_outdated: CSV 186 vs header/parsed 188",
+        "character_count_method_conflict: declared 417558 vs measured 508014"
+      ],
+      "missing": [],
+      "duplicates": [],
+      "standard_files": 15,
+      "semantic_independent": 0,
+      "human_approved": 0,
+      "training_eligible": false,
+      "status": "needs_review_structural_only",
+      "blockers": [
+        "chapter_verifications all pending",
+        "metadata count/character conflict"
+      ]
+    },
+    {
+      "book_id": "FQ_7698098514349280280",
+      "title": "法医开局，验尸发现女明星男儿身",
+      "branch": "batch53-book05-20261230",
+      "head": "3ff9f26a02b8c25a9ae44eba4de28334bd35b3ff",
+      "expected": 231,
+      "source_sha": "d14f2150fb0e518d0efa75aefa9986bc40a75d1f",
+      "manifest": 231,
+      "cards": 231,
+      "verifications": 231,
+      "arcs": 24,
+      "source_sha_match": true,
+      "metadata_conflicts": [
+        "title_conflict: catalog 《法医开局，验尸发现女明星男儿身》 vs source 《病理学博士，开局验出惊天大案》",
+        "catalog_chapter_count_outdated: CSV 228 vs header/parsed 231"
+      ],
+      "missing": [],
+      "duplicates": [],
+      "standard_files": 15,
+      "semantic_independent": 0,
+      "human_approved": 0,
+      "training_eligible": false,
+      "status": "needs_review_structural_only",
+      "blockers": [
+        "chapter_verifications all pending",
+        "title identity conflict",
+        "metadata count conflict",
+        "source license requires review"
+      ]
+    }
+  ],
+  "totals": {
+    "books": 5,
+    "expected_chapters": 1006,
+    "manifest_chapters": 1006,
+    "chapter_cards": 1006,
+    "chapter_verifications": 1006,
+    "arcs": 78,
+    "chapter_coverage": 1,
+    "failed_chapters": 0,
+    "missing_chapters": 0,
+    "duplicate_chapter_numbers": 0,
+    "source_sha_matches": 5,
+    "source_sha_mismatches": 0,
+    "standard_files_expected": 15,
+    "standard_files_present": 75,
+    "semantic_independent_verified": 0,
+    "human_approved": 0,
+    "training_eligible": 0,
+    "metadata_conflict_books": 5,
+    "global_status": "needs_review_structural_only"
+  },
+  "blockers": [
+    "All 1006 chapter_verifications are pending; no independent semantic verification was executed in this read-only audit.",
+    "Every book has at least one metadata conflict; book03 and book05 have catalog/source title conflicts.",
+    "No book is eligible for training or promotion; semantic independent verification and human approval remain zero.",
+    "Book05 metadata audit additionally marks source license as requiring review."
+  ],
+  "conclusion": "Structural artifacts are traceable and complete for all five books: 1006/1006 manifests, cards, and verification records; all chapter numbers are unique and contiguous; all source SHA values match expected. This does not constitute semantic verification or training readiness."
+}
