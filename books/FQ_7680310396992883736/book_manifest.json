@@ -1,0 +1,45 @@
+{
+  "book_id": "FQ_7680310396992883736",
+  "catalog_title": "痞子兵王在都市",
+  "source_title": "痞子兵王在都市",
+  "source_author": "砚中书海",
+  "declared_chapters_csv": 90,
+  "declared_chapters_header": 90,
+  "parsed_chapters": 90,
+  "processed_chapters": 90,
+  "failed_chapters": 0,
+  "duplicate_chapters": [],
+  "missing_chapters": [],
+  "declared_chars_csv": 301358,
+  "declared_chars_header": 249100,
+  "measured_chars": 301358,
+  "non_whitespace_chars": 253587,
+  "source_completion": "complete_snapshot",
+  "source_status": "完结",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "path": "fulltext/new_war_都市战神/05_痞子兵王在都市_7680310396992883736.txt",
+    "ref": "main",
+    "source_blob_sha": "d9b3634db26417765fef07b3503d0f0c4a4f4ba4"
+  },
+  "metadata_conflicts": [
+    {
+      "type": "character_count_method_conflict",
+      "description": "TXT header declared chars 249100 differs from CSV declared chars 301358 and measured chars 301358.",
+      "declared_chars_header": 249100,
+      "declared_chars_csv": 301358,
+      "measured_chars": 301358,
+      "status": "metadata_note"
+    }
+  ],
+  "title_aliases": [],
+  "parser_version": "heading_regex_v1",
+  "prompt_version": "structural-index-v1",
+  "semantic_status": "not_run",
+  "independent_verified": false,
+  "human_approved": false,
+  "training_eligible": false,
+  "rights_status": "source_license_requires_review",
+  "status": "completed_with_metadata_note_structural_only",
+  "source_read_coverage": 1
+}

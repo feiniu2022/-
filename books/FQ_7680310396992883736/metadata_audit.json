@@ -1,0 +1,32 @@
+{
+  "book_id": "FQ_7680310396992883736",
+  "catalog_title": "痞子兵王在都市",
+  "source_title": "痞子兵王在都市",
+  "author": "砚中书海",
+  "declared_chapters_csv": 90,
+  "declared_chapters_header": 90,
+  "parsed_chapters": 90,
+  "processed_chapters": 90,
+  "failed_chapters": 0,
+  "declared_chars_csv": 301358,
+  "declared_chars_header": 249100,
+  "measured_chars": 301358,
+  "non_whitespace_chars": 253587,
+  "metadata_conflicts": [
+    {
+      "type": "character_count_method_conflict",
+      "description": "TXT header declared chars 249100 differs from CSV declared chars 301358 and measured chars 301358.",
+      "declared_chars_header": 249100,
+      "declared_chars_csv": 301358,
+      "measured_chars": 301358,
+      "status": "metadata_note"
+    }
+  ],
+  "source_completion": "complete_snapshot",
+  "title_aliases": [],
+  "chapter_number_gaps": [],
+  "duplicate_chapter_numbers": [],
+  "source_blob_sha": "d9b3634db26417765fef07b3503d0f0c4a4f4ba4",
+  "training_eligible": false,
+  "status": "completed_with_metadata_note_structural_only"
+}
