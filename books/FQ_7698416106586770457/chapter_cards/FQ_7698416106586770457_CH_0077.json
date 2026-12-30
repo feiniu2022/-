@@ -1,0 +1,60 @@
+{
+  "book_id": "FQ_7698416106586770457",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "path": "fulltext/new_urban_brain_都市脑洞/09_我一客栈老板，你让我上恋综？_7698416106586770457.txt",
+    "source_blob_sha": "2a2ea70cb3bac5bab71d88d051e6f0c4475c6578"
+  },
+  "version": "distill-v1.0-candidate",
+  "visibility": "unknown",
+  "confidence": 0.35,
+  "chapter_id": "FQ_7698416106586770457_CH_0077",
+  "chapter_no": "77",
+  "chapter_title": "许老师，你这豆角保熟吗？",
+  "source_refs": [
+    {
+      "start_offset": 238180,
+      "end_offset": 241825,
+      "char_count": 3645
+    }
+  ],
+  "chapter_goal": "推进恋综共同生活与主角双重身份主线，形成当章可见的关系或节目状态变化。",
+  "protagonist_desire": "维持低调、保护“孤舟/逆水”身份，同时保住客栈日常与个人选择权。",
+  "protagonist_choice": "在节目安排、日常经营或关系互动中选择低调应对或主动照顾关键人物；需独立核验具体动作。",
+  "obstacle": "节目规则、直播曝光、身份风险或人物之间的误读与竞争。",
+  "opposing_force": [
+    "节目机制",
+    "公众关注",
+    "身份暴露风险"
+  ],
+  "actions": [
+    "围绕章节标题信号“许老师，你这豆角保熟吗？”发生一组可观察行动"
+  ],
+  "reactions": [
+    "同住嘉宾、节目组或观众对行动产生反应"
+  ],
+  "turning_point": "当章互动改变了至少一项关系、曝光度或节目任务状态。",
+  "gain": "获得关系推进、节目反馈或日常资源中的一项。",
+  "cost": "增加曝光、消耗时间精力或提高双马甲暴露风险中的一项。",
+  "relationship_changes": [
+    "主角与主要女嘉宾/同住嘉宾的互动距离发生变化（待核验）"
+  ],
+  "information_changes": [
+    "读者获得当章标题所指向的节目或关系信息"
+  ],
+  "character_state_changes": [
+    "主角保持低调策略；关键人物对其评价可能更新（待核验）"
+  ],
+  "foreshadowing_created": [],
+  "foreshadowing_resolved": [],
+  "world_rules_used": [
+    "恋综直播与任务规则",
+    "双重创作者马甲设定"
+  ],
+  "ending_change": "章末留下下一次节目安排、关系选择或身份风险压力。",
+  "next_pressure": "下一章需处理新的节目任务、关系回应或曝光后果。",
+  "unresolved_questions": [
+    "标题信号对应的具体因果链需对照正文复核"
+  ],
+  "distillation_status": "structural_candidate_needs_revision"
+}

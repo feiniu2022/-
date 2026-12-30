@@ -1,0 +1,41 @@
+{
+  "book_id": "FQ_7698416106586770457",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "path": "fulltext/new_urban_brain_都市脑洞/09_我一客栈老板，你让我上恋综？_7698416106586770457.txt",
+    "source_blob_sha": "2a2ea70cb3bac5bab71d88d051e6f0c4475c6578"
+  },
+  "version": "distill-v1.0-candidate",
+  "visibility": "unknown",
+  "confidence": 0.35,
+  "items": [
+    {
+      "foreshadow_id": "F001",
+      "planted_at": "CH_0001",
+      "planted_content": "双重创作者身份存在暴露风险",
+      "expected_function": "驱动主角参加节目并维持低调策略",
+      "resolved_at": null,
+      "resolution": null,
+      "status": "open",
+      "source_refs": [
+        "CH_0001"
+      ],
+      "confidence": 0.8
+    },
+    {
+      "foreshadow_id": "F002",
+      "planted_at": "CH_0001",
+      "planted_content": "主角与主要女嘉宾的身份/兴趣交集",
+      "expected_function": "推动关系与公开反差",
+      "resolved_at": null,
+      "resolution": null,
+      "status": "open_or_serial",
+      "source_refs": [
+        "简介",
+        "CH_0001"
+      ],
+      "confidence": 0.5
+    }
+  ],
+  "status": "partial_structural_candidate"
+}

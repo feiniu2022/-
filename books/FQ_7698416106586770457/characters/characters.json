@@ -1,0 +1,74 @@
+{
+  "book_id": "FQ_7698416106586770457",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "path": "fulltext/new_urban_brain_都市脑洞/09_我一客栈老板，你让我上恋综？_7698416106586770457.txt",
+    "source_blob_sha": "2a2ea70cb3bac5bab71d88d051e6f0c4475c6578"
+  },
+  "version": "distill-v1.0-candidate",
+  "visibility": "unknown",
+  "confidence": 0.35,
+  "characters": [
+    {
+      "character_id": "protagonist",
+      "name": "陆行舟",
+      "role": "主角/客栈老板/双马甲创作者",
+      "goals": [
+        "保持清静",
+        "经营客栈",
+        "避免身份暴露"
+      ],
+      "fears": [
+        "双马甲被公开",
+        "失去个人选择权"
+      ],
+      "knowledge_scope": [
+        "自有身份与创作能力"
+      ],
+      "state_changes": [],
+      "source_refs": [
+        "简介",
+        "第1章"
+      ],
+      "confidence": 0.8
+    },
+    {
+      "character_id": "friend_zhouye",
+      "name": "周野",
+      "role": "发小/节目推动者",
+      "goals": [
+        "完成恋综节目"
+      ],
+      "fears": [
+        "节目缺少合适男嘉宾"
+      ],
+      "knowledge_scope": [
+        "主角部分身份秘密"
+      ],
+      "state_changes": [],
+      "source_refs": [
+        "简介",
+        "第1章"
+      ],
+      "confidence": 0.7
+    },
+    {
+      "character_id": "female_lead",
+      "name": "顾晚棠",
+      "role": "主要女嘉宾",
+      "goals": [
+        "参与节目并建立真实互动（待核验）"
+      ],
+      "fears": [],
+      "knowledge_scope": [
+        "对创作者马甲有兴趣（待核验）"
+      ],
+      "state_changes": [],
+      "source_refs": [
+        "简介"
+      ],
+      "confidence": 0.5
+    }
+  ],
+  "status": "partial_structural_candidate"
+}

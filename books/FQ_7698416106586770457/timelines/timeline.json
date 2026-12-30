@@ -1,0 +1,62 @@
+{
+  "book_id": "FQ_7698416106586770457",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "path": "fulltext/new_urban_brain_都市脑洞/09_我一客栈老板，你让我上恋综？_7698416106586770457.txt",
+    "source_blob_sha": "2a2ea70cb3bac5bab71d88d051e6f0c4475c6578"
+  },
+  "version": "distill-v1.0-candidate",
+  "visibility": "unknown",
+  "confidence": 0.35,
+  "events": [
+    {
+      "event_id": "E001",
+      "event_time": "穿越后",
+      "description": "主角继承并经营客栈，建立创作者马甲",
+      "participating_characters": [
+        "protagonist"
+      ],
+      "consequences": [
+        "形成身份隐瞒主线"
+      ],
+      "source_refs": [
+        "简介",
+        "第1章"
+      ],
+      "confidence": 0.8
+    },
+    {
+      "event_id": "E002",
+      "event_time": "故事开端",
+      "description": "发小以身份风险促使主角参加恋综",
+      "participating_characters": [
+        "protagonist",
+        "friend_zhouye"
+      ],
+      "consequences": [
+        "节目共同生活开始"
+      ],
+      "source_refs": [
+        "第1章"
+      ],
+      "confidence": 0.8
+    },
+    {
+      "event_id": "E003",
+      "event_time": "连载快照",
+      "description": "恋综录制推进并产生关系与曝光变化",
+      "participating_characters": [
+        "protagonist",
+        "female_lead"
+      ],
+      "consequences": [
+        "后续状态待核验"
+      ],
+      "source_refs": [
+        "CH_0002-CH_0099"
+      ],
+      "confidence": 0.4
+    }
+  ],
+  "status": "partial_structural_candidate"
+}

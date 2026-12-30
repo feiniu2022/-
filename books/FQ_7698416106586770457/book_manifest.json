@@ -1,0 +1,34 @@
+{
+  "book_id": "FQ_7698416106586770457",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "path": "fulltext/new_urban_brain_都市脑洞/09_我一客栈老板，你让我上恋综？_7698416106586770457.txt",
+    "source_blob_sha": "2a2ea70cb3bac5bab71d88d051e6f0c4475c6578"
+  },
+  "version": "distill-v1.0-candidate",
+  "visibility": "unknown",
+  "confidence": 0.35,
+  "title": "我一客栈老板，你让我上恋综？",
+  "author": "那是夏末",
+  "catalog_title": "我一客栈老板，你让我上恋综？",
+  "declared_chapters_csv": 96,
+  "declared_chapters_header": 99,
+  "parsed_chapters_physical": 99,
+  "parsed_chapters_unique": 98,
+  "processed_chapters": 99,
+  "failed_chapters": 0,
+  "duplicate_chapter_numbers": [
+    "47"
+  ],
+  "missing_chapter_numbers": [
+    48
+  ],
+  "declared_chars": 260988,
+  "measured_chars": 316411,
+  "non_whitespace_chars": 266976,
+  "source_completion": "serial_snapshot",
+  "status": "needs_review",
+  "training_eligible": false,
+  "human_approved": false,
+  "generated_at": "2026-12-30T23:32:52.116Z"
+}

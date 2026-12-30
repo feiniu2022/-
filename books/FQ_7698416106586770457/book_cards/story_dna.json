@@ -1,0 +1,55 @@
+{
+  "book_id": "FQ_7698416106586770457",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "path": "fulltext/new_urban_brain_都市脑洞/09_我一客栈老板，你让我上恋综？_7698416106586770457.txt",
+    "source_blob_sha": "2a2ea70cb3bac5bab71d88d051e6f0c4475c6578"
+  },
+  "version": "distill-v1.0-candidate",
+  "visibility": "unknown",
+  "confidence": 0.35,
+  "title": "我一客栈老板，你让我上恋综？",
+  "genre": "都市脑洞/轻文娱/恋综",
+  "reader_promise": "轻松日常互动中逐步推进关系，并以双马甲身份风险制造公开反差",
+  "protagonist_initial_state": "穿越后经营客栈、隐藏两重创作者身份",
+  "protagonist_terminal_state": "未知，连载快照不推断",
+  "main_conflict": "个人清静与节目曝光、身份暴露之间的冲突",
+  "world_rules": [
+    "平行世界文娱创作",
+    "恋综直播与任务",
+    "双马甲身份"
+  ],
+  "escalation_ladder": [
+    "被迫参演",
+    "共同生活",
+    "关系升温",
+    "才艺曝光",
+    "身份风险"
+  ],
+  "major_character_arcs": [
+    "主角在低调与主动选择之间变化",
+    "主要女嘉宾从疏离到主动互动（待核验）"
+  ],
+  "foreshadowing_system": [
+    "双马甲暴露风险"
+  ],
+  "payoff_loop": [
+    "日常技能展示→观众/嘉宾反应→关系或曝光变化"
+  ],
+  "emotion_curve": "轻松日常为主，穿插身份风险与关系推进",
+  "chapter_progression_rule": "每章应产生至少一项可见关系、任务或曝光变化",
+  "hook_rule": "章末以新任务、关系回应或身份压力推动下一章",
+  "style_abstract_rules": [
+    "轻松对话",
+    "生活化场景",
+    "直播弹幕作为外部反馈",
+    "避免复刻原句"
+  ],
+  "failure_modes": [
+    "结构候选尚未独立核验",
+    "不得将标题推断当作正文事实"
+  ],
+  "source_coverage": 1,
+  "status": "partial_structural_candidate",
+  "training_eligible": false
+}

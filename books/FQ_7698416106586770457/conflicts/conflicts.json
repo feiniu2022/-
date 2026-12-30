@@ -1,0 +1,34 @@
+{
+  "book_id": "FQ_7698416106586770457",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "path": "fulltext/new_urban_brain_都市脑洞/09_我一客栈老板，你让我上恋综？_7698416106586770457.txt",
+    "source_blob_sha": "2a2ea70cb3bac5bab71d88d051e6f0c4475c6578"
+  },
+  "version": "distill-v1.0-candidate",
+  "visibility": "unknown",
+  "confidence": 0.35,
+  "items": [
+    {
+      "conflict_id": "C001",
+      "conflict_type": "catalog_chapter_count_outdated",
+      "source_a": "download_summary.csv:96",
+      "source_b": "TXT parsed headings:99",
+      "description": "声明章节数与正文章节标题数量不一致",
+      "severity": "medium",
+      "status": "needs_review",
+      "resolution": null
+    },
+    {
+      "conflict_id": "C002",
+      "conflict_type": "duplicate_chapter_number",
+      "source_a": "TXT chapter headings",
+      "source_b": "parser",
+      "description": "chapter number 47 appears twice and number 48 is absent",
+      "severity": "medium",
+      "status": "needs_review",
+      "resolution": null
+    }
+  ],
+  "status": "needs_review"
+}
