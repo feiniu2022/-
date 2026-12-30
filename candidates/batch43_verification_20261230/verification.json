@@ -226,14 +226,14 @@
     "branches_found": 5,
     "structural_artifacts_present": 5,
     "structural_artifacts_missing": 0,
-    "parsed_chapters": 2799,
-    "processed_chapters": 2799,
+    "parsed_chapters": 2998,
+    "processed_chapters": 2998,
     "failed_chapters": 0,
-    "physical_chapters": 2799,
-    "unique_chapters": 2793,
+    "physical_chapters": 2998,
+    "unique_chapters": 2992,
     "source_coverage_all_submitted": 1,
     "arc_cards": 102,
-    "chapter_cards": 2799,
+    "chapter_cards": 2998,
     "standard_complete_books": 1,
     "books_needing_review": 5,
     "pending_missing_output_books": 0,
@@ -248,6 +248,7 @@
     "书01有6组重复章节号；书02章节核验799条全部needs_revision；书03缺2个标准文件；书04缺7个标准文件；书05结构文件齐全但尚无语义核验。",
     "上述问题均已保留为needs_review，不得把本批标记为全数completed。",
     "chapter_verifications.jsonl为独立核验必需件；仅书02提交该文件且其799条全部needs_revision，其余四本均缺该文件。",
-    "书01/书05后续提交已回读，五个目标book_id目录均已存在；此前pending状态已解除。"
+    "书01/书05后续提交已回读，五个目标book_id目录均已存在；此前pending状态已解除。",
+    "汇总计数复核：629+799+573+238+759=2998物理章节；623+799+573+238+759=2992唯一章节号。"
   ]
 }
