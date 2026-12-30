@@ -1,0 +1,27 @@
+{
+  "book_id": "FQ_7695401568027298878",
+  "items": [
+    {
+      "conflict_id": "FQ_7695401568027298878_CONFLICT_META_001",
+      "conflict_type": "catalog_chapter_count_outdated",
+      "source_a": "download_summary.csv:90",
+      "source_b": "fulltext/new_farming_都市种田/10_断亲下乡，从搬空黑市开始逆袭_7695401568027298878.txt:93",
+      "description": "CSV声明章节数与文件实际解析不一致",
+      "severity": "medium",
+      "status": "needs_review",
+      "resolution": null
+    },
+    {
+      "conflict_id": "FQ_7695401568027298878_CONFLICT_META_002",
+      "conflict_type": "character_count_method_conflict",
+      "source_a": "TXT header:233285",
+      "source_b": "measured_chars:276266",
+      "description": "声明字数与程序测量口径不同",
+      "severity": "low",
+      "status": "needs_review",
+      "resolution": null
+    }
+  ],
+  "status": "needs_review",
+  "training_eligible": false
+}
