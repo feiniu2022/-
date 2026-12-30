@@ -5,9 +5,9 @@
 - book_id: FQ_7623384483550465049
 - source_blob_sha: 816cead001496f7ce9686002e0a104e28dfdae2b
 - chapters: 238/238; failed: 0; CSV declared: 237
-- arcs: 8
-- metadata conflicts: 2 (title alias/count/char method retained)
-- status: completed_with_metadata_note_structural_only
+- arcs: 8; chapter verification records: 238 (all needs_review)
+- metadata conflicts: title alias and CSV chapter count retained
+- status: needs_review
 - semantic distillation: not run; independent verification: pending
 - training_eligible: false
 - Raw prose is not copied into outputs. Chapter cards are source-indexed structural candidates only.
