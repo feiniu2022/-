@@ -1,0 +1,24 @@
+{
+  "book_id": "FQ_7714046288341240856",
+  "status": "needs_review",
+  "training_eligible": false,
+  "conflicts": [
+    {
+      "type": "catalog_chapter_count_outdated",
+      "declared_chapters_csv": 72,
+      "parsed_chapters": 74,
+      "detail": "CSV declared 72 while正文严格标题识别为74; retain both values."
+    },
+    {
+      "type": "character_count_method_conflict",
+      "declared_chars_header": 216176,
+      "measured_chars": 269884,
+      "declared_chars_csv": 269884,
+      "detail": "TXT header 字数与CSV/UTF-16 measured count differ; retain separately."
+    },
+    {
+      "type": "serial_snapshot",
+      "detail": "TXT header states 连载; no final ending inferred."
+    }
+  ]
+}
