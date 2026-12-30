@@ -1,0 +1,33 @@
+{
+  "book_id": "FQ_7680574158022904857",
+  "core_hook": "女尊背景下，退婚预期与不退婚选择造成的身份和关系反转",
+  "reader_promise": "围绕婚约、师徒关系、成长与冲突持续推进",
+  "genre": "玄幻脑洞/女尊",
+  "protagonist_initial_state": "开局状态由前章正文确认",
+  "protagonist_final_state": "未知；连载快照不推断结局",
+  "main_conflict": "婚约/身份/成长与外部风险的复合冲突（候选）",
+  "escalation_ladder": [
+    "关系与身份",
+    "能力与资源",
+    "宗门/阵营",
+    "更高层冲突"
+  ],
+  "character_arcs": [],
+  "relationship_network": [],
+  "timeline_ref": "books/FQ_7680574158022904857/timeline.json",
+  "foreshadowing_ref": "books/FQ_7680574158022904857/foreshadowing.json",
+  "payoff_patterns": [
+    "关系反转",
+    "能力成长",
+    "身份揭示"
+  ],
+  "chapter_progression_pattern": "每章以标题事件推进，需语义核验",
+  "ending_hook_pattern": "标题层面不足以判断",
+  "failure_modes": [
+    "标题驱动字段不应直接进入正式训练"
+  ],
+  "generalizable_rules": [],
+  "source_coverage": 1,
+  "confidence": 0.25,
+  "training_eligible": false
+}
