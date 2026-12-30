@@ -171,7 +171,9 @@
         "human_approved": false,
         "training_eligible": false
       },
-      "result_status": "needs_review_artifact"
+      "result_status": "needs_review_artifact",
+      "coverage": 1,
+      "coverage_evidence": "book_manifest.source_coverage"
     },
     {
       "book_id": "FQ_7711358840805002302",
@@ -226,7 +228,9 @@
         "human_approved": false,
         "training_eligible": false
       },
-      "result_status": "needs_review_artifact"
+      "result_status": "needs_review_artifact",
+      "coverage": 1,
+      "coverage_evidence": "inferred_from_manifest/cards/verifications_equal_counts"
     },
     {
       "book_id": "FQ_7697225042035231806",
@@ -281,18 +285,20 @@
         "human_approved": false,
         "training_eligible": false
       },
-      "result_status": "needs_review_artifact"
+      "result_status": "needs_review_artifact",
+      "coverage": 1,
+      "coverage_evidence": "book_manifest.chapter_coverage"
     }
   ],
   "totals": {
     "books": 5,
     "chapters": 523,
     "failed": 0,
-    "coverage_all_1_0": false,
+    "coverage_all_1_0": true,
     "source_sha_matches": 5,
     "required_artifact_ok": 5,
     "all_verification_pending": true,
     "all_training_ineligible": true
   },
-  "conclusion": "All five books have complete chapter-card and verification record counts with continuous chapter numbers and zero failed chapters. Book02 uses arc_cards.json rather than arc_cards.jsonl and requires a schema/path note; source SHA is present at top-level and matches expected. All records remain pending semantic verification; no book is eligible for training."
+  "conclusion": "All five books have complete chapter-card and verification record counts with continuous chapter numbers, zero failed chapters, and coverage 1.0 (book04 inferred from equal manifest/card/verification counts because its manifest omits a coverage field). Book02 uses arc_cards.json rather than arc_cards.jsonl and requires a schema/path note; its top-level source SHA matches expected. All records remain pending semantic verification; no book is eligible for training."
 }
