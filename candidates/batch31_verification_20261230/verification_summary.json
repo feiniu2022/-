@@ -1,0 +1,290 @@
+{
+  "batch_id": "batch31",
+  "verification_batch": "batch31-verification-20261230",
+  "generated_at": "2026-12-30T00:00:00Z",
+  "verifier_role": "唯一核验代理",
+  "verification_mode": "source/coverage/metadata/schema/book_id audit only; no semantic model call",
+  "training_eligible": false,
+  "note": "本批没有任何书进入训练、偏好库或RAG晋级；结构候选不等于语义蒸馏。",
+  "aggregate": {
+    "books_expected": 5,
+    "candidate_outputs": 4,
+    "blocked_no_output": 1,
+    "parsed_chapters": 319,
+    "processed_chapters": 319,
+    "failed_chapters": 0,
+    "missing_chapters": 0,
+    "duplicate_chapters": 0,
+    "coverage_verified_for_candidates": 1,
+    "semantic_verified_chapters": 0,
+    "human_approved_chapters": 0,
+    "training_eligible_books": 0
+  },
+  "books": [
+    {
+      "ordinal": 1,
+      "book_id": "FQ_7710628395171712024",
+      "title": "中奖5亿回县城，人送绰号西门庆",
+      "branch": "batch31-book01-20261230",
+      "commit": "97dcf4c4bdafd5b56dc87bf52d28eb526855ae0d",
+      "source_blob_sha": "46f10642b3620121d2c577e5c8b674909e880492",
+      "parsed_chapters": 92,
+      "processed_chapters": 92,
+      "failed_chapters": 0,
+      "missing_chapters": 0,
+      "duplicate_chapters": 0,
+      "chapter_cards": 92,
+      "arc_cards": 5,
+      "source_coverage": 1,
+      "status": "completed_with_metadata_note",
+      "semantic_status": "not_run",
+      "independent_verification": "completed_structural_only",
+      "human_approval": false,
+      "training_eligible": false,
+      "metadata_conflicts": [
+        "CSV章节89 vs TXT头/严格解析92",
+        "TXT头字数205966 vs CSV/实测247447"
+      ],
+      "artifact_check": {
+        "required_core": [
+          "book_manifest.json",
+          "chapter_manifest.jsonl",
+          "chapter_cards.jsonl",
+          "arc_cards.json",
+          "story_dna.json",
+          "metadata_audit.json",
+          "distillation_report.json"
+        ],
+        "missing": [],
+        "present_auxiliary": [
+          "characters.json",
+          "conflicts.json",
+          "foreshadowing.json",
+          "style_profile.json",
+          "timeline.json"
+        ]
+      },
+      "branch_contamination": {
+        "detected": false,
+        "non_target_books": [],
+        "merge_scope": "books/FQ_7710628395171712024/ only"
+      }
+    },
+    {
+      "ordinal": 2,
+      "book_id": "FQ_7695111627095428120",
+      "title": "青梅恨我一辈子，放手后变病娇了",
+      "branch": "batch31-book02-20261230",
+      "commit": "2c8b4cbd87c5f66dcc677177dc9b021e55bd854c",
+      "source_blob_sha": "f171d60d3068a7e97001d31b7685e0333a8ada2d",
+      "parsed_chapters": 93,
+      "processed_chapters": 93,
+      "failed_chapters": 0,
+      "missing_chapters": 0,
+      "duplicate_chapters": 0,
+      "chapter_cards": 93,
+      "arc_cards": 4,
+      "source_coverage": 1,
+      "status": "completed_with_metadata_note",
+      "semantic_status": "not_run",
+      "independent_verification": "completed_structural_only",
+      "human_approval": false,
+      "training_eligible": false,
+      "metadata_conflicts": [
+        "CSV章节92 vs TXT头/严格解析93",
+        "CSV字数234623 vs TXT头184601 vs 实测234622",
+        "rights/source-license review pending"
+      ],
+      "artifact_check": {
+        "required_core": [
+          "book_manifest.json",
+          "chapter_manifest.jsonl",
+          "chapter_cards.jsonl",
+          "arc_cards.json",
+          "story_dna.json",
+          "metadata_audit.json",
+          "distillation_report.json"
+        ],
+        "missing": [
+          "characters.json",
+          "timeline.json",
+          "foreshadowing.json",
+          "conflicts.json",
+          "style_profile.json"
+        ],
+        "present_auxiliary": []
+      },
+      "branch_contamination": {
+        "detected": true,
+        "non_target_books": [
+          "FQ_7700721850770279449",
+          "FQ_7701559306092563481",
+          "FQ_7709886489429036094",
+          "FQ_7710084069681269822",
+          "FQ_7713899683478768665",
+          "FQ_7716927668955925566"
+        ],
+        "merge_scope": "books/FQ_7695111627095428120/ only; do not merge whole branch"
+      }
+    },
+    {
+      "ordinal": 3,
+      "book_id": "FQ_7645718054361369624",
+      "title": "小美男穿书百合文，这下可惨了",
+      "branch": "batch31-book03-20261230",
+      "commit": "728df70687aed6af2e196f46454b44dfa9904925",
+      "source_blob_sha": "31d7484d6f40decd5d97bc7a05ff4b0518469943",
+      "parsed_chapters": 61,
+      "processed_chapters": 61,
+      "failed_chapters": 0,
+      "missing_chapters": 0,
+      "duplicate_chapters": 0,
+      "chapter_cards": 61,
+      "arc_cards": 7,
+      "source_coverage": 1,
+      "status": "completed_with_metadata_note_structural_only",
+      "semantic_status": "not_run",
+      "independent_verification": "completed_structural_only",
+      "human_approval": false,
+      "training_eligible": false,
+      "metadata_conflicts": [
+        "CSV章节60 vs TXT头/严格解析61",
+        "TXT头字数162089 vs 实测191859",
+        "标题别名：小男娘穿书百合文，这下可惨了"
+      ],
+      "artifact_check": {
+        "required_core": [
+          "chapter_manifest.jsonl",
+          "chapter_cards.jsonl",
+          "arc_cards.json",
+          "story_dna.json",
+          "metadata_audit.json",
+          "distillation_report.json"
+        ],
+        "missing": [
+          "book_manifest.json",
+          "characters.json",
+          "timeline.json",
+          "foreshadowing.json",
+          "conflicts.json",
+          "style_profile.json"
+        ],
+        "present_auxiliary": []
+      },
+      "branch_contamination": {
+        "detected": true,
+        "non_target_books": [
+          "FQ_7700721850770279449",
+          "FQ_7701559306092563481",
+          "FQ_7709886489429036094",
+          "FQ_7710084069681269822",
+          "FQ_7713899683478768665",
+          "FQ_7716927668955925566"
+        ],
+        "merge_scope": "books/FQ_7645718054361369624/ only; do not merge whole branch"
+      }
+    },
+    {
+      "ordinal": 4,
+      "book_id": "FQ_7714354034458512408",
+      "title": "疯了吧！我三个校花室友都不正常",
+      "branch": "batch31-book04-20261230",
+      "commit": "9584ca5773b8bd02f94223d825042b89adb16b26",
+      "source_blob_sha": "aaf0680e0e2b261bb5c5a20831551ea0f55ae5d5",
+      "parsed_chapters": 73,
+      "processed_chapters": 73,
+      "failed_chapters": 0,
+      "missing_chapters": 0,
+      "duplicate_chapters": 0,
+      "chapter_cards": 73,
+      "arc_cards": 4,
+      "source_coverage": 1,
+      "status": "completed_with_metadata_note",
+      "semantic_status": "not_run",
+      "independent_verification": "completed_structural_only",
+      "human_approval": false,
+      "training_eligible": false,
+      "metadata_conflicts": [
+        "CSV章节70 vs TXT头/严格解析73",
+        "TXT头字数187977 vs CSV/实测214618"
+      ],
+      "artifact_check": {
+        "required_core": [
+          "book_manifest.json",
+          "chapter_manifest.jsonl",
+          "chapter_cards.jsonl",
+          "arc_cards.json",
+          "story_dna.json",
+          "metadata_audit.json",
+          "distillation_report.json"
+        ],
+        "missing": [],
+        "present_auxiliary": [
+          "characters.json",
+          "timeline.json",
+          "foreshadowing.json",
+          "conflicts.json",
+          "style_profile.json"
+        ]
+      },
+      "schema_notes": [
+        "chapter_manifest/chapter_cards use blob_sha while metadata/book_manifest use source_blob_sha; values match but schema key is inconsistent"
+      ],
+      "branch_contamination": {
+        "detected": true,
+        "non_target_books": [
+          "FQ_7700721850770279449",
+          "FQ_7701559306092563481",
+          "FQ_7709886489429036094",
+          "FQ_7710084069681269822",
+          "FQ_7713899683478768665",
+          "FQ_7716927668955925566"
+        ],
+        "merge_scope": "books/FQ_7714354034458512408/ only; do not merge whole branch"
+      }
+    },
+    {
+      "ordinal": 5,
+      "book_id": "FQ_7709708265008925721",
+      "title": "不好意思，请离我前男友远点",
+      "branch": null,
+      "commit": null,
+      "source_blob_sha": null,
+      "parsed_chapters": null,
+      "processed_chapters": 0,
+      "failed_chapters": null,
+      "missing_chapters": null,
+      "duplicate_chapters": null,
+      "chapter_cards": 0,
+      "arc_cards": 0,
+      "source_coverage": 0,
+      "status": "blocked_no_output",
+      "semantic_status": "not_run",
+      "independent_verification": "not_run",
+      "human_approval": false,
+      "training_eligible": false,
+      "metadata_conflicts": [],
+      "artifact_check": {
+        "required_core": [],
+        "missing": [
+          "all expected artifacts"
+        ],
+        "present_auxiliary": []
+      },
+      "blocker": "蒸馏代理被中止，未返回分支/commit/文件，不能按完成处理。"
+    }
+  ],
+  "verifier_conclusion": {
+    "accepted_for_structural_backup": [
+      "FQ_7710628395171712024",
+      "FQ_7695111627095428120",
+      "FQ_7645718054361369624",
+      "FQ_7714354034458512408"
+    ],
+    "blocked": [
+      "FQ_7709708265008925721"
+    ],
+    "merge_policy": "仅提取每本目标book_id目录；禁止整分支合并。所有4本仍不得进入训练或偏好晋级。",
+    "next_action": "恢复/重跑book05；补齐book02/book03缺失的辅助结构文件；统一source_blob_sha字段名；随后再做独立语义核验和人审。"
+  }
+}
