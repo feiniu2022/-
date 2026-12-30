@@ -1,0 +1,18 @@
+{
+  "book_id": "FQ_7706975653601496088",
+  "conflicts": [
+    {
+      "type": "character_count_method_conflict",
+      "severity": "low",
+      "description": "CSV declares 138214 chars while TXT header declares 107752; measured UTF-16 character count is 138214.",
+      "fields": [
+        "declared_chars_csv",
+        "declared_chars_header",
+        "measured_chars"
+      ],
+      "status": "needs_review"
+    }
+  ],
+  "status": "needs_review",
+  "training_eligible": false
+}
