@@ -1,0 +1,13 @@
+{
+  "book_id": "FQ_7454771512105520190",
+  "status": "pending_independent_verification",
+  "checks": {
+    "source_identity": "pending",
+    "chapter_coverage": "pass",
+    "chapter_card_schema": "pass",
+    "metadata_conflicts": "needs_review",
+    "cross_book_contamination": "not_run",
+    "semantic_evidence": "not_run"
+  },
+  "training_eligible": false
+}
