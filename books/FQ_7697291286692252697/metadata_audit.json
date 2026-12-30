@@ -1,0 +1,30 @@
+{
+  "book_id": "FQ_7697291286692252697",
+  "catalog_title": "中奖一个亿，我回县城享受人生！",
+  "source_title": "中奖一个亿，我回县城享受人生！",
+  "author": "会飞的猪zz",
+  "declared_chapters_csv": 179,
+  "declared_chapters_downloaded": 180,
+  "declared_chapters_header": 180,
+  "parsed_chapters": 180,
+  "processed_chapters": 180,
+  "failed_chapters": 0,
+  "declared_chars": 373253,
+  "measured_chars": 459622,
+  "non_whitespace_chars": 382894,
+  "metadata_conflicts": [
+    "catalog_chapter_count_outdated",
+    "character_count_method_conflict"
+  ],
+  "source_completion": "serial_snapshot",
+  "training_eligible": false,
+  "status": "completed_with_metadata_note",
+  "notes": [
+    "正文标题与任务标题一致",
+    "CSV声明179与正文/文件头180不一致，按正文解析180处理",
+    "字符数分别保留声明值、测量值与去空白值",
+    "仅生成结构候选，尚未独立语义核验或人工批准"
+  ],
+  "source_blob_sha": "b3f9abff81101af51698f64bb340bc37fee02a7f",
+  "source_ref": "github://feiniu2022/fanqie-novel-fulltext/fulltext/read_urban_brain_都市脑洞/02_中奖一个亿，我回县城享受人生！_7697291286692252697.txt@main"
+}
