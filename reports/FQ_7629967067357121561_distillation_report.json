@@ -1,0 +1,21 @@
+{
+  "book_id": "FQ_7629967067357121561",
+  "status": "needs_review",
+  "source_completion": "serial_snapshot",
+  "source_blob_sha": "e517a3656fa1c014a735a04e787cc3750188309e",
+  "physical_chapters": 532,
+  "unique_chapters": 528,
+  "processed_chapters": 532,
+  "failed_chapters": 0,
+  "coverage": 1,
+  "duplicate_chapter_numbers": [
+    210,
+    211,
+    212,
+    489
+  ],
+  "semantic_verified": 0,
+  "human_approved": 0,
+  "training_eligible": false,
+  "files_count": 559
+}

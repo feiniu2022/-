@@ -1,0 +1,58 @@
+{
+  "book_id": "FQ_7629967067357121561",
+  "chapter_id": "FQ_7629967067357121561_CH_0235",
+  "chapter_no": 235,
+  "physical_index": 235,
+  "chapter_title": "第235章 【冰渊】冰霜暴熊",
+  "source_refs": [
+    {
+      "path": "fulltext/science_科幻末世/08_死亡列车：开局SSS级天赋！_7629967067357121561.txt",
+      "start_offset": 585584,
+      "end_offset": 587845,
+      "char_count": 2261,
+      "source_blob_sha": "e517a3656fa1c014a735a04e787cc3750188309e"
+    }
+  ],
+  "chapter_goal": "结构候选：推动当前生存试炼或列车主线，需语义核验",
+  "protagonist_desire": "结构候选：提高生存概率并获得下一步行动空间，需语义核验",
+  "protagonist_choice": "结构候选：依据本章行动段落推定，需语义核验",
+  "obstacle": "结构候选：由规则、怪物、资源或人际冲突构成，需语义核验",
+  "opposing_force": [
+    "combat",
+    "social"
+  ],
+  "actions": {
+    "paragraphs": 57,
+    "dialogue_lines": 5,
+    "sentence_marks": 58,
+    "dominant_beats": [
+      "combat",
+      "social"
+    ],
+    "keyword_counts": {
+      "combat": 5,
+      "rule": 0,
+      "upgrade": 0,
+      "social": 1,
+      "danger": 0
+    }
+  },
+  "reactions": "结构候选：记录为待语义复核",
+  "turning_point": "结构候选：待独立核验",
+  "gain": "结构候选：待独立核验",
+  "cost": "结构候选：待独立核验",
+  "relationship_changes": "存在关系互动信号，待核验",
+  "information_changes": "未检测到明显信息揭示信号",
+  "character_state_changes": "未检测到明显状态变化信号",
+  "foreshadowing_created": "unknown",
+  "foreshadowing_resolved": "unknown",
+  "world_rules_used": "unknown",
+  "ending_change": "结构候选：章末状态变化待语义核验",
+  "next_pressure": "结构候选：由未解决的生存风险或资源压力延续，待语义核验",
+  "confidence": 0.35,
+  "unresolved_questions": [
+    "需要独立语义核验主角主动选择、收益/代价、章末变化和伏笔"
+  ],
+  "distillation_status": "structural_candidate_heuristic",
+  "training_eligible": false
+}

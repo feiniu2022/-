@@ -1,0 +1,20 @@
+{
+  "book_id": "FQ_7629967067357121561",
+  "physical_chapters": 532,
+  "unique_chapter_numbers": 528,
+  "successful_cards": 532,
+  "failed_chapters": 0,
+  "coverage": 1,
+  "duplicate_chapter_numbers": [
+    210,
+    211,
+    212,
+    489
+  ],
+  "source_blob_sha": "e517a3656fa1c014a735a04e787cc3750188309e",
+  "method": "structural_candidate_heuristic",
+  "semantic_review": "required",
+  "independent_verification": "required",
+  "human_approval": "required",
+  "training_eligible": false
+}

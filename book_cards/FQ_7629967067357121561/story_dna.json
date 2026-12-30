@@ -1,0 +1,33 @@
+{
+  "book_id": "FQ_7629967067357121561",
+  "core_premise": "全民进入死亡列车生存试炼，主角以低即时收益的高成长天赋和判断力求生",
+  "reader_promise": [
+    "生存试炼",
+    "天赋成长",
+    "群像博弈",
+    "规则解谜"
+  ],
+  "protagonist_initial_state": "被卷入列车试炼，抽到高成长但即时战力有限的天赋",
+  "protagonist_end_state": "源文本为连载快照，未推断终局",
+  "escalation_path": [
+    "首站生存",
+    "规则升级",
+    "资源/天赋成长",
+    "群体博弈",
+    "更高站点压力"
+  ],
+  "information_rules": {
+    "author_visible": "本文件抽象结构",
+    "reader_visible": "以当前章为边界",
+    "character_visible": "需按章节核验"
+  },
+  "style_profile": "只保存抽象节奏与类型信号，不保存原文表达",
+  "failure_patterns": [
+    "章节编号重复需复核",
+    "语义字段为启发式候选",
+    "不得将连载快照当作完结"
+  ],
+  "source_coverage": 1,
+  "confidence": 0.35,
+  "training_eligible": false
+}

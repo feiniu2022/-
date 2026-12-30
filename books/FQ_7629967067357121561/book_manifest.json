@@ -1,0 +1,34 @@
+{
+  "book_id": "FQ_7629967067357121561",
+  "title": "死亡列车：开局SSS级天赋！",
+  "source_title": "这个SSS级天赋我真绷不住了！",
+  "author": "番茄酱油紫菜汤",
+  "source_repo": "feiniu2022/fanqie-novel-fulltext",
+  "source_path": "fulltext/science_科幻末世/08_死亡列车：开局SSS级天赋！_7629967067357121561.txt",
+  "source_blob_sha": "e517a3656fa1c014a735a04e787cc3750188309e",
+  "declared_chapters_csv": 532,
+  "declared_chapters_header": 532,
+  "parsed_chapters_physical": 532,
+  "parsed_chapters_unique": 528,
+  "processed_chapters": 532,
+  "failed_chapters": 0,
+  "duplicate_chapter_numbers": [
+    210,
+    211,
+    212,
+    489
+  ],
+  "source_chars": 1320542,
+  "distilled_chars_estimate": 703601,
+  "arcs": 18,
+  "source_completion": "serial_snapshot",
+  "status": "needs_review",
+  "training_eligible": false,
+  "prompt_version": "structural-v1",
+  "distillation_method": "structural_candidate_heuristic",
+  "notes": [
+    "书名与TXT正文标题不同，作为别名冲突保留",
+    "物理章节532，重复编号210/211/212/489导致唯一编号528",
+    "未复制长段或独特对白，所有语义字段待独立核验"
+  ]
+}
