@@ -1,0 +1,1 @@
+# FQ_7710909481600699417\n\nStructural index candidate only. Semantic model distillation was not run. `training_eligible=false`. Source title/metadata conflicts are recorded in `metadata_audit.json`.\n
