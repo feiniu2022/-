@@ -6,8 +6,8 @@
   "catalog_source": "authorized-source-catalog",
   "declared_chapters_csv": 114,
   "declared_chapters_header": 114,
-  "parsed_chapters": 115,
-  "processed_chapters": 115,
+  "parsed_chapters": 114,
+  "processed_chapters": 114,
   "failed_chapters": 0,
   "skipped_chapters": 0,
   "declared_chars": 497085,
@@ -16,9 +16,10 @@
   "character_count_method_conflict": true,
   "metadata_conflicts": [
     {
-      "type": "catalog_chapter_count_outdated",
-      "declared": 114,
-      "parsed": 115
+      "type": "character_count_method_conflict",
+      "declared_chars": 497085,
+      "measured_chars": 592446,
+      "non_whitespace_chars": 503525
     }
   ],
   "source_completion": "serial_snapshot",
