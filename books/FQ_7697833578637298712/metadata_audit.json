@@ -1,0 +1,34 @@
+{
+  "book_id": "FQ_7697833578637298712",
+  "title": "全民求生：我，虫母？生崽崽？",
+  "author": "下笔如有神经病",
+  "source_ref": "fulltext/game_游戏体育/01_全民求生：我，虫母？生崽崽？_7697833578637298712.txt",
+  "source_blob_sha": "8f4664004cb23ea9a4ff0ef071cafc194aa74090",
+  "source_completion": "serial_snapshot",
+  "training_eligible": false,
+  "semantic_verified": false,
+  "human_approved": false,
+  "prompt_version": "distill-v1-structural",
+  "parser_version": "deterministic-heading-v2",
+  "catalog_title": "全民求生：我，虫母？生崽崽？",
+  "source_title": "全民求生：我，虫母？生崽崽？",
+  "source_author": "下笔如有神经病",
+  "declared_chapters_csv": 186,
+  "declared_chapters_header": 188,
+  "parsed_chapters": 188,
+  "processed_chapters": 188,
+  "failed_chapters": 0,
+  "declared_chars": 417558,
+  "measured_chars": 508014,
+  "non_whitespace_chars": 428488,
+  "metadata_conflicts": [
+    {
+      "type": "catalog_chapter_count_outdated",
+      "declared": 186,
+      "downloaded": 188,
+      "parsed": 188,
+      "resolution": "正文实际解析188作为处理依据，保留CSV声明"
+    }
+  ],
+  "status": "completed_with_metadata_note"
+}
