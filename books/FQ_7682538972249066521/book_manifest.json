@@ -14,21 +14,99 @@
   "verified_chapters": 0,
   "failed_chapters": 0,
   "physical_chapters": 151,
-  "unique_chapters": 151,
+  "unique_chapters": 147,
   "source_completion": "serial_snapshot",
   "parser_version": "chapter_heading_v1",
   "prompt_version": "structural-v1",
   "distillation_status": "structural_candidate",
-  "task_status": "completed_with_metadata_note",
+  "task_status": "needs_review",
   "metadata_conflicts": [
     {
       "type": "title_conflict",
       "catalog_title": "别装了，你就是修仙者",
       "source_title": "古武很牛吗？老子修仙的",
       "resolution": "title_alias_preserved"
+    },
+    {
+      "type": "duplicate_chapter_number",
+      "duplicates": [
+        {
+          "chapter_no": 62,
+          "occurrences": 2,
+          "chapter_ids": [
+            "FQ_7682538972249066521_CH_0062",
+            "FQ_7682538972249066521_CH_0062"
+          ]
+        },
+        {
+          "chapter_no": 108,
+          "occurrences": 3,
+          "chapter_ids": [
+            "FQ_7682538972249066521_CH_0108",
+            "FQ_7682538972249066521_CH_0108",
+            "FQ_7682538972249066521_CH_0108"
+          ]
+        },
+        {
+          "chapter_no": 145,
+          "occurrences": 2,
+          "chapter_ids": [
+            "FQ_7682538972249066521_CH_0145",
+            "FQ_7682538972249066521_CH_0145"
+          ]
+        }
+      ],
+      "resolution": "needs_review; original chapter cards unchanged"
+    },
+    {
+      "type": "missing_chapter_number",
+      "missing_chapter_numbers": [
+        64,
+        105,
+        109,
+        147
+      ],
+      "resolution": "needs_review; do not invent chapters"
     }
   ],
   "training_eligible": false,
   "human_approved": false,
-  "created_at": "2026-12-30T13:20:00Z"
+  "created_at": "2026-12-30T13:20:00Z",
+  "chapter_number_duplicates": [
+    {
+      "chapter_no": 62,
+      "occurrences": 2,
+      "chapter_ids": [
+        "FQ_7682538972249066521_CH_0062",
+        "FQ_7682538972249066521_CH_0062"
+      ]
+    },
+    {
+      "chapter_no": 108,
+      "occurrences": 3,
+      "chapter_ids": [
+        "FQ_7682538972249066521_CH_0108",
+        "FQ_7682538972249066521_CH_0108",
+        "FQ_7682538972249066521_CH_0108"
+      ]
+    },
+    {
+      "chapter_no": 145,
+      "occurrences": 2,
+      "chapter_ids": [
+        "FQ_7682538972249066521_CH_0145",
+        "FQ_7682538972249066521_CH_0145"
+      ]
+    }
+  ],
+  "missing_chapter_numbers": [
+    64,
+    105,
+    109,
+    147
+  ],
+  "status": "needs_review",
+  "notes": [
+    "独立核验发现章节编号重复/缺失；未修改chapter_manifest或chapter_cards"
+  ]
 }
