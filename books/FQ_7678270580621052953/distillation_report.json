@@ -27,10 +27,11 @@
     "distillation_report.json"
   ],
   "analysis_status": "source_grounded_structural_candidate",
-  "independent_verification": "pending",
+  "independent_verification": "needs_review",
   "training_eligible": false,
   "notes": [
     "仅保留结构、策略、事实和抽象规则，不保存原文长段落。",
     "章节语义字段为结构候选，等待独立核验与人工批准。"
-  ]
+  ],
+  "schema_revision": "batch47-verifier-fix-1"
 }
