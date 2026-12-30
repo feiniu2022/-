@@ -5,12 +5,13 @@
   "source_author": "行雾海",
   "declared_chapters_csv": 131,
   "declared_chapters_header": 134,
-  "parsed_chapters": 132,
-  "processed_chapters": 132,
+  "parsed_chapters": 134,
+  "processed_chapters": 134,
   "failed_chapters": 0,
   "skipped_chapters": 0,
   "duplicate_chapter_numbers": [],
-  "missing_chapter_numbers": [
+  "missing_chapter_numbers": [],
+  "malformed_heading_numbers": [
     117,
     124
   ],
@@ -24,13 +25,9 @@
   "metadata_conflicts": [
     {
       "type": "catalog_chapter_count_outdated",
-      "declared_chapters_header": 134,
-      "parsed_chapters": 132
-    },
-    {
-      "type": "catalog_chapter_count_outdated",
       "declared_chapters_csv": 131,
-      "parsed_chapters": 132
+      "declared_chapters_header": 134,
+      "parsed_chapters": 134
     },
     {
       "type": "character_count_method_conflict",
@@ -40,8 +37,9 @@
       "non_whitespace_chars": 301270
     },
     {
-      "type": "missing_chapter_number",
-      "values": [
+      "type": "parser_missed_chapter",
+      "description": "two chapter headings omit the 章 suffix but are line-anchored and recoverable",
+      "chapter_numbers": [
         117,
         124
       ]
@@ -51,9 +49,9 @@
   "independent_verified": false,
   "human_approved": false,
   "training_eligible": false,
-  "status": "needs_review",
+  "status": "completed_with_metadata_note",
   "rights_status": "source_license_requires_review",
-  "parser_version": "v1.0-heading-index",
+  "parser_version": "v1.0-heading-index+missing-suffix",
   "prompt_version": "structural-index-v1",
   "source_read_coverage": 1
 }
