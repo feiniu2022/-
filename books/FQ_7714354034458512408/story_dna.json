@@ -1,0 +1,43 @@
+{
+  "book_id": "FQ_7714354034458512408",
+  "title": "疯了吧！我三个校花室友都不正常",
+  "author": "路千阳",
+  "category": "都市日常",
+  "source_path": "fulltext/new_urban_daily_都市日常/07_疯了吧！我三个校花室友都不正常_7714354034458512408.txt",
+  "source_blob_sha": "aaf0680e0e2b261bb5c5a20831551ea0f55ae5d5",
+  "source_ref": "main",
+  "source_status": "连载",
+  "source_completion": "serial_snapshot",
+  "rights_status": "source_license_claim_unverified",
+  "prompt_version": "structural-index-v1",
+  "semantic_status": "not_run",
+  "independent_verification_status": "pending",
+  "training_eligible": false,
+  "reader_promise": "校园合住+三位校花室友的反差恋爱喜剧（基于题名/简介元数据的候选抽象）",
+  "protagonist_initial_state": "新生因系统分配错误进入女生公寓，面临被赶出的风险（候选）",
+  "protagonist_final_state": "未推断；来源为连载快照",
+  "core_conflict": "同住规则、室友异常需求与主角边界之间的持续冲突（候选）",
+  "escalation_path": [
+    "误会与入住危机",
+    "规则协商与日常反差",
+    "公开身份/校园场景压力",
+    "亲密关系与秘密揭示（未核验）"
+  ],
+  "characters": [
+    "苏白",
+    "夏冰语",
+    "温婉",
+    "林巧巧"
+  ],
+  "chapter_count": 73,
+  "arc_count": 4,
+  "source_coverage": 1,
+  "semantic_coverage": 0,
+  "confidence": 0.25,
+  "verification_status": "pending",
+  "failure_modes": [
+    "未做正文语义提取",
+    "未做独立核验",
+    "连载快照不含最终结局"
+  ]
+}
