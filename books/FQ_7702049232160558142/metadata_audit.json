@@ -1,0 +1,37 @@
+{
+  "schema_version": "batch30.metadata_audit.v1",
+  "book_id": "FQ_7702049232160558142",
+  "catalog_title": "你一个厨子怎么混到恋综去了？",
+  "source_title": "：你一个厨子怎么混到恋综去了？",
+  "filename_title": "你一个厨子怎么混到恋综去了？",
+  "author": "：墨上人如人",
+  "declared_chapters": null,
+  "parsed_chapters": 127,
+  "processed_chapters": 127,
+  "failed_chapters": 0,
+  "skipped_chapters": 0,
+  "declared_chars": 263882,
+  "measured_chars": 308466,
+  "non_whitespace_chars": 271252,
+  "metadata_conflicts": [
+    {
+      "type": "character_count_method_conflict",
+      "declared_chars": 263882,
+      "measured_chars": 308466,
+      "method": "UTF-16 JS string length; non_whitespace_chars separately recorded"
+    }
+  ],
+  "source_completion": "unknown",
+  "training_eligible": false,
+  "rights_status": "source_license_requires_review",
+  "status": "completed_with_metadata_note_structural_only",
+  "semantic_model_review": false,
+  "independent_review": false,
+  "human_review": false,
+  "source_blob_sha": "b1486869435d08fc94c5de26be1552a1d18b1942",
+  "parser_version": "batch30-strict-heading-v1",
+  "prompt_version": "batch30-structural-v1",
+  "notes": [
+    "全文章节索引已覆盖；未运行语义模型，不宣称剧情蒸馏或训练完成。"
+  ]
+}
