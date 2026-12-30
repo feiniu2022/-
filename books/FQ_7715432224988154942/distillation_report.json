@@ -1,0 +1,42 @@
+{
+  "book_id": "FQ_7715432224988154942",
+  "title": "末日车队，开局复制四个序列超凡",
+  "source_blob_sha": "94b26b3baf00d08fa89ffe4491782b8a30115f3a",
+  "source_path": "fulltext/new_science_科幻末世/10_末日车队，开局复制四个序列超凡_7715432224988154942.txt",
+  "source_completion": "serial_snapshot",
+  "parser_version": "chapter-regex-v2",
+  "prompt_version": "batch27-structural-v1",
+  "total_source_chars": 244280,
+  "non_whitespace_chars": 216954,
+  "parsed_chapters": 102,
+  "processed_chapters": 102,
+  "verified_chapters": 0,
+  "failed_chapters": 0,
+  "chapters_coverage": 1,
+  "semantic_source_coverage": 0,
+  "arc_count": 6,
+  "chapter_cards_count": 102,
+  "metadata_conflicts": [
+    {
+      "type": "catalog_chapter_count_outdated",
+      "field": "total_chapters",
+      "csv": 98,
+      "header": 102,
+      "parsed": 102,
+      "resolution": "正文解析作为处理依据，保留CSV值"
+    },
+    {
+      "type": "character_count_method_conflict",
+      "field": "chars",
+      "csv": 244280,
+      "header": 211290,
+      "measured": 244280,
+      "resolution": "并存保存，不覆盖来源值"
+    }
+  ],
+  "unresolved_conflicts": 2,
+  "rights_status": "source_license_requires_review",
+  "training_eligible": false,
+  "status": "candidate_structural_needs_model_review",
+  "generated_at": "2026-12-30T00:00:00+08:00"
+}
