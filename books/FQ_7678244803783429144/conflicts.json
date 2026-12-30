@@ -16,6 +16,20 @@
         "fulltext/female_fantasy_玄幻言情/03_我那柔弱可欺的夫君竟是大魔头？_7678244803783429144.txt"
       ],
       "severity": "low"
+    },
+    {
+      "conflict_id": "FQ_7678244803783429144_CONFLICT_002",
+      "type": "character_count_method_conflict",
+      "declared_chars": 464944,
+      "measured_chars": 537850,
+      "non_whitespace_chars": 475107,
+      "resolution": "retain all three metrics; declared value likely excludes whitespace/formatting; semantic use pending verifier",
+      "status": "needs_review",
+      "source_refs": [
+        "book_manifest.json",
+        "source blob 7d70e186c5162337a44b11deba96f7659b4f17ae"
+      ],
+      "severity": "low"
     }
   ],
   "training_eligible": false
