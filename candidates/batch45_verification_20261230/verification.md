@@ -36,3 +36,10 @@
 - 书04 FQ_7659323411990055960《北平37：从抽到警局到拥兵百万》：pending
 
 所有候选的 semantic_status 为 not_run、human_approval 为 pending、training_eligible 为 false。
+## 书04：FQ_7659323411990055960《北平37：从抽到警局到拥兵百万》
+- 分支 HEAD：c69d24061bdd987c7f910c8da3ea202e961ae891
+- 源 SHA：85f9010902859ed663b481f454c6298b850f7bda，已回读匹配
+- 414/414 章节卡与核验记录，14 ARC，覆盖率 1.0
+- 书名与 TXT 头标题不同；全部 414 条核验记录均 needs_review
+- 15 个标准文件齐全
+- 结论：needs_review，不得标记 completed
