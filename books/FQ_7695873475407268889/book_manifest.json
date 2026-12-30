@@ -1,0 +1,47 @@
+{
+  "book_id": "FQ_7695873475407268889",
+  "catalog_title": "每日情报，我暴富财务自由了",
+  "source_title": "高冷校花，你的黑料让我震惊！",
+  "author": "爆火龙的夏天",
+  "declared_chapters_csv": 108,
+  "declared_chapters_header": 111,
+  "parsed_chapters": 111,
+  "processed_chapters": 111,
+  "failed_chapters": 0,
+  "skipped_chapters": 0,
+  "declared_chars_csv": 300370,
+  "declared_chars_header": 262208,
+  "measured_chars": 300370,
+  "non_whitespace_chars": 268393,
+  "metadata_conflicts": [
+    {
+      "type": "title_conflict",
+      "catalog_title": "每日情报，我暴富财务自由了",
+      "source_title": "高冷校花，你的黑料让我震惊！",
+      "action": "record_alias_not_quarantine"
+    },
+    {
+      "type": "catalog_chapter_count_outdated",
+      "declared_chapters_csv": 108,
+      "parsed_chapters": 111,
+      "action": "use_parsed_with_metadata_note"
+    },
+    {
+      "type": "character_count_method_conflict",
+      "declared_chars_csv": 300370,
+      "declared_chars_header": 262208,
+      "measured_chars": 300370,
+      "action": "retain_all_fields"
+    }
+  ],
+  "source_completion": "serial_snapshot",
+  "source_path": "fulltext/new_urban_brain_都市脑洞/08_每日情报，我暴富财务自由了_7695873475407268889.txt",
+  "source_blob_sha": "fc575e5872406e0d697026d0c240ab11d1eb49bd",
+  "prompt_version": "structural-index-v1",
+  "semantic_status": "not_run",
+  "rights_status": "source_license_requires_review",
+  "training_eligible": false,
+  "status": "completed_with_metadata_note_structural_only",
+  "title": "每日情报，我暴富财务自由了",
+  "chapter_manifest": "books/FQ_7695873475407268889/chapter_manifest.jsonl"
+}
