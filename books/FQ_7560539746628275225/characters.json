@@ -1,0 +1,30 @@
+{
+  "book_id": "FQ_7560539746628275225",
+  "source_completion": "serial_snapshot",
+  "characters": [
+    {
+      "character_id": "FQ_7560539746628275225_CHAR_001",
+      "name": "张玄鼎",
+      "role": "主角",
+      "goals": null,
+      "fears": null,
+      "beliefs": null,
+      "misbeliefs": null,
+      "abilities": [
+        "雷祖咒",
+        "五雷正法",
+        "金光咒",
+        "御剑术"
+      ],
+      "limitations": null,
+      "relationships": [],
+      "knowledge_scope": "unknown",
+      "state_changes": [],
+      "source_refs": [
+        "fulltext/new_spirit_悬疑灵异/04_九叔：龙虎山天师，请雷祖降临_7560539746628275225.txt#header"
+      ],
+      "confidence": 0.25
+    }
+  ],
+  "training_eligible": false
+}
