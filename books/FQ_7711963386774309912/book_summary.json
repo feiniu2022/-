@@ -1,0 +1,40 @@
+{
+  "book_id": "FQ_7711963386774309912",
+  "title": "穿越六十年代成为老登的悠闲生活",
+  "author": "下酒小菜",
+  "source_completion": "serial_snapshot",
+  "parsed_chapters": 107,
+  "processed_chapters": 107,
+  "source_coverage": 1,
+  "distillation_mode": "structural_index_only",
+  "semantic_status": "pending_independent_review",
+  "training_eligible": false,
+  "human_approved": false,
+  "chapter_cards_count": 107,
+  "chapter_verifications_count": 107,
+  "arc_count": 6,
+  "metadata_conflicts": [
+    {
+      "type": "character_count_method_conflict",
+      "severity": "medium",
+      "declared_chars_csv": null,
+      "declared_chars_header": 226623,
+      "measured_chars": 264420,
+      "resolution": "CSV字数未提供；分开保存header/measured，不覆盖。"
+    },
+    {
+      "type": "serial_snapshot",
+      "severity": "low",
+      "source_status": "连载",
+      "resolution": "按连载快照处理，不推断最终结局。"
+    },
+    {
+      "type": "duplicate_chapter_number",
+      "severity": "low",
+      "resolution": "章节号在卷内重置；physical_index与volume_no隔离，不视为重复物理章节。"
+    }
+  ],
+  "notes": [
+    "本次只补齐标准产物与结构核验记录，未重做章节卡，未调用真实语义模型，不得进入训练库。"
+  ]
+}
