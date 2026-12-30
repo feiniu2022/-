@@ -3,15 +3,6 @@
   "conflicts": [
     {
       "conflict_id": "FQ_7700925670062296088_CONFLICT_001",
-      "conflict_type": "catalog_chapter_count_outdated",
-      "description": "元数据/章节边界冲突，待核验",
-      "severity": "medium",
-      "status": "needs_review",
-      "source_a": "fulltext/anime_动漫衍生/08_一人：老天师求我别练魔功了_7700925670062296088.txt",
-      "source_b": "catalog/header"
-    },
-    {
-      "conflict_id": "FQ_7700925670062296088_CONFLICT_002",
       "conflict_type": "title_conflict",
       "description": "元数据/章节边界冲突，待核验",
       "severity": "medium",

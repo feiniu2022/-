@@ -8,19 +8,14 @@
   "source_blob_sha": "293baccb748e4fe9dbc7528adbefed15ab750f0f",
   "declared_chapters_csv": 139,
   "declared_chapters_header": 139,
-  "parsed_chapters": 0,
-  "processed_chapters": 0,
+  "parsed_chapters": 139,
+  "processed_chapters": 139,
   "failed_chapters": 0,
   "skipped_chapters": 0,
   "declared_chars": 382274,
   "measured_chars": 444393,
   "non_whitespace_chars": 390907,
   "metadata_conflicts": [
-    {
-      "type": "catalog_chapter_count_outdated",
-      "declared_chapters": 139,
-      "parsed_chapters": 0
-    },
     {
       "type": "title_conflict",
       "catalog_title": "一人：老天师求我别练魔功了",
@@ -31,5 +26,5 @@
   "training_eligible": false,
   "semantic_verified": false,
   "human_approved": false,
-  "status": "needs_review_structural_only"
+  "status": "completed_with_metadata_note_structural_only"
 }

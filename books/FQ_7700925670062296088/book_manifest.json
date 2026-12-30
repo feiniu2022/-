@@ -8,19 +8,14 @@
   "source_blob_sha": "293baccb748e4fe9dbc7528adbefed15ab750f0f",
   "declared_chapters_csv": 139,
   "declared_chapters_header": 139,
-  "parsed_chapters": 0,
-  "processed_chapters": 0,
+  "parsed_chapters": 139,
+  "processed_chapters": 139,
   "failed_chapters": 0,
   "skipped_chapters": 0,
   "declared_chars": 382274,
   "measured_chars": 444393,
   "non_whitespace_chars": 390907,
   "metadata_conflicts": [
-    {
-      "type": "catalog_chapter_count_outdated",
-      "declared_chapters": 139,
-      "parsed_chapters": 0
-    },
     {
       "type": "title_conflict",
       "catalog_title": "一人：老天师求我别练魔功了",
@@ -31,15 +26,15 @@
   "training_eligible": false,
   "semantic_verified": false,
   "human_approved": false,
-  "status": "needs_review_structural_only",
+  "status": "completed_with_metadata_note_structural_only",
   "prompt_version": "batch54-struct-v1",
   "parser_version": "line_heading_regex_v1",
-  "total_chapters": 0,
-  "chapter_cards": 0,
+  "total_chapters": 139,
+  "chapter_cards": 139,
   "verified_chapters": 0,
-  "pending_verifications": 0,
-  "arc_count": 0,
-  "source_coverage": 0,
+  "pending_verifications": 139,
+  "arc_count": 14,
+  "source_coverage": 1,
   "distilled_mode": "structural_index_only",
   "output_policy": "abstract structure only; no raw prose; no cross-book retrieval"
 }
