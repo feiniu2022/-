@@ -1,0 +1,52 @@
+{
+  "book_id": "FQ_7707970223730592792",
+  "title": "包青天",
+  "author": "古金明",
+  "source_repository": "feiniu2022/fanqie-novel-fulltext",
+  "source_path": "fulltext/new_spirit_悬疑灵异/09_包青天_7707970223730592792.txt",
+  "source_blob_sha": "a10cda9b8e97f6187f0d470bf247c759dcaf6ac1",
+  "source_status": "连载",
+  "source_completion": "serial_snapshot",
+  "declared_chapters_csv": 139,
+  "declared_chapters_header": 142,
+  "parsed_chapters": 142,
+  "processed_chapters": 142,
+  "failed_chapters": 0,
+  "duplicate_chapters": [],
+  "missing_chapters": [],
+  "measured_chars": 344475,
+  "non_whitespace_chars": 308935,
+  "arc_count": 5,
+  "parser_version": "chapter-heading-v2",
+  "prompt_version": "structural-index-v1",
+  "distillation_mode": "structural_index_only",
+  "semantic_model_calls": 0,
+  "semantic_reviewed": false,
+  "independent_verified": false,
+  "human_approved": false,
+  "training_eligible": false,
+  "status": "completed_with_metadata_note",
+  "source_coverage": 1,
+  "metadata_conflicts": [
+    {
+      "type": "catalog_chapter_count_vs_header",
+      "declared_csv": 139,
+      "declared_header": 142,
+      "parsed": 142
+    },
+    {
+      "type": "catalog_chapter_count_vs_parsed",
+      "declared_csv": 139,
+      "parsed": 142
+    },
+    {
+      "type": "header_chars_vs_measured",
+      "declared": 301797,
+      "measured": 344475
+    },
+    {
+      "type": "serial_snapshot",
+      "status": "连载"
+    }
+  ]
+}
