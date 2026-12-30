@@ -1,0 +1,22 @@
+{
+  "book_id": "FQ_7618605168099068990",
+  "catalog_title": "市井人家",
+  "source_title": "市井人家",
+  "author": "七月还没来",
+  "declared_chapters_csv": 505,
+  "declared_chapters_header": 505,
+  "parsed_chapters": 505,
+  "processed_chapters": 505,
+  "failed_chapters": 0,
+  "declared_chars": 1106828,
+  "measured_chars": 1262189,
+  "non_whitespace_chars": 1106644,
+  "metadata_conflicts": [
+    "章节重复380-389；编号缺失323-332",
+    "声明字数与实际测量不一致"
+  ],
+  "source_completion": "serial_snapshot",
+  "training_eligible": false,
+  "status": "needs_review",
+  "source_blob_sha": "94402a064e5c68357239de2b813b2c0fed491a53"
+}
