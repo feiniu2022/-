@@ -1,0 +1,29 @@
+{
+  "book_id": "FQ_7713221071826078745",
+  "title": "巫师世界：荒淫贵族熟练度无限肝",
+  "source_path": "fulltext/new_west_西方奇幻/09_巫师世界：荒淫贵族熟练度无限肝_7713221071826078745.txt",
+  "source_blob_sha": "f5eef1195bb7d5aa5cba79e3edc87a14924d9ae4",
+  "status": "completed",
+  "processed_chapters": 75,
+  "parsed_chapters": 75,
+  "failed_chapters": 0,
+  "source_coverage": 1,
+  "arc_count": 3,
+  "artifacts": [
+    "book_manifest.json",
+    "chapter_manifest.jsonl",
+    "chapter_cards.jsonl",
+    "arc_cards.json",
+    "story_dna.json",
+    "metadata_audit.json",
+    "distillation_report.json",
+    "README.md"
+  ],
+  "semantic_verification": "pending_independent_verifier",
+  "training_eligible": false,
+  "notes": [
+    "本轮为结构候选蒸馏，不是底层权重训练",
+    "章节卡不含原文正文，仅含来源偏移、标题和统计信号",
+    "需独立核验代理确认语义字段后才能升级"
+  ]
+}
