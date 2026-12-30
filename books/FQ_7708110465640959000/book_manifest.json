@@ -1,0 +1,32 @@
+{
+  "book_id": "FQ_7708110465640959000",
+  "title": "西幻：被异族大姐姐宠坏的领主",
+  "author": "寒川白",
+  "catalog_title": "西幻：被异族大姐姐宠坏的领主",
+  "source_path": "fulltext/new_west_西方奇幻/05_西幻：被异族大姐姐宠坏的领主_7708110465640959000.txt",
+  "source_blob_sha": "63152f80c394c9b05169d54b96029f16f0481e9e",
+  "source_repo": "feiniu2022/fanqie-novel-fulltext",
+  "source_ref": "main",
+  "source_completion": "serial_snapshot",
+  "declared_chapters_csv": 93,
+  "declared_chapters_header": 96,
+  "parsed_chapters": 96,
+  "processed_chapters": 96,
+  "failed_chapters": 0,
+  "missing_chapters": 0,
+  "duplicate_chapters": 0,
+  "measured_chars": 305163,
+  "non_whitespace_chars": 243395,
+  "declared_chars_header": 237220,
+  "source_chars_csv": 305163,
+  "metadata_conflicts": [
+    "catalog_chapters_93_vs_header_and_parsed_96",
+    "declared_chars_237220_vs_measured_chars_305163",
+    "csv_chars_305163_equals_measured_but_header_differs"
+  ],
+  "parser_version": "anchored_heading_regex_v1",
+  "prompt_version": "structural_index_only_v1",
+  "training_eligible": false,
+  "status": "completed_with_metadata_note_structural_only",
+  "semantic_review_status": "not_run"
+}
