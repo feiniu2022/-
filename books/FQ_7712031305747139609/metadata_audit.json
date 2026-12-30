@@ -1,0 +1,24 @@
+{
+  "schema_version": "batch34.metadata_audit.v1",
+  "book_id": "FQ_7712031305747139609",
+  "catalog_title": "童话世界的国王",
+  "source_title": "童话世界的国王",
+  "author": "南方的安心",
+  "declared_chapters_csv": 81,
+  "declared_chapters_header": 85,
+  "parsed_chapters": 85,
+  "processed_chapters": 85,
+  "failed_chapters": 0,
+  "declared_chars_csv": 216895,
+  "declared_chars_header": 190859,
+  "measured_chars": 216895,
+  "non_whitespace_chars": 195152,
+  "metadata_conflicts": [
+    "catalog_chapters_vs_header_and_parsed",
+    "csv_chars_vs_header_chars"
+  ],
+  "source_completion": "serial_snapshot",
+  "training_eligible": false,
+  "status": "completed_with_metadata_note",
+  "rights_status": "source_license_requires_review"
+}
