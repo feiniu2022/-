@@ -34,11 +34,14 @@
   "source_completion": "serial_snapshot",
   "parser_version": "batch43-structural-v1",
   "prompt_version": "structural-index-only-v1",
-  "status": "completed_with_metadata_note_structural_only",
+  "status": "needs_review",
   "training_eligible": false,
   "rights_status": "source_license_requires_review",
   "semantic_reviewed": false,
   "independent_verification": false,
   "human_approved": false,
-  "source_blob_sha": "816cead001496f7ce9686002e0a104e28dfdae2b"
+  "source_blob_sha": "816cead001496f7ce9686002e0a104e28dfdae2b",
+  "verification_status": "needs_review",
+  "chapter_verifications": 238,
+  "notes": "结构索引与标准文件已补齐；书名/目录章节数差异保留；章节语义核验尚未完成，禁止进入训练库。"
 }
