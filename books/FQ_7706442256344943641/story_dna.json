@@ -1,0 +1,34 @@
+{
+  "book_id": "FQ_7706442256344943641",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/new_mbrain_悬疑脑洞/06_恐怖游戏：妹妹觉醒我的邪神序列_7706442256344943641.txt",
+    "source_blob_sha": "89d31a306b6ef8fa764bd8b8b7403448d478c5d6"
+  },
+  "title": "恐怖游戏：妹妹觉醒我的邪神序列",
+  "author": "一斤鱼子酱",
+  "category": "悬疑脑洞",
+  "source_completion": "serial_snapshot",
+  "parsed_chapters": 128,
+  "arc_count": 7,
+  "chapter_coverage": 1,
+  "core_promise": null,
+  "protagonist_initial_state": null,
+  "main_conflict": null,
+  "world_rules": [],
+  "character_arcs": [],
+  "foreshadowing": [],
+  "payoff_patterns": [],
+  "chapter_progression_patterns": [],
+  "ending_hook_patterns": [],
+  "style_rules": [],
+  "failure_patterns": [],
+  "candidate_type": "structural_index_only",
+  "semantic_status": "not_run",
+  "confidence": 0.1,
+  "training_eligible": false,
+  "notes": [
+    "仅建立完整章节/阶段索引，未复制正文，未进行模型语义蒸馏；连载快照不推断最终结局"
+  ]
+}
