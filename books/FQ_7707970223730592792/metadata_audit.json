@@ -1,0 +1,49 @@
+{
+  "book_id": "FQ_7707970223730592792",
+  "catalog_title": "包青天",
+  "source_title": "包青天",
+  "source_author": "古金明",
+  "declared_chapters_csv": 139,
+  "declared_chapters_header": 142,
+  "parsed_chapters": 142,
+  "processed_chapters": 142,
+  "failed_chapters": 0,
+  "skipped_chapters": 0,
+  "duplicate_chapters": [],
+  "missing_chapters": [],
+  "declared_chars": {
+    "csv": 344475,
+    "header": 301797
+  },
+  "measured_chars": 344475,
+  "non_whitespace_chars": 308935,
+  "source_completion": "serial_snapshot",
+  "metadata_conflicts": [
+    {
+      "type": "catalog_chapter_count_vs_header",
+      "declared_csv": 139,
+      "declared_header": 142,
+      "parsed": 142
+    },
+    {
+      "type": "catalog_chapter_count_vs_parsed",
+      "declared_csv": 139,
+      "parsed": 142
+    },
+    {
+      "type": "header_chars_vs_measured",
+      "declared": 301797,
+      "measured": 344475
+    },
+    {
+      "type": "serial_snapshot",
+      "status": "连载"
+    }
+  ],
+  "parser_version": "chapter-heading-v2",
+  "prompt_version": "structural-index-v1",
+  "semantic_review_status": "not_run",
+  "independent_review_status": "pending",
+  "training_eligible": false,
+  "status": "completed_with_metadata_note"
+}
