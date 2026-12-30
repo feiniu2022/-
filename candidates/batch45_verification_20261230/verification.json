@@ -2,7 +2,7 @@
   "batch_id": "batch45",
   "verifier": "independent_structural_verifier",
   "verifier_version": "v1",
-  "verified_at": "2026-12-30T00:00:00Z",
+  "verified_at": "2026-12-30T10:51:00Z",
   "source_policy": "结构蒸馏候选，不复制原文；training_eligible=false",
   "assignments": [
     {
@@ -10,7 +10,7 @@
       "book_id": "FQ_7636445564585921598",
       "title": "神雕：全真出了个记仇真人！",
       "branch": "batch45-book01-20261230",
-      "branch_head": "17e49230a30f3cda42d2cddb4c6d8fa66e0e6a2d",
+      "branch_head": "1e7316a0bf3ff8916582a0c4f365e200bfb30bff",
       "source_path": "fulltext/male_deriv_男频衍生/09_神雕：全真出了个记仇真人！_7636445564585921598.txt",
       "source_blob_sha": "f641d1fdbfda5da8443fe9d7521b775a83d63355",
       "source_sha_match": true,
@@ -19,6 +19,8 @@
       "failed_chapters": 0,
       "chapter_manifest_count": 509,
       "chapter_card_count": 509,
+      "chapter_verification_count": 509,
+      "verified_chapters": 509,
       "chapter_coverage": 1,
       "arc_card_count": 17,
       "duplicate_chapter_numbers": [
@@ -30,26 +32,47 @@
       "metadata_conflicts": [
         "title_conflict: catalog title differs from TXT header; source SHA and book_id agree"
       ],
-      "missing_standard_files": [
-        "book_manifest.json",
-        "chapter_verifications.jsonl",
-        "book_summary.json",
-        "style_profile.json"
-      ],
+      "missing_standard_files": [],
       "book_id_isolation": true,
       "semantic_status": "not_run",
       "human_approval": "pending",
       "training_eligible": false,
-      "status": "needs_revision"
+      "status": "verified_structural_metadata_note"
     },
     {
       "slot": "book02",
       "book_id": "FQ_7648089735000230937",
       "title": "国考上岸，什么叫我考进了哪都通",
       "branch": "batch45-book02-20261230",
-      "status": "pending",
-      "reason": "branch/book artifact not present at verification time",
-      "training_eligible": false
+      "branch_head": "448fe0a57d9c9d76e5284587f64c9b5c576efaa6",
+      "source_path": "fulltext/anime_动漫衍生/09_国考上岸，什么叫我考进了哪都通_7648089735000230937.txt",
+      "source_blob_sha": "b25a68526fd3abcaf053b2d83969228c5ec7aee1",
+      "source_sha_match": true,
+      "parsed_chapters": 227,
+      "processed_chapters": 227,
+      "failed_chapters": 0,
+      "chapter_manifest_count": 227,
+      "chapter_card_count": 227,
+      "chapter_verification_count": 227,
+      "verified_chapters": 0,
+      "chapter_coverage": 1,
+      "arc_card_count": 8,
+      "duplicate_chapter_numbers": [
+        86,
+        186
+      ],
+      "missing_chapter_numbers": [],
+      "metadata_conflicts": [
+        "title_alias: catalog title differs from TXT header; retained dual title",
+        "duplicate_chapter_number: 86,186"
+      ],
+      "missing_standard_files": [],
+      "book_id_isolation": true,
+      "semantic_status": "not_run",
+      "human_approval": "pending",
+      "training_eligible": false,
+      "status": "needs_revision",
+      "verification_note": "all chapter verification records are needs_revision; no verified chapters"
     },
     {
       "slot": "book03",
@@ -57,7 +80,7 @@
       "title": "高考出分前一晚，兑换北大录取书",
       "branch": "batch45-book03-20261230",
       "status": "pending",
-      "reason": "branch/book artifact not present at verification time",
+      "reason": "branch/artifact not visible at verification time",
       "training_eligible": false
     },
     {
@@ -66,7 +89,7 @@
       "title": "北平37：从抽到警局到拥兵百万",
       "branch": "batch45-book04-20261230",
       "status": "pending",
-      "reason": "branch not visible at verification time",
+      "reason": "branch/artifact not visible at verification time",
       "training_eligible": false
     },
     {
@@ -74,25 +97,53 @@
       "book_id": "FQ_7662321215717002264",
       "title": "魔女金词条？我反派先薅为敬！",
       "branch": "batch45-book05-20261230",
-      "status": "pending",
-      "reason": "branch not visible at verification time",
-      "training_eligible": false
+      "branch_head": "224359290fed6e3d1fb38150158f8b8fc7940a0f",
+      "source_path": "fulltext/read_west_西方奇幻/03_魔女金词条？我反派先薅为敬！_7662321215717002264.txt",
+      "source_blob_sha": "b4b3a9f3dbb41c82ca79309430ff96d70166dc83",
+      "source_sha_match": true,
+      "parsed_chapters": 359,
+      "processed_chapters": 359,
+      "failed_chapters": 0,
+      "chapter_manifest_count": 359,
+      "chapter_card_count": 359,
+      "chapter_verification_count": 359,
+      "verified_chapters": 0,
+      "chapter_coverage": 1,
+      "arc_card_count": 12,
+      "duplicate_chapter_numbers": [
+        357
+      ],
+      "missing_chapter_numbers": [
+        359
+      ],
+      "metadata_conflicts": [
+        "title_alias resolved: filename/catalog title differs from TXT header",
+        "missing_chapter_number: 359"
+      ],
+      "missing_standard_files": [],
+      "book_id_isolation": true,
+      "semantic_status": "not_run",
+      "human_approval": "pending",
+      "training_eligible": false,
+      "status": "needs_review",
+      "verification_note": "all chapter verification records are needs_review; declared chapter 359 absent"
     }
   ],
   "summary": {
     "assigned_books": 5,
-    "submitted_books": 1,
-    "structurally_verified": 0,
+    "submitted_books": 3,
+    "structurally_verified": 1,
     "needs_revision": 1,
-    "pending": 4,
+    "needs_review": 1,
+    "pending": 2,
     "failures": 0,
-    "physical_chapter_cards_checked": 509,
-    "physical_chapter_cards_expected": 509,
-    "source_sha_matches": 1,
+    "physical_chapter_cards_checked": 1095,
+    "physical_chapter_cards_expected": 1095,
+    "source_sha_matches": 3,
     "source_sha_mismatches": 0,
-    "missing_standard_file_sets": 1,
-    "book_id_isolation": "pass_for_submitted_book",
+    "missing_standard_file_sets": 0,
+    "book_id_isolation": "pass_for_3_submitted_books",
     "training_eligible": 0
   },
-  "acceptance": "不将未完成标准文件的候选标记为completed；不进入训练库。"
+  "acceptance": "书01仅可标记结构核验通过且带元数据备注；书02/05不得标记completed。所有书不进入训练库，须经过语义核验与人工批准。"
 }
