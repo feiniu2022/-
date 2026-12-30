@@ -1,0 +1,36 @@
+{
+  "book_id": "FQ_7699697181053160473",
+  "catalog_title": "穿书赘婿，协议妻子全家听我心声",
+  "source_title": "穿书赘婿，协议妻子全家听我心声",
+  "author": "八月初六",
+  "source_path": "fulltext/new_war_都市战神/02_穿书赘婿，协议妻子全家听我心声_7699697181053160473.txt",
+  "source_blob_sha": "b32b44ba4401cdb714a5698c4bdbc393ef66ab8a",
+  "declared_chapters_csv": 139,
+  "declared_chapters_header": 141,
+  "parsed_chapters": 141,
+  "processed_chapters": 141,
+  "failed_chapters": 0,
+  "declared_chars_csv": 323924,
+  "declared_chars_header": 284934,
+  "measured_chars": 323924,
+  "non_whitespace_chars": 292734,
+  "source_completion": "serial_snapshot",
+  "metadata_conflicts": [
+    {
+      "type": "catalog_chapter_count_outdated",
+      "declared_chapters_csv": 139,
+      "declared_chapters_header": 141,
+      "parsed_chapters": 141,
+      "description": "CSV目录章节数落后于TXT实际141章；文件头与正文解析一致"
+    }
+  ],
+  "title_aliases": [],
+  "duplicate_chapter_numbers": [],
+  "missing_chapter_numbers": [],
+  "empty_chapters": 0,
+  "parser_version": "batch32-line-heading-v1",
+  "prompt_version": "batch32-structural-candidate-v1",
+  "rights_status": "source_license_requires_review",
+  "training_eligible": false,
+  "status": "completed_with_metadata_note_structural_only"
+}
