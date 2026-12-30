@@ -1,0 +1,285 @@
+{
+  "batch_id": "batch30-20261230",
+  "verification_branch": "batch30-verification-20261230",
+  "verified_at": "2026-12-30",
+  "verification_mode": "metadata/source/coverage/schema-only",
+  "policy": {
+    "raw_fulltext_copied": false,
+    "semantic_model_calls": 0,
+    "independent_semantic_verification": 0,
+    "human_approval": 0,
+    "training_eligible_books": 0,
+    "training_eligible": false,
+    "note": "All five branches contain structural-index candidates only. No book is promoted to training or preference data."
+  },
+  "books": [
+    {
+      "book_id": "FQ_7708114408697777177",
+      "title": "开局架空班主任，你管这叫八岁？",
+      "branch": "batch30-book01-20261230",
+      "branch_head": "0ff48f55ff307997b7766c7506ef1b3e887616e1",
+      "source_blob_sha": "58192b0340521e0bb96fe1b4e2376c528ea3365e",
+      "parsed_chapters": 105,
+      "processed_chapters": 105,
+      "failed_chapters": 0,
+      "physical_chapters": 105,
+      "unique_chapter_numbers": 102,
+      "source_coverage": 1,
+      "missing_chapter_numbers": [
+        37,
+        38,
+        69
+      ],
+      "duplicate_chapter_numbers": [
+        33,
+        34,
+        68
+      ],
+      "arc_count": 11,
+      "metadata_conflicts": [
+        "catalog_chapter_count_outdated",
+        "character_count_method_conflict"
+      ],
+      "artifact_presence": {
+        "book_manifest": true,
+        "chapter_manifest": true,
+        "chapter_cards": true,
+        "arc_cards": true,
+        "story_dna": true,
+        "metadata_audit": true,
+        "distillation_report": true,
+        "characters": true,
+        "timeline": true,
+        "foreshadowing": true,
+        "conflicts": true,
+        "style_profile": false
+      },
+      "source_refs_verified": {
+        "book_id_isolated": true,
+        "card_source_sha_match": true,
+        "card_source_ref_count": 105,
+        "malformed_records": 0
+      },
+      "semantic_status": "not_run",
+      "independent_verified": false,
+      "human_approved": false,
+      "status": "needs_review_chapter_number_anomalies_and_missing_style_profile",
+      "training_eligible": false
+    },
+    {
+      "book_id": "FQ_7702049232160558142",
+      "title": "你一个厨子怎么混到恋综去了？",
+      "branch": "batch30-book02-20261230",
+      "branch_head": "815fa1977f2124aa07bd9a110904a305d26d1e6b",
+      "source_blob_sha": "b1486869435d08fc94c5de26be1552a1d18b1942",
+      "parsed_chapters": 127,
+      "processed_chapters": 127,
+      "failed_chapters": 0,
+      "physical_chapters": 127,
+      "unique_chapter_numbers": 127,
+      "source_coverage": 1,
+      "missing_chapter_numbers": [],
+      "duplicate_chapter_numbers": [],
+      "arc_count": 7,
+      "metadata_conflicts": [
+        "character_count_method_conflict"
+      ],
+      "artifact_presence": {
+        "book_manifest": true,
+        "chapter_manifest": true,
+        "chapter_cards": true,
+        "arc_cards": true,
+        "story_dna": true,
+        "metadata_audit": true,
+        "distillation_report": true,
+        "characters": false,
+        "timeline": false,
+        "foreshadowing": false,
+        "conflicts": false,
+        "style_profile": false
+      },
+      "source_refs_verified": {
+        "book_id_isolated": true,
+        "card_source_sha_match": true,
+        "card_source_ref_count": 127,
+        "malformed_records": 0
+      },
+      "semantic_status": "not_run",
+      "independent_verified": false,
+      "human_approved": false,
+      "status": "needs_review_missing_auxiliary_artifacts_structural_only",
+      "training_eligible": false
+    },
+    {
+      "book_id": "FQ_7698643158439054360",
+      "title": "开局契约结婚，老婆天天要亲要抱",
+      "branch": "batch30-book03-20261230",
+      "branch_head": null,
+      "source_blob_sha": "e9c4146a75659466475ad0d93cd65314c12d40ad",
+      "parsed_chapters": 142,
+      "processed_chapters": 142,
+      "failed_chapters": 0,
+      "physical_chapters": 142,
+      "unique_chapter_numbers": 142,
+      "source_coverage": 1,
+      "missing_chapter_numbers": [],
+      "duplicate_chapter_numbers": [],
+      "arc_count": 5,
+      "metadata_conflicts": [
+        "catalog_chapter_count_outdated",
+        "character_count_method_conflict"
+      ],
+      "artifact_presence": {
+        "book_manifest": true,
+        "chapter_manifest": true,
+        "chapter_cards": true,
+        "arc_cards": true,
+        "story_dna": true,
+        "metadata_audit": true,
+        "distillation_report": true,
+        "characters": true,
+        "timeline": true,
+        "foreshadowing": true,
+        "conflicts": true,
+        "style_profile": true
+      },
+      "source_refs_verified": {
+        "book_id_isolated": true,
+        "card_source_sha_match": true,
+        "card_source_ref_count": 142,
+        "malformed_records": 0
+      },
+      "semantic_status": "not_run",
+      "independent_verified": false,
+      "human_approved": false,
+      "status": "verified_structural_candidate_with_metadata_note",
+      "training_eligible": false,
+      "note": "Branch head was not supplied by worker; branch and artifact hashes are available on GitHub."
+    },
+    {
+      "book_id": "FQ_7709214862550764569",
+      "title": "后会友期：嘉宾怎么全是前女友？",
+      "branch": "batch30-book04-20261230",
+      "branch_head": "b87d5ce2a3e029909ba94a9a0437d4ce53bbd629",
+      "source_blob_sha": "988779a3b4a678681eef5518f04ebf80531301f8",
+      "parsed_chapters": 124,
+      "processed_chapters": 124,
+      "failed_chapters": 0,
+      "physical_chapters": 124,
+      "unique_chapter_numbers": 124,
+      "source_coverage": 1,
+      "missing_chapter_numbers": [],
+      "duplicate_chapter_numbers": [],
+      "arc_count": 7,
+      "metadata_conflicts": [
+        "catalog_chapter_count_outdated",
+        "character_count_method_conflict"
+      ],
+      "artifact_presence": {
+        "book_manifest": true,
+        "chapter_manifest": true,
+        "chapter_cards": true,
+        "arc_cards": true,
+        "story_dna": true,
+        "metadata_audit": true,
+        "distillation_report": true,
+        "characters": true,
+        "timeline": true,
+        "foreshadowing": true,
+        "conflicts": true,
+        "style_profile": false
+      },
+      "source_refs_verified": {
+        "book_id_isolated": true,
+        "card_source_sha_match": false,
+        "card_source_sha_missing_in_cards": 124,
+        "card_source_path_present": 124,
+        "manifest_source_sha_match": true,
+        "malformed_records": 0
+      },
+      "semantic_status": "not_run",
+      "independent_verified": false,
+      "human_approved": false,
+      "status": "needs_review_missing_style_profile_and_card_source_sha",
+      "training_eligible": false
+    },
+    {
+      "book_id": "FQ_7695873475407268889",
+      "title": "每日情报，我暴富财务自由了",
+      "source_title_alias": "高冷校花，你的黑料让我震惊！",
+      "branch": "batch30-book05-20261230",
+      "branch_head": "6fa6eb0e901f29bb21f074549cef6ec9f5365c6e",
+      "source_blob_sha": "fc575e5872406e0d697026d0c240ab11d1eb49bd",
+      "parsed_chapters": 111,
+      "processed_chapters": 111,
+      "failed_chapters": 0,
+      "physical_chapters": 111,
+      "unique_chapter_numbers": 111,
+      "source_coverage": 1,
+      "missing_chapter_numbers": [],
+      "duplicate_chapter_numbers": [],
+      "arc_count": 6,
+      "metadata_conflicts": [
+        "title_conflict_alias_recorded",
+        "catalog_chapter_count_outdated",
+        "character_count_method_conflict"
+      ],
+      "artifact_presence": {
+        "book_manifest": true,
+        "chapter_manifest": true,
+        "chapter_cards": true,
+        "arc_cards": true,
+        "story_dna": true,
+        "metadata_audit": true,
+        "distillation_report": true,
+        "characters": false,
+        "timeline": false,
+        "foreshadowing": false,
+        "conflicts": false,
+        "style_profile": false
+      },
+      "source_refs_verified": {
+        "book_id_isolated": true,
+        "card_source_sha_match": true,
+        "card_source_ref_count": 111,
+        "malformed_records": 0
+      },
+      "semantic_status": "not_run",
+      "independent_verified": false,
+      "human_approved": false,
+      "status": "needs_review_title_alias_and_missing_auxiliary_artifacts",
+      "training_eligible": false
+    }
+  ],
+  "totals": {
+    "books": 5,
+    "parsed_chapters": 609,
+    "processed_chapters": 609,
+    "failed_chapters": 0,
+    "source_coverage": 1,
+    "unique_chapter_numbers": 606,
+    "duplicate_extra_records": 3,
+    "books_with_missing_or_duplicate_numbers": 1,
+    "arc_cards": 36,
+    "metadata_conflict_records": 10,
+    "semantic_reviewed": 0,
+    "independently_verified": 0,
+    "human_approved": 0,
+    "training_eligible": 0
+  },
+  "verification_findings": [
+    "All five candidate branches expose book_id-scoped output directories; no cross-book book_id records were found.",
+    "All parsed chapter-manifest and chapter-card JSONL records parsed successfully; no malformed records detected.",
+    "For every book, parsed_chapters equals processed_chapters and failed_chapters=0, so structural source coverage is 1.0.",
+    "Book01 has 105 physical records but only 102 unique chapter numbers, with missing 37/38/69 and duplicated 33/34/68.",
+    "Book04 chapter cards carry source paths but omit source blob SHA on all 124 cards; manifest and metadata still carry the expected SHA, so provenance needs repair before promotion.",
+    "Book02 and Book05 do not contain the required character/timeline/foreshadowing/conflicts/style_profile auxiliary files on their candidate branches.",
+    "Structural coverage is not semantic distillation; all semantic review, independent verification and human approval remain zero."
+  ],
+  "next_actions": [
+    "Keep all five as candidates only and preserve their branches.",
+    "Repair Book01 chapter-number anomalies and missing style profile; repair Book04 card-level source blob references.",
+    "Generate missing auxiliary artifact files for Books02 and 05 without copying raw prose.",
+    "Run independent source-grounded semantic verification before any training/preference promotion."
+  ]
+}
