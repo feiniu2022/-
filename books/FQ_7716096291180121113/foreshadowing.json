@@ -1,0 +1,38 @@
+[
+  {
+    "foreshadow_id": "FQ_7716096291180121113_FORESHADOW_001",
+    "planted_at": "FQ_7716096291180121113_CH_0008",
+    "planted_content": "枣木牌与后山资源线索",
+    "expected_function": "引出茶山稀缺资源或风险预警",
+    "resolved_at": null,
+    "status": "open_in_serial_snapshot",
+    "source_refs": [
+      "FQ_7716096291180121113_CH_0008",
+      "FQ_7716096291180121113_CH_0064"
+    ]
+  },
+  {
+    "foreshadow_id": "FQ_7716096291180121113_FORESHADOW_002",
+    "planted_at": "FQ_7716096291180121113_CH_0036",
+    "planted_content": "钱万通对云栖茶山的觊觎",
+    "expected_function": "升级为渠道、封杀或公开竞争",
+    "resolved_at": "FQ_7716096291180121113_CH_0069",
+    "status": "partially_progressed",
+    "source_refs": [
+      "FQ_7716096291180121113_CH_0036",
+      "FQ_7716096291180121113_CH_0045",
+      "FQ_7716096291180121113_CH_0069"
+    ]
+  },
+  {
+    "foreshadow_id": "FQ_7716096291180121113_FORESHADOW_003",
+    "planted_at": "FQ_7716096291180121113_CH_0070",
+    "planted_content": "斗茶节战书与阵容筹备",
+    "expected_function": "形成下一阶段公开竞技压力",
+    "resolved_at": null,
+    "status": "open_in_serial_snapshot",
+    "source_refs": [
+      "FQ_7716096291180121113_CH_0070"
+    ]
+  }
+]
