@@ -1,0 +1,12 @@
+# 民间风水秘术 structural candidate
+- book_id: FQ_7090348242625367055
+- source blob: 51f3e23942e37d0645cdf13b995023dcfd137044
+- parsed/processed: 116/116
+- physical chapters: 116; unique source chapter numbers: 102
+- duplicate source numbers: 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14
+- appendix heading markers missing on physical chapters 103-108: 3, 4, 5, 6, 7, 8
+- semantic model calls: 0 (structural index only)
+- independent verification: pending
+- training_eligible: false
+- status: completed_with_metadata_note_structural_only
+- branch: batch28-book03-20261230

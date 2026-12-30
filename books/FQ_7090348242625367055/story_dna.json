@@ -1,0 +1,31 @@
+{
+  "book_id": "FQ_7090348242625367055",
+  "title": "民间风水秘术",
+  "author": "正经的不得了",
+  "genre": "悬疑灵异/民俗风水",
+  "reader_promise": "以传统民俗风水与阴阳术案件为主线，通过调查、判断和处置推进单案叙事，并以轻松口吻调节惊悚感。",
+  "protagonist_initial_state": "出身民间阴阳先生家庭，具备风水与相术经验，受家族禁忌和贫困处境约束。",
+  "protagonist_arc": null,
+  "main_conflict": "处理异常事件、民俗禁忌与现实选择之间的冲突。",
+  "progression_pattern": "委托/异常征兆→现场观察→规则判断→行动处置→后果与新委托",
+  "chapter_progression_rules": [
+    "每章围绕一个异常征兆、委托或处置节点",
+    "以可见行动和规则解释推进，不把未来结局当当前信息",
+    "章末保留未解决压力或新案件入口"
+  ],
+  "ending_hook_rules": [
+    "案件结果后留下后果、代价或新委托",
+    "连载快照不推断最终结局"
+  ],
+  "style_rules": [
+    "第一人称口语化叙述",
+    "民俗术语与生活化幽默并置",
+    "抽象风格规则，未提取原句"
+  ],
+  "failure_patterns": [],
+  "source_coverage": 1,
+  "confidence": "low_structural",
+  "semantic_status": "not_run",
+  "independent_verification": "pending",
+  "training_eligible": false
+}

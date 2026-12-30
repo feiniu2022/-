@@ -1,0 +1,103 @@
+{
+  "book_id": "FQ_7090348242625367055",
+  "catalog_title": "民间风水秘术",
+  "source_title": "民间风水秘术",
+  "source_author": "正经的不得了",
+  "source_path": "fulltext/new_spirit_悬疑灵异/03_民间风水秘术_7090348242625367055.txt",
+  "source_blob_sha": "51f3e23942e37d0645cdf13b995023dcfd137044",
+  "csv_line": "7090348242625367055,民间风水秘术,正经的不得了,new_spirit,3,116,116,297981,是,fulltext/new_spirit_悬疑灵异/03_民间风水秘术_7090348242625367055.txt",
+  "declared_chapters_csv": 116,
+  "declared_chapters_header": 0,
+  "parsed_chapters": 116,
+  "processed_chapters": 116,
+  "verified_chapters": 0,
+  "failed_chapters": 0,
+  "skipped_chapters": 0,
+  "duplicate_source_numbers": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14
+  ],
+  "extra_heading_marker_missing": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+  ],
+  "declared_chars_header": 261871,
+  "declared_chars_csv": 297981,
+  "measured_chars": 297981,
+  "non_whitespace_chars": 268288,
+  "source_completion": "serial_snapshot",
+  "parser_version": "anchored_heading_v1",
+  "prompt_version": "batch28-structural-v1",
+  "rights_status": "source_license_requires_review",
+  "metadata_conflicts": [
+    {
+      "type": "catalog_chapter_count_vs_header",
+      "declared_csv": 116,
+      "header": 0,
+      "parsed": 116
+    },
+    {
+      "type": "duplicate_chapter_numbers_appendix",
+      "numbers": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14
+      ],
+      "physical_count": 116,
+      "unique_numbers": 102
+    },
+    {
+      "type": "appendix_heading_marker_missing",
+      "numbers": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ]
+    },
+    {
+      "type": "declared_chars_conflict",
+      "header": 261871,
+      "csv": 297981,
+      "measured": 297981
+    }
+  ],
+  "semantic_status": "not_run",
+  "independent_verification": "pending",
+  "training_eligible": false,
+  "status": "completed_with_metadata_note_structural_only",
+  "title": "民间风水秘术",
+  "total_chapters": 116,
+  "arc_count": 6,
+  "output_root": "books/FQ_7090348242625367055/",
+  "branch": "batch28-book03-20261230"
+}
