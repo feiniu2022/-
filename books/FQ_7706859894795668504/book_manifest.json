@@ -1,0 +1,56 @@
+{
+  "book_id": "FQ_7706859894795668504",
+  "title": "每秒全属性加一，这求生不烧心",
+  "author": "新婚快乐",
+  "source_path": "fulltext/new_science_科幻末世/02_每秒全属性加一，这求生不烧心_7706859894795668504.txt",
+  "source_blob_sha": "c0f75c1fdc1561060afa32bbd70fa0c25070df42",
+  "source_title_from_header": "每秒全属性加一，这求生不烧心",
+  "source_author_from_header": "新婚快乐",
+  "source_status": "连载",
+  "genre": "科幻末世",
+  "tags": [
+    "穿越",
+    "系统",
+    "末世",
+    "求生"
+  ],
+  "declared_chapters_csv": 75,
+  "declared_chapters_header": 77,
+  "parsed_chapters": 77,
+  "processed_chapters": 77,
+  "failed_chapters": 0,
+  "skipped_chapters": 0,
+  "declared_chars_csv": 206810,
+  "declared_chars_header": 159494,
+  "measured_chars": 206810,
+  "non_whitespace_chars": 163594,
+  "metadata_conflicts": [
+    {
+      "type": "catalog_chapter_count_outdated",
+      "declared_csv": 75,
+      "declared_header": 77,
+      "parsed": 77,
+      "severity": "warning",
+      "status": "needs_review"
+    },
+    {
+      "type": "character_count_method_conflict",
+      "declared_csv": 206810,
+      "declared_header": 159494,
+      "measured_chars": 206810,
+      "non_whitespace_chars": 163594,
+      "severity": "warning",
+      "status": "needs_review"
+    }
+  ],
+  "source_completion": "serial_snapshot",
+  "semantic_status": "not_run",
+  "independent_verification": false,
+  "human_approved": false,
+  "training_eligible": false,
+  "status": "completed_with_metadata_note_structural_only",
+  "rights_status": "source_license_requires_review",
+  "prompt_version": "batch26-structural-v1",
+  "parser_version": "heading-regex-v2",
+  "output_dir": "books/FQ_7706859894795668504"
+}
