@@ -1,0 +1,25 @@
+{
+  "book_id": "FQ_7694956449599867966",
+  "chapter_id": "FQ_7694956449599867966_CH_0012",
+  "status": "pending",
+  "checks": {
+    "chapter_match": "pending",
+    "choice_evidence": "pending",
+    "gain_cost_evidence": "pending",
+    "state_evidence": "pending",
+    "foreshadowing_evidence": "pending",
+    "ending_change_evidence": "pending",
+    "cross_book_contamination": false
+  },
+  "source_refs": [
+    {
+      "source_blob_sha": "58bae4a490792ec72d4d155a1991a01f144a8635",
+      "start_offset": 25970,
+      "end_offset": 28086,
+      "char_count": 2116
+    }
+  ],
+  "semantic_independent_pass": false,
+  "human_approved": false,
+  "training_eligible": false
+}
