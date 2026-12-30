@@ -1,0 +1,24 @@
+{
+  "book_id": "FQ_7646451234378877976",
+  "conflicts": [
+    {
+      "conflict_id": "FQ_7646451234378877976_CONFLICT_001",
+      "type": "catalog_chapter_count_outdated",
+      "declared_csv": 354,
+      "declared_header": 355,
+      "parsed_chapters": 355,
+      "description": "CSV声明354章，TXT文件头和正文实际解析为355章，保留两种元数据，不补写或删除章节。",
+      "status": "needs_review"
+    },
+    {
+      "conflict_id": "FQ_7646451234378877976_CONFLICT_002",
+      "type": "character_count_method_conflict",
+      "declared_chars": 737827,
+      "measured_chars": 896901,
+      "non_whitespace_chars": 758410,
+      "description": "字数声明、原始字符数和去空白字符数统计口径不同。",
+      "status": "needs_review"
+    }
+  ],
+  "status": "needs_review"
+}

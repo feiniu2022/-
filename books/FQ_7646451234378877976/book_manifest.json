@@ -1,0 +1,49 @@
+{
+  "book_id": "FQ_7646451234378877976",
+  "file_name": "06_游戏入侵：我能无限装备_7646451234378877976.txt",
+  "source_path": "fulltext/game_游戏体育/06_游戏入侵：我能无限装备_7646451234378877976.txt",
+  "source_ref": "main",
+  "source_blob_sha": "2c7303389a3a49860f6680ff2376cfbdea8f0d92",
+  "catalog_title": "游戏入侵：我能无限装备",
+  "source_title": "游戏入侵：我能无限装备",
+  "source_author": "是我雪落哒",
+  "declared_chapters_csv": 354,
+  "declared_chapters_header": 355,
+  "parsed_chapters": 355,
+  "processed_chapters": 355,
+  "verified_chapters": 0,
+  "failed_chapters": 0,
+  "skipped_chapters": 0,
+  "declared_chars": 737827,
+  "measured_chars": 896901,
+  "non_whitespace_chars": 758410,
+  "chapter_coverage": 1,
+  "source_completion": "serial_snapshot",
+  "parser_version": "batch60-structural-v1",
+  "prompt_version": "structural-index-only-v1",
+  "captured_date": "2026-12-30",
+  "metadata_conflicts": [
+    {
+      "type": "catalog_chapter_count_outdated",
+      "declared_csv": 354,
+      "declared_header": 355,
+      "parsed_chapters": 355,
+      "description": "CSV声明354章，TXT文件头和正文实际解析为355章，保留两种元数据，不补写或删除章节。",
+      "status": "needs_review"
+    },
+    {
+      "type": "character_count_method_conflict",
+      "declared_chars": 737827,
+      "measured_chars": 896901,
+      "non_whitespace_chars": 758410,
+      "description": "字数声明、原始字符数和去空白字符数统计口径不同。",
+      "status": "needs_review"
+    }
+  ],
+  "semantic_reviewed": false,
+  "independent_verification": false,
+  "training_eligible": false,
+  "rights_status": "source_license_requires_review",
+  "status": "completed_with_metadata_note_structural_only",
+  "output_root": "books/FQ_7646451234378877976"
+}
