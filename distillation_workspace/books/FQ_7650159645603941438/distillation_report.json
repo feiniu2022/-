@@ -1,0 +1,24 @@
+{
+  "book_id": "FQ_7650159645603941438",
+  "status": "completed_with_metadata_note",
+  "source_sha256": "1fdfe6928926820d20c889c54d8d1edb899e1b2c",
+  "source_chars": 1320530,
+  "physical_chapters": 429,
+  "unique_chapters": 429,
+  "processed_chapters": 429,
+  "failed_chapters": 0,
+  "duplicate_chapters": [],
+  "missing_chapters": [],
+  "source_coverage": 1,
+  "chapter_card_count": 429,
+  "chapter_verification_count": 429,
+  "arc_card_count": 15,
+  "metadata_conflicts": [
+    "catalog_title_differs_from_source_header"
+  ],
+  "semantic_status": "not_evaluated",
+  "training_eligible": false,
+  "notes": [
+    "结构候选已生成；章节语义与人物/伏笔抽取需独立核验，不纳入训练库"
+  ]
+}
