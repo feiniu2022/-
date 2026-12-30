@@ -1,0 +1,42 @@
+{
+  "book_id": "FQ_7712425285085301784",
+  "source_sha": "3ba406dc6cd0ca44aff7c18d733ada5c459efeff",
+  "distillation_level": "structural_candidate",
+  "semantic_verified": false,
+  "training_eligible": false,
+  "items": [
+    {
+      "foreshadow_id": "F001",
+      "planted_at": "CH9-11",
+      "content_abstract": "冯妍婚姻与赵前进的危险关系",
+      "expected_function": "事业合作及后续风险线",
+      "resolved_at": null,
+      "status": "open",
+      "source_refs": [
+        "CH9-11"
+      ]
+    },
+    {
+      "foreshadow_id": "F002",
+      "planted_at": "CH37,CH89,CH117-118",
+      "content_abstract": "灵蛇/灵泉/残月紫灵地果/内丹构成异常资源链",
+      "expected_function": "能力与资源升级",
+      "resolved_at": "CH117-118",
+      "status": "candidate_resolved",
+      "source_refs": [
+        "CH37,CH89,CH117-118"
+      ]
+    },
+    {
+      "foreshadow_id": "F003",
+      "planted_at": "CH119-124",
+      "content_abstract": "周云海并非周建华冯白妹亲生，涉及真正爷奶与寄养钱",
+      "expected_function": "解释家族剥削并反转养老义务",
+      "resolved_at": "CH123-124",
+      "status": "resolved_candidate",
+      "source_refs": [
+        "CH119-124"
+      ]
+    }
+  ]
+}
