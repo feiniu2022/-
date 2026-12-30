@@ -1,0 +1,38 @@
+{
+  "book_id": "FQ_7704696729995578392",
+  "catalog_title": "小警大用之市局风云1",
+  "source_title": "小警大用之市局风云1",
+  "author": "顺手牵虎",
+  "declared_chapters_csv": 130,
+  "declared_chapters_header": 132,
+  "parsed_chapters": 132,
+  "processed_chapters": 132,
+  "failed_chapters": 0,
+  "skipped_chapters": 0,
+  "declared_chars": 250191,
+  "header_declared_chars": 227041,
+  "measured_chars": 250191,
+  "non_whitespace_chars": null,
+  "metadata_conflicts": [
+    {
+      "type": "catalog_chapter_count_outdated",
+      "catalog_value": 130,
+      "header_value": 132,
+      "parsed_value": 132,
+      "resolution": "以正文解析132章为处理依据，保留CSV 130声明"
+    }
+  ],
+  "source_completion": "serial_snapshot",
+  "training_eligible": false,
+  "status": "completed_with_metadata_note_structural_only",
+  "rights_status": "source_license_requires_review",
+  "semantic_reviewed": false,
+  "independent_reviewed": false,
+  "human_approved": false,
+  "source_blob_sha": "9a65234485fb0df14f17813415fdbf60a0a3b1c3",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "path": "fulltext/new_spirit_悬疑灵异/05_小警大用之市局风云1_7704696729995578392.txt"
+  },
+  "prompt_version": "structural-index-v1"
+}

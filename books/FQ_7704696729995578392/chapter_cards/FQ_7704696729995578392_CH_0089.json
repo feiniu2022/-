@@ -1,0 +1,48 @@
+{
+  "book_id": "FQ_7704696729995578392",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "path": "fulltext/new_spirit_悬疑灵异/05_小警大用之市局风云1_7704696729995578392.txt",
+    "blob_sha": "9a65234485fb0df14f17813415fdbf60a0a3b1c3"
+  },
+  "prompt_version": "structural-index-v1",
+  "distillation_mode": "structural_index_only",
+  "semantic_model_reviewed": false,
+  "training_eligible": false,
+  "visibility": "reader_visible",
+  "confidence": 0.95,
+  "chapter_id": "FQ_7704696729995578392_CH_0089",
+  "chapter_no": 89,
+  "chapter_title": "步步深入（9）",
+  "source_refs": [
+    {
+      "path": "fulltext/new_spirit_悬疑灵异/05_小警大用之市局风云1_7704696729995578392.txt",
+      "blob_sha": "9a65234485fb0df14f17813415fdbf60a0a3b1c3",
+      "start_offset": 149245,
+      "end_offset": 151465,
+      "char_count": 2220
+    }
+  ],
+  "chapter_start_state": null,
+  "chapter_goal": null,
+  "protagonist_desire": null,
+  "protagonist_choice": null,
+  "obstacle": null,
+  "opposing_force": null,
+  "actions": [],
+  "reactions": [],
+  "turning_point": null,
+  "gain": null,
+  "cost": null,
+  "relationship_changes": [],
+  "information_changes": [],
+  "character_state_changes": [],
+  "foreshadowing_created": [],
+  "foreshadowing_resolved": [],
+  "world_rules_used": [],
+  "ending_change": null,
+  "next_pressure": null,
+  "unresolved_questions": [],
+  "extraction_status": "pending_semantic_review",
+  "notes": "仅完成章节识别/边界与结构索引；未调用语义蒸馏模型，避免把未核验推断写入正式资产。"
+}
