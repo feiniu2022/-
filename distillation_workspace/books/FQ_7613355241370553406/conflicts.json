@@ -1,0 +1,19 @@
+{
+  "book_id": "FQ_7613355241370553406",
+  "conflicts": [
+    {
+      "type": "catalog_chapter_count_outdated",
+      "declared_csv": 733,
+      "parsed": 735
+    },
+    {
+      "type": "character_count_method_conflict",
+      "declared_chars": 1613751,
+      "measured_chars": 1839600,
+      "non_whitespace_chars": 1655079
+    }
+  ],
+  "source_coverage": 1,
+  "semantic_status": "metadata_audit_only",
+  "training_eligible": false
+}
