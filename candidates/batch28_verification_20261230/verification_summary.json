@@ -1,7 +1,7 @@
 {
   "batch_id": "batch28",
   "verification_id": "batch28-verification-20261230",
-  "generated_at": "2026-12-30T00:45:00Z",
+  "generated_at": "2026-12-30T00:46:00Z",
   "verifier_role": "唯一核验代理",
   "verification_scope": "来源/coverage/缺重/metadata/标准文件/book_id隔离",
   "source_repository": "feiniu2022/fanqie-novel-fulltext",
@@ -10,14 +10,14 @@
   "training_eligible_all": false,
   "independent_semantic_verification": false,
   "human_approved_all": false,
-  "overall_status": "partial_batch_verified_with_one_missing_candidate_and_schema_notes",
+  "overall_status": "all_five_candidates_available_structural_only_with_schema_notes",
   "books_total": 5,
-  "books_source_integrity_pass": 3,
-  "books_source_integrity_pass_with_schema_notes": 1,
-  "books_missing_or_branch_mismatch": 1,
-  "chapters_expected_from_available_candidates": 305,
-  "chapters_manifest_available_candidates": 305,
-  "chapters_cards_available_candidates": 305,
+  "books_source_integrity_pass": 2,
+  "books_source_integrity_pass_with_schema_notes": 3,
+  "books_missing_or_branch_mismatch": 0,
+  "chapters_expected_from_available_candidates": 421,
+  "chapters_manifest_available_candidates": 421,
+  "chapters_cards_available_candidates": 421,
   "chapters_failed_available_candidates": 0,
   "chapters_missing_available_candidates": 0,
   "chapter_coverage_available_candidates": 1,
@@ -122,32 +122,104 @@
       "book_id": "FQ_7090348242625367055",
       "title": "民间风水秘术",
       "candidate_branch": "batch28-book03-20261230",
-      "candidate_commit": "e48639f15d8db5641b53926b9295f8e97656b542",
-      "source_blob_sha": null,
-      "parsed_chapters": null,
-      "processed_chapters": null,
-      "failed_chapters": null,
-      "missing_chapter_numbers": null,
-      "duplicate_chapter_numbers": null,
-      "metadata_conflicts": [],
-      "source_coverage": null,
+      "candidate_commit": "b1e17101d1f9ce9c47774b85e1ef8a243757e411",
+      "source_blob_sha": "51f3e23942e37d0645cdf13b995023dcfd137044",
+      "parsed_chapters": 116,
+      "processed_chapters": 116,
+      "failed_chapters": 0,
+      "missing_chapter_numbers": [],
+      "duplicate_chapter_numbers": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14
+      ],
+      "metadata_conflicts": [
+        {
+          "type": "catalog_chapter_count_vs_header",
+          "declared_csv": 116,
+          "header": 0,
+          "parsed": 116
+        },
+        {
+          "type": "duplicate_chapter_numbers_appendix",
+          "numbers": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14
+          ],
+          "physical_count": 116,
+          "unique_numbers": 102
+        },
+        {
+          "type": "appendix_heading_marker_missing",
+          "numbers": [
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ]
+        },
+        {
+          "type": "declared_chars_conflict",
+          "header_chars": 261871,
+          "csv_chars": 297981,
+          "measured_chars": 297981
+        }
+      ],
+      "source_coverage": 1,
       "artifact_check": {
-        "expected_book_manifest": false,
-        "expected_metadata_audit": false,
-        "expected_chapter_manifest": false,
-        "expected_chapter_cards": false,
-        "expected_arc_cards": false,
-        "expected_story_dna": false,
-        "branch_contains_expected_book": false,
-        "unexpected_book_directories": 6
+        "book_manifest": true,
+        "metadata_audit": true,
+        "chapter_manifest_jsonl": true,
+        "chapter_cards_directory": true,
+        "chapter_cards_count": 116,
+        "arc_cards_directory": true,
+        "arc_cards_count": 6,
+        "story_dna_json": true,
+        "distillation_report_json": true,
+        "character_states_json": true,
+        "characters_json": false,
+        "timeline_json": true,
+        "foreshadowing_json": true,
+        "conflicts_json": true,
+        "style_profile_json": false,
+        "chapter_manifest_lines": 116,
+        "chapter_id_set_equal": true,
+        "source_refs_blob_sha_consistent_sampled": true,
+        "schema_variant": "per-chapter/per-arc directories; character_states.json instead of characters.json; style_profile.json absent"
       },
-      "status": "not_available_branch_mismatch",
+      "status": "structural_source_integrity_pass_schema_review",
       "semantic_status": "not_run",
       "independent_verified": false,
       "human_approved": false,
       "training_eligible": false,
       "notes": [
-        "目标FQ_7090348242625367055未出现在分支；当前分支books目录仅含6本其他FQ书，不能认定本书已蒸馏或已上传。"
+        "物理116章均有章节清单和目录卡；chapter_no 1–14在附录重复使用，已作为元数据冲突保留而非合并。附录3–8缺番外标记，需人工确认其语义。",
+        "章节卡source_ref含source_blob_sha（抽样首3/末3一致）。缺标准characters.json与style_profile.json，需补齐或明确schema例外。"
       ]
     },
     {
@@ -262,5 +334,5 @@
     "metadata冲突保留不覆盖",
     "所有候选training_eligible=false，semantic/independent/human不得伪造通过"
   ],
-  "next_action": "要求书03重新上传正确分支；要求书04补source_blob_sha到每章source_ref并统一arc source_coverage语义；要求书05补标准根manifest与characters/timeline/foreshadowing/conflicts/style_profile，随后重跑本核验。"
+  "next_action": "书03已纠正上传但有附录编号复用与schema缺口；书04补source_blob_sha到每章source_ref并统一arc source_coverage语义；书05补标准根manifest与辅助文件；然后重跑本核验。"
 }
