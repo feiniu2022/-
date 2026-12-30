@@ -1,0 +1,174 @@
+{
+  "book_id": "FQ_7712380241708059673",
+  "stages": [
+    {
+      "book_id": "FQ_7712380241708059673",
+      "stage_id": "volume_01",
+      "stage_no": 1,
+      "stage_title": "阶段01（结构分段）",
+      "source_line_start": 25,
+      "source_line_end": 4425,
+      "chapter_start": 1,
+      "chapter_end": 25,
+      "chapter_count": 25,
+      "chapter_refs": [
+        "ch_0001",
+        "ch_0002",
+        "ch_0003",
+        "ch_0004",
+        "ch_0005",
+        "ch_0006",
+        "ch_0007",
+        "ch_0008",
+        "ch_0009",
+        "ch_0010",
+        "ch_0011",
+        "ch_0012",
+        "ch_0013",
+        "ch_0014",
+        "ch_0015",
+        "ch_0016",
+        "ch_0017",
+        "ch_0018",
+        "ch_0019",
+        "ch_0020",
+        "ch_0021",
+        "ch_0022",
+        "ch_0023",
+        "ch_0024",
+        "ch_0025"
+      ],
+      "chapter_title_samples": [
+        {
+          "chapter_no": 1,
+          "title": "王从天降，愤怒狰狞！"
+        },
+        {
+          "chapter_no": 2,
+          "title": "精神念力和“大”肉包！"
+        },
+        {
+          "chapter_no": 24,
+          "title": "人形火炉！"
+        },
+        {
+          "chapter_no": 25,
+          "title": "现在的人眼光都这么奇特吗？"
+        }
+      ],
+      "status": "candidate_structural_only",
+      "training_eligible": false
+    },
+    {
+      "book_id": "FQ_7712380241708059673",
+      "stage_id": "volume_02",
+      "stage_no": 2,
+      "stage_title": "阶段02（结构分段）",
+      "source_line_start": 4426,
+      "source_line_end": 8306,
+      "chapter_start": 26,
+      "chapter_end": 50,
+      "chapter_count": 25,
+      "chapter_refs": [
+        "ch_0026",
+        "ch_0027",
+        "ch_0028",
+        "ch_0029",
+        "ch_0030",
+        "ch_0031",
+        "ch_0032",
+        "ch_0033",
+        "ch_0034",
+        "ch_0035",
+        "ch_0036",
+        "ch_0037",
+        "ch_0038",
+        "ch_0039",
+        "ch_0040",
+        "ch_0041",
+        "ch_0042",
+        "ch_0043",
+        "ch_0044",
+        "ch_0045",
+        "ch_0046",
+        "ch_0047",
+        "ch_0048",
+        "ch_0049",
+        "ch_0050"
+      ],
+      "chapter_title_samples": [
+        {
+          "chapter_no": 26,
+          "title": "握个手，老知青赖上了！"
+        },
+        {
+          "chapter_no": 27,
+          "title": "想要贴贴的宋卫国！"
+        },
+        {
+          "chapter_no": 49,
+          "title": "多余的肉拿钱换！"
+        },
+        {
+          "chapter_no": 50,
+          "title": "出门遛弯！"
+        }
+      ],
+      "status": "candidate_structural_only",
+      "training_eligible": false
+    },
+    {
+      "book_id": "FQ_7712380241708059673",
+      "stage_id": "volume_03",
+      "stage_no": 3,
+      "stage_title": "阶段03（结构分段）",
+      "source_line_start": 8307,
+      "source_line_end": 11332,
+      "chapter_start": 51,
+      "chapter_end": 70,
+      "chapter_count": 20,
+      "chapter_refs": [
+        "ch_0051",
+        "ch_0052",
+        "ch_0053",
+        "ch_0054",
+        "ch_0055",
+        "ch_0056",
+        "ch_0057",
+        "ch_0058",
+        "ch_0059",
+        "ch_0060",
+        "ch_0061",
+        "ch_0062",
+        "ch_0063",
+        "ch_0064",
+        "ch_0065",
+        "ch_0066",
+        "ch_0067",
+        "ch_0068",
+        "ch_0069",
+        "ch_0070"
+      ],
+      "chapter_title_samples": [
+        {
+          "chapter_no": 51,
+          "title": "你说谁小呢？叫我翠姐！"
+        },
+        {
+          "chapter_no": 52,
+          "title": "一把水果糖，哄好李小翠！"
+        },
+        {
+          "chapter_no": 69,
+          "title": "人情世故！"
+        },
+        {
+          "chapter_no": 70,
+          "title": "去看王奶奶！"
+        }
+      ],
+      "status": "candidate_structural_only",
+      "training_eligible": false
+    }
+  ]
+}
