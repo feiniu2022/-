@@ -1,0 +1,24 @@
+{
+  "book_id": "FQ_7623384483550465049",
+  "title": "恶役领主只想洗白上岸",
+  "source_blob_sha": "816cead001496f7ce9686002e0a104e28dfdae2b",
+  "chapters_total": 238,
+  "chapters_processed": 238,
+  "chapters_failed": 0,
+  "chapter_coverage": 1,
+  "arc_count": 8,
+  "structural_cards": true,
+  "semantic_distillation": false,
+  "independent_verification": false,
+  "training_eligible": false,
+  "status": "completed_with_metadata_note_structural_only",
+  "metadata_conflicts": 2,
+  "output_paths": [
+    "books/FQ_7623384483550465049/chapter_manifest.jsonl",
+    "books/FQ_7623384483550465049/chapter_cards.jsonl",
+    "books/FQ_7623384483550465049/arc_cards.json",
+    "books/FQ_7623384483550465049/story_dna.json",
+    "books/FQ_7623384483550465049/metadata_audit.json",
+    "books/FQ_7623384483550465049/distillation_report.json"
+  ]
+}
