@@ -1,0 +1,24 @@
+{
+  "book_id": "FQ_7618605168099068990",
+  "source_refs": [
+    "source_blob:94402a064e5c68357239de2b813b2c0fed491a53"
+  ],
+  "core_premise": "结构索引候选：市井家庭与乡土生活叙事",
+  "reader_promise": null,
+  "protagonist_initial_state": null,
+  "main_conflict": null,
+  "escalation_path": [],
+  "chapter_progression_patterns": [
+    "章节标题与章节编号完整可追溯"
+  ],
+  "ending_patterns": [],
+  "style_rules": [
+    "仅保留抽象结构，不复制原文"
+  ],
+  "failure_patterns": [
+    "structural-index-only; semantic review required"
+  ],
+  "source_coverage": 1,
+  "confidence": 0.2,
+  "status": "structural_candidate"
+}
