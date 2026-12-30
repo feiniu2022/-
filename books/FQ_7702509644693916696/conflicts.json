@@ -1,0 +1,47 @@
+{
+  "book_id": "FQ_7702509644693916696",
+  "conflicts": [
+    {
+      "type": "catalog_chapter_count_outdated",
+      "severity": "medium",
+      "source_a": "CSV declared_chapters=130",
+      "source_b": "TXT header/parsed units=132",
+      "description": "目录声明130与正文头部132及解析出的132个章节单元不一致。",
+      "status": "needs_review"
+    },
+    {
+      "type": "parser_missed_chapter",
+      "severity": "medium",
+      "source_a": "regular chapter numbers",
+      "source_b": "missing numbers=81,82,83,84,85,86,87,88,89,109",
+      "description": "常规章节编号存在缺口；未补写缺失内容，需确认是否平台删章或编号跳跃。",
+      "status": "needs_review"
+    },
+    {
+      "type": "character_count_method_conflict",
+      "severity": "low",
+      "source_a": "declared_chars=305549",
+      "source_b": "measured_chars=378955",
+      "description": "TXT头声明字数与本地字符计数方法结果不同，均保留。",
+      "status": "needs_review"
+    },
+    {
+      "type": "serial_snapshot",
+      "severity": "info",
+      "source_a": "TXT header status=连载",
+      "source_b": "source_completion=serial_snapshot",
+      "description": "来源标为连载快照，不推断最终结局。",
+      "status": "recorded"
+    }
+  ],
+  "source_refs": [
+    {
+      "repository": "feiniu2022/fanqie-novel-fulltext",
+      "ref": "main",
+      "path": "fulltext/anime_动漫衍生/02_火影：从成为辉夜大儿子开始_7702509644693916696.txt",
+      "blob_sha": "3dcc08bb12e516a0e31c2a5ba192f072aca11820"
+    }
+  ],
+  "status": "needs_review",
+  "training_eligible": false
+}
