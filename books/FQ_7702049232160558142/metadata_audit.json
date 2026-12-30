@@ -2,10 +2,10 @@
   "schema_version": "batch30.metadata_audit.v1",
   "book_id": "FQ_7702049232160558142",
   "catalog_title": "你一个厨子怎么混到恋综去了？",
-  "source_title": "：你一个厨子怎么混到恋综去了？",
+  "source_title": "你一个厨子怎么混到恋综去了？",
   "filename_title": "你一个厨子怎么混到恋综去了？",
-  "author": "：墨上人如人",
-  "declared_chapters": null,
+  "author": "墨上人如人",
+  "declared_chapters": 127,
   "parsed_chapters": 127,
   "processed_chapters": 127,
   "failed_chapters": 0,
@@ -19,9 +19,14 @@
       "declared_chars": 263882,
       "measured_chars": 308466,
       "method": "UTF-16 JS string length; non_whitespace_chars separately recorded"
+    },
+    {
+      "type": "catalog_chapter_count_match",
+      "declared": 127,
+      "parsed": 127
     }
   ],
-  "source_completion": "unknown",
+  "source_completion": "serial_snapshot",
   "training_eligible": false,
   "rights_status": "source_license_requires_review",
   "status": "completed_with_metadata_note_structural_only",
