@@ -1,0 +1,52 @@
+{
+  "book_id": "FQ_7711372107904470078",
+  "catalog_title": "鹊起，豹变，三尺天！",
+  "source_title": "鹊起，豹变，三尺天！",
+  "author": "龙秋源",
+  "source_path": "fulltext/new_oriental_东方玄幻/04_鹊起，豹变，三尺天！_7711372107904470078.txt",
+  "source_blob_sha": "e6e978082970e8d541ec6d04ea9b09d9b0f7f752",
+  "category": "new_oriental",
+  "genre": "东方仙侠/东方玄幻",
+  "source_status": "连载",
+  "source_completion": "serial_snapshot",
+  "declared_chapters_csv": 71,
+  "declared_chapters_aux": 73,
+  "declared_chapters_header": 73,
+  "parsed_chapters": 73,
+  "unique_chapters": 73,
+  "processed_chapters": 73,
+  "failed_chapters": 0,
+  "duplicate_chapter_numbers": [],
+  "missing_chapter_numbers": [],
+  "declared_chars_csv": 280796,
+  "declared_chars_header": 230749,
+  "measured_chars": 280796,
+  "non_whitespace_chars": 235010,
+  "metadata_conflicts": [
+    {
+      "type": "catalog_chapter_count_vs_parsed",
+      "catalog_value": 71,
+      "parsed_value": 73
+    },
+    {
+      "type": "header_char_count_vs_measured",
+      "header_value": 230749,
+      "measured_value": 280796
+    },
+    {
+      "type": "source_is_serial_snapshot",
+      "value": "连载"
+    }
+  ],
+  "source_read_coverage": 1,
+  "chapter_card_coverage": 1,
+  "semantic_source_coverage": 0,
+  "semantic_model_reviewed": false,
+  "independent_verified": false,
+  "human_approved": false,
+  "training_eligible": false,
+  "status": "completed_with_metadata_note",
+  "distillation_stage": "structural_index_only",
+  "prompt_version": "batch24-structural-v1",
+  "parser_version": "anchored_heading_regex_v1"
+}
