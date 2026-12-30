@@ -1,0 +1,40 @@
+{
+  "book_id": "FQ_7697241324147199038",
+  "title": "转生兔子：我能无限复制自己",
+  "author": "雪山海豚",
+  "source_path": "fulltext/new_west_西方奇幻/10_转生兔子：我能无限复制自己_7697241324147199038.txt",
+  "source_blob_sha": "952b033258963165d1564d5a4f4a49c0d1ca0072",
+  "source_status": "连载",
+  "category": "new_west",
+  "tags": [
+    "穿越",
+    "系统",
+    "架空",
+    "异世大陆"
+  ],
+  "declared_chapters_csv": 99,
+  "declared_chapters_header": 101,
+  "parsed_chapters": 100,
+  "processed_chapters": 100,
+  "failed_chapters": 0,
+  "missing_chapters": [
+    101
+  ],
+  "duplicate_chapters": [],
+  "declared_chars_csv": 255924,
+  "declared_chars_header": 221999,
+  "measured_chars": 255924,
+  "non_whitespace_chars": 227476,
+  "source_completion": "serial_snapshot",
+  "metadata_conflicts": [
+    "catalog_chapters_99_vs_header_101",
+    "catalog_chapters_99_vs_parsed_100",
+    "header_chapters_101_vs_parsed_100",
+    "header_chars_221999_vs_measured_255924"
+  ],
+  "status": "needs_review",
+  "semantic_status": "not_run",
+  "training_eligible": false,
+  "prompt_version": "batch36-parser-v1",
+  "created_at": "2026-12-30T08:36:58.873Z"
+}
