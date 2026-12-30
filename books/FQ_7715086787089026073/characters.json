@@ -1,0 +1,55 @@
+{
+  "book_id": "FQ_7715086787089026073",
+  "characters": [
+    {
+      "character_id": "chu_yan",
+      "name": "楚宴",
+      "role": "华夏诡异设计师",
+      "goals": [
+        "赢下国运对抗",
+        "验证规则型诡异"
+      ],
+      "fears": [
+        "设计失败导致国家与自身遭受惩罚"
+      ],
+      "knowledge_scope": "截至本书前55章已公开设定",
+      "state_changes": [
+        {
+          "source_refs": [
+            "FQ_7715086787089026073_CH_0001"
+          ],
+          "note": "从新任设计师进入对抗主线"
+        }
+      ],
+      "confidence": 0.6
+    },
+    {
+      "character_id": "wei_lao",
+      "name": "魏老",
+      "role": "华夏诡异对策局负责人",
+      "goals": [
+        "保住华夏并指导拯救者"
+      ],
+      "knowledge_scope": "华夏对策局可见信息",
+      "confidence": 0.5
+    },
+    {
+      "character_id": "chen_feng",
+      "name": "陈锋",
+      "role": "拯救者小队队长",
+      "goals": [
+        "在副本中执行反制"
+      ],
+      "knowledge_scope": "任务内可见信息",
+      "confidence": 0.45
+    },
+    {
+      "character_id": "sayezi",
+      "name": "沙耶子",
+      "role": "岛国副本核心厉鬼/关键对抗对象",
+      "knowledge_scope": "副本内规则",
+      "confidence": 0.45
+    }
+  ],
+  "status": "candidate_pending_verification"
+}
