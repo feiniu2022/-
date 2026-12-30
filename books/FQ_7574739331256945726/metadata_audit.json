@@ -1,0 +1,34 @@
+{
+  "book_id": "FQ_7574739331256945726",
+  "title": "古代农家夫妻的红火小日子",
+  "source_ref": "fulltext/female_farming_种田/04_古代农家夫妻的红火小日子_7574739331256945726.txt",
+  "source_blob_sha": "69ceaae0d0902362793216080edf56fd49574da7",
+  "prompt_version": "v1.0-distill-structural-index",
+  "method": "structural-index-only",
+  "confidence": 0.25,
+  "visibility": "unknown",
+  "training_eligible": false,
+  "semantic_verified": false,
+  "human_approved": false,
+  "catalog_title": "古代农家夫妻的红火小日子",
+  "source_title": "古代农家夫妻的红火小日子",
+  "source_author": "羡慕的慕恩泽的泽",
+  "declared_chapters_csv": 3028,
+  "declared_chapters_header": 3028,
+  "parsed_chapters": 3028,
+  "processed_chapters": 3028,
+  "failed_chapters": 0,
+  "declared_chars_header": 6125260,
+  "catalog_chars": 6871981,
+  "measured_chars": null,
+  "non_whitespace_chars": null,
+  "metadata_conflicts": [
+    {
+      "type": "character_count_method_conflict",
+      "description": "header declared_chars=6125260; catalog metadata chars=6871981",
+      "status": "needs_review"
+    }
+  ],
+  "source_completion": "serial_snapshot",
+  "status": "needs_review"
+}

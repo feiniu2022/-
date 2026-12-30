@@ -1,0 +1,32 @@
+{
+  "book_id": "FQ_7574739331256945726",
+  "title": "古代农家夫妻的红火小日子",
+  "source_ref": "fulltext/female_farming_种田/04_古代农家夫妻的红火小日子_7574739331256945726.txt",
+  "source_blob_sha": "69ceaae0d0902362793216080edf56fd49574da7",
+  "prompt_version": "v1.0-distill-structural-index",
+  "method": "structural-index-only",
+  "confidence": 0.25,
+  "visibility": "unknown",
+  "training_eligible": false,
+  "semantic_verified": false,
+  "human_approved": false,
+  "status": "needs_review",
+  "source_completion": "serial_snapshot",
+  "parsed_chapters": 3028,
+  "processed_chapters": 3028,
+  "failed_chapters": 0,
+  "chapter_index_coverage": 1,
+  "semantic_coverage": 0,
+  "arc_count": 101,
+  "metadata_conflicts": [
+    "character_count_method_conflict"
+  ],
+  "independent_verification": false,
+  "human_approval": false,
+  "limitations": [
+    "结构索引未提取正文语义字段",
+    "未进行独立语义核验",
+    "字符统计存在目录/文件头差异"
+  ],
+  "next_action": "独立语义核验后方可晋级"
+}
