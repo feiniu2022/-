@@ -40,7 +40,7 @@
       "title": "爆仓五千万？我反手做空华尔街",
       "source_title": "从做空次贷危机开始收割世界",
       "branch": "batch43-book01-20261230",
-      "branch_head": "123f400382e0e8bbbe8e3874620bae79611d77e2",
+      "branch_head": "75f0102b9fb64911124713d23025b104e4792188",
       "source_sha": "2689cce6b928cb2105b755e7c5d5433d01df9ac3",
       "source_sha_manifest": "2689cce6b928cb2105b755e7c5d5433d01df9ac3",
       "source_sha_match": true,
@@ -63,17 +63,19 @@
       "arc_count": 21,
       "chapter_cards": 629,
       "chapter_manifest_records": 629,
-      "standard_files_present": 14,
-      "standard_files_missing": [
-        "chapter_verifications.jsonl"
-      ],
+      "standard_files_present": 15,
+      "standard_files_missing": [],
       "book_id_isolation": true,
       "training_eligible": false,
       "structural_status": "completed_with_metadata_note",
       "verification_status": "needs_review",
       "notes": [
-        "所有章节卡和标准文件存在且JSONL有效；6组重复章节编号导致唯一章节覆盖率0.990461，需人工确认后才能视为无冲突。标题为目录/正文别名冲突。"
-      ]
+        "所有15件标准文件存在，章节JSONL 629条有效且book_id隔离；chapter_verifications 629条全部needs_review。6组重复章节编号导致唯一章节覆盖率0.990461，需人工确认；标题为目录/正文别名冲突。"
+      ],
+      "chapter_verification_records": 629,
+      "chapter_verification_status_counts": {
+        "needs_review": 629
+      }
     },
     {
       "book_id": "FQ_7617874343200050238",
@@ -115,7 +117,7 @@
       "title": "高武：这个和尚太能装了",
       "source_title": "高武：这个和尚苟得离谱",
       "branch": "batch43-book03-20261230",
-      "branch_head": "426d91f3eca9cad231c58f40f074d3f88cec4466",
+      "branch_head": "32c24d06f461a3692be51a8b05d1f453795b479a",
       "source_sha": "bdfc14ae020a1292f6b8fa951ee964246aca81c6",
       "source_sha_manifest": "bdfc14ae020a1292f6b8fa951ee964246aca81c6",
       "source_sha_match": true,
@@ -131,10 +133,8 @@
       "arc_count": 20,
       "chapter_cards": 573,
       "chapter_manifest_records": 573,
-      "standard_files_present": 12,
+      "standard_files_present": 14,
       "standard_files_missing": [
-        "book_summary.json",
-        "style_profile.json",
         "chapter_verifications.jsonl"
       ],
       "book_id_isolation": true,
@@ -142,7 +142,7 @@
       "structural_status": "completed_with_metadata_note_structural_only",
       "verification_status": "needs_review",
       "notes": [
-        "章节和阶段结构覆盖完整且JSONL有效；缺book_summary.json和style_profile.json，标准文件不完整。标题为目录/正文别名冲突。"
+        "book_summary和style_profile已补齐；章节和阶段结构覆盖完整且JSONL有效，但仍缺chapter_verifications.jsonl。标题为目录/正文别名冲突。"
       ]
     },
     {
@@ -249,6 +249,7 @@
     "上述问题均已保留为needs_review，不得把本批标记为全数completed。",
     "chapter_verifications.jsonl为独立核验必需件；仅书02提交该文件且其799条全部needs_revision，其余四本均缺该文件。",
     "书01/书05后续提交已回读，五个目标book_id目录均已存在；此前pending状态已解除。",
-    "汇总计数复核：629+799+573+238+759=2998物理章节；623+799+573+238+759=2992唯一章节号。"
+    "汇总计数复核：629+799+573+238+759=2998物理章节；623+799+573+238+759=2992唯一章节号。",
+    "书01已补齐chapter_verifications（629条全部needs_review），书03已补齐book_summary/style_profile；书03仍缺chapter_verifications。"
   ]
 }
