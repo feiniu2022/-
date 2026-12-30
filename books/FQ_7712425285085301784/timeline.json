@@ -1,0 +1,59 @@
+{
+  "book_id": "FQ_7712425285085301784",
+  "source_sha": "3ba406dc6cd0ca44aff7c18d733ada5c459efeff",
+  "distillation_level": "structural_candidate",
+  "semantic_verified": false,
+  "training_eligible": false,
+  "events": [
+    {
+      "event_id": "E001",
+      "event_time": "上一世",
+      "description": "周卫民发现子女非亲生，惩治奸夫淫妇后因病魔自杀",
+      "consequences": "触发重生与复仇主线",
+      "source_refs": [
+        "source synopsis"
+      ],
+      "confidence": 0.9
+    },
+    {
+      "event_id": "E002",
+      "event_time": "1976开篇",
+      "description": "周卫民重生回到被陷害前后，开始反向布局",
+      "consequences": "避免旧案、掌握主动权",
+      "source_refs": [
+        "CH1-8（正文缺失，来自简介/章节标题）"
+      ],
+      "confidence": 0.45
+    },
+    {
+      "event_id": "E003",
+      "event_time": "前期",
+      "description": "进山打猎、获得鹿肉鹿茸并进县城交易",
+      "consequences": "获得第一桶金和事业入口",
+      "source_refs": [
+        "CH5-11"
+      ],
+      "confidence": 0.55
+    },
+    {
+      "event_id": "E004",
+      "event_time": "中期",
+      "description": "组织狩猎、收购和试点事业，建立村县资源网络",
+      "consequences": "收入与社会影响力增长",
+      "source_refs": [
+        "CH48-70,CH80-104"
+      ],
+      "confidence": 0.5
+    },
+    {
+      "event_id": "E005",
+      "event_time": "后期快照",
+      "description": "发现周云海身世与真正爷奶线索，公开追讨养老钱",
+      "consequences": "家族关系重新定性，冲突公开化",
+      "source_refs": [
+        "CH119-124"
+      ],
+      "confidence": 0.7
+    }
+  ]
+}
