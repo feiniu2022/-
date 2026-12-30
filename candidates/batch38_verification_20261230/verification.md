@@ -3,7 +3,7 @@
 - Books: 5
 - Physical/processed units: 4846/4846
 - Failed: 0
-- ARC cards: 113
+- ARC cards: 163
 - needs_review: 5
 - training_eligible: 0
 
