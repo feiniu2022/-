@@ -1,0 +1,467 @@
+{
+  "report_version": "batch58-verification-v1",
+  "created_at": "2026-12-30",
+  "repository": "feiniu2022/-",
+  "verification_branch": "batch58-verification-20261230",
+  "base_branch": "distill-backup-20261229",
+  "scope": "read-only structural verification; no source book cards modified",
+  "rules": {
+    "semantic_independent_required": true,
+    "human_approval_required": true,
+    "training_eligible_default": false,
+    "source_incomplete_blocks_completion": true,
+    "metadata_conflicts_recorded": true
+  },
+  "totals": {
+    "books": 5,
+    "total_chapters_expected": 984,
+    "manifest_records": 984,
+    "card_records": 984,
+    "verification_records": 984,
+    "arc_records": 36,
+    "failed_chapters": 0,
+    "chapter_coverage": 1,
+    "source_coverage_weighted": 0.9979930459681955,
+    "semantic_independent_verified": 0,
+    "human_approved": 0,
+    "training_eligible": 0,
+    "all_verifications_pending": true
+  },
+  "books": [
+    {
+      "book_id": "FQ_7694869945712135193",
+      "title": "装纯，每晚都有人发狠想她",
+      "branch": "batch58-book01-20261230",
+      "branch_head": "b2a5f2812a3f746be1c6f6fa2fedcaeb2b54b22d",
+      "source_sha_expected": "f69589a86f9fd2f0557d0b6f054db0311e05963a",
+      "source_sha_observed": "f69589a86f9fd2f0557d0b6f054db0311e05963a",
+      "source_sha_match": true,
+      "expected_chapter_records": 157,
+      "observed": {
+        "manifest_records": 157,
+        "card_records": 157,
+        "verification_records": 157,
+        "arc_records": 6,
+        "arc_chapter_refs": 157,
+        "manifest_parsed_chapters": 157,
+        "manifest_processed_chapters": 157,
+        "observed_processed_chapters": 157,
+        "failed_chapters": 0,
+        "source_coverage": 0.9874213836477987,
+        "chapter_coverage": 1
+      },
+      "standard_file_count": 15,
+      "standard_files_missing": [],
+      "parse_errors": {
+        "chapter_manifest": [],
+        "chapter_cards": [],
+        "chapter_verifications": []
+      },
+      "chapter_id_mismatches": {
+        "cards_missing": [],
+        "manifest_missing_cards": [],
+        "verifications_missing": [],
+        "extra_verifications": []
+      },
+      "chapter_numbers": {
+        "numbered_count": 157,
+        "unlabeled_chapter_ids": [],
+        "duplicates": [],
+        "missing_range": [],
+        "min": 1,
+        "max": 157
+      },
+      "metadata_conflicts": [
+        {
+          "type": "source_incomplete",
+          "severity": "high",
+          "description": "来源目录声明159章、下载157章且complete=false；当前文件仅代表不完整快照。",
+          "status": "needs_review"
+        },
+        {
+          "type": "catalog_chapter_count_outdated",
+          "severity": "medium",
+          "description": "CSV declared 159 vs parsed 157;以正文解析值记录，未补写缺失章节。",
+          "status": "needs_review"
+        }
+      ],
+      "statuses": {
+        "book_manifest": "needs_review",
+        "verification_statuses": {
+          "pending": 157
+        },
+        "card_training_eligible": {
+          "false": 157
+        },
+        "semantic_independent_verified": 0,
+        "human_approved": 0,
+        "training_eligible": false
+      },
+      "blockers": [
+        "metadata_conflicts",
+        "independent_verification_pending"
+      ],
+      "final_status": "needs_review"
+    },
+    {
+      "book_id": "FQ_7702509644693916696",
+      "title": "火影：从成为辉夜大儿子开始",
+      "branch": "batch58-book02-20261230",
+      "branch_head": "bf331b9217e2f679ad48c089596ff15e71076e25",
+      "source_sha_expected": "3dcc08bb12e516a0e31c2a5ba192f072aca11820",
+      "source_sha_observed": "3dcc08bb12e516a0e31c2a5ba192f072aca11820",
+      "source_sha_match": true,
+      "expected_chapter_records": 132,
+      "observed": {
+        "manifest_records": 132,
+        "card_records": 132,
+        "verification_records": 132,
+        "arc_records": 5,
+        "arc_chapter_refs": 132,
+        "manifest_parsed_chapters": 132,
+        "manifest_processed_chapters": 132,
+        "observed_processed_chapters": 132,
+        "failed_chapters": 0,
+        "source_coverage": 1,
+        "chapter_coverage": 1
+      },
+      "standard_file_count": 15,
+      "standard_files_missing": [],
+      "parse_errors": {
+        "chapter_manifest": [],
+        "chapter_cards": [],
+        "chapter_verifications": []
+      },
+      "chapter_id_mismatches": {
+        "cards_missing": [],
+        "manifest_missing_cards": [],
+        "verifications_missing": [],
+        "extra_verifications": []
+      },
+      "chapter_numbers": {
+        "numbered_count": 131,
+        "unlabeled_chapter_ids": [
+          "FQ_7702509644693916696_CH_0084"
+        ],
+        "duplicates": [],
+        "missing_range": [
+          81,
+          82,
+          83,
+          84,
+          85,
+          86,
+          87,
+          88,
+          89,
+          109
+        ],
+        "min": 1,
+        "max": 141
+      },
+      "metadata_conflicts": [
+        {
+          "type": "catalog_chapter_count_outdated",
+          "severity": "medium",
+          "source_a": "CSV declared_chapters=130",
+          "source_b": "TXT header/parsed units=132",
+          "description": "目录声明130与正文头部132及解析出的132个章节单元不一致。",
+          "status": "needs_review"
+        },
+        {
+          "type": "parser_missed_chapter",
+          "severity": "medium",
+          "source_a": "regular chapter numbers",
+          "source_b": "missing numbers=81,82,83,84,85,86,87,88,89,109",
+          "description": "常规章节编号存在缺口；未补写缺失内容，需确认是否平台删章或编号跳跃。",
+          "status": "needs_review"
+        },
+        {
+          "type": "character_count_method_conflict",
+          "severity": "low",
+          "source_a": "declared_chars=305549",
+          "source_b": "measured_chars=378955",
+          "description": "TXT头声明字数与本地字符计数方法结果不同，均保留。",
+          "status": "needs_review"
+        },
+        {
+          "type": "serial_snapshot",
+          "severity": "info",
+          "source_a": "TXT header status=连载",
+          "source_b": "source_completion=serial_snapshot",
+          "description": "来源标为连载快照，不推断最终结局。",
+          "status": "recorded"
+        }
+      ],
+      "statuses": {
+        "book_manifest": "completed_with_metadata_note_structural_only",
+        "verification_statuses": {
+          "pending": 132
+        },
+        "card_training_eligible": {
+          "__missing": 132
+        },
+        "semantic_independent_verified": 0,
+        "human_approved": 0,
+        "training_eligible": false
+      },
+      "blockers": [
+        "chapter_number_anomaly",
+        "metadata_conflicts",
+        "independent_verification_pending"
+      ],
+      "final_status": "needs_review"
+    },
+    {
+      "book_id": "FQ_7692834354845715518",
+      "title": "海贼：百兽海贼团的大日金乌",
+      "branch": "batch58-book03-20261230",
+      "branch_head": "e12dc27089644d8c213bb2b5e1a95111034b5528",
+      "source_sha_expected": "1a34de43dbcf3256504f3fc374f64597157922b0",
+      "source_sha_observed": "1a34de43dbcf3256504f3fc374f64597157922b0",
+      "source_sha_match": true,
+      "expected_chapter_records": 235,
+      "observed": {
+        "manifest_records": 235,
+        "card_records": 235,
+        "verification_records": 235,
+        "arc_records": 8,
+        "arc_chapter_refs": 235,
+        "manifest_parsed_chapters": 235,
+        "manifest_processed_chapters": 235,
+        "observed_processed_chapters": 235,
+        "failed_chapters": 0,
+        "source_coverage": 1,
+        "chapter_coverage": 1
+      },
+      "standard_file_count": 15,
+      "standard_files_missing": [],
+      "parse_errors": {
+        "chapter_manifest": [],
+        "chapter_cards": [],
+        "chapter_verifications": []
+      },
+      "chapter_id_mismatches": {
+        "cards_missing": [],
+        "manifest_missing_cards": [],
+        "verifications_missing": [],
+        "extra_verifications": []
+      },
+      "chapter_numbers": {
+        "numbered_count": 235,
+        "unlabeled_chapter_ids": [],
+        "duplicates": [],
+        "missing_range": [],
+        "min": 0,
+        "max": 234
+      },
+      "metadata_conflicts": [
+        {
+          "type": "catalog_chapter_count_outdated",
+          "declared_chapters_csv": 232,
+          "declared_chapters_header": 235,
+          "parsed_chapters": 235,
+          "description": "CSV声明232、TXT头部235、正文解析235（含第0章至第234章）"
+        },
+        {
+          "type": "character_count_method_conflict",
+          "declared_chars": 541459,
+          "measured_chars": 621003,
+          "description": "声明字数与原始UTF-8字符串长度不同，保留两种统计"
+        }
+      ],
+      "statuses": {
+        "book_manifest": "completed_with_metadata_note",
+        "verification_statuses": {
+          "pending": 235
+        },
+        "card_training_eligible": {
+          "__missing": 235
+        },
+        "semantic_independent_verified": 0,
+        "human_approved": 0,
+        "training_eligible": false
+      },
+      "blockers": [
+        "metadata_conflicts",
+        "independent_verification_pending"
+      ],
+      "final_status": "needs_review"
+    },
+    {
+      "book_id": "FQ_7682836637625093182",
+      "title": "探花郎，她是女儿身！",
+      "branch": "batch58-book04-20261230",
+      "branch_head": "d501899db07a09562059c1bd2dff5989514c57a6",
+      "source_sha_expected": "0c78b66ea0e05220e57f704b97eaf64588e525e8",
+      "source_sha_observed": "0c78b66ea0e05220e57f704b97eaf64588e525e8",
+      "source_sha_match": true,
+      "expected_chapter_records": 246,
+      "observed": {
+        "manifest_records": 246,
+        "card_records": 246,
+        "verification_records": 246,
+        "arc_records": 9,
+        "arc_chapter_refs": 246,
+        "manifest_parsed_chapters": 246,
+        "manifest_processed_chapters": 0,
+        "observed_processed_chapters": 246,
+        "failed_chapters": 0,
+        "source_coverage": 1,
+        "chapter_coverage": 1
+      },
+      "standard_file_count": 15,
+      "standard_files_missing": [],
+      "parse_errors": {
+        "chapter_manifest": [],
+        "chapter_cards": [],
+        "chapter_verifications": []
+      },
+      "chapter_id_mismatches": {
+        "cards_missing": [],
+        "manifest_missing_cards": [],
+        "verifications_missing": [],
+        "extra_verifications": []
+      },
+      "chapter_numbers": {
+        "numbered_count": 246,
+        "unlabeled_chapter_ids": [],
+        "duplicates": [],
+        "missing_range": [],
+        "min": 1,
+        "max": 246
+      },
+      "metadata_conflicts": [
+        {
+          "type": "title_conflict",
+          "severity": "medium",
+          "status": "needs_review",
+          "catalog_title": "探花郎，她是女儿身！",
+          "source_title": "她以文章见山河",
+          "note": "catalog/title differs from TXT header; likely alias/renamed title, preserve both"
+        },
+        {
+          "type": "catalog_chapter_count_outdated",
+          "severity": "low",
+          "status": "needs_review",
+          "declared_chapters_csv": 243,
+          "declared_chapters_header": 246,
+          "parsed_chapters": 246
+        },
+        {
+          "type": "character_count_method_conflict",
+          "severity": "low",
+          "status": "needs_review",
+          "declared_chars_csv": 1487249,
+          "declared_chars_header": 1321748,
+          "measured_chars": 1487250,
+          "non_whitespace_chars": 1334136
+        }
+      ],
+      "statuses": {
+        "book_manifest": "needs_review",
+        "verification_statuses": {
+          "pending": 246
+        },
+        "card_training_eligible": {
+          "false": 246
+        },
+        "semantic_independent_verified": 0,
+        "human_approved": 0,
+        "training_eligible": false
+      },
+      "blockers": [
+        "manifest_processed_count_mismatch",
+        "metadata_conflicts",
+        "independent_verification_pending"
+      ],
+      "final_status": "needs_review"
+    },
+    {
+      "book_id": "FQ_7676486220452482072",
+      "title": "伪人作者穿古代，满朝文武皆素材",
+      "branch": "batch58-book05-20261230",
+      "branch_head": "46f858ba7e483287039eb4718f23abab3c8489f2",
+      "source_sha_expected": "3d49094e965ad6b4ee5f249b1ffc3003d68cc835",
+      "source_sha_observed": "3d49094e965ad6b4ee5f249b1ffc3003d68cc835",
+      "source_sha_match": true,
+      "expected_chapter_records": 214,
+      "observed": {
+        "manifest_records": 214,
+        "card_records": 214,
+        "verification_records": 214,
+        "arc_records": 8,
+        "arc_chapter_refs": 214,
+        "manifest_parsed_chapters": 214,
+        "manifest_processed_chapters": 214,
+        "observed_processed_chapters": 214,
+        "failed_chapters": 0,
+        "source_coverage": 1,
+        "chapter_coverage": 1
+      },
+      "standard_file_count": 15,
+      "standard_files_missing": [],
+      "parse_errors": {
+        "chapter_manifest": [],
+        "chapter_cards": [],
+        "chapter_verifications": []
+      },
+      "chapter_id_mismatches": {
+        "cards_missing": [],
+        "manifest_missing_cards": [],
+        "verifications_missing": [],
+        "extra_verifications": []
+      },
+      "chapter_numbers": {
+        "numbered_count": 214,
+        "unlabeled_chapter_ids": [],
+        "duplicates": [],
+        "missing_range": [],
+        "min": 1,
+        "max": 214
+      },
+      "metadata_conflicts": [
+        {
+          "type": "catalog_chapter_count_outdated",
+          "declared_chapters_csv": 212,
+          "parsed_chapters": 214,
+          "severity": "medium",
+          "status": "needs_review",
+          "description": "CSV声明章节数与正文标题解析数不一致，保留两者，不补写或删除章节。"
+        },
+        {
+          "type": "character_count_method_conflict",
+          "declared_chars": 424072,
+          "measured_chars": 494602,
+          "non_whitespace_chars": 435237,
+          "severity": "low",
+          "status": "needs_review"
+        }
+      ],
+      "statuses": {
+        "book_manifest": "completed_with_metadata_note",
+        "verification_statuses": {
+          "pending": 214
+        },
+        "card_training_eligible": {
+          "false": 214
+        },
+        "semantic_independent_verified": 0,
+        "human_approved": 0,
+        "training_eligible": false
+      },
+      "blockers": [
+        "metadata_conflicts",
+        "independent_verification_pending"
+      ],
+      "final_status": "needs_review"
+    }
+  ],
+  "conclusion": "All 5 branches contain the expected 15 standard structural files and matching chapter/card/verification record counts (984 each). Every verification record remains pending; independent semantic verification=0, human approval=0, training_eligible=0. Book01 is source-incomplete; book02 has an unlabelled special chapter and chapter-number gaps plus metadata conflicts; book03 has a chapter-0 auxiliary record and metadata conflicts; book04 manifest processed_chapters is stale at 0 despite 246 card/verification records and has title/metadata conflicts; book05 has metadata conflicts. No book is eligible for promotion or training.",
+  "next_actions": [
+    "Do not mark any book completed or training_eligible.",
+    "Resolve source/metadata issues and manifest stale count for book04.",
+    "Run independent source-grounded semantic verification, then human approval, before promotion.",
+    "Keep serial_snapshot sources from implying a final ending."
+  ]
+}
