@@ -10,15 +10,16 @@
     "books_expected": 5,
     "candidate_outputs": 4,
     "blocked_no_output": 1,
-    "parsed_chapters": 319,
-    "processed_chapters": 319,
     "failed_chapters": 0,
     "missing_chapters": 0,
     "duplicate_chapters": 0,
     "coverage_verified_for_candidates": 1,
     "semantic_verified_chapters": 0,
     "human_approved_chapters": 0,
-    "training_eligible_books": 0
+    "training_eligible_books": 0,
+    "candidate_parsed_chapters": 319,
+    "candidate_processed_chapters": 319,
+    "source_parsed_total_including_blocked": 386
   },
   "books": [
     {
@@ -249,12 +250,12 @@
       "title": "不好意思，请离我前男友远点",
       "branch": null,
       "commit": null,
-      "source_blob_sha": null,
-      "parsed_chapters": null,
+      "source_blob_sha": "4196f094584250ad17fcee6580dac16b513c2d63",
+      "parsed_chapters": 67,
       "processed_chapters": 0,
       "failed_chapters": null,
-      "missing_chapters": null,
-      "duplicate_chapters": null,
+      "missing_chapters": 0,
+      "duplicate_chapters": 0,
       "chapter_cards": 0,
       "arc_cards": 0,
       "source_coverage": 0,
@@ -263,7 +264,9 @@
       "independent_verification": "not_run",
       "human_approval": false,
       "training_eligible": false,
-      "metadata_conflicts": [],
+      "metadata_conflicts": [
+        "CSV章节65 vs 正文严格解析67"
+      ],
       "artifact_check": {
         "required_core": [],
         "missing": [
@@ -271,7 +274,9 @@
         ],
         "present_auxiliary": []
       },
-      "blocker": "蒸馏代理被中止，未返回分支/commit/文件，不能按完成处理。"
+      "blocker": "源文件已读取并核验为67/67；GitHub connector返回403且workspace只读，无法写入chapter cards/branch，因此不得标completed。",
+      "source_path": "fulltext/new_urban_daily_都市日常/08_不好意思，请离我前男友远点_7709708265008925721.txt",
+      "rights_status": "source_license_claim_unverified"
     }
   ],
   "verifier_conclusion": {
@@ -285,6 +290,6 @@
       "FQ_7709708265008925721"
     ],
     "merge_policy": "仅提取每本目标book_id目录；禁止整分支合并。所有4本仍不得进入训练或偏好晋级。",
-    "next_action": "恢复/重跑book05；补齐book02/book03缺失的辅助结构文件；统一source_blob_sha字段名；随后再做独立语义核验和人审。"
+    "next_action": "恢复/重跑book05的可写GitHub写入；补齐book02/book03缺失的辅助结构文件；统一source_blob_sha字段名；随后再做独立语义核验和人审。"
   }
 }
