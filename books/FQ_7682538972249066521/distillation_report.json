@@ -1,0 +1,29 @@
+{
+  "book_id": "FQ_7682538972249066521",
+  "title": "别装了，你就是修仙者",
+  "source_sha": "3c2708ca22fdbf1d6263824975c92afb4b0088b7",
+  "source_completion": "serial_snapshot",
+  "parsed_chapters": 151,
+  "processed_chapters": 151,
+  "verified_chapters": 0,
+  "failed_chapters": 0,
+  "arc_count": 6,
+  "source_coverage": 1,
+  "metadata_conflicts": [
+    {
+      "type": "title_conflict",
+      "catalog_title": "别装了，你就是修仙者",
+      "source_title": "古武很牛吗？老子修仙的",
+      "resolution": "title_alias_preserved"
+    }
+  ],
+  "structural_status": "candidate",
+  "semantic_status": "not_run",
+  "training_eligible": false,
+  "final_status": "completed_with_metadata_note",
+  "notes": [
+    "章节卡与标准件已落库",
+    "所有章节待独立语义核验",
+    "不含原文段落"
+  ]
+}
