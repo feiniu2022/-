@@ -1,0 +1,38 @@
+{
+  "book_id": "FQ_7623236326292212761",
+  "title": "高武：这个和尚太能装了",
+  "source_title": "高武：这个和尚苟得离谱",
+  "source_blob_sha": "bdfc14ae020a1292f6b8fa951ee964246aca81c6",
+  "candidate_type": "structural_index_only",
+  "semantic_status": "not_run",
+  "source_coverage": 1,
+  "training_eligible": false,
+  "independent_verified": false,
+  "human_approved": false,
+  "status": "needs_review",
+  "style_scope": "metadata_only",
+  "genre": [
+    "东方玄幻",
+    "高武"
+  ],
+  "abstract_style_rules": [],
+  "narration_rules": [],
+  "dialogue_rules": [],
+  "pacing_rules": [],
+  "prohibited_copying": [
+    "不复制原文句子",
+    "不复制连续段落",
+    "不提取独特对白或可识别表达"
+  ],
+  "sample_refs": [],
+  "unresolved_questions": [
+    "尚未进行文风语义分析；不得据此指导正文生成"
+  ],
+  "source_refs": [
+    "chapter_manifest.jsonl",
+    "chapter_cards.jsonl"
+  ],
+  "notes": [
+    "仅建立文风文件占位和边界声明，待独立语义核验与人工批准。"
+  ]
+}
