@@ -1,15 +1,16 @@
 {
   "book_id": "FQ_7504433474799946776",
   "title": "末日首长：开局接管一座县城",
-  "status": "needs_review",
+  "status": "completed_with_metadata_note",
   "source_path": "fulltext/new_science_科幻末世/06_末日首长：开局接管一座县城_7504433474799946776.txt",
   "source_blob_sha": "3e25a7389749c681ca402ddce1f33c9e675a6acc",
   "source_read_coverage": 1,
-  "parsed_chapters": 132,
-  "processed_chapters": 132,
+  "parsed_chapters": 134,
+  "processed_chapters": 134,
   "failed_chapters": 0,
   "duplicate_chapters": [],
-  "missing_chapters": [
+  "missing_chapters": [],
+  "malformed_heading_numbers": [
     117,
     124
   ],
@@ -20,13 +21,9 @@
   "metadata_conflicts": [
     {
       "type": "catalog_chapter_count_outdated",
-      "declared_chapters_header": 134,
-      "parsed_chapters": 132
-    },
-    {
-      "type": "catalog_chapter_count_outdated",
       "declared_chapters_csv": 131,
-      "parsed_chapters": 132
+      "declared_chapters_header": 134,
+      "parsed_chapters": 134
     },
     {
       "type": "character_count_method_conflict",
@@ -36,8 +33,9 @@
       "non_whitespace_chars": 301270
     },
     {
-      "type": "missing_chapter_number",
-      "values": [
+      "type": "parser_missed_chapter",
+      "description": "two chapter headings omit the 章 suffix but are line-anchored and recoverable",
+      "chapter_numbers": [
         117,
         124
       ]
