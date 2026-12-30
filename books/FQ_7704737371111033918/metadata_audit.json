@@ -1,0 +1,42 @@
+{
+  "book_id": "FQ_7704737371111033918",
+  "catalog_title": "公寓求生：开局一只萝莉少女",
+  "source_title": "公寓求生：开局一只萝莉少女",
+  "source_author": "炫异幻城",
+  "category": "new_science",
+  "source_path": "fulltext/new_science_科幻末世/03_公寓求生：开局一只萝莉少女_7704737371111033918.txt",
+  "source_blob_sha": "a8c9495d9ebc20f8b8d95deeb410b9122165f881",
+  "declared_chapters_csv": 96,
+  "declared_chapters_header": 96,
+  "parsed_chapters": 96,
+  "processed_chapters": 96,
+  "failed_chapters": 0,
+  "skipped_chapters": 0,
+  "declared_chars_csv": 243972,
+  "declared_chars_header": 200217,
+  "measured_chars_utf8_js": 243972,
+  "non_whitespace_chars": 205530,
+  "metadata_conflicts": [
+    "declared_chars_header_differs_from_csv",
+    "header_word_count_not_equal_to_measured_source_chars"
+  ],
+  "chapter_number_duplicates": [],
+  "chapter_number_missing": [],
+  "source_completion": "serial_snapshot",
+  "source_read_coverage": 1,
+  "distillation_status": "completed_with_metadata_note",
+  "structural_status": "structural_index_only",
+  "semantic_model_calls": 0,
+  "independent_verification": false,
+  "human_approved": false,
+  "training_eligible": false,
+  "rights_status": "source_license_statement_requires_independent_review",
+  "rights_review_required": true,
+  "prompt_version": "batch26-structural-v1",
+  "parser_version": "line_heading_v2",
+  "created_at": "2026-12-30",
+  "notes": [
+    "完整TXT已读取并建立96章结构索引；未调用外部模型，未生成语义事实，不应作为训练样本。",
+    "正文状态为连载快照，未推断最终结局。"
+  ]
+}
