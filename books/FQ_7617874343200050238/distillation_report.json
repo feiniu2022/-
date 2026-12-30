@@ -10,7 +10,7 @@
   "training_eligible": false,
   "human_approved": false,
   "report_version": "distill-v1.0",
-  "status": "completed_with_metadata_note",
+  "status": "needs_review",
   "parsed_chapters": 799,
   "processed_chapters": 799,
   "failed_chapters": 0,
@@ -45,5 +45,6 @@
     "style_profile.json",
     "distillation_report.json",
     "README.md"
-  ]
+  ],
+  "verification_ledger": "chapter_verifications.jsonl"
 }
