@@ -4,7 +4,7 @@
 - 核验时间：2026-12-30
 - 仓库：`feiniu2022/-`
 - 结论：**completed_with_review_required**
-- 规则：源文件 SHA 必须匹配；章节 JSONL 必须可解析且 book_id 不串书；标准文件缺失则 needs_review；training_eligible 必须为 false。
+- 规则：源文件 SHA 必须匹配；章节 JSONL 必须可解析且 book_id 不串书；标准文件（含 chapter_verifications.jsonl）缺失则 needs_review；training_eligible 必须为 false。
 
 ## 汇总
 
@@ -19,19 +19,19 @@
 | 唯一章节号 | 2793 |
 | 阶段卡 | 102 |
 | 章节卡 | 2799 |
-| 标准文件齐全 | 3 |
-| needs_review | 4 |
+| 标准文件齐全 | 1 |
+| needs_review | 5 |
 | training_eligible=true | 0 |
 
 ## 逐书结果
 
 | book_id | 章节（物理/唯一） | 覆盖 | ARC | SHA | 标准文件 | 核验状态 |
 |---|---:|---:|---:|---|---:|---|
-| FQ_7615608355507145753 | 629/623 | 1.0 / unique 0.990461 | 21 | 匹配 | 14/14 | needs_review：6组重复章节号 |
+| FQ_7615608355507145753 | 629/623 | 1.0 / unique 0.990461 | 21 | 匹配 | 14/15 | needs_review：6组重复章节号、缺核验账本 |
 | FQ_7617874343200050238 | 799/799 | 1.0 | 27 | 匹配 | 15/15 | needs_review：799条核验全为 needs_revision |
-| FQ_7623236326292212761 | 573/573 | 1.0 | 20 | 匹配 | 12/14 | needs_review：缺 book_summary、style_profile |
-| FQ_7623384483550465049 | 238/238 | 1.0 | 8 | 匹配 | 7/14 | needs_review：缺 7个标准文件；CSV237/header238 |
-| FQ_7623581376586976281 | 759/759 | 1.0 | 26 | 匹配 | 14/14 | structural pass pending semantic |
+| FQ_7623236326292212761 | 573/573 | 1.0 | 20 | 匹配 | 12/15 | needs_review：缺 book_summary、style_profile、chapter_verifications |
+| FQ_7623384483550465049 | 238/238 | 1.0 | 8 | 匹配 | 7/15 | needs_review：缺 8个标准文件；CSV237/header238 |
+| FQ_7623581376586976281 | 759/759 | 1.0 | 26 | 匹配 | 14/15 | structural pass pending semantic；缺chapter_verifications |
 
 ## 关键问题
 
