@@ -1,0 +1,216 @@
+{
+  "schema_version": "batch-verification-v1",
+  "batch": "batch59-20261230",
+  "generated_at": "2026-12-30T00:00:00Z",
+  "verifier_branch": "batch59-verification-20261230",
+  "verification_scope": "read-only audit of five isolated book branches; no book cards modified",
+  "rules": {
+    "required_artifact_count": 15,
+    "raw_prose_copied": false,
+    "semantic_independent_required": true,
+    "human_approval_required": true,
+    "training_promotion_allowed": false
+  },
+  "totals": {
+    "books": 5,
+    "physical_chapters": 1308,
+    "processed_chapters": 1308,
+    "failed_chapters": 0,
+    "physical_coverage": 1,
+    "unique_chapter_numbers": 1306,
+    "unique_number_coverage": 0.9984709480122325,
+    "chapter_cards": 1308,
+    "chapter_verifications": 1308,
+    "verification_pending": 1308,
+    "independently_verified": 0,
+    "human_approved": 0,
+    "training_eligible": 0,
+    "arcs": 39,
+    "all_books_have_15_files": true,
+    "source_sha_matches": 5,
+    "metadata_conflict_books": 5,
+    "needs_review_books": 1
+  },
+  "books": [
+    {
+      "book_id": "FQ_7674518021515267134",
+      "title": "穿越春秋：公子夺我为姬",
+      "source_title": "公子，你的谋士今天又想跑路",
+      "author": "咖啡朱古力",
+      "branch": "batch59-book01-20261230",
+      "head": "9dbfc649fa4b288dc1058906312c44006b9ba46d",
+      "source_sha": "66e4874ebdaeaca3fd6f296a0930b3df8a4a275d",
+      "parsed_chapters": 182,
+      "processed_chapters": 182,
+      "failed_chapters": 0,
+      "arc_count": 7,
+      "manifest_records": 182,
+      "card_records": 182,
+      "verification_records": 182,
+      "unique_chapter_numbers": 182,
+      "duplicate_chapter_numbers": [],
+      "missing_chapter_numbers": [],
+      "status": "completed_with_metadata_note",
+      "required_files": 15,
+      "all_15_files_present": true,
+      "source_sha_match": true,
+      "verification_statuses": [
+        "pending"
+      ],
+      "semantic_independent_verified": 0,
+      "human_approved": false,
+      "training_eligible": false,
+      "metadata_conflicts": [
+        "CSV 180 vs parsed/header 182",
+        "header 310411 vs measured 359281; non_whitespace 319806"
+      ]
+    },
+    {
+      "book_id": "FQ_7626575114431122494",
+      "title": "重回清冷权臣年少时，被亲哭！",
+      "source_title": "男主不语，只一味拯救白月光",
+      "author": "玫瑰不予你",
+      "branch": "batch59-book02-20261230",
+      "head": "632b2b8aa1952f5d818b56487fad996e38126c8f",
+      "source_sha": "32668c46ec875251f8a51a69114e4b41b39ee796",
+      "parsed_chapters": 258,
+      "processed_chapters": 258,
+      "failed_chapters": 0,
+      "arc_count": 9,
+      "manifest_records": 258,
+      "card_records": 258,
+      "verification_records": 258,
+      "unique_chapter_numbers": 256,
+      "duplicate_chapter_numbers": [
+        145,
+        254
+      ],
+      "missing_chapter_numbers": [
+        146,
+        147
+      ],
+      "status": "needs_review",
+      "required_files": 15,
+      "all_15_files_present": true,
+      "source_sha_match": true,
+      "verification_statuses": [
+        "pending"
+      ],
+      "semantic_independent_verified": 0,
+      "human_approved": false,
+      "training_eligible": false,
+      "metadata_conflicts": [
+        "header 253 vs parsed 258",
+        "declared 528907 vs measured 644038; non_whitespace 542853",
+        "catalog/source title conflict"
+      ]
+    },
+    {
+      "book_id": "FQ_7642249708353621017",
+      "title": "侯府庶女黑莲花，满京权贵争着宠",
+      "source_title": "步步惊华步步春",
+      "author": "廿四花朝",
+      "branch": "batch59-book03-20261230",
+      "head": "f96d11fdf6e7704cc12095aa9816fb151dbab8c2",
+      "source_sha": "7e57382c1e4813c308c628f41411636a1531abd7",
+      "parsed_chapters": 505,
+      "processed_chapters": 505,
+      "failed_chapters": 0,
+      "arc_count": 17,
+      "manifest_records": 505,
+      "card_records": 505,
+      "verification_records": 505,
+      "unique_chapter_numbers": 505,
+      "duplicate_chapter_numbers": [],
+      "missing_chapter_numbers": [],
+      "status": "completed_with_metadata_note",
+      "required_files": 15,
+      "all_15_files_present": true,
+      "source_sha_match": true,
+      "verification_statuses": [
+        "pending"
+      ],
+      "semantic_independent_verified": 0,
+      "human_approved": false,
+      "training_eligible": false,
+      "metadata_conflicts": [
+        "title conflict",
+        "CSV 502 vs header/parsed 505",
+        "CSV 1208525 vs header 1102495; non_whitespace 1127373"
+      ]
+    },
+    {
+      "book_id": "FQ_7617726744354638872",
+      "title": "高冷剑尊我不要，反手睡了他的剑",
+      "source_title": null,
+      "author": "今天也没吃饱",
+      "branch": "batch59-book04-20261230",
+      "head": "ffdd6bebcb3ce5f7ad47e896c7bcf638184098b5",
+      "source_sha": "7e40a7b784b637c4dcfd830096dcef736423e716",
+      "parsed_chapters": 168,
+      "processed_chapters": 168,
+      "failed_chapters": 0,
+      "arc_count": 6,
+      "manifest_records": 168,
+      "card_records": 168,
+      "verification_records": 168,
+      "unique_chapter_numbers": 168,
+      "duplicate_chapter_numbers": [],
+      "missing_chapter_numbers": [],
+      "status": "completed_with_metadata_note_structural_only",
+      "required_files": 15,
+      "all_15_files_present": true,
+      "source_sha_match": true,
+      "verification_statuses": [
+        "pending"
+      ],
+      "semantic_independent_verified": 0,
+      "human_approved": false,
+      "training_eligible": false,
+      "metadata_conflicts": [
+        "CSV 166 vs downloaded/header/parsed 168",
+        "header 350144 vs measured 417162; non_whitespace 359548"
+      ]
+    },
+    {
+      "book_id": "FQ_7678244803783429144",
+      "title": "我那柔弱可欺的夫君竟是大魔头？",
+      "source_title": "夫君的尾巴今夜又在偷偷蹭我",
+      "author": "奔跑的桃子",
+      "branch": "batch59-book05-20261230",
+      "head": "1d10db32e7fc23b51f34eae4029b3013ab91541d",
+      "source_sha": "7d70e186c5162337a44b11deba96f7659b4f17ae",
+      "parsed_chapters": 195,
+      "processed_chapters": 195,
+      "failed_chapters": 0,
+      "arc_count": 7,
+      "manifest_records": 195,
+      "card_records": 195,
+      "verification_records": 195,
+      "unique_chapter_numbers": 195,
+      "duplicate_chapter_numbers": [],
+      "missing_chapter_numbers": [],
+      "status": "completed_with_metadata_note",
+      "required_files": 15,
+      "all_15_files_present": true,
+      "source_sha_match": true,
+      "verification_statuses": [
+        "pending"
+      ],
+      "semantic_independent_verified": 0,
+      "human_approved": false,
+      "training_eligible": false,
+      "metadata_conflicts": [
+        "title alias conflict (user-approved renamed continuation)",
+        "declared 464944 vs measured 537850; non_whitespace 475107"
+      ]
+    }
+  ],
+  "blocking_summary": [
+    "All 1308 verification records remain pending; independent semantic verification count is zero.",
+    "All five books retain training_eligible=false and human_approved=false.",
+    "Book02 has duplicate chapter numbers 145 and 254, with missing 146 and 147; it is needs_review.",
+    "All five books have metadata conflicts, so none is promotion-ready."
+  ],
+  "final_disposition": "structural_candidates_only; do not promote to training/RAG"
+}
