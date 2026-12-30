@@ -1,0 +1,23 @@
+{
+  "book_id": "FQ_7704292393465433150",
+  "events": [
+    {
+      "event_id": "FQ_7704292393465433150_EV_001",
+      "event_time": "开篇",
+      "event_description": "主角遭遇死亡并触发复苏设定（需正文核验）",
+      "participating_characters": [
+        "FQ_7704292393465433150_CHAR_001"
+      ],
+      "consequences": [
+        "诡异复苏主线启动"
+      ],
+      "source_refs": [
+        "book_intro"
+      ],
+      "confidence": 0.18
+    }
+  ],
+  "per_chapter_event_count": 231,
+  "source_coverage": 1,
+  "verification_status": "pending"
+}
