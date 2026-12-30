@@ -1,0 +1,26 @@
+{
+  "schema_version": "batch34.checkpoint.v1",
+  "book_id": "FQ_7712031305747139609",
+  "branch": "batch34-book03-20261230",
+  "source_repository": "feiniu2022/fanqie-novel-fulltext",
+  "source_path": "fulltext/new_west_西方奇幻/02_童话世界的国王_7712031305747139609.txt",
+  "source_ref": "main",
+  "source_blob_sha": "a71be44af46308efa7c8eb795e423d6759c53667",
+  "parsed_chapters": 85,
+  "processed_chapters": 85,
+  "verified_chapters": 0,
+  "failed_chapters": 0,
+  "chapter_coverage": 1,
+  "stage_cards": 5,
+  "story_dna": true,
+  "identity_validation": true,
+  "semantic_status": "not_run",
+  "independent_review_status": "pending",
+  "human_approval_status": "pending",
+  "training_eligible": false,
+  "task_status": "completed_with_metadata_note",
+  "updated_at": "2026-12-30T00:00:00Z",
+  "notes": [
+    "结构候选已持久化；未调用语义模型。"
+  ]
+}
