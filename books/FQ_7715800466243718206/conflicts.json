@@ -1,0 +1,15 @@
+{
+  "book_id": "FQ_7715800466243718206",
+  "conflicts": [
+    {
+      "conflict_id": "FQ_7715800466243718206_CONFLICT_1",
+      "type": "character_count_method_conflict",
+      "status": "needs_review",
+      "description": "CSV/测量为311426；TXT头部声明244126，口径不一致，保留各值",
+      "source_a": "TXT header/CSV",
+      "source_b": "measured",
+      "resolution": null
+    }
+  ],
+  "training_eligible": false
+}
