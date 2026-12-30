@@ -1,6 +1,6 @@
 {
   "backup_id": "distill-backup-20261229",
-  "updated_at": "2026-12-30T09:10:00+08:00",
+  "updated_at": "2026-12-30T09:25:00+08:00",
   "repository": "feiniu2022/-",
   "backup_branch": "distill-backup-20261229",
   "previous_backup_commit": "2eff7c76659ae8c7bfd75036e97f407562db72df",
@@ -164,6 +164,13 @@
       ],
       "verification_branch": "batch19-verification-20261230",
       "verification_head": "e64b1b08a5dd27ea6f14267dcb524d6ecde37669"
+    },
+    {
+      "batch_id": "batch20-20261230",
+      "books": 5,
+      "pending_books": [],
+      "verification_branch": "batch20-verification-20261230",
+      "verification_head": "298647cf60a66ac0e3f7d9208aff61abcbcddcd4"
     }
   ],
   "branches": [
@@ -1215,11 +1222,71 @@
       "paths": [
         "candidates/batch19_verification_20261230/verification_summary.json"
       ]
+    },
+    {
+      "branch": "batch20-book01-20261230",
+      "head_commit": "d9d6ec02dcebfec49f818d29afa7beb40cd72240",
+      "book_id": "FQ_7544744808741358617",
+      "status": "completed_with_metadata_note_structural_only",
+      "source_blob_sha": "3078494aba32c10c835917bf66843d7d66e1441f",
+      "paths": [
+        "books/FQ_7544744808741358617/"
+      ]
+    },
+    {
+      "branch": "batch20-book02-20261230",
+      "head_commit": "36138aa12bbb2a125ea33ca394242cf782d3cdd8",
+      "book_id": "FQ_7705411586952793113",
+      "status": "completed_with_metadata_note_structural_only",
+      "source_blob_sha": "c69595f40cd55f972f73545db9954533d8bd363d",
+      "paths": [
+        "books/FQ_7705411586952793113/"
+      ]
+    },
+    {
+      "branch": "distill-backup-20261229",
+      "head_commit": "7b5e4b2a190d6b84713785cff6c05ec1973498f8",
+      "book_id": "FQ_7701559306092563481",
+      "status": "structural_complete_serial_snapshot",
+      "source_blob_sha": "ce383c7e84f338d0a63545248899526964f75167",
+      "paths": [
+        "books/FQ_7701559306092563481/"
+      ]
+    },
+    {
+      "branch": "distill-backup-20261229",
+      "head_commit": "1800e64ff467f0ae0f2ee93b7fc9c8f6c1388c6a",
+      "book_id": "FQ_7700721850770279449",
+      "status": "completed_with_metadata_note_structural_only",
+      "source_blob_sha": "5d4ba6d79615328a5b08b5eba6f331d203b47345",
+      "paths": [
+        "books/FQ_7700721850770279449/"
+      ]
+    },
+    {
+      "branch": "batch20-book05-20261230",
+      "head_commit": "ac58f966fd267bd66a09af6e80633a644e954573",
+      "book_id": "FQ_7702056474968591422",
+      "status": "completed_with_metadata_note_structural_only",
+      "source_blob_sha": "b7cdb157c90ecb3bc4ce20cbacd1ad04c22b7ca1",
+      "paths": [
+        "books/FQ_7702056474968591422/"
+      ]
+    },
+    {
+      "branch": "batch20-verification-20261230",
+      "head_commit": "298647cf60a66ac0e3f7d9208aff61abcbcddcd4",
+      "book_id": null,
+      "status": "verification_summary_all_training_false",
+      "source_blob_sha": null,
+      "paths": [
+        "candidates/batch20_verification_20261230/verification_summary.json"
+      ]
     }
   ],
   "counts": {
-    "structural_distilled_books": 78,
-    "structural_chapter_cards_estimate": 83189,
+    "structural_distilled_books": 83,
+    "structural_chapter_cards_estimate": 83778,
     "semantic_training_ready_books": 0,
     "independent_verified_books": 0,
     "human_approved_books": 0,
@@ -1650,6 +1717,26 @@
     {
       "sha": "5eb562876a5214c85bff5e55b60ea23ca63f30cb",
       "book_id": "FQ_7314313176613407806"
+    },
+    {
+      "sha": "3078494aba32c10c835917bf66843d7d66e1441f",
+      "book_id": "FQ_7544744808741358617"
+    },
+    {
+      "sha": "c69595f40cd55f972f73545db9954533d8bd363d",
+      "book_id": "FQ_7705411586952793113"
+    },
+    {
+      "sha": "5d4ba6d79615328a5b08b5eba6f331d203b47345",
+      "book_id": "FQ_7700721850770279449"
+    },
+    {
+      "sha": "ce383c7e84f338d0a63545248899526964f75167",
+      "book_id": "FQ_7701559306092563481"
+    },
+    {
+      "sha": "b7cdb157c90ecb3bc4ce20cbacd1ad04c22b7ca1",
+      "book_id": "FQ_7702056474968591422"
     }
   ],
   "global_policy": {
