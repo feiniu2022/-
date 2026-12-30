@@ -1,0 +1,20 @@
+{
+  "book_id": "FQ_7710284129199213630",
+  "genre": "西方奇幻",
+  "style_signal_source": "书籍元数据与简介，仅作候选",
+  "tone_candidates": [
+    "爽文反差",
+    "领地经营",
+    "群像随从"
+  ],
+  "narrative_pacing": null,
+  "dialogue_rules": null,
+  "forbidden_rules": [
+    "不得复用原文句子、对白或独特表达",
+    "不得把简介候选当成章节事实"
+  ],
+  "sample_refs": [],
+  "confidence": 0.35,
+  "status": "pending_semantic_distillation",
+  "training_eligible": false
+}
