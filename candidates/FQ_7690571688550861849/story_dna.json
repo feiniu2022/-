@@ -1,0 +1,32 @@
+{
+  "book_id": "FQ_7690571688550861849",
+  "title": "合成诡异后，我成了序列之主",
+  "author": "虚无幻想",
+  "category": "科幻末世",
+  "source_completion": "serial_snapshot",
+  "source_blob_sha": "80babae4d40d2a84d5c7640099090d92a49fd751",
+  "parsed_chapters": 86,
+  "phase_count": 5,
+  "source_coverage": 1,
+  "semantic_status": "not_run",
+  "distillation_scope": "structural_index_only",
+  "core_premise_candidate": "血月与诡异入侵背景下，幸存者迁徙求生，超凡序列与诡异合成机制构成主要结构钩子。",
+  "reader_promise_candidate": "以合成诡宠和序列成长驱动的末世求生升级。",
+  "chapter_progression_shape": [
+    "opening_system_hook",
+    "early_survival_setup",
+    "serial_progression"
+  ],
+  "ending_hook_coverage": {
+    "ellipsis_or_question_candidates": 5,
+    "state_change_or_unclassified": 81
+  },
+  "rules_not_inferred": [
+    "人物动机",
+    "完整因果",
+    "伏笔回收",
+    "最终结局",
+    "真实文风"
+  ],
+  "training_eligible": false
+}
