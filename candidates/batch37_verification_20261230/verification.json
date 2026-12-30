@@ -1,0 +1,150 @@
+{
+  "batch_id": "batch37-20261230",
+  "verifier_version": "independent-structural-v1",
+  "generated_at": "2026-12-30T14:00:00+08:00",
+  "source_repository": "feiniu2022/fanqie-novel-fulltext",
+  "backup_repository": "feiniu2022/-",
+  "backup_branch": "distill-backup-20261229",
+  "policy": {
+    "raw_fulltext_copied": false,
+    "training_eligible": false,
+    "semantic_verified": false,
+    "human_approved": false
+  },
+  "books": [
+    {
+      "book_id": "FQ_7629967067357121561",
+      "title": "死亡列车：开局SSS级天赋！",
+      "commit": "7238ce171fad954f353e318cec171de3cbf66071",
+      "source_sha": "e517a3656fa1c014a735a04e787cc3750188309e",
+      "physical_chapters": 532,
+      "unique_chapters": 528,
+      "processed_chapters": 532,
+      "failed_chapters": 0,
+      "duplicate_chapters": [
+        210,
+        211,
+        212,
+        489
+      ],
+      "missing_chapters": [],
+      "arc_count": 18,
+      "coverage": 1,
+      "standard_files": "present",
+      "status": "needs_review",
+      "issues": [
+        "title_conflict: catalog title differs from TXT source title 这个SSS级天赋我真绷不住了",
+        "duplicate chapter numbers 210/211/212/489"
+      ],
+      "training_eligible": false
+    },
+    {
+      "book_id": "FQ_7357660681379793982",
+      "title": "全民大航海，我开局一条幽灵船",
+      "commit": "0b43f072c8c0cfefd41ba942f881678cb3c65303",
+      "source_sha": "92487ec184bf1c674400b436e49c2a6d04b800af",
+      "physical_chapters": 1220,
+      "unique_chapters": 1217,
+      "processed_chapters": 1220,
+      "failed_chapters": 0,
+      "duplicate_chapters": [
+        11,
+        12,
+        237
+      ],
+      "missing_chapters": [],
+      "arc_count": 41,
+      "coverage": 1,
+      "standard_files": "present (14 files)",
+      "status": "needs_review",
+      "issues": [
+        "title_conflict: TXT source title 恐怖大航海",
+        "catalog CSV 1223 vs TXT header 1218 vs parsed 1220",
+        "character count method conflict"
+      ],
+      "training_eligible": false
+    },
+    {
+      "book_id": "FQ_7486697608677690392",
+      "title": "列车求生，我能升华一切！",
+      "commit": "0e9914636b936a8e88590d8e6d9986598797246d",
+      "source_sha": "0ecba5392351fd5f715e1553af9045f244e447b1",
+      "physical_chapters": 1805,
+      "unique_chapters": 1805,
+      "processed_chapters": 1805,
+      "failed_chapters": 0,
+      "duplicate_chapters": [],
+      "missing_chapters": [],
+      "arc_count": 61,
+      "coverage": 1,
+      "standard_files": "present (14 files)",
+      "status": "needs_review",
+      "issues": [
+        "title_conflict: TXT source title 序列：升华",
+        "CSV declared 1802 vs parsed 1805"
+      ],
+      "training_eligible": false
+    },
+    {
+      "book_id": "FQ_7306416697148197950",
+      "title": "网游：神级刺客，我即是暗影！",
+      "commit": "6c075537b65a2a1e757335613dc90411dce7e4c7",
+      "source_sha": "635b9a192d2f31cfc1ab93c432ea9ec570eefc99",
+      "physical_chapters": 2468,
+      "unique_chapters": 2467,
+      "processed_chapters": 2468,
+      "failed_chapters": 0,
+      "duplicate_chapters": [
+        "1137"
+      ],
+      "missing_chapters": [
+        "1337"
+      ],
+      "arc_count": 83,
+      "coverage": 1,
+      "standard_files": "bundle only; not expanded",
+      "bundle_path": "bundles/batch37/FQ_7306416697148197950_structural_distill.tar.gz",
+      "bundle_sha256": "09e39b1c5069dbffef759c6260cf27d2256f5d150e3d8f0e7afe21250c2a4703",
+      "status": "needs_review",
+      "issues": [
+        "artifact_incomplete: branch contains bundle only; standard files not independently readable",
+        "duplicate/missing chapter numbering requires source audit"
+      ],
+      "training_eligible": false
+    },
+    {
+      "book_id": "FQ_7672649076847954968",
+      "title": "网游：我的药剂永久持续",
+      "commit": "fca7f3f3ab40ae3c9e0a7deda90ae130325b8c1e",
+      "source_sha": "5b016e99eaf38b47bad6025fb2d7c7b578471e09",
+      "physical_chapters": 296,
+      "unique_chapters": 296,
+      "processed_chapters": 296,
+      "failed_chapters": 0,
+      "duplicate_chapters": [],
+      "missing_chapters": [],
+      "arc_count": 10,
+      "coverage": 1,
+      "standard_files": "present",
+      "status": "needs_review",
+      "issues": [
+        "catalog CSV 294 vs TXT header/parsed 296",
+        "character count conflict CSV vs TXT header"
+      ],
+      "training_eligible": false
+    }
+  ],
+  "totals": {
+    "books": 5,
+    "physical_chapters": 6321,
+    "unique_chapters": 6313,
+    "processed_chapters": 6321,
+    "failed_chapters": 0,
+    "arcs": 213,
+    "coverage_physical": 1,
+    "full_standard_file_books": 4,
+    "bundle_only_books": 1,
+    "needs_review_books": 5,
+    "training_eligible_books": 0
+  }
+}
