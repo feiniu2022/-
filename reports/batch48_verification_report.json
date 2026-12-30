@@ -1,0 +1,142 @@
+{
+  "batch": "batch48",
+  "generated_at": "2026-12-30T20:45:00Z",
+  "verifier": "batch48-independent-verifier-retry",
+  "repository": "feiniu2022/-",
+  "source_branches": [
+    {
+      "book_id": "FQ_7681181706686041150",
+      "title": "末日觉醒，每天一次超级四选一",
+      "branch": "batch48-book01-20261230",
+      "head": "1f154515a5e0f58862cb2c6ea8107874f09edf9d",
+      "source_sha": "5bdae6637ed8e775b59eeb9d90b1344ba954ad64",
+      "parsed_chapters": 319,
+      "processed_chapters": 319,
+      "chapter_coverage": 1,
+      "chapter_manifest_lines": 319,
+      "chapter_cards_lines": 319,
+      "chapter_verifications_lines": 319,
+      "standard_artifacts_present": 15,
+      "standard_artifacts_missing": [],
+      "status": "completed_with_metadata_note_structural_only",
+      "semantic_status": "not_run",
+      "independent_verified": false,
+      "human_approved": false,
+      "training_eligible": false,
+      "blocking": [
+        "declared_chars 675188 differs from measured_chars 803994"
+      ]
+    },
+    {
+      "book_id": "FQ_7682538972249066521",
+      "title": "别装了，你就是修仙者",
+      "branch": "batch48-book02-20261230",
+      "head": "3c907d24c1bb26ed98d8477d8156e637a2215037",
+      "source_sha": "3c2708ca22fdbf1d6263824975c92afb4b0088b7",
+      "parsed_chapters": 151,
+      "processed_chapters": 151,
+      "chapter_coverage": 1,
+      "chapter_manifest_lines": 151,
+      "chapter_cards_lines": 151,
+      "chapter_verifications_lines": 151,
+      "standard_artifacts_present": 15,
+      "standard_artifacts_missing": [],
+      "status": "needs_review",
+      "semantic_status": "not_run",
+      "independent_verified": false,
+      "human_approved": false,
+      "training_eligible": false,
+      "blocking": [
+        "title alias conflict",
+        "duplicate chapter numbers 62×2,108×3,145×2",
+        "missing chapter numbers 64,105,109,147"
+      ]
+    },
+    {
+      "book_id": "FQ_7683431170494712857",
+      "title": "抗战：四合院，长征到人民的名义",
+      "branch": "batch48-book03-20261230",
+      "head": "b464f4ab8e0e62012965bcfef7b5af0a29d504cc",
+      "source_sha": "0d8c318bc756680e9b6ff7290146bdfc20d88130",
+      "parsed_chapters": 423,
+      "processed_chapters": 423,
+      "chapter_coverage": 1,
+      "chapter_manifest_lines": 423,
+      "chapter_cards_lines": 423,
+      "chapter_verifications_lines": 423,
+      "standard_artifacts_present": 15,
+      "standard_artifacts_missing": [],
+      "status": "completed_with_metadata_note",
+      "semantic_status": "not_run",
+      "independent_verified": false,
+      "human_approved": false,
+      "training_eligible": false,
+      "blocking": [
+        "header declares 424 while parser found 423"
+      ]
+    },
+    {
+      "book_id": "FQ_7683726538491087897",
+      "title": "火影：从九尾之夜开始开挂",
+      "branch": "batch48-book04-20261230",
+      "head": "c5c1817e72306e1393c5bd2051641e98f4b04d0d",
+      "source_sha": "202eaa3dac2af6bac7de6a32644b1d8cd77316fc",
+      "parsed_chapters": 320,
+      "processed_chapters": 320,
+      "chapter_coverage": 1,
+      "chapter_manifest_lines": 320,
+      "chapter_cards_lines": 320,
+      "chapter_verifications_lines": 320,
+      "standard_artifacts_present": 14,
+      "standard_artifacts_missing": [
+        "README.md"
+      ],
+      "status": "needs_review",
+      "semantic_status": "not_run",
+      "independent_verified": false,
+      "human_approved": false,
+      "training_eligible": false,
+      "blocking": [
+        "catalog title differs from TXT title",
+        "declared/measured/non-whitespace character counts differ",
+        "README.md missing"
+      ]
+    },
+    {
+      "book_id": "FQ_7684250318292388889",
+      "title": "末世死考：开局天使魅魔三选一",
+      "branch": "batch48-book05-20261230",
+      "head": "da06e7f95a4887de6892aa4e0ca65b31f4ae9e27",
+      "source_sha": "8af8e7086b8d2e2ef4b1be4c935d16a2d86631ab",
+      "parsed_chapters": 539,
+      "processed_chapters": 539,
+      "chapter_coverage": 1,
+      "chapter_manifest_lines": 539,
+      "chapter_cards_lines": 539,
+      "chapter_verifications_lines": 539,
+      "standard_artifacts_present": 15,
+      "standard_artifacts_missing": [],
+      "status": "completed_with_metadata_note",
+      "semantic_status": "not_run",
+      "independent_verified": false,
+      "human_approved": false,
+      "training_eligible": false,
+      "blocking": [
+        "catalog title differs from TXT title",
+        "declared/measured character counts differ"
+      ]
+    }
+  ],
+  "totals": {
+    "books": 5,
+    "parsed_chapters": 1752,
+    "processed_chapters": 1752,
+    "failed_chapters": 0,
+    "chapter_coverage": 1,
+    "semantic_verified_books": 0,
+    "human_approved_books": 0,
+    "training_eligible_books": 0,
+    "all_chapter_verifications_pending": true
+  },
+  "decision": "Batch 48 has structural artifacts for all 5 books and full parsed/processed coverage, but none is semantically independently verified or eligible for training. Book 02 and Book 04 remain needs_review; Books 01, 03, and 05 retain metadata-note structural-only status. Do not mark any book completed or promote any artifact."
+}
