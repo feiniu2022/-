@@ -1,0 +1,31 @@
+{
+  "book_id": "FQ_7695401568027298878",
+  "catalog_title": "断亲下乡，从搬空黑市开始逆袭",
+  "source_title": "断亲下乡，从搬空黑市开始逆袭",
+  "author": "九叶溪",
+  "declared_chapters_csv": 90,
+  "declared_chapters_download": 93,
+  "parsed_chapters": 93,
+  "processed_chapters": 93,
+  "failed_chapters": 0,
+  "skipped_chapters": 0,
+  "declared_chars": 233285,
+  "measured_chars": 276266,
+  "non_whitespace_chars": 238116,
+  "metadata_conflicts": [
+    {
+      "type": "catalog_chapter_count_outdated",
+      "declared": 90,
+      "download_summary": 93,
+      "parsed": 93
+    },
+    {
+      "type": "character_count_method_conflict",
+      "declared_chars": 233285,
+      "measured_chars": 276266
+    }
+  ],
+  "source_completion": "serial_snapshot",
+  "training_eligible": false,
+  "status": "completed_with_metadata_note"
+}
