@@ -1,0 +1,27 @@
+{
+  "book_id": "FQ_7698098514349280280",
+  "status": "needs_review",
+  "training_eligible": false,
+  "conflicts": [
+    {
+      "conflict_id": "FQ_7698098514349280280_CONFLICT_001",
+      "conflict_type": "title_conflict",
+      "source_a": "catalog/header",
+      "source_b": "source_text",
+      "description": "{\"type\":\"title_conflict\",\"catalog_title\":\"法医开局，验尸发现女明星男儿身\",\"source_title\":\"病理学博士，开局验出惊天大案\",\"status\":\"needs_review\"}",
+      "severity": "medium",
+      "status": "needs_review",
+      "resolution": null
+    },
+    {
+      "conflict_id": "FQ_7698098514349280280_CONFLICT_002",
+      "conflict_type": "catalog_chapter_count_outdated",
+      "source_a": "catalog/header",
+      "source_b": "source_text",
+      "description": "{\"type\":\"catalog_chapter_count_outdated\",\"declared_chapters_csv\":228,\"declared_chapters_header\":231,\"parsed_chapters\":231,\"status\":\"metadata_note\"}",
+      "severity": "medium",
+      "status": "needs_review",
+      "resolution": null
+    }
+  ]
+}
