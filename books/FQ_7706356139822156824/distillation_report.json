@@ -1,0 +1,34 @@
+{
+  "book_id": "FQ_7706356139822156824",
+  "title": "让你当法医，你把悬案全破了？",
+  "source_blob_sha": "0150d7bec26f7f485582859f7751e1c2588c1302",
+  "source_path": "fulltext/new_spirit_悬疑灵异/10_让你当法医，你把悬案全破了？_7706356139822156824.txt",
+  "chapter_count": {
+    "declared_csv": 86,
+    "declared_header": 86,
+    "parsed": 86,
+    "processed": 86,
+    "failed": 0,
+    "coverage": 1
+  },
+  "artifacts": [
+    "chapter_manifest.jsonl",
+    "chapter_cards.jsonl",
+    "arc_cards.json",
+    "story_dna.json",
+    "metadata_audit.json",
+    "book_manifest.json",
+    "characters.json",
+    "timeline.json",
+    "foreshadowing.json",
+    "conflicts.json",
+    "style_profile.json",
+    "README.md"
+  ],
+  "status": "structural_index_only",
+  "semantic_status": "not_run",
+  "independent_verification": "pending",
+  "training_eligible": false,
+  "rights_status": "source_license_requires_review",
+  "note": "连载快照；未推断最终结局。结构索引不等于质量评测或模型训练。"
+}
