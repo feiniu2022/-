@@ -16,7 +16,9 @@
   "duplicate_chapter_numbers": [
     357
   ],
-  "missing_chapter_numbers": [],
+  "missing_chapter_numbers": [
+    359
+  ],
   "physical_chapters": 359,
   "unique_chapters": 358,
   "source_completion": "serial_snapshot",
@@ -31,7 +33,7 @@
       "status": "resolved_alias"
     }
   ],
-  "task_status": "completed_with_metadata_note",
+  "task_status": "needs_review",
   "verification_status": "pending_independent_verification",
   "training_eligible": false,
   "source_coverage": 1,

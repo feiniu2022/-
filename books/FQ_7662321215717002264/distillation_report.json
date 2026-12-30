@@ -12,7 +12,9 @@
   "duplicate_chapter_numbers": [
     357
   ],
-  "missing_chapter_numbers": [],
+  "missing_chapter_numbers": [
+    359
+  ],
   "arc_count": 12,
   "source_coverage": 1,
   "metadata_conflicts": [
@@ -42,7 +44,7 @@
     "style_profile.json",
     "timeline.json"
   ],
-  "status": "completed_with_metadata_note",
+  "status": "needs_review",
   "verification_status": "pending_independent_verification",
   "training_eligible": false
 }

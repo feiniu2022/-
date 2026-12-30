@@ -16,9 +16,16 @@
       "header_title": "让你刷词条！凤傲天修罗场什么鬼",
       "resolution": "same book_id; retained header as source title and filename as alias",
       "status": "resolved_alias"
+    },
+    {
+      "type": "missing_chapter_number",
+      "missing": [
+        359
+      ],
+      "status": "needs_review"
     }
   ],
   "source_completion": "serial_snapshot",
   "training_eligible": false,
-  "status": "completed_with_metadata_note"
+  "status": "needs_review"
 }
