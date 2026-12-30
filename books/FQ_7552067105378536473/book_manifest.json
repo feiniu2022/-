@@ -73,10 +73,24 @@
         263
       ],
       "detail": "No heading for chapter 263 detected; no content invented."
+    },
+    {
+      "type": "character_count_method_conflict",
+      "declared_header": 1380801,
+      "measured_chars": 1628681,
+      "non_whitespace_chars": 1405283
     }
   ],
   "chapter_coverage_physical": 1,
   "chapter_coverage_normalized": 0.9978165938864629,
   "source_coverage": 1,
-  "normalized_source_coverage": 0.9978165938864629
+  "normalized_source_coverage": 0.9978165938864629,
+  "declared_chapters_downloaded_csv": 457,
+  "declared_chars_csv": 1628681,
+  "character_count_conflict": {
+    "type": "character_count_method_conflict",
+    "declared_header": 1380801,
+    "measured_chars": 1628681,
+    "non_whitespace_chars": 1405283
+  }
 }
