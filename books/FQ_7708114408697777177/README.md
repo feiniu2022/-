@@ -7,6 +7,7 @@
 - metadata note: CSV declares 103 chapters; TXT header declares 105; parser found 105.
 - semantic model calls: 0
 - training_eligible: false
-- status: completed_with_metadata_note
+- status: needs_review
+- blockers: chapter numbers missing 37,38,69; duplicate 33,34,68
 
 This batch stores structural offsets and metadata only. No prose or long excerpts are retained. Semantic distillation and independent verification remain pending.
