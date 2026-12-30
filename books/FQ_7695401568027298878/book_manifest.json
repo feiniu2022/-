@@ -1,0 +1,41 @@
+{
+  "book_id": "FQ_7695401568027298878",
+  "title": "断亲下乡，从搬空黑市开始逆袭",
+  "author": "九叶溪",
+  "source_repo": "feiniu2022/fanqie-novel-fulltext",
+  "source_ref": "main",
+  "source_path": "fulltext/new_farming_都市种田/10_断亲下乡，从搬空黑市开始逆袭_7695401568027298878.txt",
+  "source_sha": "3f07f68c78debeca06b0daa785e5751a13452103",
+  "source_status": "连载",
+  "source_completion": "serial_snapshot",
+  "declared_chapters_csv": 90,
+  "declared_chapters_download": 93,
+  "parsed_chapters": 93,
+  "processed_chapters": 93,
+  "failed_chapters": 0,
+  "skipped_chapters": 0,
+  "source_chars_declared": 233285,
+  "source_chars_measured": 276266,
+  "source_chars_non_whitespace": 238116,
+  "metadata_conflicts": [
+    {
+      "type": "catalog_chapter_count_outdated",
+      "declared": 90,
+      "download_summary": 93,
+      "parsed": 93
+    },
+    {
+      "type": "character_count_method_conflict",
+      "declared_chars": 233285,
+      "measured_chars": 276266
+    }
+  ],
+  "parser_version": "regex_heading_v1",
+  "prompt_version": "distill-structural-v1",
+  "chapter_coverage": 1,
+  "status": "completed_with_metadata_note",
+  "distillation_status": "structural_candidate",
+  "semantic_verification_status": "pending",
+  "human_approval_status": "pending",
+  "training_eligible": false
+}
