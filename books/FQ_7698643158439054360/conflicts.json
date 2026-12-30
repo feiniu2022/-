@@ -1,0 +1,18 @@
+{
+  "book_id": "FQ_7698643158439054360",
+  "source_blob_sha": "e9c4146a75659466475ad0d93cd65314c12d40ad",
+  "items": [
+    {
+      "type": "catalog_chapter_count_outdated",
+      "severity": "medium",
+      "details": "download_summary.csv declares 140 chapters; source header declares 142 and strict parser finds 142."
+    },
+    {
+      "type": "character_count_method_conflict",
+      "severity": "low",
+      "details": "TXT header declares 290302 characters while CSV/measured UTF-16 character count is 336244; non-whitespace count is recorded separately."
+    }
+  ],
+  "semantic_status": "not_run",
+  "training_eligible": false
+}
