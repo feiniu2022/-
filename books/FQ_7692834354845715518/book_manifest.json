@@ -1,0 +1,52 @@
+{
+  "book_id": "FQ_7692834354845715518",
+  "title": "海贼：百兽海贼团的大日金乌",
+  "author": "阿飞的笔",
+  "source_ref": {
+    "source_repo": "feiniu2022/fanqie-novel-fulltext",
+    "source_path": "fulltext/anime_动漫衍生/03_海贼：百兽海贼团的大日金乌_7692834354845715518.txt",
+    "source_ref": "main",
+    "source_blob_sha": "1a34de43dbcf3256504f3fc374f64597157922b0",
+    "source_completion": "serial_snapshot"
+  },
+  "source_title_from_header": "海贼：百兽海贼团的大日金乌",
+  "source_author_from_header": "阿飞的笔",
+  "declared_chapters_csv": 232,
+  "declared_chapters_header": 235,
+  "downloaded_chapters": 235,
+  "parsed_chapters": 235,
+  "processed_chapters": 235,
+  "failed_chapters": 0,
+  "chapter_coverage": 1,
+  "declared_chars": 541459,
+  "measured_chars": 621003,
+  "non_whitespace_chars": 553516,
+  "arc_count": 8,
+  "metadata_conflicts": [
+    {
+      "type": "catalog_chapter_count_outdated",
+      "declared_chapters_csv": 232,
+      "declared_chapters_header": 235,
+      "parsed_chapters": 235,
+      "description": "CSV声明232、TXT头部235、正文解析235（含第0章至第234章）"
+    },
+    {
+      "type": "character_count_method_conflict",
+      "declared_chars": 541459,
+      "measured_chars": 621003,
+      "description": "声明字数与原始UTF-8字符串长度不同，保留两种统计"
+    }
+  ],
+  "status": "completed_with_metadata_note",
+  "training_eligible": false,
+  "semantic_status": "not_run",
+  "semantic_verified": 0,
+  "human_approved": false,
+  "source_completion": "serial_snapshot",
+  "parser_version": "regex_chinese_chapter_heading_v1",
+  "prompt_version": "distill-v1.0",
+  "notes": [
+    "结构索引候选，不是语义蒸馏",
+    "第0章至第234章共235个物理章节；CSV声明232，保留冲突"
+  ]
+}
