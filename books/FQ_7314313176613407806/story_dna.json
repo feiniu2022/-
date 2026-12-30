@@ -1,0 +1,16 @@
+{
+  "book_id": "FQ_7314313176613407806",
+  "title": "异世大陆：废材辅灵师",
+  "source_completion": "complete_snapshot",
+  "source_coverage": 1,
+  "confidence": 0.35,
+  "chapter_count_physical": 373,
+  "chapter_count_declared": 384,
+  "genre": "female_fantasy",
+  "rules": [
+    "仅结构索引候选",
+    "需语义蒸馏与独立核验后才能进入训练库"
+  ],
+  "future_information_hidden": true,
+  "training_eligible": false
+}
