@@ -1,0 +1,59 @@
+{
+  "book_id": "FQ_7673521851523419198",
+  "source_sha": "0513676254059d3f4f92ffc7249d91eacbdb3b2d",
+  "items": [
+    {
+      "foreshadow_id": "FQ_7673521851523419198_FS_001",
+      "planted_at": "CH_0001",
+      "planted_content": "古钟与神话气机入口规则",
+      "expected_function": "连接神话时代并限制能力使用",
+      "resolved_at": null,
+      "resolution": null,
+      "status": "open",
+      "source_refs": [
+        "FQ_7673521851523419198_CH_0001"
+      ],
+      "confidence": 0.7
+    },
+    {
+      "foreshadow_id": "FQ_7673521851523419198_FS_002",
+      "planted_at": "CH_0001",
+      "planted_content": "异常情书/物件与鬼怪复苏",
+      "expected_function": "引出现代超自然事件链",
+      "resolved_at": null,
+      "resolution": null,
+      "status": "ongoing",
+      "source_refs": [
+        "FQ_7673521851523419198_CH_0001"
+      ],
+      "confidence": 0.64
+    },
+    {
+      "foreshadow_id": "FQ_7673521851523419198_FS_003",
+      "planted_at": "CH_0003",
+      "planted_content": "许逊师承与神话人物网络",
+      "expected_function": "建立主角成长与资源来源",
+      "resolved_at": null,
+      "resolution": null,
+      "status": "ongoing",
+      "source_refs": [
+        "FQ_7673521851523419198_CH_0003"
+      ],
+      "confidence": 0.62
+    },
+    {
+      "foreshadow_id": "FQ_7673521851523419198_FS_004",
+      "planted_at": "CH_0275",
+      "planted_content": "南洋公输/鲁班传承线索",
+      "expected_function": "打开后续跨地域传承冲突",
+      "resolved_at": null,
+      "resolution": null,
+      "status": "open",
+      "source_refs": [
+        "FQ_7673521851523419198_CH_0275"
+      ],
+      "confidence": 0.75
+    }
+  ],
+  "verification_status": "pending_independent_review"
+}
