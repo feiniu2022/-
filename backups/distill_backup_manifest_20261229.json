@@ -181,10 +181,8 @@
     },
     {
       "batch_id": "batch22-20261230",
-      "books": 4,
-      "pending_books": [
-        "FQ_7713217071084997656"
-      ],
+      "books": 5,
+      "pending_books": [],
       "verification_branch": "batch22-verification-20261230",
       "verification_head": "e6fc8109edb9e0d5f484c1a5c7c72af7befc7f08"
     }
@@ -1418,16 +1416,26 @@
       "paths": [
         "candidates/batch22_verification_20261230/verification_summary.md"
       ]
+    },
+    {
+      "branch": "batch22-book05-20261230",
+      "head_commit": "029f21ecff585d767c28f3a0b3162460b8a44c8e",
+      "book_id": "FQ_7713217071084997656",
+      "status": "completed_with_metadata_note_structural_only",
+      "source_blob_sha": "9ddaca244578b071a094f2b1f96db00ca22fff2c",
+      "paths": [
+        "books/FQ_7713217071084997656/"
+      ]
     }
   ],
   "counts": {
-    "structural_distilled_books": 92,
-    "structural_chapter_cards_estimate": 84449,
+    "structural_distilled_books": 93,
+    "structural_chapter_cards_estimate": 84515,
     "semantic_training_ready_books": 0,
     "independent_verified_books": 0,
     "human_approved_books": 0,
     "training_eligible_books": 0,
-    "pending_books": 16
+    "pending_books": 15
   },
   "pending_books": [
     {
@@ -1519,12 +1527,6 @@
       "reason": "6.2MB source read transport closed; no full chapter cards",
       "status": "parked_pending",
       "source_blob_sha": "3b9859d12449d48048a138032105a5c7a0f255df"
-    },
-    {
-      "book_id": "FQ_7713217071084997656",
-      "reason": "distiller stalled with no final artifact; verifier blocked_no_output",
-      "status": "parked_pending",
-      "source_blob_sha": "unknown"
     }
   ],
   "unique_source_blobs": [
@@ -1915,6 +1917,10 @@
     {
       "sha": "df3c2ebcccfa70a5b1b66d1a18c4debfa41db603",
       "book_id": "FQ_7713899683478768665"
+    },
+    {
+      "sha": "9ddaca244578b071a094f2b1f96db00ca22fff2c",
+      "book_id": "FQ_7713217071084997656"
     }
   ],
   "global_policy": {
