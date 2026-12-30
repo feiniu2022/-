@@ -1,0 +1,30 @@
+{
+  "book_id": "FQ_7694869945712135193",
+  "scope": "structure_only_candidate",
+  "total_chapters_declared": 159,
+  "total_chapters_downloaded": 157,
+  "parsed_chapters": 157,
+  "processed_chapters": 157,
+  "verified_chapters": 0,
+  "failed_chapters": 0,
+  "source_coverage": 0.9874213836477987,
+  "missing_chapters": [],
+  "duplicate_chapters": [],
+  "conflicts": [
+    {
+      "type": "source_incomplete",
+      "severity": "high",
+      "description": "来源目录声明159章、下载157章且complete=false；当前文件仅代表不完整快照。",
+      "status": "needs_review"
+    },
+    {
+      "type": "catalog_chapter_count_outdated",
+      "severity": "medium",
+      "description": "CSV declared 159 vs parsed 157;以正文解析值记录，未补写缺失章节。",
+      "status": "needs_review"
+    }
+  ],
+  "output_files": 15,
+  "status": "needs_review",
+  "training_eligible": false
+}
