@@ -1,0 +1,52 @@
+{
+  "book_id": "FQ_7648089735000230937",
+  "title": "国考上岸，什么叫我考进了哪都通",
+  "source_title": "考编上岸，你说我考上了哪都通",
+  "genre": "动漫衍生/都市异人题材",
+  "reader_promise": "现实职业身份与异人世界相接，主角在高风险任务中成长（结构候选）",
+  "protagonist_initial_state": "研究生毕业、通过考试、被卷入哪都通体系（来源结构索引）",
+  "protagonist_final_state": "未推断：连载快照",
+  "main_conflict": "现实身份/职业选择与异人世界高风险事件的冲突",
+  "world_rules": [
+    "结构候选，需语义核验"
+  ],
+  "power_or_resource_system": [
+    "觉悟/异人能力/组织资源为关键词候选，未验证"
+  ],
+  "escalation_ladder": [
+    "入职与身份冲突",
+    "能力觉醒",
+    "组织任务",
+    "跨阵营事件",
+    "连载快照未完"
+  ],
+  "major_character_arcs": [],
+  "relationship_network": [],
+  "timeline_refs": [
+    "timeline.json"
+  ],
+  "foreshadowing_refs": [
+    "foreshadowing.json"
+  ],
+  "conflict_refs": [
+    "conflicts.json"
+  ],
+  "payoff_cycle": "未做语义推断",
+  "emotion_curve": "未做语义推断",
+  "chapter_progression_rule": "章节标题与完整覆盖索引",
+  "ending_hook_rule": "保留章末位置与下一章压力候选",
+  "style_abstract_rules": {
+    "avg_chapter_chars": 3760
+  },
+  "failure_patterns": [
+    "重复章节编号需复核",
+    "语义字段尚未独立核验"
+  ],
+  "generalizable_rules": [],
+  "source_coverage": 1,
+  "confidence": 0.35,
+  "semantic_status": "not_run",
+  "human_approved": false,
+  "training_eligible": false,
+  "source_completion": "serial_snapshot"
+}
