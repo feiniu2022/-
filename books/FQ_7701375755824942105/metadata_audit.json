@@ -1,0 +1,46 @@
+{
+  "book_id": "FQ_7701375755824942105",
+  "title": "开局最弱大帝，但我能每世保送！",
+  "catalog_title": "开局最弱大帝，但我能每世保送！",
+  "source_title": "开局最弱大帝，但我能每世保送！",
+  "author": "致校原",
+  "category": "new_oriental",
+  "source_path": "fulltext/new_oriental_东方玄幻/03_开局最弱大帝，但我能每世保送！_7701375755824942105.txt",
+  "source_blob_sha": "a53511a256a25b95d25bbe8239609a425457f73f",
+  "declared_chapters_csv": 106,
+  "declared_chapters_header": 108,
+  "parsed_chapters": 108,
+  "processed_chapters": 108,
+  "failed_chapters": 0,
+  "skipped_chapters": 0,
+  "duplicate_chapter_numbers": 0,
+  "missing_chapter_numbers": [],
+  "declared_chars_csv": 286496,
+  "declared_chars_header": 243872,
+  "measured_chars": 286496,
+  "non_whitespace_chars": 250256,
+  "source_completion": "serial_snapshot",
+  "metadata_conflicts": [
+    {
+      "type": "catalog_chapter_count_outdated",
+      "declared_csv": 106,
+      "declared_header": 108,
+      "parsed": 108,
+      "resolution": "正文严格识别108章，以parsed为处理依据，保留目录106/头部108"
+    },
+    {
+      "type": "character_count_method_conflict",
+      "declared_chars_csv": 286496,
+      "declared_chars_header": 243872,
+      "measured_chars": 286496,
+      "non_whitespace_chars": 250256,
+      "resolution": "保留三种口径，禁止混用"
+    }
+  ],
+  "rights_status": "source_license_requires_review",
+  "training_eligible": false,
+  "status": "completed_with_metadata_note",
+  "prompt_version": "batch24-structural-v1",
+  "parser_version": "v24-strict第N章",
+  "created_at": "2026-12-30"
+}
