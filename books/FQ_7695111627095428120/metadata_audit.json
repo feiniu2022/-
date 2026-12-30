@@ -1,0 +1,44 @@
+{
+  "book_id": "FQ_7695111627095428120",
+  "catalog_title": "青梅恨我一辈子，放手后变病娇了",
+  "source_title": "青梅恨我一辈子，放手后变病娇了",
+  "author": "蓝岚兰",
+  "declared_chapters_csv": 92,
+  "declared_chapters_header": 93,
+  "parsed_chapters": 93,
+  "processed_chapters": 93,
+  "failed_chapters": 0,
+  "skipped_chapters": 0,
+  "declared_chars": {
+    "csv": 234623,
+    "header": 184601
+  },
+  "measured_chars": 234622,
+  "non_whitespace_chars": 189753,
+  "metadata_conflicts": [
+    {
+      "type": "catalog_chapter_count_outdated",
+      "declared_chapters_csv": 92,
+      "declared_chapters_header": 93,
+      "parsed_chapters": 93,
+      "status": "recorded"
+    },
+    {
+      "type": "character_count_method_conflict",
+      "declared_chars_csv": 234623,
+      "declared_chars_header": 184601,
+      "measured_chars": 234622,
+      "non_whitespace_chars": 189753,
+      "status": "recorded"
+    },
+    {
+      "type": "title_alias_check",
+      "status": "no_conflict_observed"
+    }
+  ],
+  "source_completion": "serial_snapshot",
+  "training_eligible": false,
+  "semantic_review": "not_run",
+  "status": "completed_with_metadata_note",
+  "source_blob_sha": "f171d60d3068a7e97001d31b7685e0333a8ada2d"
+}
