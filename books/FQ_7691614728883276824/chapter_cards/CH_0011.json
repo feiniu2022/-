@@ -1,0 +1,49 @@
+{
+  "book_id": "FQ_7691614728883276824",
+  "chapter_id": "FQ_7691614728883276824_CH_0011",
+  "chapter_no": 11,
+  "chapter_title": "第11章 一路向西",
+  "source_refs": [
+    {
+      "source_blob_sha": "282652efb5064a36ef0d164d91d78dc7e454c866",
+      "start_offset": 16719,
+      "end_offset": 19012,
+      "char_count": 2293
+    }
+  ],
+  "chapter_goal": "围绕第11章 一路向西推进当前阶段的核心冲突（结构候选，待语义核验）",
+  "protagonist_desire": "宋子明希望在当前局势中扩大资源与选择权",
+  "protagonist_choice": "主角依据当前局势作出推进目标的主动选择（待语义核验）",
+  "obstacle": "时代环境、资源约束与对手反应",
+  "opposing_force": "外部局势或竞争者（待语义核验）",
+  "actions": [
+    "推进“第11章 一路向西”相关行动"
+  ],
+  "reactions": [
+    "环境或相关人物产生反应（待语义核验）"
+  ],
+  "turning_point": "本章局面出现变化（待语义核验）",
+  "gain": "获得阶段性信息、资源或位置变化（待语义核验）",
+  "cost": "承担相应风险、暴露或资源消耗（待语义核验）",
+  "relationship_changes": [],
+  "information_changes": [
+    "出现“空间”相关信息线索",
+    "出现“徐州”相关信息线索",
+    "出现“物资”相关信息线索",
+    "出现“厂”相关信息线索"
+  ],
+  "character_state_changes": [],
+  "foreshadowing_created": [],
+  "foreshadowing_resolved": [],
+  "world_rules_used": [
+    "空间"
+  ],
+  "ending_change": "章末状态变化待语义核验",
+  "next_pressure": "下一章压力由当前未解决目标继续产生",
+  "confidence": 0.25,
+  "unresolved_questions": [
+    "需要模型对照正文确认主角具体选择、收益、代价和章末变化"
+  ],
+  "distillation_mode": "structural_candidate_from_fulltext_boundaries_and_cues",
+  "training_eligible": false
+}
