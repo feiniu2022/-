@@ -1,0 +1,42 @@
+{
+  "book_id": "FQ_7712743620821928984",
+  "items": [
+    {
+      "conflict_id": "FQ_7712743620821928984_CONFLICT_001",
+      "conflict_type": "catalog_chapter_count_outdated",
+      "source_a": "catalog/header",
+      "source_b": "parsed_text",
+      "description": "{\"type\":\"catalog_chapter_count_outdated\",\"declared_chapters_csv\":85,\"declared_chapters_header\":88,\"parsed_chapters\":88}",
+      "severity": "medium",
+      "status": "needs_review",
+      "resolution": null,
+      "source_refs": [
+        {
+          "repository": "feiniu2022/fanqie-novel-fulltext",
+          "ref": "main",
+          "path": "fulltext/new_farming_都市种田/05_穿越六零开局获得小偷传承_7712743620821928984.txt",
+          "blob_sha": "03652b743600d67f30fc127f2c849f648d58106d"
+        }
+      ]
+    },
+    {
+      "conflict_id": "FQ_7712743620821928984_CONFLICT_002",
+      "conflict_type": "missing_chapter_number",
+      "source_a": "catalog/header",
+      "source_b": "parsed_text",
+      "description": "{\"type\":\"missing_chapter_number\",\"missing_numbers\":[82]}",
+      "severity": "medium",
+      "status": "needs_review",
+      "resolution": null,
+      "source_refs": [
+        {
+          "repository": "feiniu2022/fanqie-novel-fulltext",
+          "ref": "main",
+          "path": "fulltext/new_farming_都市种田/05_穿越六零开局获得小偷传承_7712743620821928984.txt",
+          "blob_sha": "03652b743600d67f30fc127f2c849f648d58106d"
+        }
+      ]
+    }
+  ],
+  "status": "needs_review"
+}
