@@ -1,0 +1,33 @@
+{
+  "book_id": "FQ_7697876616944290878",
+  "status": "structural_candidate_pending_verification",
+  "source_completion": "serial_snapshot",
+  "total_chapters": 93,
+  "processed_chapters": 93,
+  "failed_chapters": 0,
+  "chapter_coverage": 1,
+  "arc_count": 4,
+  "metadata_conflicts": 2,
+  "conflict_ids": [
+    "FQ_7697876616944290878_CONFLICT_001",
+    "FQ_7697876616944290878_CONFLICT_002"
+  ],
+  "source_chars": 318638,
+  "declared_chars": 265177,
+  "non_whitespace_chars": 270419,
+  "model_calls": 0,
+  "semantic_verification": "pending",
+  "human_approval": false,
+  "training_eligible": false,
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/new_fantasy_传统玄幻/08_逆徒！我才不要成为你的小娇妻_7697876616944290878.txt",
+    "blob_sha": "852dda7a6412518092af7ece10fa2c30f0a1866f",
+    "visibility": "unknown"
+  },
+  "notes": [
+    "仅写入结构索引和待核验字段，未复制原文长段落",
+    "不得跨书检索或把本候选晋级训练库"
+  ]
+}
