@@ -1,0 +1,31 @@
+{
+  "book_id": "FQ_7704292393465433150",
+  "threads": [
+    {
+      "foreshadow_id": "FQ_7704292393465433150_FS_001",
+      "planted_at": "book_intro",
+      "planted_content": "家人失踪与神秘势力线索",
+      "expected_function": "推动主角调查和冲突",
+      "resolved_at": null,
+      "resolution": null,
+      "status": "unresolved_pending_verification",
+      "source_refs": [
+        "book_intro"
+      ]
+    },
+    {
+      "foreshadow_id": "FQ_7704292393465433150_FS_002",
+      "planted_at": "book_intro",
+      "planted_content": "诡异复苏扩散",
+      "expected_function": "扩展世界危机",
+      "resolved_at": null,
+      "resolution": null,
+      "status": "ongoing_pending_verification",
+      "source_refs": [
+        "book_intro"
+      ]
+    }
+  ],
+  "verification_status": "pending",
+  "training_eligible": false
+}
