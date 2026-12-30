@@ -1,0 +1,40 @@
+{
+  "book_id": "FQ_7674518021515267134",
+  "status": "needs_review",
+  "training_eligible": false,
+  "items": [
+    {
+      "conflict_id": "FQ_7674518021515267134_CONFLICT_001",
+      "conflict_type": "catalog_chapter_count_outdated",
+      "description": "catalog_chapter_count_outdated: CSV declared 180 vs downloaded/header/parsed 182",
+      "severity": "medium",
+      "status": "needs_review",
+      "resolution": null,
+      "source_refs": [
+        "fulltext/female_ancient_古风世情/06_穿越春秋：公子夺我为姬_7674518021515267134.txt"
+      ]
+    },
+    {
+      "conflict_id": "FQ_7674518021515267134_CONFLICT_002",
+      "conflict_type": "downloaded_vs_declared",
+      "description": "downloaded_vs_declared: downloaded 182 vs CSV 180",
+      "severity": "medium",
+      "status": "needs_review",
+      "resolution": null,
+      "source_refs": [
+        "fulltext/female_ancient_古风世情/06_穿越春秋：公子夺我为姬_7674518021515267134.txt"
+      ]
+    },
+    {
+      "conflict_id": "FQ_7674518021515267134_CONFLICT_003",
+      "conflict_type": "character_count_method_conflict",
+      "description": "character_count_method_conflict: header 字数 310411 vs measured UTF-16 code-unit length 359281",
+      "severity": "medium",
+      "status": "needs_review",
+      "resolution": null,
+      "source_refs": [
+        "fulltext/female_ancient_古风世情/06_穿越春秋：公子夺我为姬_7674518021515267134.txt"
+      ]
+    }
+  ]
+}
