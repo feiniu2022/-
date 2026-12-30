@@ -1,0 +1,40 @@
+{
+  "book_id": "FQ_7711245305823366168",
+  "catalog_title": "穿书女频，冰山女总裁被我虐惨了",
+  "source_title": "穿书女频，冰山女总裁被我虐惨了",
+  "source_author": "别说读书太苦",
+  "declared_chapters_csv": 95,
+  "declared_chapters_header": 98,
+  "parsed_chapters": 98,
+  "processed_chapters": 98,
+  "failed_chapters": 0,
+  "duplicate_chapters": [],
+  "missing_chapters": [],
+  "declared_chars_csv": 259481,
+  "declared_chars_header": 222851,
+  "measured_chars": 259481,
+  "non_whitespace_chars": 228921,
+  "source_completion": "serial_snapshot",
+  "source_status": "连载",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "path": "fulltext/new_war_都市战神/01_穿书女频，冰山女总裁被我虐惨了_7711245305823366168.txt",
+    "ref": "main",
+    "source_blob_sha": "2625a75d3e5da165038777aa5b7f91b69cc63b40",
+    "summary_blob_sha": "09e2f514ba19f8898db5df3222f376e65b081cbe"
+  },
+  "metadata_conflicts": [
+    "catalog declared chapters 95 differs from TXT header 98 and parsed 98",
+    "TXT header declared chars 222851 differs from CSV declared chars 259481 and measured chars 259481"
+  ],
+  "title_aliases": [],
+  "parser_version": "heading_regex_v1",
+  "prompt_version": "structural-index-v1",
+  "semantic_status": "not_run",
+  "independent_verified": false,
+  "human_approved": false,
+  "training_eligible": false,
+  "rights_status": "source_license_requires_review",
+  "status": "completed_with_metadata_note_structural_only",
+  "source_read_coverage": 1
+}
