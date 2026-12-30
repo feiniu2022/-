@@ -1,26 +1,25 @@
 {
   "book_id": "FQ_7697291286692252697",
+  "title": "中奖一个亿，我回县城享受人生！",
+  "author": "会飞的猪zz",
   "genre": "都市脑洞",
-  "reader_promise": "待独立语义蒸馏与核验",
-  "core_premise": "待独立语义蒸馏与核验",
-  "protagonist_initial_state": "待独立语义蒸馏与核验",
-  "protagonist_final_state": "未知（连载快照，不推断结局）",
-  "main_conflict": "待独立语义蒸馏与核验",
-  "escalation_ladder": [],
-  "character_arcs": [],
-  "relationship_network": [],
-  "timeline_ref": "timelines/FQ_7697291286692252697/timeline.json",
-  "foreshadowing_ref": "foreshadowing/FQ_7697291286692252697/foreshadowing.json",
-  "payoff_patterns": [],
-  "emotion_curve": [],
-  "chapter_progression_rules": [],
-  "ending_hook_rules": [],
-  "abstract_style_rules": [],
-  "failure_patterns": [],
-  "generalizable_rules": [],
-  "source_coverage": 1,
-  "confidence": 0,
   "source_completion": "serial_snapshot",
-  "verification_status": "pending",
-  "training_eligible": false
+  "reader_promise": "待语义蒸馏；仅保留公开简介结构",
+  "core_premise": "待语义蒸馏（不复制正文）",
+  "chapters": 180,
+  "arcs": 18,
+  "source_coverage": 1,
+  "semantic_status": "not_run",
+  "training_eligible": false,
+  "source_refs": [
+    {
+      "path": "fulltext/read_urban_brain_都市脑洞/02_中奖一个亿，我回县城享受人生！_7697291286692252697.txt",
+      "sha": "b3f9abff81101af51698f64bb340bc37fee02a7f"
+    }
+  ],
+  "notes": [
+    "仅结构索引候选",
+    "未推断连载最终结局",
+    "未复制原文长段"
+  ]
 }
