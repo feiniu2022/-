@@ -1,0 +1,47 @@
+{
+  "book_id": "FQ_7601032456199736382",
+  "catalog_title": "必死反派的学院地下城生存指南",
+  "source_title": "她们黑化后，我还有活着的风险吗",
+  "title_aliases": [
+    "必死反派的学院地下城生存指南",
+    "她们黑化后，我还有活着的风险吗"
+  ],
+  "author": "黑暗加鲁鲁兽",
+  "genre": "西方奇幻",
+  "tags": [
+    "奇幻仙侠"
+  ],
+  "source_path": "fulltext/read_west_西方奇幻/08_必死反派的学院地下城生存指南_7601032456199736382.txt",
+  "source_blob_sha": "4564ebab1e34091cb53d095896f6159cac5f8503",
+  "source_ref": "feiniu2022/fanqie-novel-fulltext@main:fulltext/read_west_西方奇幻/08_必死反派的学院地下城生存指南_7601032456199736382.txt",
+  "declared_chapters_csv": 594,
+  "declared_chapters_header": 594,
+  "parsed_chapters": 592,
+  "unique_parsed_chapters": 591,
+  "processed_chapters": 592,
+  "failed_chapters": 0,
+  "missing_chapter_numbers": [
+    514,
+    547,
+    579
+  ],
+  "duplicate_chapter_numbers": [
+    {
+      "chapter_no": 3,
+      "occurrences": 2
+    }
+  ],
+  "declared_chars": 1365148,
+  "measured_chars": 1572564,
+  "non_whitespace_chars": 1398208,
+  "source_completion": "serial_snapshot",
+  "parser_version": "chapter-regex-v2",
+  "prompt_version": "structural-index-v1",
+  "method": "structural-index-only",
+  "semantic_status": "not_run",
+  "human_approved": false,
+  "training_eligible": false,
+  "status": "needs_review",
+  "source_coverage": 0.9966329966329966,
+  "updated_at": "2026-12-30T00:00:00Z"
+}
