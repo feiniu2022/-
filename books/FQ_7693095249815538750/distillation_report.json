@@ -1,0 +1,17 @@
+{
+  "book_id": "FQ_7693095249815538750",
+  "source_sha": "24502cca80816315b2d86ec2aa4be7d5a66f39c7",
+  "processed_chapters": 243,
+  "failed_chapters": 0,
+  "coverage": 1,
+  "artifact_count": 15,
+  "semantic_independent_verified": 0,
+  "human_approved": 0,
+  "training_eligible": false,
+  "notes": [
+    "章节卡为结构候选，语义字段待独立核验",
+    "正文标题与目录标题不同",
+    "CSV声明242章，正文解析243个物理章节"
+  ],
+  "status": "completed_with_metadata_note_structural_only"
+}
