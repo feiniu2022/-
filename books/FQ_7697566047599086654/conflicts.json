@@ -1,0 +1,16 @@
+{
+  "book_id": "FQ_7697566047599086654",
+  "items": [
+    {
+      "conflict_id": "FQ_7697566047599086654_META_001",
+      "conflict_type": "catalog_chapter_count_outdated",
+      "source_a": "CSV declared 208",
+      "source_b": "TXT header/strict parse 211",
+      "description": "CSV章节声明少于下载文本实际章节数",
+      "severity": "medium",
+      "status": "needs_review",
+      "resolution": null
+    }
+  ],
+  "status": "needs_review"
+}
