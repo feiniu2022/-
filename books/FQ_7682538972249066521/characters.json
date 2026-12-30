@@ -1,0 +1,35 @@
+{
+  "book_id": "FQ_7682538972249066521",
+  "source_sha": "3c2708ca22fdbf1d6263824975c92afb4b0088b7",
+  "characters": [
+    {
+      "character_id": "FQ_7682538972249066521_CHAR_001",
+      "name": "陆恒",
+      "role": "protagonist",
+      "goals": [
+        "恢复修为",
+        "掌握主动权"
+      ],
+      "fears": [
+        "修为和选择权再次被夺"
+      ],
+      "knowledge_scope": "仅按章节公开信息",
+      "state_changes": [],
+      "source_refs": [],
+      "confidence": 0.2
+    },
+    {
+      "character_id": "FQ_7682538972249066521_CHAR_002",
+      "name": "苏清雪",
+      "role": "opposition_or_relationship",
+      "goals": [
+        "摆脱婚约并维护家族利益"
+      ],
+      "knowledge_scope": "待核验",
+      "state_changes": [],
+      "source_refs": [],
+      "confidence": 0.2
+    }
+  ],
+  "status": "needs_review"
+}
