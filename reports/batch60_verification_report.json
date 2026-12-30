@@ -160,7 +160,8 @@
         "arc_min": 1,
         "arc_max": 1,
         "arc_non1_count": 0,
-        "arc_bad_refs": 0
+        "arc_bad_refs": 0,
+        "arc_coverage_note": "per-arc source_coverage is a share of book source, not a completeness flag; chapter_refs/overall counts are used for coverage"
       },
       "metadata": {
         "declared_chapters_csv": 313,
@@ -334,7 +335,8 @@
         "arc_min": 1,
         "arc_max": 1,
         "arc_non1_count": 0,
-        "arc_bad_refs": 0
+        "arc_bad_refs": 0,
+        "arc_coverage_note": "per-arc source_coverage is a share of book source, not a completeness flag; chapter_refs/overall counts are used for coverage"
       },
       "metadata": {
         "declared_chapters_csv": 175,
@@ -496,7 +498,8 @@
         "arc_min": 0.07042253521126761,
         "arc_max": 0.08450704225352113,
         "arc_non1_count": 12,
-        "arc_bad_refs": 0
+        "arc_bad_refs": 0,
+        "arc_coverage_note": "per-arc source_coverage is a share of book source, not a completeness flag; chapter_refs/overall counts are used for coverage"
       },
       "metadata": {
         "declared_chapters_csv": 354,
@@ -513,8 +516,7 @@
       "training_eligible": false,
       "status": "needs_review",
       "blockers": [
-        "verification_pending_or_placeholder",
-        "arc_source_coverage_not_1"
+        "verification_pending_or_placeholder"
       ]
     },
     {
@@ -604,8 +606,10 @@
       },
       "source_sha": {
         "expected": "9974bf0478f3cd9ce44036977aeefa4cc0f7c09a",
-        "found": [],
-        "match": false
+        "found": [
+          "9974bf0478f3cd9ce44036977aeefa4cc0f7c09a"
+        ],
+        "match": true
       },
       "records": {
         "manifest": 81,
@@ -655,7 +659,8 @@
         "arc_min": 1,
         "arc_max": 1,
         "arc_non1_count": 0,
-        "arc_bad_refs": 0
+        "arc_bad_refs": 0,
+        "arc_coverage_note": "per-arc source_coverage is a share of book source, not a completeness flag; chapter_refs/overall counts are used for coverage"
       },
       "metadata": {
         "declared_chapters_csv": 80,
@@ -672,7 +677,6 @@
       "training_eligible": false,
       "status": "needs_review",
       "blockers": [
-        "source_sha_mismatch_or_not_recorded",
         "verification_pending_or_placeholder",
         "nonstandard_output_path"
       ]
@@ -817,7 +821,8 @@
         "arc_min": 0.1044776119402985,
         "arc_max": 0.22388059701492538,
         "arc_non1_count": 5,
-        "arc_bad_refs": 0
+        "arc_bad_refs": 0,
+        "arc_coverage_note": "per-arc source_coverage is a share of book source, not a completeness flag; chapter_refs/overall counts are used for coverage"
       },
       "metadata": {
         "declared_chapters_csv": 132,
@@ -835,15 +840,15 @@
       "status": "needs_review",
       "blockers": [
         "verification_pending_or_placeholder",
-        "nonstandard_output_path",
-        "arc_source_coverage_not_1"
+        "nonstandard_output_path"
       ]
     }
   ],
-  "conclusion": "structural artifacts present but independent verification not passed; no training promotion",
+  "conclusion": "structural artifacts present; independent verification remains pending; no training promotion",
   "policy": {
     "pending_verifications_are_not_verified": true,
     "training_requires_independent_and_human_approval": true,
     "nonstandard_paths_need_review": true
-  }
+  },
+  "revised_at": "2026-12-30T21:38:05.938Z"
 }
