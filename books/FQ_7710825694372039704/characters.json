@@ -1,0 +1,45 @@
+{
+  "book_id": "FQ_7710825694372039704",
+  "status": "pending_independent_extraction",
+  "source_refs": [
+    {
+      "repo": "feiniu2022/fanqie-novel-fulltext",
+      "path": "fulltext/spirit_悬疑灵异/03_让你读高三，你把悬案全破了_7710825694372039704.txt",
+      "blob_sha": "4896b4b02ee40488910e39f9eb0305f0e66081fe"
+    }
+  ],
+  "characters": [
+    {
+      "character_id": "char_luyuan",
+      "name": "陆远",
+      "role": "主角",
+      "goals": [],
+      "fears": [],
+      "beliefs": [],
+      "misbeliefs": [],
+      "abilities": [],
+      "limitations": [],
+      "relationships": [],
+      "knowledge_scope": "待核验",
+      "state_changes": [],
+      "confidence": 0
+    },
+    {
+      "character_id": "char_linwan",
+      "name": "林晚",
+      "role": "重要关系角色",
+      "goals": [],
+      "fears": [],
+      "beliefs": [],
+      "misbeliefs": [],
+      "abilities": [],
+      "limitations": [],
+      "relationships": [],
+      "knowledge_scope": "待核验",
+      "state_changes": [],
+      "confidence": 0
+    }
+  ],
+  "structural_index_only": true,
+  "training_eligible": false
+}
