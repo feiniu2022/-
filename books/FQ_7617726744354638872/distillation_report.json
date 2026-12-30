@@ -1,0 +1,29 @@
+{
+  "book_id": "FQ_7617726744354638872",
+  "title": "高冷剑尊我不要，反手睡了他的剑",
+  "author": "今天也没吃饱",
+  "generated_at": "2026-12-30",
+  "branch": "batch59-book04-20261230",
+  "source_blob_sha": "7e40a7b784b637c4dcfd830096dcef736423e716",
+  "source_chars": 417162,
+  "parsed_chapters": 168,
+  "processed_chapters": 168,
+  "failed_chapters": 0,
+  "chapter_coverage": 1,
+  "arc_count": 6,
+  "artifact_count": 15,
+  "semantic_status": "not_run",
+  "verification_status": "pending",
+  "training_eligible": false,
+  "status": "completed_with_metadata_note_structural_only",
+  "metadata_conflicts": [
+    "CSV declared 166 vs downloaded/header/strict parsed 168",
+    "header declared chars 350144 vs measured source chars 417162"
+  ],
+  "failures": [],
+  "raw_text_included": false,
+  "cross_book_contamination": false,
+  "notes": [
+    "结构索引已覆盖全部168章；章节卡15项字段均待语义蒸馏/独立核验。"
+  ]
+}
