@@ -1,0 +1,163 @@
+[
+  {
+    "book_id": "FQ_7678270580621052953",
+    "character_id": "FQ_7678270580621052953_CHAR_001",
+    "name": "许仙",
+    "role": "protagonist",
+    "goals": [
+      "以医术与修行取得主动权，在妖乱人间中承担救人与斩妖的双重压力。"
+    ],
+    "fears": [
+      "未知威胁与能力边界（需章节核验）"
+    ],
+    "beliefs": [
+      "行动与选择可换取主动权"
+    ],
+    "misbeliefs": [],
+    "abilities": [],
+    "limitations": [
+      "信息不完全、关系约束与能力代价"
+    ],
+    "relationships": [],
+    "knowledge_scope": "character_visible_when_introduced",
+    "state_changes": [
+      {
+        "chapter_id": "FQ_7678270580621052953_CH_0001",
+        "change": "该角色在目标、关系或可用资源上发生局部变化。"
+      },
+      {
+        "chapter_id": "FQ_7678270580621052953_CH_0106",
+        "change": "该角色在目标、关系或可用资源上发生局部变化。"
+      }
+    ],
+    "source_refs": [
+      "FQ_7678270580621052953_CH_0001",
+      "FQ_7678270580621052953_CH_0002",
+      "FQ_7678270580621052953_CH_0003",
+      "FQ_7678270580621052953_CH_0004",
+      "FQ_7678270580621052953_CH_0005",
+      "FQ_7678270580621052953_CH_0006",
+      "FQ_7678270580621052953_CH_0007",
+      "FQ_7678270580621052953_CH_0008"
+    ],
+    "confidence": 0.62
+  },
+  {
+    "book_id": "FQ_7678270580621052953",
+    "character_id": "FQ_7678270580621052953_CHAR_002",
+    "name": "白素贞",
+    "role": "ally/relationship",
+    "goals": [
+      "与主角的情感、信任和人妖边界影响主线选择。"
+    ],
+    "fears": [
+      "未知威胁与能力边界（需章节核验）"
+    ],
+    "beliefs": [
+      "行动与选择可换取主动权"
+    ],
+    "misbeliefs": [],
+    "abilities": [],
+    "limitations": [
+      "信息不完全、关系约束与能力代价"
+    ],
+    "relationships": [],
+    "knowledge_scope": "character_visible_when_introduced",
+    "state_changes": [],
+    "source_refs": [
+      "FQ_7678270580621052953_CH_0001",
+      "FQ_7678270580621052953_CH_0002",
+      "FQ_7678270580621052953_CH_0007",
+      "FQ_7678270580621052953_CH_0010",
+      "FQ_7678270580621052953_CH_0079",
+      "FQ_7678270580621052953_CH_0093",
+      "FQ_7678270580621052953_CH_0105",
+      "FQ_7678270580621052953_CH_0106"
+    ],
+    "confidence": 0.62
+  },
+  {
+    "book_id": "FQ_7678270580621052953",
+    "character_id": "FQ_7678270580621052953_CHAR_003",
+    "name": "小青",
+    "role": "ally/companion",
+    "goals": [
+      "作为关系线和行动线中的同伴，承担协助与制造反差的功能。"
+    ],
+    "fears": [
+      "未知威胁与能力边界（需章节核验）"
+    ],
+    "beliefs": [
+      "行动与选择可换取主动权"
+    ],
+    "misbeliefs": [],
+    "abilities": [],
+    "limitations": [
+      "信息不完全、关系约束与能力代价"
+    ],
+    "relationships": [],
+    "knowledge_scope": "character_visible_when_introduced",
+    "state_changes": [],
+    "source_refs": [
+      "FQ_7678270580621052953_CH_0002",
+      "FQ_7678270580621052953_CH_0105",
+      "FQ_7678270580621052953_CH_0109"
+    ],
+    "confidence": 0.62
+  },
+  {
+    "book_id": "FQ_7678270580621052953",
+    "character_id": "FQ_7678270580621052953_CHAR_004",
+    "name": "法海",
+    "role": "antagonist/orthodox_force",
+    "goals": [
+      "代表正统秩序或僧门力量，与主角的人间选择形成压力。"
+    ],
+    "fears": [
+      "未知威胁与能力边界（需章节核验）"
+    ],
+    "beliefs": [
+      "行动与选择可换取主动权"
+    ],
+    "misbeliefs": [],
+    "abilities": [],
+    "limitations": [
+      "信息不完全、关系约束与能力代价"
+    ],
+    "relationships": [],
+    "knowledge_scope": "character_visible_when_introduced",
+    "state_changes": [],
+    "source_refs": [
+      "FQ_7678270580621052953_CH_0002",
+      "FQ_7678270580621052953_CH_0106"
+    ],
+    "confidence": 0.62
+  },
+  {
+    "book_id": "FQ_7678270580621052953",
+    "character_id": "FQ_7678270580621052953_CHAR_005",
+    "name": "黑山老妖",
+    "role": "antagonist/supernatural_force",
+    "goals": [
+      "代表更高层妖魔威胁，推动冲突升级。"
+    ],
+    "fears": [
+      "未知威胁与能力边界（需章节核验）"
+    ],
+    "beliefs": [
+      "行动与选择可换取主动权"
+    ],
+    "misbeliefs": [],
+    "abilities": [],
+    "limitations": [
+      "信息不完全、关系约束与能力代价"
+    ],
+    "relationships": [],
+    "knowledge_scope": "character_visible_when_introduced",
+    "state_changes": [],
+    "source_refs": [
+      "FQ_7678270580621052953_CH_0011"
+    ],
+    "confidence": 0.62
+  }
+]
