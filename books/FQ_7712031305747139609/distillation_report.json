@@ -1,0 +1,38 @@
+{
+  "schema_version": "batch34.distillation_report.v1",
+  "book_id": "FQ_7712031305747139609",
+  "title": "童话世界的国王",
+  "branch": "batch34-book03-20261230",
+  "source_blob_sha": "a71be44af46308efa7c8eb795e423d6759c53667",
+  "source_chars": 216895,
+  "declared_chapters_csv": 81,
+  "declared_chapters_header": 85,
+  "parsed_chapters": 85,
+  "processed_chapters": 85,
+  "verified_chapters": 0,
+  "failed_chapters": 0,
+  "missing_chapter_numbers": [],
+  "duplicate_chapter_numbers": [],
+  "chapter_coverage": 1,
+  "stage_count": 5,
+  "semantic_model_calls": 0,
+  "independent_review_calls": 0,
+  "human_approval": false,
+  "rights_status": "source_license_requires_review",
+  "training_eligible": false,
+  "final_status": "completed_with_metadata_note",
+  "output_paths": [
+    "books/FQ_7712031305747139609/manifest.json",
+    "books/FQ_7712031305747139609/identity_validation.json",
+    "books/FQ_7712031305747139609/chapter_cards.jsonl",
+    "books/FQ_7712031305747139609/stage_cards.jsonl",
+    "books/FQ_7712031305747139609/story_dna.json",
+    "books/FQ_7712031305747139609/checkpoint.json",
+    "books/FQ_7712031305747139609/metadata_audit.json",
+    "books/FQ_7712031305747139609/distillation_report.json"
+  ],
+  "notes": [
+    "完成的是结构索引候选，不是语义蒸馏或训练晋级；需独立核验和用户批准。",
+    "连载快照，不推断最终结局。"
+  ]
+}
