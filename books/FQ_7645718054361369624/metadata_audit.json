@@ -1,0 +1,27 @@
+{
+  "book_id": "FQ_7645718054361369624",
+  "catalog_title": "小美男穿书百合文，这下可惨了",
+  "source_title": "小美男穿书百合文，这下可惨了",
+  "author": "雪花花飘走啦",
+  "source_path": "fulltext/new_urban_daily_都市日常/05_小美男穿书百合文，这下可惨了_7645718054361369624.txt",
+  "source_blob_sha": "31d7484d6f40decd5d97bc7a05ff4b0518469943",
+  "declared_chapters_csv": 60,
+  "declared_chapters_header": 61,
+  "parsed_chapters": 61,
+  "processed_chapters": 61,
+  "failed_chapters": 0,
+  "unique_chapter_numbers": 61,
+  "duplicate_chapter_numbers": [],
+  "missing_chapter_numbers": [],
+  "source_chars": 191859,
+  "non_whitespace_chars": 165879,
+  "status": "completed_with_metadata_note_structural_only",
+  "semantic_status": "not_run",
+  "training_eligible": false,
+  "metadata_conflicts": [
+    "CSV declared 60 vs TXT header/strict parsed 61",
+    "TXT header declared_chars=162089 vs repository measured source_chars=191859",
+    "Source title has alias in introduction: 小男娘穿书百合文，这下可惨了"
+  ],
+  "source_completion": "serial_snapshot"
+}
