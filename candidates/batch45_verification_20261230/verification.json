@@ -2,7 +2,7 @@
   "batch_id": "batch45",
   "verifier": "independent_structural_verifier",
   "verifier_version": "v1",
-  "verified_at": "2026-12-30T10:52:00Z",
+  "verified_at": "2026-12-30T11:30:00Z",
   "source_policy": "结构蒸馏候选，不复制原文；training_eligible=false",
   "assignments": [
     {
@@ -78,10 +78,33 @@
       "slot": "book03",
       "book_id": "FQ_7650159645603941438",
       "title": "高考出分前一晚，兑换北大录取书",
-      "branch": "batch45-book03-20261230",
-      "status": "pending",
+      "branch": "batch45-book03-retry-20261230",
+      "status": "needs_revision",
       "reason": "branch/artifact not visible at verification time",
-      "training_eligible": false
+      "training_eligible": false,
+      "branch_head": "160b63707e7c09b5589ab1a2f3033324f6ce731c",
+      "source_path": "fulltext/read_urban_brain_都市脑洞/10_高考出分前一晚，兑换北大录取书_7650159645603941438.txt",
+      "source_blob_sha": "1fdfe6928926820d20c889c54d8d1edb899e1b2c",
+      "source_sha_match": true,
+      "parsed_chapters": 429,
+      "processed_chapters": 429,
+      "failed_chapters": 0,
+      "chapter_manifest_count": 429,
+      "chapter_card_count": 429,
+      "chapter_verification_count": 429,
+      "verified_chapters": 0,
+      "chapter_coverage": 1,
+      "arc_card_count": 15,
+      "duplicate_chapter_numbers": [],
+      "missing_chapter_numbers": [],
+      "metadata_conflicts": [
+        "title_alias: catalog title differs from TXT header; retained dual title"
+      ],
+      "missing_standard_files": [],
+      "book_id_isolation": true,
+      "semantic_status": "not_run",
+      "human_approval": "pending",
+      "verification_note": "all 429 verification records are needs_revision; no verified chapters"
     },
     {
       "slot": "book04",
@@ -153,19 +176,19 @@
   ],
   "summary": {
     "assigned_books": 5,
-    "submitted_books": 4,
+    "submitted_books": 5,
     "structurally_verified": 1,
-    "needs_revision": 1,
+    "needs_revision": 2,
     "needs_review": 2,
-    "pending": 1,
+    "pending": 0,
     "failures": 0,
-    "physical_chapter_cards_checked": 1509,
-    "physical_chapter_cards_expected": 1509,
-    "source_sha_matches": 4,
+    "physical_chapter_cards_checked": 1938,
+    "physical_chapter_cards_expected": 1938,
+    "source_sha_matches": 5,
     "source_sha_mismatches": 0,
     "missing_standard_file_sets": 0,
-    "book_id_isolation": "pass_for_4_submitted_books",
+    "book_id_isolation": "pass_for_5_submitted_books",
     "training_eligible": 0
   },
-  "acceptance": "书01仅可标记结构核验通过且带元数据备注；书02/05不得标记completed。所有书不进入训练库，须经过语义核验与人工批准。"
+  "acceptance": "书01仅可标记结构核验通过且带元数据备注；书02/书03不得标记completed，书04/书05保持needs_review。所有书不进入训练库，须经过语义核验与人工批准。"
 }
