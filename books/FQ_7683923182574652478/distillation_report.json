@@ -1,0 +1,18 @@
+{
+  "book_id": "FQ_7683923182574652478",
+  "status": "completed_structural_candidate",
+  "source_blob_sha": "8dc24d30d475b142e9c82730454a373895d24716",
+  "parsed_chapters": 336,
+  "processed_chapters": 336,
+  "failed_chapters": 0,
+  "arc_count": 12,
+  "source_chars": 954996,
+  "model_calls": 0,
+  "semantic_review": "not_run",
+  "independent_review": false,
+  "human_approved": false,
+  "training_eligible": false,
+  "notes": [
+    "本次为结构索引候选，未调用外部模型；标题与CSV存在别名；连载快照，不推断最终结局"
+  ]
+}
