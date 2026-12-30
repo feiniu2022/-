@@ -1,0 +1,60 @@
+{
+  "book_id": "FQ_7716785982929914904",
+  "title": "星际领主：开局签到一艘护卫舰",
+  "author": "今年一定行",
+  "genre": "科幻末世",
+  "tags": [
+    "星际",
+    "系统",
+    "领地经营",
+    "签到"
+  ],
+  "source_completion": "serial_snapshot",
+  "source_refs": [
+    {
+      "path": "fulltext/new_science_科幻末世/09_星际领主：开局签到一艘护卫舰_7716785982929914904.txt",
+      "source_blob_sha": "bf0ade8e5cb1159b5bc4f077e010be85ce4f05d3"
+    }
+  ],
+  "core_premise_abstract": "破产贵族继承边境殖民星并借持续签到获得舰船与资源，逐步经营领地并应对外部威胁。",
+  "reader_promise_abstract": "以资源成长、领地经营和舰队升级驱动的轻松星际开拓。",
+  "protagonist_initial_state": "继承破产家族与高负债边境封地",
+  "protagonist_final_state": null,
+  "main_conflict_abstract": "边境领地的生存与发展受到财政、运输、海盗和帝国权力等多重压力。",
+  "world_rules": [
+    "帝国贵族封地制度",
+    "签到奖励机制",
+    "星际舰船与资源等级"
+  ],
+  "escalation_ladder": [
+    "接管封地",
+    "恢复民生与生产",
+    "组建舰队",
+    "应对海盗/外部势力"
+  ],
+  "major_character_arcs": [],
+  "relationship_network": [],
+  "timeline_summary": null,
+  "foreshadowing_system": null,
+  "payoff_cycle": null,
+  "emotion_curve": null,
+  "chapter_progression_patterns": [
+    "每章围绕签到/资源或领地问题推进"
+  ],
+  "ending_hook_patterns": [
+    "以新威胁、资源目标或领地任务推动后续"
+  ],
+  "style_profile_abstract": [
+    "轻松经营+系统数值+舰队升级"
+  ],
+  "failure_patterns": [
+    "尚未进行语义审计"
+  ],
+  "generalizable_rules": [
+    "每章候选需经来源核验；不得将结构索引当成语义事实"
+  ],
+  "source_coverage": 1,
+  "confidence": 0.35,
+  "status": "structural_candidate",
+  "training_eligible": false
+}
