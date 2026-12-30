@@ -1,0 +1,108 @@
+{
+  "batch_id": "batch20-20261230",
+  "verification_version": "independent-coverage-v1",
+  "generated_at": "2026-12-30T09:25:00+08:00",
+  "review_scope": "source/metadata/coverage/book_id isolation only; no semantic quality claim",
+  "totals": {
+    "books": 5,
+    "structural_candidates": 5,
+    "parked_books": 0,
+    "physical_chapters": 589,
+    "unique_chapters": 589,
+    "processed_chapters": 589,
+    "failed_chapters": 0,
+    "source_coverage": 1,
+    "training_eligible_books": 0
+  },
+  "books": [
+    {
+      "book_id": "FQ_7544744808741358617",
+      "title": "盗墓：保持优雅就无敌",
+      "status": "completed_with_metadata_note_structural_only",
+      "physical_chapters": 113,
+      "unique_chapters": 113,
+      "processed_chapters": 113,
+      "failed_chapters": 0,
+      "arc_count": 6,
+      "missing_chapters": [],
+      "duplicate_chapters": [],
+      "metadata_conflicts": [
+        "CSV declared 111 vs strict parsed/TXT header 113"
+      ],
+      "source_blob_sha": "3078494aba32c10c835917bf66843d7d66e1441f",
+      "training_eligible": false
+    },
+    {
+      "book_id": "FQ_7705411586952793113",
+      "title": "穿越百年，异世界被上交了？",
+      "status": "completed_with_metadata_note_structural_only",
+      "physical_chapters": 136,
+      "unique_chapters": 136,
+      "processed_chapters": 136,
+      "failed_chapters": 0,
+      "arc_count": 14,
+      "missing_chapters": [],
+      "duplicate_chapters": [],
+      "metadata_conflicts": [
+        "CSV declared 134 vs TXT header 136"
+      ],
+      "source_blob_sha": "c69595f40cd55f972f73545db9954533d8bd363d",
+      "source_completion": "serial_snapshot",
+      "training_eligible": false
+    },
+    {
+      "book_id": "FQ_7700721850770279449",
+      "title": "武道通神：功法必生神级词条",
+      "status": "completed_with_metadata_note_structural_only",
+      "physical_chapters": 136,
+      "unique_chapters": 136,
+      "processed_chapters": 136,
+      "failed_chapters": 0,
+      "arc_count": 14,
+      "missing_chapters": [],
+      "duplicate_chapters": [],
+      "metadata_conflicts": [
+        "CSV declared 134 vs TXT header/strict parsed 136"
+      ],
+      "source_blob_sha": "5d4ba6d79615328a5b08b5eba6f331d203b47345",
+      "source_completion": "serial_snapshot",
+      "training_eligible": false
+    },
+    {
+      "book_id": "FQ_7701559306092563481",
+      "title": "化龙后，被女帝捡回圣地了",
+      "status": "completed_structural_index_only",
+      "physical_chapters": 74,
+      "unique_chapters": 74,
+      "processed_chapters": 74,
+      "failed_chapters": 0,
+      "arc_count": 8,
+      "missing_chapters": [],
+      "duplicate_chapters": [],
+      "metadata_conflicts": [],
+      "source_blob_sha": "ce383c7e84f338d0a63545248899526964f75167",
+      "source_completion": "serial_snapshot",
+      "training_eligible": false
+    },
+    {
+      "book_id": "FQ_7702056474968591422",
+      "title": "词条模拟：开局获得雨中君子！",
+      "status": "completed_with_metadata_note_structural_only",
+      "physical_chapters": 130,
+      "unique_chapters": 130,
+      "processed_chapters": 130,
+      "failed_chapters": 0,
+      "arc_count": 7,
+      "missing_chapters": [],
+      "duplicate_chapters": [],
+      "metadata_conflicts": [],
+      "source_blob_sha": "b7cdb157c90ecb3bc4ce20cbacd1ad04c22b7ca1",
+      "source_completion": "serial_snapshot",
+      "training_eligible": false
+    }
+  ],
+  "notes": [
+    "所有结果是结构候选，未运行语义蒸馏、独立质量核验或人审晋级。",
+    "不把结构候选写入训练库；不复制原文长段；不推断连载结局。"
+  ]
+}
