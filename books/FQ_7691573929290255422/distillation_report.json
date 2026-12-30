@@ -1,0 +1,18 @@
+{
+  "book_id": "FQ_7691573929290255422",
+  "total_chapters": 256,
+  "processed_chapters": 256,
+  "failed_chapters": 0,
+  "coverage": 1,
+  "arc_count": 9,
+  "source_sha": "f858a311bdbe5b280d3f93ee69709da3b080cc38",
+  "semantic_verified": 0,
+  "human_approved": 0,
+  "training_eligible": false,
+  "status": "completed_with_metadata_note_structural_only",
+  "notes": [
+    "CSV/正文章节数需保留审计",
+    "章节号存在重复物理章节",
+    "章节卡是结构候选，核验状态pending"
+  ]
+}
