@@ -1,0 +1,58 @@
+{
+  "book_id": "FQ_7613355241370553406",
+  "title": "我是皇帝我怕谁？",
+  "source_title": "我是皇帝我怕谁？",
+  "author": "鸢尾鸟1",
+  "source_path": "fulltext/warspy_抗战谍战/02_我是皇帝我怕谁？_7613355241370553406.txt",
+  "source_blob_sha": "c6c3a026881449212314e54972505a863ba862bb",
+  "source_repo": "feiniu2022/fanqie-novel-fulltext",
+  "source_completion": "serial_snapshot",
+  "captured_date": "2026-12-30",
+  "parser_version": "batch42-heading-v1",
+  "prompt_version": "batch42-structural-v1",
+  "method": "structural-index-only",
+  "semantic_status": "not_run",
+  "independent_verification": false,
+  "human_approval": false,
+  "training_eligible": false,
+  "status": "completed_with_metadata_note",
+  "structural_only": true,
+  "chapter_count": 735,
+  "chapter_card_count": 735,
+  "arc_count": 25,
+  "source_coverage": 1,
+  "duplicate_chapter_numbers": [],
+  "missing_chapter_numbers": [],
+  "metadata_conflicts": [
+    {
+      "type": "catalog_chapter_count_outdated",
+      "declared_csv": 733,
+      "parsed": 735
+    },
+    {
+      "type": "character_count_method_conflict",
+      "declared_chars": 1613751,
+      "measured_chars": 1839600,
+      "non_whitespace_chars": 1655079
+    }
+  ],
+  "output_files": [
+    "distillation_workspace/books/FQ_7613355241370553406/book_manifest.json",
+    "distillation_workspace/books/FQ_7613355241370553406/chapter_manifest.jsonl",
+    "distillation_workspace/books/FQ_7613355241370553406/chapter_cards.jsonl",
+    "distillation_workspace/books/FQ_7613355241370553406/arc_cards.json",
+    "distillation_workspace/books/FQ_7613355241370553406/story_dna.json",
+    "distillation_workspace/books/FQ_7613355241370553406/book_summary.json",
+    "distillation_workspace/books/FQ_7613355241370553406/characters.json",
+    "distillation_workspace/books/FQ_7613355241370553406/timeline.json",
+    "distillation_workspace/books/FQ_7613355241370553406/foreshadowing.json",
+    "distillation_workspace/books/FQ_7613355241370553406/conflicts.json",
+    "distillation_workspace/books/FQ_7613355241370553406/style_profile.json",
+    "distillation_workspace/books/FQ_7613355241370553406/metadata_audit.json"
+  ],
+  "notes": [
+    "No raw prose copied.",
+    "No semantic model call performed.",
+    "Not eligible for training until independent verification and human approval."
+  ]
+}
