@@ -1,0 +1,37 @@
+{
+  "book_id": "FQ_7624396974661307417",
+  "title": "诡异降临，我提前获得选择系统",
+  "source_blob_sha": "1edce2aa3d078808df4378d3b6a23532fce0c6eb",
+  "chapters": {
+    "declared": 143,
+    "parsed": 143,
+    "indexed": 143,
+    "failed": 0,
+    "coverage": 1
+  },
+  "arcs": {
+    "count": 5,
+    "coverage": 1
+  },
+  "source_chars": {
+    "header": 299656,
+    "measured": 366549,
+    "inventory": 366549
+  },
+  "metadata_conflicts": [
+    "title_alias: filename/catalog title differs from TXT header title",
+    "declared_chars_header_vs_measured_chars: 299656 vs 366549"
+  ],
+  "semantic_model_calls": 0,
+  "independent_verification": "pending",
+  "human_approval": false,
+  "training_eligible": false,
+  "rights_review_required": true,
+  "status": "completed_with_metadata_note",
+  "limitations": [
+    "仅完成无模型结构索引与章节边界卡；chapter_goal等语义字段为空",
+    "TXT标题与文件名为别名关系，字数声明与测量值不一致",
+    "连载文本不得推断最终结局"
+  ],
+  "version": "batch23-book01-20261230-v1"
+}
