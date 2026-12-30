@@ -1,0 +1,40 @@
+{
+  "book_id": "FQ_7697566047599086654",
+  "title": "崩铁：寰宇最坚定命途行者",
+  "source_blob_sha": "f75f5d20b086db0e59e18da1d81ccaf102628ca1",
+  "source_path": "fulltext/anime_动漫衍生/05_崩铁：寰宇最坚定命途行者_7697566047599086654.txt",
+  "declared_chapters_csv": 208,
+  "declared_chapters_downloaded": 211,
+  "parsed_chapters": 211,
+  "processed_chapters": 211,
+  "failed_chapters": 0,
+  "chapter_coverage": 1,
+  "arc_count": 22,
+  "chapter_cards": 211,
+  "verifications": 211,
+  "verification_status": "pending_all",
+  "conflicts": [
+    "CSV chapter count 208 vs source/header/parsed 211"
+  ],
+  "output_files": [
+    "README.md",
+    "book_manifest.json",
+    "chapter_manifest.jsonl",
+    "chapter_cards.jsonl",
+    "chapter_verifications.jsonl",
+    "metadata_audit.json",
+    "characters.json",
+    "timeline.json",
+    "foreshadowing.json",
+    "conflicts.json",
+    "arc_cards.json",
+    "story_dna.json",
+    "book_summary.json",
+    "distillation_report.json",
+    "style_profile.json"
+  ],
+  "status": "completed_with_metadata_note_structural_only",
+  "training_eligible": false,
+  "semantic_verified_chapters": 0,
+  "human_approved": false
+}
