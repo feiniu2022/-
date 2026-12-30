@@ -1,0 +1,20 @@
+{
+  "book_id": "FQ_6795361988357655565",
+  "title": "战神奶爸",
+  "source_title": "战神出狱",
+  "source_ref": "feiniu2022/fanqie-novel-fulltext/fulltext/high_martial_高武世界/09_战神奶爸_6795361988357655565.txt",
+  "source_blob_sha": "83d7fe6306e8ec8487f31fb5c461264dd48615be",
+  "prompt_version": "v1.0-structural-distill-20261230",
+  "parser_version": "chapter_regex_v1",
+  "generated_at": "2026-12-30T00:00:00Z",
+  "training_eligible": false,
+  "semantic_coverage": 0,
+  "style_profile": null,
+  "abstract_observations": [
+    "仅保存题材元数据和章节标题索引，不保存原文段落"
+  ],
+  "forbidden_rules": [
+    "不得把本书原文或独特对白写入通用规则"
+  ],
+  "confidence": 0.2
+}

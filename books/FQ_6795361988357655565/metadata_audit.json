@@ -1,0 +1,52 @@
+{
+  "book_id": "FQ_6795361988357655565",
+  "title": "战神奶爸",
+  "source_title": "战神出狱",
+  "source_ref": "feiniu2022/fanqie-novel-fulltext/fulltext/high_martial_高武世界/09_战神奶爸_6795361988357655565.txt",
+  "source_blob_sha": "83d7fe6306e8ec8487f31fb5c461264dd48615be",
+  "prompt_version": "v1.0-structural-distill-20261230",
+  "parser_version": "chapter_regex_v1",
+  "generated_at": "2026-12-30T00:00:00Z",
+  "training_eligible": false,
+  "semantic_coverage": 0,
+  "file_name": "09_战神奶爸_6795361988357655565.txt",
+  "source_completion": "complete",
+  "declared_chapters_csv": 1237,
+  "declared_chapters_header": 30,
+  "parsed_chapters": 1236,
+  "processed_chapters": 1236,
+  "failed_chapters": 0,
+  "skipped_chapters": 0,
+  "duplicate_chapter_numbers": [],
+  "missing_chapter_numbers": [],
+  "declared_chars": 3591635,
+  "measured_chars": 3591635,
+  "non_whitespace_chars": 3122115,
+  "chapter_coverage": 1,
+  "metadata_conflicts": [
+    {
+      "type": "title_conflict",
+      "catalog_title": "战神奶爸",
+      "source_title": "战神出狱",
+      "status": "needs_review",
+      "resolution": "用户允许仅书名变更继续蒸馏；未取得别名证明，保留冲突记录"
+    },
+    {
+      "type": "catalog_chapter_count_outdated",
+      "declared_chapters_csv": 1237,
+      "declared_chapters_header": 30,
+      "parsed_chapters": 1236,
+      "status": "needs_review",
+      "resolution": "以正文实际解析的1236章作为处理范围，保留声明值"
+    }
+  ],
+  "status": "completed_with_metadata_note",
+  "extraction_mode": "structural_index_only",
+  "identity_status": "title_alias_candidate",
+  "source_sha256_or_blob_sha": "83d7fe6306e8ec8487f31fb5c461264dd48615be",
+  "notes": [
+    "正文首行书名为战神出狱，目录/任务名为战神奶爸；按书名改名候选处理。",
+    "文件头章节字段30与CSV声明1237不一致；正文连续识别到1236章。",
+    "本批仅建立结构索引，不将推测写入训练库。"
+  ]
+}
