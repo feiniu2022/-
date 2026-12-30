@@ -1,0 +1,37 @@
+{
+  "book_id": "FQ_7662321215717002264",
+  "events": [
+    {
+      "event_id": "E001",
+      "event_time": "opening",
+      "event_description": "主角在游戏化西幻世界确认自身反派身份与能力限制",
+      "chapter_refs": [
+        "FQ_7662321215717002264_CH_0001",
+        "FQ_7662321215717002264_CH_0002"
+      ],
+      "confidence": 0.5
+    },
+    {
+      "event_id": "E002",
+      "event_time": "early_serial",
+      "event_description": "复制高价值词条并建立情绪/关系资源循环",
+      "chapter_refs": [
+        "FQ_7662321215717002264_CH_0001",
+        "FQ_7662321215717002264_CH_0002",
+        "FQ_7662321215717002264_CH_0003"
+      ],
+      "confidence": 0.4
+    },
+    {
+      "event_id": "E003",
+      "event_time": "serial_snapshot",
+      "event_description": "学院与阵营冲突扩展为群体对抗",
+      "chapter_refs": [
+        "FQ_7662321215717002264_CH_0357",
+        "FQ_7662321215717002264_CH_0358",
+        "FQ_7662321215717002264_CH_0359"
+      ],
+      "confidence": 0.35
+    }
+  ]
+}

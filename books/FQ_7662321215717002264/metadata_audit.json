@@ -1,0 +1,24 @@
+{
+  "catalog_title": "魔女金词条？我反派先薅为敬！",
+  "source_title": "让你刷词条！凤傲天修罗场什么鬼",
+  "author": "南安很难安",
+  "declared_chapters": 359,
+  "parsed_chapters": 359,
+  "processed_chapters": 359,
+  "failed_chapters": 0,
+  "declared_chars": 795620,
+  "measured_chars": 988584,
+  "non_whitespace_chars": 815452,
+  "metadata_conflicts": [
+    {
+      "type": "title_conflict",
+      "filename_title": "魔女金词条？我反派先薅为敬！",
+      "header_title": "让你刷词条！凤傲天修罗场什么鬼",
+      "resolution": "same book_id; retained header as source title and filename as alias",
+      "status": "resolved_alias"
+    }
+  ],
+  "source_completion": "serial_snapshot",
+  "training_eligible": false,
+  "status": "completed_with_metadata_note"
+}

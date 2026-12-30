@@ -1,0 +1,48 @@
+{
+  "book_id": "FQ_7662321215717002264",
+  "title": "魔女金词条？我反派先薅为敬！",
+  "source_blob_sha": "b4b3a9f3dbb41c82ca79309430ff96d70166dc83",
+  "source_bytes": 2748665,
+  "declared_chapters": 359,
+  "parsed_chapters": 359,
+  "processed_chapters": 359,
+  "failed_chapters": 0,
+  "skipped_chapters": 0,
+  "unique_chapters": 358,
+  "duplicate_chapter_numbers": [
+    357
+  ],
+  "missing_chapter_numbers": [],
+  "arc_count": 12,
+  "source_coverage": 1,
+  "metadata_conflicts": [
+    {
+      "type": "title_conflict",
+      "filename_title": "魔女金词条？我反派先薅为敬！",
+      "header_title": "让你刷词条！凤傲天修罗场什么鬼",
+      "resolution": "same book_id; retained header as source title and filename as alias",
+      "status": "resolved_alias"
+    }
+  ],
+  "artifact_files": [
+    "README.md",
+    "book_manifest.json",
+    "book_summary.json",
+    "arc_cards.json",
+    "chapter_cards.jsonl",
+    "chapter_manifest.jsonl",
+    "chapter_verifications.jsonl",
+    "characters.json",
+    "chunk_manifest.jsonl",
+    "conflicts.json",
+    "distillation_report.json",
+    "foreshadowing.json",
+    "metadata_audit.json",
+    "story_dna.json",
+    "style_profile.json",
+    "timeline.json"
+  ],
+  "status": "completed_with_metadata_note",
+  "verification_status": "pending_independent_verification",
+  "training_eligible": false
+}

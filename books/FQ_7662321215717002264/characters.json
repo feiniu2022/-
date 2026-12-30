@@ -1,0 +1,85 @@
+{
+  "book_id": "FQ_7662321215717002264",
+  "characters": [
+    {
+      "character_id": "CHAR_LINEN",
+      "name": "林恩",
+      "role": "protagonist",
+      "goals": [
+        "改写炮灰命运",
+        "获取能力与行动自由"
+      ],
+      "knowledge_scope": "作者/读者可见信息以章节核验为准",
+      "source_refs": [
+        {
+          "chapter_id": "FQ_7662321215717002264_CH_0001"
+        }
+      ]
+    },
+    {
+      "character_id": "CHAR_LILIAN",
+      "name": "莉莉安",
+      "role": "key_character",
+      "goals": [
+        "生存、成长、关系回报"
+      ],
+      "source_refs": [
+        {
+          "chapter_id": "FQ_7662321215717002264_CH_0001"
+        }
+      ]
+    },
+    {
+      "character_id": "CHAR_ANNA",
+      "name": "安娜",
+      "role": "key_character",
+      "goals": [
+        "竞争、验证能力、阵营目标"
+      ],
+      "source_refs": [
+        {
+          "chapter_id": "FQ_7662321215717002264_CH_0356"
+        }
+      ]
+    },
+    {
+      "character_id": "CHAR_AILIN",
+      "name": "艾琳",
+      "role": "key_character",
+      "goals": [
+        "探索、协作、完成任务"
+      ],
+      "source_refs": [
+        {
+          "chapter_id": "FQ_7662321215717002264_CH_0358"
+        }
+      ]
+    },
+    {
+      "character_id": "CHAR_WEILUONIKA",
+      "name": "维罗妮卡",
+      "role": "key_character",
+      "goals": [
+        "阵营胜利、关系竞争"
+      ],
+      "source_refs": [
+        {
+          "chapter_id": "FQ_7662321215717002264_CH_0357"
+        }
+      ]
+    },
+    {
+      "character_id": "CHAR_SAINA",
+      "name": "赛娜",
+      "role": "supporting",
+      "goals": [
+        "训练与秩序"
+      ],
+      "source_refs": [
+        {
+          "chapter_id": "FQ_7662321215717002264_CH_0001"
+        }
+      ]
+    }
+  ]
+}
