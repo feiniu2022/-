@@ -4,19 +4,13 @@
     {
       "conflict_id": "FQ_7504433474799946776_CONFLICT_1",
       "type": "catalog_chapter_count_outdated",
+      "declared_chapters_csv": 131,
       "declared_chapters_header": 134,
-      "parsed_chapters": 132,
+      "parsed_chapters": 134,
       "status": "needs_review"
     },
     {
       "conflict_id": "FQ_7504433474799946776_CONFLICT_2",
-      "type": "catalog_chapter_count_outdated",
-      "declared_chapters_csv": 131,
-      "parsed_chapters": 132,
-      "status": "needs_review"
-    },
-    {
-      "conflict_id": "FQ_7504433474799946776_CONFLICT_3",
       "type": "character_count_method_conflict",
       "declared_chars_csv": 356893,
       "declared_chars_header": 294189,
@@ -25,9 +19,10 @@
       "status": "needs_review"
     },
     {
-      "conflict_id": "FQ_7504433474799946776_CONFLICT_4",
-      "type": "missing_chapter_number",
-      "values": [
+      "conflict_id": "FQ_7504433474799946776_CONFLICT_3",
+      "type": "parser_missed_chapter",
+      "description": "two chapter headings omit the 章 suffix but are line-anchored and recoverable",
+      "chapter_numbers": [
         117,
         124
       ],
