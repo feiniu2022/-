@@ -1,0 +1,32 @@
+{
+  "book_id": "FQ_7708114408697777177",
+  "book_title": "开局架空班主任，你管这叫八岁？",
+  "generated_at": "2026-12-30",
+  "source_blob_sha": "58192b0340521e0bb96fe1b4e2376c528ea3365e",
+  "parser_version": "anchored_chapter_heading_v1",
+  "prompt_version": "structural-index-v1",
+  "total_chapters": 105,
+  "processed_chapters": 105,
+  "failed_chapters": 0,
+  "coverage": 1,
+  "stage_cards": 11,
+  "source_completion": "serial_snapshot",
+  "metadata_conflicts": [
+    {
+      "type": "catalog_chapter_count_outdated",
+      "declared": 103,
+      "parsed": 105
+    },
+    {
+      "type": "character_count_method_conflict",
+      "declared_chars_header": 257727,
+      "declared_chars_csv": 317893,
+      "measured_chars": 317893
+    }
+  ],
+  "semantic_model_calls": 0,
+  "semantic_review": "not_run",
+  "training_eligible": false,
+  "final_status": "completed_with_metadata_note",
+  "output_type": "structural_candidate"
+}
