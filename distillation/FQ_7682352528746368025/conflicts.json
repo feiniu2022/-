@@ -1,0 +1,22 @@
+{
+  "book_id": "FQ_7682352528746368025",
+  "conflicts": [
+    {
+      "type": "catalog_chapter_count_outdated",
+      "declared_chapters_csv": 80,
+      "declared_chapters_header": 81,
+      "parsed_chapters": 81,
+      "severity": "medium",
+      "status": "needs_review"
+    },
+    {
+      "type": "character_count_method_conflict",
+      "declared_chars": 230548,
+      "measured_chars": 258792,
+      "non_whitespace_chars": 235139,
+      "severity": "low",
+      "status": "needs_review"
+    }
+  ],
+  "status": "needs_review"
+}
