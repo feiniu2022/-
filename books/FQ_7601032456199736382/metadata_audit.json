@@ -49,5 +49,6 @@
   "training_eligible": false,
   "status": "needs_review",
   "source_sha256": "4564ebab1e34091cb53d095896f6159cac5f8503",
-  "title_alias_resolution": "正文title作为source_title，文件名作为catalog alias；保留冲突供核验"
+  "title_alias_resolution": "正文title作为source_title，文件名作为catalog alias；保留冲突供核验",
+  "training": false
 }
