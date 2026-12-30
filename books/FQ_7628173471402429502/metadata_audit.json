@@ -1,0 +1,32 @@
+{
+  "book_id": "FQ_7628173471402429502",
+  "catalog_title": "全民游戏：我的装备都是概念系",
+  "source_title": "全民游戏：左手数值，右手机制！",
+  "author": "秋天一条鱼",
+  "declared_chapters_csv": 628,
+  "declared_chapters_header": 630,
+  "parsed_chapters": 630,
+  "processed_chapters": 630,
+  "failed_chapters": 0,
+  "declared_chars": 1321767,
+  "declared_chars_csv": 1557273,
+  "measured_chars": 1557273,
+  "non_whitespace_chars": 1355276,
+  "metadata_conflicts": [
+    "catalog_title_differs_from_source_header",
+    "declared_chapters_csv_differs_from_parsed",
+    "duplicate_title_body_headings_for_chapters_1_and_5",
+    "header_char_count_differs_from_measured"
+  ],
+  "duplicate_heading_numbers": [
+    1,
+    5
+  ],
+  "missing_chapter_numbers": [],
+  "source_completion": "serial_snapshot",
+  "training_eligible": false,
+  "status": "completed_with_metadata_note",
+  "source_sha": "9817b89e79807f298b6444fd7a0fedf9d1a86949",
+  "identity_note": "目录书名与正文书名不同，按内容和book_id作为同一来源别名处理",
+  "semantic_status": "not_run"
+}
