@@ -1,0 +1,23 @@
+{
+  "book_id": "FQ_7691036846716881944",
+  "report_type": "full_book_structural_distillation",
+  "generated_at": "2026-12-31T04:58:00+08:00",
+  "chapters": {
+    "parsed": 233,
+    "processed": 233,
+    "failed": 0,
+    "coverage": 1
+  },
+  "arcs": 8,
+  "artifacts_standard": 15,
+  "metadata_conflicts": [
+    "title_conflict",
+    "catalog_chapter_count_outdated",
+    "duplicate_chapter_number"
+  ],
+  "semantic_verification": "pending",
+  "independent_verified": false,
+  "human_approved": false,
+  "training_eligible": false,
+  "status": "completed_with_metadata_note_structural_only"
+}

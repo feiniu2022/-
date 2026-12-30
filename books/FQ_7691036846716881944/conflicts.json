@@ -1,0 +1,16 @@
+{
+  "book_id": "FQ_7691036846716881944",
+  "conflicts": [
+    {
+      "conflict_id": "C001",
+      "conflict_type": "metadata",
+      "source_a": "CSV",
+      "source_b": "TXT",
+      "description": "CSV声明231章，正文下载233章且解析233章；章号232重复，最大章号232。",
+      "severity": "medium",
+      "status": "needs_review",
+      "resolution": null
+    }
+  ],
+  "status": "needs_review"
+}
