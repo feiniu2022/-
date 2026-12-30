@@ -1,0 +1,40 @@
+{
+  "book_id": "FQ_7678244803783429144",
+  "title": "我那柔弱可欺的夫君竟是大魔头？",
+  "source_title": "夫君的尾巴今夜又在偷偷蹭我",
+  "author": "奔跑的桃子",
+  "source_path": "fulltext/female_fantasy_玄幻言情/03_我那柔弱可欺的夫君竟是大魔头？_7678244803783429144.txt",
+  "source_blob_sha": "7d70e186c5162337a44b11deba96f7659b4f17ae",
+  "parser_version": "chapter-heading-v1",
+  "prompt_version": "distill-v1.0",
+  "captured_date": "2026-12-30",
+  "source_completion": "complete",
+  "catalog_title": "我那柔弱可欺的夫君竟是大魔头？",
+  "source_author": "奔跑的桃子",
+  "declared_chapters_csv": 195,
+  "declared_chapters_header": 195,
+  "parsed_chapters": 195,
+  "processed_chapters": 195,
+  "failed_chapters": 0,
+  "declared_chars": 464944,
+  "measured_chars": 537850,
+  "non_whitespace_chars": 475107,
+  "metadata_conflicts": [
+    {
+      "type": "title_conflict",
+      "catalog_title": "我那柔弱可欺的夫君竟是大魔头？",
+      "source_title": "夫君的尾巴今夜又在偷偷蹭我",
+      "resolution": "content/header title retained; catalog title retained as alias; user-approved renamed-source continuation",
+      "status": "not_blocking",
+      "source_refs": [
+        "fulltext/female_fantasy_玄幻言情/03_我那柔弱可欺的夫君竟是大魔头？_7678244803783429144.txt"
+      ]
+    }
+  ],
+  "training_eligible": false,
+  "status": "completed_with_metadata_note",
+  "notes": [
+    "Header title differs from catalog title; treated as renamed/alias source per instruction.",
+    "No chapter count conflict: header and CSV both 195; parser found 195."
+  ]
+}
