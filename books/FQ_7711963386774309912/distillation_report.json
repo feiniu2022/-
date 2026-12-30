@@ -4,7 +4,7 @@
   "run_date": "2026-12-30",
   "source_blob_sha": "14c4d913aa170c2ccf521f6868d11331bfb1bcb4",
   "source_path": "fulltext/new_farming_都市种田/03_穿越六十年代成为老登的悠闲生活_7711963386774309912.txt",
-  "status": "completed_with_metadata_note",
+  "status": "needs_review",
   "distillation_mode": "structural_index_only",
   "semantic_status": "not_run",
   "total_chapters": 107,
@@ -31,6 +31,7 @@
   "rights_status": "source_license_requires_review",
   "training_eligible": false,
   "notes": [
-    "仅生成章节/阶段结构索引与元数据审计，未调用语义蒸馏模型；章节号按卷内重置处理；连载快照未推断结局。"
+    "存在卷内章节号重复/缺失（第45章重复，第21/47章缺失）；物理章节已全覆盖，但需人工确认编号。",
+    "仅生成章节/阶段结构索引与元数据审计，未调用语义蒸馏模型；连载快照未推断结局。"
   ]
 }
