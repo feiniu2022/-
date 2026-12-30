@@ -1,0 +1,42 @@
+{
+  "book_id": "FQ_7697667630110362686",
+  "title": "穿越乱世，每天刷新十精兵！",
+  "source_blob_sha": "950947161346be0bfeae1bea598f63b22e9bbf33",
+  "chapters_total": 196,
+  "chapters_processed": 196,
+  "chapters_verified": 0,
+  "chapters_failed": 0,
+  "chapter_coverage": 1,
+  "arc_count": 7,
+  "structural_cards": true,
+  "semantic_distillation": false,
+  "independent_verification": false,
+  "training_eligible": false,
+  "metadata_conflicts": [
+    {
+      "type": "title_conflict",
+      "catalog_title": "穿越乱世，每天刷新十精兵！",
+      "source_title": "乱世？跟我的十万背嵬军说去吧",
+      "resolution": "保留目录标题与正文书名；book_id和作者一致，允许结构蒸馏，训练资格关闭",
+      "status": "needs_review"
+    }
+  ],
+  "status": "completed_with_metadata_note_structural_only",
+  "output_paths": [
+    "books/FQ_7697667630110362686/README.md",
+    "books/FQ_7697667630110362686/book_manifest.json",
+    "books/FQ_7697667630110362686/chapter_manifest.jsonl",
+    "books/FQ_7697667630110362686/chapter_cards.jsonl",
+    "books/FQ_7697667630110362686/chapter_verifications.jsonl",
+    "books/FQ_7697667630110362686/metadata_audit.json",
+    "books/FQ_7697667630110362686/characters.json",
+    "books/FQ_7697667630110362686/timeline.json",
+    "books/FQ_7697667630110362686/foreshadowing.json",
+    "books/FQ_7697667630110362686/conflicts.json",
+    "books/FQ_7697667630110362686/arc_cards.json",
+    "books/FQ_7697667630110362686/story_dna.json",
+    "books/FQ_7697667630110362686/book_summary.json",
+    "books/FQ_7697667630110362686/distillation_report.json",
+    "books/FQ_7697667630110362686/style_profile.json"
+  ]
+}
