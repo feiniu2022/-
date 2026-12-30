@@ -1,0 +1,24 @@
+{
+  "book_id": "FQ_7714354034458512408",
+  "items": [
+    {
+      "conflict_id": "FQ_7714354034458512408_CONFLICT_001",
+      "type": "declared_chars_vs_measured_chars",
+      "description": "CSV/正文头与实测字段不一致",
+      "status": "needs_review",
+      "resolution": null,
+      "source_refs": [
+        {
+          "path": "download_summary.csv",
+          "ref": "main"
+        },
+        {
+          "path": "fulltext/new_urban_daily_都市日常/07_疯了吧！我三个校花室友都不正常_7714354034458512408.txt",
+          "ref": "main",
+          "blob_sha": "aaf0680e0e2b261bb5c5a20831551ea0f55ae5d5"
+        }
+      ]
+    }
+  ],
+  "source_blob_sha": "aaf0680e0e2b261bb5c5a20831551ea0f55ae5d5"
+}
