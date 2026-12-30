@@ -1,0 +1,49 @@
+{
+  "book_id": "FQ_7713221071826078745",
+  "title": "巫师世界：荒淫贵族熟练度无限肝",
+  "author": "辣椒巫妖",
+  "source_completion": "serial_snapshot",
+  "core_premise": "穿越者成为西方奇幻世界的贵族继承人，借助熟练度/系统与工程知识，在超凡与领地经营环境中逐步扩张。",
+  "reader_promise": [
+    "系统成长",
+    "贵族领地经营",
+    "西方奇幻超凡探索",
+    "异族与位面冲突"
+  ],
+  "protagonist_initial_state": "贵族继承人，具备前世工程知识与初始身份资源，超凡能力尚在成长。",
+  "protagonist_final_state": null,
+  "main_conflict": "领地生存与资源扩张和超凡势力/家族冲突并行推进。",
+  "world_rules": [
+    "熟练度/技能成长",
+    "超凡血脉与法术",
+    "贵族领地秩序",
+    "地下/位面环境"
+  ],
+  "escalation_path": [
+    "身份与领地危机",
+    "猎巫与技能获取",
+    "资源/生产体系建设",
+    "地下世界与异族冲突",
+    "后续超凡扩张（未由快照证明）"
+  ],
+  "arc_count": 3,
+  "chapter_count": 75,
+  "source_coverage": 1,
+  "structural_patterns": [
+    "章节标题多为冲突或系统钩子",
+    "行动与技能升级信号频繁交替",
+    "领地经营、家族关系和超凡探索交织"
+  ],
+  "style_rules": [
+    "仅保存抽象统计，未保存原文句段",
+    "不得直接复用原文独特表达"
+  ],
+  "failure_modes": [
+    "未独立验证章节目标/主动选择/代价",
+    "连载快照不能推断终局",
+    "元数据字数口径不一致"
+  ],
+  "confidence": 0.55,
+  "training_eligible": false,
+  "semantic_verification": "pending_independent_verifier"
+}
