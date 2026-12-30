@@ -1,0 +1,26 @@
+{
+  "book_id": "FQ_7659323411990055960",
+  "status": "needs_review",
+  "structural_only": true,
+  "semantic_status": "not_run",
+  "chapters_physical": 414,
+  "chapters_unique": 414,
+  "failed_chapters": 0,
+  "arc_count": 14,
+  "source_coverage": 1,
+  "metadata_conflicts": [
+    {
+      "type": "title_conflict",
+      "catalog_title": "北平37：从抽到警局到拥兵百万",
+      "source_title": "抗战你一警察局长咋成战区司令了"
+    }
+  ],
+  "source_blob_sha": "85f9010902859ed663b481f454c6298b850f7bda",
+  "standard_artifacts": 15,
+  "training_eligible": false,
+  "notes": [
+    "源书名与目录书名不一致",
+    "未复制原文段落或对白",
+    "等待独立核验"
+  ]
+}

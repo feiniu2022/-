@@ -1,0 +1,25 @@
+{
+  "catalog_title": "北平37：从抽到警局到拥兵百万",
+  "source_title": "抗战你一警察局长咋成战区司令了",
+  "author": "土豆勇者",
+  "declared_chapters": 414,
+  "parsed_chapters": 414,
+  "processed_chapters": 414,
+  "failed_chapters": 0,
+  "declared_chars": 978949,
+  "measured_chars": 1136333,
+  "non_whitespace_chars": 1003984,
+  "metadata_conflicts": [
+    {
+      "type": "title_conflict",
+      "catalog_title": "北平37：从抽到警局到拥兵百万",
+      "source_title": "抗战你一警察局长咋成战区司令了"
+    }
+  ],
+  "source_completion": "serial_snapshot",
+  "training_eligible": false,
+  "status": "needs_review",
+  "source_blob_sha": "85f9010902859ed663b481f454c6298b850f7bda",
+  "parser_version": "heading-regex-v2",
+  "prompt_version": "structural-distill-v1"
+}
