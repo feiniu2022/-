@@ -1,0 +1,22 @@
+{
+  "book_id": "FQ_7693955238708923417",
+  "chapter_id": "FQ_7693955238708923417_CH_0057",
+  "status": "pending",
+  "checks": {
+    "chapter_match": "pending",
+    "choice_supported": "pending",
+    "gain_cost_supported": "pending",
+    "state_supported": "pending",
+    "foreshadowing_supported": "pending",
+    "ending_supported": "pending",
+    "cross_book_contamination": "not_detected_by_structure"
+  },
+  "source_refs": [
+    {
+      "chapter_id": "FQ_7693955238708923417_CH_0057"
+    }
+  ],
+  "confidence": 0,
+  "semantic_review_required": true,
+  "training_eligible": false
+}

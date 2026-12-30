@@ -1,0 +1,27 @@
+{
+  "book_id": "FQ_7693955238708923417",
+  "title": "出狱即战神我带十三死囚横扫边境",
+  "source_completion": "serial_snapshot",
+  "core_premise": "结构候选：围绕重刑犯突击队与边境任务展开的战神题材",
+  "reader_promise": "高压任务、团队磨合与阶段性反击",
+  "protagonist_initial_state": "出狱后被重新召回任务体系",
+  "main_conflict": "团队任务与外部武装组织的持续对抗",
+  "escalation_ladder": [
+    "召集队伍",
+    "训练磨合",
+    "阶段任务",
+    "敌对势力升级",
+    "后续任务"
+  ],
+  "chapter_progression_rules": [
+    "每章记录目标、阻力、选择、结果、代价和下一压力"
+  ],
+  "ending_rules": [
+    "不推断连载结局"
+  ],
+  "source_coverage": 1,
+  "confidence": 0.35,
+  "training_eligible": false,
+  "semantic_review_required": true,
+  "version": "batch51-v1"
+}
