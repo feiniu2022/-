@@ -1,0 +1,27 @@
+{
+  "book_id": "FQ_7683726538491087897",
+  "source_sha": "202eaa3dac2af6bac7de6a32644b1d8cd77316fc",
+  "conflicts": [
+    {
+      "conflict_id": "FQ_7683726538491087897_CONFLICT_001",
+      "conflict_type": "title_conflict",
+      "source_a": "filename/catalog:火影：从九尾之夜开始开挂",
+      "source_b": "TXT header:火影：我靠摸尸横推忍界",
+      "description": "文件名书名与TXT头书名不同，可能是改名/别名；内容源SHA一致，保留别名关系。",
+      "severity": "medium",
+      "status": "needs_review",
+      "resolution": null
+    },
+    {
+      "conflict_id": "FQ_7683726538491087897_CONFLICT_002",
+      "conflict_type": "character_count_method_conflict",
+      "source_a": "metadata",
+      "source_b": "source",
+      "description": "声明字数与实测口径不同，保留三种统计。",
+      "severity": "low",
+      "status": "needs_review",
+      "resolution": null
+    }
+  ],
+  "training_eligible": false
+}
