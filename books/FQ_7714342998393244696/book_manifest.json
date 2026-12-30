@@ -1,0 +1,52 @@
+{
+  "book_id": "FQ_7714342998393244696",
+  "catalog_title": "你一个县局刑警，凭啥专破悬案？",
+  "source_title": "你一个县局刑警，凭啥专破悬案？",
+  "source_author": "初秋微寒",
+  "source_repo": "feiniu2022/fanqie-novel-fulltext",
+  "source_path": "fulltext/new_spirit_悬疑灵异/01_你一个县局刑警，凭啥专破悬案？_7714342998393244696.txt",
+  "source_blob_sha": "c9857913068a89ea6973675fff842f4c5dfcd71a",
+  "declared_chapters_csv": 58,
+  "declared_chapters_downloaded": 60,
+  "declared_chapters_header": 60,
+  "parsed_chapters": 60,
+  "processed_chapters": 60,
+  "failed_chapters": 0,
+  "skipped_chapters": 0,
+  "duplicate_chapter_numbers": [],
+  "missing_chapter_numbers": [],
+  "declared_chars": 207197,
+  "measured_chars": 207197,
+  "non_whitespace_chars": 174888,
+  "source_completion": "serial_snapshot",
+  "metadata_conflicts": [
+    {
+      "type": "catalog_chapter_count_outdated",
+      "declared_csv": 58,
+      "declared_downloaded": 60,
+      "parsed": 60,
+      "impact": "目录声明少于正文解析；以正文解析60章作为结构索引，保留原声明。"
+    }
+  ],
+  "rights_status": "source_license_requires_review",
+  "training_eligible": false,
+  "status": "completed_with_metadata_note_structural_only",
+  "semantic_status": "not_run",
+  "created_at": "2026-12-30",
+  "file_hash_source_blob": "c9857913068a89ea6973675fff842f4c5dfcd71a",
+  "parser_version": "chapter-regex-v1",
+  "prompt_version": "structural-index-v1",
+  "arc_count": 3,
+  "source_chars": 207197,
+  "distilled_chars": 0,
+  "output_files": [
+    "book_manifest.json",
+    "chapter_manifest.jsonl",
+    "chapter_cards.jsonl",
+    "arc_cards.json",
+    "story_dna.json",
+    "metadata_audit.json",
+    "distillation_report.json",
+    "README.md"
+  ]
+}
