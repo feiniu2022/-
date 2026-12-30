@@ -1,0 +1,44 @@
+{
+  "book_id": "FQ_7623384483550465049",
+  "catalog_title": "恶役领主只想洗白上岸",
+  "source_title": "反派刻板标签？拐跑公主后登顶！",
+  "source_title_from_filename": "恶役领主只想洗白上岸",
+  "author": "狐望星",
+  "source_author": "狐望星",
+  "declared_chapters_csv": 237,
+  "declared_chapters_header": 238,
+  "parsed_chapters": 238,
+  "processed_chapters": 238,
+  "failed_chapters": 0,
+  "skipped_chapters": 0,
+  "duplicate_chapter_numbers": [],
+  "missing_chapter_numbers": [],
+  "declared_chars_csv": 622942,
+  "declared_chars_header": 495576,
+  "measured_chars": 622942,
+  "non_whitespace_chars": 511820,
+  "metadata_conflicts": [
+    {
+      "type": "title_conflict",
+      "catalog_title": "恶役领主只想洗白上岸",
+      "source_title": "反派刻板标签？拐跑公主后登顶！",
+      "resolution": "保留来源正文标题；按用户规则视为可能改名，暂不隔离"
+    },
+    {
+      "type": "catalog_chapter_count_outdated",
+      "declared_chapters_csv": 237,
+      "parsed_chapters": 238,
+      "resolution": "以正文实际解析238章为处理数量，保留CSV旧值"
+    }
+  ],
+  "source_completion": "serial_snapshot",
+  "parser_version": "batch43-structural-v1",
+  "prompt_version": "structural-index-only-v1",
+  "status": "completed_with_metadata_note_structural_only",
+  "training_eligible": false,
+  "rights_status": "source_license_requires_review",
+  "semantic_reviewed": false,
+  "independent_verification": false,
+  "human_approved": false,
+  "source_blob_sha": "816cead001496f7ce9686002e0a104e28dfdae2b"
+}
