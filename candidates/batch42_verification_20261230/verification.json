@@ -1,7 +1,7 @@
 {
   "batch_id": "batch42-20261230",
   "verification_scope": "read-only structural audit of five submitted branches; no semantic model calls and no raw fulltext copied",
-  "status": "completed_structural_audit_with_needs_review",
+  "status": "completed_structural_audit_with_three_needs_review",
   "verified_at": "2026-12-30",
   "branches": {
     "book01": "batch42-book01-20261230",
@@ -271,8 +271,8 @@
     "books_submitted": 5,
     "books_structurally_audited": 5,
     "books_complete_metadata_note": 2,
-    "books_needing_review": 2,
-    "books_with_numbering_or_coverage_issues": 2,
+    "books_needing_review": 3,
+    "books_with_numbering_or_coverage_issues": 3,
     "source_sha_matches": 5,
     "source_sha_mismatches": 0,
     "standard_file_complete_books": 5,
