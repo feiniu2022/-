@@ -1,0 +1,22 @@
+{
+  "book_id": "FQ_7714532845057756222",
+  "items": [
+    {
+      "conflict_id": "FQ_7714532845057756222_CONFLICT_001",
+      "type": "catalog_chapter_count_outdated",
+      "declared": 114,
+      "parsed": 115,
+      "status": "needs_review",
+      "resolution": null,
+      "source_refs": [
+        {
+          "repository": "feiniu2022/fanqie-novel-fulltext",
+          "source_path": "fulltext/history_历史古代/04_大明：进京赶考，朱元璋竟是我哥_7714532845057756222.txt",
+          "source_ref": "main",
+          "source_blob_sha": "aa51c3add2a6a08c0911d6e41a0d1a8043d441fb"
+        }
+      ]
+    }
+  ],
+  "semantic_status": "not_run"
+}
