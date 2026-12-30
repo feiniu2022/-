@@ -1,0 +1,23 @@
+{
+  "book_id": "FQ_7024903102301998111",
+  "catalog_title": "尸生子，鬼抬棺",
+  "source_title": "地府叫我小先生",
+  "author": "界玉",
+  "source_repo": "feiniu2022/fanqie-novel-fulltext",
+  "source_path": "fulltext/spirit_悬疑灵异/08_尸生子，鬼抬棺_7024903102301998111.txt",
+  "source_blob_sha": "344d78e96c33969e4b2cfa3623fb4d436b9a174a",
+  "declared_chapters_csv": 2300,
+  "declared_chapters_header": 431,
+  "parsed_chapters": null,
+  "processed_chapters": 0,
+  "failed_chapters": 0,
+  "metadata_conflicts": [
+    "catalog_title_vs_source_title",
+    "catalog_chapter_count_vs_header",
+    "source_fulltext_not_materialized"
+  ],
+  "source_completion": "unknown",
+  "status": "parked_metadata_conflict",
+  "training_eligible": false,
+  "notes": "完整文件读取在当前GitHub连接中Transport closed；只读取了头部和前200行，未推断全书章节数，不生成伪章节卡。"
+}
