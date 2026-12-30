@@ -1,0 +1,34 @@
+{
+  "book_id": "FQ_7624396974661307417",
+  "catalog_title": "诡异降临，我提前获得选择系统",
+  "source_title_from_filename": "诡异降临，我提前获得选择系统",
+  "source_title_from_header": "诡异降临：开局十六选八",
+  "source_author": "三金暴走",
+  "source_status": "连载",
+  "declared_chapters_header": 143,
+  "parsed_chapters": 143,
+  "processed_chapters": 143,
+  "failed_chapters": 0,
+  "source_chars_header": 299656,
+  "measured_chars": 366549,
+  "source_chars_inventory": 366549,
+  "non_whitespace_chars": null,
+  "title_alias": true,
+  "metadata_conflicts": [
+    "title_alias: filename/catalog title differs from TXT header title",
+    "declared_chars_header_vs_measured_chars: 299656 vs 366549"
+  ],
+  "source_completion": "serial_snapshot",
+  "source_blob_sha": "1edce2aa3d078808df4378d3b6a23532fce0c6eb",
+  "parser_version": "line-range-indexer-v1",
+  "prompt_version": "batch23-book01-20261230-v1",
+  "semantic_status": "not_run",
+  "source_coverage": 1,
+  "training_eligible": false,
+  "rights_status": "source_license_requires_review",
+  "rights_review_required": true,
+  "status": "completed_with_metadata_note",
+  "notes": [
+    "所有143个正文章节标题连续、无重复、无缺号；当前仅完成结构索引，未运行模型语义蒸馏或独立核验。"
+  ]
+}
