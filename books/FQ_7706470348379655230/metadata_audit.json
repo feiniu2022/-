@@ -1,0 +1,41 @@
+{
+  "book_id": "FQ_7706470348379655230",
+  "catalog_title": "开局诡宅，我被乘客当成厉诡",
+  "source_title": "诡域出租，我是副本原住民",
+  "author": "一一五七",
+  "declared_chapters_csv": 128,
+  "declared_chapters_header": 128,
+  "parsed_chapters": 128,
+  "processed_chapters": 128,
+  "failed_chapters": 0,
+  "declared_chars": 386583,
+  "measured_chars": 421490,
+  "non_whitespace_chars": 393569,
+  "metadata_conflicts": [
+    {
+      "type": "title_conflict",
+      "catalog_title": "开局诡宅，我被乘客当成厉诡",
+      "source_title": "诡域出租，我是副本原住民",
+      "resolution": "保留两者；按正文头部标题作为source_title，目录标题作为catalog_title；用户允许改名继续蒸馏",
+      "status": "metadata_note"
+    },
+    {
+      "type": "character_count_method_conflict",
+      "declared_chars": 386583,
+      "measured_chars": 421490,
+      "non_whitespace_chars": 393569,
+      "resolution": "分别保存声明值与实测值",
+      "status": "metadata_note"
+    }
+  ],
+  "source_completion": "serial_snapshot",
+  "training_eligible": false,
+  "status": "completed_with_metadata_note",
+  "verification_status": "pending",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/mystery_brain_悬疑脑洞/06_开局诡宅，我被乘客当成厉诡_7706470348379655230.txt",
+    "blob_sha": "b667bb35c4c950f609c1b42ca0654c8d386c2e64"
+  }
+}
