@@ -1,0 +1,36 @@
+{
+  "book_id": "FQ_7678270580621052953",
+  "source_sha": "f093a88935fc627ed838d94d8845f701dd43da0b",
+  "source_path": "fulltext/oriental_东方玄幻/10_我，许仙，誓要成仙！_7678270580621052953.txt",
+  "source_completion": "serial_snapshot",
+  "parsed_chapters": 109,
+  "processed_chapters": 109,
+  "verified_chapters": 0,
+  "failed_chapters": 0,
+  "chapter_coverage": 1,
+  "arc_count": 4,
+  "source_chars": 369969,
+  "non_whitespace_chars": 315433,
+  "output_files": [
+    "book_manifest.json",
+    "chapter_manifest.jsonl",
+    "chapter_cards.jsonl",
+    "chapter_verifications.jsonl",
+    "arc_cards.json",
+    "book_summary.json",
+    "story_dna.json",
+    "characters.json",
+    "timeline.json",
+    "foreshadowing.json",
+    "conflicts.json",
+    "style_profile.json",
+    "distillation_report.json"
+  ],
+  "analysis_status": "source_grounded_structural_candidate",
+  "independent_verification": "pending",
+  "training_eligible": false,
+  "notes": [
+    "仅保留结构、策略、事实和抽象规则，不保存原文长段落。",
+    "章节语义字段为结构候选，等待独立核验与人工批准。"
+  ]
+}
