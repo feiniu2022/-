@@ -17,7 +17,21 @@
     "conflicts.json",
     "style_profile.json"
   ],
-  "files_written": [],
+  "files_written": [
+    "books/FQ_7698643158439054360/book_manifest.json",
+    "books/FQ_7698643158439054360/chapter_manifest.jsonl",
+    "books/FQ_7698643158439054360/chapter_cards.jsonl",
+    "books/FQ_7698643158439054360/arc_cards.json",
+    "books/FQ_7698643158439054360/story_dna.json",
+    "books/FQ_7698643158439054360/metadata_audit.json",
+    "books/FQ_7698643158439054360/distillation_report.json",
+    "books/FQ_7698643158439054360/characters.json",
+    "books/FQ_7698643158439054360/timeline.json",
+    "books/FQ_7698643158439054360/foreshadowing.json",
+    "books/FQ_7698643158439054360/conflicts.json",
+    "books/FQ_7698643158439054360/style_profile.json",
+    "books/FQ_7698643158439054360/README.md"
+  ],
   "parsed_chapters": 142,
   "processed_chapters": 142,
   "failed_chapters": 0,
