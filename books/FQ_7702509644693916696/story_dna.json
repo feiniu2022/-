@@ -1,0 +1,37 @@
+{
+  "book_id": "FQ_7702509644693916696",
+  "source_refs": [
+    {
+      "repository": "feiniu2022/fanqie-novel-fulltext",
+      "ref": "main",
+      "path": "fulltext/anime_动漫衍生/02_火影：从成为辉夜大儿子开始_7702509644693916696.txt",
+      "blob_sha": "3dcc08bb12e516a0e31c2a5ba192f072aca11820"
+    }
+  ],
+  "source_completion": "serial_snapshot",
+  "core_selling_point": null,
+  "reader_promise": null,
+  "protagonist_initial_state": null,
+  "protagonist_terminal_state": null,
+  "main_conflict": null,
+  "world_rules": [],
+  "ability_or_resource_system": [],
+  "escalation_ladder": [],
+  "character_arcs": [],
+  "relationship_network": [],
+  "timeline_ref": "pending",
+  "foreshadowing_ref": "pending",
+  "payoff_loop": null,
+  "emotion_curve": null,
+  "chapter_progression_rules": null,
+  "ending_hook_rules": null,
+  "abstract_style_rules": [],
+  "failure_modes": [
+    "尚未进行语义蒸馏"
+  ],
+  "generalizable_rules": [],
+  "source_coverage": 1,
+  "confidence": 0,
+  "status": "pending_semantic_extraction",
+  "training_eligible": false
+}
