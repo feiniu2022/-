@@ -1,0 +1,38 @@
+{
+  "book_id": "FQ_7714353665435241497",
+  "title": "年代：一秒钟一美元，美利坚神豪",
+  "author": "抗战民兵",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/new_farming_都市种田/01_年代：一秒钟一美元，美利坚神豪_7714353665435241497.txt",
+    "blob_sha": "f6a13537f5783b2dc58ba0258a2b3b90e8b64e50"
+  },
+  "parsed_chapters": 84,
+  "processed_chapters": 84,
+  "verified_chapters": 0,
+  "failed_chapters": 0,
+  "chapter_coverage": 1,
+  "source_coverage": 1,
+  "arc_count": 3,
+  "metadata_conflict_count": 1,
+  "conflicts": [
+    {
+      "type": "character_count_method_conflict",
+      "field": "declared_chars_header_vs_measured_chars",
+      "declared_chars_header": 182160,
+      "measured_chars": 224568,
+      "description": "正文头部声明字数与UTF-8文本字符计数不同，保留两者，不据此判定缺章"
+    }
+  ],
+  "model_calls": 0,
+  "distillation_mode": "structural_index_only_title_derived",
+  "verification_status": "pending",
+  "semantic_verified": false,
+  "human_approved": false,
+  "training_eligible": false,
+  "status": "needs_review",
+  "notes": [
+    "No long raw prose copied; semantic fields intentionally blank pending independent review"
+  ]
+}
