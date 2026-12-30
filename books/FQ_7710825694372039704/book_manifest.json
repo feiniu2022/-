@@ -1,0 +1,33 @@
+{
+  "book_id": "FQ_7710825694372039704",
+  "title": "让你读高三，你把悬案全破了",
+  "author": "高山煮茶",
+  "source_ref": {
+    "repo": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/spirit_悬疑灵异/03_让你读高三，你把悬案全破了_7710825694372039704.txt",
+    "blob_sha": "4896b4b02ee40488910e39f9eb0305f0e66081fe"
+  },
+  "declared_chapters_csv": 194,
+  "declared_chapters_header": 194,
+  "parsed_chapters": 194,
+  "processed_chapters": 194,
+  "failed_chapters": 0,
+  "skipped_chapters": 0,
+  "source_chars_declared": 457447,
+  "source_chars_measured": 516482,
+  "non_whitespace_chars": 468129,
+  "source_completion": "source_declared_complete_unverified",
+  "parser_version": "regex_heading_v2",
+  "prompt_version": "distill-structural-v1",
+  "chapter_card_count": 194,
+  "chapter_verification_count": 194,
+  "arc_count": 7,
+  "source_coverage": 1,
+  "verification_status": "pending",
+  "semantic_status": "not_run",
+  "human_approved": false,
+  "training_eligible": false,
+  "status": "completed_with_metadata_note_structural_only",
+  "generated_at": "2026-12-30"
+}
