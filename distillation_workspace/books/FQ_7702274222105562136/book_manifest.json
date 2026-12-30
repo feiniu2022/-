@@ -1,0 +1,58 @@
+{
+  "book_id": "FQ_7702274222105562136",
+  "title": "决战朝鲜之士兵为王",
+  "source_title_header": "抗美援朝：疯狂的汽车兵",
+  "author": "老猿摘秋果",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/warspy_抗战谍战/07_决战朝鲜之士兵为王_7702274222105562136.txt",
+    "blob_sha": "c39385283edddacc56269a732bb324452c28e7c7"
+  },
+  "source_blob_sha": "c39385283edddacc56269a732bb324452c28e7c7",
+  "declared_chapters_csv": 213,
+  "downloaded_chapters": 217,
+  "declared_chapters_header": 217,
+  "parsed_chapters": 217,
+  "processed_chapters": 217,
+  "failed_chapters": 0,
+  "chapter_coverage": 1,
+  "source_chars_declared": 461370,
+  "source_chars_measured": 518459,
+  "non_whitespace_chars": 472535,
+  "metadata_conflicts": [
+    {
+      "type": "title_conflict",
+      "severity": "medium",
+      "catalog_title": "决战朝鲜之士兵为王",
+      "source_title": "抗美援朝：疯狂的汽车兵",
+      "action": "retain_source_title_and_catalog_alias",
+      "status": "needs_review"
+    },
+    {
+      "type": "catalog_chapter_count_outdated",
+      "severity": "medium",
+      "declared_chapters_csv": 213,
+      "parsed_chapters": 217,
+      "status": "needs_review"
+    },
+    {
+      "type": "character_count_method_conflict",
+      "severity": "low",
+      "declared_chars": 461370,
+      "measured_chars": 518459,
+      "non_whitespace_chars": 472535,
+      "status": "needs_review"
+    }
+  ],
+  "status": "completed_with_metadata_note",
+  "verification_status": "pending",
+  "semantic_verified": false,
+  "human_approved": false,
+  "training_eligible": false,
+  "source_completion": "serial_snapshot",
+  "parser_version": "regex_heading_v3",
+  "prompt_version": "distill-v1.0",
+  "generated_at": "2026-12-30",
+  "output_mode": "structure_only_no_raw_prose"
+}
