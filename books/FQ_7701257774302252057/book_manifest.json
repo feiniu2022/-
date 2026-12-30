@@ -1,0 +1,44 @@
+{
+  "book_id": "FQ_7701257774302252057",
+  "title": "开局玄武门，系统让我保李渊？",
+  "catalog_title": "开局玄武门，系统让我保李渊？",
+  "source_title": "开局玄武门，系统让我保李渊？",
+  "author": "曾经也是个青涩的少年",
+  "source_repository": "feiniu2022/fanqie-novel-fulltext",
+  "source_ref": "main",
+  "source_path": "fulltext/history2_历史脑洞/04_开局玄武门，系统让我保李渊？_7701257774302252057.txt",
+  "source_completion": "serial_snapshot",
+  "captured_date": "2026-12-30",
+  "declared_chapters_csv": 175,
+  "declared_chapters_header": 175,
+  "parsed_chapters": 175,
+  "processed_chapters": 175,
+  "verified_chapters": 0,
+  "failed_chapters": 0,
+  "skipped_chapters": 0,
+  "source_chars": 475997,
+  "declared_chars": 401816,
+  "measured_chars": 475263,
+  "non_whitespace_chars": 411708,
+  "chapter_coverage": 1,
+  "duplicate_chapter_numbers": [],
+  "missing_chapter_numbers": [],
+  "metadata_conflicts": [
+    {
+      "type": "character_count_method_conflict",
+      "measured_chapter_sum": 475263,
+      "raw_length": 475997,
+      "declared_chars": 401816
+    }
+  ],
+  "parser_version": "chapter-regex-v1",
+  "prompt_version": "distill-v1.0",
+  "semantic_status": "pending",
+  "verification_status": "pending",
+  "training_eligible": false,
+  "status": "completed_with_metadata_note",
+  "output_schema": "15-artifact-v1",
+  "notes": [
+    "仅结构索引和覆盖证据，未复制长段原文；需独立语义核验和人工批准"
+  ]
+}
