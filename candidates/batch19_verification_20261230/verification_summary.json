@@ -1,0 +1,109 @@
+{
+  "batch_id": "batch19-20261230",
+  "verification_version": "verification-v1",
+  "verified_at": "2026-12-30T08:55:00+08:00",
+  "training_eligible": false,
+  "totals": {
+    "books": 5,
+    "candidates": 4,
+    "parked": 1,
+    "processed_unique_chapters": 3889
+  },
+  "books": [
+    {
+      "book_id": "FQ_6911937135796816909",
+      "title": "逆天萌兽：绝世妖女倾天下",
+      "status": "parked_pending_source_read",
+      "physical_chapters": 0,
+      "unique_chapters": 0,
+      "processed_chapters": 0,
+      "failed_chapters": 0,
+      "source_blob_sha": "3b9859d12449d48048a138032105a5c7a0f255df",
+      "reason": "2660章全文读取传输中断，未生成候选卡",
+      "training_eligible": false
+    },
+    {
+      "book_id": "FQ_7587644291774696510",
+      "title": "男主都是恋爱脑，只有我是真修仙",
+      "status": "needs_review_structural_only",
+      "physical_chapters": 1374,
+      "unique_chapters": 1372,
+      "processed_chapters": 1372,
+      "failed_chapters": 0,
+      "missing_chapter_numbers": [
+        273,
+        939,
+        970,
+        1200,
+        1233,
+        1266
+      ],
+      "duplicate_chapter_numbers": [
+        944,
+        1120
+      ],
+      "source_blob_sha": "69eaaf92a866523893c5a8c079dc38508e370113",
+      "branch": "batch19-book02-20261230",
+      "commit": "59ca14cd43c5b9a8efcce9003a5a886355bdce3c",
+      "training_eligible": false
+    },
+    {
+      "book_id": "FQ_7181755373928320033",
+      "title": "全宗门都是恋爱脑，唯我是真疯批",
+      "status": "completed_with_metadata_note_structural_only",
+      "physical_chapters": 468,
+      "unique_chapters": 467,
+      "processed_chapters": 467,
+      "failed_chapters": 0,
+      "metadata_conflicts": [
+        "declared 480 vs strict numbered 467",
+        "extra record 0 end matter"
+      ],
+      "source_blob_sha": "feaa9a2962547052fdb0612f3728458bc8af7a40",
+      "branch": "batch19-book03-20261230",
+      "commit": "f790a3fc4bd9e1141ce594464307f782a4d8b06f",
+      "training_eligible": false
+    },
+    {
+      "book_id": "FQ_7134523177480227854",
+      "title": "满门反派疯批，唯有师妹逗比",
+      "status": "needs_review_structural_only",
+      "physical_chapters": 1681,
+      "unique_chapters": 1677,
+      "processed_chapters": 1681,
+      "failed_chapters": 0,
+      "declared_chapters": 1693,
+      "duplicate_chapter_numbers": [
+        1237,
+        1386,
+        1387,
+        1617
+      ],
+      "metadata_conflicts": [
+        "declared 1693 vs strict headings 1681"
+      ],
+      "source_blob_sha": "b82a6025be6934123bddc10a7d5cac7c86414863",
+      "branch": "batch19-book04-20261230",
+      "commit": "a21ff5bad2eaf1b5872ae2609f10c66558317ebd",
+      "training_eligible": false
+    },
+    {
+      "book_id": "FQ_7314313176613407806",
+      "title": "异世大陆：废材辅灵师",
+      "status": "completed_with_metadata_note_structural_only",
+      "physical_chapters": 373,
+      "unique_chapters": 373,
+      "processed_chapters": 373,
+      "failed_chapters": 0,
+      "declared_chapters": 384,
+      "metadata_conflicts": [
+        "declared 384 vs strict parse 373",
+        "one heading format unresolved"
+      ],
+      "source_blob_sha": "5eb562876a5214c85bff5e55b60ea23ca63f30cb",
+      "branch": "batch19-book05-20261230",
+      "commit": "e8106a3c7a4d5d6fd402ba511b47c8b6eb981edd",
+      "training_eligible": false
+    }
+  ]
+}
