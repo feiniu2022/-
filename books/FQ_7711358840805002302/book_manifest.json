@@ -1,0 +1,51 @@
+{
+  "schema_version": "distillation-v1",
+  "book_id": "FQ_7711358840805002302",
+  "title": "炼天炉：双修就变强，我横推无敌",
+  "author": "寂冷不冷",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/new_fantasy_传统玄幻/06_炼天炉：双修就变强，我横推无敌_7711358840805002302.txt",
+    "blob_sha": "def0de1ff6a80f6749e5338ccce4d31df83f2e25"
+  },
+  "source_title_from_header": "炼天炉：双修就变强，我横推无敌",
+  "source_title_from_filename": "炼天炉：双修就变强，我横推无敌",
+  "declared_chapters_csv": 93,
+  "declared_chapters_header": 95,
+  "parsed_chapters": 95,
+  "processed_chapters": 95,
+  "verified_chapters": 0,
+  "failed_chapters": 0,
+  "skipped_chapters": 0,
+  "physical_chapters": 95,
+  "source_chars_declared": 210767,
+  "source_chars_measured": 249400,
+  "non_whitespace_chars": 215827,
+  "source_completion": "serial_snapshot",
+  "parser_version": "chapter-regex-v1",
+  "prompt_version": "structural-index-v1",
+  "distillation_mode": "structural_index_only",
+  "semantic_verified": false,
+  "human_approved": false,
+  "training_eligible": false,
+  "status": "completed_with_metadata_note",
+  "metadata_conflicts": [
+    {
+      "type": "catalog_chapter_count_outdated",
+      "declared_chapters_csv": 93,
+      "declared_chapters_header": 95,
+      "parsed_chapters": 95,
+      "status": "needs_review"
+    },
+    {
+      "type": "character_count_method_conflict",
+      "declared_chars_header": 210767,
+      "measured_chars": 249400,
+      "non_whitespace_chars": 215827,
+      "status": "needs_review"
+    }
+  ],
+  "created_at": "2026-12-30",
+  "updated_at": "2026-12-30"
+}
