@@ -1,0 +1,29 @@
+{
+  "book_id": "FQ_7623384483550465049",
+  "source_blob_sha": "816cead001496f7ce9686002e0a104e28dfdae2b",
+  "conflicts": [
+    {
+      "conflict_id": "FQ_7623384483550465049_CONFLICT_001",
+      "conflict_type": "title_conflict",
+      "source_a": "download_summary.csv",
+      "source_b": "source_header",
+      "description": "目录书名与正文书名不同，可能是改名或别名",
+      "severity": "medium",
+      "status": "needs_review",
+      "resolution": null
+    },
+    {
+      "conflict_id": "FQ_7623384483550465049_CONFLICT_002",
+      "conflict_type": "catalog_chapter_count_outdated",
+      "source_a": "download_summary.csv",
+      "source_b": "parsed_headings",
+      "description": "CSV声明237章，正文实际连续解析238章",
+      "severity": "low",
+      "status": "resolved_for_processing",
+      "resolution": "处理数量采用正文238章，保留CSV声明237章"
+    }
+  ],
+  "source_coverage": 1,
+  "training_eligible": false,
+  "status": "needs_review"
+}
