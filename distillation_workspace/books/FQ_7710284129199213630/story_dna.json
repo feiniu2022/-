@@ -1,0 +1,54 @@
+{
+  "book_id": "FQ_7710284129199213630",
+  "source_refs": [
+    {
+      "source_ref": "fulltext/read_west_西方奇幻/07_西幻：我的女仆全是灭国级灾厄_7710284129199213630.txt",
+      "source_blob_sha": "0c300cb6c68b76b10f3c9227d59e5ecf44b58d2c",
+      "start_offset": 0,
+      "end_offset": 620
+    }
+  ],
+  "genre": "西方奇幻",
+  "reader_promise": "失势贵族在边境借危险女仆的力量重建领地并反制帝国秩序",
+  "core_premise": "被放逐的贵族继承人在黑鸦领接收多名高危女性随从，通过效忠与册封让她们恢复力量，同时共享成长收益，逐步卷入领地、帝国与教会冲突。",
+  "protagonist_initial_state": "被家族放逐、处于边境领地，能力与资源受限（依据简介，待正文核验）",
+  "protagonist_final_state": null,
+  "main_conflict": "边境生存与扩张同帝国、贵族、教会等既有秩序的冲突",
+  "world_rules": [
+    "册封/效忠与能力恢复机制（简介层候选，待正文核验）",
+    "灾厄级随从的力量与领地治理互相牵引（抽象候选）"
+  ],
+  "ability_or_resource_system": "领主与随从的契约成长共享（简介层候选，未经章节核验）",
+  "escalation_ladder": [
+    "放逐与求生",
+    "领地经营",
+    "地方势力冲突",
+    "帝国/教会介入",
+    "大陆级威胁（未验证终局）"
+  ],
+  "major_character_arcs": [],
+  "relationship_network": [],
+  "timeline_ref": "distillation_workspace/books/FQ_7710284129199213630/timeline.json",
+  "foreshadowing_ref": "distillation_workspace/books/FQ_7710284129199213630/foreshadowing.json",
+  "payoff_cycle": null,
+  "emotion_curve": null,
+  "chapter_progression_rules": [],
+  "chapter_hook_rules": [],
+  "style_rules": [
+    "西方奇幻",
+    "领地经营",
+    "多女主/灾厄反差",
+    "爽文升级（均待正文验证）"
+  ],
+  "failure_modes": [
+    "尚未进行语义审查，不能据此推断质量"
+  ],
+  "generalized_rules": [],
+  "source_completion": "serial_snapshot",
+  "source_coverage": 1,
+  "semantic_coverage": 0,
+  "confidence": 0.55,
+  "status": "structural_candidate_pending_verification",
+  "training_eligible": false,
+  "visibility": "unknown"
+}
