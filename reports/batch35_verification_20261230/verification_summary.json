@@ -1,0 +1,187 @@
+{
+  "batch_id": "batch35",
+  "verification_branch": "batch35-verification-20261230",
+  "verification_date": "2026-12-30",
+  "verification_mode": "source/coverage/metadata/schema/book_id isolation; no semantic verification",
+  "totals": {
+    "books": 5,
+    "chapters": 484,
+    "arcs": 22,
+    "processed": 484,
+    "failed": 0,
+    "missing": 0,
+    "duplicate": 0,
+    "coverage": 1,
+    "training_eligible": 0
+  },
+  "rule": "Structural candidates only. No candidate is promoted to semantic, human-approved, or training data.",
+  "books": [
+    {
+      "book_id": "FQ_7708110465640959000",
+      "title": "西幻：被异族大姐姐宠坏的领主",
+      "branch": "batch35-book01-20261230",
+      "commit": "7c65d478d3d243b9e9b4e6a1f2573265dc4987c3",
+      "source_sha": "63152f80c394c9b05169d54b96029f16f0481e9e",
+      "chapters": {
+        "declared_csv": 93,
+        "declared_header": 96,
+        "parsed": 96,
+        "processed": 96,
+        "failed": 0,
+        "missing": 0,
+        "duplicate": 0
+      },
+      "arcs": 4,
+      "source_coverage": 1,
+      "artifact_set_ok": true,
+      "book_id_isolation": true,
+      "chapter_number_check": "1-96 unique",
+      "metadata_conflicts": [
+        "CSV declares 93 vs header/parsed 96",
+        "header chars 237220 vs measured 305163",
+        "CSV chars 305163 equals measured but differs from header"
+      ],
+      "status": "completed_with_metadata_note_structural_only",
+      "semantic_status": "not_run",
+      "training_eligible": false
+    },
+    {
+      "book_id": "FQ_7715800466243718206",
+      "title": "开局押送魔女，走一里涨一年修为",
+      "branch": "batch35-book02-20261230",
+      "commit": "27a68a94833e6c030102f446e5408ad8c68532bb",
+      "source_sha": "b3a8af3f9fae9d2fbcbb96ff982ef46a339f1d43",
+      "chapters": {
+        "declared_csv": 111,
+        "declared_header": 111,
+        "parsed": 111,
+        "processed": 111,
+        "failed": 0,
+        "missing": 0,
+        "duplicate": 0
+      },
+      "arcs": 6,
+      "source_coverage": 1,
+      "artifact_set_ok": true,
+      "book_id_isolation": true,
+      "chapter_number_check": "1-111 unique",
+      "metadata_conflicts": [
+        "CSV/measured chars 311426 vs TXT header 244126"
+      ],
+      "status": "completed_with_metadata_note",
+      "semantic_status": "not_run",
+      "rights_status": "source_license_requires_review",
+      "training_eligible": false
+    },
+    {
+      "book_id": "FQ_7714046288341240856",
+      "title": "西幻领主：我的预知情报每天刷新",
+      "branch": "batch35-book03-20261230",
+      "commit": "0934401d13c11e59601b35868da037fcde28e215",
+      "source_sha": "f5ef730225fd88bd5c8460128f91afcf0b3edab6",
+      "chapters": {
+        "declared_csv": 72,
+        "declared_header": 74,
+        "parsed": 74,
+        "processed": 74,
+        "failed": 0,
+        "missing": 0,
+        "duplicate": 0
+      },
+      "arcs": 4,
+      "source_coverage": 1,
+      "artifact_set_ok": true,
+      "book_id_isolation": true,
+      "chapter_number_check": "1-74 unique",
+      "metadata_conflicts": [
+        "CSV declares 72 vs header/parsed 74",
+        "header chars 216176 vs CSV/measured 269884",
+        "serial snapshot; no ending inferred"
+      ],
+      "status": "completed_with_metadata_note",
+      "semantic_status": "not_run",
+      "rights_status": "source_license_requires_review",
+      "training_eligible": false
+    },
+    {
+      "book_id": "FQ_7710482051140422681",
+      "title": "我穿越就是来当皇帝的！！",
+      "branch": "batch35-book04-20261230",
+      "commit": "8100971f8f458ca50f5cbbf1a70612b883ab74e4",
+      "source_sha": "9ed54bfcd93533aad01109c2272f4e5a33161056",
+      "chapters": {
+        "declared_csv": 128,
+        "declared_header": 128,
+        "parsed": 128,
+        "processed": 128,
+        "failed": 0,
+        "missing": 0,
+        "duplicate": 0
+      },
+      "arcs": 5,
+      "source_coverage": 1,
+      "artifact_set_ok": true,
+      "book_id_isolation": true,
+      "chapter_number_check": "1-128 unique",
+      "metadata_conflicts": [
+        "CSV/measured chars 302374 vs TXT header 263353; non-whitespace 270226"
+      ],
+      "status": "completed_with_metadata_note_structural_only",
+      "semantic_status": "not_run",
+      "rights_status": "source_license_requires_review",
+      "training_eligible": false
+    },
+    {
+      "book_id": "FQ_7713221071826078745",
+      "title": "巫师世界：荒淫贵族熟练度无限肝",
+      "branch": "batch35-book05-20261230",
+      "commit": "a2828fe3ba38a45ef610c73bf3a139980e0ef2d8",
+      "source_sha": "f5eef1195bb7d5aa5cba79e3edc87a14924d9ae4",
+      "chapters": {
+        "declared_csv": 75,
+        "declared_header": 75,
+        "parsed": 75,
+        "processed": 75,
+        "failed": 0,
+        "missing": 0,
+        "duplicate": 0
+      },
+      "arcs": 3,
+      "source_coverage": 1,
+      "artifact_set_ok": true,
+      "book_id_isolation": true,
+      "chapter_number_check": "1-75 unique",
+      "metadata_conflicts": [
+        "header chars 181098 vs CSV/measured 222626"
+      ],
+      "status": "completed_with_metadata_note",
+      "semantic_status": "pending_independent_verifier",
+      "training_eligible": false
+    }
+  ],
+  "checks": {
+    "source_sha_consistent_across_manifest_metadata_report": true,
+    "chapter_card_counts_match_parsed": true,
+    "arc_refs_cover_all_chapters": true,
+    "arc_refs_duplicate_count": 0,
+    "cross_book_card_ids": 0,
+    "cross_book_arc_refs": 0,
+    "required_artifacts": [
+      "book_manifest.json",
+      "chapter_manifest.jsonl",
+      "chapter_cards.jsonl",
+      "arc_cards.json",
+      "story_dna.json",
+      "metadata_audit.json",
+      "distillation_report.json",
+      "README.md"
+    ],
+    "required_artifacts_present_all_books": true
+  },
+  "limitations": [
+    "This verifies structural index artifacts and metadata only; it does not verify chapter semantic correctness.",
+    "No independent semantic verifier files were present in the five batch branches at verification time.",
+    "Source rights are not independently adjudicated; books with rights_status=source_license_requires_review remain ineligible.",
+    "Serial snapshots do not establish final endings."
+  ]
+}
