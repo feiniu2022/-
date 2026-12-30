@@ -1,0 +1,140 @@
+{
+  "batch_id": "batch17-20261230",
+  "verification_branch": "batch17-verification-20261230",
+  "verification_mode": "independent_structural_metadata_audit",
+  "generated_at": "2026-12-30T00:10:00Z",
+  "source_repository": "feiniu2022/fanqie-novel-fulltext",
+  "result_repository": "feiniu2022/-",
+  "books": [
+    {
+      "book_id": "FQ_7024903102301998111",
+      "catalog_title": "尸生子，鬼抬棺",
+      "source_title": "地府叫我小先生",
+      "distill_branch": "batch17-book01-20261230",
+      "distill_commit": "4dfa167af97a066336ea6dc9c68b3f2ad03cf313",
+      "source_blob_sha": "344d78e96c33969e4b2cfa3623fb4d436b9a174a",
+      "parsed_chapters": null,
+      "processed_chapters": 0,
+      "failed_chapters": 0,
+      "source_coverage": 0,
+      "metadata_conflicts": [
+        "catalog_title_vs_source_title",
+        "catalog_chapter_count_csv_2300_vs_header_431",
+        "source_fulltext_not_materialized"
+      ],
+      "status": "parked_metadata_conflict",
+      "training_eligible": false,
+      "notes": "完整文件读取Transport closed；未生成伪章节卡。"
+    },
+    {
+      "book_id": "FQ_7659390162392075289",
+      "catalog_title": "悬疑凶案：公安局长重案手记",
+      "source_title": "逆天大案：扫黑风暴",
+      "distill_branch": "batch17-book02-20261230",
+      "distill_commit": "c4dfca3be7f2f8fd751c9db4def4105d1bd5e27d",
+      "source_blob_sha": "dceae1fce6e413094cdf61231bf6e7bcabd14e8d",
+      "parsed_chapters": 390,
+      "processed_chapters": 390,
+      "unique_chapters": 389,
+      "failed_chapters": 0,
+      "source_coverage": 1,
+      "duplicate_chapter_numbers": [
+        325
+      ],
+      "missing_chapter_numbers": [
+        229
+      ],
+      "metadata_conflicts": [
+        "title_alias_required",
+        "catalog_chapter_count_388_vs_header_390",
+        "duplicate_chapter_325",
+        "missing_chapter_229"
+      ],
+      "status": "completed_with_metadata_note_structural_only",
+      "training_eligible": false
+    },
+    {
+      "book_id": "FQ_7571861395919096894",
+      "catalog_title": "强闯军区被捕？我带国家去抗战！",
+      "source_title": null,
+      "distill_branch": "batch17-book03-20261230",
+      "distill_commit": "1bb63967d85dee42a7844ae6a504d30352c158af",
+      "source_blob_sha": null,
+      "parsed_chapters": 842,
+      "processed_chapters": 842,
+      "failed_chapters": 0,
+      "source_coverage": 1,
+      "duplicate_chapter_numbers": [],
+      "missing_chapter_numbers": [],
+      "metadata_conflicts": [
+        "title_alias_required",
+        "catalog_chapter_count_840_vs_header_842"
+      ],
+      "status": "completed_with_metadata_note_structural_only",
+      "training_eligible": false,
+      "notes": "代理返回结构计数；metadata文件路径未能从分支读取，需后续回读。"
+    },
+    {
+      "book_id": "FQ_7643411396931095577",
+      "catalog_title": "无声1937",
+      "source_title": "绝密猎杀",
+      "distill_branch": "batch17-book04-20261230",
+      "distill_commit": "c090407f8f4f4ebca2017cd978310e7632557bae",
+      "source_blob_sha": "b32c4bd1858b95da2c0140bc5fef5669d5093df3",
+      "parsed_chapters": 411,
+      "processed_chapters": 411,
+      "failed_chapters": 0,
+      "source_coverage": 1,
+      "duplicate_chapter_numbers": [],
+      "missing_chapter_numbers": [],
+      "metadata_conflicts": [
+        "title_alias_required",
+        "catalog_chapter_count_409_vs_header_411",
+        "serial_snapshot"
+      ],
+      "status": "completed_with_metadata_note_structural_only",
+      "training_eligible": false,
+      "notes": "连载快照，不推断最终结局。"
+    },
+    {
+      "book_id": "FQ_7577210392514939929",
+      "catalog_title": "全民公路求生：我的房车无限进化",
+      "source_title": null,
+      "distill_branch": null,
+      "distill_commit": null,
+      "source_blob_sha": null,
+      "parsed_chapters": null,
+      "processed_chapters": 0,
+      "failed_chapters": 0,
+      "source_coverage": 0,
+      "metadata_conflicts": [
+        "no_candidate_artifacts"
+      ],
+      "status": "parked_pending",
+      "training_eligible": false,
+      "notes": "代理无法可靠读取整本，未创建分支或伪造结果。"
+    }
+  ],
+  "counts": {
+    "total_books": 5,
+    "completed_structural_only": 3,
+    "metadata_note": 3,
+    "parked": 2,
+    "chapters_processed": 1643,
+    "chapters_failed": 0,
+    "coverage_over_available_books": 1,
+    "training_eligible_books": 0,
+    "independent_verified_books": 0,
+    "human_approved_books": 0
+  },
+  "verification_policy": {
+    "no_raw_fulltext_copied": true,
+    "structural_is_not_training": true,
+    "training_eligible_requires_independent_semantic_review_and_human_approval": false
+  },
+  "unresolved": [
+    "book03 metadata file/source blob not readable from branch",
+    "book01 fulltext transport failure",
+    "book05 no candidate artifacts"
+  ]
+}
