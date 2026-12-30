@@ -1,0 +1,50 @@
+{
+  "book_id": "FQ_7710319907816082494",
+  "catalog_title": "开局地摊卖灵偶，女长老绷不住了",
+  "source_author": "爱喝82年可乐",
+  "source_blob_sha": "a9d9d9e75f6f23c307b2750be1466838e4ca3454",
+  "source_path": "fulltext/new_oriental_东方玄幻/01_开局地摊卖灵偶，女长老绷不住了_7710319907816082494.txt",
+  "source_repo": "feiniu2022/fanqie-novel-fulltext",
+  "source_ref": "main",
+  "parsed_chapters": 108,
+  "processed_chapters": 108,
+  "failed_chapters": 0,
+  "chapter_manifest_count": 108,
+  "chapter_cards_count": 108,
+  "chapter_verifications_count": 108,
+  "arc_cards_count": 4,
+  "source_coverage": 0.998298,
+  "chapter_body_coverage": 1,
+  "declared_chapters_csv": 106,
+  "declared_chapters_header": 108,
+  "declared_chars_csv": 293697,
+  "declared_chars_header": 246959,
+  "measured_chars": 293697,
+  "metadata_conflicts": [
+    {
+      "type": "catalog_chapter_count_outdated",
+      "csv_declared": 106,
+      "header_declared": 108,
+      "parsed": 108,
+      "resolution": "正文锚定章节解析为108；保留CSV旧值，不补写"
+    },
+    {
+      "type": "character_count_method_conflict",
+      "csv_chars": 293697,
+      "header_chars": 246959,
+      "measured_chars": 293697,
+      "resolution": "以正文实测字符数293697为处理依据；保留CSV和TXT头声明"
+    }
+  ],
+  "duplicate_chapter_numbers": [],
+  "missing_chapter_numbers": [],
+  "source_completion": "serial_snapshot",
+  "processing_mode": "structural_index_only",
+  "model_calls": 0,
+  "independent_semantic_review": false,
+  "human_approved": false,
+  "training_eligible": false,
+  "status": "completed_with_metadata_note",
+  "prompt_version": "batch24-structural-v1",
+  "generated_at": "2026-12-30T00:00:00Z"
+}
