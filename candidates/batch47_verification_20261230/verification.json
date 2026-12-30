@@ -1,6 +1,6 @@
 {
   "batch_id": "batch47",
-  "generated_at": "2026-12-30T11:10:00Z",
+  "generated_at": "2026-12-30T11:12:00Z",
   "repository": "feiniu2022/-",
   "source_repository": "feiniu2022/fanqie-novel-fulltext",
   "verification_type": "independent_structural_readback",
@@ -18,9 +18,9 @@
     "books_with_source_coverage_1": 5,
     "books_with_zero_failed_chapters": 5,
     "books_needing_review": 5,
-    "books_artifact_incomplete": 1,
+    "books_artifact_incomplete": 0,
     "training_eligible": 0,
-    "standard_files_complete": 3
+    "standard_files_complete": 4
   },
   "books": [
     {
@@ -94,7 +94,7 @@
       "book_id": "FQ_7678301274537724990",
       "title": "不会踢球？却成了足球巨星！",
       "branch": "batch47-book03-20261230",
-      "commit": "d3fa3c65c9a7a802f3a5e66550ebf54ff44a7b1e",
+      "commit": "992dbd75fa42de1bd5c81e279cd8cc5b4eeac18c",
       "source_blob_sha": "094c2d32cdde4274177d3fb486c4fe456e092b606360689d454adee70772b445",
       "parsed_chapters": 287,
       "processed_chapters": 287,
@@ -104,39 +104,29 @@
       "missing_chapter_numbers": [],
       "arc_count": 10,
       "source_coverage": 1,
-      "artifact_root": "distillation_workspace/",
+      "artifact_root": "books/",
       "standard_files_expected": 15,
-      "standard_files_present": 3,
-      "missing_files": [
-        "book_manifest.json",
-        "chapter_manifest.jsonl",
-        "chapter_verifications.jsonl",
-        "metadata_audit.json",
-        "characters.json",
-        "timeline.json",
-        "foreshadowing.json",
-        "conflicts.json",
-        "style_profile.json"
-      ],
+      "standard_files_present": 15,
+      "missing_files": [],
       "present_artifact_counts": {
         "chapter_cards": 287,
         "arc_cards": 10,
         "book_cards": 3
       },
-      "chapter_manifest_integrity": "fail_missing_manifest",
+      "chapter_manifest_integrity": "pass",
       "chapter_cards_integrity": "pass_count_287",
-      "chapter_verifications_integrity": "fail_missing_verifications",
+      "chapter_verifications_integrity": "pass_count_but_all_needs_review",
       "chapter_verification_statuses": [
-        "not_present"
+        "needs_review"
       ],
       "metadata_conflicts": [
         "title_alias: filename title differs from TXT header; content/book_id consistent"
       ],
-      "status": "artifact_incomplete",
+      "status": "completed_with_metadata_note",
       "verification_result": "needs_review",
       "training_eligible": false,
       "notes": [
-        "distillation_report列出的standard_files与实际提交文件不一致；不得标记完成。"
+        "已迁移到books目录并补齐15标准件；287条章节核验均needs_review，未进行语义核验。"
       ]
     },
     {
