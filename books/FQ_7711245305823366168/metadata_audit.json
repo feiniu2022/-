@@ -1,0 +1,26 @@
+{
+  "book_id": "FQ_7711245305823366168",
+  "catalog_title": "穿书女频，冰山女总裁被我虐惨了",
+  "source_title": "穿书女频，冰山女总裁被我虐惨了",
+  "author": "别说读书太苦",
+  "declared_chapters_csv": 95,
+  "declared_chapters_header": 98,
+  "parsed_chapters": 98,
+  "processed_chapters": 98,
+  "failed_chapters": 0,
+  "declared_chars_csv": 259481,
+  "declared_chars_header": 222851,
+  "measured_chars": 259481,
+  "non_whitespace_chars": 228921,
+  "metadata_conflicts": [
+    "catalog declared chapters 95 differs from TXT header 98 and parsed 98",
+    "TXT header declared chars 222851 differs from CSV declared chars 259481 and measured chars 259481"
+  ],
+  "source_completion": "serial_snapshot",
+  "title_aliases": [],
+  "chapter_number_gaps": [],
+  "duplicate_chapter_numbers": [],
+  "source_blob_sha": "2625a75d3e5da165038777aa5b7f91b69cc63b40",
+  "training_eligible": false,
+  "status": "completed_with_metadata_note_structural_only"
+}
