@@ -26,17 +26,18 @@
   "missing_chapter_numbers": [],
   "source_completion": "serial_snapshot",
   "training_eligible": false,
-  "status": "completed_with_metadata_note",
+  "status": "needs_review",
   "parser_version": "heading_regex_v2",
   "prompt_version": "distill-v1.0-structural",
   "captured_at": "2026-12-30T13:09:22+08:00",
   "source_path": "fulltext/oriental_东方玄幻/10_我，许仙，誓要成仙！_7678270580621052953.txt",
   "chapter_coverage": 1,
-  "independent_verification": "pending",
+  "independent_verification": "needs_review",
   "file_name": "10_我，许仙，誓要成仙！_7678270580621052953.txt",
   "file_path": "fulltext/oriental_东方玄幻/10_我，许仙，誓要成仙！_7678270580621052953.txt",
   "file_hash": "f093a88935fc627ed838d94d8845f701dd43da0b",
   "file_size": 369969,
   "output_dir": "books/FQ_7678270580621052953",
-  "chapter_cards_file": "books/FQ_7678270580621052953/chapter_cards.jsonl"
+  "chapter_cards_file": "books/FQ_7678270580621052953/chapter_cards.jsonl",
+  "schema_revision": "batch47-verifier-fix-1"
 }
