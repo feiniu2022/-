@@ -1,0 +1,41 @@
+{
+  "book_id": "FQ_7673521851523419198",
+  "catalog_title": "游走神话时代，开局拜师道门天师",
+  "source_title": "游历诸天神话，归来你说鬼怪复苏",
+  "source_author": "六个大脑瓜",
+  "declared_chapters_csv": null,
+  "declared_chapters_header": 275,
+  "parsed_chapters": 275,
+  "processed_chapters": 275,
+  "failed_chapters": 0,
+  "skipped_chapters": 0,
+  "declared_chars": 627633,
+  "measured_chars": 757682,
+  "non_whitespace_chars": 643467,
+  "source_blob_sha": "0513676254059d3f4f92ffc7249d91eacbdb3b2d",
+  "metadata_conflicts": [
+    {
+      "type": "title_conflict",
+      "catalog_title": "游走神话时代，开局拜师道门天师",
+      "source_title": "游历诸天神话，归来你说鬼怪复苏",
+      "action": "treat_as_alias_pending_confirmation"
+    }
+  ],
+  "duplicate_chapter_numbers": [],
+  "missing_chapter_numbers": [],
+  "source_completion": "serial_snapshot",
+  "training_eligible": false,
+  "status": "completed_with_metadata_note",
+  "parser_version": "heading_regex_v2",
+  "prompt_version": "distill-v1.0-structural",
+  "captured_at": "2026-12-30T13:09:22+08:00",
+  "source_path": "fulltext/urban_cult_都市修真/01_游走神话时代，开局拜师道门天师_7673521851523419198.txt",
+  "chapter_coverage": 1,
+  "independent_verification": "pending",
+  "file_name": "01_游走神话时代，开局拜师道门天师_7673521851523419198.txt",
+  "file_path": "fulltext/urban_cult_都市修真/01_游走神话时代，开局拜师道门天师_7673521851523419198.txt",
+  "file_hash": "0513676254059d3f4f92ffc7249d91eacbdb3b2d",
+  "file_size": 757682,
+  "output_dir": "books/FQ_7673521851523419198",
+  "chapter_cards_file": "books/FQ_7673521851523419198/chapter_cards.jsonl"
+}
