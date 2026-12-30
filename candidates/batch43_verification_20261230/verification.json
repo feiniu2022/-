@@ -224,8 +224,8 @@
     "total_books": 5,
     "source_sha_matches": 5,
     "branches_found": 5,
-    "structural_artifacts_present": 4,
-    "structural_artifacts_missing": 1,
+    "structural_artifacts_present": 5,
+    "structural_artifacts_missing": 0,
     "parsed_chapters": 2799,
     "processed_chapters": 2799,
     "failed_chapters": 0,
@@ -247,6 +247,7 @@
     "五本均training_eligible=false；没有任何一本可进入正式训练库。",
     "书01有6组重复章节号；书02章节核验799条全部needs_revision；书03缺2个标准文件；书04缺7个标准文件；书05结构文件齐全但尚无语义核验。",
     "上述问题均已保留为needs_review，不得把本批标记为全数completed。",
-    "chapter_verifications.jsonl为独立核验必需件；仅书02提交该文件且其799条全部needs_revision，其余四本均缺该文件。"
+    "chapter_verifications.jsonl为独立核验必需件；仅书02提交该文件且其799条全部needs_revision，其余四本均缺该文件。",
+    "书01/书05后续提交已回读，五个目标book_id目录均已存在；此前pending状态已解除。"
   ]
 }
