@@ -1,0 +1,27 @@
+{
+  "book_id": "FQ_7659390162392075289",
+  "status": "completed_with_metadata_note_structural_only",
+  "structure_status": "structural_index_only",
+  "chapters": {
+    "physical": 390,
+    "unique": 389,
+    "failed": 0,
+    "coverage": 1
+  },
+  "arcs": {
+    "count": 13,
+    "coverage": 1
+  },
+  "semantic_review": {
+    "model_calls": 0,
+    "independent_verification": false,
+    "human_approval": false
+  },
+  "training_eligible": false,
+  "notes": [
+    "未复制原文，仅保存章节边界、标题和抽象字段占位",
+    "标题以正文头为准但保留目录别名冲突",
+    "连载快照不推断最终结局"
+  ],
+  "source_blob_sha": "dceae1fce6e413094cdf61231bf6e7bcabd14e8d"
+}

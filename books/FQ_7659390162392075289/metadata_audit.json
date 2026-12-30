@@ -1,0 +1,33 @@
+{
+  "book_id": "FQ_7659390162392075289",
+  "catalog_title": "悬疑凶案：公安局长重案手记",
+  "source_title": "逆天大案：扫黑风暴",
+  "author": "氰呓语",
+  "declared_chapters_csv": 388,
+  "declared_chapters_header": 390,
+  "parsed_chapters": 390,
+  "processed_chapters": 390,
+  "unique_chapters": 389,
+  "failed_chapters": 0,
+  "duplicate_chapter_numbers": [
+    325
+  ],
+  "missing_chapter_numbers": [
+    229
+  ],
+  "declared_chars": 764006,
+  "measured_chars": 905074,
+  "non_whitespace_chars": 784530,
+  "metadata_conflicts": [
+    "title_alias_required",
+    "catalog_chapter_count_388_vs_header_390",
+    "duplicate_chapter_325",
+    "missing_chapter_229"
+  ],
+  "source_completion": "serial_snapshot",
+  "training_eligible": false,
+  "status": "completed_with_metadata_note_structural_only",
+  "rights_status": "source_license_requires_review",
+  "source_blob_sha": "dceae1fce6e413094cdf61231bf6e7bcabd14e8d",
+  "prompt_version": "batch17-structural-index-v1"
+}
