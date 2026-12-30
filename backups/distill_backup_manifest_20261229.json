@@ -1,6 +1,6 @@
 {
   "backup_id": "distill-backup-20261229",
-  "updated_at": "2026-12-30T23:36:11.478Z",
+  "updated_at": "2026-12-30T23:36:15.074Z",
   "repository": "feiniu2022/-",
   "backup_branch": "distill-backup-20261229",
   "dedupe_strategy": {
@@ -495,7 +495,7 @@
         "FQ_7698416106586770457"
       ],
       "verification_branch": "batch64-verification-20261230",
-      "verification_head": "3e6b0cc89844bd68a3e89e7a2795778365ae550a"
+      "verification_head": "f1168719bb7dfadaedeed8816062900e161258e9"
     }
   ],
   "branches": [
@@ -4437,9 +4437,9 @@
     },
     {
       "branch": "batch64-verification-20261230",
-      "head_commit": "3e6b0cc89844bd68a3e89e7a2795778365ae550a",
+      "head_commit": "f1168719bb7dfadaedeed8816062900e161258e9",
       "book_id": null,
-      "status": "verification_all_training_false_blocked",
+      "status": "verification_all_training_false_blocked_corrected",
       "source_blob_sha": null,
       "paths": [
         "reports/batch64_verification_20261230.json",
@@ -4449,7 +4449,7 @@
   ],
   "counts": {
     "structural_distilled_books": 300,
-    "structural_chapter_cards_estimate": 146214,
+    "structural_chapter_cards_estimate": 146213,
     "semantic_training_ready_books": 0,
     "independent_verified_books": 0,
     "human_approved_books": 0,
