@@ -1,0 +1,238 @@
+{
+  "batch_id": "batch44-20261230",
+  "verification_agent": "batch44-verifier",
+  "verification_scope": "read-only structural audit of five book branches; no source or book branch modified",
+  "verified_at": "2026-12-30",
+  "standard_files_expected": 15,
+  "rules": {
+    "source_sha_must_match": true,
+    "book_id_isolation_required": true,
+    "training_eligible_requires_semantic_and_human_approval": true,
+    "structural_cards_not_quality_evidence": true
+  },
+  "source_repository": "feiniu2022/fanqie-novel-fulltext",
+  "output_repository": "feiniu2022/-",
+  "books": [
+    {
+      "ordinal": 1,
+      "branch": "batch44-book01-20261230",
+      "commit": "87459bba1e39d53c715c9b6716e9505ebf914619",
+      "book_id": "FQ_7624183298310278168",
+      "catalog_title": "从金丹仙族开始的老祖之路！",
+      "source_title": "金丹仙族开局觉醒雷火灵根",
+      "source_path": "fulltext/oriental_东方玄幻/05_从金丹仙族开始的老祖之路！_7624183298310278168.txt",
+      "expected_source_sha": "ab09d9e5e055c2f0210f7cebbada80ffd795ab75",
+      "actual_source_sha": "ab09d9e5e055c2f0210f7cebbada80ffd795ab75",
+      "source_sha_match": true,
+      "physical_chapters": 571,
+      "parsed_chapters": 571,
+      "processed_chapters": 571,
+      "failed_chapters": 0,
+      "unique_chapter_numbers": 569,
+      "duplicate_chapter_numbers": [
+        61,
+        552
+      ],
+      "missing_chapter_numbers": [
+        62,
+        351,
+        375,
+        477
+      ],
+      "source_coverage": 1,
+      "chapter_manifest_lines": 571,
+      "chapter_card_lines": 571,
+      "chapter_verification_lines": 571,
+      "standard_files_present": 15,
+      "standard_files_missing": [],
+      "book_id_isolation": "passed",
+      "metadata_status": "completed_with_metadata_note_structural_only",
+      "verifier_status": "needs_review_metadata",
+      "training_eligible": false,
+      "notes": [
+        "目录标题与TXT头标题不同，按同一source_path/book_id保留为标题别名候选",
+        "TXT声明572章，实际识别571个章节单元",
+        "章节号重复61、552；缺62、351、375、477",
+        "结构索引/卡片，不是语义蒸馏或质量证明"
+      ]
+    },
+    {
+      "ordinal": 2,
+      "branch": "batch44-book02-20261230",
+      "commit": "3347240a14b448ac7d707afe2a9a5b887725ac69",
+      "book_id": "FQ_7628173471402429502",
+      "catalog_title": "全民游戏：我的装备都是概念系",
+      "source_title": "全民游戏：左手数值，右手机制！",
+      "source_path": "fulltext/game_游戏体育/08_全民游戏：我的装备都是概念系_7628173471402429502.txt",
+      "expected_source_sha": "9817b89e79807f298b6444fd7a0fedf9d1a86949",
+      "actual_source_sha": "9817b89e79807f298b6444fd7a0fedf9d1a86949",
+      "source_sha_match": true,
+      "physical_chapter_headings": 632,
+      "parsed_chapters": 630,
+      "processed_chapters": 630,
+      "failed_chapters": 0,
+      "unique_chapter_numbers": 630,
+      "duplicate_chapter_numbers": [
+        1,
+        5
+      ],
+      "missing_chapter_numbers": [],
+      "source_coverage": 1,
+      "chapter_manifest_lines": 630,
+      "chapter_card_lines": 630,
+      "chapter_verification_lines": 630,
+      "standard_files_present": 15,
+      "standard_files_missing": [],
+      "book_id_isolation": "passed",
+      "metadata_status": "completed_with_metadata_note",
+      "verifier_status": "needs_review_metadata",
+      "training_eligible": false,
+      "notes": [
+        "CSV声明628、header声明630、解析630",
+        "第1、5章标题行与正文行产生重复heading，已按结构索引去重",
+        "结构索引/卡片，不是语义蒸馏或质量证明"
+      ]
+    },
+    {
+      "ordinal": 3,
+      "branch": "batch44-book03-20261230",
+      "commit": "c33f7a57e7c59ff55d2461df0b3a6e514bd8bbb0",
+      "book_id": "FQ_7628636985464196120",
+      "catalog_title": "名义：汉东大舞台，没活米别来",
+      "source_title": "名义：赵立春女婿，狙击沙瑞金",
+      "source_path": "fulltext/male_deriv_男频衍生/05_名义：汉东大舞台，没活米别来_7628636985464196120.txt",
+      "expected_source_sha": "744bf83128dec79b2fc32f7331fa5e1a5c7294b0",
+      "actual_source_sha": "744bf83128dec79b2fc32f7331fa5e1a5c7294b0",
+      "source_sha_match": true,
+      "physical_chapters": 588,
+      "parsed_chapters": 588,
+      "processed_chapters": 588,
+      "failed_chapters": 0,
+      "unique_chapter_numbers": 588,
+      "duplicate_chapter_numbers": [],
+      "missing_chapter_numbers": [],
+      "source_coverage": 1,
+      "chapter_manifest_lines": 588,
+      "chapter_card_lines": 588,
+      "chapter_verification_lines": 0,
+      "standard_files_present": 14,
+      "standard_files_missing": [
+        "chapter_verifications.jsonl"
+      ],
+      "book_id_isolation": "passed",
+      "metadata_status": "completed_with_metadata_note",
+      "verifier_status": "partial_pending_missing_verifications",
+      "training_eligible": false,
+      "notes": [
+        "章节清单与卡片齐全，但独立章节核验文件缺失，不能作为已核验完成",
+        "标题别名、字数统计差异、连载快照均保留",
+        "需要补chapter_verifications.jsonl后再复核"
+      ]
+    },
+    {
+      "ordinal": 4,
+      "branch": "batch44-book04-20261230",
+      "commit": "9e4d9516a369b98018c0fb22c39703565eaa4a3c",
+      "book_id": "FQ_7631835439283833918",
+      "catalog_title": "网游洪荒：贫道上清一眉",
+      "source_title": "网游：重生我要玩道门",
+      "source_path": "fulltext/game_游戏体育/04_网游洪荒：贫道上清一眉_7631835439283833918.txt",
+      "expected_source_sha": "9efcc57f02ca2c3a0d433d8610eb9c03c412f155",
+      "actual_source_sha": "9efcc57f02ca2c3a0d433d8610eb9c03c412f155",
+      "source_sha_match": true,
+      "physical_chapters": 706,
+      "parsed_chapters": 706,
+      "processed_chapters": 706,
+      "failed_chapters": 0,
+      "unique_chapter_numbers": 450,
+      "duplicate_chapter_entry_count": 256,
+      "duplicate_chapter_numbers": "chapter numbering resets/repeats (see manifest)",
+      "missing_chapter_numbers": [
+        371
+      ],
+      "source_coverage": 1,
+      "chapter_manifest_lines": 706,
+      "chapter_card_lines": 706,
+      "chapter_verification_lines": 706,
+      "standard_files_present": 15,
+      "standard_files_missing": [],
+      "book_id_isolation": "passed",
+      "metadata_status": "needs_review",
+      "verifier_status": "needs_review_numbering_and_title",
+      "training_eligible": false,
+      "notes": [
+        "目录标题与TXT头标题不同",
+        "706个物理章节heading中仅450个唯一章节号，疑似卷内编号重置/重复；不能按唯一章节号推断缺失正文",
+        "manifest记录缺失数字371；不补写、不推断"
+      ]
+    },
+    {
+      "ordinal": 5,
+      "branch": "batch44-book05-20261230",
+      "commit": "7c5d2ecbdb44469a7f15d02b1c83af5d3aa31d42",
+      "book_id": "FQ_7635637943461235736",
+      "catalog_title": "军阀：我奉化人，当个总统怎么了",
+      "source_title": "校长写日记骂我，我在南洋当总统",
+      "source_path": "fulltext/warspy_抗战谍战/09_军阀：我奉化人，当个总统怎么了_7635637943461235736.txt",
+      "expected_source_sha": "dcf6e4b9e4b0e6e8546741aadc865b017c7ec750",
+      "actual_source_sha": "dcf6e4b9e4b0e6e8546741aadc865b017c7ec750",
+      "source_sha_match": true,
+      "physical_chapters": 630,
+      "parsed_chapters": 630,
+      "processed_chapters": 630,
+      "failed_chapters": 0,
+      "unique_chapter_numbers": 629,
+      "duplicate_chapter_numbers": [
+        610
+      ],
+      "missing_chapter_numbers": [
+        611
+      ],
+      "source_coverage": 1,
+      "chapter_manifest_lines": 630,
+      "chapter_card_lines": 630,
+      "chapter_verification_lines": 630,
+      "standard_files_present": 15,
+      "standard_files_missing": [],
+      "book_id_isolation": "passed",
+      "metadata_status": "needs_review",
+      "verifier_status": "needs_review_metadata",
+      "training_eligible": false,
+      "notes": [
+        "目录标题与TXT头标题不同",
+        "CSV声明626、header声明630、解析630",
+        "章节号610重复、611缺失；不补写",
+        "结构索引/卡片，不是语义蒸馏或质量证明"
+      ]
+    }
+  ],
+  "totals": {
+    "books": 5,
+    "source_sha_matches": 5,
+    "source_sha_mismatches": 0,
+    "processed_chapters": 3125,
+    "failed_chapters": 0,
+    "chapter_manifest_lines": 3125,
+    "chapter_card_lines": 3125,
+    "chapter_verification_lines": 2495,
+    "standard_files_present_sum": 74,
+    "standard_files_expected_sum": 75,
+    "books_with_all_15_standard_files": 4,
+    "books_missing_standard_files": 1,
+    "source_coverage_1_count": 5,
+    "training_eligible": 0,
+    "statuses": {
+      "needs_review_metadata": 3,
+      "partial_pending_missing_verifications": 1,
+      "needs_review_numbering_and_title": 1
+    }
+  },
+  "final_status": "partial_pending",
+  "final_notes": [
+    "源SHA与source repo main逐一回读匹配，5/5通过。",
+    "所有已有JSON/JSONL结果的book_id均与目录book_id一致，未发现跨书污染。",
+    "书03缺chapter_verifications.jsonl，必须补齐后再视为结构验收通过。",
+    "所有候选均training_eligible=false；本报告不做语义质量、商业质量或人工采用判断。",
+    "书04的物理覆盖为1，但唯一章节号覆盖低是编号重置问题，不能直接等同漏章。"
+  ]
+}
