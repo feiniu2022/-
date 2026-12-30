@@ -1,0 +1,36 @@
+{
+  "book_id": "FQ_7700925670062296088",
+  "title": "一人：老天师求我别练魔功了",
+  "source_path": "fulltext/anime_动漫衍生/08_一人：老天师求我别练魔功了_7700925670062296088.txt",
+  "source_sha256": "293baccb748e4fe9dbc7528adbefed15ab750f0f",
+  "parsed_chapters": 0,
+  "declared_chapters": 139,
+  "chapter_coverage": 0,
+  "chapter_cards": 0,
+  "chapter_verifications": {
+    "pending": 0,
+    "verified": 0,
+    "failed": 0
+  },
+  "arc_cards": 0,
+  "metadata_conflicts": [
+    {
+      "type": "catalog_chapter_count_outdated",
+      "declared_chapters": 139,
+      "parsed_chapters": 0
+    },
+    {
+      "type": "title_conflict",
+      "catalog_title": "一人：老天师求我别练魔功了",
+      "source_title": "一人:老天师求我别练魔功了"
+    }
+  ],
+  "failures": [],
+  "status": "needs_review_structural_only",
+  "training_eligible": false,
+  "semantic_status": "pending",
+  "human_status": "not_reviewed",
+  "notes": [
+    "本轮为结构候选，不代表语义质量或训练晋级"
+  ]
+}
