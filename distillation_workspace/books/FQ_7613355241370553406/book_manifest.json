@@ -1,0 +1,45 @@
+{
+  "book_id": "FQ_7613355241370553406",
+  "title": "我是皇帝我怕谁？",
+  "source_title": "我是皇帝我怕谁？",
+  "author": "鸢尾鸟1",
+  "source_path": "fulltext/warspy_抗战谍战/02_我是皇帝我怕谁？_7613355241370553406.txt",
+  "source_blob_sha": "c6c3a026881449212314e54972505a863ba862bb",
+  "source_repo": "feiniu2022/fanqie-novel-fulltext",
+  "source_completion": "serial_snapshot",
+  "captured_date": "2026-12-30",
+  "parser_version": "batch42-heading-v1",
+  "prompt_version": "batch42-structural-v1",
+  "method": "structural-index-only",
+  "semantic_status": "not_run",
+  "independent_verification": false,
+  "human_approval": false,
+  "training_eligible": false,
+  "declared_chapters_csv": 733,
+  "declared_chapters_header": 735,
+  "parsed_chapters": 735,
+  "physical_chapters": 735,
+  "processed_chapters": 735,
+  "failed_chapters": 0,
+  "skipped_chapters": 0,
+  "duplicate_chapter_numbers": [],
+  "missing_chapter_numbers": [],
+  "declared_chars": 1613751,
+  "measured_chars": 1839600,
+  "non_whitespace_chars": 1655079,
+  "source_coverage": 1,
+  "status": "completed_with_metadata_note",
+  "metadata_conflicts": [
+    {
+      "type": "catalog_chapter_count_outdated",
+      "declared_csv": 733,
+      "parsed": 735
+    },
+    {
+      "type": "character_count_method_conflict",
+      "declared_chars": 1613751,
+      "measured_chars": 1839600,
+      "non_whitespace_chars": 1655079
+    }
+  ]
+}
