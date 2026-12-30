@@ -1,0 +1,30 @@
+{
+  "book_id": "FQ_7702274222105562136",
+  "items": [
+    {
+      "type": "title_conflict",
+      "severity": "medium",
+      "catalog_title": "决战朝鲜之士兵为王",
+      "source_title": "抗美援朝：疯狂的汽车兵",
+      "action": "retain_source_title_and_catalog_alias",
+      "status": "needs_review"
+    },
+    {
+      "type": "catalog_chapter_count_outdated",
+      "severity": "medium",
+      "declared_chapters_csv": 213,
+      "parsed_chapters": 217,
+      "status": "needs_review"
+    },
+    {
+      "type": "character_count_method_conflict",
+      "severity": "low",
+      "declared_chars": 461370,
+      "measured_chars": 518459,
+      "non_whitespace_chars": 472535,
+      "status": "needs_review"
+    }
+  ],
+  "status": "needs_review",
+  "training_eligible": false
+}
