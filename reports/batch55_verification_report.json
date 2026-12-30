@@ -1,0 +1,237 @@
+{
+  "batch_id": "batch55",
+  "verification_branch": "batch55-verification-20261230",
+  "verified_at": "2026-12-30",
+  "repository": "feiniu2022/-",
+  "source_policy": "read_only_independent_verification",
+  "scope": "Five batch55 book branches; no book cards modified.",
+  "summary": {
+    "books": 5,
+    "total_chapters": 824,
+    "chapter_manifest_records": 824,
+    "chapter_card_records": 824,
+    "chapter_verification_records": 824,
+    "processed_chapters": 824,
+    "failed_chapters": 0,
+    "coverage": 1,
+    "missing_chapters": 0,
+    "duplicate_chapter_numbers": 0,
+    "semantic_independent_verified": 0,
+    "human_approved": 0,
+    "training_eligible": 0,
+    "verification_status": "pending_all",
+    "overall_status": "needs_review_structural_only"
+  },
+  "standard_file_rule": {
+    "expected_files_per_book": 15,
+    "directory_entries_per_book": 15,
+    "books_with_15_entries": 5,
+    "missing_standard_entries": [],
+    "note": "Each directory has 15 entries including README.md. The report reads the 14 machine artifacts; book cards are present as book_summary/story_dna and related files."
+  },
+  "books": [
+    {
+      "book_id": "FQ_7702274222105562136",
+      "branch": "batch55-book01-20261230",
+      "head": "dc40aef923e9584b7ac461390519af51a50c62f0",
+      "path": "distillation_workspace/books/FQ_7702274222105562136",
+      "title": "决战朝鲜之士兵为王",
+      "source_title": "抗美援朝：疯狂的汽车兵",
+      "source_sha": "c39385283edddacc56269a732bb324452c28e7c7",
+      "source_sha_expected": "c39385283edddacc56269a732bb324452c28e7c7",
+      "source_sha_match": true,
+      "declared_chapters_csv": 213,
+      "declared_chapters_header": 217,
+      "parsed_chapters": 217,
+      "processed_chapters": 217,
+      "failed_chapters": 0,
+      "coverage": 1,
+      "chapter_manifest_records": 217,
+      "chapter_card_records": 217,
+      "chapter_verification_records": 217,
+      "arc_card_records": 8,
+      "missing_chapter_numbers": [],
+      "duplicate_chapter_numbers": [],
+      "verification_status_counts": {
+        "pending": 217
+      },
+      "semantic_independent_verified": 0,
+      "human_approved": 0,
+      "training_eligible": 0,
+      "metadata_conflicts": [
+        "title_conflict",
+        "catalog_chapter_count_outdated",
+        "character_count_method_conflict"
+      ],
+      "status": "needs_review_structural_only",
+      "blockers": [
+        "All cards are metadata_and_structure_only with confidence 0; no semantic evidence.",
+        "Title alias and CSV 213 vs parsed 217 require review.",
+        "All independent verification records remain pending."
+      ]
+    },
+    {
+      "book_id": "FQ_7702696450165050392",
+      "branch": "batch55-book02-20261230",
+      "head": "e1e5dcbdf92a99916f9aac11fbff99b9f1977201",
+      "path": "books/FQ_7702696450165050392",
+      "title": "开局雪中死谏，我，世界清理师！",
+      "source_title": "开局雪中死谏，我，世界清理师！",
+      "source_sha": "5961990e4dd04248e4bcc71e5a1d6aa76c821bda",
+      "source_sha_expected": null,
+      "source_sha_match": null,
+      "source_sha_expected_note": "Parent task did not provide an expected SHA; metadata source_blob_sha is recorded and internally consistent.",
+      "declared_chapters_csv": 178,
+      "declared_chapters_header": 178,
+      "parsed_chapters": 178,
+      "processed_chapters": 178,
+      "failed_chapters": 0,
+      "coverage": 1,
+      "chapter_manifest_records": 178,
+      "chapter_card_records": 178,
+      "chapter_verification_records": 178,
+      "arc_card_records": 6,
+      "missing_chapter_numbers": [],
+      "duplicate_chapter_numbers": [],
+      "verification_status_counts": {
+        "pending": 178
+      },
+      "semantic_independent_verified": 0,
+      "human_approved": 0,
+      "training_eligible": 0,
+      "metadata_conflicts": [
+        "character_count_method_conflict"
+      ],
+      "status": "needs_review_structural_only",
+      "blockers": [
+        "Cards are structural_index_only with confidence 0 and semantic_status not_run.",
+        "Declared 430209 vs measured 517099 characters is unresolved.",
+        "All independent verification records remain pending."
+      ]
+    },
+    {
+      "book_id": "FQ_7703008292557032510",
+      "branch": "batch55-book03-20261230",
+      "head": "2c11875c0c159a9182c49e3909eda8f13ca13ad5",
+      "path": "books/FQ_7703008292557032510",
+      "title": "一人：苦追八奇技？我万界抽技能",
+      "source_title": "一人：苦追八奇技？我万界抽技能",
+      "source_sha": "f78846245bfccdea18042f8f6e97d93df29d816b",
+      "source_sha_expected": "f78846245bfccdea18042f8f6e97d93df29d816b",
+      "source_sha_match": true,
+      "declared_chapters_csv": 176,
+      "declared_chapters_header": 180,
+      "parsed_chapters": 180,
+      "processed_chapters": 180,
+      "failed_chapters": 0,
+      "coverage": 1,
+      "chapter_manifest_records": 180,
+      "chapter_card_records": 180,
+      "chapter_verification_records": 180,
+      "arc_card_records": 0,
+      "missing_chapter_numbers": [],
+      "duplicate_chapter_numbers": [],
+      "verification_status_counts": {
+        "pending": 180
+      },
+      "semantic_independent_verified": 0,
+      "human_approved": 0,
+      "training_eligible": 0,
+      "metadata_conflicts": [
+        "catalog_chapter_count_outdated",
+        "character_count_method_conflict"
+      ],
+      "status": "needs_review_artifact_incomplete",
+      "blockers": [
+        "arc_cards.jsonl exists but contains 0 records, so stage coverage is incomplete.",
+        "All chapter cards are structural_index_only with null required fields/confidence 0.",
+        "CSV declares 176 while parser finds 180; character count conflict unresolved.",
+        "All independent verification records remain pending."
+      ]
+    },
+    {
+      "book_id": "FQ_7703517354944105496",
+      "branch": "batch55-book04-20261230",
+      "head": "7b5561edd89a5619988f0db05fcf917e657614ca",
+      "path": "books/FQ_7703517354944105496",
+      "title": "西幻：禁术随便放，姐姐随便撩",
+      "source_title": "西幻：禁术随便放，姐姐随便撩",
+      "source_sha": "d9bf4b41bee39e31a13d2fa487f69920e33792c5",
+      "source_sha_expected": "d9bf4b41bee39e31a13d2fa487f69920e33792c5",
+      "source_sha_match": true,
+      "declared_chapters_csv": 124,
+      "declared_chapters_header": 124,
+      "parsed_chapters": 124,
+      "processed_chapters": 124,
+      "failed_chapters": 0,
+      "coverage": 1,
+      "chapter_manifest_records": 124,
+      "chapter_card_records": 124,
+      "chapter_verification_records": 124,
+      "arc_card_records": 5,
+      "missing_chapter_numbers": [],
+      "duplicate_chapter_numbers": [],
+      "verification_status_counts": {
+        "pending": 124
+      },
+      "semantic_independent_verified": 0,
+      "human_approved": 0,
+      "training_eligible": 0,
+      "metadata_conflicts": [
+        "character_count_method_conflict"
+      ],
+      "status": "needs_review_structural_only",
+      "blockers": [
+        "Cards are structural_index_only, source_grounded=false, confidence 0, semantic_status not_run.",
+        "Declared 326656 vs measured 416403 characters is unresolved.",
+        "All independent verification records remain pending."
+      ]
+    },
+    {
+      "book_id": "FQ_7703904174127189054",
+      "branch": "batch55-book05-20261230",
+      "head": "dd80228c073b6a4268b80c039e119b17eca1a0a7",
+      "path": "books/FQ_7703904174127189054",
+      "title": "登录神话，从灌江口斩妖开始",
+      "source_title": "登录神话，从灌江口斩妖开始",
+      "source_sha": "3b730de98322291c73b4edc0a2ea81dd09c9dcbf",
+      "source_sha_expected": "3b730de98322291c73b4edc0a2ea81dd09c9dcbf",
+      "source_sha_match": true,
+      "declared_chapters_csv": 123,
+      "declared_chapters_header": 125,
+      "parsed_chapters": 125,
+      "processed_chapters": 125,
+      "failed_chapters": 0,
+      "coverage": 1,
+      "chapter_manifest_records": 125,
+      "chapter_card_records": 125,
+      "chapter_verification_records": 125,
+      "arc_card_records": 5,
+      "missing_chapter_numbers": [],
+      "duplicate_chapter_numbers": [],
+      "verification_status_counts": {
+        "pending": 125
+      },
+      "semantic_independent_verified": 0,
+      "human_approved": 0,
+      "training_eligible": 0,
+      "metadata_conflicts": [
+        "catalog_chapter_count_outdated",
+        "character_count_method_conflict"
+      ],
+      "status": "needs_review_structural_only",
+      "blockers": [
+        "Cards are structural_index_only with confidence 0, semantic evidence absent.",
+        "CSV declares 123 while header/parser show 125; character count conflict unresolved.",
+        "All independent verification records remain pending."
+      ]
+    }
+  ],
+  "global_blockers": [
+    "The 824 cards are structural indexes, not source-grounded semantic chapter distillations; required fields are null/empty and confidence is 0.",
+    "All 824 chapter_verifications records are pending; semantic independent verification and human approval are both zero.",
+    "Book03 has zero arc-card records despite an arc_cards.jsonl file, so stage merge is incomplete.",
+    "Metadata conflicts remain unresolved for every book; title/count/character conflicts are preserved, not silently corrected."
+  ],
+  "decision": "Do not promote any book to training, RAG, or approved preference data. Keep all five in needs_review/structural_only states."
+}
