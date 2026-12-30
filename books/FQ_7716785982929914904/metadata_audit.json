@@ -19,8 +19,8 @@
   "source_blob_sha": "bf0ade8e5cb1159b5bc4f077e010be85ce4f05d3",
   "source_completion": "serial_snapshot",
   "metadata_conflicts": [
-    "catalog declared 66 chapters vs header/parsed 68",
-    "CSV declared chars 197721 differs from TXT header chars 160841 and measured UTF-16 code units 197721"
+    "catalog declared 66 chapters vs TXT header/正文解析 68",
+    "TXT header declared chars 160841 differs from CSV declared chars 197721 and measured UTF-16 code units 197721"
   ],
   "title_alias": false,
   "rights_status": "source_license_requires_review",
