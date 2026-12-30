@@ -1,0 +1,59 @@
+{
+  "book_id": "FQ_7504433474799946776",
+  "catalog_title": "末日首长：开局接管一座县城",
+  "source_title": "末日首长：开局接管一座县城",
+  "source_author": "行雾海",
+  "declared_chapters_csv": 131,
+  "declared_chapters_header": 134,
+  "parsed_chapters": 132,
+  "processed_chapters": 132,
+  "failed_chapters": 0,
+  "skipped_chapters": 0,
+  "duplicate_chapter_numbers": [],
+  "missing_chapter_numbers": [
+    117,
+    124
+  ],
+  "declared_chars_csv": 356893,
+  "declared_chars_header": 294189,
+  "measured_chars": 356893,
+  "non_whitespace_chars": 301270,
+  "source_completion": "serial_snapshot",
+  "source_blob_sha": "3e25a7389749c681ca402ddce1f33c9e675a6acc",
+  "source_path": "fulltext/new_science_科幻末世/06_末日首长：开局接管一座县城_7504433474799946776.txt",
+  "metadata_conflicts": [
+    {
+      "type": "catalog_chapter_count_outdated",
+      "declared_chapters_header": 134,
+      "parsed_chapters": 132
+    },
+    {
+      "type": "catalog_chapter_count_outdated",
+      "declared_chapters_csv": 131,
+      "parsed_chapters": 132
+    },
+    {
+      "type": "character_count_method_conflict",
+      "declared_chars_csv": 356893,
+      "declared_chars_header": 294189,
+      "measured_chars": 356893,
+      "non_whitespace_chars": 301270
+    },
+    {
+      "type": "missing_chapter_number",
+      "values": [
+        117,
+        124
+      ]
+    }
+  ],
+  "semantic_status": "not_run",
+  "independent_verified": false,
+  "human_approved": false,
+  "training_eligible": false,
+  "status": "needs_review",
+  "rights_status": "source_license_requires_review",
+  "parser_version": "v1.0-heading-index",
+  "prompt_version": "structural-index-v1",
+  "source_read_coverage": 1
+}
