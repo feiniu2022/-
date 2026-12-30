@@ -27,15 +27,15 @@
 
 | book_id | 章节（物理/唯一） | 覆盖 | ARC | SHA | 标准文件 | 核验状态 |
 |---|---:|---:|---:|---|---:|---|
-| FQ_7615608355507145753 | 629/623 | 1.0 / unique 0.990461 | 21 | 匹配 | 14/15 | needs_review：6组重复章节号、缺核验账本 |
+| FQ_7615608355507145753 | 629/623 | 1.0 / unique 0.990461 | 21 | 匹配 | 15/15 | needs_review：6组重复章节号；629条核验全needs_review |
 | FQ_7617874343200050238 | 799/799 | 1.0 | 27 | 匹配 | 15/15 | needs_review：799条核验全为 needs_revision |
-| FQ_7623236326292212761 | 573/573 | 1.0 | 20 | 匹配 | 12/15 | needs_review：缺 book_summary、style_profile、chapter_verifications |
+| FQ_7623236326292212761 | 573/573 | 1.0 | 20 | 匹配 | 14/15 | needs_review：缺chapter_verifications |
 | FQ_7623384483550465049 | 238/238 | 1.0 | 8 | 匹配 | 7/15 | needs_review：缺 8个标准文件；CSV237/header238 |
 | FQ_7623581376586976281 | 759/759 | 1.0 | 26 | 匹配 | 14/15 | structural pass pending semantic；缺chapter_verifications |
 
 ## 关键问题
 
-1. 书01重复章节号：65、94、162、186、552、553。章节卡物理数量629，唯一章节号623，不能无条件视为无冲突完成。
+1. 书01重复章节号：65、94、162、186、552、553。章节卡物理数量629，唯一章节号623；已补chapter_verifications.jsonl，但629条全部needs_review，不能无条件视为无冲突完成。
 2. 书02的 `chapter_verifications.jsonl` 有799条，但 `verification_status=needs_revision` 全部，不得标记 verified。
 3. 书03结构覆盖完整，但缺 `book_summary.json` 和 `style_profile.json`。
 4. 书04结构覆盖完整，但缺 `book_manifest.json`、`book_summary.json`、`characters.json`、`timeline.json`、`foreshadowing.json`、`conflicts.json`、`style_profile.json`。
