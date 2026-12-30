@@ -70,7 +70,7 @@
       "structural_status": "completed_with_metadata_note",
       "verification_status": "needs_review",
       "notes": [
-        "所有15件标准文件存在，章节JSONL 629条有效且book_id隔离；chapter_verifications 629条全部needs_review。6组重复章节编号导致唯一章节覆盖率0.990461，需人工确认；标题为目录/正文别名冲突。"
+        "15件标准文件全部存在；629条chapter_verifications全部needs_review；6组重复章节编号导致唯一章节覆盖率0.990461，标题别名冲突。"
       ],
       "chapter_verification_records": 629,
       "chapter_verification_status_counts": {
@@ -109,7 +109,7 @@
       "structural_status": "needs_review",
       "verification_status": "needs_review",
       "notes": [
-        "所有结构文件和章节记录存在；独立章节核验文件799条全部为needs_revision，不能判为verified。目录标题与正文标题冲突。"
+        "15件标准文件全部存在；799条chapter_verifications全部needs_revision；目录/正文标题冲突，training=false。"
       ]
     },
     {
@@ -117,7 +117,7 @@
       "title": "高武：这个和尚太能装了",
       "source_title": "高武：这个和尚苟得离谱",
       "branch": "batch43-book03-20261230",
-      "branch_head": "32c24d06f461a3692be51a8b05d1f453795b479a",
+      "branch_head": "b1597da022670c6096b4a55b68fc5cf634186026",
       "source_sha": "bdfc14ae020a1292f6b8fa951ee964246aca81c6",
       "source_sha_manifest": "bdfc14ae020a1292f6b8fa951ee964246aca81c6",
       "source_sha_match": true,
@@ -133,17 +133,19 @@
       "arc_count": 20,
       "chapter_cards": 573,
       "chapter_manifest_records": 573,
-      "standard_files_present": 14,
-      "standard_files_missing": [
-        "chapter_verifications.jsonl"
-      ],
+      "standard_files_present": 15,
+      "standard_files_missing": [],
       "book_id_isolation": true,
       "training_eligible": false,
       "structural_status": "completed_with_metadata_note_structural_only",
       "verification_status": "needs_review",
       "notes": [
-        "book_summary和style_profile已补齐；章节和阶段结构覆盖完整且JSONL有效，但仍缺chapter_verifications.jsonl。标题为目录/正文别名冲突。"
-      ]
+        "15件标准文件全部存在；573条chapter_verifications全部needs_review，semantic_status=not_run；标题为目录/正文别名冲突。"
+      ],
+      "chapter_verification_records": 573,
+      "chapter_verification_status_counts": {
+        "needs_review": 573
+      }
     },
     {
       "book_id": "FQ_7623384483550465049",
@@ -173,7 +175,7 @@
       "structural_status": "needs_review",
       "verification_status": "needs_review",
       "notes": [
-        "15件标准文件全部存在；章节JSONL 238条有效且book_id隔离；chapter_verifications 238条全部needs_review。CSV声明237、正文解析238，且标题别名冲突。"
+        "15件标准文件全部存在；238条chapter_verifications全部needs_review；CSV237/header238，标题别名冲突。"
       ],
       "chapter_verification_records": 238,
       "chapter_verification_status_counts": {
@@ -185,7 +187,7 @@
       "title": "归国留洋水货？叫我芯片之父！",
       "source_title": "斯坦福：什么叫我也放走了五个师",
       "branch": "batch43-book05-20261230",
-      "branch_head": "df763caae90f1e50f99dadb10d4f5fcf81dd413a",
+      "branch_head": "7b77f31d29f125b111ce8db7b73dfd291556e140",
       "source_sha": "79ef4c94311e274be16a44438ace505bc0ea008e",
       "source_sha_manifest": "79ef4c94311e274be16a44438ace505bc0ea008e",
       "source_sha_match": true,
@@ -202,17 +204,19 @@
       "chapter_cards": 759,
       "chapter_manifest_records": 759,
       "verified_chapters": 0,
-      "standard_files_present": 14,
-      "standard_files_missing": [
-        "chapter_verifications.jsonl"
-      ],
+      "standard_files_present": 15,
+      "standard_files_missing": [],
       "book_id_isolation": true,
       "training_eligible": false,
       "structural_status": "completed_with_metadata_note",
-      "verification_status": "structural_pass_pending_semantic",
+      "verification_status": "structural_verified_pending_semantic",
       "notes": [
-        "14个标准文件齐全，章节JSONL有效且覆盖完整；标题别名和声明字数/实测字数冲突已记录。尚未进行语义/独立章节验证，training=false。"
-      ]
+        "15件标准文件全部存在；759条chapter_verifications为verified_structural_index，但semantic_status=not_run，training_eligible=false；标题别名及字数冲突已记录。"
+      ],
+      "chapter_verification_records": 759,
+      "chapter_verification_status_counts": {
+        "verified_structural_index": 759
+      }
     }
   ],
   "summary": {
@@ -229,24 +233,20 @@
     "source_coverage_all_submitted": 1,
     "arc_cards": 102,
     "chapter_cards": 2998,
-    "standard_complete_books": 3,
-    "books_needing_review": 5,
+    "standard_complete_books": 5,
+    "books_needing_review": 4,
     "pending_missing_output_books": 0,
     "duplicate_number_books": 1,
     "training_eligible_books": 0,
     "independent_verified_books": 0,
-    "status": "completed_with_review_required"
+    "status": "completed_structural_audit_with_semantic_pending",
+    "structural_pass_pending_semantic": 1
   },
   "conclusions": [
-    "五个book_id分支均存在且源文件SHA与manifest一致。",
-    "五本均training_eligible=false；没有任何一本可进入正式训练库。",
-    "书01有6组重复章节号；书02章节核验799条全部needs_revision；书03缺2个标准文件；书04缺7个标准文件；书05结构文件齐全但尚无语义核验。",
-    "上述问题均已保留为needs_review，不得把本批标记为全数completed。",
-    "chapter_verifications.jsonl为独立核验必需件；仅书02提交该文件且其799条全部needs_revision，其余四本均缺该文件。",
-    "书01/书05后续提交已回读，五个目标book_id目录均已存在；此前pending状态已解除。",
-    "汇总计数复核：629+799+573+238+759=2998物理章节；623+799+573+238+759=2992唯一章节号。",
-    "书01已补齐chapter_verifications（629条全部needs_review），书03已补齐book_summary/style_profile；书03仍缺chapter_verifications。",
-    "书04已补齐全部15件标准文件，但238条chapter_verifications全部needs_review；书03和书05仍缺chapter_verifications。",
-    "书04最终HEAD已更新为963821bb508c9a0a7ea75192881a4f489355e1a3（non_whitespace字段修正后回读），15标准件/238核验保持不变。"
+    "五个book_id分支均存在，且各自15件标准文件均已回读存在。",
+    "五本源文件SHA全部与源仓库feiniu2022/fanqie-novel-fulltext/main匹配；章节JSONL均可解析且未发现跨书book_id。",
+    "总计2998个物理章节、2992个唯一章节号；失败章节0；ARC 102；所有书training_eligible=false。",
+    "书01 6组重复章节号且629条核验全needs_review；书02 799条全needs_revision；书03 573条全needs_review；书04 238条全needs_review；书05结构核验759条verified_structural_index但semantic_status=not_run。",
+    "本批结构文件完整，但尚无任何一本通过独立语义核验与人工批准，不得进入正式训练库。"
   ]
 }
