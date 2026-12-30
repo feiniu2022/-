@@ -1,0 +1,12 @@
+# Batch23 Book02 structural distillation
+- title: 死亡选择：我开局完美驾驭厉鬼！
+- author: 东方迎
+- book_id: FQ_7709781727102651454
+- source_blob_sha: d813f0e1674c87a885b847bd1a9d79e29ab757f2
+- chapters: 133/133; failed: 0
+- arcs: 7
+- status: completed_with_metadata_note_structural_only
+- semantic distillation: not run; independent verification: pending
+- training_eligible: false
+- Metadata note: CSV declares 130 chapters while TXT header/parsed source has 133; header chars 288470 vs CSV/measured 348070.
+- Raw prose is not copied. Cards are source-indexed structural candidates only.
