@@ -1,0 +1,42 @@
+{
+  "book_id": "FQ_7678270580621052953",
+  "catalog_title": "我，许仙，誓要成仙！",
+  "source_title": "我，许仙，誓要成仙！",
+  "source_author": "旧衣柜里深呼吸",
+  "declared_chapters_csv": 109,
+  "declared_chapters_header": 109,
+  "parsed_chapters": 109,
+  "processed_chapters": 109,
+  "failed_chapters": 0,
+  "skipped_chapters": 0,
+  "declared_chars": 309194,
+  "measured_chars": 369969,
+  "non_whitespace_chars": 315433,
+  "source_blob_sha": "f093a88935fc627ed838d94d8845f701dd43da0b",
+  "metadata_conflicts": [
+    {
+      "type": "character_count_method_conflict",
+      "declared_chars": 309194,
+      "measured_chars": 369969,
+      "non_whitespace_chars": 315433,
+      "action": "保留三种统计，按正文解析处理"
+    }
+  ],
+  "duplicate_chapter_numbers": [],
+  "missing_chapter_numbers": [],
+  "source_completion": "serial_snapshot",
+  "training_eligible": false,
+  "status": "completed_with_metadata_note",
+  "parser_version": "heading_regex_v2",
+  "prompt_version": "distill-v1.0-structural",
+  "captured_at": "2026-12-30T13:09:22+08:00",
+  "source_path": "fulltext/oriental_东方玄幻/10_我，许仙，誓要成仙！_7678270580621052953.txt",
+  "chapter_coverage": 1,
+  "independent_verification": "pending",
+  "file_name": "10_我，许仙，誓要成仙！_7678270580621052953.txt",
+  "file_path": "fulltext/oriental_东方玄幻/10_我，许仙，誓要成仙！_7678270580621052953.txt",
+  "file_hash": "f093a88935fc627ed838d94d8845f701dd43da0b",
+  "file_size": 369969,
+  "output_dir": "books/FQ_7678270580621052953",
+  "chapter_cards_file": "books/FQ_7678270580621052953/chapter_cards.jsonl"
+}
