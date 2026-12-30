@@ -1,0 +1,42 @@
+{
+  "book_id": "FQ_7153918048745819172",
+  "title": "我靠摆烂拯救了全宗门",
+  "source_title": "我靠摆烂拯救了全宗门",
+  "author": "公主不回家",
+  "catalog_title": "我靠摆烂拯救了全宗门",
+  "source_blob_sha": "9c91ee9ae162be6e14351a73e398cd7ea7fefb6f",
+  "declared_chapters_csv": 627,
+  "declared_chapters_header": 627,
+  "parsed_chapters": 622,
+  "appendix_units": 5,
+  "physical_units": 627,
+  "processed_units": 627,
+  "failed_units": 0,
+  "duplicate_chapter_numbers": [],
+  "missing_chapter_numbers": [
+    406,
+    440,
+    479,
+    623,
+    624,
+    625,
+    626,
+    627
+  ],
+  "declared_chars": 1899187,
+  "measured_chars": 2153931,
+  "non_whitespace_chars": 1906402,
+  "source_completion": "serial_snapshot",
+  "parser_version": "heading-regex-v1",
+  "prompt_version": "structural-index-v1",
+  "status": "needs_review",
+  "training_eligible": false,
+  "semantic_verified": false,
+  "human_approved": false,
+  "source_coverage": 1,
+  "metadata_conflicts": [
+    "CSV/header声明627章，正文解析622章并含5个番外单元",
+    "CSV字数与实测字符数需复核"
+  ],
+  "notes": "结构索引候选，不含原文长段；需独立语义核验。"
+}
