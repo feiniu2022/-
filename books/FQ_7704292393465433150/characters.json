@@ -1,0 +1,77 @@
+{
+  "book_id": "FQ_7704292393465433150",
+  "characters": [
+    {
+      "character_id": "FQ_7704292393465433150_CHAR_001",
+      "name": "陈东",
+      "role": "protagonist",
+      "goals": [
+        "待核验"
+      ],
+      "fears": [
+        "死亡/失去亲人线索（待核验）"
+      ],
+      "beliefs": [],
+      "misbeliefs": [],
+      "abilities": [
+        "诡异复苏能力（设定层待核验）"
+      ],
+      "limitations": [
+        "待核验"
+      ],
+      "relationships": [],
+      "knowledge_scope": [],
+      "state_changes": [],
+      "source_refs": [
+        "book_intro"
+      ],
+      "confidence": 0.22
+    },
+    {
+      "character_id": "FQ_7704292393465433150_CHAR_002",
+      "name": "系统",
+      "role": "system_or_rule",
+      "goals": [
+        "提供诡异复苏机制（设定层待核验）"
+      ],
+      "fears": [],
+      "beliefs": [],
+      "misbeliefs": [],
+      "abilities": [],
+      "limitations": [],
+      "relationships": [
+        "FQ_7704292393465433150_CHAR_001"
+      ],
+      "knowledge_scope": [],
+      "state_changes": [],
+      "source_refs": [
+        "book_intro"
+      ],
+      "confidence": 0.15
+    },
+    {
+      "character_id": "FQ_7704292393465433150_CHAR_003",
+      "name": "陈东家人",
+      "role": "family_group",
+      "goals": [
+        "待核验"
+      ],
+      "fears": [],
+      "beliefs": [],
+      "misbeliefs": [],
+      "abilities": [],
+      "limitations": [],
+      "relationships": [
+        "FQ_7704292393465433150_CHAR_001"
+      ],
+      "knowledge_scope": [],
+      "state_changes": [],
+      "source_refs": [
+        "book_intro"
+      ],
+      "confidence": 0.1
+    }
+  ],
+  "verification_status": "pending",
+  "training_eligible": false
+}
