@@ -1,0 +1,33 @@
+{
+  "book_id": "FQ_7623236326292212761",
+  "title": "高武：这个和尚太能装了",
+  "source_title": "高武：这个和尚苟得离谱",
+  "source_author": "躺平摆烂二选一",
+  "source_blob_sha": "bdfc14ae020a1292f6b8fa951ee964246aca81c6",
+  "source_completion": "serial_snapshot",
+  "candidate_type": "structural_index_only",
+  "semantic_status": "not_run",
+  "training_eligible": false,
+  "source_coverage": 1,
+  "chapter_count": 573,
+  "arc_count": 20,
+  "core_premise": null,
+  "reader_promise": null,
+  "protagonist_arc": null,
+  "world_rules": [],
+  "conflict_escalation": [],
+  "character_arcs": [],
+  "relationship_network": [],
+  "timeline_ref": "timeline.json",
+  "foreshadowing_ref": "foreshadowing.json",
+  "payoff_patterns": [],
+  "emotion_curve": null,
+  "chapter_progression_rules": [],
+  "ending_hook_rules": [],
+  "abstract_style_rules": [],
+  "failure_modes": [
+    "语义蒸馏尚未运行",
+    "独立核验尚未运行"
+  ],
+  "source_refs": []
+}
