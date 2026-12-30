@@ -1,0 +1,43 @@
+{
+  "book_id": "FQ_7676486220452482072",
+  "title": "伪人作者穿古代，满朝文武皆素材",
+  "author": "春日渐",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/female_ancient_古风世情/03_伪人作者穿古代，满朝文武皆素材_7676486220452482072.txt",
+    "blob_sha": "3d49094e965ad6b4ee5f249b1ffc3003d68cc835"
+  },
+  "parsed_chapters": 214,
+  "processed_chapters": 214,
+  "chapter_coverage": 1,
+  "failed_chapters": 0,
+  "conflict_count": 2,
+  "metadata_conflicts": [
+    {
+      "type": "catalog_chapter_count_outdated",
+      "declared_chapters_csv": 212,
+      "parsed_chapters": 214,
+      "severity": "medium",
+      "status": "needs_review",
+      "description": "CSV声明章节数与正文标题解析数不一致，保留两者，不补写或删除章节。"
+    },
+    {
+      "type": "character_count_method_conflict",
+      "declared_chars": 424072,
+      "measured_chars": 494602,
+      "non_whitespace_chars": 435237,
+      "severity": "low",
+      "status": "needs_review"
+    }
+  ],
+  "status": "completed_with_metadata_note",
+  "verification": "pending",
+  "semantic_verified": false,
+  "human_approved": false,
+  "training_eligible": false,
+  "notes": [
+    "All chapter cards are structural index candidates only; no raw long passages retained.",
+    "CSV declared 212 vs downloaded/header/parsed 214 preserved as metadata conflict."
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "book_id": "FQ_7676486220452482072",
+  "title": "伪人作者穿古代，满朝文武皆素材",
+  "source_title": "伪人作者穿古代，满朝文武皆素材",
+  "source_author": "春日渐",
+  "catalog_title": "伪人作者穿古代，满朝文武皆素材",
+  "declared_chapters_csv": 212,
+  "declared_chapters_downloaded": 214,
+  "declared_chapters_header": 214,
+  "parsed_chapters": 214,
+  "processed_chapters": 214,
+  "failed_chapters": 0,
+  "skipped_chapters": 0,
+  "declared_chars": 424072,
+  "measured_chars": 494602,
+  "non_whitespace_chars": 435237,
+  "source_completion": "serial_snapshot",
+  "metadata_conflicts": [
+    {
+      "type": "catalog_chapter_count_outdated",
+      "declared_chapters_csv": 212,
+      "parsed_chapters": 214,
+      "severity": "medium",
+      "status": "needs_review",
+      "description": "CSV声明章节数与正文标题解析数不一致，保留两者，不补写或删除章节。"
+    },
+    {
+      "type": "character_count_method_conflict",
+      "declared_chars": 424072,
+      "measured_chars": 494602,
+      "non_whitespace_chars": 435237,
+      "severity": "low",
+      "status": "needs_review"
+    }
+  ],
+  "training_eligible": false,
+  "status": "completed_with_metadata_note",
+  "file_name": "03_伪人作者穿古代，满朝文武皆素材_7676486220452482072.txt",
+  "file_path": "fulltext/female_ancient_古风世情/03_伪人作者穿古代，满朝文武皆素材_7676486220452482072.txt",
+  "file_hash": "3d49094e965ad6b4ee5f249b1ffc3003d68cc835",
+  "parser_version": "anchored-chapter-v2",
+  "prompt_version": "structural-index-v1",
+  "source_refs": [
+    {
+      "repository": "feiniu2022/fanqie-novel-fulltext",
+      "ref": "main",
+      "path": "fulltext/female_ancient_古风世情/03_伪人作者穿古代，满朝文武皆素材_7676486220452482072.txt",
+      "blob_sha": "3d49094e965ad6b4ee5f249b1ffc3003d68cc835"
+    }
+  ],
+  "chapter_coverage": 1,
+  "verification_status": "pending",
+  "updated_at": "2026-12-30T21:27:16.568Z"
+}

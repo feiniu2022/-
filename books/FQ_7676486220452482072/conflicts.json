@@ -1,0 +1,24 @@
+{
+  "book_id": "FQ_7676486220452482072",
+  "conflicts": [
+    {
+      "type": "catalog_chapter_count_outdated",
+      "declared_chapters_csv": 212,
+      "parsed_chapters": 214,
+      "severity": "medium",
+      "status": "needs_review",
+      "description": "CSV声明章节数与正文标题解析数不一致，保留两者，不补写或删除章节。"
+    },
+    {
+      "type": "character_count_method_conflict",
+      "declared_chars": 424072,
+      "measured_chars": 494602,
+      "non_whitespace_chars": 435237,
+      "severity": "low",
+      "status": "needs_review"
+    }
+  ],
+  "unresolved_count": 2,
+  "status": "needs_review",
+  "training_eligible": false
+}
