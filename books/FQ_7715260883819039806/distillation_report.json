@@ -1,0 +1,44 @@
+{
+  "book_id": "FQ_7715260883819039806",
+  "title": "午夜枕边书：一晚一个恐怖小故事",
+  "author": "太阿秀",
+  "status": "completed_with_metadata_note",
+  "candidate_type": "structural_index_only",
+  "semantic_status": "not_run",
+  "training_eligible": false,
+  "source_blob_sha": "6805a5f21e21143b05c3c906db3a1bf8d6acdc84",
+  "source_path": "fulltext/new_spirit_悬疑灵异/08_午夜枕边书：一晚一个恐怖小故事_7715260883819039806.txt",
+  "source_chars": 274491,
+  "non_whitespace_chars": 246350,
+  "declared_chapters_csv": 108,
+  "declared_chapters_header": 110,
+  "parsed_chapters": 110,
+  "unique_chapter_numbers": 108,
+  "processed_chapters": 110,
+  "failed_chapters": 0,
+  "missing_chapter_numbers": [
+    27,
+    28
+  ],
+  "duplicate_chapter_numbers": [
+    7,
+    9
+  ],
+  "arc_count": 6,
+  "source_coverage": 1,
+  "files": [
+    "book_manifest.json",
+    "chapter_manifest.jsonl",
+    "chapter_cards.jsonl",
+    "arc_cards.json",
+    "story_dna.json",
+    "metadata_audit.json",
+    "distillation_report.json",
+    "README.md"
+  ],
+  "notes": [
+    "Structural index only; semantic model pass not run.",
+    "Raw prose not copied into outputs.",
+    "training_eligible remains false pending rights review and independent QA."
+  ]
+}
