@@ -1,0 +1,26 @@
+{
+  "book_id": "FQ_7709708265008925721",
+  "title": "不好意思，请离我前男友远点",
+  "conflicts": [
+    {
+      "conflict_id": "FQ_7709708265008925721_CONFLICT_001",
+      "type": "catalog_chapter_count_outdated",
+      "declared_chapters_csv": 65,
+      "declared_chapters_header": 67,
+      "parsed_chapters": 67,
+      "status": "resolved_for_processing",
+      "resolution": "正文严格章节解析为67；保留CSV旧值65"
+    },
+    {
+      "conflict_id": "FQ_7709708265008925721_CONFLICT_002",
+      "type": "character_count_method_conflict",
+      "declared_chars_header": 132495,
+      "declared_chars_csv": 162060,
+      "measured_chars": 162060,
+      "status": "needs_review",
+      "resolution": "分别保留header/CSV/measured，不覆盖"
+    }
+  ],
+  "unresolved_count": 1,
+  "training_eligible": false
+}
