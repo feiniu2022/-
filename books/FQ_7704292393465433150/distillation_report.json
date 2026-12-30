@@ -53,7 +53,23 @@
     "style_profile.json",
     "distillation_report.json"
   ],
-  "files_written": [],
+  "files_written": [
+    "README.md",
+    "book_manifest.json",
+    "chapter_manifest.jsonl",
+    "chapter_cards.jsonl",
+    "chapter_verifications.jsonl",
+    "metadata_audit.json",
+    "arc_cards.json",
+    "story_dna.json",
+    "book_summary.json",
+    "characters.json",
+    "timeline.json",
+    "foreshadowing.json",
+    "conflicts.json",
+    "style_profile.json",
+    "distillation_report.json"
+  ],
   "notes": [
     "结构蒸馏候选由章节标题/长度/安全关键词预抽取，未经过独立语义核验",
     "TXT连载快照，不推断最终结局",
