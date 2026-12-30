@@ -1,0 +1,33 @@
+{
+  "book_id": "FQ_7708581715547016254",
+  "status": "needs_review",
+  "items": [
+    {
+      "type": "catalog_chapter_count_outdated",
+      "declared_chapters_csv": 88,
+      "downloaded_chapters": 92,
+      "parsed_chapters": 92,
+      "description": "CSV声明章节数88与下载/正文实际92不一致",
+      "status": "needs_review",
+      "conflict_id": "FQ_7708581715547016254_CONFLICT_001"
+    },
+    {
+      "type": "character_count_method_conflict",
+      "declared_chars_header": 195670,
+      "measured_chars": 224188,
+      "non_whitespace_chars": 200477,
+      "description": "正文头声明字数与文件实测字符数口径不同",
+      "status": "needs_review",
+      "conflict_id": "FQ_7708581715547016254_CONFLICT_002"
+    }
+  ],
+  "source_refs": [
+    {
+      "repository": "feiniu2022/fanqie-novel-fulltext",
+      "ref": "main",
+      "path": "fulltext/new_farming_都市种田/04_六零耀祖？不！我乃全家顶梁柱！_7708581715547016254.txt",
+      "blob_sha": "fe1bb721be4a320ae4208f23bc7ef59633bcf592"
+    }
+  ],
+  "training_eligible": false
+}
