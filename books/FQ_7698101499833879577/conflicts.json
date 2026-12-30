@@ -1,0 +1,26 @@
+{
+  "book_id": "FQ_7698101499833879577",
+  "items": [
+    {
+      "conflict_id": "FQ_7698101499833879577_CONFLICT_001",
+      "type": "metadata_conflict",
+      "description": "CSV total_chapters=104 differs from downloaded/parsed 106; header declares 106",
+      "status": "needs_review",
+      "source_refs": [
+        "download_summary.csv",
+        "fulltext/new_west_西方奇幻/01_我真得控制你了，女巫小姐！_7698101499833879577.txt"
+      ]
+    },
+    {
+      "conflict_id": "FQ_7698101499833879577_CONFLICT_002",
+      "type": "metadata_conflict",
+      "description": "header chars=301815 differs from CSV chars=358224 and measured UTF-16 chars=358224",
+      "status": "needs_review",
+      "source_refs": [
+        "download_summary.csv",
+        "fulltext/new_west_西方奇幻/01_我真得控制你了，女巫小姐！_7698101499833879577.txt"
+      ]
+    }
+  ],
+  "status": "needs_review"
+}
