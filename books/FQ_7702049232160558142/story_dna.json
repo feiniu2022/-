@@ -1,0 +1,132 @@
+{
+  "schema_version": "batch30.story_dna.v1",
+  "generated_at": "2026-12-30",
+  "book_id": "FQ_7702049232160558142",
+  "source_blob_sha": "b1486869435d08fc94c5de26be1552a1d18b1942",
+  "source_refs": [
+    {
+      "repository": "feiniu2022/fanqie-novel-fulltext",
+      "path": "fulltext/new_urban_brain_都市脑洞/02_你一个厨子怎么混到恋综去了？_7702049232160558142.txt",
+      "ref": "main",
+      "blob_sha": "b1486869435d08fc94c5de26be1552a1d18b1942",
+      "start_line": 1,
+      "end_line": 20
+    }
+  ],
+  "metadata": {
+    "title": "：你一个厨子怎么混到恋综去了？",
+    "filename_title": "你一个厨子怎么混到恋综去了？",
+    "title_aliases": [
+      "你一个厨子怎么混到恋综去了？"
+    ],
+    "author": "：墨上人如人",
+    "status": "：连载",
+    "category": "：都市脑洞",
+    "tags": "：系统",
+    "declared_chapters": null,
+    "parsed_chapters": 127
+  },
+  "dna": {
+    "premise": null,
+    "protagonist": {
+      "name": null,
+      "role": null,
+      "evidence": "not semantically extracted",
+      "confidence": "unknown"
+    },
+    "setting": [
+      "：都市脑洞"
+    ],
+    "genre_signals": [
+      "：都市脑洞",
+      "：系统"
+    ],
+    "central_tension": null,
+    "reader_promise": null,
+    "recurring_motifs": [
+      {
+        "term": "厨子",
+        "chapter_occurrence_count": 7
+      },
+      {
+        "term": "恋综",
+        "chapter_occurrence_count": 51
+      },
+      {
+        "term": "美食",
+        "chapter_occurrence_count": 11
+      },
+      {
+        "term": "厨房",
+        "chapter_occurrence_count": 67
+      },
+      {
+        "term": "嘉宾",
+        "chapter_occurrence_count": 76
+      },
+      {
+        "term": "节目",
+        "chapter_occurrence_count": 74
+      },
+      {
+        "term": "导演",
+        "chapter_occurrence_count": 60
+      },
+      {
+        "term": "练习生",
+        "chapter_occurrence_count": 11
+      },
+      {
+        "term": "拍摄",
+        "chapter_occurrence_count": 9
+      },
+      {
+        "term": "直播",
+        "chapter_occurrence_count": 110
+      },
+      {
+        "term": "观察员",
+        "chapter_occurrence_count": 1
+      },
+      {
+        "term": "小屋",
+        "chapter_occurrence_count": 56
+      },
+      {
+        "term": "料理",
+        "chapter_occurrence_count": 11
+      },
+      {
+        "term": "餐厅",
+        "chapter_occurrence_count": 20
+      },
+      {
+        "term": "食材",
+        "chapter_occurrence_count": 60
+      },
+      {
+        "term": "明星",
+        "chapter_occurrence_count": 10
+      }
+    ],
+    "structural_observations": {
+      "chapter_title_count": 127,
+      "first_chapter_title": "你也不想大晚上的无家可归吧？",
+      "last_chapter_title": "学技术",
+      "fixed_stage_window_size": 20,
+      "stage_count": 7,
+      "all_chapters_nonempty": true
+    }
+  },
+  "provenance": {
+    "method": "source metadata + chapter headings + aggregate structural signals",
+    "semantic_model_review": false,
+    "independent_source_review": false,
+    "human_review": false,
+    "copied_long_text": false
+  },
+  "status": "candidate_structural_only",
+  "training_eligible": false,
+  "rights_status": "source_license_requires_review",
+  "next_gate": "independent source-grounded review, then human approval; do not promote to training/RAG"
+}
