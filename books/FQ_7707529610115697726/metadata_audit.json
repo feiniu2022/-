@@ -1,0 +1,31 @@
+{
+  "book_id": "FQ_7707529610115697726",
+  "catalog_title": "班级死亡游戏：我靠时停称霸全校",
+  "source_title": "班级死亡游戏：我靠时停称霸全校",
+  "author": "阿卡i",
+  "declared_chapters_csv": 89,
+  "declared_chapters_header": 92,
+  "parsed_chapters": 92,
+  "processed_chapters": 92,
+  "failed_chapters": 0,
+  "duplicate_chapters": [],
+  "missing_chapters": [],
+  "declared_chars": 275496,
+  "measured_chars": 275496,
+  "non_whitespace_chars": 229381,
+  "metadata_conflicts": [
+    {
+      "type": "catalog_chapter_count_outdated",
+      "declared": 89,
+      "parsed": 92,
+      "severity": "medium"
+    }
+  ],
+  "source_completion": "serial_snapshot",
+  "training_eligible": false,
+  "status": "completed_with_metadata_note",
+  "notes": [
+    "按正文实际连续章节处理；CSV声明值保留，不覆盖",
+    "连载快照，不推断终局"
+  ]
+}
