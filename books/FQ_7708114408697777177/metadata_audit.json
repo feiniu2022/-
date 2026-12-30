@@ -46,6 +46,10 @@
   ],
   "source_completion": "serial_snapshot",
   "training_eligible": false,
-  "status": "completed_with_metadata_note",
-  "rights_status": "source_license_requires_review"
+  "status": "needs_review",
+  "rights_status": "source_license_requires_review",
+  "review_blockers": [
+    "missing_chapter_numbers:37,38,69",
+    "duplicate_chapter_numbers:33,34,68"
+  ]
 }
