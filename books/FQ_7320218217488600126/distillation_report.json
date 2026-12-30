@@ -1,0 +1,35 @@
+{
+  "book_id": "FQ_7320218217488600126",
+  "title": "领主：我在苦痛世界，养成少女",
+  "source_blob_sha": "42b129ea2ebdedeb9df868fc8e3bc9c6818d3d25",
+  "source_path": "fulltext/read_west_西方奇幻/04_领主：我在苦痛世界，养成少女_7320218217488600126.txt",
+  "declared_chapters": 2128,
+  "parsed_chapters": 2128,
+  "processed_chapters": 2128,
+  "verified_chapters": 0,
+  "failed_chapters": 0,
+  "missing_chapters": 33,
+  "duplicate_chapters": 24,
+  "arc_count": 71,
+  "source_coverage": 1,
+  "source_chars_header": 4341618,
+  "measured_chars": 5068609,
+  "metadata_conflicts": [
+    {
+      "type": "title_conflict",
+      "catalog_title": "领主：我在苦痛世界，养成少女",
+      "source_title": "西幻：女皇陛下，朕是帝国忠臣啊",
+      "resolution": "treated as renamed-title alias; preserved both; semantic identity review required"
+    }
+  ],
+  "semantic_status": "not_run",
+  "training_eligible": false,
+  "human_approved": false,
+  "status": "needs_review",
+  "method": "structural-index-only",
+  "generated_at": "2026-12-30T00:00:00Z",
+  "notes": [
+    "No raw prose stored; chapter cards use headings and offsets only.",
+    "Requires independent semantic verification before promotion."
+  ]
+}

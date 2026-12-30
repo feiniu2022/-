@@ -1,0 +1,18 @@
+{
+  "book_id": "FQ_7320218217488600126",
+  "conflicts": [
+    {
+      "conflict_id": "FQ_7320218217488600126_CONFLICT_001",
+      "type": "title_conflict",
+      "description": "目录标题与正文标题不一致：领主：我在苦痛世界，养成少女 / 西幻：女皇陛下，朕是帝国忠臣啊",
+      "severity": "medium",
+      "status": "needs_review",
+      "resolution": null,
+      "source_refs": [
+        "fulltext/read_west_西方奇幻/04_领主：我在苦痛世界，养成少女_7320218217488600126.txt"
+      ]
+    }
+  ],
+  "source_coverage": 1,
+  "training_eligible": false
+}
