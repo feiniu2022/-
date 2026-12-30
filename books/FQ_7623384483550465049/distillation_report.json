@@ -11,14 +11,24 @@
   "semantic_distillation": false,
   "independent_verification": false,
   "training_eligible": false,
-  "status": "completed_with_metadata_note_structural_only",
+  "status": "needs_review",
   "metadata_conflicts": 2,
   "output_paths": [
+    "books/FQ_7623384483550465049/book_manifest.json",
+    "books/FQ_7623384483550465049/book_summary.json",
     "books/FQ_7623384483550465049/chapter_manifest.jsonl",
     "books/FQ_7623384483550465049/chapter_cards.jsonl",
+    "books/FQ_7623384483550465049/chapter_verifications.jsonl",
     "books/FQ_7623384483550465049/arc_cards.json",
     "books/FQ_7623384483550465049/story_dna.json",
+    "books/FQ_7623384483550465049/characters.json",
+    "books/FQ_7623384483550465049/timeline.json",
+    "books/FQ_7623384483550465049/foreshadowing.json",
+    "books/FQ_7623384483550465049/conflicts.json",
+    "books/FQ_7623384483550465049/style_profile.json",
     "books/FQ_7623384483550465049/metadata_audit.json",
     "books/FQ_7623384483550465049/distillation_report.json"
-  ]
+  ],
+  "verification_status": "needs_review",
+  "chapter_verifications": 238
 }
