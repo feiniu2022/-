@@ -1,0 +1,19 @@
+{
+  "schema_version": "batch34.identity_validation.v1",
+  "book_id": "FQ_7671204321752517656",
+  "catalog_title": "因为重女，今天也在为教资发愁",
+  "source_title_from_header": "为了活命今天也在被重女攻击教资",
+  "source_author": "白落不睡觉",
+  "path": "fulltext/new_west_西方奇幻/03_因为重女，今天也在为教资发愁_7671204321752517656.txt",
+  "source_blob_sha": "2bf9a60a80ff442662343c4b26d3bb6cf62b6bad",
+  "identity_status": "title_alias_required",
+  "metadata_conflicts": [
+    "filename/catalog title is an alias of source header title",
+    "CSV says 73 chapters; strict parser found 74"
+  ],
+  "rights_status": "source_license_requires_review",
+  "training_eligible": false,
+  "notes": [
+    "No semantic or rights verification performed."
+  ]
+}

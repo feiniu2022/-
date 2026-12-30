@@ -1,0 +1,31 @@
+{
+  "schema_version": "batch34.book_manifest.v1",
+  "book_id": "FQ_7671204321752517656",
+  "catalog_title": "因为重女，今天也在为教资发愁",
+  "source_title": "为了活命今天也在被重女攻击教资",
+  "author": "白落不睡觉",
+  "source_path": "fulltext/new_west_西方奇幻/03_因为重女，今天也在为教资发愁_7671204321752517656.txt",
+  "source_ref": "main",
+  "source_blob_sha": "2bf9a60a80ff442662343c4b26d3bb6cf62b6bad",
+  "file_chars": 254483,
+  "declared_chapters_header": 74,
+  "declared_chapters_csv": 73,
+  "parsed_chapters": 74,
+  "processed_chapters": 74,
+  "failed_chapters": 0,
+  "empty_body_chapters": 0,
+  "stage_count": 8,
+  "source_completion": "serial_snapshot",
+  "metadata_conflicts": [
+    "catalog title differs from TXT header/source title",
+    "CSV declared chapters 73 vs parsed 74",
+    "TXT header declares 74; measured UTF-16/Unicode char count recorded separately"
+  ],
+  "parser_version": "batch34-structural-v1",
+  "prompt_version": "structural-only-v1",
+  "semantic_model_reviewed": false,
+  "independent_review_status": "pending",
+  "training_eligible": false,
+  "task_status": "structural_candidate",
+  "rights_status": "source_license_requires_review"
+}
