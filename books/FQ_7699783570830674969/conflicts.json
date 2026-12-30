@@ -1,0 +1,87 @@
+{
+  "book_id": "FQ_7699783570830674969",
+  "title": "穿越当皇帝五年突然又能回现代了",
+  "source_path": "fulltext/history2_历史脑洞/06_穿越当皇帝五年突然又能回现代了_7699783570830674969.txt",
+  "source_blob_sha": "855ab72200a9738c727ae67aea1b2b464944f2fa",
+  "generated_at": "2026-12-30T00:00:00Z",
+  "prompt_version": "distill-v1.0-structural",
+  "distillation_mode": "structural_index_only",
+  "training_eligible": false,
+  "conflicts": [
+    {
+      "conflict_id": "FQ_7699783570830674969_CONFLICT_1",
+      "type": "title_conflict",
+      "status": "needs_review",
+      "description": "目录标题与正文书名不同，疑似改名/别名，按用户规则保留并继续结构蒸馏",
+      "details": {
+        "type": "title_conflict",
+        "catalog_title": "穿越当皇帝五年突然又能回现代了",
+        "source_title": "朕当了五年皇帝才发现后宫会法术",
+        "description": "目录标题与正文书名不同，疑似改名/别名，按用户规则保留并继续结构蒸馏"
+      }
+    },
+    {
+      "conflict_id": "FQ_7699783570830674969_CONFLICT_2",
+      "type": "duplicate_chapter_number",
+      "status": "needs_review",
+      "description": null,
+      "details": {
+        "type": "duplicate_chapter_number",
+        "details": [
+          {
+            "chapter_no": 113,
+            "occurrences": 2
+          },
+          {
+            "chapter_no": 114,
+            "occurrences": 2
+          },
+          {
+            "chapter_no": 140,
+            "occurrences": 2
+          },
+          {
+            "chapter_no": 141,
+            "occurrences": 2
+          },
+          {
+            "chapter_no": 142,
+            "occurrences": 2
+          },
+          {
+            "chapter_no": 144,
+            "occurrences": 3
+          },
+          {
+            "chapter_no": 145,
+            "occurrences": 2
+          },
+          {
+            "chapter_no": 156,
+            "occurrences": 2
+          },
+          {
+            "chapter_no": 181,
+            "occurrences": 2
+          },
+          {
+            "chapter_no": 182,
+            "occurrences": 2
+          }
+        ]
+      }
+    },
+    {
+      "conflict_id": "FQ_7699783570830674969_CONFLICT_3",
+      "type": "character_count_method_conflict",
+      "status": "needs_review",
+      "description": null,
+      "details": {
+        "type": "character_count_method_conflict",
+        "declared_chars": 554288,
+        "measured_chars": 637935,
+        "non_whitespace_chars": 565845
+      }
+    }
+  ]
+}
