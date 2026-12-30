@@ -1,0 +1,16 @@
+{
+  "book_id": "FQ_7663827077837098008",
+  "conflicts": [
+    {
+      "conflict_id": "FQ_7663827077837098008_META_001",
+      "conflict_type": "title_conflict",
+      "source_a": "catalog/filename",
+      "source_b": "txt_header",
+      "description": "目录/文件名书名与TXT头部书名不同；正文身份需人工确认是否别名",
+      "severity": "medium",
+      "status": "needs_review",
+      "resolution": null
+    }
+  ],
+  "status": "needs_review"
+}
