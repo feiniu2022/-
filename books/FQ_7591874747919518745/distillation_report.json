@@ -1,0 +1,42 @@
+{
+  "book_id": "FQ_7591874747919518745",
+  "title": "笨蛋美人替嫁后被疯批王爷宠上天",
+  "status": "needs_review",
+  "distillation_mode": "structural-index-only",
+  "physical_chapters": 280,
+  "unique_chapters": 275,
+  "processed_chapters": 280,
+  "failed_chapters": 0,
+  "duplicate_chapter_numbers": [
+    61,
+    78,
+    154,
+    184,
+    203
+  ],
+  "missing_chapter_numbers": [
+    62,
+    73,
+    174,
+    189,
+    204,
+    281,
+    282,
+    283,
+    284
+  ],
+  "arc_count": 10,
+  "coverage": 0.9859154929577465,
+  "source_blob_sha": "6fc6c6a76146f3de7f1be86d769db87e4b211cf8",
+  "metadata_conflicts": [
+    "parsed chapter count 280 differs from declared 284",
+    "duplicate and missing chapter numbers"
+  ],
+  "semantic_verified": false,
+  "human_approved": false,
+  "training_eligible": false,
+  "notes": [
+    "章节卡为结构索引候选，尚未进行独立语义核验",
+    "不得用于训练晋级"
+  ]
+}

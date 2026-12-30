@@ -1,0 +1,67 @@
+{
+  "book_id": "FQ_7591874747919518745",
+  "catalog_title": "笨蛋美人替嫁后被疯批王爷宠上天",
+  "source_title": "笨蛋美人替嫁后被疯批王爷宠上天",
+  "author": "莫栖君",
+  "declared_chapters_csv": 284,
+  "declared_chapters_header": 284,
+  "parsed_chapters": 280,
+  "processed_chapters": 280,
+  "failed_chapters": 0,
+  "duplicate_chapter_numbers": [
+    61,
+    78,
+    154,
+    184,
+    203
+  ],
+  "missing_chapter_numbers": [
+    62,
+    73,
+    174,
+    189,
+    204,
+    281,
+    282,
+    283,
+    284
+  ],
+  "declared_chars": 666473,
+  "measured_chars": 712530,
+  "non_whitespace_chars": 0,
+  "source_blob_sha": "6fc6c6a76146f3de7f1be86d769db87e4b211cf8",
+  "metadata_conflicts": [
+    {
+      "type": "chapter_count_conflict",
+      "declared": 284,
+      "parsed": 280
+    },
+    {
+      "type": "duplicate_chapter_numbers",
+      "values": [
+        61,
+        78,
+        154,
+        184,
+        203
+      ]
+    },
+    {
+      "type": "missing_chapter_numbers",
+      "values": [
+        62,
+        73,
+        174,
+        189,
+        204,
+        281,
+        282,
+        283,
+        284
+      ]
+    }
+  ],
+  "source_completion": "serial_snapshot",
+  "training_eligible": false,
+  "status": "needs_review"
+}
