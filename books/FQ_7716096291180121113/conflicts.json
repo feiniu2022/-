@@ -1,0 +1,22 @@
+[
+  {
+    "conflict_id": "FQ_7716096291180121113_CONFLICT_001",
+    "type": "metadata_chars",
+    "source_a": "download_summary.csv chars=167237",
+    "source_b": "TXT header 字数=153247",
+    "description": "目录字符数与文件头声明不一致",
+    "severity": "low",
+    "status": "needs_review",
+    "resolution": "保留两者，正文 measured_chars=167237，不覆盖原值"
+  },
+  {
+    "conflict_id": "FQ_7716096291180121113_CONFLICT_002",
+    "type": "serial_snapshot",
+    "source_a": "TXT 状态=连载",
+    "source_b": "章节70快照",
+    "description": "不能推断故事最终结局或主线全部收束",
+    "severity": "medium",
+    "status": "open",
+    "resolution": "source_completion=serial_snapshot"
+  }
+]
