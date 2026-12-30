@@ -1,0 +1,42 @@
+{
+  "book_id": "FQ_7696706827848797209",
+  "characters": [
+    {
+      "character_id": "CHAR_001",
+      "name": "叶修",
+      "role": "protagonist",
+      "goals": [
+        "探索并利用修仙知识"
+      ],
+      "knowledge_scope": "当前已公开信息",
+      "source_refs": [
+        "header/chapters"
+      ],
+      "confidence": 0.35
+    },
+    {
+      "character_id": "CHAR_002",
+      "name": "赵信",
+      "role": "supporting",
+      "goals": [],
+      "knowledge_scope": "待核验",
+      "source_refs": [
+        "chapter_1"
+      ],
+      "confidence": 0.25
+    },
+    {
+      "character_id": "CHAR_003",
+      "name": "林瑶",
+      "role": "supporting",
+      "goals": [],
+      "knowledge_scope": "待核验",
+      "source_refs": [
+        "chapter_1"
+      ],
+      "confidence": 0.25
+    }
+  ],
+  "status": "structural_candidate",
+  "training_eligible": false
+}
