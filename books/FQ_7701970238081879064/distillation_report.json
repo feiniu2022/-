@@ -1,0 +1,30 @@
+{
+  "book_id": "FQ_7701970238081879064",
+  "title": "洪荒：底层小巫？证大宇宙之主",
+  "source_path": "fulltext/new_oriental_东方玄幻/02_洪荒：底层小巫？证大宇宙之主_7701970238081879064.txt",
+  "source_blob_sha": "d588fd3033ae5fd1d096fa39e8ee3ec4450b4988",
+  "total_chapters": 70,
+  "parsed_chapters": 70,
+  "processed_chapters": 70,
+  "verified_chapters": 0,
+  "failed_chapters": 0,
+  "missing_chapter_numbers": [],
+  "duplicate_chapter_numbers": [],
+  "arc_count": 4,
+  "source_chars": 179385,
+  "non_whitespace_chars": 158143,
+  "model_calls": 0,
+  "semantic_status": "not_run",
+  "verification_status": "pending",
+  "metadata_conflict_count": 2,
+  "source_coverage": 1,
+  "status": "completed_with_metadata_note",
+  "training_eligible": false,
+  "notes": [
+    "本轮只生成结构索引与来源元数据候选，未调用真实模型，未进行独立语义核验。",
+    "CSV章节数68与正文严格解析70不一致；头部声明70。",
+    "完整正文状态标为serial_snapshot，禁止据此推断终局。"
+  ],
+  "version": "batch24-book02-20261230",
+  "created_at": "2026-12-30T00:00:00+08:00"
+}
