@@ -1,0 +1,32 @@
+{
+  "book_id": "FQ_7454771512105520190",
+  "catalog_title": "龙隐7号",
+  "source_title": "龙隐7号",
+  "author": "击月",
+  "declared_chapters_csv": 111,
+  "declared_chapters_header": 111,
+  "parsed_chapters": 111,
+  "processed_chapters": 111,
+  "failed_chapters": 0,
+  "declared_chars_csv": 312168,
+  "declared_chars_header": 275864,
+  "measured_chars": 312168,
+  "non_whitespace_chars": 281614,
+  "metadata_conflicts": [
+    {
+      "type": "character_count_method_conflict",
+      "fields": [
+        "declared_chars_csv",
+        "declared_chars_header",
+        "measured_chars"
+      ],
+      "description": "CSV 312168、TXT头 275864 与UTF-16字符串长度 312168不一致；保留全部口径。",
+      "status": "needs_review"
+    }
+  ],
+  "source_completion": "serial_snapshot",
+  "rights_status": "source_license_requires_review",
+  "training_eligible": false,
+  "status": "completed_with_metadata_note",
+  "parser_confidence": 1
+}
