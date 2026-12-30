@@ -1,6 +1,6 @@
 {
   "backup_id": "distill-backup-20261229",
-  "updated_at": "2026-12-30T08:45:00+08:00",
+  "updated_at": "2026-12-30T09:05:00+08:00",
   "dedupe_key": "sha256-equivalent Git blob identity where available; otherwise Git commit+path pointer",
   "unique_artifact_groups": [
     {
@@ -754,6 +754,38 @@
       "refs": [
         "batch18-verification-20261230@e6b9b48a3fa1ffcf43b995034a9f14f1f712d249"
       ]
+    },
+    {
+      "group_id": "src-69eaaf92",
+      "blob_sha": "69eaaf92a866523893c5a8c079dc38508e370113",
+      "book_id": "FQ_7587644291774696510",
+      "refs": [
+        "batch19-book02-20261230@59ca14cd43c5b9a8efcce9003a5a886355bdce3c"
+      ]
+    },
+    {
+      "group_id": "src-feaa9a29",
+      "blob_sha": "feaa9a2962547052fdb0612f3728458bc8af7a40",
+      "book_id": "FQ_7181755373928320033",
+      "refs": [
+        "batch19-book03-20261230@f790a3fc4bd9e1141ce594464307f782a4d8b06f"
+      ]
+    },
+    {
+      "group_id": "src-b82a6025",
+      "blob_sha": "b82a6025be6934123bddc10a7d5cac7c86414863",
+      "book_id": "FQ_7134523177480227854",
+      "refs": [
+        "batch19-book04-20261230@a21ff5bad2eaf1b5872ae2609f10c66558317ebd"
+      ]
+    },
+    {
+      "group_id": "src-5eb56287",
+      "blob_sha": "5eb562876a5214c85bff5e55b60ea23ca63f30cb",
+      "book_id": "FQ_7314313176613407806",
+      "refs": [
+        "batch19-book05-20261230@e8106a3c7a4d5d6fd402ba511b47c8b6eb981edd"
+      ]
     }
   ],
   "pending_refs": [
@@ -762,8 +794,9 @@
     "FQ_7382148713285684286@batch7-book02-20261229",
     "FQ_7180279419959774247@batch8-book04-20261229",
     "FQ_7577210392514939929@batch17-book05-20261230",
-    "FQ_7024903102301998111@batch17-book01-20261230"
+    "FQ_7024903102301998111@batch17-book01-20261230",
+    "FQ_6911937135796816909@batch19-book01-20261230"
   ],
   "note": "不复制已存在的候选文件；此索引集中记录恢复点、源blob、分支HEAD和待处理书籍。",
-  "backup_manifest_commit": "4d989df63d31146800d7e9503fe98cddcc0dea95"
+  "backup_manifest_commit": "dfb03080fd8981c86b13408c7d849a51c7082011"
 }
