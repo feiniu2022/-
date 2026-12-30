@@ -1,0 +1,32 @@
+{
+  "book_id": "FQ_7625275608922082329",
+  "catalog_title": "霍格沃茨：我真没想当黑魔王啊",
+  "source_title": "霍格沃茨刷词条，我真不是黑魔王",
+  "author": "风烟落墨",
+  "declared_chapters_csv": 552,
+  "declared_chapters_header": 552,
+  "parsed_chapters_physical": 552,
+  "parsed_chapters_unique": 551,
+  "processed_chapters": 552,
+  "failed_chapters": 0,
+  "duplicate_chapter_numbers": [
+    29
+  ],
+  "missing_chapter_numbers": [
+    28
+  ],
+  "declared_chars_csv": 1497277,
+  "declared_chars_header": 1273681,
+  "measured_chars": 1497282,
+  "source_completion": "serial_snapshot",
+  "title_alias_conflict": true,
+  "metadata_conflicts": [
+    "CSV/文件名书名与TXT头书名不同",
+    "第29章重复",
+    "第28章缺失"
+  ],
+  "rights_status": "source_license_requires_review",
+  "training_eligible": false,
+  "status": "completed_with_metadata_note_structural_only",
+  "source_blob_sha": "3849bdd84b86a52681f915b47ada4e7e3fb3722e"
+}
