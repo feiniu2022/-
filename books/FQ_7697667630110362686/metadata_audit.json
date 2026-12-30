@@ -1,0 +1,26 @@
+{
+  "book_id": "FQ_7697667630110362686",
+  "catalog_title": "穿越乱世，每天刷新十精兵！",
+  "source_title": "乱世？跟我的十万背嵬军说去吧",
+  "author": "浮华未见",
+  "declared_chapters_csv": 196,
+  "declared_chapters_header": 196,
+  "parsed_chapters": 196,
+  "processed_chapters": 196,
+  "failed_chapters": 0,
+  "declared_chars": 565250,
+  "measured_chars": 565250,
+  "non_whitespace_chars": 475844,
+  "metadata_conflicts": [
+    {
+      "type": "title_conflict",
+      "catalog_title": "穿越乱世，每天刷新十精兵！",
+      "source_title": "乱世？跟我的十万背嵬军说去吧",
+      "resolution": "保留目录标题与正文书名；book_id和作者一致，允许结构蒸馏，训练资格关闭",
+      "status": "needs_review"
+    }
+  ],
+  "source_completion": "serial_snapshot",
+  "training_eligible": false,
+  "status": "completed_with_metadata_note"
+}
