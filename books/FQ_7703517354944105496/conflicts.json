@@ -1,0 +1,20 @@
+{
+  "book_id": "FQ_7703517354944105496",
+  "conflicts": [
+    {
+      "conflict_id": "FQ_7703517354944105496_CONFLICT_001",
+      "book_id": "FQ_7703517354944105496",
+      "type": "character_count_method_conflict",
+      "severity": "medium",
+      "declared_chars": 326656,
+      "measured_chars": 416403,
+      "non_whitespace_chars": 334279,
+      "note": "CSV/文件头字数与UTF-16字符统计口径不同；未把差异当作正文缺失。",
+      "status": "needs_review",
+      "resolution": null
+    }
+  ],
+  "source_coverage": 1,
+  "semantic_status": "not_run",
+  "training_eligible": false
+}
