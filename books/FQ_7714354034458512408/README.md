@@ -1,0 +1,11 @@
+# 疯了吧！我三个校花室友都不正常
+- book_id: FQ_7714354034458512408
+- branch: batch31-book04-20261230
+- source_blob_sha: aaf0680e0e2b261bb5c5a20831551ea0f55ae5d5
+- source_path: fulltext/new_urban_daily_都市日常/07_疯了吧！我三个校花室友都不正常_7714354034458512408.txt
+- parsed chapters: 73 (CSV declared 70; TXT header declared 73)
+- measured chars: 214618; TXT header chars: 187977; CSV chars: 214618
+- status: completed_with_metadata_note
+- semantic status: not_run
+- training_eligible: false
+- Note: this commit contains a deterministic structural/index candidate only. No raw chapter prose or excerpts were saved. Independent source-grounded verification is required before any promotion.
