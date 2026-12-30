@@ -1,0 +1,26 @@
+{
+  "book_id": "FQ_7708110465640959000",
+  "catalog_title": "西幻：被异族大姐姐宠坏的领主",
+  "source_title": "西幻：被异族大姐姐宠坏的领主",
+  "author": "寒川白",
+  "declared_chapters_csv": 93,
+  "declared_chapters_header": 96,
+  "parsed_chapters": 96,
+  "processed_chapters": 96,
+  "failed_chapters": 0,
+  "missing_chapters": 0,
+  "duplicate_chapters": 0,
+  "declared_chars": 237220,
+  "measured_chars": 305163,
+  "non_whitespace_chars": 243395,
+  "metadata_conflicts": [
+    "catalog_chapters_93_vs_header_and_parsed_96",
+    "declared_chars_237220_vs_measured_chars_305163",
+    "csv_chars_305163_equals_measured_but_header_differs"
+  ],
+  "source_completion": "serial_snapshot",
+  "source_blob_sha": "63152f80c394c9b05169d54b96029f16f0481e9e",
+  "training_eligible": false,
+  "status": "completed_with_metadata_note_structural_only",
+  "note": "完整章节索引已生成；未调用语义模型，所有语义字段留空；不得进入正式训练库。"
+}
