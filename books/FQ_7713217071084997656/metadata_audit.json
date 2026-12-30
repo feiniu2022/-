@@ -1,0 +1,39 @@
+{
+  "book_id": "FQ_7713217071084997656",
+  "title": "让你写温馨故事，你开局皮嫁骨？",
+  "author": "口爬鱼",
+  "source_path": "fulltext/new_mbrain_悬疑脑洞/01_让你写温馨故事，你开局皮嫁骨？_7713217071084997656.txt",
+  "source_blob_sha": "9ddaca244578b071a094f2b1f96db00ca22fff2c",
+  "source_status": "连载",
+  "declared_chapters_csv": 64,
+  "declared_chapters_header": 66,
+  "parsed_chapters": 66,
+  "processed_chapters": 66,
+  "failed_chapters": 0,
+  "skipped_chapters": 0,
+  "duplicate_chapter_numbers": [],
+  "missing_chapter_numbers": [],
+  "declared_chars_csv": 277255,
+  "declared_chars_header": 236619,
+  "measured_chars": 277236,
+  "metadata_conflicts": [
+    {
+      "type": "catalog_chapter_count_outdated",
+      "csv": 64,
+      "header": 66,
+      "parsed": 66
+    },
+    {
+      "type": "character_count_method_conflict",
+      "csv": 277255,
+      "header": 236619,
+      "measured": 277236
+    }
+  ],
+  "source_completion": "serial_snapshot",
+  "rights_status": "source_license_requires_review",
+  "training_eligible": false,
+  "status": "completed_with_metadata_note",
+  "semantic_status": "not_run",
+  "parser_version": "batch22-line-parser-v1"
+}
