@@ -1,0 +1,24 @@
+{
+  "book_id": "FQ_7705411586952793113",
+  "catalog_title": "穿越百年，异世界被上交了？",
+  "source_title": "穿越百年，异世界被上交了？",
+  "author": "乘马倚斜桥",
+  "declared_chapters_csv": 134,
+  "declared_chapters_header": 136,
+  "parsed_chapters": 136,
+  "processed_chapters": 136,
+  "failed_chapters": 0,
+  "missing_chapter_numbers": [],
+  "duplicate_chapter_numbers": [],
+  "declared_chars": 354013,
+  "measured_chars": 354013,
+  "non_whitespace_chars": 305209,
+  "source_completion": "serial_snapshot",
+  "metadata_conflicts": [
+    "CSV declared 134 vs TXT header 136"
+  ],
+  "training_eligible": false,
+  "status": "completed_with_metadata_note_structural_only",
+  "source_blob_sha": "c69595f40cd55f972f73545db9954533d8bd363d",
+  "prompt_version": "structural-index-v1"
+}
