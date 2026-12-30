@@ -1,0 +1,26 @@
+{
+  "book_id": "FQ_7710628395171712024",
+  "title": "中奖5亿回县城，人送绰号西门庆",
+  "conflicts": [
+    {
+      "conflict_id": "FQ_7710628395171712024_CONFLICT_001",
+      "type": "catalog_chapter_count_outdated",
+      "declared_chapters_csv": 89,
+      "declared_chapters_header": 92,
+      "parsed_chapters": 92,
+      "status": "resolved_for_processing",
+      "resolution": "正文严格章节解析为92；保留CSV旧值89"
+    },
+    {
+      "conflict_id": "FQ_7710628395171712024_CONFLICT_002",
+      "type": "character_count_method_conflict",
+      "declared_chars_header": 205966,
+      "declared_chars_csv": 247447,
+      "measured_chars": 247447,
+      "status": "needs_review",
+      "resolution": "分别保留header/CSV/measured，不覆盖"
+    }
+  ],
+  "unresolved_count": 1,
+  "training_eligible": false
+}
