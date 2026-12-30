@@ -1,7 +1,7 @@
 {
   "batch_id": "batch41",
   "verifier_version": "independent-structural-v1",
-  "generated_at": "2026-12-30T10:28:29Z",
+  "generated_at": "2026-12-30T10:29:20Z",
   "repository": "feiniu2022/-",
   "verification_branch": "batch41-verification-20261230",
   "scope": "独立结构核验；不进行语义质量验证，不把结构候选提升为训练数据。",
@@ -22,6 +22,8 @@
       "catalog_title": "领主：我在苦痛世界，养成少女",
       "source_title": "西幻：女皇陛下，朕是帝国忠臣啊",
       "title_conflict": true,
+      "declared_chapters_csv": null,
+      "declared_chapters_header": null,
       "declared_chapters": 2128,
       "parsed_chapters": 2128,
       "processed_chapters": 2128,
@@ -112,7 +114,8 @@
       ],
       "standard_files_missing": [],
       "path": "books/FQ_7320218217488600126/",
-      "file_count": 14
+      "file_count": 14,
+      "physical_coverage_inferred": false
     },
     {
       "book_id": "FQ_7496026299845053465",
@@ -123,7 +126,7 @@
       "training_eligible": false,
       "status": "pending",
       "output_present": false,
-      "reason": "branch has no book output; no manifest/chapters committed",
+      "reason": "branch has no book output; retry agent still running",
       "standard_files_present": [],
       "standard_files_missing": [
         "README.md",
@@ -146,7 +149,7 @@
       "book_id": "FQ_7552067105378536473",
       "title": "规则怪谈：无所谓，系统会出手",
       "branch": "batch41-book03-20261230",
-      "branch_head": "6af2fe003579cd18006d47cdb3804df22002d363",
+      "branch_head": "78c8970dd06b8a9ad7402a8d8fb9cfe4b53cfc1a",
       "source_path": "fulltext/mystery_brain_悬疑脑洞/09_规则怪谈：无所谓，系统会出手_7552067105378536473.txt",
       "training_eligible": false,
       "output_present": true,
@@ -157,6 +160,8 @@
       "catalog_title": "规则怪谈：无所谓，系统会出手",
       "source_title": "慈航市",
       "title_conflict": true,
+      "declared_chapters_csv": 456,
+      "declared_chapters_header": 457,
       "declared_chapters": 457,
       "parsed_chapters": 467,
       "processed_chapters": 467,
@@ -215,7 +220,8 @@
       ],
       "standard_files_missing": [],
       "path": "books/FQ_7552067105378536473/",
-      "file_count": 14
+      "file_count": 14,
+      "physical_coverage_inferred": false
     },
     {
       "book_id": "FQ_7560536855758785598",
@@ -232,6 +238,8 @@
       "catalog_title": "早知道不这么玩了！",
       "source_title": "穿越反派，但前女友都是灭世级",
       "title_conflict": true,
+      "declared_chapters_csv": null,
+      "declared_chapters_header": 497,
       "declared_chapters": 497,
       "parsed_chapters": 497,
       "processed_chapters": 497,
@@ -245,7 +253,7 @@
         270
       ],
       "arc_count": null,
-      "source_coverage": null,
+      "source_coverage": 1,
       "normalized_source_coverage": null,
       "status": "needs_review",
       "semantic_status": "not_run",
@@ -267,7 +275,8 @@
       ],
       "standard_files_missing": [],
       "path": "books/FQ_7560536855758785598/",
-      "file_count": 14
+      "file_count": 14,
+      "physical_coverage_inferred": true
     },
     {
       "book_id": "FQ_7583559580509031449",
@@ -284,6 +293,8 @@
       "catalog_title": "穿越80，成了280斤的大胖子",
       "source_title": "八零年代，胖子成世界冠军了",
       "title_conflict": true,
+      "declared_chapters_csv": 828,
+      "declared_chapters_header": 828,
       "declared_chapters": 828,
       "parsed_chapters": 828,
       "processed_chapters": 828,
@@ -293,7 +304,7 @@
       "missing_chapters": [],
       "duplicate_chapters": [],
       "arc_count": null,
-      "source_coverage": null,
+      "source_coverage": 1,
       "normalized_source_coverage": null,
       "status": "completed_with_metadata_note_structural_only",
       "semantic_status": "not_run",
@@ -315,7 +326,8 @@
       ],
       "standard_files_missing": [],
       "path": "books/FQ_7583559580509031449/",
-      "file_count": 14
+      "file_count": 14,
+      "physical_coverage_inferred": true
     }
   ],
   "totals": {
@@ -327,8 +339,7 @@
     "failed_chapters": 0,
     "training_eligible": 0,
     "needs_review": 3,
-    "metadata_note": 1,
-    "standard_file_complete": 4
+    "metadata_note": 1
   },
   "acceptance": {
     "all_five_outputs": false,
