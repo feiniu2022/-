@@ -1,0 +1,48 @@
+{
+  "book_id": "FQ_7626575114431122494",
+  "title": "重回清冷权臣年少时，被亲哭！",
+  "author": "玫瑰不予你",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "path": "fulltext/female_ancient_古风世情/07_重回清冷权臣年少时，被亲哭！_7626575114431122494.txt",
+    "ref": "main",
+    "blob_sha": "32668c46ec875251f8a51a69114e4b41b39ee796"
+  },
+  "declared_chapters_csv": 258,
+  "declared_chapters_header": 253,
+  "parsed_chapters": 258,
+  "processed_chapters": 258,
+  "failed_chapters": 0,
+  "skipped_chapters": 0,
+  "source_chars": 644038,
+  "non_whitespace_chars": 542853,
+  "source_completion": "serial_snapshot",
+  "status": "completed_with_metadata_note",
+  "structural_only": true,
+  "semantic_status": "not_run",
+  "verification_status": "pending",
+  "human_approved": false,
+  "training_eligible": false,
+  "prompt_version": "distill-v1.0-structural-index",
+  "parser_version": "line-heading-v2",
+  "metadata_conflicts": [
+    {
+      "type": "catalog_chapter_count_outdated",
+      "declared_chapters_header": 253,
+      "parsed_chapters": 258
+    },
+    {
+      "type": "character_count_method_conflict",
+      "declared_chars": 528907,
+      "measured_chars": 644038,
+      "non_whitespace_chars": 542853
+    },
+    {
+      "type": "title_conflict",
+      "catalog_title": "重回清冷权臣年少时，被亲哭！",
+      "source_title": "男主不语，只一味拯救白月光"
+    }
+  ],
+  "coverage": 1,
+  "generated_at": "2026-12-30T21:30:46.928Z"
+}
