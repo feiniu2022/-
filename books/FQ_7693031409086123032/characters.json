@@ -1,0 +1,74 @@
+{
+  "book_id": "FQ_7693031409086123032",
+  "characters": [
+    {
+      "character_id": "沈飞",
+      "name": "沈飞",
+      "role": "protagonist",
+      "goals": [
+        "生存",
+        "积累财富",
+        "提升武学"
+      ],
+      "fears": [],
+      "beliefs": [],
+      "misbeliefs": [],
+      "abilities": [
+        "每日结算系统",
+        "太极拳"
+      ],
+      "limitations": [
+        "社团身份与资源有限"
+      ],
+      "relationships": [],
+      "knowledge_scope": "当前已公开信息",
+      "state_changes": [],
+      "source_refs": [
+        "FQ_7693031409086123032_CH_0001"
+      ],
+      "confidence": 0.4
+    },
+    {
+      "character_id": "苏阿细",
+      "name": "苏阿细",
+      "role": "supporting",
+      "goals": [
+        "解决债务与生存"
+      ],
+      "fears": [],
+      "beliefs": [],
+      "misbeliefs": [],
+      "abilities": [],
+      "limitations": [],
+      "relationships": [],
+      "knowledge_scope": "当前场景可见",
+      "state_changes": [],
+      "source_refs": [
+        "FQ_7693031409086123032_CH_0001"
+      ],
+      "confidence": 0.3
+    },
+    {
+      "character_id": "傻强",
+      "name": "傻强",
+      "role": "opposing_force",
+      "goals": [
+        "完成收账与社团任务"
+      ],
+      "fears": [],
+      "beliefs": [],
+      "misbeliefs": [],
+      "abilities": [],
+      "limitations": [],
+      "relationships": [],
+      "knowledge_scope": "当前任务范围",
+      "state_changes": [],
+      "source_refs": [
+        "FQ_7693031409086123032_CH_0001"
+      ],
+      "confidence": 0.3
+    }
+  ],
+  "status": "structural_candidate",
+  "training_eligible": false
+}

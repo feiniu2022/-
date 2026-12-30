@@ -1,0 +1,23 @@
+{
+  "book_id": "FQ_7693031409086123032",
+  "catalog_title": "港综：每日结算，从太极拳开始",
+  "source_title": "港综：每日结算，从太极拳开始",
+  "author": "冷酷茄子",
+  "declared_chapters_csv": 147,
+  "declared_chapters_header": 147,
+  "parsed_chapters": 147,
+  "processed_chapters": 147,
+  "failed_chapters": 0,
+  "declared_chars": 312555,
+  "measured_chars": 375237,
+  "non_whitespace_chars": 321171,
+  "metadata_conflicts": [
+    {
+      "type": "character_count_method_conflict",
+      "details": "CSV declared chars differs from raw TXT measured characters"
+    }
+  ],
+  "source_completion": "serial_snapshot",
+  "training_eligible": false,
+  "status": "completed_with_metadata_note"
+}

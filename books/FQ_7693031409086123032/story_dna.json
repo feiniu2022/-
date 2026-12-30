@@ -1,0 +1,27 @@
+{
+  "book_id": "FQ_7693031409086123032",
+  "genre": "男频衍生/都市动作",
+  "reader_promise": "在九十年代港岛社团与动作世界中，以每日结算系统推动主角生存、变强和积累资源",
+  "protagonist_initial_state": "社团基层成员，资源有限",
+  "power_source": "每日结算系统与武学训练",
+  "power_limit": "结算机制受每日行动与现实风险限制",
+  "escalation_path": [
+    "收账与基层冲突",
+    "武学成长",
+    "社团关系升级",
+    "更大阵营冲突"
+  ],
+  "information_rules": {
+    "author_visible": "完整来源结构",
+    "reader_visible": "当前章节已公开信息",
+    "character_visible": "角色实际知情范围"
+  },
+  "source_coverage": 1,
+  "confidence": 0.35,
+  "source_completion": "serial_snapshot",
+  "failure_modes": [
+    "待语义核验"
+  ],
+  "status": "structural_candidate",
+  "training_eligible": false
+}
