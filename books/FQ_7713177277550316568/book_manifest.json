@@ -1,0 +1,28 @@
+{
+  "book_id": "FQ_7713177277550316568",
+  "title": "不是道友？你又悟了？！",
+  "author": "CR紫枫",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "path": "fulltext/oriental_东方玄幻/02_不是道友？你又悟了？！_7713177277550316568.txt",
+    "ref": "main",
+    "source_blob_sha": "663b2a118fdcc1130b1d3e028088da1bf373fb53"
+  },
+  "total_chapters": 127,
+  "processed_chapters": 127,
+  "failed_chapters": 0,
+  "skipped_chapters": 0,
+  "source_chars": 664839,
+  "distilled_chars": 234947,
+  "coverage": 1,
+  "status": "completed_with_metadata_note_structural_only",
+  "semantic_status": "not_run",
+  "semantic_verified": false,
+  "human_approved": false,
+  "training_eligible": false,
+  "prompt_version": "distill-v1.0",
+  "parser_version": "regex-chapter-v1",
+  "metadata_conflicts": [
+    "TXT header chars 590085 vs CSV declared chars 664839; measured UTF-8 text length 664839"
+  ]
+}
