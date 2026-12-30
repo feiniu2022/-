@@ -1,0 +1,35 @@
+{
+  "book_id": "FQ_7710084069681269822",
+  "title": "大唐：开局诬告长孙无忌谋杀我！",
+  "author": "锅锅吉",
+  "source_path": "fulltext/new_history_历史古代/01_大唐：开局诬告长孙无忌谋杀我！_7710084069681269822.txt",
+  "source_blob_sha": "580438f7e03ca9f0d25f34f66fa98f63545596ad",
+  "source_title": "大唐：开局诬告长孙无忌谋杀我！",
+  "source_author": "锅锅吉",
+  "catalog_title": "大唐：开局诬告长孙无忌谋杀我！",
+  "declared_chapters_header": 75,
+  "parsed_chapters": 75,
+  "processed_chapters": 75,
+  "failed_chapters": 0,
+  "skipped_chapters": 0,
+  "declared_chars": 217366,
+  "measured_chars": 251210,
+  "non_whitespace_chars": 221342,
+  "metadata_conflicts": [
+    {
+      "type": "character_count_method_conflict",
+      "declared_chars": 217366,
+      "measured_chars": 251210,
+      "note": "源文件头部字数与UTF-8内容字符计数不同；保留两种统计，不覆盖"
+    }
+  ],
+  "source_completion": "serial_snapshot",
+  "source_read_coverage": 1,
+  "parser_version": "regex_heading_v1",
+  "prompt_version": "structural-index-v1",
+  "status": "completed_with_metadata_note_structural_only",
+  "semantic_status": "not_run",
+  "training_eligible": false,
+  "independent_verified": false,
+  "human_approved": false
+}

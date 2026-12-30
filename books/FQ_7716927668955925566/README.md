@@ -1,0 +1,11 @@
+# Batch21 Book04 structural distillation
+- title: 病弱三少爷？我靠挂机苟成武圣
+- author: 浪奕尘
+- book_id: FQ_7716927668955925566
+- source_blob_sha: c4eadfda972e1139a50a63b2b8e73c94941cf477
+- chapters: 68/68; failed: 0
+- arcs: 7
+- status: completed_with_metadata_note_structural_only
+- semantic distillation: not run; independent verification: pending
+- training_eligible: false
+- Raw prose is not copied into outputs. Chapter cards are source-indexed structural candidates only.
