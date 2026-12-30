@@ -1,0 +1,266 @@
+{
+  "batch_id": "batch28",
+  "verification_id": "batch28-verification-20261230",
+  "generated_at": "2026-12-30T00:45:00Z",
+  "verifier_role": "唯一核验代理",
+  "verification_scope": "来源/coverage/缺重/metadata/标准文件/book_id隔离",
+  "source_repository": "feiniu2022/fanqie-novel-fulltext",
+  "artifact_repository": "feiniu2022/-",
+  "verification_commit_policy": "不修改任何蒸馏候选；只写独立核验摘要",
+  "training_eligible_all": false,
+  "independent_semantic_verification": false,
+  "human_approved_all": false,
+  "overall_status": "partial_batch_verified_with_one_missing_candidate_and_schema_notes",
+  "books_total": 5,
+  "books_source_integrity_pass": 3,
+  "books_source_integrity_pass_with_schema_notes": 1,
+  "books_missing_or_branch_mismatch": 1,
+  "chapters_expected_from_available_candidates": 305,
+  "chapters_manifest_available_candidates": 305,
+  "chapters_cards_available_candidates": 305,
+  "chapters_failed_available_candidates": 0,
+  "chapters_missing_available_candidates": 0,
+  "chapter_coverage_available_candidates": 1,
+  "results": [
+    {
+      "book_id": "FQ_7714342998393244696",
+      "title": "你一个县局刑警，凭啥专破悬案？",
+      "candidate_branch": "batch28-book01-20261230",
+      "candidate_commit": "e35dc5340c308257d764f66f64dfe4327b772261",
+      "source_blob_sha": "c9857913068a89ea6973675fff842f4c5dfcd71a",
+      "parsed_chapters": 60,
+      "processed_chapters": 60,
+      "failed_chapters": 0,
+      "missing_chapter_numbers": [],
+      "duplicate_chapter_numbers": [],
+      "metadata_conflicts": [
+        {
+          "type": "catalog_chapter_count_outdated",
+          "csv": 58,
+          "header": 60,
+          "parsed": 60
+        }
+      ],
+      "source_coverage": 1,
+      "artifact_check": {
+        "book_manifest": true,
+        "metadata_audit": true,
+        "chapter_manifest_jsonl": true,
+        "chapter_cards_jsonl": true,
+        "arc_cards_json": true,
+        "story_dna_json": true,
+        "distillation_report_json": true,
+        "characters_json": true,
+        "timeline_json": true,
+        "foreshadowing_json": true,
+        "conflicts_json": true,
+        "style_profile_json": true,
+        "chapter_manifest_lines": 60,
+        "chapter_card_lines": 60,
+        "chapter_id_set_equal": true,
+        "arc_refs_cover_all": true,
+        "source_refs_blob_sha_consistent": true
+      },
+      "status": "structural_source_integrity_pass_metadata_note",
+      "semantic_status": "not_run",
+      "independent_verified": false,
+      "human_approved": false,
+      "training_eligible": false,
+      "notes": [
+        "候选只含结构索引，语义字段为空；不能晋级训练。"
+      ]
+    },
+    {
+      "book_id": "FQ_7706975653601496088",
+      "title": "天黑别出门？我唯一道士怕什么！",
+      "candidate_branch": "batch28-book02-20261230",
+      "candidate_commit": "beb44c110f2c26d24e06ab5dea92837199398716",
+      "source_blob_sha": "30661e080cccc2d8836d0f2bf28ddad20e03026c",
+      "parsed_chapters": 48,
+      "processed_chapters": 48,
+      "failed_chapters": 0,
+      "missing_chapter_numbers": [],
+      "duplicate_chapter_numbers": [],
+      "metadata_conflicts": [
+        {
+          "type": "character_count_method_conflict",
+          "csv_chars": 138214,
+          "header_chars": 107752,
+          "measured_chars": 138214
+        }
+      ],
+      "source_coverage": 1,
+      "artifact_check": {
+        "book_manifest": true,
+        "metadata_audit": true,
+        "chapter_manifest_jsonl": true,
+        "chapter_cards_jsonl": true,
+        "arc_cards_json": true,
+        "story_dna_json": true,
+        "distillation_report_json": true,
+        "characters_json": true,
+        "timeline_json": true,
+        "foreshadowing_json": true,
+        "conflicts_json": true,
+        "style_profile_json": true,
+        "chapter_manifest_lines": 48,
+        "chapter_card_lines": 48,
+        "chapter_id_set_equal": true,
+        "arc_refs_cover_all": true,
+        "source_refs_blob_sha_consistent": true
+      },
+      "status": "structural_source_integrity_pass_metadata_note",
+      "semantic_status": "not_run",
+      "independent_verified": false,
+      "human_approved": false,
+      "training_eligible": false,
+      "notes": [
+        "字符统计冲突已保留为needs_review；候选只含结构索引。"
+      ]
+    },
+    {
+      "book_id": "FQ_7090348242625367055",
+      "title": "民间风水秘术",
+      "candidate_branch": "batch28-book03-20261230",
+      "candidate_commit": "e48639f15d8db5641b53926b9295f8e97656b542",
+      "source_blob_sha": null,
+      "parsed_chapters": null,
+      "processed_chapters": null,
+      "failed_chapters": null,
+      "missing_chapter_numbers": null,
+      "duplicate_chapter_numbers": null,
+      "metadata_conflicts": [],
+      "source_coverage": null,
+      "artifact_check": {
+        "expected_book_manifest": false,
+        "expected_metadata_audit": false,
+        "expected_chapter_manifest": false,
+        "expected_chapter_cards": false,
+        "expected_arc_cards": false,
+        "expected_story_dna": false,
+        "branch_contains_expected_book": false,
+        "unexpected_book_directories": 6
+      },
+      "status": "not_available_branch_mismatch",
+      "semantic_status": "not_run",
+      "independent_verified": false,
+      "human_approved": false,
+      "training_eligible": false,
+      "notes": [
+        "目标FQ_7090348242625367055未出现在分支；当前分支books目录仅含6本其他FQ书，不能认定本书已蒸馏或已上传。"
+      ]
+    },
+    {
+      "book_id": "FQ_7560539746628275225",
+      "title": "九叔：龙虎山天师，请雷祖降临",
+      "candidate_branch": "batch28-book04-20261230",
+      "candidate_commit": "a82bc42efbbdee455b47489f593263fea456880b",
+      "source_blob_sha": "1450ceb6e89e6c79b661ecfb577211222bdd7696",
+      "parsed_chapters": 65,
+      "processed_chapters": 65,
+      "failed_chapters": 0,
+      "missing_chapter_numbers": [],
+      "duplicate_chapter_numbers": [],
+      "metadata_conflicts": [
+        {
+          "type": "catalog_chapter_count_outdated",
+          "csv": 60,
+          "downloaded": 65,
+          "header": 65,
+          "parsed": 65
+        }
+      ],
+      "source_coverage": 1,
+      "artifact_check": {
+        "book_manifest": true,
+        "metadata_audit": true,
+        "chapter_manifest_jsonl": true,
+        "chapter_cards_jsonl": true,
+        "arc_cards_json": true,
+        "story_dna_json": true,
+        "distillation_report_json": true,
+        "characters_json": true,
+        "timeline_json": true,
+        "foreshadowing_json": true,
+        "conflicts_json": true,
+        "style_profile_json": true,
+        "chapter_manifest_lines": 65,
+        "chapter_card_lines": 65,
+        "chapter_id_set_equal": true,
+        "arc_refs_cover_all": true,
+        "source_refs_blob_sha_consistent": false,
+        "source_refs_missing_blob_sha": 65,
+        "arc_source_coverage_semantics": "fraction_of_book_per_arc (0.3384615385,0.3384615385,0.3230769231), not local arc=1.0"
+      },
+      "status": "structural_source_integrity_pass_with_schema_notes",
+      "semantic_status": "not_run",
+      "independent_verified": false,
+      "human_approved": false,
+      "training_eligible": false,
+      "notes": [
+        "章节卡和章节清单的source_ref仅含路径+offset，不含source_blob_sha；无法逐卡加密绑定源文件。元数据仍有source_blob_sha。阶段source_coverage字段按全书占比记录，需统一schema。"
+      ]
+    },
+    {
+      "book_id": "FQ_7704696729995578392",
+      "title": "小警大用之市局风云1",
+      "candidate_branch": "batch28-book05-20261230",
+      "candidate_commit": "8bd37e74959a081a0f99192fc835b0f9f3b163cc",
+      "source_blob_sha": "9a65234485fb0df14f17813415fdbf60a0a3b1c3",
+      "parsed_chapters": 132,
+      "processed_chapters": 132,
+      "failed_chapters": 0,
+      "missing_chapter_numbers": [],
+      "duplicate_chapter_numbers": [],
+      "metadata_conflicts": [
+        {
+          "type": "catalog_chapter_count_outdated",
+          "csv": 130,
+          "header": 132,
+          "parsed": 132
+        }
+      ],
+      "source_coverage": 1,
+      "artifact_check": {
+        "book_manifest": false,
+        "metadata_audit": true,
+        "chapter_manifest_json": true,
+        "chapter_manifest_jsonl": true,
+        "chapter_cards_directory": true,
+        "chapter_cards_count": 132,
+        "arc_cards_directory": true,
+        "arc_cards_count": 7,
+        "story_dna_json": true,
+        "book_summary_json": true,
+        "distillation_report_json": true,
+        "characters_json": false,
+        "timeline_json": false,
+        "foreshadowing_json": false,
+        "conflicts_json": false,
+        "style_profile_json": false,
+        "chapter_manifest_lines": 132,
+        "chapter_id_set_equal": true,
+        "source_refs_blob_sha_consistent": true,
+        "schema_variant": "per-chapter/per-arc directories; no root book_manifest and no root auxiliary JSONs"
+      },
+      "status": "structural_source_integrity_pass_schema_review",
+      "semantic_status": "not_run",
+      "independent_verified": false,
+      "human_approved": false,
+      "training_eligible": false,
+      "notes": [
+        "章节和阶段文件真实存在且覆盖132/132，但没有标准根book_manifest.json，人物/时间线/伏笔/冲突/文风文件缺失；不能按标准完成判定，需补齐或明确schema例外。"
+      ]
+    }
+  ],
+  "integrity_rules_applied": [
+    "book_id路径与卡内book_id必须一致",
+    "source_blob_sha优先逐卡核对；缺失则标schema_review",
+    "parsed_chapters==processed_chapters且failed=0",
+    "chapter_manifest与chapter_cards行数和chapter_id集合必须一致",
+    "arc chapter_refs必须覆盖全部chapter_ids且不得重复",
+    "metadata冲突保留不覆盖",
+    "所有候选training_eligible=false，semantic/independent/human不得伪造通过"
+  ],
+  "next_action": "要求书03重新上传正确分支；要求书04补source_blob_sha到每章source_ref并统一arc source_coverage语义；要求书05补标准根manifest与characters/timeline/foreshadowing/conflicts/style_profile，随后重跑本核验。"
+}
