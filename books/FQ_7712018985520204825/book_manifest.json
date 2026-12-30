@@ -38,11 +38,27 @@
       "measured_chars": 415853,
       "non_whitespace_chars": 385326,
       "status": "record_only"
+    },
+    {
+      "type": "missing_chapter_number",
+      "missing_numbers": [
+        5
+      ],
+      "description": "Physical heading sequence skips chapter number 5; no source chapter was synthesized.",
+      "status": "needs_review"
+    },
+    {
+      "type": "duplicate_chapter_number",
+      "duplicate_numbers": [
+        80
+      ],
+      "description": "Two physical chapter headings use chapter number 80; retained as separate physical chapter IDs.",
+      "status": "needs_review"
     }
   ],
   "identity_resolution": "probable_alias",
   "source_completion": "serial_snapshot",
-  "status": "completed_with_metadata_note",
+  "status": "needs_review",
   "source_coverage": 1,
   "semantic_status": "not_run",
   "file_name": "05_少女暴君的奴隶_7712018985520204825.txt",
@@ -55,5 +71,7 @@
   "chapter_verifications_pending": 103,
   "arc_count": 6,
   "output_root": "books/FQ_7712018985520204825",
-  "last_updated": "2026-12-30T00:00:00Z"
+  "last_updated": "2026-12-30T00:00:00Z",
+  "task_status": "needs_review",
+  "chapter_number_coverage": 0.9902912621359223
 }

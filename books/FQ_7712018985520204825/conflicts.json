@@ -15,6 +15,22 @@
       "measured_chars": 415853,
       "non_whitespace_chars": 385326,
       "status": "record_only"
+    },
+    {
+      "type": "missing_chapter_number",
+      "missing_numbers": [
+        5
+      ],
+      "description": "Physical heading sequence skips chapter number 5; no source chapter was synthesized.",
+      "status": "needs_review"
+    },
+    {
+      "type": "duplicate_chapter_number",
+      "duplicate_numbers": [
+        80
+      ],
+      "description": "Two physical chapter headings use chapter number 80; retained as separate physical chapter IDs.",
+      "status": "needs_review"
     }
   ],
   "status": "needs_review",

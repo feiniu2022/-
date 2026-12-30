@@ -11,7 +11,7 @@
   },
   "version": "batch56-book05-20261230",
   "training_eligible": false,
-  "status": "completed_with_metadata_note",
+  "status": "needs_review",
   "source_completion": "serial_snapshot",
   "parsed_chapters": 103,
   "processed_chapters": 103,
@@ -19,7 +19,7 @@
   "chapter_coverage": 1,
   "chapter_verifications": "pending",
   "arc_count": 6,
-  "metadata_conflicts": 2,
+  "metadata_conflicts": 4,
   "identity_resolution": "probable_alias",
   "semantic_status": "not_run",
   "files": [
@@ -38,5 +38,11 @@
     "distillation_report.json",
     "style_profile.json",
     "README.md"
+  ],
+  "chapter_number_coverage": 0.9902912621359223,
+  "unresolved_issues": [
+    "missing chapter number 5",
+    "duplicate chapter number 80",
+    "catalog/source title conflict"
   ]
 }
