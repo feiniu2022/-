@@ -1,0 +1,17 @@
+{
+  "book_id": "FQ_7715086787089026073",
+  "conflicts": [
+    {
+      "conflict_id": "META_001",
+      "type": "catalog_chapter_count_outdated",
+      "description": "CSV声明53章，正文解析55章；以正文实际55章作为处理覆盖，保留CSV值",
+      "severity": "medium",
+      "status": "needs_review",
+      "source_refs": [
+        "source_catalog",
+        "source_txt_header"
+      ]
+    }
+  ],
+  "status": "needs_review"
+}
