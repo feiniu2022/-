@@ -150,7 +150,7 @@
       "title": "恶役领主只想洗白上岸",
       "source_title": "反派刻板标签？拐跑公主后登顶！",
       "branch": "batch43-book04-20261230",
-      "branch_head": "db6de9bbb2d2cfa3e171d63763fe53ff9d64ebc8",
+      "branch_head": "0df4f431a331c4885371045419a8845f6ac47cf6",
       "source_sha": "816cead001496f7ce9686002e0a104e28dfdae2b",
       "source_sha_manifest": "816cead001496f7ce9686002e0a104e28dfdae2b",
       "source_sha_match": true,
@@ -166,24 +166,19 @@
       "arc_count": 8,
       "chapter_cards": 238,
       "chapter_manifest_records": 238,
-      "standard_files_present": 7,
-      "standard_files_missing": [
-        "book_manifest.json",
-        "book_summary.json",
-        "characters.json",
-        "timeline.json",
-        "foreshadowing.json",
-        "conflicts.json",
-        "style_profile.json",
-        "chapter_verifications.jsonl"
-      ],
+      "standard_files_present": 15,
+      "standard_files_missing": [],
       "book_id_isolation": true,
       "training_eligible": false,
-      "structural_status": "completed_with_metadata_note_structural_only",
+      "structural_status": "needs_review",
       "verification_status": "needs_review",
       "notes": [
-        "章节/阶段结构覆盖完整且JSONL有效，但缺7个标准文件。CSV声明237章、正文解析238章，且标题别名冲突；元数据审计文件存在。"
-      ]
+        "15件标准文件全部存在；章节JSONL 238条有效且book_id隔离；chapter_verifications 238条全部needs_review。CSV声明237、正文解析238，且标题别名冲突。"
+      ],
+      "chapter_verification_records": 238,
+      "chapter_verification_status_counts": {
+        "needs_review": 238
+      }
     },
     {
       "book_id": "FQ_7623581376586976281",
@@ -234,7 +229,7 @@
     "source_coverage_all_submitted": 1,
     "arc_cards": 102,
     "chapter_cards": 2998,
-    "standard_complete_books": 1,
+    "standard_complete_books": 3,
     "books_needing_review": 5,
     "pending_missing_output_books": 0,
     "duplicate_number_books": 1,
@@ -250,6 +245,7 @@
     "chapter_verifications.jsonl为独立核验必需件；仅书02提交该文件且其799条全部needs_revision，其余四本均缺该文件。",
     "书01/书05后续提交已回读，五个目标book_id目录均已存在；此前pending状态已解除。",
     "汇总计数复核：629+799+573+238+759=2998物理章节；623+799+573+238+759=2992唯一章节号。",
-    "书01已补齐chapter_verifications（629条全部needs_review），书03已补齐book_summary/style_profile；书03仍缺chapter_verifications。"
+    "书01已补齐chapter_verifications（629条全部needs_review），书03已补齐book_summary/style_profile；书03仍缺chapter_verifications。",
+    "书04已补齐全部15件标准文件，但238条chapter_verifications全部needs_review；书03和书05仍缺chapter_verifications。"
   ]
 }
