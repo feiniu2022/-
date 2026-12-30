@@ -1,0 +1,18 @@
+{
+  "book_id": "FQ_7696750065125182526",
+  "conflicts": [
+    {
+      "conflict_id": "FQ_7696750065125182526_META_001",
+      "conflict_type": "catalog_chapter_count_outdated",
+      "source_a": "CSV声明132",
+      "source_b": "正文标题134",
+      "description": "CSV声明章节数低于下载正文和实际章节标题数量，以正文解析134章为处理依据，保留声明值。",
+      "severity": "medium",
+      "status": "needs_review",
+      "resolution": null,
+      "source_refs": [
+        "fulltext/new_fantasy_传统玄幻/02_这个王爷有点癫_7696750065125182526.txt"
+      ]
+    }
+  ]
+}
