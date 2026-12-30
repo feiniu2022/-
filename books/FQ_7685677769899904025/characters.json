@@ -1,0 +1,52 @@
+{
+  "book_id": "FQ_7685677769899904025",
+  "characters": [
+    {
+      "book_id": "FQ_7685677769899904025",
+      "character_id": "WANG_YU",
+      "name": "王宇",
+      "role": "主角",
+      "goals": [
+        "待核验"
+      ],
+      "fears": [],
+      "beliefs": [],
+      "misbeliefs": [],
+      "abilities": [
+        "重生（来源头部元数据/正文待核验）"
+      ],
+      "limitations": [],
+      "relationships": [],
+      "knowledge_scope": "unknown",
+      "state_changes": [],
+      "source_refs": [
+        "FQ_7685677769899904025_CH_0001"
+      ],
+      "confidence": 0.35
+    },
+    {
+      "book_id": "FQ_7685677769899904025",
+      "character_id": "LIN_DOCTOR",
+      "name": "林医生",
+      "role": "配偶/关键人物（候选）",
+      "goals": [],
+      "fears": [],
+      "beliefs": [],
+      "misbeliefs": [],
+      "abilities": [],
+      "limitations": [],
+      "relationships": [
+        {
+          "to": "WANG_YU",
+          "type": "配偶（候选）"
+        }
+      ],
+      "knowledge_scope": "unknown",
+      "state_changes": [],
+      "source_refs": [
+        "FQ_7685677769899904025_CH_0001"
+      ],
+      "confidence": 0.25
+    }
+  ]
+}

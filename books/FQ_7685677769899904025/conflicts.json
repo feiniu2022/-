@@ -1,0 +1,25 @@
+{
+  "book_id": "FQ_7685677769899904025",
+  "items": [
+    {
+      "conflict_id": "FQ_7685677769899904025_CONFLICT_001",
+      "conflict_type": "title_conflict",
+      "source_a": "CSV/文件名",
+      "source_b": "TXT文件头",
+      "description": "目录标题“重生82年，军夫的随身空间”与正文标题“82年随军去深圳从香港开始暴富”不同，可能是改名或别名。",
+      "severity": "medium",
+      "status": "needs_review",
+      "resolution": null
+    },
+    {
+      "conflict_id": "FQ_7685677769899904025_CONFLICT_002",
+      "conflict_type": "catalog_chapter_count_outdated",
+      "source_a": "CSV声明318",
+      "source_b": "TXT头/解析319",
+      "description": "CSV章节数与正文头部及解析结果不一致。",
+      "severity": "medium",
+      "status": "needs_review",
+      "resolution": null
+    }
+  ]
+}
