@@ -1,0 +1,36 @@
+{
+  "book_id": "FQ_7648089735000230937",
+  "catalog_title": "国考上岸，什么叫我考进了哪都通",
+  "source_title": "考编上岸，你说我考上了哪都通",
+  "source_author": "寻欢探花",
+  "declared_chapters_header": 227,
+  "declared_chapters_csv": null,
+  "parsed_chapters": 227,
+  "unique_chapters": 225,
+  "processed_chapters": 227,
+  "verified_chapters": 0,
+  "failed_chapters": 0,
+  "declared_chars": 739713,
+  "measured_chars": 853668,
+  "non_whitespace_chars": 751519,
+  "source_blob_sha": "b25a68526fd3abcaf053b2d83969228c5ec7aee1",
+  "metadata_conflicts": [
+    {
+      "type": "title_alias",
+      "requested_title": "国考上岸，什么叫我考进了哪都通",
+      "source_title": "考编上岸，你说我考上了哪都通",
+      "resolution": "保留双标题；正文结构一致性待人工确认"
+    },
+    {
+      "type": "duplicate_chapter_number",
+      "numbers": [
+        86,
+        186
+      ],
+      "resolution": "保留物理章节并使用occurrence后缀"
+    }
+  ],
+  "source_completion": "serial_snapshot",
+  "training_eligible": false,
+  "status": "completed_with_metadata_note"
+}
