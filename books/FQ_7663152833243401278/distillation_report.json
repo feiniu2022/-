@@ -10,26 +10,32 @@
   "failed_chapters": 0,
   "chapter_card_count": 179,
   "arc_count": 8,
+  "declared_chars_csv": 440080,
+  "declared_chars_header": 397040,
+  "measured_chars": 457466,
+  "non_whitespace_chars": 397593,
   "source_coverage": 0.9781420765027322,
   "metadata_conflicts": [
     {
       "type": "catalog_chapter_count_outdated",
-      "declared": 183,
+      "declared_csv": 183,
+      "declared_header": 183,
       "parsed": 179
     },
     {
       "type": "character_count_method_conflict",
-      "declared_chars": 440080,
+      "declared_chars_csv": 440080,
+      "declared_chars_header": 397040,
       "measured_chars": 457466,
       "non_whitespace_chars": 397593
     }
   ],
-  "status": "completed_structural_only",
+  "status": "needs_review_structural_only",
   "semantic_status": "not_run",
   "independent_verification_status": "not_run",
   "training_eligible": false,
   "notes": [
     "仅生成章节/阶段结构索引，不含原文摘录；章节语义字段留空，需独立核验。",
-    "目录声明183章，正文可解析179章，未补写缺失章节。"
+    "目录声明183章；正文头声明183章、CSV声明183章，但正文可解析179章，差异已记录，未补写缺失章节。"
   ]
 }

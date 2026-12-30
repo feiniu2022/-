@@ -8,18 +8,21 @@
   "parsed_chapters": 179,
   "processed_chapters": 179,
   "failed_chapters": 0,
-  "declared_chars": 440080,
+  "declared_chars_csv": 440080,
+  "declared_chars_header": 397040,
   "measured_chars": 457466,
   "non_whitespace_chars": 397593,
   "metadata_conflicts": [
     {
       "type": "catalog_chapter_count_outdated",
-      "declared": 183,
+      "declared_csv": 183,
+      "declared_header": 183,
       "parsed": 179
     },
     {
       "type": "character_count_method_conflict",
-      "declared_chars": 440080,
+      "declared_chars_csv": 440080,
+      "declared_chars_header": 397040,
       "measured_chars": 457466,
       "non_whitespace_chars": 397593
     }
