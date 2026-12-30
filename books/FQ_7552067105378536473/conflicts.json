@@ -1,0 +1,16 @@
+{
+  "book_id": "FQ_7552067105378536473",
+  "items": [
+    {
+      "conflict_id": "FQ_7552067105378536473_CONFLICT_001",
+      "type": "title_conflict",
+      "catalog_title": "规则怪谈：无所谓，系统会出手",
+      "source_title": "慈航市",
+      "handling": "User rule permits renamed titles to continue structural distillation; retain both titles.",
+      "severity": "metadata",
+      "status": "needs_review",
+      "resolution": "Retain catalog and source titles; user-confirmed rename handling required."
+    }
+  ],
+  "method": "structural-index-only"
+}
