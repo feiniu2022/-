@@ -150,7 +150,7 @@
       "title": "恶役领主只想洗白上岸",
       "source_title": "反派刻板标签？拐跑公主后登顶！",
       "branch": "batch43-book04-20261230",
-      "branch_head": "0df4f431a331c4885371045419a8845f6ac47cf6",
+      "branch_head": "963821bb508c9a0a7ea75192881a4f489355e1a3",
       "source_sha": "816cead001496f7ce9686002e0a104e28dfdae2b",
       "source_sha_manifest": "816cead001496f7ce9686002e0a104e28dfdae2b",
       "source_sha_match": true,
@@ -246,6 +246,7 @@
     "书01/书05后续提交已回读，五个目标book_id目录均已存在；此前pending状态已解除。",
     "汇总计数复核：629+799+573+238+759=2998物理章节；623+799+573+238+759=2992唯一章节号。",
     "书01已补齐chapter_verifications（629条全部needs_review），书03已补齐book_summary/style_profile；书03仍缺chapter_verifications。",
-    "书04已补齐全部15件标准文件，但238条chapter_verifications全部needs_review；书03和书05仍缺chapter_verifications。"
+    "书04已补齐全部15件标准文件，但238条chapter_verifications全部needs_review；书03和书05仍缺chapter_verifications。",
+    "书04最终HEAD已更新为963821bb508c9a0a7ea75192881a4f489355e1a3（non_whitespace字段修正后回读），15标准件/238核验保持不变。"
   ]
 }
