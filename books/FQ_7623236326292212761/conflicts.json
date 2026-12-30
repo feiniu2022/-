@@ -1,0 +1,16 @@
+{
+  "book_id": "FQ_7623236326292212761",
+  "conflicts": [
+    {
+      "conflict_id": "FQ_7623236326292212761_CONFLICT_001",
+      "conflict_type": "title_conflict",
+      "description": "正文文件书名与目录书名不同；按正文内容与book_id保留为别名/改名候选，继续结构索引，不进入训练库",
+      "severity": "medium",
+      "status": "needs_review",
+      "resolution": null
+    }
+  ],
+  "candidate_type": "structural_index_only",
+  "semantic_status": "not_run",
+  "training_eligible": false
+}
