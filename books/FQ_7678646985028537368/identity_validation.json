@@ -1,0 +1,70 @@
+{
+  "schema_version": "batch33.identity_validation.v1",
+  "generated_at": "2026-12-30",
+  "branch": "batch33-book03-20261230",
+  "book_id": "FQ_7678646985028537368",
+  "source": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "path": "fulltext/new_war_都市战神/07_漫展cos佣兵，演着演着成真了_7678646985028537368.txt",
+    "ref": "main",
+    "blob_sha": "c8d7d54c66eb0215e25cbf50ec5e42bd42e24ac3",
+    "line_count": 7622,
+    "first_heading_line": 29,
+    "declared_header": {
+      "book_id": "7678646985028537368",
+      "title": "漫展cos佣兵，演着演着成真了",
+      "author": "原野list",
+      "status": "连载",
+      "score": "0.0",
+      "word_count": "110165",
+      "chapters": 49,
+      "category": "战神赘婿",
+      "tags": "多女主",
+      "read_count": "4389人在读"
+    },
+    "source_char_length_utf16": 112026,
+    "encoding": "utf-8"
+  },
+  "parsed": {
+    "chapter_heading_count": 49,
+    "min_chapter_no": 1,
+    "max_chapter_no": 49,
+    "unique_heading_numbers": 49,
+    "sequential_1_to_n": true,
+    "empty_body_chapters": []
+  },
+  "metadata_conflicts": [
+    {
+      "field": "chapters",
+      "declared_header": 49,
+      "declared_csv": 47,
+      "parsed": 49,
+      "classification": "catalog_header_conflict"
+    },
+    {
+      "field": "chars",
+      "declared_header": 110165,
+      "declared_csv": 112026,
+      "measured_chars": 112026,
+      "classification": "declared_measurement_conflict"
+    },
+    {
+      "field": "status",
+      "value": "连载",
+      "classification": "serial_snapshot"
+    }
+  ],
+  "checks": {
+    "source_blob_sha_present": true,
+    "source_path_present": true,
+    "chapter_count_matches": false,
+    "chapters_contiguous_from_1": true,
+    "all_chapters_nonempty": true,
+    "source_read_mode": "full_file_via_github_fetch_file",
+    "source_length_note": "Length is JavaScript UTF-16 code units; blob_sha is authoritative for source identity."
+  },
+  "status": "identity_and_structure_input_validated",
+  "semantic_review_status": "not_run",
+  "independent_review_status": "pending",
+  "training_eligible": false
+}

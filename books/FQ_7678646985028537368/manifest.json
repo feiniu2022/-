@@ -1,0 +1,69 @@
+{
+  "schema_version": "batch33.manifest.v1",
+  "generated_at": "2026-12-30",
+  "batch": "batch33",
+  "branch": "batch33-book03-20261230",
+  "book_id": "FQ_7678646985028537368",
+  "source": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "path": "fulltext/new_war_都市战神/07_漫展cos佣兵，演着演着成真了_7678646985028537368.txt",
+    "ref": "main",
+    "blob_sha": "c8d7d54c66eb0215e25cbf50ec5e42bd42e24ac3"
+  },
+  "identity_validation_path": "books/FQ_7678646985028537368/identity_validation.json",
+  "artifacts": {
+    "chapter_cards": "books/FQ_7678646985028537368/chapter_cards.jsonl",
+    "stage_cards": "books/FQ_7678646985028537368/stage_cards.jsonl",
+    "story_dna": "books/FQ_7678646985028537368/story_dna.json",
+    "checkpoint": "books/FQ_7678646985028537368/checkpoint.json"
+  },
+  "counts": {
+    "declared_chapters_header": 49,
+    "declared_chapters_csv": 47,
+    "parsed_chapters": 49,
+    "chapter_cards": 49,
+    "stage_cards": 3
+  },
+  "metadata_conflicts": [
+    {
+      "field": "chapters",
+      "declared_header": 49,
+      "declared_csv": 47,
+      "parsed": 49,
+      "classification": "catalog_header_conflict"
+    },
+    {
+      "field": "chars",
+      "declared_header": 110165,
+      "declared_csv": 112026,
+      "measured_chars": 112026,
+      "classification": "declared_measurement_conflict"
+    },
+    {
+      "field": "status",
+      "value": "连载",
+      "classification": "serial_snapshot"
+    }
+  ],
+  "status": {
+    "structural": "complete_candidate",
+    "source_grounded_primary": "pending",
+    "independently_verified": "pending",
+    "human_approved": "pending",
+    "promoted": "blocked"
+  },
+  "training_eligible": false,
+  "rights_status": "source_license_requires_review",
+  "checks": {
+    "source_blob_sha_present": true,
+    "source_path_present": true,
+    "chapter_count_matches": false,
+    "chapters_contiguous_from_1": true,
+    "all_chapters_nonempty": true,
+    "source_read_mode": "full_file_via_github_fetch_file"
+  },
+  "notes": [
+    "Structural pass only; no semantic model review, independent QA, or human approval is claimed.",
+    "CSV/header chapter count conflict retained; source is treated as serial snapshot."
+  ]
+}

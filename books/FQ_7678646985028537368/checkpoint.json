@@ -1,0 +1,38 @@
+{
+  "schema_version": "batch33.checkpoint.v1",
+  "generated_at": "2026-12-30",
+  "batch": "batch33",
+  "branch": "batch33-book03-20261230",
+  "book_id": "FQ_7678646985028537368",
+  "source_blob_sha": "c8d7d54c66eb0215e25cbf50ec5e42bd42e24ac3",
+  "source_path": "fulltext/new_war_都市战神/07_漫展cos佣兵，演着演着成真了_7678646985028537368.txt",
+  "last_completed_chapter": 49,
+  "total_parsed_chapters": 49,
+  "stage_count": 3,
+  "completed_steps": [
+    "github_source_identity_check",
+    "full_source_fetch",
+    "chapter_heading_parse",
+    "structural_card_generation",
+    "fixed_window_stage_generation",
+    "story_dna_candidate_generation",
+    "manifest_write"
+  ],
+  "pending_steps": [
+    "source_grounded_semantic_review",
+    "independent_verification",
+    "human_approval",
+    "rights_review"
+  ],
+  "integrity": {
+    "chapter_count_matches": false,
+    "sequential_ids": true,
+    "nonempty_bodies": true,
+    "source_refs_complete": true
+  },
+  "semantic_review_status": "not_run",
+  "independent_review_status": "pending",
+  "human_approval_status": "pending",
+  "training_eligible": false,
+  "next_action": "Resolve catalog/header chapter-count conflict, then run independent source-grounded review; preserve original cards and write revision candidates separately."
+}
