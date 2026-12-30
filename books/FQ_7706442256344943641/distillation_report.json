@@ -1,0 +1,43 @@
+{
+  "book_id": "FQ_7706442256344943641",
+  "title": "恐怖游戏：妹妹觉醒我的邪神序列",
+  "source_blob_sha": "89d31a306b6ef8fa764bd8b8b7403448d478c5d6",
+  "source_chars": 365655,
+  "non_whitespace_chars": 304360,
+  "declared_chapters_csv": 127,
+  "declared_chapters_header": 128,
+  "parsed_chapters": 128,
+  "processed_chapters": 128,
+  "failed_chapters": 0,
+  "chapter_coverage": 1,
+  "arc_count": 7,
+  "semantic_status": "not_run",
+  "status": "completed_with_metadata_note",
+  "training_eligible": false,
+  "metadata_conflicts": [
+    {
+      "type": "catalog_chapter_count_outdated",
+      "declared_csv": 127,
+      "declared_header": 128,
+      "parsed": 128,
+      "resolution": "正文严格章节解析为128，保留CSV旧值"
+    },
+    {
+      "type": "character_count_method_conflict",
+      "declared_header": 296829,
+      "declared_csv": 365655,
+      "measured": 365655,
+      "non_whitespace": 304360,
+      "resolution": "分开保存声明值与实测值"
+    }
+  ],
+  "files": [
+    "chapter_manifest.jsonl",
+    "chapter_cards.jsonl",
+    "arc_cards.json",
+    "story_dna.json",
+    "metadata_audit.json",
+    "distillation_report.json"
+  ],
+  "source_policy": "no raw prose copied"
+}
