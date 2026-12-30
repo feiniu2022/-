@@ -1,0 +1,24 @@
+{
+  "book_id": "FQ_7715432224988154942",
+  "source_blob_sha": "94b26b3baf00d08fa89ffe4491782b8a30115f3a",
+  "conflicts": [
+    {
+      "type": "catalog_chapter_count_outdated",
+      "field": "total_chapters",
+      "csv": 98,
+      "header": 102,
+      "parsed": 102,
+      "resolution": "正文解析作为处理依据，保留CSV值"
+    },
+    {
+      "type": "character_count_method_conflict",
+      "field": "chars",
+      "csv": 244280,
+      "header": 211290,
+      "measured": 244280,
+      "resolution": "并存保存，不覆盖来源值"
+    }
+  ],
+  "status": "needs_review",
+  "training_eligible": false
+}
