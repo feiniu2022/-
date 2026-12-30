@@ -1,0 +1,29 @@
+{
+  "book_id": "FQ_7712425285085301784",
+  "title": "重生76，带着四个前妻发家致富",
+  "status": "needs_review",
+  "distillation_level": "structural_candidate",
+  "source_sha": "3ba406dc6cd0ca44aff7c18d733ada5c459efeff",
+  "files": [
+    "book_manifest.json",
+    "metadata_audit.json",
+    "chapter_manifest.jsonl",
+    "chapter_cards.jsonl",
+    "arc_cards.json",
+    "story_dna.json",
+    "distillation_report.json"
+  ],
+  "coverage": {
+    "parsed": 124,
+    "processed": 116,
+    "failed": 8,
+    "ratio": 0.9354838709677419
+  },
+  "method": "章节标题/边界解析+结构字段候选生成；未进行语义独立核验或人工批准",
+  "training_eligible": false,
+  "blocking_reasons": [
+    "第1-8章源文件标记本章下载失败",
+    "CSV/header章节数和字数存在元数据冲突"
+  ],
+  "next_action": "补齐缺失章节或人工确认可接受的连载快照后，再由独立核验代理审查"
+}
