@@ -1,0 +1,52 @@
+{
+  "schema_version": "distill-manifest-v1",
+  "book_id": "FQ_7648467671373057048",
+  "catalog_title": "妖狐书生：从进京赶考开始",
+  "source_title_from_header": "妖狐书生：从进京赶考开始",
+  "source_author": "气食牛",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/new_fantasy_传统玄幻/09_妖狐书生：从进京赶考开始_7648467671373057048.txt",
+    "blob_sha": "c186d168a4a7cf016596de986713529eba63db56"
+  },
+  "declared_chapters_csv": 133,
+  "downloaded_chapters": 134,
+  "declared_chapters_header": 134,
+  "parsed_chapters": 134,
+  "processed_chapters": 134,
+  "failed_chapters": 0,
+  "skipped_chapters": 0,
+  "declared_chars": 285313,
+  "measured_chars": 348000,
+  "non_whitespace_chars": 292797,
+  "source_coverage": 1,
+  "source_completion": "serial_snapshot",
+  "parser_version": "v3",
+  "prompt_version": "distill-v1.0",
+  "task_status": "completed_with_metadata_note",
+  "distillation_status": "structural_candidate",
+  "verification_status": "pending",
+  "training_eligible": false,
+  "human_approved": false,
+  "semantic_verified": false,
+  "metadata_conflicts": [
+    {
+      "type": "catalog_chapter_count_outdated",
+      "declared_chapters_csv": 133,
+      "downloaded_chapters": 134,
+      "parsed_chapters": 134,
+      "description": "CSV声明章节数133与下载/正文实际134不一致",
+      "status": "needs_review"
+    },
+    {
+      "type": "character_count_method_conflict",
+      "declared_chars_header": 285313,
+      "measured_chars": 348000,
+      "non_whitespace_chars": 292797,
+      "description": "正文头声明字数与文件实测字符数口径不同",
+      "status": "needs_review"
+    }
+  ],
+  "created_at": "2026-12-30T00:00:00Z"
+}
