@@ -1,0 +1,323 @@
+{
+  "verification_id": "batch51-verification-retry-20261230",
+  "batch_id": "batch51",
+  "generated_at": "2026-12-30",
+  "verifier_scope": "read_only_structural_and_metadata_retry_after_book03_ref_restore",
+  "source_branch_refs_restored": {
+    "FQ_7693938460234632216": "3ddd300d5d7d127df0b89253468589f2e966e448"
+  },
+  "rules": {
+    "no_book_cards_modified": true,
+    "semantic_independent_passed_books": 0,
+    "human_approved_books": 0,
+    "training_eligible_books": 0,
+    "pending_verifications_not_promoted": true,
+    "directory_schema_traceable_but_needs_review": true
+  },
+  "books": [
+    {
+      "book_id": "FQ_7693031409086123032",
+      "title": "港综：每日结算，从太极拳开始",
+      "distiller_branch": "batch51-book01-20261230",
+      "distiller_head": "e12c2e6a3284d44d918284bba484868632779b45",
+      "source_blob_sha_expected": "e9bc5a459d741dc70675791ad188727baf3ae0cb",
+      "source_blob_sha_actual": "e9bc5a459d741dc70675791ad188727baf3ae0cb",
+      "source_sha_match": true,
+      "expected_chapters": 147,
+      "parsed_chapters": 147,
+      "processed_chapters": 147,
+      "failed_chapters": 0,
+      "chapter_coverage": 1,
+      "chapter_manifest_rows": 147,
+      "chapter_card_rows": 147,
+      "chapter_verification_rows": 147,
+      "verification_status_counts": {
+        "pending": 147
+      },
+      "duplicate_chapter_numbers": [],
+      "missing_chapter_numbers": [],
+      "arc_cards": 10,
+      "standard_assets": {
+        "root_files": 15,
+        "logical_present": 15,
+        "logical_total": 15,
+        "missing": [],
+        "schema": "root_jsonl"
+      },
+      "metadata_audit": {
+        "catalog_title": "港综：每日结算，从太极拳开始",
+        "source_title": "港综：每日结算，从太极拳开始",
+        "declared_chapters_csv": 147,
+        "declared_chapters_header": 147,
+        "parsed_chapters": 147,
+        "processed_chapters": 147,
+        "failed_chapters": 0,
+        "metadata_conflicts": [
+          "character_count_method_conflict"
+        ],
+        "source_completion": "serial_snapshot",
+        "status": "completed_with_metadata_note",
+        "training_eligible": false
+      },
+      "status": "needs_review",
+      "issues": [
+        "all chapter verifications are pending; metadata character-count conflict"
+      ],
+      "semantic_independent_passed": 0,
+      "human_approved": false,
+      "training_eligible": false
+    },
+    {
+      "book_id": "FQ_7693095249815538750",
+      "title": "开局公司出事，我升职加薪",
+      "distiller_branch": "batch51-book02-20261230",
+      "distiller_head": "6d8bacd8ecc9d306c3dcf1e1f4c2565799636c0",
+      "source_blob_sha_expected": "24502cca80816315b2d86ec2aa4be7d5a66f39c7",
+      "source_blob_sha_actual": "24502cca80816315b2d86ec2aa4be7d5a66f39c7",
+      "source_sha_match": true,
+      "expected_chapters": 243,
+      "parsed_chapters": 243,
+      "processed_chapters": 243,
+      "failed_chapters": 0,
+      "chapter_coverage": 1,
+      "chapter_manifest_rows": 243,
+      "chapter_card_rows": 243,
+      "chapter_verification_rows": 243,
+      "verification_status_counts": {
+        "pending": 243
+      },
+      "duplicate_chapter_numbers": [],
+      "missing_chapter_numbers": [],
+      "arc_cards": 0,
+      "standard_assets": {
+        "root_files": 14,
+        "logical_present": 14,
+        "logical_total": 15,
+        "missing": [
+          "arc_cards.jsonl"
+        ],
+        "schema": "root_jsonl"
+      },
+      "metadata_audit": {
+        "catalog_title": "开局公司出事，我升职加薪",
+        "source_title": "七亿国企老总身家，我闪婚天仙",
+        "declared_chapters_csv": 242,
+        "declared_chapters_downloaded": 243,
+        "parsed_chapters": 243,
+        "processed_chapters": 243,
+        "failed_chapters": 0,
+        "metadata_conflicts": [
+          "title_conflict",
+          "catalog_chapter_count_outdated",
+          "character_count_method_conflict"
+        ],
+        "source_completion": "serial_snapshot",
+        "status": "completed_with_metadata_note",
+        "training_eligible": false
+      },
+      "status": "needs_review",
+      "issues": [
+        "arc_cards.jsonl is absent; no traceable arc-card directory found",
+        "all chapter verifications are pending",
+        "title/chapter-count/character-count metadata conflicts"
+      ],
+      "semantic_independent_passed": 0,
+      "human_approved": false,
+      "training_eligible": false
+    },
+    {
+      "book_id": "FQ_7693938460234632216",
+      "title": "恋综摆烂，却被京圈大小姐赖上了",
+      "distiller_branch": "batch51-book03-20261230",
+      "distiller_head": "3ddd300d5d7d127df0b89253468589f2e966e448",
+      "source_blob_sha_expected": "5934f2797c06c9b663dd79a1c6f87197063b8077",
+      "source_blob_sha_actual": "5934f2797c06c9b663dd79a1c6f87197063b8077",
+      "source_sha_match": true,
+      "expected_chapters": 162,
+      "parsed_chapters": 162,
+      "processed_chapters": 162,
+      "failed_chapters": 0,
+      "chapter_coverage": 1,
+      "chapter_manifest_rows": 162,
+      "chapter_card_rows": 162,
+      "chapter_verification_rows": 162,
+      "verification_status_counts": {
+        "pending": 162
+      },
+      "duplicate_chapter_numbers": [],
+      "missing_chapter_numbers": [],
+      "arc_cards": 6,
+      "standard_assets": {
+        "root_files": 13,
+        "logical_present": 15,
+        "logical_total": 15,
+        "missing": [],
+        "schema": "directory_based",
+        "substitutions": [
+          "chapter_cards/",
+          "arc_cards/"
+        ]
+      },
+      "metadata_audit": {
+        "catalog_title": "恋综摆烂，却被京圈大小姐赖上了",
+        "source_title": "恋综摆烂，却被京圈大小姐赖上了",
+        "declared_chapters_csv": 162,
+        "declared_chapters_header": 162,
+        "parsed_chapters": 162,
+        "processed_chapters": 162,
+        "failed_chapters": 0,
+        "metadata_conflicts": [],
+        "source_completion": "serial_snapshot",
+        "status": "completed_with_metadata_note_structural_only",
+        "training_eligible": false
+      },
+      "status": "needs_review",
+      "issues": [
+        "directory-based chapter_cards and arc_cards schema is traceable but differs from the 15-root-file schema",
+        "all chapter verifications are pending"
+      ],
+      "semantic_independent_passed": 0,
+      "human_approved": false,
+      "training_eligible": false
+    },
+    {
+      "book_id": "FQ_7693955238708923417",
+      "title": "出狱即战神我带十三死囚横扫边境",
+      "distiller_branch": "batch51-book04-20261230",
+      "distiller_head": "ce72e55fb2550ab6230bbd08064942004962a7e3",
+      "source_blob_sha_expected": "ca7792ad36abcb09b27045cc721fcdecfef964c7",
+      "source_blob_sha_actual": "ca7792ad36abcb09b27045cc721fcdecfef964c7",
+      "source_sha_match": true,
+      "expected_chapters": 123,
+      "parsed_chapters": 123,
+      "processed_chapters": 123,
+      "failed_chapters": 0,
+      "chapter_coverage": 1,
+      "chapter_manifest_rows": 123,
+      "chapter_card_rows": 123,
+      "chapter_verification_rows": 123,
+      "verification_status_counts": {
+        "pending": 123
+      },
+      "duplicate_chapter_numbers": [],
+      "missing_chapter_numbers": [],
+      "arc_cards": 7,
+      "standard_assets": {
+        "root_files": 12,
+        "logical_present": 15,
+        "logical_total": 15,
+        "missing": [],
+        "schema": "directory_based",
+        "substitutions": [
+          "chapter_cards/",
+          "chapter_verifications/",
+          "arc_cards/"
+        ]
+      },
+      "metadata_audit": {
+        "catalog_title": "出狱即战神我带十三死囚横扫边境",
+        "source_title": "出狱即战神我带十三死囚横扫边境",
+        "declared_chapters_csv": 122,
+        "declared_chapters_header": 123,
+        "parsed_chapters": 123,
+        "processed_chapters": 123,
+        "failed_chapters": 0,
+        "metadata_conflicts": [
+          "catalog_chapter_count_outdated",
+          "character_count_method_conflict"
+        ],
+        "source_completion": "serial_snapshot",
+        "status": "completed_with_metadata_note",
+        "training_eligible": false
+      },
+      "status": "needs_review",
+      "issues": [
+        "directory-based chapter_cards/chapter_verifications/arc_cards schema is traceable but differs from the 15-root-file schema",
+        "all nested chapter verifications are pending",
+        "CSV declared chapters 122 differs from parsed/header 123"
+      ],
+      "semantic_independent_passed": 0,
+      "human_approved": false,
+      "training_eligible": false
+    },
+    {
+      "book_id": "FQ_7694476687941061694",
+      "title": "穿越李元霸：大唐最强皇叔",
+      "distiller_branch": "batch51-book05-20261230",
+      "distiller_head": "9fc843e0ea52881b7e8aea8ad945245817dd00dd",
+      "source_blob_sha_expected": "ae9e356994c0668ba12fb6793db1ccd61b3521e1",
+      "source_blob_sha_actual": "ae9e356994c0668ba12fb6793db1ccd61b3521e1",
+      "source_sha_match": true,
+      "expected_chapters": 193,
+      "parsed_chapters": 193,
+      "processed_chapters": 193,
+      "failed_chapters": 0,
+      "chapter_coverage": 1,
+      "chapter_manifest_rows": 193,
+      "chapter_card_rows": 193,
+      "chapter_verification_rows": 193,
+      "verification_status_counts": {
+        "pending": 193
+      },
+      "duplicate_chapter_numbers": [],
+      "missing_chapter_numbers": [],
+      "arc_cards": 10,
+      "standard_assets": {
+        "root_files": 10,
+        "logical_present": 15,
+        "logical_total": 15,
+        "missing": [],
+        "schema": "directory_based",
+        "substitutions": [
+          "chapter_cards/",
+          "characters/",
+          "timelines/",
+          "foreshadowing/",
+          "conflicts/",
+          "arc_cards/"
+        ],
+        "arc_manifest_rows": 10
+      },
+      "metadata_audit": {
+        "catalog_title": "穿越李元霸：大唐最强皇叔",
+        "source_title": "穿越李元霸：大唐最强皇叔",
+        "declared_chapters_csv": 193,
+        "declared_chapters_header": 193,
+        "parsed_chapters": 193,
+        "processed_chapters": 193,
+        "failed_chapters": 0,
+        "metadata_conflicts": [],
+        "source_completion": "serial_snapshot",
+        "status": "completed_with_metadata_note_structural_only",
+        "training_eligible": false
+      },
+      "status": "needs_review",
+      "issues": [
+        "directory-based schema differs from 15-root-file schema; arc_manifest.jsonl has 10 rows and is traceable",
+        "all chapter verifications are pending"
+      ],
+      "semantic_independent_passed": 0,
+      "human_approved": false,
+      "training_eligible": false
+    }
+  ],
+  "totals": {
+    "books": 5,
+    "chapters_expected": 868,
+    "chapters_parsed": 868,
+    "chapters_processed": 868,
+    "chapter_cards": 868,
+    "chapter_verifications": 868,
+    "chapter_coverage": 1,
+    "failed_chapters": 0,
+    "duplicate_chapter_numbers": 0,
+    "missing_chapter_numbers": 0,
+    "arc_cards_traceable": 33,
+    "semantic_independent_passed_books": 0,
+    "human_approved_books": 0,
+    "training_eligible_books": 0,
+    "all_verifications_pending": true
+  },
+  "final_status": "needs_review",
+  "conclusion": "All five source SHAs match and all 868 chapter manifests/cards/verifications are present with contiguous 1..N numbering and zero chapter failures. This is structural-only: all 868 verification records remain pending; book02 lacks arc_cards entirely; books03–05 use traceable directory-based schemas. No book is semantically independently verified, human approved, or training eligible."
+}
