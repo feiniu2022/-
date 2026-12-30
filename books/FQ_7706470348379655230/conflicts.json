@@ -1,0 +1,27 @@
+{
+  "book_id": "FQ_7706470348379655230",
+  "conflicts": [
+    {
+      "conflict_id": "FQ_7706470348379655230_CONFLICT_1",
+      "conflict_type": "title_conflict",
+      "source_a": "catalog/header",
+      "source_b": "source_txt",
+      "description": "保留两者；按正文头部标题作为source_title，目录标题作为catalog_title；用户允许改名继续蒸馏",
+      "severity": "medium",
+      "status": "metadata_note",
+      "resolution": "保留两者；按正文头部标题作为source_title，目录标题作为catalog_title；用户允许改名继续蒸馏"
+    },
+    {
+      "conflict_id": "FQ_7706470348379655230_CONFLICT_2",
+      "conflict_type": "character_count_method_conflict",
+      "source_a": "catalog/header",
+      "source_b": "source_txt",
+      "description": "分别保存声明值与实测值",
+      "severity": "medium",
+      "status": "metadata_note",
+      "resolution": "分别保存声明值与实测值"
+    }
+  ],
+  "status": "needs_review",
+  "training_eligible": false
+}
