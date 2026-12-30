@@ -1,0 +1,65 @@
+{
+  "book_id": "FQ_7683726538491087897",
+  "source_sha": "202eaa3dac2af6bac7de6a32644b1d8cd77316fc",
+  "source_completion": "serial_snapshot",
+  "training_eligible": false,
+  "title_aliases": {
+    "catalog_title": "火影：从九尾之夜开始开挂",
+    "source_title": "火影：我靠摸尸横推忍界",
+    "relationship": "filename title differs from TXT header; preserve alias pending review"
+  },
+  "genre": "动漫衍生/火影同人/穿越升级",
+  "reader_promise": "穿越者从九尾之夜起步，依靠可夺取血脉与忍术的金手指，在熟悉又危险的火影世界逐步取得主动权。",
+  "protagonist_initial_state": "望月琉生，混血宇智波，与宇智波鼬同龄，处于九尾之夜后的高风险成长环境。",
+  "protagonist_end_state": "截至第320章连载快照，主线结局未知，禁止推断最终境界或生死。",
+  "core_conflict": "主角的血脉/忍术掠夺能力、木叶阵营与九尾之夜后的生存压力相互冲突。",
+  "world_rules": [
+    "火影世界的忍术、血脉与阵营规则（来源简介，章节使用需核验）",
+    "金手指能力存在来源与限制，不能无代价解决所有冲突"
+  ],
+  "escalation_path": [
+    "九尾之夜与身份生存",
+    "忍校/村内成长与能力觉醒",
+    "血脉和忍术争夺",
+    "阵营/战争级压力",
+    "连载快照未完成，终局未知"
+  ],
+  "major_character_arcs": [
+    "望月琉生：从高风险混血宇智波成长为主动破局者（结构候选，待核验）",
+    "宇智波鼬及木叶相关人物：构成同龄人与阵营压力（待核验）"
+  ],
+  "relationship_network": [
+    "主角—木叶/宇智波阵营关系待核验",
+    "主角—同龄角色关系待核验"
+  ],
+  "timeline_summary": "源文件声明320章，正文解析320章；按章节序列重建时间线。",
+  "foreshadowing_system": [
+    "红宝与血脉/忍术掠夺能力的限制与代价待核验",
+    "九尾之夜后的阵营与身份线待核验"
+  ],
+  "payoff_cycle": "外部危机或能力机会→主角选择行动→获得局部能力/信息→承担新风险→更高层火影世界冲突（结构候选）",
+  "chapter_progression_rules": [
+    "以章节标题和边界作为索引，章内行动链待独立核验",
+    "下一章压力不得由未来章节结论反推"
+  ],
+  "ending_hook_rules": [
+    "章末变化必须由正文支持",
+    "不得把连载快照误写成完结"
+  ],
+  "style_rules": [
+    "火影世界专有名词与战斗场域需保持一致",
+    "人物行为与能力限制要有代价"
+  ],
+  "failure_modes": [
+    "防止金手指无代价万能化",
+    "防止把火影原作未来信息当作角色已知",
+    "防止标题别名导致错书",
+    "防止连载快照被写成最终结局"
+  ],
+  "source_coverage": 1,
+  "confidence": 0.65,
+  "chapter_count": 320,
+  "arc_count": 11,
+  "verification_status": "needs_review",
+  "schema_revision": "batch48-structural-v1"
+}
