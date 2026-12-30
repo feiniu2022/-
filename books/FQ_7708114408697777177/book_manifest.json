@@ -41,7 +41,7 @@
   "prompt_version": "structural-index-v1",
   "semantic_model_calls": 0,
   "semantic_review_status": "pending",
-  "status": "completed_with_metadata_note",
+  "status": "needs_review",
   "training_eligible": false,
   "metadata_conflicts": [
     {
@@ -55,5 +55,9 @@
       "declared_chars_csv": 317893,
       "measured_chars": 317893
     }
+  ],
+  "review_blockers": [
+    "missing_chapter_numbers:37,38,69",
+    "duplicate_chapter_numbers:33,34,68"
   ]
 }
