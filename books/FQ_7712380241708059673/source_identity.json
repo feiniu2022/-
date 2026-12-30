@@ -1,0 +1,33 @@
+{
+  "book_id": "FQ_7712380241708059673",
+  "source_book_id": "7712380241708059673",
+  "catalog_title": "年代：每日盲盒，下乡前的一把火",
+  "source_title": "年代：每日盲盒，下乡前的一把火",
+  "author": "琉璃冰皇",
+  "category": "new_farming",
+  "source_repository": "feiniu2022/fanqie-novel-fulltext",
+  "source_ref": "main",
+  "source_path": "fulltext/new_farming_都市种田/09_年代：每日盲盒，下乡前的一把火_7712380241708059673.txt",
+  "source_blob_sha": "720098fd2746f2790d2ea4b0418e580f40b3685f",
+  "declared_chapters": 70,
+  "download_summary_csv_chapters": 68,
+  "downloaded_chapters": 70,
+  "parsed_chapters": 70,
+  "parsed_min_chapter": 1,
+  "parsed_max_chapter": 70,
+  "missing_chapters": [],
+  "duplicate_chapters": [],
+  "chapter_numbering_continuous": true,
+  "prior_artifacts_found": false,
+  "training_eligible": false,
+  "rights_status": "repository README claims open-source AI-training permission; independently unverified; keep non-training",
+  "source_completion": "serial_snapshot",
+  "semantic_model_calls": 0,
+  "semantic_reviewed_chapters": 0,
+  "notes": [
+    "Source identity and chapter boundaries parsed from GitHub main.",
+    "No chapter prose copied into artifacts; chapter cards are structural index candidates only.",
+    "Do not infer final ending from连载 status.",
+    "CSV chapter count 68 differs from parsed/header count 70; retained as metadata conflict."
+  ]
+}
