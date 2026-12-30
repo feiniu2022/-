@@ -1,0 +1,36 @@
+{
+  "book_id": "FQ_7626575114431122494",
+  "conflicts": [
+    {
+      "conflict_id": "FQ_7626575114431122494_CONFLICT_001",
+      "conflict_type": "catalog_chapter_count_outdated",
+      "source_a": "source_header",
+      "source_b": "catalog_or_measurement",
+      "description": "{\"type\":\"catalog_chapter_count_outdated\",\"declared_chapters_header\":253,\"parsed_chapters\":258}",
+      "severity": "medium",
+      "status": "needs_review",
+      "resolution": null
+    },
+    {
+      "conflict_id": "FQ_7626575114431122494_CONFLICT_002",
+      "conflict_type": "character_count_method_conflict",
+      "source_a": "source_header",
+      "source_b": "catalog_or_measurement",
+      "description": "{\"type\":\"character_count_method_conflict\",\"declared_chars\":528907,\"measured_chars\":644038,\"non_whitespace_chars\":542853}",
+      "severity": "medium",
+      "status": "needs_review",
+      "resolution": null
+    },
+    {
+      "conflict_id": "FQ_7626575114431122494_CONFLICT_003",
+      "conflict_type": "title_conflict",
+      "source_a": "source_header",
+      "source_b": "catalog_or_measurement",
+      "description": "{\"type\":\"title_conflict\",\"catalog_title\":\"重回清冷权臣年少时，被亲哭！\",\"source_title\":\"男主不语，只一味拯救白月光\"}",
+      "severity": "medium",
+      "status": "needs_review",
+      "resolution": null
+    }
+  ],
+  "status": "needs_review"
+}
