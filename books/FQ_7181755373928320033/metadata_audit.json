@@ -1,0 +1,31 @@
+{
+  "book_id": "FQ_7181755373928320033",
+  "catalog_title": "全宗门都是恋爱脑，唯我是真疯批",
+  "source_title": "全宗门都是恋爱脑，唯我是真疯批",
+  "author": "纸老虎",
+  "declared_chapters_csv": 480,
+  "declared_chapters_header": 480,
+  "parsed_physical_chapters": 468,
+  "parsed_unique_numbered_chapters": 467,
+  "processed_chapters": 467,
+  "failed_chapters": 0,
+  "extra_records": [
+    {
+      "number": 0,
+      "title": "完结感言",
+      "start_offset": 1346512
+    }
+  ],
+  "declared_chars": 1291874,
+  "measured_chars": 1438651,
+  "non_whitespace_chars": 1286947,
+  "metadata_conflicts": [
+    "declared_chapters_480_vs_strict_numbered_467",
+    "end_matter_record_0"
+  ],
+  "source_completion": "serial_snapshot",
+  "training_eligible": false,
+  "status": "completed_with_metadata_note_structural_only",
+  "semantic_status": "not_run",
+  "rights_status": "source_license_requires_review"
+}
