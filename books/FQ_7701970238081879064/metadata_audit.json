@@ -1,0 +1,47 @@
+{
+  "book_id": "FQ_7701970238081879064",
+  "title": "洪荒：底层小巫？证大宇宙之主",
+  "author": "千古万界",
+  "category": "东方仙侠",
+  "source_path": "fulltext/new_oriental_东方玄幻/02_洪荒：底层小巫？证大宇宙之主_7701970238081879064.txt",
+  "source_blob_sha": "d588fd3033ae5fd1d096fa39e8ee3ec4450b4988",
+  "source_title": "洪荒：底层小巫？证大宇宙之主",
+  "source_author": "千古万界",
+  "declared_chapters_csv": 68,
+  "declared_chapters_header": 70,
+  "parsed_chapters": 70,
+  "processed_chapters": 70,
+  "verified_chapters": 0,
+  "failed_chapters": 0,
+  "skipped_chapters": 0,
+  "duplicate_chapter_numbers": [],
+  "missing_chapter_numbers": [],
+  "declared_chars_csv": 179385,
+  "declared_chars_header": 154097,
+  "measured_chars": 179385,
+  "non_whitespace_chars": 158143,
+  "metadata_conflicts": [
+    {
+      "type": "catalog_chapter_count_outdated",
+      "catalog_value": 68,
+      "header_value": 70,
+      "parsed_value": 70,
+      "resolution": "以正文严格解析70章为处理依据，保留目录68和头部70作为历史声明"
+    },
+    {
+      "type": "character_count_method_conflict",
+      "catalog_value": 179385,
+      "header_value": 154097,
+      "measured_value": 179385,
+      "resolution": "分开保存声明值与按UTF-16 JS字符测量值，暂不覆盖"
+    }
+  ],
+  "source_completion": "serial_snapshot",
+  "rights_status": "source_license_requires_review",
+  "status": "completed_with_metadata_note",
+  "candidate_type": "structural_index_only",
+  "semantic_status": "not_run",
+  "training_eligible": false,
+  "prompt_version": "batch24-book02-20261230",
+  "created_at": "2026-12-30T00:00:00+08:00"
+}
