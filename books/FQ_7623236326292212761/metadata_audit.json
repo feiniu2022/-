@@ -1,0 +1,39 @@
+{
+  "book_id": "FQ_7623236326292212761",
+  "title": "高武：这个和尚太能装了",
+  "author": "躺平摆烂二选一",
+  "source_path": "fulltext/oriental_东方玄幻/03_高武：这个和尚太能装了_7623236326292212761.txt",
+  "source_blob_sha": "bdfc14ae020a1292f6b8fa951ee964246aca81c6",
+  "source_title": "高武：这个和尚苟得离谱",
+  "source_author": "躺平摆烂二选一",
+  "catalog_title": "高武：这个和尚太能装了",
+  "declared_chapters_csv": 573,
+  "declared_chapters_header": 573,
+  "downloaded_chapters": 573,
+  "parsed_chapters": 573,
+  "processed_chapters": 573,
+  "failed_chapters": 0,
+  "skipped_chapters": 0,
+  "duplicate_chapters": [],
+  "missing_chapters": [],
+  "declared_chars": 1214500,
+  "measured_chars": 1433551,
+  "non_whitespace_chars": 1243771,
+  "metadata_conflicts": [
+    {
+      "type": "title_conflict",
+      "catalog_title": "高武：这个和尚太能装了",
+      "source_title": "高武：这个和尚苟得离谱",
+      "note": "正文文件书名与目录书名不同；按正文内容与book_id保留为别名/改名候选，继续结构索引，不进入训练库"
+    }
+  ],
+  "source_completion": "serial_snapshot",
+  "source_read_coverage": 1,
+  "parser_version": "regex_heading_v1",
+  "prompt_version": "structural-index-v1",
+  "status": "completed_with_metadata_note_structural_only",
+  "semantic_status": "not_run",
+  "training_eligible": false,
+  "independent_verified": false,
+  "human_approved": false
+}
