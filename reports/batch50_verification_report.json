@@ -1,0 +1,137 @@
+{
+  "batch_id": "batch50-20261230",
+  "verification_branch": "batch50-verification-20261230",
+  "generated_at": "2026-12-31T05:02:00+08:00",
+  "policy": {
+    "verification_mode": "structural_and_artifact_readback_only",
+    "semantic_independent_passed": 0,
+    "human_approved": 0,
+    "training_eligible_books": 0,
+    "all_training_eligible_false": true
+  },
+  "totals": {
+    "books": 5,
+    "chapters_expected": 1202,
+    "chapters_manifest": 1202,
+    "chapters_cards": 1201,
+    "chapters_verifications": 1202,
+    "failed_chapters": 0,
+    "coverage": 1
+  },
+  "books": [
+    {
+      "book_id": "FQ_7690134022562794558",
+      "branch": "batch50-book01-20261230",
+      "head_commit": "9806bdf824b5049163fd702ec81f955b2c479496",
+      "source_blob_sha": "868922019e980401bd138b1f29148e7a64e5b33b",
+      "expected_chapters": 269,
+      "manifest_lines": 269,
+      "chapter_cards_lines": 269,
+      "verification_lines": 269,
+      "arc_count": 9,
+      "standard_file_count": 15,
+      "standard_files_complete": true,
+      "metadata_conflicts": [
+        "title_conflict",
+        "character_count_method_conflict"
+      ],
+      "status": "completed_with_metadata_note_structural_only",
+      "semantic_verified": 0,
+      "human_approved": 0,
+      "training_eligible": false,
+      "notes": "serial_snapshot; counts consistent"
+    },
+    {
+      "book_id": "FQ_7690483297482198078",
+      "branch": "batch50-book02-20261230",
+      "head_commit": "0d8525a72e9c4fd091c04e1f3838e308d6a0815c",
+      "source_blob_sha": "e46de3854afde800f1b38ba04f72d04714023949",
+      "expected_chapters": 167,
+      "manifest_lines": 167,
+      "chapter_cards_lines": 167,
+      "verification_lines": 167,
+      "arc_count": 6,
+      "standard_file_count": 15,
+      "standard_files_complete": true,
+      "metadata_conflicts": [
+        "title_conflict",
+        "catalog_chapter_count_outdated",
+        "character_count_method_conflict"
+      ],
+      "status": "completed_with_metadata_note_structural_only",
+      "semantic_verified": 0,
+      "human_approved": 0,
+      "training_eligible": false,
+      "notes": "serial_snapshot; chapter_cards is a directory"
+    },
+    {
+      "book_id": "FQ_7691036846716881944",
+      "branch": "batch50-book03-20261230",
+      "head_commit": "73114383ff36a591bf9a28b9232285a483bb90b3",
+      "source_blob_sha": "b41cb80fd419c2d7e63e87d15f202c763b4e4b6e",
+      "expected_chapters": 233,
+      "manifest_lines": 233,
+      "chapter_cards_lines": 233,
+      "verification_lines": 233,
+      "arc_count": 8,
+      "standard_file_count": 15,
+      "standard_files_complete": true,
+      "metadata_conflicts": [
+        "title_conflict",
+        "catalog_chapter_count_outdated",
+        "duplicate_chapter_number:232"
+      ],
+      "status": "needs_review_numbering_conflict_structural_only",
+      "semantic_verified": 0,
+      "human_approved": 0,
+      "training_eligible": false,
+      "notes": "serial_snapshot; duplicate chapter number 232"
+    },
+    {
+      "book_id": "FQ_7691573929290255422",
+      "branch": "batch50-book04-20261230",
+      "head_commit": "d56123510b7ff9e64c9da482e91b62653066d7e2",
+      "source_blob_sha": "f858a311bdbe5b280d3f93ee69709da3b080cc38",
+      "expected_chapters": 256,
+      "manifest_lines": 256,
+      "chapter_cards_lines": 256,
+      "verification_lines": 256,
+      "arc_count": 9,
+      "standard_file_count": 15,
+      "standard_files_complete": true,
+      "metadata_conflicts": [
+        "title_conflict",
+        "character_count_method_conflict",
+        "duplicate_chapter_number:123,129"
+      ],
+      "status": "needs_review_numbering_conflict_structural_only",
+      "semantic_verified": 0,
+      "human_approved": 0,
+      "training_eligible": false,
+      "notes": "serial_snapshot; duplicate chapter numbers 123 and 129"
+    },
+    {
+      "book_id": "FQ_7691614728883276824",
+      "branch": "batch50-book05-20261230",
+      "head_commit": "97c64a93e81801ec4b56fdc57e2f0eb2f36f8a43",
+      "source_blob_sha": "282652efb5064a36ef0d164d91d78dc7e454c866",
+      "expected_chapters": 277,
+      "manifest_lines": 277,
+      "chapter_cards_lines": 276,
+      "verification_lines": 277,
+      "arc_count": 10,
+      "standard_file_count": 15,
+      "standard_files_complete": false,
+      "metadata_conflicts": [
+        "catalog/header_chapter_count_outdated",
+        "character_count_method_conflict",
+        "serial_snapshot"
+      ],
+      "status": "needs_review_artifact_count_mismatch",
+      "semantic_verified": 0,
+      "human_approved": 0,
+      "training_eligible": false,
+      "notes": "chapter_cards directory contains 276 entries while manifest/verifications contain 277; do not mark complete"
+    }
+  ]
+}
