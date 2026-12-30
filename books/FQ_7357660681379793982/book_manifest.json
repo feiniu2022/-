@@ -1,0 +1,37 @@
+{
+  "book_id": "FQ_7357660681379793982",
+  "catalog_title": "全民大航海，我开局一条幽灵船",
+  "source_title": "恐怖大航海",
+  "author": "新买的桃子",
+  "declared_chapters_csv": 1223,
+  "declared_chapters_header": 1218,
+  "parsed_chapters": 1220,
+  "processed_chapters": 1220,
+  "failed_chapters": 0,
+  "duplicate_chapter_numbers": [
+    11,
+    12,
+    237
+  ],
+  "missing_chapter_numbers": [],
+  "declared_chars": 2595175,
+  "csv_chars": 3014730,
+  "measured_chars": 3014711,
+  "non_whitespace_chars": 2657926,
+  "source_completion": "complete_snapshot",
+  "source_blob_sha": "92487ec184bf1c674400b436e49c2a6d04b800af",
+  "metadata_conflicts": [
+    "title_conflict",
+    "catalog_chapter_count_outdated",
+    "character_count_method_conflict"
+  ],
+  "training_eligible": false,
+  "status": "needs_review",
+  "file_path": "fulltext/game_游戏体育/03_全民大航海，我开局一条幽灵船_7357660681379793982.txt",
+  "file_hash": "92487ec184bf1c674400b436e49c2a6d04b800af",
+  "file_size": 3014711,
+  "prompt_version": "structural-v3",
+  "parser_version": "heading_parser_v3",
+  "arc_count": 41,
+  "chapter_card_path": "books/FQ_7357660681379793982/chapter_cards.jsonl"
+}

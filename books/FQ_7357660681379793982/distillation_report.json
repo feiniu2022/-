@@ -1,0 +1,27 @@
+{
+  "book_id": "FQ_7357660681379793982",
+  "status": "needs_review",
+  "method": "full_source_heading_index_distillation",
+  "artifacts": [
+    "chapter_cards.jsonl",
+    "chapter_manifest.jsonl",
+    "arc_cards.json",
+    "story_dna.json",
+    "metadata_audit.json",
+    "book_manifest.json",
+    "distillation_report.json"
+  ],
+  "parsed_chapters": 1220,
+  "processed_chapters": 1220,
+  "failed_chapters": 0,
+  "coverage": 1,
+  "duplicate_chapter_numbers": [
+    11,
+    12,
+    237
+  ],
+  "missing_chapter_numbers": [],
+  "training_eligible": false,
+  "semantic_verified": false,
+  "human_approved": false
+}
