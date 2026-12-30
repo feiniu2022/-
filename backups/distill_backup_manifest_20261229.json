@@ -1,6 +1,6 @@
 {
   "backup_id": "distill-backup-20261229",
-  "updated_at": "2026-12-31T08:25:00+08:00",
+  "updated_at": "2026-12-31T08:35:00+08:00",
   "repository": "feiniu2022/-",
   "backup_branch": "distill-backup-20261229",
   "dedupe_strategy": {
@@ -480,10 +480,10 @@
       "batch_id": "batch63-20261230",
       "books": 5,
       "pending_books": [
-        "FQ_7712743620821928984"
+        "FQ_7711963386774309912"
       ],
-      "verification_branch": "batch63-verification-20261230",
-      "verification_head": "15522a404b67d0b1659dd3c4bb70408693a885b3"
+      "verification_branch": "batch63-reverification-20261230",
+      "verification_head": "dd332587afa123ca749c30c12744fac1c591189e"
     }
   ],
   "branches": [
@@ -4315,7 +4315,7 @@
       "branch": "batch63-book01-20261230",
       "head_commit": "33c5c112bd09300806e09f58281d46bd5a4669b6",
       "book_id": "FQ_7711963386774309912",
-      "status": "needs_review_missing_artifacts_structural_only",
+      "status": "needs_review_missing_files_structural_only",
       "source_blob_sha": "14c4d913aa170c2ccf521f6868d11331bfb1bcb4",
       "paths": [
         "books/FQ_7711963386774309912/"
@@ -4365,11 +4365,22 @@
       "branch": "batch63-verification-20261230",
       "head_commit": "15522a404b67d0b1659dd3c4bb70408693a885b3",
       "book_id": null,
-      "status": "verification_summary_partial_missing_artifacts_training_false",
+      "status": "superseded_partial_missing_files",
       "source_blob_sha": null,
       "paths": [
         "reports/batch63_verification_report.json",
         "reports/batch63_verification_report.md"
+      ]
+    },
+    {
+      "branch": "batch63-reverification-20261230",
+      "head_commit": "dd332587afa123ca749c30c12744fac1c591189e",
+      "book_id": null,
+      "status": "verification_summary_blocked_missing_files_training_false",
+      "source_blob_sha": null,
+      "paths": [
+        "reports/batch63_reverification_report.json",
+        "reports/batch63_reverification_report.md"
       ]
     }
   ],
@@ -5296,5 +5307,5 @@
     "independent_review_required": true,
     "human_approval_required": true
   },
-  "previous_backup_commit": "289bfe15e5f0c46825918eb0df0d4b955a77115d"
+  "previous_backup_commit": "c26c013762c187bd2472c88802981224cf2a6f10"
 }
