@@ -1,0 +1,35 @@
+{
+  "book_id": "FQ_7617726744354638872",
+  "catalog_title": "高冷剑尊我不要，反手睡了他的剑",
+  "source_title": "高冷剑尊我不要，反手睡了他的剑",
+  "author": "今天也没吃饱",
+  "source_path": "fulltext/female_fantasy_玄幻言情/02_高冷剑尊我不要，反手睡了他的剑_7617726744354638872.txt",
+  "source_blob_sha": "7e40a7b784b637c4dcfd830096dcef736423e716",
+  "declared_chapters_csv": 166,
+  "declared_chapters_downloaded": 168,
+  "declared_chapters_header": 168,
+  "parsed_chapters": 168,
+  "processed_chapters": 168,
+  "failed_chapters": 0,
+  "skipped_chapters": 0,
+  "unique_chapter_numbers": 168,
+  "duplicate_chapter_numbers": [],
+  "missing_chapter_numbers": [],
+  "declared_chars_header": 350144,
+  "measured_chars": 417162,
+  "non_whitespace_chars": 359548,
+  "status": "completed_with_metadata_note_structural_only",
+  "semantic_status": "not_run",
+  "training_eligible": false,
+  "metadata_conflicts": [
+    "CSV declared 166 vs downloaded/header/strict parsed 168",
+    "header declared chars 350144 vs measured source chars 417162"
+  ],
+  "source_completion": "serial_snapshot",
+  "parser_version": "chapter-heading-v2",
+  "prompt_version": "structural-index-v1",
+  "conflict_status": "needs_review",
+  "notes": [
+    "章节覆盖完整，但CSV章节数过时；仅结构索引，未做语义蒸馏。"
+  ]
+}
