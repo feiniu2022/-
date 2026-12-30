@@ -51,5 +51,28 @@
   "method": "structural-index-only",
   "semantic_status": "not_run",
   "training_eligible": false,
-  "status": "completed_with_metadata_note"
+  "status": "needs_review",
+  "review_reason": "Duplicate chapter numbers and missing chapter 263 require independent verification; all physical headings were indexed but normalized chapter continuity is unresolved.",
+  "needs_review": true,
+  "metadata_conflicts": [
+    {
+      "type": "duplicate_chapter_number",
+      "chapter_numbers": [
+        1,
+        2,
+        3,
+        10,
+        262,
+        353
+      ],
+      "detail": "Repeated chapter numbers detected; physical headings retained with occurrence-index IDs."
+    },
+    {
+      "type": "missing_chapter_number",
+      "chapter_numbers": [
+        263
+      ],
+      "detail": "No heading for chapter 263 detected; no content invented."
+    }
+  ]
 }
