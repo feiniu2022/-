@@ -1,0 +1,29 @@
+{
+  "book_id": "FQ_7698643158439054360",
+  "title": "开局契约结婚，老婆天天要亲要抱",
+  "status": "completed_with_metadata_note",
+  "source_blob_sha": "e9c4146a75659466475ad0d93cd65314c12d40ad",
+  "files_expected": [
+    "book_manifest.json",
+    "chapter_manifest.jsonl",
+    "chapter_cards.jsonl",
+    "arc_cards.json",
+    "story_dna.json",
+    "metadata_audit.json",
+    "distillation_report.json",
+    "characters.json",
+    "timeline.json",
+    "foreshadowing.json",
+    "conflicts.json",
+    "style_profile.json"
+  ],
+  "files_written": [],
+  "parsed_chapters": 142,
+  "processed_chapters": 142,
+  "failed_chapters": 0,
+  "chapter_coverage": 1,
+  "semantic_coverage": 0,
+  "arc_count": 5,
+  "conflict_count": 2,
+  "training_eligible": false
+}
