@@ -1,0 +1,21 @@
+{
+  "book_id": "FQ_7675435935353293848",
+  "catalog_title": "我的防御好像没有上限",
+  "source_title": "我的防御好像没有上限",
+  "author": "传说中的葡萄",
+  "declared_chapters_csv": 178,
+  "declared_chapters_header": 178,
+  "parsed_chapters": 178,
+  "processed_chapters": 178,
+  "failed_chapters": 0,
+  "declared_chars": 410264,
+  "measured_chars": 506262,
+  "non_whitespace_chars": 420296,
+  "metadata_conflicts": [
+    "declared_chars_vs_measured_chars: header 410264 vs measured 506262"
+  ],
+  "source_completion": "serial_snapshot",
+  "training_eligible": false,
+  "status": "completed_with_metadata_note_structural_only",
+  "source_blob_sha": "d30523ddf9ed9c8fb541bfabb4fce6a7053b1490"
+}
