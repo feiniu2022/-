@@ -1,0 +1,42 @@
+{
+  "book_id": "FQ_7711372107904470078",
+  "title": "鹊起，豹变，三尺天！",
+  "source_blob_sha": "e6e978082970e8d541ec6d04ea9b09d9b0f7f752",
+  "source_path": "fulltext/new_oriental_东方玄幻/04_鹊起，豹变，三尺天！_7711372107904470078.txt",
+  "status": "completed_with_metadata_note",
+  "distillation_stage": "structural_index_only",
+  "total_chapters": 73,
+  "processed_chapters": 73,
+  "failed_chapters": 0,
+  "source_read_coverage": 1,
+  "chapter_card_coverage": 1,
+  "semantic_source_coverage": 0,
+  "arcs": 2,
+  "source_chars": 280796,
+  "non_whitespace_chars": 235010,
+  "metadata_conflicts": [
+    {
+      "type": "catalog_chapter_count_vs_parsed",
+      "catalog_value": 71,
+      "parsed_value": 73
+    },
+    {
+      "type": "header_char_count_vs_measured",
+      "header_value": 230749,
+      "measured_value": 280796
+    },
+    {
+      "type": "source_is_serial_snapshot",
+      "value": "连载"
+    }
+  ],
+  "duplicates": [],
+  "missing": [],
+  "model_calls": 0,
+  "semantic_model_calls": 0,
+  "independent_review": false,
+  "human_approval": false,
+  "training_eligible": false,
+  "source_completion": "serial_snapshot",
+  "caveat": "本次产物是基于完整源TXT的章节索引/结构候选，不是语义深蒸馏，不可作为已验证训练数据。"
+}
