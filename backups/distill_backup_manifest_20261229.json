@@ -1,6 +1,6 @@
 {
   "backup_id": "distill-backup-20261229",
-  "updated_at": "2026-12-31T01:00:00+08:00",
+  "updated_at": "2026-12-31T01:20:00+08:00",
   "repository": "feiniu2022/-",
   "backup_branch": "distill-backup-20261229",
   "previous_backup_commit": "2eff7c76659ae8c7bfd75036e97f407562db72df",
@@ -329,6 +329,13 @@
       ],
       "verification_branch": "batch41-verification-20261230",
       "verification_head": "062ce24188dbdb87500ff78fecc3b4bee1ab6401"
+    },
+    {
+      "batch_id": "batch42-20261230",
+      "books": 5,
+      "pending_books": [],
+      "verification_branch": "batch42-verification-20261230",
+      "verification_head": "93fb593852a5646db7c158153f7304a45405371a"
     }
   ],
   "branches": [
@@ -2874,11 +2881,72 @@
         "candidates/batch41_verification_20261230/verification.json",
         "candidates/batch41_verification_20261230/verification.md"
       ]
+    },
+    {
+      "branch": "batch42-book01-20261230",
+      "head_commit": "6771b5c9ccb929247b2fbe2100e3def59d084520",
+      "book_id": "FQ_7597010023822150681",
+      "status": "completed_with_metadata_note_structural_only",
+      "source_blob_sha": "434ee5e1c8bea7e2ae20eca73f6d157eec31b105",
+      "paths": [
+        "books/FQ_7597010023822150681/"
+      ]
+    },
+    {
+      "branch": "batch42-book02-20261230",
+      "head_commit": "f1e71778ce02ccff951baf88d048fb5c08e1b5b9",
+      "book_id": "FQ_7597014132235193406",
+      "status": "needs_review_duplicates_missing_title_conflict_structural_only",
+      "source_blob_sha": "56538d8e75ea7b6d209f836cddcce044d5f37f92",
+      "paths": [
+        "books/FQ_7597014132235193406/"
+      ]
+    },
+    {
+      "branch": "batch42-book03-20261230",
+      "head_commit": "1a5c622d5feff29e8393f1c24e525b162802057a",
+      "book_id": "FQ_7597745757453569048",
+      "status": "needs_review_duplicates_zero_chapter_structural_only",
+      "source_blob_sha": "32b716597ddd35d8ac01ce886c3dda574e0cba2e",
+      "paths": [
+        "books/FQ_7597745757453569048/"
+      ]
+    },
+    {
+      "branch": "batch42-book04-20261230",
+      "head_commit": "4bd55edf1c8856311a5a4d9930907e88729a0ff3",
+      "book_id": "FQ_7601032456199736382",
+      "status": "needs_review_duplicates_missing_title_conflict_structural_only",
+      "source_blob_sha": "4564ebab1e34091cb53d095896f6159cac5f8503",
+      "paths": [
+        "books/FQ_7601032456199736382/"
+      ]
+    },
+    {
+      "branch": "batch42-book05-20261230",
+      "head_commit": "508a30a962ae8006fc88fec42517a596203a4b42",
+      "book_id": "FQ_7613355241370553406",
+      "status": "completed_with_metadata_note_structural_only",
+      "source_blob_sha": "c6c3a026881449212314e54972505a863ba862bb",
+      "paths": [
+        "books/FQ_7613355241370553406/"
+      ]
+    },
+    {
+      "branch": "batch42-verification-20261230",
+      "head_commit": "93fb593852a5646db7c158153f7304a45405371a",
+      "book_id": null,
+      "status": "verification_summary_all_training_false",
+      "source_blob_sha": null,
+      "paths": [
+        "candidates/batch42_verification_20261230/verification.json",
+        "candidates/batch42_verification_20261230/verification.md"
+      ]
     }
   ],
   "counts": {
-    "structural_distilled_books": 186,
-    "structural_chapter_cards_estimate": 115462,
+    "structural_distilled_books": 191,
+    "structural_chapter_cards_estimate": 119729,
     "semantic_training_ready_books": 0,
     "independent_verified_books": 0,
     "human_approved_books": 0,
@@ -3773,6 +3841,26 @@
     {
       "sha": "1d460f0ce72ed1e0b83e1c710cbf8c95914c6479",
       "book_id": "FQ_7583559580509031449"
+    },
+    {
+      "sha": "434ee5e1c8bea7e2ae20eca73f6d157eec31b105",
+      "book_id": "FQ_7597010023822150681"
+    },
+    {
+      "sha": "56538d8e75ea7b6d209f836cddcce044d5f37f92",
+      "book_id": "FQ_7597014132235193406"
+    },
+    {
+      "sha": "32b716597ddd35d8ac01ce886c3dda574e0cba2e",
+      "book_id": "FQ_7597745757453569048"
+    },
+    {
+      "sha": "4564ebab1e34091cb53d095896f6159cac5f8503",
+      "book_id": "FQ_7601032456199736382"
+    },
+    {
+      "sha": "c6c3a026881449212314e54972505a863ba862bb",
+      "book_id": "FQ_7613355241370553406"
     }
   ],
   "global_policy": {
