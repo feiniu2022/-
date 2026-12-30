@@ -2,7 +2,7 @@
   "book_id": "FQ_7699777075455986713",
   "source_blob_sha": "31b8e525e34562ff0d35d5e8b9370f3ee6c83e16",
   "source_path": "fulltext/read_urban_brain_都市脑洞/07_荒岛求生？我是来享乐的！_7699777075455986713.txt",
-  "version": "batch54-book01-20261230-v1",
+  "version": "batch54-book01-20261230-v2",
   "visibility": "unknown",
   "confidence": 0,
   "training_eligible": false,
@@ -10,27 +10,15 @@
   "conflicts": [
     {
       "type": "duplicate_chapter_number",
-      "chapter_no": 5,
-      "occurrences": 2,
-      "status": "needs_review"
-    },
-    {
-      "type": "duplicate_chapter_number",
       "chapter_no": 58,
       "occurrences": 2,
       "status": "needs_review"
     },
     {
-      "type": "missing_chapter_number",
-      "chapter_no": 246,
-      "status": "needs_review"
-    },
-    {
-      "type": "catalog_vs_physical_count",
-      "declared": 246,
-      "physical": 247,
-      "unique": 245,
-      "status": "needs_review"
+      "type": "non_chapter_marker_filtered",
+      "heading": "第五章，信守承诺奉上！",
+      "status": "filtered_by_parser",
+      "reason": "作者打赏/回馈说明，不含章节正文"
     }
   ]
 }
