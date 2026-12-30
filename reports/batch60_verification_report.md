@@ -13,15 +13,19 @@
 | FQ_7670379661888588825 | 319 | 319/319/319 | 11 | match | none | standard | needs_review |
 | FQ_7690984351009360920 | 177 | 177/177/177 | 6 | match | dup 140 / miss 141 | standard | needs_review |
 | FQ_7646451234378877976 | 355 | 355/355/355 | 12 | match | none | standard | needs_review |
-| FQ_7682352528746368025 | 81 | 81/81/81 | 3 | MISMATCH/UNRECORDED | none | needs_review | needs_review |
+| FQ_7682352528746368025 | 81 | 81/81/81 | 3 | match | none | needs_review | needs_review |
 | FQ_7696750065125182526 | 134 | 134/134/134 | 5 | match | none | needs_review | needs_review |
 
 ## Blockers
 - **FQ_7670379661888588825**: verification_pending_or_placeholder
 - **FQ_7690984351009360920**: duplicate_chapter_numbers, missing_chapter_numbers, verification_pending_or_placeholder
-- **FQ_7646451234378877976**: verification_pending_or_placeholder, arc_source_coverage_not_1
-- **FQ_7682352528746368025**: source_sha_mismatch_or_not_recorded, verification_pending_or_placeholder, nonstandard_output_path
-- **FQ_7696750065125182526**: verification_pending_or_placeholder, nonstandard_output_path, arc_source_coverage_not_1
+- **FQ_7646451234378877976**: verification_pending_or_placeholder
+- **FQ_7682352528746368025**: verification_pending_or_placeholder, nonstandard_output_path
+- **FQ_7696750065125182526**: verification_pending_or_placeholder, nonstandard_output_path
+
+## Notes
+- `chapter_coverage` is based on manifest/card/verification record counts against the declared batch expectations.
+- `arc_cards.source_coverage` is treated as a per-arc share when it is fractional; it is not used as a completeness failure by itself.
 
 ## Policy
 - All chapter verification records are `pending`; this report does not promote any book.
