@@ -1,7 +1,7 @@
 {
   "batch_id": "batch40",
   "verification_version": "20261230.v1",
-  "verified_at": "2026-12-30T10:30:00Z",
+  "verified_at": "2026-12-30T10:32:00Z",
   "verifier": "independent_batch40_verifier",
   "verification_branch": "batch40-verification-20261230",
   "base_ref": "distill-backup-20261229",
@@ -32,8 +32,8 @@
     "training_eligible_books": 0,
     "semantic_verified_books": 0,
     "human_approved_books": 0,
-    "physical_processed_chapters_total": 4250,
-    "declared_chapters_total": 5278,
+    "physical_processed_chapters_total": 4050,
+    "declared_chapters_total": 4178,
     "chapter_coverage_note": "coverage is per-book; physical processed sum is not a de-duplicated quality measure"
   },
   "books": [
