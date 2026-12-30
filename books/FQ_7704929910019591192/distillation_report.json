@@ -1,0 +1,41 @@
+{
+  "book_id": "FQ_7704929910019591192",
+  "title": "我在病娇重女修仙界杀出重围",
+  "source_blob_sha": "f8b7bf212fd31f201d02c1677c0660255007bb4a",
+  "source_path": "fulltext/new_oriental_东方玄幻/07_我在病娇重女修仙界杀出重围_7704929910019591192.txt",
+  "source_completion": "serial_snapshot",
+  "total_chapters": 124,
+  "processed_chapters": 124,
+  "failed_chapters": 0,
+  "chapter_coverage": 1,
+  "arc_count": 7,
+  "source_chars_utf16": 315585,
+  "non_whitespace_chars": 270156,
+  "metadata_conflicts": [
+    {
+      "type": "catalog_chapter_count_outdated",
+      "csv": 122,
+      "header": 124,
+      "parsed": 124,
+      "description": "CSV目录章节数低于正文实际解析数；按正文124章建立结构索引，保留CSV旧值"
+    },
+    {
+      "type": "character_count_method_conflict",
+      "declared_chars_csv": 315585,
+      "declared_chars_header": 263205,
+      "measured_text_units": 315585,
+      "description": "CSV、TXT头和本次测量口径不同，均保留"
+    }
+  ],
+  "semantic_model_calls": 0,
+  "semantic_reviewed_chapters": 0,
+  "independent_verified_chapters": 0,
+  "human_approved_chapters": 0,
+  "status": "completed_with_metadata_note",
+  "training_eligible": false,
+  "limitations": [
+    "连载快照，不能推断终局",
+    "本轮只做结构索引，语义字段未填充",
+    "权利声明未独立核验"
+  ]
+}
