@@ -1,0 +1,24 @@
+{
+  "book_id": "FQ_7706064711053216830",
+  "title": "列车求生：等级无上限我选被动技",
+  "source_blob_sha": "34daba7eaff3fc985043db11bce1be7383ef2777",
+  "source_completion": "serial_snapshot",
+  "parsed_chapters": 105,
+  "processed_chapters": 105,
+  "failed_chapters": 0,
+  "chapter_coverage": 1,
+  "metadata_audit_path": "books/FQ_7706064711053216830/metadata_audit.json",
+  "chapter_manifest_path": "books/FQ_7706064711053216830/chapter_manifest.jsonl",
+  "chapter_cards_path": "books/FQ_7706064711053216830/chapter_cards.jsonl",
+  "arc_cards_path": "books/FQ_7706064711053216830/arc_cards.json",
+  "story_dna_path": "books/FQ_7706064711053216830/story_dna.json",
+  "model_calls": 0,
+  "semantic_source_coverage": 0,
+  "independent_verification": false,
+  "human_approved": false,
+  "training_eligible": false,
+  "status": "completed_with_metadata_note",
+  "notes": [
+    "结构索引已覆盖全部105个可解析章节；CSV声明102，头部声明105；未运行语义模型，未进入训练库。"
+  ]
+}
