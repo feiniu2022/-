@@ -1,0 +1,46 @@
+{
+  "book_id": "FQ_7690571688550861849",
+  "catalog_title": "合成诡异后，我成了序列之主",
+  "source_title": "合成诡异后，我成了序列之主",
+  "author": "虚无幻想",
+  "category": "科幻末世",
+  "tags": [
+    "穿越",
+    "系统",
+    "末世",
+    "求生"
+  ],
+  "declared_chapters_csv": 84,
+  "declared_chapters_header": 86,
+  "parsed_chapters": 86,
+  "processed_chapters": 86,
+  "failed_chapters": 0,
+  "skipped_chapters": 0,
+  "declared_chars_csv": 226592,
+  "declared_chars_header": 187774,
+  "measured_chars": 226592,
+  "non_whitespace_chars": 192431,
+  "source_completion": "serial_snapshot",
+  "metadata_conflicts": [
+    {
+      "type": "catalog_chapter_count_outdated",
+      "declared": 84,
+      "parsed": 86,
+      "source": "download_summary.csv vs strict heading parser"
+    },
+    {
+      "type": "character_count_method_conflict",
+      "declared_chars_csv": 226592,
+      "declared_chars_header": 187774,
+      "measured_chars": 226592,
+      "source": "CSV/TXT header/UTF-8 text length"
+    }
+  ],
+  "source_blob_sha": "80babae4d40d2a84d5c7640099090d92a49fd751",
+  "source_path": "fulltext/new_science_科幻末世/05_合成诡异后，我成了序列之主_7690571688550861849.txt",
+  "parser_version": "structural-v1.2",
+  "prompt_version": "batch26-structural-v1",
+  "semantic_status": "not_run",
+  "training_eligible": false,
+  "status": "completed_with_metadata_note"
+}
