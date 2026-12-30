@@ -1,0 +1,39 @@
+{
+  "book_id": "FQ_7704292393465433150",
+  "catalog_title": "高武：我死后，掀起诡异复苏",
+  "source_title": "高武：我死后，掀起诡异复苏",
+  "author": "真中合欢",
+  "source_path": "fulltext/mystery_brain_悬疑脑洞/05_高武：我死后，掀起诡异复苏_7704292393465433150.txt",
+  "source_blob_sha": "40ae035ebc97daef4ed09843a20dc5891fc4e1ae",
+  "declared_chapters_csv": 231,
+  "declared_chapters_header": 231,
+  "parsed_chapters": 231,
+  "processed_chapters": 231,
+  "failed_chapters": 0,
+  "skipped_chapters": 0,
+  "declared_chars": 617770,
+  "measured_chars": 727551,
+  "non_whitespace_chars": 630095,
+  "metadata_conflicts": [
+    {
+      "type": "character_count_method_conflict",
+      "description": "正文测量字符数727551与文件头声明617770不一致",
+      "status": "needs_review"
+    }
+  ],
+  "source_completion": "serial_snapshot",
+  "training_eligible": false,
+  "status": "completed_with_metadata_note",
+  "parser_version": "regex_heading_v1",
+  "prompt_version": "structural-distill-v1",
+  "verification_status": "pending",
+  "total_chapters": 231,
+  "chapter_coverage": 1,
+  "chapter_card_count": 231,
+  "arc_count": 8,
+  "all_chapter_cards_present": true,
+  "all_arcs_present": true,
+  "output_kind": "structural_candidate",
+  "human_approved": false,
+  "semantic_verified": false
+}
