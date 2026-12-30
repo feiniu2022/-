@@ -9,4 +9,5 @@
 - duplicate chapter numbers: 1, 2, 3, 10, 262, 353; missing: 263
 - method: structural-index-only (semantic distillation not run)
 - training_eligible: false
-- status: completed_with_metadata_note
+- status: needs_review
+- review reason: duplicate chapter numbers and missing chapter 263 require independent verification
