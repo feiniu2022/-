@@ -1,0 +1,17 @@
+{
+  "book_id": "FQ_7703008292557032510",
+  "semantic_status": "not_run",
+  "training_eligible": false,
+  "conflicts": [
+    {
+      "type": "catalog_chapter_count_outdated",
+      "severity": "medium",
+      "description": "CSV声明176章，正文解析180章"
+    },
+    {
+      "type": "character_count_method_conflict",
+      "severity": "low",
+      "description": "文件头字数424695，实测488645（含空白）/434817（非空白）"
+    }
+  ]
+}

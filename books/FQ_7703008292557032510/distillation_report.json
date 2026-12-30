@@ -1,0 +1,31 @@
+{
+  "book_id": "FQ_7703008292557032510",
+  "title": "一人：苦追八奇技？我万界抽技能",
+  "source_blob_sha": "f78846245bfccdea18042f8f6e97d93df29d816b",
+  "total_chapters": 180,
+  "processed_chapters": 180,
+  "verified_chapters": 0,
+  "failed_chapters": 0,
+  "coverage": 1,
+  "arc_count": 6,
+  "conflict_count": 2,
+  "source_completion": "serial_snapshot",
+  "status": "completed_with_metadata_note",
+  "semantic_status": "not_run",
+  "verification_status": "pending",
+  "training_eligible": false,
+  "artifacts": [
+    "books/FQ_7703008292557032510/book_manifest.json",
+    "books/FQ_7703008292557032510/chapter_manifest.jsonl",
+    "books/FQ_7703008292557032510/chapter_cards.jsonl",
+    "books/FQ_7703008292557032510/chapter_verifications.jsonl",
+    "books/FQ_7703008292557032510/metadata_audit.json",
+    "books/FQ_7703008292557032510/characters.json",
+    "books/FQ_7703008292557032510/timeline.json",
+    "books/FQ_7703008292557032510/foreshadowing.json",
+    "books/FQ_7703008292557032510/conflicts.json",
+    "books/FQ_7703008292557032510/arc_cards.json",
+    "books/FQ_7703008292557032510/story_dna.json",
+    "books/FQ_7703008292557032510/book_summary.json"
+  ]
+}

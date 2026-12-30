@@ -1,0 +1,37 @@
+{
+  "book_id": "FQ_7703008292557032510",
+  "catalog_title": "一人：苦追八奇技？我万界抽技能",
+  "source_title": "一人：苦追八奇技？我万界抽技能",
+  "author": "干饭精",
+  "declared_chapters_csv": 176,
+  "declared_chapters_header": 180,
+  "downloaded_chapters": 180,
+  "parsed_chapters": 180,
+  "processed_chapters": 180,
+  "verified_chapters": 0,
+  "failed_chapters": 0,
+  "skipped_chapters": 0,
+  "source_chars_header": 424695,
+  "source_chars_csv": 488645,
+  "measured_chars": 488645,
+  "non_whitespace_chars": 434817,
+  "source_blob_sha": "f78846245bfccdea18042f8f6e97d93df29d816b",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/anime_动漫衍生/04_一人：苦追八奇技？我万界抽技能_7703008292557032510.txt"
+  },
+  "source_completion": "serial_snapshot",
+  "parser_version": "structural-regex-v1",
+  "prompt_version": "distill-structural-v1",
+  "semantic_status": "not_run",
+  "verification_status": "pending",
+  "training_eligible": false,
+  "status": "completed_with_metadata_note",
+  "metadata_conflicts": [
+    "catalog_chapter_count_outdated",
+    "character_count_method_conflict"
+  ],
+  "created_at": "2026-12-30",
+  "updated_at": "2026-12-30"
+}

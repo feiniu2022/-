@@ -1,0 +1,35 @@
+{
+  "book_id": "FQ_7703008292557032510",
+  "catalog_title": "一人：苦追八奇技？我万界抽技能",
+  "source_title": "一人：苦追八奇技？我万界抽技能",
+  "author": "干饭精",
+  "declared_chapters_csv": 176,
+  "declared_chapters_header": 180,
+  "downloaded_chapters": 180,
+  "parsed_chapters": 180,
+  "processed_chapters": 180,
+  "failed_chapters": 0,
+  "skipped_chapters": 0,
+  "declared_chars_csv": 488645,
+  "declared_chars_header": 424695,
+  "measured_chars": 488645,
+  "non_whitespace_chars": 434817,
+  "metadata_conflicts": [
+    {
+      "type": "catalog_chapter_count_outdated",
+      "severity": "medium",
+      "description": "CSV声明176章，正文解析180章"
+    },
+    {
+      "type": "character_count_method_conflict",
+      "severity": "low",
+      "description": "文件头字数424695，实测488645（含空白）/434817（非空白）"
+    }
+  ],
+  "source_completion": "serial_snapshot",
+  "training_eligible": false,
+  "status": "completed_with_metadata_note",
+  "semantic_status": "not_run",
+  "verification_status": "pending",
+  "source_blob_sha": "f78846245bfccdea18042f8f6e97d93df29d816b"
+}
