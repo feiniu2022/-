@@ -1,0 +1,32 @@
+{
+  "book_id": "FQ_7710909481600699417",
+  "status": "completed_with_metadata_note",
+  "source_blob_sha": "f25e332310e13bd618d50ca892b32ad569bbf7e6",
+  "source_file": "fulltext/new_science_科幻末世/08_穿书公路：开局截胡男主正宫美人_7710909481600699417.txt",
+  "source_chars": 304197,
+  "non_whitespace_chars": 257745,
+  "declared_chapters": 108,
+  "header_chapters": 114,
+  "parsed_chapters": 114,
+  "processed_chapters": 114,
+  "failed_chapters": 0,
+  "chapter_coverage": 1,
+  "arc_count": 4,
+  "semantic_model_calls": 0,
+  "independent_verification": false,
+  "human_approved": false,
+  "training_eligible": false,
+  "metadata_conflicts": [
+    {
+      "type": "catalog_chapter_count_outdated",
+      "declared": 108,
+      "parsed": 114,
+      "resolution": "正文章节标题连续且可解析，以114为结构索引；保留CSV声明108"
+    }
+  ],
+  "notes": [
+    "Structural indexing only; no source prose copied into distilled assets.",
+    "Serial snapshot; no final plot inferred.",
+    "Repository license statement not independently verified."
+  ]
+}
