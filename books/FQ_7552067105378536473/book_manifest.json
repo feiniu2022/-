@@ -1,0 +1,55 @@
+{
+  "book_id": "FQ_7552067105378536473",
+  "title": "规则怪谈：无所谓，系统会出手",
+  "source_title": "慈航市",
+  "author": "巡山主神",
+  "source_path": "fulltext/mystery_brain_悬疑脑洞/09_规则怪谈：无所谓，系统会出手_7552067105378536473.txt",
+  "source_sha256": "3f90419eecebb052449a1bc645b33e392d80e838",
+  "file_size_bytes": 1628681,
+  "declared_chapters_csv": 456,
+  "declared_chapters_header": 457,
+  "parsed_chapters": 467,
+  "unique_chapters": 457,
+  "processed_chapters": 467,
+  "failed_chapters": 0,
+  "duplicate_chapter_numbers": [
+    {
+      "chapter_no": 1,
+      "occurrences": 4
+    },
+    {
+      "chapter_no": 2,
+      "occurrences": 4
+    },
+    {
+      "chapter_no": 3,
+      "occurrences": 2
+    },
+    {
+      "chapter_no": 10,
+      "occurrences": 2
+    },
+    {
+      "chapter_no": 262,
+      "occurrences": 2
+    },
+    {
+      "chapter_no": 353,
+      "occurrences": 2
+    }
+  ],
+  "missing_chapter_numbers": [
+    263
+  ],
+  "declared_chars": 1380801,
+  "measured_chars": 1628681,
+  "non_whitespace_chars": 1405283,
+  "arc_count": 16,
+  "source_completion": "serial_snapshot",
+  "parser_version": "heading_regex_v2",
+  "prompt_version": "structural-index-v1",
+  "method": "structural-index-only",
+  "semantic_status": "not_run",
+  "training_eligible": false,
+  "status": "completed_with_metadata_note"
+}
