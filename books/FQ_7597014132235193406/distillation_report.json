@@ -1,0 +1,197 @@
+{
+  "book_id": "FQ_7597014132235193406",
+  "title": "开局桂系，我要下南洋",
+  "source_blob_sha": "56538d8e75ea7b6d209f836cddcce044d5f37f92",
+  "source_chars": 2780348,
+  "declared_chapters_csv": 967,
+  "declared_chapters_header": 970,
+  "parsed_physical_chapters": 968,
+  "unique_chapters": 954,
+  "processed_chapters": 968,
+  "failed_chapters": 0,
+  "chapter_coverage": 0.9979381443298969,
+  "duplicate_groups": [
+    {
+      "chapter_no": 61,
+      "occurrences": 2
+    },
+    {
+      "chapter_no": 256,
+      "occurrences": 3
+    },
+    {
+      "chapter_no": 257,
+      "occurrences": 2
+    },
+    {
+      "chapter_no": 351,
+      "occurrences": 2
+    },
+    {
+      "chapter_no": 464,
+      "occurrences": 2
+    },
+    {
+      "chapter_no": 467,
+      "occurrences": 2
+    },
+    {
+      "chapter_no": 503,
+      "occurrences": 2
+    },
+    {
+      "chapter_no": 523,
+      "occurrences": 2
+    },
+    {
+      "chapter_no": 557,
+      "occurrences": 2
+    },
+    {
+      "chapter_no": 576,
+      "occurrences": 2
+    },
+    {
+      "chapter_no": 636,
+      "occurrences": 2
+    },
+    {
+      "chapter_no": 641,
+      "occurrences": 2
+    },
+    {
+      "chapter_no": 774,
+      "occurrences": 2
+    }
+  ],
+  "missing_chapters": [
+    161,
+    246,
+    247,
+    268,
+    289,
+    309,
+    333,
+    356,
+    389,
+    463,
+    471,
+    526,
+    548,
+    555,
+    567,
+    640,
+    642,
+    647,
+    677,
+    755,
+    829
+  ],
+  "metadata_conflicts": [
+    {
+      "type": "title_conflict_alias",
+      "catalog_title": "开局桂系，我要下南洋",
+      "source_title": "南华崛起：从桂省搬空到南洋霸主",
+      "resolution": "正文头书名保留；目录书名作为别名"
+    },
+    {
+      "type": "catalog_chapter_count_outdated",
+      "declared_chapters": 970,
+      "parsed_physical": 968
+    },
+    {
+      "type": "duplicate_chapter_number",
+      "groups": [
+        {
+          "chapter_no": 61,
+          "occurrences": 2
+        },
+        {
+          "chapter_no": 256,
+          "occurrences": 3
+        },
+        {
+          "chapter_no": 257,
+          "occurrences": 2
+        },
+        {
+          "chapter_no": 351,
+          "occurrences": 2
+        },
+        {
+          "chapter_no": 464,
+          "occurrences": 2
+        },
+        {
+          "chapter_no": 467,
+          "occurrences": 2
+        },
+        {
+          "chapter_no": 503,
+          "occurrences": 2
+        },
+        {
+          "chapter_no": 523,
+          "occurrences": 2
+        },
+        {
+          "chapter_no": 557,
+          "occurrences": 2
+        },
+        {
+          "chapter_no": 576,
+          "occurrences": 2
+        },
+        {
+          "chapter_no": 636,
+          "occurrences": 2
+        },
+        {
+          "chapter_no": 641,
+          "occurrences": 2
+        },
+        {
+          "chapter_no": 774,
+          "occurrences": 2
+        }
+      ]
+    },
+    {
+      "type": "missing_chapter_number",
+      "missing_chapters": [
+        161,
+        246,
+        247,
+        268,
+        289,
+        309,
+        333,
+        356,
+        389,
+        463,
+        471,
+        526,
+        548,
+        555,
+        567,
+        640,
+        642,
+        647,
+        677,
+        755,
+        829
+      ]
+    }
+  ],
+  "status": "completed_with_metadata_note",
+  "training_eligible": false,
+  "semantic_verified": false,
+  "human_approved": false,
+  "method": "structural-index-only",
+  "raw_text_copied": false,
+  "notes": [
+    "未调用外部模型；章节卡只保留编号、标题、来源偏移和审计字段",
+    "来源标题与目录标题为改名/别名关系，按用户规则继续处理",
+    "连载快照不推断最终结局"
+  ]
+}
