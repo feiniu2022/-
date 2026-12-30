@@ -1,0 +1,38 @@
+{
+  "schema_version": "batch32.story_dna.v1",
+  "book_id": "FQ_7461461906209917976",
+  "catalog_title": "既然重生，那就摆烂吧",
+  "source_refs": [
+    {
+      "repository": "feiniu2022/fanqie-novel-fulltext",
+      "path": "fulltext/new_urban_daily_都市日常/10_既然重生，那就摆烂吧_7461461906209917976.txt",
+      "ref": "main",
+      "blob_sha": "bdbf7931387fb345fd02fed3d3c88febe160faf5"
+    }
+  ],
+  "structural_only": true,
+  "semantic_status": "not_run",
+  "independent_review_status": "pending",
+  "human_approval_status": "pending",
+  "training_eligible": false,
+  "rights_status": "source_license_requires_review",
+  "source_completion": "serial_snapshot",
+  "parsed_chapters": 53,
+  "declared_chapters": 54,
+  "source_coverage": 0.9814814814814815,
+  "metadata_conflicts": [
+    "CSV/header declared chapter count 54 but 53 chapter headings parsed (numbering 0-52); source is a serial snapshot.",
+    "TXT header declared chars 234499 vs CSV/measured UTF-16 chars 276574."
+  ],
+  "genre": "都市日常",
+  "tags": [
+    "重生"
+  ],
+  "story_dna": null,
+  "chapter_progression_rules": [],
+  "hook_rules": [],
+  "failure_patterns": [],
+  "notes": [
+    "No semantic summary or copied prose is included. This is an auditable structural index only."
+  ]
+}
