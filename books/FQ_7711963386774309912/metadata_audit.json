@@ -3,39 +3,74 @@
   "catalog_title": "穿越六十年代成为老登的悠闲生活",
   "source_title": "穿越六十年代成为老登的悠闲生活",
   "author": "下酒小菜",
-  "file_path": "fulltext/new_farming_都市种田/03_穿越六十年代成为老登的悠闲生活_7711963386774309912.txt",
-  "source_blob_sha": "14c4d913aa170c2ccf521f6868d11331bfb1bcb4",
-  "source_status": "complete",
   "declared_chapters_csv": 107,
   "declared_chapters_header": 107,
   "parsed_chapters": 107,
   "processed_chapters": 107,
   "failed_chapters": 0,
   "skipped_chapters": 0,
-  "duplicate_chapter_numbers": [],
+  "duplicate_chapter_numbers": [
+    "chapter numbering resets across volumes"
+  ],
   "missing_chapter_numbers": [],
   "declared_chars_csv": null,
   "declared_chars_header": 226623,
   "measured_chars": 264420,
   "non_whitespace_chars": 231936,
+  "source_completion": "连载",
   "metadata_conflicts": [
     {
-      "conflict_id": "FQ_7711963386774309912_CONFLICT_1",
       "type": "character_count_method_conflict",
-      "status": "needs_review",
-      "description": "TXT头部声明226623；实际测量为264420（含元数据和章节正文），保留各值",
-      "source_a": "TXT header",
-      "source_b": "measured",
-      "resolution": null
+      "severity": "medium",
+      "declared_chars_csv": null,
+      "declared_chars_header": 226623,
+      "measured_chars": 264420,
+      "resolution": "CSV字数未提供；分开保存header/measured，不覆盖。"
+    },
+    {
+      "type": "serial_snapshot",
+      "severity": "low",
+      "source_status": "连载",
+      "resolution": "按连载快照处理，不推断最终结局。"
+    },
+    {
+      "type": "duplicate_chapter_number",
+      "severity": "low",
+      "resolution": "章节号在卷内重置；physical_index与volume_no隔离，不视为重复物理章节。"
     }
   ],
-  "source_completion": "serial_snapshot",
-  "parser_version": "v1.0-line-heading",
-  "prompt_version": "structural-index-v1",
-  "rights_status": "source_license_requires_review",
-  "semantic_reviewed": false,
-  "independent_verified": false,
-  "human_approved": false,
+  "missing_by_volume": [
+    {
+      "volume_no": 1,
+      "volume_title": "默认",
+      "chapter_count": 99,
+      "min": 1,
+      "max": 100,
+      "missing": [
+        21,
+        47
+      ],
+      "duplicate_local_numbers": [
+        45
+      ]
+    },
+    {
+      "volume_no": 2,
+      "volume_title": "老登的幸福生活",
+      "chapter_count": 8,
+      "min": 1,
+      "max": 8,
+      "missing": [],
+      "duplicate_local_numbers": []
+    }
+  ],
+  "duplicate_physical_chapters": 0,
+  "parser_version": "anchored-line-v1",
+  "prompt_version": "structural-v1",
+  "distillation_mode": "structural_only",
+  "source_blob_sha": "14c4d913aa170c2ccf521f6868d11331bfb1bcb4",
+  "source_read_coverage": 1,
+  "status": "completed_with_metadata_note",
   "training_eligible": false,
-  "status": "completed_with_metadata_note"
+  "semantic_review_status": "pending_independent_review"
 }
