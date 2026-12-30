@@ -1,0 +1,132 @@
+{
+  "schema_version": "batch34.story_dna.v1",
+  "book_id": "FQ_7712031305747139609",
+  "title": "童话世界的国王",
+  "author": "南方的安心",
+  "genre": "西方奇幻",
+  "tags": [
+    "穿越",
+    "架空",
+    "异世大陆"
+  ],
+  "source_completion": "serial_snapshot",
+  "structural_arcs": [
+    {
+      "stage_id": "ST01",
+      "function": "固定结构窗口 1-20 供后续语义核验",
+      "evidence": "chapter_titles_and_boundary_signals",
+      "confidence": "low"
+    },
+    {
+      "stage_id": "ST02",
+      "function": "固定结构窗口 21-40 供后续语义核验",
+      "evidence": "chapter_titles_and_boundary_signals",
+      "confidence": "low"
+    },
+    {
+      "stage_id": "ST03",
+      "function": "固定结构窗口 41-60 供后续语义核验",
+      "evidence": "chapter_titles_and_boundary_signals",
+      "confidence": "low"
+    },
+    {
+      "stage_id": "ST04",
+      "function": "固定结构窗口 61-80 供后续语义核验",
+      "evidence": "chapter_titles_and_boundary_signals",
+      "confidence": "low"
+    },
+    {
+      "stage_id": "ST05",
+      "function": "固定结构窗口 81-85 供后续语义核验",
+      "evidence": "chapter_titles_and_boundary_signals",
+      "confidence": "low"
+    }
+  ],
+  "recurring_structural_signals": {
+    "dominant_terms": [
+      {
+        "term": "国王",
+        "count": 283
+      },
+      {
+        "term": "王子",
+        "count": 129
+      },
+      {
+        "term": "精灵",
+        "count": 119
+      },
+      {
+        "term": "童话",
+        "count": 113
+      },
+      {
+        "term": "女巫",
+        "count": 57
+      },
+      {
+        "term": "城堡",
+        "count": 52
+      },
+      {
+        "term": "森林",
+        "count": 43
+      },
+      {
+        "term": "巨人",
+        "count": 41
+      },
+      {
+        "term": "公主",
+        "count": 39
+      },
+      {
+        "term": "神明",
+        "count": 28
+      },
+      {
+        "term": "诅咒",
+        "count": 24
+      },
+      {
+        "term": "恶龙",
+        "count": 21
+      },
+      {
+        "term": "骑士",
+        "count": 12
+      },
+      {
+        "term": "怪物",
+        "count": 12
+      },
+      {
+        "term": "魔法",
+        "count": 11
+      }
+    ],
+    "chapter_shape_summary": "85章均有85章非空正文；章节编号连续；当前仅保留边界与聚合信号。",
+    "shape_counts": {
+      "dialogue_led": 5,
+      "narration_led": 80,
+      "action_led": 0
+    }
+  },
+  "semantic_status": "not_run",
+  "independent_review_status": "pending",
+  "human_approval_status": "pending",
+  "training_eligible": false,
+  "rights_status": "source_license_requires_review",
+  "source_refs": [
+    {
+      "repository": "feiniu2022/fanqie-novel-fulltext",
+      "path": "fulltext/new_west_西方奇幻/02_童话世界的国王_7712031305747139609.txt",
+      "ref": "main",
+      "blob_sha": "a71be44af46308efa7c8eb795e423d6759c53667"
+    }
+  ],
+  "notes": [
+    "仅为结构候选；未对全文作语义模型蒸馏，不代表商业质量或已完成独立核验。",
+    "连载快照禁止推断最终结局。"
+  ]
+}
