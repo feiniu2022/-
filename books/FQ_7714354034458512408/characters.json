@@ -1,0 +1,95 @@
+{
+  "book_id": "FQ_7714354034458512408",
+  "characters": [
+    {
+      "character_id": "FQ_7714354034458512408_CHAR_SU_BAI",
+      "name": "苏白",
+      "role": "protagonist",
+      "goals": [
+        "稳定住宿",
+        "建立同住边界（候选）"
+      ],
+      "fears": [
+        "被赶出公寓（候选）"
+      ],
+      "misbeliefs": [],
+      "limitations": [
+        "信息不足"
+      ],
+      "knowledge_scope": "reader_visible only after chapter verification",
+      "state_changes": [],
+      "source_refs": [
+        {
+          "path": "fulltext/new_urban_daily_都市日常/07_疯了吧！我三个校花室友都不正常_7714354034458512408.txt",
+          "ref": "main",
+          "blob_sha": "aaf0680e0e2b261bb5c5a20831551ea0f55ae5d5"
+        }
+      ],
+      "confidence": 0.2
+    },
+    {
+      "character_id": "FQ_7714354034458512408_CHAR_XIA_BINGYU",
+      "name": "夏冰语",
+      "role": "roommate",
+      "goals": [
+        "维护寝室秩序（候选）"
+      ],
+      "fears": [],
+      "misbeliefs": [],
+      "limitations": [],
+      "knowledge_scope": "needs verification",
+      "state_changes": [],
+      "source_refs": [
+        {
+          "path": "fulltext/new_urban_daily_都市日常/07_疯了吧！我三个校花室友都不正常_7714354034458512408.txt",
+          "ref": "main",
+          "blob_sha": "aaf0680e0e2b261bb5c5a20831551ea0f55ae5d5"
+        }
+      ],
+      "confidence": 0.2
+    },
+    {
+      "character_id": "FQ_7714354034458512408_CHAR_WEN_WAN",
+      "name": "温婉",
+      "role": "roommate",
+      "goals": [
+        "维护规则/观察主角（候选）"
+      ],
+      "fears": [],
+      "misbeliefs": [],
+      "limitations": [],
+      "knowledge_scope": "needs verification",
+      "state_changes": [],
+      "source_refs": [
+        {
+          "path": "fulltext/new_urban_daily_都市日常/07_疯了吧！我三个校花室友都不正常_7714354034458512408.txt",
+          "ref": "main",
+          "blob_sha": "aaf0680e0e2b261bb5c5a20831551ea0f55ae5d5"
+        }
+      ],
+      "confidence": 0.2
+    },
+    {
+      "character_id": "FQ_7714354034458512408_CHAR_LIN_QIAOQIAO",
+      "name": "林巧巧",
+      "role": "roommate",
+      "goals": [
+        "维持轻松互动（候选）"
+      ],
+      "fears": [],
+      "misbeliefs": [],
+      "limitations": [],
+      "knowledge_scope": "needs verification",
+      "state_changes": [],
+      "source_refs": [
+        {
+          "path": "fulltext/new_urban_daily_都市日常/07_疯了吧！我三个校花室友都不正常_7714354034458512408.txt",
+          "ref": "main",
+          "blob_sha": "aaf0680e0e2b261bb5c5a20831551ea0f55ae5d5"
+        }
+      ],
+      "confidence": 0.2
+    }
+  ],
+  "semantic_status": "not_run"
+}
