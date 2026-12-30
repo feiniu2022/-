@@ -1,0 +1,39 @@
+{
+  "book_id": "FQ_7682352528746368025",
+  "catalog_title": "我成了兽耳娘们的小巫？",
+  "source_title": "我成了兽耳娘们的小巫？",
+  "author": "走呗",
+  "declared_chapters_csv": 80,
+  "declared_chapters_header": 81,
+  "parsed_chapters": 81,
+  "processed_chapters": 81,
+  "failed_chapters": 0,
+  "declared_chars": 230548,
+  "measured_chars": 258792,
+  "non_whitespace_chars": 235139,
+  "metadata_conflicts": [
+    {
+      "type": "catalog_chapter_count_outdated",
+      "declared_chapters_csv": 80,
+      "declared_chapters_header": 81,
+      "parsed_chapters": 81,
+      "severity": "medium",
+      "status": "needs_review"
+    },
+    {
+      "type": "character_count_method_conflict",
+      "declared_chars": 230548,
+      "measured_chars": 258792,
+      "non_whitespace_chars": 235139,
+      "severity": "low",
+      "status": "needs_review"
+    }
+  ],
+  "source_completion": "serial_snapshot",
+  "training_eligible": false,
+  "status": "needs_review",
+  "notes": [
+    "CSV declares 80 while source header and parser find 81",
+    "semantic distillation and independent verification pending"
+  ]
+}
