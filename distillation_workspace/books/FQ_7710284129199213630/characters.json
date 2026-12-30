@@ -1,0 +1,46 @@
+{
+  "book_id": "FQ_7710284129199213630",
+  "source_refs": [
+    {
+      "source_ref": "fulltext/read_west_西方奇幻/07_西幻：我的女仆全是灭国级灾厄_7710284129199213630.txt",
+      "source_blob_sha": "0c300cb6c68b76b10f3c9227d59e5ecf44b58d2c",
+      "start_offset": 0,
+      "end_offset": 620
+    }
+  ],
+  "characters": [
+    {
+      "character_id": "FQ_7710284129199213630_CHAR_001",
+      "name": "莱恩·阿斯特",
+      "role": "被放逐贵族继承人/领主候选",
+      "goals": null,
+      "fears": null,
+      "beliefs": null,
+      "misbeliefs": null,
+      "abilities": null,
+      "limitations": null,
+      "relationships": [],
+      "knowledge_scope": null,
+      "state_changes": [],
+      "confidence": 0.55,
+      "status": "synopsis_candidate"
+    },
+    {
+      "character_id": "FQ_7710284129199213630_CHAR_002",
+      "name": "七名高危女性随从（合并占位）",
+      "role": "女仆/罪女/潜在灾厄级力量集合",
+      "goals": null,
+      "fears": null,
+      "beliefs": null,
+      "misbeliefs": null,
+      "abilities": null,
+      "limitations": null,
+      "relationships": [],
+      "knowledge_scope": null,
+      "state_changes": [],
+      "confidence": 0.4,
+      "status": "synopsis_candidate_needs_entity_resolution"
+    }
+  ],
+  "training_eligible": false
+}
