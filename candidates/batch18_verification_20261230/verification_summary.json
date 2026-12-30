@@ -1,0 +1,119 @@
+{
+  "verification_id": "batch18-verification-20261230",
+  "verified_at": "2026-12-30T08:06:00+08:00",
+  "verification_mode": "independent_structural_metadata_only",
+  "training_eligible": false,
+  "books": [
+    {
+      "book_id": "FQ_7631418979428355097",
+      "title": "我在战锤抽词条，帝皇站起来了？",
+      "branch": "batch18-book01-20261230",
+      "commit": "4baf2943d2b9a415e22cfe5be0cd10c4c6a7c27d",
+      "source_blob_sha": "7b18cc7511a1c25e300a03b84af40f79af2c8141",
+      "physical_chapters": 534,
+      "unique_chapters": 534,
+      "processed_chapters": 534,
+      "failed_chapters": 0,
+      "missing_chapters": [],
+      "duplicate_groups": [],
+      "metadata_conflicts": [
+        "title_alias",
+        "serial_snapshot"
+      ],
+      "status": "needs_review_structural_only",
+      "training_eligible": false
+    },
+    {
+      "book_id": "FQ_7683923182574652478",
+      "title": "神雕杨过：我以九阴九阳压天下！",
+      "branch": "batch18-book02-20261230",
+      "commit": "ed454bebb3fca03fb8a2341cebb700a3e5391811",
+      "source_blob_sha": "8dc24d30d475b142e9c82730454a373895d24716",
+      "physical_chapters": 336,
+      "unique_chapters": 336,
+      "processed_chapters": 336,
+      "failed_chapters": 0,
+      "missing_chapters": [],
+      "duplicate_groups": [],
+      "metadata_conflicts": [
+        "title_alias",
+        "serial_snapshot"
+      ],
+      "status": "needs_review_structural_only",
+      "training_eligible": false
+    },
+    {
+      "book_id": "FQ_7625275608922082329",
+      "title": "霍格沃茨：我真没想当黑魔王啊",
+      "branch": "batch18-book03-20261230",
+      "commit": "8433869b3b9991854a5ef32d5d5abb627fcdb6ce",
+      "source_blob_sha": null,
+      "physical_chapters": 552,
+      "unique_chapters": 551,
+      "processed_chapters": 551,
+      "failed_chapters": 0,
+      "missing_chapters": [
+        28
+      ],
+      "duplicate_groups": [
+        29
+      ],
+      "metadata_conflicts": [
+        "title_alias"
+      ],
+      "status": "needs_review_structural_only",
+      "training_eligible": false
+    },
+    {
+      "book_id": "FQ_7231424472606051384",
+      "title": "惹金枝",
+      "branch": "batch18-book04-20261230",
+      "commit": "20403428528eb768e023e2caa13ce6b5d765832a",
+      "source_blob_sha": null,
+      "physical_chapters": 550,
+      "unique_chapters": 550,
+      "processed_chapters": 550,
+      "failed_chapters": 0,
+      "missing_chapters": [],
+      "duplicate_groups": [],
+      "metadata_conflicts": [],
+      "status": "structural_only_pending_semantic_review",
+      "training_eligible": false
+    },
+    {
+      "book_id": "FQ_7402200659753176126",
+      "title": "攀高枝",
+      "branch": "batch18-book05-20261230",
+      "commit": null,
+      "source_blob_sha": "72d02d90b6e95b085d550995e6f211869a14c1d9",
+      "physical_chapters": 194,
+      "unique_chapters": 194,
+      "processed_chapters": 194,
+      "failed_chapters": 0,
+      "missing_chapters": [],
+      "duplicate_groups": [],
+      "metadata_conflicts": [
+        "declared_chapters_202_vs_parsed_194"
+      ],
+      "status": "completed_with_metadata_note_structural_only",
+      "training_eligible": false
+    }
+  ],
+  "totals": {
+    "books": 5,
+    "structural_candidates": 5,
+    "parked": 0,
+    "physical_chapters": 2466,
+    "unique_processed_chapters": 2465,
+    "failed_chapters": 0,
+    "metadata_conflicts": 5,
+    "semantic_verified_books": 0,
+    "human_approved_books": 0
+  },
+  "notes": [
+    "结构核验不等于语义核验；未检查生成卡是否完整反映正文因果。",
+    "所有training_eligible保持false。",
+    "书03缺第28章且第29章重复；不补写缺章。",
+    "书05以正文严格解析194章为处理依据，保留目录/头部202章声明。"
+  ]
+}
