@@ -4,6 +4,7 @@
   "author": "一树挽歌",
   "source_path": "fulltext/female_modern_现言脑洞/10_我在韩国贵族高中假装财阀二代_7663152833243401278.txt",
   "source_blob_sha": "e10e5b4021e8533b7b38be2e2ac7493cee49190d",
+  "source_completion": "serial_snapshot",
   "total_chapters": 183,
   "parsed_chapters": 179,
   "processed_chapters": 179,
@@ -11,23 +12,30 @@
   "skipped_chapters": 4,
   "chapter_card_count": 179,
   "arc_count": 8,
-  "source_chars_declared": 440080,
+  "source_chars_declared_csv": 440080,
+  "source_chars_declared_header": 397040,
   "source_chars_measured": 457466,
   "non_whitespace_chars": 397593,
   "source_coverage": 0.9781420765027322,
+  "parser_version": "regex_heading_v1",
+  "prompt_version": "batch40-index-v1",
   "status": "needs_review",
   "structural_status": "index_only",
   "semantic_status": "not_run",
+  "independent_verification_status": "not_run",
+  "human_approved": false,
   "training_eligible": false,
   "metadata_conflicts": [
     {
       "type": "catalog_chapter_count_outdated",
-      "declared": 183,
+      "declared_csv": 183,
+      "declared_header": 183,
       "parsed": 179
     },
     {
       "type": "character_count_method_conflict",
-      "declared_chars": 440080,
+      "declared_chars_csv": 440080,
+      "declared_chars_header": 397040,
       "measured_chars": 457466,
       "non_whitespace_chars": 397593
     }
