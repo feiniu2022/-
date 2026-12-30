@@ -1,12 +1,12 @@
 {
   "batch_id": "batch36",
   "verification_id": "batch36-verification-20261230",
-  "verification_time": "2026-12-30T01:00:00+08:00",
+  "verification_time": "2026-12-30T16:38:32+08:00",
   "verifier_role": "independent structural artifact verifier",
   "source_repo": "feiniu2022/fanqie-novel-fulltext",
   "backup_branch": "distill-backup-20261229",
   "overall_status": "partial",
-  "overall_reason": "Books 02, 03 and 04 have full chapter-card coverage; book 01 has only 13 cards, book 05 has no branch/output. All artifacts remain structural-only or pending review; no book is eligible for training.",
+  "overall_reason": "All five branches were re-read. Books 02, 03 and 04 have full successful structural card coverage; book 01 has only 13 cards and book 05 has 124 physical card lines with 116 successful cards plus 8 failed placeholders. Independent semantic verification and human approval are absent, so no book is eligible for training.",
   "training_eligible_books": 0,
   "books": [
     {
@@ -32,15 +32,17 @@
       ],
       "card_schema_observed": "parser_only structural cards; confidence=0; semantic_status=not_run; training_eligible=false",
       "coverage": null,
-      "verification_status": "partial",
+      "verification_status": "needs_review",
       "training_eligible": false,
-      "notes": "Latest commit message is chapter 13 structural card; branch does not prove full source coverage."
+      "notes": "Only 13 parser-only structural cards are present; this does not prove full source coverage. Missing manifest, arcs, story/report, metadata audit and independent verification.",
+      "successful_structural_cards": 13,
+      "physical_card_lines": 13
     },
     {
       "book_id": "FQ_7704302442103458878",
       "title": "年代：和老爹进城，结果他入赘了",
       "assigned_branch": "batch36-book02-20261230",
-      "observed_head_commit": "9c1b428fa45bb9e72f794c7ee294683f043ef078",
+      "observed_head_commit": "c96b5dc6fd9199289ffdd494f6d42d6ed34b4a57",
       "source_blob_sha": "7966741628292ad2fafa85ceeb2a0d9819f4ab10",
       "observed_files": [
         "books/FQ_7704302442103458878/book_manifest.json",
@@ -67,13 +69,15 @@
       "semantic_status": "not_run",
       "verification_status": "needs_review",
       "training_eligible": false,
-      "notes": "Structural-only cards have null goal/choice/obstacle fields and confidence 0; independent semantic verification remains pending. Serial snapshot; no ending inferred."
+      "notes": "82/82 structural cards and manifests read back. Structural-only cards have null goal/choice/obstacle and confidence 0; semantic independent verification and human approval are pending.",
+      "successful_structural_cards": 82,
+      "physical_card_lines": 82
     },
     {
       "book_id": "FQ_7716096291180121113",
       "title": "一亿到账，我在滇西古镇包茶山",
       "assigned_branch": "batch36-book03-20261230",
-      "observed_head_commit": "9203c6bb230833e5afde8c61bdb1d241bd65555d",
+      "observed_head_commit": "ef9bafac25334422c5b323b217708290f146b7e7",
       "source_blob_sha": "9034f491efc5141a6e4bd651cb4115afa1f574ce",
       "observed_files": [
         "books/FQ_7716096291180121113/book_manifest.json",
@@ -106,7 +110,9 @@
       "semantic_status": "heuristic_structural_candidate",
       "verification_status": "needs_review",
       "training_eligible": false,
-      "notes": "Cards are heuristic/title-driven structural candidates with confidence 0.42 and unresolved semantic questions. Manifest says semantic_verified=false and human_approved=false."
+      "notes": "70/70 structural candidate cards read back. Missing arc/story/report/metadata/auxiliary artifacts and independent verification; semantic_verified=false and human_approved=false.",
+      "successful_structural_cards": 70,
+      "physical_card_lines": 70
     },
     {
       "book_id": "FQ_7712380241708059673",
@@ -121,12 +127,12 @@
         "books/FQ_7712380241708059673/distillation_report.json",
         "books/FQ_7712380241708059673/book_structure_candidate.json"
       ],
-      "parsed_chapters_observed": null,
+      "parsed_chapters_observed": 70,
       "chapter_cards_observed": 70,
       "source_coverage": 1,
       "verification_status": "needs_review",
       "training_eligible": false,
-      "notes": "Full structural coverage 70/70 and 3 stages. Structural index only; verified_chapters=0, independent_verification=false, human_approved=false, rights independently unverified. Serial snapshot; no ending inferred.",
+      "notes": "70/70 structural cards read back with 3 stage cards. Metadata conflict: CSV declares 68 chapters while header/parsed data show 70; character-count method also conflicts. Semantic verification and human approval absent.",
       "source_blob_sha": "720098fd2746f2790d2ea4b0418e580f40b3685f",
       "declared_chapters": 70,
       "declared_chapters_csv": 68,
@@ -137,24 +143,71 @@
         "character_count_method_conflict: header 156465 vs CSV/measured 182947",
         "CSV chapter count 68 vs parsed/header 70"
       ],
-      "semantic_status": "not_run"
+      "semantic_status": "not_run",
+      "chapter_manifest_lines": 70,
+      "chapter_card_lines": 70,
+      "successful_structural_cards": 70,
+      "physical_card_lines": 70
     },
     {
       "book_id": "FQ_7712425285085301784",
       "title": "重生76，带着四个前妻发家致富",
       "assigned_branch": "batch36-book05-20261230",
-      "observed_head_commit": null,
-      "observed_files": [],
-      "parsed_chapters_observed": null,
-      "chapter_cards_observed": 0,
-      "source_coverage": 0,
-      "verification_status": "partial",
+      "observed_head_commit": "b0b42c7be0ffb5e4e16e1c6fabf6ae0fb55128e6",
+      "observed_files": [
+        "books/FQ_7712425285085301784/README",
+        "books/FQ_7712425285085301784/arc_cards.json",
+        "books/FQ_7712425285085301784/book_manifest.json",
+        "books/FQ_7712425285085301784/chapter_cards.jsonl",
+        "books/FQ_7712425285085301784/chapter_manifest.jsonl",
+        "books/FQ_7712425285085301784/characters.json",
+        "books/FQ_7712425285085301784/conflicts.json",
+        "books/FQ_7712425285085301784/distillation_report.json",
+        "books/FQ_7712425285085301784/foreshadowing.json",
+        "books/FQ_7712425285085301784/metadata_audit.json",
+        "books/FQ_7712425285085301784/story_dna.json",
+        "books/FQ_7712425285085301784/style_profile.json",
+        "books/FQ_7712425285085301784/timeline.json"
+      ],
+      "parsed_chapters_observed": 124,
+      "chapter_cards_observed": 124,
+      "source_coverage": 0.9354838709677419,
+      "verification_status": "needs_review",
       "training_eligible": false,
-      "notes": "No batch36-book05 branch/output found at verification time; cannot infer source coverage."
+      "notes": "124 physical chapter-card lines read back: 116 successful structural cards and 8 failed placeholders for chapters 1-8 ([本章下载失败]). Failed placeholders are not successful cards; coverage is 116/124=0.93548. Semantic independent verification and human approval are absent.",
+      "source_blob_sha": "3ba406dc6cd0ca44aff7c18d733ada5c459efeff",
+      "parsed_chapters": 124,
+      "processed_chapters": 116,
+      "failed_chapters": 8,
+      "missing_chapters": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "duplicate_chapters": 0,
+      "chapter_manifest_lines": 124,
+      "chapter_card_lines": 124,
+      "successful_structural_cards": 116,
+      "physical_card_lines": 124,
+      "metadata_conflicts": [
+        "CSV declares 120 chapters vs header/parsed 124",
+        "header_chars_273092_vs_csv_measured_chars_296751"
+      ],
+      "semantic_status": "not_run"
     }
   ],
   "acceptance_rules": {
     "completed_requires": "identity + parsed_chapters==processed_chapters + failed_chapters==0 + chapter cards + independent verification + arc/story artifacts + source_coverage=1",
-    "applied": "No book marked completed; no training promotion."
-  }
+    "applied": "No book marked completed; no training promotion. Books 01, 02, 03, 04 and 05 remain needs_review."
+  },
+  "successful_structural_chapter_cards": 351,
+  "physical_chapter_card_lines": 359,
+  "failed_chapter_placeholders": 8,
+  "failed_chapters_total": 8,
+  "total_books": 5
 }
