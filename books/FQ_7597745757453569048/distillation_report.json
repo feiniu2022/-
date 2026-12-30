@@ -1,0 +1,52 @@
+{
+  "book_id": "FQ_7597745757453569048",
+  "title": "大学没毕业，你怎么登上福布斯了",
+  "source_path": "fulltext/farming_都市种田/03_大学没毕业，你怎么登上福布斯了_7597745757453569048.txt",
+  "source_blob_sha": "32b716597ddd35d8ac01ce886c3dda574e0cba2e",
+  "generated_at": "2026-12-30T10:32:01.514Z",
+  "status": "needs_review",
+  "source_completion": "serial_snapshot",
+  "physical_chapters": 947,
+  "unique_chapters": 944,
+  "processed_chapters": 947,
+  "verified_chapters": 0,
+  "failed_chapters": 0,
+  "source_coverage": 1,
+  "arc_count": 32,
+  "duplicate_chapter_numbers": [
+    {
+      "chapter_no": 1,
+      "occurrences": 2
+    },
+    {
+      "chapter_no": 52,
+      "occurrences": 2
+    },
+    {
+      "chapter_no": 184,
+      "occurrences": 2
+    }
+  ],
+  "missing_chapter_numbers": [],
+  "semantic_distillation": false,
+  "training_eligible": false,
+  "artifacts": [
+    "book_manifest.json",
+    "metadata_audit.json",
+    "chapter_manifest.jsonl",
+    "chapter_cards.jsonl",
+    "arc_cards.json",
+    "story_dna.json",
+    "book_summary.json",
+    "characters.json",
+    "timeline.json",
+    "foreshadowing.json",
+    "conflicts.json",
+    "style_profile.json",
+    "distillation_report.json"
+  ],
+  "notes": [
+    "Structural index only; semantic and independent verification not run.",
+    "No raw chapter body stored in artifacts."
+  ]
+}
