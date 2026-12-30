@@ -1,0 +1,39 @@
+{
+  "book_id": "FQ_7601032456199736382",
+  "conflicts": [
+    {
+      "type": "title_conflict",
+      "severity": "medium",
+      "status": "needs_review",
+      "description": "文件名/目录标题为《必死反派的学院地下城生存指南》，正文书名为《她们黑化后，我还有活着的风险吗》；按用户规则保留为标题别名，不据此隔离。",
+      "source_a": "fulltext/read_west_西方奇幻/08_必死反派的学院地下城生存指南_7601032456199736382.txt",
+      "source_b": "正文头部"
+    },
+    {
+      "type": "parser_missed_chapter",
+      "severity": "medium",
+      "status": "needs_review",
+      "description": "正文解析得到592个物理章节、591个唯一章节号，声明594；缺失章节号514、547、579。",
+      "source_a": "parsed chapter headings",
+      "source_b": "header declared_chapters=594"
+    },
+    {
+      "type": "duplicate_chapter_number",
+      "severity": "medium",
+      "status": "needs_review",
+      "description": "章节号3出现2次，第二次以_OCC2保留，未覆盖。",
+      "source_a": "parsed chapter headings",
+      "source_b": "chapter manifest"
+    },
+    {
+      "type": "character_count_method_conflict",
+      "severity": "low",
+      "status": "needs_review",
+      "description": "正文测量1572564字符（非空白1398208），头部声明1365148字符；保留两套统计，不强行覆盖。",
+      "source_a": "measured",
+      "source_b": "header declared_chars"
+    }
+  ],
+  "source_coverage": 0.9966329966329966,
+  "training_eligible": false
+}
