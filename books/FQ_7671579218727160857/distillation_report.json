@@ -1,0 +1,26 @@
+{
+  "book_id": "FQ_7671579218727160857",
+  "status": "completed_with_metadata_note_structural_only",
+  "parsed_chapters": 288,
+  "processed_chapters": 288,
+  "failed_chapters": 0,
+  "chapter_cards": 288,
+  "arc_cards": 10,
+  "chapter_coverage": 1,
+  "source_coverage": 1,
+  "source_chars": 705983,
+  "declared_chars": 605415,
+  "measured_chars": 705983,
+  "model_calls": 0,
+  "semantic_distillation": false,
+  "independent_verification": "structural_only",
+  "training_eligible": false,
+  "human_approval": "pending",
+  "metadata_conflicts": 2,
+  "notes": [
+    "本轮只完成章节边界与结构候选；未调用外部模型",
+    "标题和字数存在元数据差异",
+    "连载快照不推断结局"
+  ],
+  "source_blob_sha": "c5ff73b9c85845fb8b7ef3d35bd32b84598aaac1"
+}
