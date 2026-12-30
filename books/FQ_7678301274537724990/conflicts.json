@@ -1,0 +1,16 @@
+{
+  "book_id": "FQ_7678301274537724990",
+  "conflicts": [
+    {
+      "conflict_id": "META-001",
+      "conflict_type": "title_conflict",
+      "source_a": "filename:不会踢球？却成了足球巨星！",
+      "source_b": "TXT header:开局满级速度，欧冠世界杯杀疯了",
+      "description": "标题别名不一致，但book_id与正文一致",
+      "severity": "low",
+      "status": "resolved_as_alias",
+      "resolution": "以正文标题为主、文件名作为别名"
+    }
+  ],
+  "source_sha256": "094c2d32cdde4274177d3fb486c4fe456e092b606360689d454adee70772b445"
+}
