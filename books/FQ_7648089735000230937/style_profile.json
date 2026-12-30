@@ -1,0 +1,26 @@
+{
+  "book_id": "FQ_7648089735000230937",
+  "title": "国考上岸，什么叫我考进了哪都通",
+  "source_blob_sha": "b25a68526fd3abcaf053b2d83969228c5ec7aee1",
+  "metrics": {
+    "measured_chars": 853668,
+    "non_whitespace_chars": 751519,
+    "physical_chapters": 227,
+    "unique_chapters": 225,
+    "avg_chapter_chars": 3760
+  },
+  "abstract_rules": [
+    "不保存原文句段",
+    "结构索引候选，未做语义风格蒸馏"
+  ],
+  "forbidden_rules": [
+    "禁止复现原文",
+    "禁止跨书混合",
+    "禁止将未核验候选当训练样本"
+  ],
+  "sample_policy": {
+    "max_samples": 0,
+    "semantic_status": "not_run"
+  },
+  "training_eligible": false
+}
