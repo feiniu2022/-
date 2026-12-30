@@ -1,6 +1,6 @@
 {
   "backup_id": "distill-backup-20261229",
-  "updated_at": "2026-12-31T01:45:00+08:00",
+  "updated_at": "2026-12-31T02:00:00+08:00",
   "dedupe_key": "sha256-equivalent Git blob identity where available; otherwise Git commit+path pointer",
   "unique_artifact_groups": [
     {
@@ -1954,6 +1954,54 @@
         "batch43-verification-20261230@738b4ee7c7a5e25065f5c59774b7fccb9ea415ad",
         "batch43-verification-20261230@9a1023aea02e875db6cc0a808a0f29ad8ff81d5c"
       ]
+    },
+    {
+      "group_id": "src-ab09d9e5",
+      "blob_sha": "ab09d9e5e055c2f0210f7cebbada80ffd795ab75",
+      "book_id": "FQ_7624183298310278168",
+      "refs": [
+        "batch44-book01-20261230@87459bba1e39d53c715c9b6716e9505ebf914619"
+      ]
+    },
+    {
+      "group_id": "src-9817b89e",
+      "blob_sha": "9817b89e79807f298b6444fd7a0fedf9d1a86949",
+      "book_id": "FQ_7628173471402429502",
+      "refs": [
+        "batch44-book02-20261230@3347240a14b448ac7d707afe2a9a5b887725ac69"
+      ]
+    },
+    {
+      "group_id": "src-744bf831",
+      "blob_sha": "744bf83128dec79b2fc32f7331fa5e1a5c7294b0",
+      "book_id": "FQ_7628636985464196120",
+      "refs": [
+        "batch44-book03-20261230@69c09db27078e9a8c90f7489d6f9884a80bccb82"
+      ]
+    },
+    {
+      "group_id": "src-9efcc57f",
+      "blob_sha": "9efcc57f02ca2c3a0d433d8610eb9c03c412f155",
+      "book_id": "FQ_7631835439283833918",
+      "refs": [
+        "batch44-book04-20261230@9e4d9516a369b98018c0fb22c39703565eaa4a3c"
+      ]
+    },
+    {
+      "group_id": "src-dcf6e4b9",
+      "blob_sha": "dcf6e4b9e4b0e6e8546741aadc865b017c7ec750",
+      "book_id": "FQ_7635637943461235736",
+      "refs": [
+        "batch44-book05-20261230@7c5d2ecbdb44469a7f15d02b1c83af5d3aa31d42"
+      ]
+    },
+    {
+      "group_id": "verify-batch44",
+      "blob_sha": null,
+      "book_id": null,
+      "refs": [
+        "batch44-verification-20261230@89470efc3b67dbec573c7acc1036fd3ae5bc3def"
+      ]
     }
   ],
   "pending_refs": [
@@ -1969,5 +2017,5 @@
     "FQ_7709708265008925721@batch31-book05-20261230"
   ],
   "note": "不复制已存在的候选文件；此索引集中记录恢复点、源blob、分支HEAD和待处理书籍。",
-  "backup_manifest_commit": "48dba43808b9fe7226989a1822166ddf77422511"
+  "backup_manifest_commit": "2e5a5a3f9a4956f1a3bfc56050823934f5cd6d99"
 }
