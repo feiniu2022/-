@@ -1,0 +1,181 @@
+{
+  "batch_id": "batch38-20261230",
+  "verification_branch": "batch38-verification-20261230",
+  "verified_at": "2026-12-30T23:55:00+08:00",
+  "policy": {
+    "training_eligible_all": false,
+    "semantic_verified_all": false,
+    "human_approved_all": false,
+    "no_raw_fulltext_copied": true
+  },
+  "totals": {
+    "books": 5,
+    "physical_units": 4846,
+    "processed_units": 4846,
+    "failed_units": 0,
+    "unique_chapter_numbers": null,
+    "arc_cards": 113,
+    "needs_review": 5,
+    "training_eligible": 0
+  },
+  "books": [
+    {
+      "book_id": "FQ_7289383132648705082",
+      "title": "何不同舟渡",
+      "commit": "5c8efa9977075665390af4e7474854680d8530ff",
+      "source_blob_sha": "70e41a0b5cf4ce3817a86384710637e6c9124cb9",
+      "physical_chapters": 146,
+      "declared_chapters": 150,
+      "processed_chapters": 146,
+      "failed_chapters": 0,
+      "arc_count": 5,
+      "source_coverage": 0.9733333333333334,
+      "missing_chapters": [
+        147,
+        148,
+        149,
+        150
+      ],
+      "duplicate_chapters": [],
+      "standard_files": true,
+      "status": "needs_review",
+      "reasons": [
+        "CSV/TXT声明150但正文解析146",
+        "缺少147-150"
+      ],
+      "training_eligible": false
+    },
+    {
+      "book_id": "FQ_7591874747919518745",
+      "title": "笨蛋美人替嫁后被疯批王爷宠上天",
+      "commit": "bf707d21ca0ccb59db179c874942e968c18ddf6e",
+      "source_blob_sha": "6fc6c6a76146f3de7f1be86d769db87e4b211cf8",
+      "physical_chapters": 280,
+      "unique_chapters": 275,
+      "declared_chapters": 284,
+      "processed_chapters": 280,
+      "failed_chapters": 0,
+      "arc_count": 10,
+      "source_coverage": 0.9859154929577465,
+      "missing_chapters": [
+        62,
+        73,
+        174,
+        189,
+        204,
+        281,
+        282,
+        283,
+        284
+      ],
+      "duplicate_chapters": [
+        61,
+        78,
+        154,
+        184,
+        203
+      ],
+      "standard_files": true,
+      "status": "needs_review",
+      "reasons": [
+        "声明284/解析280",
+        "5组重复编号",
+        "9个缺失编号"
+      ],
+      "training_eligible": false
+    },
+    {
+      "book_id": "FQ_7251115758850149436",
+      "title": "我法师加奶妈，用七把剑不过分吧",
+      "commit": "0b6430283b3270dc0596eb6ef7c9cd9e988def56",
+      "source_blob_sha": "dade43fa022a0ddd9054d2bf5c761a293381391c",
+      "physical_chapters": 1761,
+      "declared_chapters": 1762,
+      "processed_chapters": 1761,
+      "failed_chapters": 0,
+      "arc_count": 59,
+      "source_coverage": 0.999432,
+      "missing_chapters": [
+        633,
+        1293,
+        1577,
+        1579,
+        1616,
+        1670
+      ],
+      "duplicate_chapters": [
+        1575,
+        1578,
+        1619,
+        1662
+      ],
+      "standard_files": true,
+      "status": "needs_review",
+      "reasons": [
+        "声明1762/处理1761",
+        "4组重复编号",
+        "6个缺失编号"
+      ],
+      "training_eligible": false
+    },
+    {
+      "book_id": "FQ_7153918048745819172",
+      "title": "我靠摆烂拯救了全宗门",
+      "commit": "06942f64db20e34df930fb4ee3693b3100babf18",
+      "source_blob_sha": "9c91ee9ae162be6e14351a73e398cd7ea7fefb6f",
+      "physical_units": 627,
+      "chapter_units": 622,
+      "appendix_units": 5,
+      "declared_chapters": 627,
+      "processed_units": 627,
+      "failed_units": 0,
+      "arc_count": 21,
+      "source_coverage": 1,
+      "missing_numbers": [
+        406,
+        440,
+        479,
+        526,
+        527,
+        528,
+        529,
+        530
+      ],
+      "duplicate_numbers": [],
+      "standard_files": true,
+      "status": "needs_review",
+      "reasons": [
+        "正文622章+5番外",
+        "声明/编号存在缺号",
+        "CSV字数与实测不一致"
+      ],
+      "training_eligible": false
+    },
+    {
+      "book_id": "FQ_7200755351845604355",
+      "title": "全宗都是舔狗，小师妹是真狗",
+      "commit": "b54d0676edfcf4b8f37acd3e8c0000310e42f999",
+      "source_blob_sha": "e47a321bd79dd9a10241b5d46cbda124083facff",
+      "physical_chapters": 2032,
+      "unique_chapters": 2032,
+      "declared_chapters": 2133,
+      "processed_chapters": 2032,
+      "failed_chapters": 0,
+      "arc_count": 68,
+      "source_coverage": 0.952648,
+      "missing_chapters": [],
+      "duplicate_chapters": [],
+      "standard_files": true,
+      "status": "needs_review",
+      "reasons": [
+        "CSV/TXT声明2133但解析2032"
+      ],
+      "training_eligible": false
+    }
+  ],
+  "notes": [
+    "All outputs are structural candidates only.",
+    "No book is promoted to semantic training or preference data.",
+    "Book-level standard file checks passed for all five books."
+  ]
+}
