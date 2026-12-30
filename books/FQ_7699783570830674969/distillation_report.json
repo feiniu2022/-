@@ -1,0 +1,40 @@
+{
+  "book_id": "FQ_7699783570830674969",
+  "title": "穿越当皇帝五年突然又能回现代了",
+  "source_path": "fulltext/history2_历史脑洞/06_穿越当皇帝五年突然又能回现代了_7699783570830674969.txt",
+  "source_blob_sha": "855ab72200a9738c727ae67aea1b2b464944f2fa",
+  "generated_at": "2026-12-30T00:00:00Z",
+  "prompt_version": "distill-v1.0-structural",
+  "distillation_mode": "structural_index_only",
+  "training_eligible": false,
+  "physical_chapters": 221,
+  "unique_chapters": 210,
+  "processed_chapters": 221,
+  "failed_chapters": 0,
+  "chapter_coverage": 1,
+  "semantic_coverage": 0,
+  "verification_status": "pending",
+  "metadata_conflict_count": 3,
+  "conflicts": [
+    "title_conflict",
+    "duplicate_chapter_number",
+    "character_count_method_conflict"
+  ],
+  "arc_count": 23,
+  "status": "needs_review",
+  "output_files": [
+    "README.md",
+    "book_manifest.json",
+    "metadata_audit.json",
+    "chapter_manifest.jsonl",
+    "chapter_cards.jsonl",
+    "chapter_verifications.jsonl",
+    "arc_cards.json",
+    "characters.json",
+    "timeline.json",
+    "foreshadowing.json",
+    "conflicts.json",
+    "story_dna.json",
+    "book_summary.json"
+  ]
+}
