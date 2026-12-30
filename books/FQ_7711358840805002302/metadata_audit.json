@@ -1,0 +1,44 @@
+{
+  "book_id": "FQ_7711358840805002302",
+  "catalog_title": "炼天炉：双修就变强，我横推无敌",
+  "source_title": "炼天炉：双修就变强，我横推无敌",
+  "author": "寂冷不冷",
+  "declared_chapters_csv": 93,
+  "declared_chapters_header": 95,
+  "parsed_chapters": 95,
+  "processed_chapters": 95,
+  "failed_chapters": 0,
+  "skipped_chapters": 0,
+  "declared_chars": 210767,
+  "measured_chars": 249400,
+  "non_whitespace_chars": 215827,
+  "metadata_conflicts": [
+    {
+      "type": "catalog_chapter_count_outdated",
+      "declared_chapters_csv": 93,
+      "declared_chapters_header": 95,
+      "parsed_chapters": 95,
+      "status": "needs_review"
+    },
+    {
+      "type": "character_count_method_conflict",
+      "declared_chars_header": 210767,
+      "measured_chars": 249400,
+      "non_whitespace_chars": 215827,
+      "status": "needs_review"
+    }
+  ],
+  "source_completion": "serial_snapshot",
+  "training_eligible": false,
+  "status": "completed_with_metadata_note",
+  "notes": [
+    "CSV declares 93 chapters while header/parser yield 95.",
+    "Structural/index artifacts only; semantic verification and human approval pending."
+  ],
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/new_fantasy_传统玄幻/06_炼天炉：双修就变强，我横推无敌_7711358840805002302.txt",
+    "blob_sha": "def0de1ff6a80f6749e5338ccce4d31df83f2e25"
+  }
+}
