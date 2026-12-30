@@ -11,7 +11,18 @@
   "declared_chars": 430209,
   "measured_chars": 517099,
   "non_whitespace_chars": 439963,
-  "metadata_conflicts": [],
+  "metadata_conflicts": [
+    {
+      "type": "character_count_method_conflict",
+      "field": "chars",
+      "declared_chars": 430209,
+      "measured_chars": 517099,
+      "non_whitespace_chars": 454223,
+      "status": "needs_review",
+      "source_ref": "fulltext header 字数 vs repository text measurement",
+      "note": "Declared catalog count is preserved; measured source length is computed from fetched UTF-8 text and is not used to infer chapter completeness."
+    }
+  ],
   "source_completion": "serial_snapshot",
   "training_eligible": false,
   "status": "needs_review",
