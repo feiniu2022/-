@@ -1,0 +1,12 @@
+{
+  "book_id": "FQ_7713177277550316568",
+  "status": "needs_review",
+  "conflicts": [
+    {
+      "type": "character_count_method_conflict",
+      "description": "TXT header chars 590085 vs CSV declared chars 664839; measured UTF-8 text length 664839",
+      "status": "needs_review"
+    }
+  ],
+  "training_eligible": false
+}
