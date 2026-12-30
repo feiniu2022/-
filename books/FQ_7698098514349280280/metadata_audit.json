@@ -1,0 +1,42 @@
+{
+  "book_id": "FQ_7698098514349280280",
+  "catalog_title": "法医开局，验尸发现女明星男儿身",
+  "source_title": "病理学博士，开局验出惊天大案",
+  "author": "刀舞终结技",
+  "declared_chapters_csv": 228,
+  "declared_chapters_header": 231,
+  "downloaded_chapters": 231,
+  "parsed_chapters": 231,
+  "processed_chapters": 231,
+  "failed_chapters": 0,
+  "skipped_chapters": 0,
+  "declared_chars": 651379,
+  "declared_chars_header": 539300,
+  "measured_chars": 651379,
+  "non_whitespace_chars": 552652,
+  "metadata_conflicts": [
+    {
+      "type": "title_conflict",
+      "catalog_title": "法医开局，验尸发现女明星男儿身",
+      "source_title": "病理学博士，开局验出惊天大案",
+      "status": "needs_review"
+    },
+    {
+      "type": "catalog_chapter_count_outdated",
+      "declared_chapters_csv": 228,
+      "declared_chapters_header": 231,
+      "parsed_chapters": 231,
+      "status": "metadata_note"
+    }
+  ],
+  "source_completion": "serial_snapshot",
+  "parser_version": "batch53-structural-v1",
+  "prompt_version": "structural-index-only-v1",
+  "status": "completed_with_metadata_note_structural_only",
+  "training_eligible": false,
+  "rights_status": "source_license_requires_review",
+  "semantic_reviewed": false,
+  "source_blob_sha": "d14f2150fb0e518d0efa75aefa9986bc40a75d1f",
+  "source_path": "fulltext/spirit_悬疑灵异/04_法医开局，验尸发现女明星男儿身_7698098514349280280.txt",
+  "chapter_coverage": 1
+}
