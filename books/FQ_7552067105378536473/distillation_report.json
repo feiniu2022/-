@@ -69,5 +69,8 @@
   ],
   "status": "needs_review",
   "review_reason": "Duplicate chapter numbers and missing chapter 263 require independent verification; all physical headings were indexed but normalized chapter continuity is unresolved.",
-  "needs_review": true
+  "needs_review": true,
+  "chapter_coverage_physical": 1,
+  "chapter_coverage_normalized": 0.9978165938864629,
+  "normalized_source_coverage": 0.9978165938864629
 }
