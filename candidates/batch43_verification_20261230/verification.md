@@ -19,7 +19,7 @@
 | 唯一章节号 | 2992 |
 | 阶段卡 | 102 |
 | 章节卡 | 2799 |
-| 标准文件齐全 | 1 |
+| 标准文件齐全 | 3 |
 | needs_review | 5 |
 | training_eligible=true | 0 |
 
@@ -30,7 +30,7 @@
 | FQ_7615608355507145753 | 629/623 | 1.0 / unique 0.990461 | 21 | 匹配 | 15/15 | needs_review：6组重复章节号；629条核验全needs_review |
 | FQ_7617874343200050238 | 799/799 | 1.0 | 27 | 匹配 | 15/15 | needs_review：799条核验全为 needs_revision |
 | FQ_7623236326292212761 | 573/573 | 1.0 | 20 | 匹配 | 14/15 | needs_review：缺chapter_verifications |
-| FQ_7623384483550465049 | 238/238 | 1.0 | 8 | 匹配 | 7/15 | needs_review：缺 8个标准文件；CSV237/header238 |
+| FQ_7623384483550465049 | 238/238 | 1.0 | 8 | 匹配 | 15/15 | needs_review：238条核验全needs_review；CSV237/header238且标题冲突 |
 | FQ_7623581376586976281 | 759/759 | 1.0 | 26 | 匹配 | 14/15 | structural pass pending semantic；缺chapter_verifications |
 
 ## 关键问题
