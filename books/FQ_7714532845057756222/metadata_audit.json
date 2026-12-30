@@ -1,0 +1,35 @@
+{
+  "book_id": "FQ_7714532845057756222",
+  "catalog_title": "大明：进京赶考，朱元璋竟是我哥",
+  "source_title": "大明：进京赶考，朱元璋竟是我哥",
+  "author": "我是大魔王哼哼",
+  "catalog_source": "authorized-source-catalog",
+  "declared_chapters_csv": 114,
+  "declared_chapters_header": 114,
+  "parsed_chapters": 115,
+  "processed_chapters": 115,
+  "failed_chapters": 0,
+  "skipped_chapters": 0,
+  "declared_chars": 497085,
+  "measured_chars": 592446,
+  "non_whitespace_chars": 503525,
+  "character_count_method_conflict": true,
+  "metadata_conflicts": [
+    {
+      "type": "catalog_chapter_count_outdated",
+      "declared": 114,
+      "parsed": 115
+    }
+  ],
+  "source_completion": "serial_snapshot",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "source_path": "fulltext/history_历史古代/04_大明：进京赶考，朱元璋竟是我哥_7714532845057756222.txt",
+    "source_ref": "main",
+    "source_blob_sha": "aa51c3add2a6a08c0911d6e41a0d1a8043d441fb"
+  },
+  "training_eligible": false,
+  "status": "completed_with_metadata_note_structural_only",
+  "semantic_status": "not_run",
+  "human_approved": false
+}
