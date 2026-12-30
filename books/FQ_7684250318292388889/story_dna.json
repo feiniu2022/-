@@ -1,0 +1,47 @@
+{
+  "book_id": "FQ_7684250318292388889",
+  "title": "末世死考：开局天使魅魔三选一",
+  "source_title": "序列求生：开局SSSSS级天赋",
+  "source_sha": "8af8e7086b8d2e2ef4b1be4c935d16a2d86631ab",
+  "source_completion": "serial_snapshot",
+  "core_premise": "末世死考/模拟选择驱动的生存成长（抽象候选，待语义核验）",
+  "reader_promise": [
+    "高风险选择",
+    "模拟试错",
+    "能力成长",
+    "诡异末世生存"
+  ],
+  "world_rules": [
+    "死考提供多选题与生存结果",
+    "模拟结果可辅助选择",
+    "序列/超凡能力体系"
+  ],
+  "protagonist_arc": "从考奴到更高阶超凡者的成长弧线（不得推断未公开终局）",
+  "escalation_ladder": [
+    "个体生存",
+    "队伍与资源",
+    "超凡组织",
+    "诡异/神性威胁"
+  ],
+  "payoff_patterns": [
+    "选择—试错—回档/优化—收益"
+  ],
+  "information_rules": {
+    "author_visible": "完整源文件结构",
+    "reader_visible": "截至章节边界",
+    "character_visible": "按章节内证据",
+    "future_reveal_blocked": true
+  },
+  "style_rules": [
+    "轻快吐槽",
+    "系统提示节奏",
+    "高频危机与选择"
+  ],
+  "failure_patterns": [
+    "待独立核验"
+  ],
+  "source_coverage": 1,
+  "confidence": 0.35,
+  "semantic_status": "not_run",
+  "training_eligible": false
+}
