@@ -1,0 +1,36 @@
+{
+  "book_id": "FQ_7678270580621052953",
+  "catalog_title": "我，许仙，誓要成仙！",
+  "source_title": "我，许仙，誓要成仙！",
+  "author": "旧衣柜里深呼吸",
+  "declared_chapters_csv": 109,
+  "declared_chapters_header": 109,
+  "parsed_chapters": 109,
+  "processed_chapters": 109,
+  "failed_chapters": 0,
+  "skipped_chapters": 0,
+  "declared_chars": 309194,
+  "measured_chars": 369969,
+  "non_whitespace_chars": 315433,
+  "metadata_conflicts": [
+    {
+      "type": "character_count_method_conflict",
+      "source_a": "header declared_chars=309194",
+      "source_b": "measured_chars=369969/non_whitespace_chars=315433",
+      "description": "声明字数与UTF-16字符计数、非空白计数口径不同；不影响章节边界，保留三种统计。",
+      "severity": "low",
+      "status": "needs_review",
+      "resolution": null
+    }
+  ],
+  "source_completion": "serial_snapshot",
+  "source_blob_sha": "f093a88935fc627ed838d94d8845f701dd43da0b",
+  "chapter_coverage": 1,
+  "training_eligible": false,
+  "status": "needs_review",
+  "independent_verification": "needs_review",
+  "rights_status": "source_license_requires_review",
+  "parser_version": "heading_regex_v2",
+  "prompt_version": "distill-v1.0-structural",
+  "schema_revision": "batch47-verifier-fix-1"
+}
