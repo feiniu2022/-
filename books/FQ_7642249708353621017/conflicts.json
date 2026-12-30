@@ -1,0 +1,44 @@
+{
+  "book_id": "FQ_7642249708353621017",
+  "status": "needs_review",
+  "items": [
+    {
+      "conflict_id": "FQ_7642249708353621017_CONFLICT_001",
+      "conflict_type": "title_conflict",
+      "source_a": "catalog_or_header",
+      "source_b": "parsed_source",
+      "description": "CSV/catalog title differs from TXT header title; same source book_id and content snapshot retained.",
+      "severity": "medium",
+      "status": "needs_review",
+      "resolution": "treat_as_confirmed_alias_pending_independent_verification"
+    },
+    {
+      "conflict_id": "FQ_7642249708353621017_CONFLICT_002",
+      "conflict_type": "catalog_chapter_count_outdated",
+      "source_a": "catalog_or_header",
+      "source_b": "parsed_source",
+      "description": "CSV declaration differs from TXT header and parsed heading count.",
+      "severity": "medium",
+      "status": "needs_review",
+      "resolution": "use parsed_chapters=505; retain declared values"
+    },
+    {
+      "conflict_id": "FQ_7642249708353621017_CONFLICT_003",
+      "conflict_type": "character_count_method_conflict",
+      "source_a": "catalog_or_header",
+      "source_b": "parsed_source",
+      "description": "Declared/header/UTF-8 text lengths differ.",
+      "severity": "medium",
+      "status": "needs_review",
+      "resolution": "retain all fields"
+    }
+  ],
+  "source_refs": [
+    {
+      "repository": "feiniu2022/fanqie-novel-fulltext",
+      "path": "fulltext/female_ancient_古风世情/09_侯府庶女黑莲花，满京权贵争着宠_7642249708353621017.txt",
+      "ref": "main",
+      "blob_sha": "7e57382c1e4813c308c628f41411636a1531abd7"
+    }
+  ]
+}
