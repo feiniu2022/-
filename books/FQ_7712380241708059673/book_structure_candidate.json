@@ -1,0 +1,52 @@
+{
+  "book_id": "FQ_7712380241708059673",
+  "source_identity": {
+    "catalog_title": "年代：每日盲盒，下乡前的一把火",
+    "source_title": "年代：每日盲盒，下乡前的一把火",
+    "author": "琉璃冰皇",
+    "source_blob_sha": "720098fd2746f2790d2ea4b0418e580f40b3685f"
+  },
+  "structural_summary": {
+    "stage_count": 3,
+    "chapter_count": 70,
+    "chapter_title_indexed": true,
+    "chapter_cards_mode": "structural_index_only",
+    "continuity": "pass",
+    "missing_count": 0,
+    "duplicate_group_count": 0,
+    "metadata_conflicts": [
+      {
+        "type": "character_count_method_conflict",
+        "header_chars": 156465,
+        "csv_chars": 182947,
+        "measured_chars": 182947,
+        "impact": "metadata-only; chapter boundaries continuous"
+      }
+    ]
+  },
+  "story_dna": {
+    "genre": "年代/都市种田",
+    "reader_promise": null,
+    "core_conflict": null,
+    "protagonist_arc": null,
+    "world_rules": null,
+    "escalation_path": [],
+    "payoff_patterns": [],
+    "information_rules": [],
+    "failure_patterns": [],
+    "status": "not_semantically_distilled"
+  },
+  "review": {
+    "source_grounded_primary_count": 0,
+    "independently_verified_count": 0,
+    "human_approved_count": 0,
+    "training_eligible": false
+  },
+  "status": "completed_structural_needs_model_review",
+  "provenance": [
+    "Parsed from source blob 720098fd2746f2790d2ea4b0418e580f40b3685f on main.",
+    "No model call was made by this pass.",
+    "TXT header chars conflicts with download_summary.csv chars; metadata only.",
+    "Source is serial snapshot; final ending not inferred."
+  ]
+}
