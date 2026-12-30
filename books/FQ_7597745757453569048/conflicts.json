@@ -1,0 +1,46 @@
+{
+  "book_id": "FQ_7597745757453569048",
+  "source_blob_sha": "32b716597ddd35d8ac01ce886c3dda574e0cba2e",
+  "conflicts": [
+    {
+      "conflict_id": "FQ_7597745757453569048_CONFLICT_001",
+      "type": "duplicate_chapter_number",
+      "chapter_no": 1,
+      "details": {
+        "chapter_no": 1,
+        "titles": [
+          "第1章 学历真的代表一切吗？",
+          "第001章 关于读书无用论说明"
+        ]
+      },
+      "status": "needs_review"
+    },
+    {
+      "conflict_id": "FQ_7597745757453569048_CONFLICT_002",
+      "type": "duplicate_chapter_number",
+      "chapter_no": 52,
+      "details": {
+        "chapter_no": 52,
+        "titles": [
+          "第52章 开除决定",
+          "第52章 自有大儒为你辩经"
+        ]
+      },
+      "status": "needs_review"
+    },
+    {
+      "conflict_id": "FQ_7597745757453569048_CONFLICT_003",
+      "type": "duplicate_chapter_number",
+      "chapter_no": 184,
+      "details": {
+        "chapter_no": 184,
+        "titles": [
+          "第184章 人情世故",
+          "第184章 秘书"
+        ]
+      },
+      "status": "needs_review"
+    }
+  ],
+  "status": "needs_review"
+}
