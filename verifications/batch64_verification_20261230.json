@@ -12,16 +12,17 @@
     "books": 5,
     "physical_chapters_processed": 469,
     "chapter_cards_declared": 469,
-    "chapter_card_files_or_rows_observed": 462,
+    "chapter_card_files_or_rows_observed": 468,
     "chapter_verification_declared": 469,
-    "chapter_verification_files_or_rows_observed": 462,
+    "chapter_verification_files_or_rows_observed": 468,
     "failed_chapters": 0,
     "source_sha_matches": 5,
     "source_coverage_reported_1": 5,
     "books_needing_review": 4,
     "books_with_metadata_note": 1,
     "blocked_books": 2,
-    "structural_only_books": 5
+    "structural_only_books": 5,
+    "note": "报告声明469；实际章卡/核验文件或JSONL行合计468，差额来自书01缺失第61章"
   },
   "books": [
     {
