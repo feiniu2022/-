@@ -1,0 +1,46 @@
+{
+  "book_id": "FQ_7710628395171712024",
+  "title": "中奖5亿回县城，人送绰号西门庆",
+  "author": "拉轰的大表哥",
+  "catalog_title": "中奖5亿回县城，人送绰号西门庆",
+  "source_title": "中奖5亿回县城，人送绰号西门庆",
+  "source_path": "fulltext/new_urban_daily_都市日常/03_中奖5亿回县城，人送绰号西门庆_7710628395171712024.txt",
+  "source_blob_sha": "46f10642b3620121d2c577e5c8b674909e880492",
+  "declared_chapters_csv": 89,
+  "declared_chapters_header": 92,
+  "parsed_chapters": 92,
+  "processed_chapters": 92,
+  "failed_chapters": 0,
+  "skipped_chapters": 0,
+  "duplicate_chapters": 0,
+  "missing_chapters": 0,
+  "declared_chars_csv": 247447,
+  "declared_chars_header": 205966,
+  "measured_chars": 247447,
+  "non_whitespace_chars": 211796,
+  "metadata_conflicts": [
+    {
+      "type": "catalog_chapter_count_outdated",
+      "declared_chapters_csv": 89,
+      "declared_chapters_header": 92,
+      "parsed_chapters": 92,
+      "status": "resolved_for_processing",
+      "resolution": "正文严格章节解析为92；保留CSV旧值89"
+    },
+    {
+      "type": "character_count_method_conflict",
+      "declared_chars_header": 205966,
+      "declared_chars_csv": 247447,
+      "measured_chars": 247447,
+      "status": "needs_review",
+      "resolution": "分别保留header/CSV/measured，不覆盖"
+    }
+  ],
+  "source_completion": "serial_snapshot",
+  "source_read_coverage": 1,
+  "rights_status": "source_license_claim_not_independently_verified",
+  "training_eligible": false,
+  "status": "completed_with_metadata_note",
+  "semantic_status": "not_run",
+  "prompt_version": "batch31-structural-v1"
+}
