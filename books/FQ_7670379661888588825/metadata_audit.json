@@ -1,0 +1,49 @@
+{
+  "book_id": "FQ_7670379661888588825",
+  "catalog_title": "听懂兽语，我把残疾夫君养成首辅",
+  "source_title": "两个小苦瓜翻身记",
+  "author": "黄豆生芽",
+  "declared_chapters_csv": 313,
+  "downloaded_chapters": 319,
+  "parsed_chapters": 319,
+  "processed_chapters": 319,
+  "failed_chapters": 0,
+  "skipped_chapters": 0,
+  "declared_chars": 696178,
+  "measured_chars": 798529,
+  "non_whitespace_chars": 713353,
+  "metadata_conflicts": [
+    {
+      "type": "title_conflict",
+      "catalog_title": "听懂兽语，我把残疾夫君养成首辅",
+      "source_title": "两个小苦瓜翻身记",
+      "status": "needs_review"
+    },
+    {
+      "type": "catalog_chapter_count_outdated",
+      "declared_chapters": 313,
+      "downloaded_chapters": 319,
+      "parsed_chapters": 319,
+      "status": "needs_review"
+    },
+    {
+      "type": "character_count_method_conflict",
+      "declared_chars": 696178,
+      "measured_chars": 798529,
+      "non_whitespace_chars": 713353,
+      "status": "needs_review"
+    }
+  ],
+  "source_completion": "serial_snapshot",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "path": "fulltext/female_farming_种田/03_听懂兽语，我把残疾夫君养成首辅_7670379661888588825.txt",
+    "ref": "main",
+    "blob_sha": "9c429f87c4bbb7d0802f01c1c52287eabdb544e7"
+  },
+  "source_coverage": 1,
+  "semantic_verification": "pending",
+  "training_eligible": false,
+  "status": "completed_with_metadata_note",
+  "generated_at": "2026-12-30T00:00:00Z"
+}
