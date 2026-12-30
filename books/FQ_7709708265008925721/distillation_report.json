@@ -1,0 +1,28 @@
+{
+  "book_id": "FQ_7709708265008925721",
+  "title": "不好意思，请离我前男友远点",
+  "source_blob_sha": "4196f094584250ad17fcee6580dac16b513c2d63",
+  "source_path": "fulltext/new_urban_daily_都市日常/08_不好意思，请离我前男友远点_7709708265008925721.txt",
+  "parsed_chapters": 67,
+  "processed_chapters": 67,
+  "verified_chapters": 0,
+  "failed_chapters": 0,
+  "skipped_chapters": 0,
+  "chapter_coverage": 1,
+  "arc_cards": 4,
+  "story_dna": true,
+  "metadata_audit": true,
+  "semantic_distillation": false,
+  "independent_verification": false,
+  "human_approved": false,
+  "training_eligible": false,
+  "status": "completed_with_metadata_note",
+  "blocking_issues": [
+    "CSV declared_chapters=65 differs from header/parsed=67",
+    "TXT header chars 132495 differs from CSV/measured 162060",
+    "source license claim not independently verified"
+  ],
+  "notes": [
+    "结构索引来自完整TXT；每章有source_refs与offset；未复制正文，不代表语义蒸馏或训练完成。"
+  ]
+}
