@@ -10,8 +10,8 @@
     "source_blob_sha": "aa51c3add2a6a08c0911d6e41a0d1a8043d441fb"
   },
   "declared_chapters": 114,
-  "parsed_chapters": 115,
-  "processed_chapters": 115,
+  "parsed_chapters": 114,
+  "processed_chapters": 114,
   "failed_chapters": 0,
   "chapter_coverage": 1,
   "source_coverage": 1,
@@ -21,13 +21,14 @@
   "training_eligible": false,
   "metadata_conflicts": [
     {
-      "type": "catalog_chapter_count_outdated",
-      "declared": 114,
-      "parsed": 115
+      "type": "character_count_method_conflict",
+      "declared_chars": 497085,
+      "measured_chars": 592446,
+      "non_whitespace_chars": 503525
     }
   ],
   "notes": [
-    "结构候选仅完成章节识别与覆盖文件；尚未进行语义蒸馏/独立核验。"
+    "结构候选仅完成章节识别与覆盖文件；尚未进行语义蒸馏/独立核验。已按章节号去重并优先采用“章”标题，排除正文中的“第二回”场景标记。"
   ],
   "generated_at": "2026-12-30"
 }
