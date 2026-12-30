@@ -1,0 +1,44 @@
+{
+  "book_id": "FQ_7706181882047630398",
+  "catalog_title": "洪荒：三清法则证道，鸿钧他慌了",
+  "source_title": "洪荒：三清法则证道，鸿钧他慌了",
+  "source_author": "直行的小螃蟹",
+  "declared_chapters_csv": 121,
+  "declared_chapters_header": 124,
+  "parsed_chapters": 124,
+  "processed_chapters": 124,
+  "unique_chapters": 124,
+  "failed_chapters": 0,
+  "skipped_chapters": 0,
+  "duplicate_chapter_numbers": [],
+  "missing_chapter_numbers": [],
+  "declared_chars_csv": 310147,
+  "declared_chars_header": 264828,
+  "measured_chars_utf16": 310147,
+  "measured_chars_codepoints": 310147,
+  "non_whitespace_chars": 272375,
+  "source_blob_sha": "bc0dd0a93e32447409385b0c8ab8dcf813311b85",
+  "source_path": "fulltext/new_oriental_东方玄幻/05_洪荒：三清法则证道，鸿钧他慌了_7706181882047630398.txt",
+  "source_completion": "serial_snapshot",
+  "metadata_conflicts": [
+    {
+      "type": "catalog_chapter_count_outdated",
+      "declared_csv": 121,
+      "declared_header": 124,
+      "parsed": 124,
+      "description": "CSV章节数低于TXT头和正文严格解析数量。"
+    },
+    {
+      "type": "character_count_method_conflict",
+      "declared_csv": 310147,
+      "declared_header": 264828,
+      "measured_chars_utf16": 310147,
+      "description": "CSV、TXT头与实际字符统计口径不同。"
+    }
+  ],
+  "training_eligible": false,
+  "rights_status": "source_license_requires_review",
+  "status": "completed_with_metadata_note",
+  "semantic_status": "not_run",
+  "source_coverage": 1
+}
