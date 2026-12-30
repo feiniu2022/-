@@ -1,0 +1,26 @@
+{
+  "book_id": "FQ_7674518021515267134",
+  "title": "穿越春秋：公子夺我为姬",
+  "source_blob_sha": "66e4874ebdaeaca3fd6f296a0930b3df8a4a275d",
+  "source_path": "fulltext/female_ancient_古风世情/06_穿越春秋：公子夺我为姬_7674518021515267134.txt",
+  "processed_chapters": 182,
+  "parsed_chapters": 182,
+  "failed_chapters": 0,
+  "chapter_coverage": 1,
+  "chapter_cards": 182,
+  "verification_status": "pending",
+  "verification_pending": 182,
+  "arc_cards": 7,
+  "source_completion": "serial_snapshot",
+  "metadata_conflicts": [
+    "catalog_chapter_count_outdated: CSV declared 180 vs downloaded/header/parsed 182",
+    "downloaded_vs_declared: downloaded 182 vs CSV 180",
+    "character_count_method_conflict: header 字数 310411 vs measured UTF-16 code-unit length 359281"
+  ],
+  "training_eligible": false,
+  "semantic_status": "not_run",
+  "human_approved": false,
+  "status": "completed_with_metadata_note",
+  "output_files": 15,
+  "generated_at": "2026-12-30T00:00:00Z"
+}
