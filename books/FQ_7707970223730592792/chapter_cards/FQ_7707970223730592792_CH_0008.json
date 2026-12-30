@@ -1,0 +1,48 @@
+{
+  "book_id": "FQ_7707970223730592792",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "path": "fulltext/new_spirit_悬疑灵异/09_包青天_7707970223730592792.txt",
+    "blob_sha": "a10cda9b8e97f6187f0d470bf247c759dcaf6ac1"
+  },
+  "prompt_version": "structural-index-v1",
+  "distillation_mode": "structural_index_only",
+  "semantic_model_reviewed": false,
+  "training_eligible": false,
+  "visibility": "reader_visible",
+  "confidence": 0.95,
+  "chapter_id": "FQ_7707970223730592792_CH_0008",
+  "chapter_no": 8,
+  "chapter_title": "朝堂风暴",
+  "source_refs": [
+    {
+      "path": "fulltext/new_spirit_悬疑灵异/09_包青天_7707970223730592792.txt",
+      "blob_sha": "a10cda9b8e97f6187f0d470bf247c759dcaf6ac1",
+      "start_offset": 15602,
+      "end_offset": 18278,
+      "char_count": 2676
+    }
+  ],
+  "chapter_start_state": null,
+  "chapter_goal": null,
+  "protagonist_desire": null,
+  "protagonist_choice": null,
+  "obstacle": null,
+  "opposing_force": null,
+  "actions": [],
+  "reactions": [],
+  "turning_point": null,
+  "gain": null,
+  "cost": null,
+  "relationship_changes": [],
+  "information_changes": [],
+  "character_state_changes": [],
+  "foreshadowing_created": [],
+  "foreshadowing_resolved": [],
+  "world_rules_used": [],
+  "ending_change": null,
+  "next_pressure": null,
+  "unresolved_questions": [],
+  "extraction_status": "pending_semantic_review",
+  "notes": "仅完成章节识别/边界与结构索引；未调用语义蒸馏模型，避免把未核验推断写入正式资产。"
+}
