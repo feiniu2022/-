@@ -1,0 +1,26 @@
+{
+  "book_id": "FQ_7712275865886788633",
+  "title": "盗墓：从日军地堡下挖出邪墓说起",
+  "author": "七言先生",
+  "genre": "悬疑灵异",
+  "source_completion": "serial_snapshot",
+  "reader_promise": "东北土匪在日军地堡与古墓谜局中求生并逐步揭开秘密（简介抽象）",
+  "core_premise": "1938年东北背景下，土匪小队被迫进入危险古墓调查失踪事件，遭遇日军秘密研究与超自然威胁（结构抽象）",
+  "chapters": 71,
+  "arcs": 8,
+  "source_coverage": 1,
+  "semantic_status": "not_run",
+  "training_eligible": false,
+  "source_refs": [
+    {
+      "path": "fulltext/new_spirit_悬疑灵异/06_盗墓：从日军地堡下挖出邪墓说起_7712275865886788633.txt",
+      "sha": "b23dbccceaa8f4673c1dff73a35ac4b54034b480"
+    }
+  ],
+  "notes": [
+    "仅结构索引候选",
+    "未推断连载最终结局",
+    "未复制原文长段",
+    "章节正文未经过语义模型蒸馏"
+  ]
+}
