@@ -1,0 +1,33 @@
+{
+  "book_id": "FQ_7706821572236938302",
+  "title": "有丧尸请保持安静",
+  "source_sha": "275daa1c772027d294cd74082c47ae9c2bafcc3c",
+  "source_path": "fulltext/new_science_科幻末世/01_有丧尸请保持安静_7706821572236938302.txt",
+  "source_completion": "serial_snapshot",
+  "parsed_chapters": 136,
+  "processed_chapters": 136,
+  "failed_chapters": 0,
+  "source_coverage": 1,
+  "chapter_cards": 136,
+  "arc_cards": 7,
+  "semantic_verified_chapters": 0,
+  "conflicts": [
+    {
+      "type": "catalog_chapter_count_outdated",
+      "declared": 133,
+      "parsed": 136,
+      "resolution": "正文实际章节数为136，保留目录声明"
+    },
+    {
+      "type": "character_count_method_conflict",
+      "declared_chars_csv": 353767,
+      "declared_chars_header": 302090,
+      "resolution": "保留CSV与TXT头值；measured_chars按抓取内容计算"
+    }
+  ],
+  "training_eligible": false,
+  "status": "completed_with_metadata_note_structural_only",
+  "notes": [
+    "结构索引与元数据审计已完成；未进行模型语义蒸馏/独立核验，不得进入训练库。"
+  ]
+}
