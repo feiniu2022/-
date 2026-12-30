@@ -1,0 +1,29 @@
+{
+  "book_id": "FQ_7695401568027298878",
+  "entities": [
+    {
+      "character_id": "江凡",
+      "name": "江凡",
+      "role": "protagonist",
+      "source_refs": [
+        "FQ_7695401568027298878_CH_0001"
+      ],
+      "confidence": 0.92,
+      "goals": [
+        "生存",
+        "复仇",
+        "在下乡后获得生活资源"
+      ],
+      "fears": [],
+      "misbeliefs": [],
+      "abilities": [
+        "空间/异能（简介候选）"
+      ],
+      "limitations": [],
+      "knowledge_scope": "按章节核验",
+      "state_changes": []
+    }
+  ],
+  "status": "structural_candidate",
+  "training_eligible": false
+}
