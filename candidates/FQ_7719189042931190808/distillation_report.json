@@ -1,0 +1,46 @@
+{
+  "book_id": "FQ_7719189042931190808",
+  "title": "首尔1979：从兵变到远东之王",
+  "status": "completed_with_metadata_note",
+  "semantic_status": "not_run",
+  "training_eligible": false,
+  "source_blob_sha": "883e2304e35c60b848cc11977c4222ced94cfc7b",
+  "parsed_chapters": 50,
+  "processed_chapters": 50,
+  "failed_chapters": 0,
+  "source_coverage": 1,
+  "arc_count": 5,
+  "metadata_conflict_count": 3,
+  "metadata_conflicts": [
+    {
+      "type": "catalog_chapter_count_outdated",
+      "declared_chapters_csv": 45,
+      "declared_chapters_header": 50,
+      "parsed_chapters": 50,
+      "description": "CSV total_chapters=45 differs from TXT header and strict parser count 50; use parsed count 50 while retaining declared values."
+    },
+    {
+      "type": "character_count_method_conflict",
+      "declared_chars_csv": 190906,
+      "declared_chars_header": 171784,
+      "measured_chars_utf16": 190906,
+      "non_whitespace_chars": 174782,
+      "description": "CSV chars matches measured UTF-16 length, while TXT header declares 171784; retain all fields."
+    },
+    {
+      "type": "serial_snapshot",
+      "description": "TXT header marks status=连载; no final outcome inferred."
+    }
+  ],
+  "outputs": [
+    "book_manifest.json",
+    "chapter_manifest.jsonl",
+    "chapter_cards/",
+    "arc_cards.json",
+    "story_dna.json",
+    "metadata_audit.json",
+    "distillation_report.json",
+    "README.md"
+  ],
+  "verification_status": "pending_independent_verification"
+}
