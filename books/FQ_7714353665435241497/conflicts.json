@@ -1,0 +1,15 @@
+{
+  "book_id": "FQ_7714353665435241497",
+  "conflicts": [
+    {
+      "conflict_id": "FQ_7714353665435241497_CONFLICT_001",
+      "conflict_type": "character_count_method_conflict",
+      "source_a": "TXT header",
+      "source_b": "measured/parser",
+      "description": "正文头部声明字数与UTF-8文本字符计数不同，保留两者，不据此判定缺章",
+      "severity": "low",
+      "status": "needs_review",
+      "resolution": null
+    }
+  ]
+}
