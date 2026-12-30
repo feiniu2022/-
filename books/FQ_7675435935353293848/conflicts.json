@@ -1,0 +1,16 @@
+{
+  "book_id": "FQ_7675435935353293848",
+  "conflicts": [
+    {
+      "conflict_id": "FQ_7675435935353293848_META_001",
+      "conflict_type": "declared_chars_vs_measured_chars",
+      "source_a": "catalog/header",
+      "source_b": "parsed_source",
+      "description": "declared_chars_vs_measured_chars: header 410264 vs measured 506262",
+      "severity": "medium",
+      "status": "needs_review",
+      "resolution": null
+    }
+  ],
+  "status": "needs_review"
+}
