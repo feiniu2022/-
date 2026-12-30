@@ -201,11 +201,9 @@
     }
   ],
   "required_repairs": [
-    "补齐所有缺失标准文件，并让manifest的output_files与实际文件一致。",
     "对书04修正章节号冲突并把缺失/重复记录写入metadata_audit。",
-    "为书02补metadata_audit并统一JSON/JSONL顶层book_id、source_blob_sha、training_eligible字段。",
-    "为书03从distillation_workspace迁移或复制正式manifest、核验和辅助结构文件，禁止报告虚列标准文件。",
-    "为书05补chapter_verifications和style_profile。",
-    "完成独立语义核验与人工批准前，所有training_eligible保持false。"
+    "对5本完成真正的独立语义核验；当前章卡多为结构候选或needs_review。",
+    "保持training_eligible=false，直到独立语义核验和人工批准完成。",
+    "同步书05 manifest内last_updated_commit字段，确保与最终HEAD一致。"
   ]
 }
