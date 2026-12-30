@@ -1,0 +1,21 @@
+{
+  "book_id": "FQ_7289383132648705082",
+  "catalog_title": "何不同舟渡",
+  "source_title": "何不同舟渡",
+  "author": "羡鱼珂",
+  "declared_chapters_csv": 150,
+  "declared_chapters_header": 150,
+  "parsed_chapters": 146,
+  "processed_chapters": 146,
+  "failed_chapters": 0,
+  "declared_chars": 483628,
+  "measured_chars": 536654,
+  "non_whitespace_chars": 484839,
+  "metadata_conflicts": [
+    "parsed 146 vs declared 150",
+    "missing chapters 147,148,149,150"
+  ],
+  "source_completion": "complete_snapshot",
+  "training_eligible": false,
+  "status": "needs_review"
+}

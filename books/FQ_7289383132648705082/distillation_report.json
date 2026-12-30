@@ -1,0 +1,22 @@
+{
+  "book_id": "FQ_7289383132648705082",
+  "status": "needs_review",
+  "source_blob_sha": "70e41a0b5cf4ce3817a86384710637e6c9124cb9",
+  "physical_chapters": 146,
+  "processed_chapters": 146,
+  "failed_chapters": 0,
+  "duplicate_chapters": 0,
+  "missing_chapters": [
+    147,
+    148,
+    149,
+    150
+  ],
+  "arc_count": 5,
+  "source_coverage": 0.9733333333333334,
+  "semantic_verified": false,
+  "human_approved": false,
+  "training_eligible": false,
+  "method": "structural-index-only",
+  "next_action": "独立语义核验"
+}
