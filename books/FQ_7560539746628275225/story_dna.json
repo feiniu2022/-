@@ -1,0 +1,46 @@
+{
+  "book_id": "FQ_7560539746628275225",
+  "title": "九叔：龙虎山天师，请雷祖降临",
+  "source_completion": "serial_snapshot",
+  "training_eligible": false,
+  "core_premise": "龙虎山天师府弟子在融合道法与异人世界中应对遇袭、师门追查及地方灵异冲突。",
+  "reader_promise": "道法能力成长、师门势力介入与灵异案件推进交织。",
+  "protagonist_initial_state": "龙虎山天师府二代弟子张玄鼎，掌握雷祖咒、五雷正法等设定能力。",
+  "protagonist_terminal_state": null,
+  "main_conflict": "主角遇袭事件及其背后的势力，与龙虎山天师府、地方道门和灵异事件的持续冲突。",
+  "world_rules": [
+    "龙虎山天师府及异人体系",
+    "符咒/雷法/法器作为能力与冲突媒介"
+  ],
+  "escalation_ladder": [
+    "个人遇袭",
+    "师门调查",
+    "地方道门与异人交涉",
+    "更高层灵异冲突"
+  ],
+  "character_arcs": [],
+  "relationship_network": [],
+  "timeline_ref": "timelines/FQ_7560539746628275225/timeline.json",
+  "foreshadowing_ref": "foreshadowing/FQ_7560539746628275225/foreshadowing.json",
+  "conflict_ref": "conflicts/FQ_7560539746628275225/conflicts.json",
+  "payoff_patterns": [],
+  "chapter_progression_patterns": [
+    "章节以事件标题推进；需语义复核后归纳"
+  ],
+  "chapter_hook_patterns": [
+    "未执行语义核验"
+  ],
+  "failure_patterns": [
+    "当前仅结构索引，不能据此判断正文质量"
+  ],
+  "generalizable_rules": [],
+  "source_refs": [
+    "fulltext/new_spirit_悬疑灵异/04_九叔：龙虎山天师，请雷祖降临_7560539746628275225.txt#header",
+    "FQ_7560539746628275225_CH_0001",
+    "FQ_7560539746628275225_CH_0002",
+    "FQ_7560539746628275225_CH_0003"
+  ],
+  "source_coverage": 1,
+  "confidence": 0.35,
+  "distillation_mode": "structural_index_only"
+}
