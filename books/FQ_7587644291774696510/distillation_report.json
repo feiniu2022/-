@@ -1,0 +1,27 @@
+{
+  "book_id": "FQ_7587644291774696510",
+  "status": "needs_review_structural_only",
+  "physical_chapters": 1374,
+  "unique_chapters": 1372,
+  "processed_chapters": 1372,
+  "failed_chapters": 0,
+  "missing_chapter_numbers": [
+    273,
+    939,
+    970,
+    1200,
+    1233,
+    1266
+  ],
+  "duplicate_chapter_numbers": [
+    944,
+    1120
+  ],
+  "arcs": 46,
+  "semantic_status": "not_run",
+  "independent_verification": false,
+  "human_approval": false,
+  "training_eligible": false,
+  "source_blob_sha": "69eaaf92a866523893c5a8c079dc38508e370113",
+  "output_policy": "structure_only_no_raw_prose"
+}
