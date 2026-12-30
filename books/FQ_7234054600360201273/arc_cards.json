@@ -1,0 +1,619 @@
+{
+  "book_id": "FQ_7234054600360201273",
+  "arcs": [
+    {
+      "arc_id": "FQ_7234054600360201273_ARC_001",
+      "book_id": "FQ_7234054600360201273",
+      "chapter_refs": [
+        "FQ_7234054600360201273_CH_0001",
+        "FQ_7234054600360201273_CH_0002",
+        "FQ_7234054600360201273_CH_0003",
+        "FQ_7234054600360201273_CH_0004",
+        "FQ_7234054600360201273_CH_0005",
+        "FQ_7234054600360201273_CH_0006",
+        "FQ_7234054600360201273_CH_0007",
+        "FQ_7234054600360201273_CH_0008",
+        "FQ_7234054600360201273_CH_0009",
+        "FQ_7234054600360201273_CH_0010",
+        "FQ_7234054600360201273_CH_0011",
+        "FQ_7234054600360201273_CH_0012",
+        "FQ_7234054600360201273_CH_0013",
+        "FQ_7234054600360201273_CH_0014",
+        "FQ_7234054600360201273_CH_0015",
+        "FQ_7234054600360201273_CH_0016",
+        "FQ_7234054600360201273_CH_0017",
+        "FQ_7234054600360201273_CH_0018",
+        "FQ_7234054600360201273_CH_0019",
+        "FQ_7234054600360201273_CH_0020"
+      ],
+      "chapter_start": 1,
+      "chapter_end": 20,
+      "arc_goal": null,
+      "main_conflict": null,
+      "opposing_force": null,
+      "protagonist_strategy": null,
+      "turning_points": [],
+      "wins": [],
+      "losses": [],
+      "payoffs": [],
+      "costs": [],
+      "character_changes": [],
+      "relationship_changes": [],
+      "new_rules": [],
+      "unresolved_threads": [],
+      "arc_ending": null,
+      "source_coverage": 1,
+      "candidate_type": "structural_index_only",
+      "semantic_status": "not_run",
+      "training_eligible": false,
+      "source_refs": [
+        {
+          "chapter_id": "FQ_7234054600360201273_CH_0001",
+          "source_blob_sha": "f24e33ab632f6a3ce78ff96d3400ad31646eeea1"
+        },
+        {
+          "chapter_id": "FQ_7234054600360201273_CH_0002",
+          "source_blob_sha": "f24e33ab632f6a3ce78ff96d3400ad31646eeea1"
+        },
+        {
+          "chapter_id": "FQ_7234054600360201273_CH_0003",
+          "source_blob_sha": "f24e33ab632f6a3ce78ff96d3400ad31646eeea1"
+        },
+        {
+          "chapter_id": "FQ_7234054600360201273_CH_0004",
+          "source_blob_sha": "f24e33ab632f6a3ce78ff96d3400ad31646eeea1"
+        },
+        {
+          "chapter_id": "FQ_7234054600360201273_CH_0005",
+          "source_blob_sha": "f24e33ab632f6a3ce78ff96d3400ad31646eeea1"
+        },
+        {
+          "chapter_id": "FQ_7234054600360201273_CH_0006",
+          "source_blob_sha": "f24e33ab632f6a3ce78ff96d3400ad31646eeea1"
+        },
+        {
+          "chapter_id": "FQ_7234054600360201273_CH_0007",
+          "source_blob_sha": "f24e33ab632f6a3ce78ff96d3400ad31646eeea1"
+        },
+        {
+          "chapter_id": "FQ_7234054600360201273_CH_0008",
+          "source_blob_sha": "f24e33ab632f6a3ce78ff96d3400ad31646eeea1"
+        },
+        {
+          "chapter_id": "FQ_7234054600360201273_CH_0009",
+          "source_blob_sha": "f24e33ab632f6a3ce78ff96d3400ad31646eeea1"
+        },
+        {
+          "chapter_id": "FQ_7234054600360201273_CH_0010",
+          "source_blob_sha": "f24e33ab632f6a3ce78ff96d3400ad31646eeea1"
+        },
+        {
+          "chapter_id": "FQ_7234054600360201273_CH_0011",
+          "source_blob_sha": "f24e33ab632f6a3ce78ff96d3400ad31646eeea1"
+        },
+        {
+          "chapter_id": "FQ_7234054600360201273_CH_0012",
+          "source_blob_sha": "f24e33ab632f6a3ce78ff96d3400ad31646eeea1"
+        },
+        {
+          "chapter_id": "FQ_7234054600360201273_CH_0013",
+          "source_blob_sha": "f24e33ab632f6a3ce78ff96d3400ad31646eeea1"
+        },
+        {
+          "chapter_id": "FQ_7234054600360201273_CH_0014",
+          "source_blob_sha": "f24e33ab632f6a3ce78ff96d3400ad31646eeea1"
+        },
+        {
+          "chapter_id": "FQ_7234054600360201273_CH_0015",
+          "source_blob_sha": "f24e33ab632f6a3ce78ff96d3400ad31646eeea1"
+        },
+        {
+          "chapter_id": "FQ_7234054600360201273_CH_0016",
+          "source_blob_sha": "f24e33ab632f6a3ce78ff96d3400ad31646eeea1"
+        },
+        {
+          "chapter_id": "FQ_7234054600360201273_CH_0017",
+          "source_blob_sha": "f24e33ab632f6a3ce78ff96d3400ad31646eeea1"
+        },
+        {
+          "chapter_id": "FQ_7234054600360201273_CH_0018",
+          "source_blob_sha": "f24e33ab632f6a3ce78ff96d3400ad31646eeea1"
+        },
+        {
+          "chapter_id": "FQ_7234054600360201273_CH_0019",
+          "source_blob_sha": "f24e33ab632f6a3ce78ff96d3400ad31646eeea1"
+        },
+        {
+          "chapter_id": "FQ_7234054600360201273_CH_0020",
+          "source_blob_sha": "f24e33ab632f6a3ce78ff96d3400ad31646eeea1"
+        }
+      ]
+    },
+    {
+      "arc_id": "FQ_7234054600360201273_ARC_002",
+      "book_id": "FQ_7234054600360201273",
+      "chapter_refs": [
+        "FQ_7234054600360201273_CH_0021",
+        "FQ_7234054600360201273_CH_0022",
+        "FQ_7234054600360201273_CH_0023",
+        "FQ_7234054600360201273_CH_0024",
+        "FQ_7234054600360201273_CH_0025",
+        "FQ_7234054600360201273_CH_0026",
+        "FQ_7234054600360201273_CH_0027",
+        "FQ_7234054600360201273_CH_0028",
+        "FQ_7234054600360201273_CH_0029",
+        "FQ_7234054600360201273_CH_0030",
+        "FQ_7234054600360201273_CH_0031",
+        "FQ_7234054600360201273_CH_0032",
+        "FQ_7234054600360201273_CH_0033",
+        "FQ_7234054600360201273_CH_0034",
+        "FQ_7234054600360201273_CH_0035",
+        "FQ_7234054600360201273_CH_0036",
+        "FQ_7234054600360201273_CH_0037",
+        "FQ_7234054600360201273_CH_0038",
+        "FQ_7234054600360201273_CH_0039",
+        "FQ_7234054600360201273_CH_0040"
+      ],
+      "chapter_start": 21,
+      "chapter_end": 40,
+      "arc_goal": null,
+      "main_conflict": null,
+      "opposing_force": null,
+      "protagonist_strategy": null,
+      "turning_points": [],
+      "wins": [],
+      "losses": [],
+      "payoffs": [],
+      "costs": [],
+      "character_changes": [],
+      "relationship_changes": [],
+      "new_rules": [],
+      "unresolved_threads": [],
+      "arc_ending": null,
+      "source_coverage": 1,
+      "candidate_type": "structural_index_only",
+      "semantic_status": "not_run",
+      "training_eligible": false,
+      "source_refs": [
+        {
+          "chapter_id": "FQ_7234054600360201273_CH_0021",
+          "source_blob_sha": "f24e33ab632f6a3ce78ff96d3400ad31646eeea1"
+        },
+        {
+          "chapter_id": "FQ_7234054600360201273_CH_0022",
+          "source_blob_sha": "f24e33ab632f6a3ce78ff96d3400ad31646eeea1"
+        },
+        {
+          "chapter_id": "FQ_7234054600360201273_CH_0023",
+          "source_blob_sha": "f24e33ab632f6a3ce78ff96d3400ad31646eeea1"
+        },
+        {
+          "chapter_id": "FQ_7234054600360201273_CH_0024",
+          "source_blob_sha": "f24e33ab632f6a3ce78ff96d3400ad31646eeea1"
+        },
+        {
+          "chapter_id": "FQ_7234054600360201273_CH_0025",
+          "source_blob_sha": "f24e33ab632f6a3ce78ff96d3400ad31646eeea1"
+        },
+        {
+          "chapter_id": "FQ_7234054600360201273_CH_0026",
+          "source_blob_sha": "f24e33ab632f6a3ce78ff96d3400ad31646eeea1"
+        },
+        {
+          "chapter_id": "FQ_7234054600360201273_CH_0027",
+          "source_blob_sha": "f24e33ab632f6a3ce78ff96d3400ad31646eeea1"
+        },
+        {
+          "chapter_id": "FQ_7234054600360201273_CH_0028",
+          "source_blob_sha": "f24e33ab632f6a3ce78ff96d3400ad31646eeea1"
+        },
+        {
+          "chapter_id": "FQ_7234054600360201273_CH_0029",
+          "source_blob_sha": "f24e33ab632f6a3ce78ff96d3400ad31646eeea1"
+        },
+        {
+          "chapter_id": "FQ_7234054600360201273_CH_0030",
+          "source_blob_sha": "f24e33ab632f6a3ce78ff96d3400ad31646eeea1"
+        },
+        {
+          "chapter_id": "FQ_7234054600360201273_CH_0031",
+          "source_blob_sha": "f24e33ab632f6a3ce78ff96d3400ad31646eeea1"
+        },
+        {
+          "chapter_id": "FQ_7234054600360201273_CH_0032",
+          "source_blob_sha": "f24e33ab632f6a3ce78ff96d3400ad31646eeea1"
+        },
+        {
+          "chapter_id": "FQ_7234054600360201273_CH_0033",
+          "source_blob_sha": "f24e33ab632f6a3ce78ff96d3400ad31646eeea1"
+        },
+        {
+          "chapter_id": "FQ_7234054600360201273_CH_0034",
+          "source_blob_sha": "f24e33ab632f6a3ce78ff96d3400ad31646eeea1"
+        },
+        {
+          "chapter_id": "FQ_7234054600360201273_CH_0035",
+          "source_blob_sha": "f24e33ab632f6a3ce78ff96d3400ad31646eeea1"
+        },
+        {
+          "chapter_id": "FQ_7234054600360201273_CH_0036",
+          "source_blob_sha": "f24e33ab632f6a3ce78ff96d3400ad31646eeea1"
+        },
+        {
+          "chapter_id": "FQ_7234054600360201273_CH_0037",
+          "source_blob_sha": "f24e33ab632f6a3ce78ff96d3400ad31646eeea1"
+        },
+        {
+          "chapter_id": "FQ_7234054600360201273_CH_0038",
+          "source_blob_sha": "f24e33ab632f6a3ce78ff96d3400ad31646eeea1"
+        },
+        {
+          "chapter_id": "FQ_7234054600360201273_CH_0039",
+          "source_blob_sha": "f24e33ab632f6a3ce78ff96d3400ad31646eeea1"
+        },
+        {
+          "chapter_id": "FQ_7234054600360201273_CH_0040",
+          "source_blob_sha": "f24e33ab632f6a3ce78ff96d3400ad31646eeea1"
+        }
+      ]
+    },
+    {
+      "arc_id": "FQ_7234054600360201273_ARC_003",
+      "book_id": "FQ_7234054600360201273",
+      "chapter_refs": [
+        "FQ_7234054600360201273_CH_0041",
+        "FQ_7234054600360201273_CH_0042",
+        "FQ_7234054600360201273_CH_0043",
+        "FQ_7234054600360201273_CH_0044",
+        "FQ_7234054600360201273_CH_0045",
+        "FQ_7234054600360201273_CH_0046",
+        "FQ_7234054600360201273_CH_0047",
+        "FQ_7234054600360201273_CH_0048",
+        "FQ_7234054600360201273_CH_0049",
+        "FQ_7234054600360201273_CH_0050",
+        "FQ_7234054600360201273_CH_0051",
+        "FQ_7234054600360201273_CH_0052",
+        "FQ_7234054600360201273_CH_0053",
+        "FQ_7234054600360201273_CH_0054",
+        "FQ_7234054600360201273_CH_0055",
+        "FQ_7234054600360201273_CH_0056",
+        "FQ_7234054600360201273_CH_0057",
+        "FQ_7234054600360201273_CH_0058",
+        "FQ_7234054600360201273_CH_0059",
+        "FQ_7234054600360201273_CH_0060"
+      ],
+      "chapter_start": 41,
+      "chapter_end": 60,
+      "arc_goal": null,
+      "main_conflict": null,
+      "opposing_force": null,
+      "protagonist_strategy": null,
+      "turning_points": [],
+      "wins": [],
+      "losses": [],
+      "payoffs": [],
+      "costs": [],
+      "character_changes": [],
+      "relationship_changes": [],
+      "new_rules": [],
+      "unresolved_threads": [],
+      "arc_ending": null,
+      "source_coverage": 1,
+      "candidate_type": "structural_index_only",
+      "semantic_status": "not_run",
+      "training_eligible": false,
+      "source_refs": [
+        {
+          "chapter_id": "FQ_7234054600360201273_CH_0041",
+          "source_blob_sha": "f24e33ab632f6a3ce78ff96d3400ad31646eeea1"
+        },
+        {
+          "chapter_id": "FQ_7234054600360201273_CH_0042",
+          "source_blob_sha": "f24e33ab632f6a3ce78ff96d3400ad31646eeea1"
+        },
+        {
+          "chapter_id": "FQ_7234054600360201273_CH_0043",
+          "source_blob_sha": "f24e33ab632f6a3ce78ff96d3400ad31646eeea1"
+        },
+        {
+          "chapter_id": "FQ_7234054600360201273_CH_0044",
+          "source_blob_sha": "f24e33ab632f6a3ce78ff96d3400ad31646eeea1"
+        },
+        {
+          "chapter_id": "FQ_7234054600360201273_CH_0045",
+          "source_blob_sha": "f24e33ab632f6a3ce78ff96d3400ad31646eeea1"
+        },
+        {
+          "chapter_id": "FQ_7234054600360201273_CH_0046",
+          "source_blob_sha": "f24e33ab632f6a3ce78ff96d3400ad31646eeea1"
+        },
+        {
+          "chapter_id": "FQ_7234054600360201273_CH_0047",
+          "source_blob_sha": "f24e33ab632f6a3ce78ff96d3400ad31646eeea1"
+        },
+        {
+          "chapter_id": "FQ_7234054600360201273_CH_0048",
+          "source_blob_sha": "f24e33ab632f6a3ce78ff96d3400ad31646eeea1"
+        },
+        {
+          "chapter_id": "FQ_7234054600360201273_CH_0049",
+          "source_blob_sha": "f24e33ab632f6a3ce78ff96d3400ad31646eeea1"
+        },
+        {
+          "chapter_id": "FQ_7234054600360201273_CH_0050",
+          "source_blob_sha": "f24e33ab632f6a3ce78ff96d3400ad31646eeea1"
+        },
+        {
+          "chapter_id": "FQ_7234054600360201273_CH_0051",
+          "source_blob_sha": "f24e33ab632f6a3ce78ff96d3400ad31646eeea1"
+        },
+        {
+          "chapter_id": "FQ_7234054600360201273_CH_0052",
+          "source_blob_sha": "f24e33ab632f6a3ce78ff96d3400ad31646eeea1"
+        },
+        {
+          "chapter_id": "FQ_7234054600360201273_CH_0053",
+          "source_blob_sha": "f24e33ab632f6a3ce78ff96d3400ad31646eeea1"
+        },
+        {
+          "chapter_id": "FQ_7234054600360201273_CH_0054",
+          "source_blob_sha": "f24e33ab632f6a3ce78ff96d3400ad31646eeea1"
+        },
+        {
+          "chapter_id": "FQ_7234054600360201273_CH_0055",
+          "source_blob_sha": "f24e33ab632f6a3ce78ff96d3400ad31646eeea1"
+        },
+        {
+          "chapter_id": "FQ_7234054600360201273_CH_0056",
+          "source_blob_sha": "f24e33ab632f6a3ce78ff96d3400ad31646eeea1"
+        },
+        {
+          "chapter_id": "FQ_7234054600360201273_CH_0057",
+          "source_blob_sha": "f24e33ab632f6a3ce78ff96d3400ad31646eeea1"
+        },
+        {
+          "chapter_id": "FQ_7234054600360201273_CH_0058",
+          "source_blob_sha": "f24e33ab632f6a3ce78ff96d3400ad31646eeea1"
+        },
+        {
+          "chapter_id": "FQ_7234054600360201273_CH_0059",
+          "source_blob_sha": "f24e33ab632f6a3ce78ff96d3400ad31646eeea1"
+        },
+        {
+          "chapter_id": "FQ_7234054600360201273_CH_0060",
+          "source_blob_sha": "f24e33ab632f6a3ce78ff96d3400ad31646eeea1"
+        }
+      ]
+    },
+    {
+      "arc_id": "FQ_7234054600360201273_ARC_004",
+      "book_id": "FQ_7234054600360201273",
+      "chapter_refs": [
+        "FQ_7234054600360201273_CH_0061",
+        "FQ_7234054600360201273_CH_0062",
+        "FQ_7234054600360201273_CH_0063",
+        "FQ_7234054600360201273_CH_0064",
+        "FQ_7234054600360201273_CH_0065",
+        "FQ_7234054600360201273_CH_0066",
+        "FQ_7234054600360201273_CH_0067",
+        "FQ_7234054600360201273_CH_0068",
+        "FQ_7234054600360201273_CH_0069",
+        "FQ_7234054600360201273_CH_0070",
+        "FQ_7234054600360201273_CH_0071",
+        "FQ_7234054600360201273_CH_0072",
+        "FQ_7234054600360201273_CH_0073",
+        "FQ_7234054600360201273_CH_0074",
+        "FQ_7234054600360201273_CH_0075",
+        "FQ_7234054600360201273_CH_0076",
+        "FQ_7234054600360201273_CH_0077",
+        "FQ_7234054600360201273_CH_0078",
+        "FQ_7234054600360201273_CH_0079",
+        "FQ_7234054600360201273_CH_0080"
+      ],
+      "chapter_start": 61,
+      "chapter_end": 80,
+      "arc_goal": null,
+      "main_conflict": null,
+      "opposing_force": null,
+      "protagonist_strategy": null,
+      "turning_points": [],
+      "wins": [],
+      "losses": [],
+      "payoffs": [],
+      "costs": [],
+      "character_changes": [],
+      "relationship_changes": [],
+      "new_rules": [],
+      "unresolved_threads": [],
+      "arc_ending": null,
+      "source_coverage": 1,
+      "candidate_type": "structural_index_only",
+      "semantic_status": "not_run",
+      "training_eligible": false,
+      "source_refs": [
+        {
+          "chapter_id": "FQ_7234054600360201273_CH_0061",
+          "source_blob_sha": "f24e33ab632f6a3ce78ff96d3400ad31646eeea1"
+        },
+        {
+          "chapter_id": "FQ_7234054600360201273_CH_0062",
+          "source_blob_sha": "f24e33ab632f6a3ce78ff96d3400ad31646eeea1"
+        },
+        {
+          "chapter_id": "FQ_7234054600360201273_CH_0063",
+          "source_blob_sha": "f24e33ab632f6a3ce78ff96d3400ad31646eeea1"
+        },
+        {
+          "chapter_id": "FQ_7234054600360201273_CH_0064",
+          "source_blob_sha": "f24e33ab632f6a3ce78ff96d3400ad31646eeea1"
+        },
+        {
+          "chapter_id": "FQ_7234054600360201273_CH_0065",
+          "source_blob_sha": "f24e33ab632f6a3ce78ff96d3400ad31646eeea1"
+        },
+        {
+          "chapter_id": "FQ_7234054600360201273_CH_0066",
+          "source_blob_sha": "f24e33ab632f6a3ce78ff96d3400ad31646eeea1"
+        },
+        {
+          "chapter_id": "FQ_7234054600360201273_CH_0067",
+          "source_blob_sha": "f24e33ab632f6a3ce78ff96d3400ad31646eeea1"
+        },
+        {
+          "chapter_id": "FQ_7234054600360201273_CH_0068",
+          "source_blob_sha": "f24e33ab632f6a3ce78ff96d3400ad31646eeea1"
+        },
+        {
+          "chapter_id": "FQ_7234054600360201273_CH_0069",
+          "source_blob_sha": "f24e33ab632f6a3ce78ff96d3400ad31646eeea1"
+        },
+        {
+          "chapter_id": "FQ_7234054600360201273_CH_0070",
+          "source_blob_sha": "f24e33ab632f6a3ce78ff96d3400ad31646eeea1"
+        },
+        {
+          "chapter_id": "FQ_7234054600360201273_CH_0071",
+          "source_blob_sha": "f24e33ab632f6a3ce78ff96d3400ad31646eeea1"
+        },
+        {
+          "chapter_id": "FQ_7234054600360201273_CH_0072",
+          "source_blob_sha": "f24e33ab632f6a3ce78ff96d3400ad31646eeea1"
+        },
+        {
+          "chapter_id": "FQ_7234054600360201273_CH_0073",
+          "source_blob_sha": "f24e33ab632f6a3ce78ff96d3400ad31646eeea1"
+        },
+        {
+          "chapter_id": "FQ_7234054600360201273_CH_0074",
+          "source_blob_sha": "f24e33ab632f6a3ce78ff96d3400ad31646eeea1"
+        },
+        {
+          "chapter_id": "FQ_7234054600360201273_CH_0075",
+          "source_blob_sha": "f24e33ab632f6a3ce78ff96d3400ad31646eeea1"
+        },
+        {
+          "chapter_id": "FQ_7234054600360201273_CH_0076",
+          "source_blob_sha": "f24e33ab632f6a3ce78ff96d3400ad31646eeea1"
+        },
+        {
+          "chapter_id": "FQ_7234054600360201273_CH_0077",
+          "source_blob_sha": "f24e33ab632f6a3ce78ff96d3400ad31646eeea1"
+        },
+        {
+          "chapter_id": "FQ_7234054600360201273_CH_0078",
+          "source_blob_sha": "f24e33ab632f6a3ce78ff96d3400ad31646eeea1"
+        },
+        {
+          "chapter_id": "FQ_7234054600360201273_CH_0079",
+          "source_blob_sha": "f24e33ab632f6a3ce78ff96d3400ad31646eeea1"
+        },
+        {
+          "chapter_id": "FQ_7234054600360201273_CH_0080",
+          "source_blob_sha": "f24e33ab632f6a3ce78ff96d3400ad31646eeea1"
+        }
+      ]
+    },
+    {
+      "arc_id": "FQ_7234054600360201273_ARC_005",
+      "book_id": "FQ_7234054600360201273",
+      "chapter_refs": [
+        "FQ_7234054600360201273_CH_0081",
+        "FQ_7234054600360201273_CH_0082",
+        "FQ_7234054600360201273_CH_0083",
+        "FQ_7234054600360201273_CH_0084",
+        "FQ_7234054600360201273_CH_0085",
+        "FQ_7234054600360201273_CH_0086",
+        "FQ_7234054600360201273_CH_0087",
+        "FQ_7234054600360201273_CH_0088",
+        "FQ_7234054600360201273_CH_0089",
+        "FQ_7234054600360201273_CH_0090",
+        "FQ_7234054600360201273_CH_0091",
+        "FQ_7234054600360201273_CH_0092",
+        "FQ_7234054600360201273_CH_0093",
+        "FQ_7234054600360201273_CH_0094"
+      ],
+      "chapter_start": 81,
+      "chapter_end": 94,
+      "arc_goal": null,
+      "main_conflict": null,
+      "opposing_force": null,
+      "protagonist_strategy": null,
+      "turning_points": [],
+      "wins": [],
+      "losses": [],
+      "payoffs": [],
+      "costs": [],
+      "character_changes": [],
+      "relationship_changes": [],
+      "new_rules": [],
+      "unresolved_threads": [],
+      "arc_ending": null,
+      "source_coverage": 1,
+      "candidate_type": "structural_index_only",
+      "semantic_status": "not_run",
+      "training_eligible": false,
+      "source_refs": [
+        {
+          "chapter_id": "FQ_7234054600360201273_CH_0081",
+          "source_blob_sha": "f24e33ab632f6a3ce78ff96d3400ad31646eeea1"
+        },
+        {
+          "chapter_id": "FQ_7234054600360201273_CH_0082",
+          "source_blob_sha": "f24e33ab632f6a3ce78ff96d3400ad31646eeea1"
+        },
+        {
+          "chapter_id": "FQ_7234054600360201273_CH_0083",
+          "source_blob_sha": "f24e33ab632f6a3ce78ff96d3400ad31646eeea1"
+        },
+        {
+          "chapter_id": "FQ_7234054600360201273_CH_0084",
+          "source_blob_sha": "f24e33ab632f6a3ce78ff96d3400ad31646eeea1"
+        },
+        {
+          "chapter_id": "FQ_7234054600360201273_CH_0085",
+          "source_blob_sha": "f24e33ab632f6a3ce78ff96d3400ad31646eeea1"
+        },
+        {
+          "chapter_id": "FQ_7234054600360201273_CH_0086",
+          "source_blob_sha": "f24e33ab632f6a3ce78ff96d3400ad31646eeea1"
+        },
+        {
+          "chapter_id": "FQ_7234054600360201273_CH_0087",
+          "source_blob_sha": "f24e33ab632f6a3ce78ff96d3400ad31646eeea1"
+        },
+        {
+          "chapter_id": "FQ_7234054600360201273_CH_0088",
+          "source_blob_sha": "f24e33ab632f6a3ce78ff96d3400ad31646eeea1"
+        },
+        {
+          "chapter_id": "FQ_7234054600360201273_CH_0089",
+          "source_blob_sha": "f24e33ab632f6a3ce78ff96d3400ad31646eeea1"
+        },
+        {
+          "chapter_id": "FQ_7234054600360201273_CH_0090",
+          "source_blob_sha": "f24e33ab632f6a3ce78ff96d3400ad31646eeea1"
+        },
+        {
+          "chapter_id": "FQ_7234054600360201273_CH_0091",
+          "source_blob_sha": "f24e33ab632f6a3ce78ff96d3400ad31646eeea1"
+        },
+        {
+          "chapter_id": "FQ_7234054600360201273_CH_0092",
+          "source_blob_sha": "f24e33ab632f6a3ce78ff96d3400ad31646eeea1"
+        },
+        {
+          "chapter_id": "FQ_7234054600360201273_CH_0093",
+          "source_blob_sha": "f24e33ab632f6a3ce78ff96d3400ad31646eeea1"
+        },
+        {
+          "chapter_id": "FQ_7234054600360201273_CH_0094",
+          "source_blob_sha": "f24e33ab632f6a3ce78ff96d3400ad31646eeea1"
+        }
+      ]
+    }
+  ],
+  "source_coverage": 1,
+  "candidate_type": "structural_index_only",
+  "semantic_status": "not_run",
+  "training_eligible": false
+}
