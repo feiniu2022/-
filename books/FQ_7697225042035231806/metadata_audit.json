@@ -1,0 +1,46 @@
+{
+  "book_id": "FQ_7697225042035231806",
+  "catalog_title": "被神兽逆推后，我成了万道之源",
+  "source_title": "被神兽逆推后，我成了万道之源",
+  "author": "羊杨阳洋",
+  "declared_chapters_csv": 130,
+  "declared_chapters_downloaded": 135,
+  "declared_chapters_header": 135,
+  "parsed_chapters": 135,
+  "processed_chapters": 135,
+  "failed_chapters": 0,
+  "skipped_chapters": 0,
+  "declared_chars": 349252,
+  "header_chars": 294358,
+  "measured_chars": 349252,
+  "non_whitespace_chars": 301724,
+  "metadata_conflicts": [
+    {
+      "conflict_id": "FQ_7697225042035231806_META_001",
+      "conflict_type": "catalog_chapter_count_outdated",
+      "source_a": "CSV declared 130",
+      "source_b": "正文解析 135",
+      "description": "目录声明章节数与正文解析数量不一致；保留两者，不补写或删除章节。",
+      "severity": "medium",
+      "status": "needs_review",
+      "resolution": null
+    },
+    {
+      "conflict_id": "FQ_7697225042035231806_META_002",
+      "conflict_type": "character_count_method_conflict",
+      "source_a": "CSV declared_chars 349252",
+      "source_b": "TXT header chars 294358/measured 349252",
+      "description": "字数统计口径不同，分别保留declared、header、measured、non_whitespace。",
+      "severity": "low",
+      "status": "needs_review",
+      "resolution": null
+    }
+  ],
+  "source_completion": "serial_snapshot",
+  "training_eligible": false,
+  "status": "completed_with_metadata_note_structural_only",
+  "notes": [
+    "结构候选已覆盖全部可解析章节",
+    "语义核验尚未完成"
+  ]
+}
