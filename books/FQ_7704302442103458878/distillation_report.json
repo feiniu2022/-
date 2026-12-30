@@ -1,0 +1,27 @@
+{
+  "book_id": "FQ_7704302442103458878",
+  "title": "年代：和老爹进城，结果他入赘了",
+  "source_blob_sha": "7966741628292ad2fafa85ceeb2a0d9819f4ab10",
+  "source_path": "fulltext/new_farming_都市种田/07_年代：和老爹进城，结果他入赘了_7704302442103458878.txt",
+  "total_chapters": 82,
+  "processed_chapters": 82,
+  "failed_chapters": 0,
+  "missing_chapters": 0,
+  "duplicate_chapters": 0,
+  "arc_count": 3,
+  "source_chars": 218506,
+  "distilled_chars": 0,
+  "model_calls": 0,
+  "metadata_conflicts": [
+    "declared_chars_183161_vs_measured_chars_218506",
+    "csv_chars_218506_equals_measured_but_header_differs"
+  ],
+  "source_coverage": 1,
+  "status": "completed_with_metadata_note_structural_only",
+  "training_eligible": false,
+  "limitations": [
+    "semantic distillation not run",
+    "independent verification pending",
+    "serial snapshot; no ending inferred"
+  ]
+}
