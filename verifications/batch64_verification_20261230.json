@@ -1,0 +1,172 @@
+{
+  "batch_id": "batch64-20261230",
+  "verification_branch": "batch64-verification-20261230",
+  "verification_scope": "structural_artifact_and_metadata_only",
+  "generated_at": "2026-12-30T23:35:00Z",
+  "source_repository": "feiniu2022/fanqie-novel-fulltext",
+  "output_repository": "feiniu2022/-",
+  "training_eligible": false,
+  "human_approved": false,
+  "independent_semantic_verification": false,
+  "totals": {
+    "books": 5,
+    "physical_chapters_processed": 469,
+    "chapter_cards_declared": 469,
+    "chapter_card_files_or_rows_observed": 462,
+    "chapter_verification_declared": 469,
+    "chapter_verification_files_or_rows_observed": 462,
+    "failed_chapters": 0,
+    "source_sha_matches": 5,
+    "source_coverage_reported_1": 5,
+    "books_needing_review": 4,
+    "books_with_metadata_note": 1,
+    "blocked_books": 2,
+    "structural_only_books": 5
+  },
+  "books": [
+    {
+      "book_id": "FQ_7360699965661776921",
+      "title": "我一盗墓贼，你让我参加全球死考",
+      "branch": "batch64-book01-20261230",
+      "head": "4fbbdb45c309145ccf526a21d5b2b6a05e79e2fa",
+      "source_sha": "ab7851b8380e91cd7b93de05232c8fdc6d5a0fbc",
+      "source_sha_match": true,
+      "declared_chapters": 73,
+      "parsed_chapters": 73,
+      "processed_chapters": 73,
+      "chapter_card_files": 72,
+      "verification_files": 72,
+      "report_card_rows": 73,
+      "report_verification_rows": 73,
+      "failed_chapters": 0,
+      "missing_chapters": [
+        61
+      ],
+      "duplicate_chapters": [
+        59
+      ],
+      "status": "blocked_needs_review",
+      "classification": "structural_candidate",
+      "issues": [
+        "章卡和核验文件实际各缺1个（章节61）；报告声称73行但树中实际72个文件",
+        "重复章节号59、缺失章节号61"
+      ],
+      "training_eligible": false
+    },
+    {
+      "book_id": "FQ_7707529610115697726",
+      "title": "班级死亡游戏：我靠时停称霸全校",
+      "branch": "batch64-book02-20261230",
+      "head": "c578bf258ed5b4ed8f83dcf768754ba0d413f172",
+      "source_sha": "79465bbe799ebac368fb6a6c74ab07088bb22924",
+      "source_sha_match": true,
+      "declared_chapters": 89,
+      "parsed_chapters": 92,
+      "processed_chapters": 92,
+      "chapter_card_files": 92,
+      "verification_files": 92,
+      "report_card_rows": 92,
+      "report_verification_rows": 0,
+      "failed_chapters": 0,
+      "missing_chapters": [],
+      "duplicate_chapters": [],
+      "metadata_conflicts": [
+        {
+          "type": "catalog_chapter_count_outdated",
+          "declared": 89,
+          "parsed": 92
+        }
+      ],
+      "status": "completed_with_metadata_note_not_semantically_verified",
+      "classification": "structural_candidate",
+      "issues": [
+        "CSV声明89章，正文解析92章；报告verified_chapters为0，代理生成的核验文件不等于独立核验"
+      ],
+      "training_eligible": false
+    },
+    {
+      "book_id": "FQ_7709366822201461822",
+      "title": "小区求生：每人每天给我一诡币",
+      "branch": "batch64-book03-20261230",
+      "head": "1765926b4bbb479930432b8b15c79b45391f0587",
+      "source_sha": "008863dabcf2035758a94ea6fa503db9fe16340e",
+      "source_sha_match": true,
+      "declared_chapters": 98,
+      "parsed_chapters": 98,
+      "processed_chapters": 98,
+      "chapter_card_files_or_rows": 98,
+      "verification_rows": 98,
+      "failed_chapters": 0,
+      "missing_chapters": [],
+      "duplicate_chapters": [],
+      "status": "needs_review",
+      "classification": "structural_candidate",
+      "issues": [
+        "结构文件齐全且覆盖1.0，但尚未完成独立语义核验和人工批准"
+      ],
+      "training_eligible": false
+    },
+    {
+      "book_id": "FQ_7698416106586770457",
+      "title": "我一客栈老板，你让我上恋综？",
+      "branch": "batch64-book04-20261230",
+      "head": "bce9a9fe61b5093c99da5de05fe82f544f8dc6b5",
+      "source_sha": "2a2ea70cb3bac5bab71d88d051e6f0c4475c6578",
+      "source_sha_match": true,
+      "physical_chapters": 99,
+      "unique_chapters": 98,
+      "processed_chapters": 99,
+      "chapter_card_files": 99,
+      "verification_files": 99,
+      "failed_chapters": 0,
+      "missing_chapters": [
+        48
+      ],
+      "duplicate_chapters": [
+        47
+      ],
+      "status": "needs_revision",
+      "classification": "structural_candidate",
+      "issues": [
+        "物理99章、唯一编号98；缺章48、重复章47；代理报告verification_status=needs_revision"
+      ],
+      "training_eligible": false
+    },
+    {
+      "book_id": "FQ_7711963386774309912",
+      "title": "穿越六十年代成为老登的悠闲生活",
+      "branch": "batch63-book01-repair-20261230",
+      "head": "30d6c360b2bcfdc150c39f9f9d95b8e42ee85a20",
+      "source_sha": "14c4d913aa170c2ccf521f6868d11331bfb1bcb4",
+      "source_sha_match": true,
+      "declared_chapters": 107,
+      "parsed_chapters": 107,
+      "processed_chapters": 107,
+      "chapter_card_rows": 107,
+      "verification_rows": 107,
+      "failed_chapters": 0,
+      "missing_chapters": [
+        21,
+        47
+      ],
+      "duplicate_chapters": [
+        45
+      ],
+      "status": "needs_review",
+      "classification": "structural_index_only",
+      "issues": [
+        "卷内章节号重置导致重复45；缺21/47；仅结构索引和元数据审计，未进行语义独立核验；连载快照不推断结局"
+      ],
+      "training_eligible": false
+    }
+  ],
+  "acceptance": {
+    "all_source_sha_match": true,
+    "all_books_have_book_id_isolation": true,
+    "all_books_have_failed_chapters_zero": true,
+    "all_books_completed_without_conflict": false,
+    "batch_status": "blocked",
+    "reason": "书01实际缺少章卡/核验文件且有重复/缺失编号；书04有重复/缺失编号；五本均未完成独立语义核验与人工批准",
+    "next_action": "修复书01第61章产物并重核验；对书04核实第47/48章；随后由独立核验代理逐章抽查，再更新中央manifest/dedupe_index；training_eligible保持false"
+  }
+}
