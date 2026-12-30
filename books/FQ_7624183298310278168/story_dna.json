@@ -1,0 +1,26 @@
+{
+  "book_id": "FQ_7624183298310278168",
+  "title": "从金丹仙族开始的老祖之路！",
+  "author": "辣椒炒肉冯冯",
+  "genre": "东方玄幻",
+  "source_completion": "serial_snapshot",
+  "chapters": 571,
+  "arcs": 20,
+  "source_coverage": 1,
+  "semantic_status": "not_run",
+  "training_eligible": false,
+  "source_refs": [
+    {
+      "path": "fulltext/oriental_东方玄幻/05_从金丹仙族开始的老祖之路！_7624183298310278168.txt",
+      "sha": "ab09d9e5e055c2f0210f7cebbada80ffd795ab75"
+    }
+  ],
+  "identity_note": "正文标题与目录标题不同，按book_id隔离；仅保留结构索引",
+  "notes": [
+    "仅结构索引候选",
+    "语义蒸馏未运行",
+    "未复制原文长段",
+    "连载快照，不推断最终结局",
+    "章节号存在重复/缺失，需独立核验"
+  ]
+}

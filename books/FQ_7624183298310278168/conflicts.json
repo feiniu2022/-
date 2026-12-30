@@ -1,0 +1,44 @@
+{
+  "book_id": "FQ_7624183298310278168",
+  "source_refs": [
+    {
+      "path": "fulltext/oriental_东方玄幻/05_从金丹仙族开始的老祖之路！_7624183298310278168.txt",
+      "sha": "ab09d9e5e055c2f0210f7cebbada80ffd795ab75"
+    }
+  ],
+  "status": "needs_review",
+  "items": [
+    {
+      "conflict_id": "FQ_7624183298310278168_CONFLICT_001",
+      "conflict_type": "title_conflict",
+      "description": "目录标题与TXT头标题不同（疑似改名）",
+      "severity": "medium",
+      "status": "needs_review",
+      "resolution": null
+    },
+    {
+      "conflict_id": "FQ_7624183298310278168_CONFLICT_002",
+      "conflict_type": "catalog_chapter_count_outdated",
+      "description": "TXT声明572章；实际识别571个章节单元",
+      "severity": "medium",
+      "status": "needs_review",
+      "resolution": null
+    },
+    {
+      "conflict_id": "FQ_7624183298310278168_CONFLICT_003",
+      "conflict_type": "duplicate_or_missing_chapter_number",
+      "description": "章节号重复: 61, 552；缺失: 62, 351, 375, 477",
+      "severity": "medium",
+      "status": "needs_review",
+      "resolution": null
+    },
+    {
+      "conflict_id": "FQ_7624183298310278168_CONFLICT_004",
+      "conflict_type": "character_count_method_conflict",
+      "description": "TXT头字数1239094与实测1457896不一致",
+      "severity": "medium",
+      "status": "needs_review",
+      "resolution": null
+    }
+  ]
+}

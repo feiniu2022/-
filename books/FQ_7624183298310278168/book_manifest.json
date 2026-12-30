@@ -1,0 +1,49 @@
+{
+  "book_id": "FQ_7624183298310278168",
+  "catalog_title": "从金丹仙族开始的老祖之路！",
+  "source_title": "金丹仙族开局觉醒雷火灵根",
+  "author": "辣椒炒肉冯冯",
+  "source_path": "fulltext/oriental_东方玄幻/05_从金丹仙族开始的老祖之路！_7624183298310278168.txt",
+  "source_blob_sha": "ab09d9e5e055c2f0210f7cebbada80ffd795ab75",
+  "declared_chapters_csv": 572,
+  "declared_chapters_header": 572,
+  "parsed_chapters": 571,
+  "processed_chapters": 571,
+  "failed_chapters": 0,
+  "unique_chapter_numbers": 569,
+  "duplicate_chapter_numbers": [
+    {
+      "chapter_no": 61,
+      "occurrences": 2
+    },
+    {
+      "chapter_no": 552,
+      "occurrences": 2
+    }
+  ],
+  "missing_chapter_numbers": [
+    62,
+    351,
+    375,
+    477
+  ],
+  "declared_chars_csv": 1457896,
+  "declared_chars_header": 1239094,
+  "measured_chars": 1457896,
+  "non_whitespace_chars": 1266143,
+  "source_completion": "serial_snapshot",
+  "parser_version": "line_heading_regex_v2",
+  "prompt_version": "structural-index-v1",
+  "status": "completed_with_metadata_note_structural_only",
+  "semantic_status": "not_run",
+  "training_eligible": false,
+  "metadata_conflicts": [
+    "目录标题与TXT头标题不同（疑似改名）",
+    "TXT声明572章；实际识别571个章节单元",
+    "章节号重复: 61, 552；缺失: 62, 351, 375, 477",
+    "TXT头字数1239094与实测1457896不一致"
+  ],
+  "chapter_card_path": "books/FQ_7624183298310278168/chapter_cards.jsonl",
+  "arc_card_path": "books/FQ_7624183298310278168/arc_cards.json",
+  "distillation_report_path": "books/FQ_7624183298310278168/distillation_report.json"
+}
