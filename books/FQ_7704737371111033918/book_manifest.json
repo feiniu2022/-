@@ -1,0 +1,33 @@
+{
+  "book_id": "FQ_7704737371111033918",
+  "title": "公寓求生：开局一只萝莉少女",
+  "author": "炫异幻城",
+  "category": "new_science",
+  "source_path": "fulltext/new_science_科幻末世/03_公寓求生：开局一只萝莉少女_7704737371111033918.txt",
+  "source_blob_sha": "a8c9495d9ebc20f8b8d95deeb410b9122165f881",
+  "declared_chapters": 96,
+  "parsed_chapters": 96,
+  "processed_chapters": 96,
+  "failed_chapters": 0,
+  "source_chars_csv": 243972,
+  "source_chars_header": 200217,
+  "measured_chars": 243972,
+  "non_whitespace_chars": 205530,
+  "source_read_coverage": 1,
+  "arc_count": 5,
+  "semantic_model_calls": 0,
+  "independent_verification": false,
+  "human_approved": false,
+  "training_eligible": false,
+  "status": "completed_with_metadata_note",
+  "structural_status": "structural_index_only",
+  "source_completion": "serial_snapshot",
+  "prompt_version": "batch26-structural-v1",
+  "parser_version": "line_heading_v2",
+  "metadata_conflicts": [
+    "declared_chars_header_differs_from_csv",
+    "header_word_count_not_equal_to_measured_source_chars"
+  ],
+  "rights_review_required": true,
+  "created_at": "2026-12-30"
+}
