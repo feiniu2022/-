@@ -15,7 +15,7 @@
   "duplicate_chapter_numbers": [],
   "missing_chapter_numbers": [],
   "measured_chars": 622942,
-  "non_whitespace_chars": 0,
+  "non_whitespace_chars": 511820,
   "metadata_conflicts": [
     "title_conflict",
     "catalog_chapter_count_outdated"
@@ -27,5 +27,7 @@
   "semantic_status": "not_run",
   "independent_verification": false,
   "human_approved": false,
-  "notes": "结构索引完整；来源书名与目录书名不同，需独立核验确认是否改名。"
+  "notes": "结构索引完整；来源书名与目录书名不同，需独立核验确认是否改名。",
+  "declared_chars_csv": 622942,
+  "declared_chars_header": 495576
 }
