@@ -1,0 +1,30 @@
+{
+  "book_id": "FQ_7134523177480227854",
+  "catalog_title": "满门反派疯批，唯有师妹逗比",
+  "source_title": "满门反派疯批，唯有师妹逗比",
+  "author": "未小兮",
+  "declared_chapters_csv": 1693,
+  "declared_chapters_header": 1693,
+  "parsed_chapters_physical": 1681,
+  "parsed_chapters_unique": 1677,
+  "processed_chapters": 1681,
+  "failed_chapters": 0,
+  "missing_chapter_numbers": [],
+  "duplicate_chapter_numbers": [
+    1237,
+    1386,
+    1387,
+    1617
+  ],
+  "declared_chars": 3862851,
+  "measured_chars": 3892321,
+  "source_blob_sha": "b82a6025be6934123bddc10a7d5cac7c86414863",
+  "metadata_conflicts": [
+    "declared 1693 vs strict heading matches 1681"
+  ],
+  "status": "needs_review_structural_only",
+  "training_eligible": false,
+  "semantic_status": "not_run",
+  "independent_verification": false,
+  "human_approved": false
+}
