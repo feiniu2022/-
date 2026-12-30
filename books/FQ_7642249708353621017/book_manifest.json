@@ -1,0 +1,62 @@
+{
+  "book_id": "FQ_7642249708353621017",
+  "title": "侯府庶女黑莲花，满京权贵争着宠",
+  "source_title": "步步惊华步步春",
+  "author": "廿四花朝",
+  "source_author": "廿四花朝",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "path": "fulltext/female_ancient_古风世情/09_侯府庶女黑莲花，满京权贵争着宠_7642249708353621017.txt",
+    "ref": "main",
+    "blob_sha": "7e57382c1e4813c308c628f41411636a1531abd7"
+  },
+  "declared_chapters_csv": 502,
+  "declared_chapters_header": 505,
+  "parsed_chapters": 505,
+  "processed_chapters": 505,
+  "failed_chapters": 0,
+  "skipped_chapters": 0,
+  "duplicate_chapter_numbers": [],
+  "missing_chapter_numbers": [],
+  "declared_chars_csv": 1208525,
+  "declared_chars_header": 1102495,
+  "measured_chars": 1208525,
+  "non_whitespace_chars": 1127373,
+  "source_completion": "serial_snapshot",
+  "parser_version": "chapter-parser-v2.4",
+  "prompt_version": "structural-distill-v1.0",
+  "chapter_coverage": 1,
+  "arc_count": 17,
+  "semantic_verification": "pending",
+  "human_approval": false,
+  "training_eligible": false,
+  "status": "completed_with_metadata_note",
+  "metadata_conflicts": [
+    {
+      "type": "title_conflict",
+      "catalog_title": "侯府庶女黑莲花，满京权贵争着宠",
+      "source_title": "步步惊华步步春",
+      "source_author": "廿四花朝",
+      "description": "CSV/catalog title differs from TXT header title; same source book_id and content snapshot retained.",
+      "resolution": "treat_as_confirmed_alias_pending_independent_verification"
+    },
+    {
+      "type": "catalog_chapter_count_outdated",
+      "declared_chapters_csv": 502,
+      "declared_chapters_header": 505,
+      "parsed_chapters": 505,
+      "description": "CSV declaration differs from TXT header and parsed heading count.",
+      "resolution": "use parsed_chapters=505; retain declared values"
+    },
+    {
+      "type": "character_count_method_conflict",
+      "declared_chars_csv": 1208525,
+      "declared_chars_header": 1102495,
+      "measured_chars": 1208525,
+      "non_whitespace_chars": 1127373,
+      "description": "Declared/header/UTF-8 text lengths differ.",
+      "resolution": "retain all fields"
+    }
+  ],
+  "created_at": "2026-12-30T00:00:00Z"
+}
