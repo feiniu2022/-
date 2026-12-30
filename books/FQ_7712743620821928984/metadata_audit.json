@@ -1,0 +1,46 @@
+{
+  "book_id": "FQ_7712743620821928984",
+  "catalog_title": "穿越六零开局获得小偷传承",
+  "source_title": "穿越六零开局获得小偷传承",
+  "author": "重来一世157",
+  "declared_chapters_csv": 85,
+  "declared_chapters_header": 88,
+  "parsed_chapters": 88,
+  "processed_chapters": 88,
+  "verified_chapters": 0,
+  "failed_chapters": 0,
+  "skipped_chapters": 0,
+  "missing_chapter_numbers": [
+    82
+  ],
+  "duplicate_chapter_numbers": [],
+  "declared_chars": 191299,
+  "measured_chars": 216001,
+  "non_whitespace_chars": 195795,
+  "metadata_conflicts": [
+    {
+      "type": "catalog_chapter_count_outdated",
+      "declared_chapters_csv": 85,
+      "declared_chapters_header": 88,
+      "parsed_chapters": 88
+    },
+    {
+      "type": "missing_chapter_number",
+      "missing_numbers": [
+        82
+      ]
+    }
+  ],
+  "source_completion": "serial_snapshot",
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/new_farming_都市种田/05_穿越六零开局获得小偷传承_7712743620821928984.txt",
+    "blob_sha": "03652b743600d67f30fc127f2c849f648d58106d"
+  },
+  "training_eligible": false,
+  "semantic_status": "not_run",
+  "human_approved": false,
+  "status": "needs_review",
+  "updated_at": "2026-12-30T21:54:10.315Z"
+}
