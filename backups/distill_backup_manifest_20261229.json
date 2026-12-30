@@ -1,6 +1,6 @@
 {
   "backup_id": "distill-backup-20261229",
-  "updated_at": "2026-12-30T19:30:00+08:00",
+  "updated_at": "2026-12-30T19:45:00+08:00",
   "repository": "feiniu2022/-",
   "backup_branch": "distill-backup-20261229",
   "previous_backup_commit": "2eff7c76659ae8c7bfd75036e97f407562db72df",
@@ -246,10 +246,8 @@
     },
     {
       "batch_id": "batch31-20261230",
-      "books": 4,
-      "pending_books": [
-        "FQ_7709708265008925721"
-      ],
+      "books": 5,
+      "pending_books": [],
       "verification_branch": "batch31-verification-20261230",
       "verification_head": "dc42f4596488b599d156bf92544a0f1772d81b63"
     },
@@ -2091,11 +2089,13 @@
     },
     {
       "branch": "batch31-book05-20261230",
-      "head_commit": null,
+      "head_commit": "9846ef405f9738b4ec20c76f0c094c5e02bb4b8c",
       "book_id": "FQ_7709708265008925721",
-      "status": "blocked_no_output_403",
+      "status": "completed_with_metadata_note_structural_only",
       "source_blob_sha": "4196f094584250ad57fcee6580dac16b513c2d63",
-      "paths": []
+      "paths": [
+        "books/FQ_7709708265008925721/"
+      ]
     },
     {
       "branch": "batch31-verification-20261230",
@@ -2189,13 +2189,13 @@
     }
   ],
   "counts": {
-    "structural_distilled_books": 141,
-    "structural_chapter_cards_estimate": 89244,
+    "structural_distilled_books": 142,
+    "structural_chapter_cards_estimate": 89311,
     "semantic_training_ready_books": 0,
     "independent_verified_books": 0,
     "human_approved_books": 0,
     "training_eligible_books": 0,
-    "pending_books": 17
+    "pending_books": 16
   },
   "pending_books": [
     {
@@ -2293,12 +2293,6 @@
       "reason": "partial source coverage 111/142; agent stalled, parked without completion",
       "status": "parked_pending",
       "source_blob_sha": "unknown"
-    },
-    {
-      "book_id": "FQ_7709708265008925721",
-      "reason": "source parsed 67 but GitHub write returned 403; processed=0, no artifacts",
-      "status": "parked_pending",
-      "source_blob_sha": "4196f094584250ad57fcee6580dac16b513c2d63"
     }
   ],
   "unique_source_blobs": [
