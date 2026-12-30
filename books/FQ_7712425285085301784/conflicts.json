@@ -1,0 +1,44 @@
+{
+  "book_id": "FQ_7712425285085301784",
+  "source_sha": "3ba406dc6cd0ca44aff7c18d733ada5c459efeff",
+  "distillation_level": "structural_candidate",
+  "semantic_verified": false,
+  "training_eligible": false,
+  "conflicts": [
+    {
+      "conflict_id": "C001",
+      "type": "catalog_chapter_count_outdated",
+      "description": "CSV声明120章，正文章标题124章",
+      "severity": "medium",
+      "status": "needs_review",
+      "resolution": "以正文解析124为主，保留CSV值120",
+      "source_refs": [
+        "download_summary.csv",
+        "fulltext/new_farming_都市种田/06_重生76，带着四个前妻发家致富_7712425285085301784.txt"
+      ]
+    },
+    {
+      "conflict_id": "C002",
+      "type": "character_count_method_conflict",
+      "description": "CSV字数296751，正文头部声明273092，工具实测296751",
+      "severity": "medium",
+      "status": "needs_review",
+      "resolution": "分别保存declared_chars_header/declared_chars_csv/measured_chars",
+      "source_refs": [
+        "download_summary.csv",
+        "fulltext/new_farming_都市种田/06_重生76，带着四个前妻发家致富_7712425285085301784.txt"
+      ]
+    },
+    {
+      "conflict_id": "C003",
+      "type": "missing_source_chapters",
+      "description": "第1-8章标记[本章下载失败]",
+      "severity": "high",
+      "status": "open",
+      "resolution": "不推断正文；等待补源或人工接受部分覆盖",
+      "source_refs": [
+        "CH1-8"
+      ]
+    }
+  ]
+}
