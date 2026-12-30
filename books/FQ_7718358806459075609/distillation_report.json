@@ -1,0 +1,36 @@
+{
+  "schema_version": "batch33.distillation_report.v1",
+  "book_id": "FQ_7718358806459075609",
+  "title": "雪岭狂飙：护送大小姐回国",
+  "branch": "batch33-book05-20261230",
+  "source_blob_sha": "535727240b9cc7be10bf6b0f8aa23c1a12dcb75c",
+  "source_chars": 186798,
+  "declared_chapters": 63,
+  "parsed_chapters": 63,
+  "processed_chapters": 63,
+  "verified_chapters": 0,
+  "failed_chapters": 0,
+  "missing_chapter_numbers": [],
+  "duplicate_chapter_numbers": [],
+  "chapter_coverage": 1,
+  "stage_count": 4,
+  "semantic_model_calls": 0,
+  "independent_review_calls": 0,
+  "human_approval": false,
+  "rights_status": "source_license_requires_review",
+  "training_eligible": false,
+  "final_status": "completed_with_metadata_note",
+  "output_paths": [
+    "books/FQ_7718358806459075609/manifest.json",
+    "books/FQ_7718358806459075609/identity_validation.json",
+    "books/FQ_7718358806459075609/chapter_cards.jsonl",
+    "books/FQ_7718358806459075609/stage_cards.jsonl",
+    "books/FQ_7718358806459075609/story_dna.json",
+    "books/FQ_7718358806459075609/checkpoint.json",
+    "books/FQ_7718358806459075609/distillation_report.json"
+  ],
+  "notes": [
+    "完成的是结构索引候选，不是语义蒸馏或训练晋级；需独立核验和用户批准。",
+    "连载快照，不推断最终结局。"
+  ]
+}
