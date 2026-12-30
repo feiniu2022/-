@@ -1,0 +1,60 @@
+{
+  "book_id": "FQ_7674539206546312254",
+  "title": "小区求生：开局觉醒奇迹药剂师",
+  "source_title": "小区求生：我居然觉醒药剂师序列",
+  "source_author": "爱吃燕麦吐司的张二",
+  "source_path": "fulltext/science_科幻末世/04_小区求生：开局觉醒奇迹药剂师_7674539206546312254.txt",
+  "source_blob_sha": "7e65a096e21935ab5ed962d686b06965edcdda2c",
+  "declared_chapters_csv": 362,
+  "declared_chapters_header": 362,
+  "parsed_chapters": 362,
+  "unique_chapters": 360,
+  "processed_chapters": 362,
+  "verified_chapters": 0,
+  "failed_chapters": 0,
+  "duplicate_chapter_numbers": [
+    48,
+    252
+  ],
+  "missing_chapter_numbers": [
+    211
+  ],
+  "source_chars": 912882,
+  "declared_chars": 783942,
+  "measured_chars": 912882,
+  "non_whitespace_chars": 802598,
+  "coverage": 1,
+  "source_completion": "serial_snapshot",
+  "identity_status": "title_alias_confirmed_by_source_book_id",
+  "metadata_conflicts": [
+    "header_title_differs_from_filename:小区求生：我居然觉醒药剂师序列",
+    "duplicate_chapter_numbers:48,252",
+    "missing_chapter_numbers:211"
+  ],
+  "status": "completed_with_metadata_note",
+  "semantic_status": "not_run",
+  "independent_verified": false,
+  "human_approved": false,
+  "training_eligible": false,
+  "standard_files": [
+    "book_manifest.json",
+    "metadata_audit.json",
+    "chapter_manifest.jsonl",
+    "chunk_manifest.jsonl",
+    "chapter_cards.jsonl",
+    "chapter_verifications.jsonl",
+    "arc_cards.json",
+    "story_dna.json",
+    "book_summary.json",
+    "characters.json",
+    "timeline.json",
+    "foreshadowing.json",
+    "conflicts.json",
+    "style_profile.json",
+    "distillation_report.json",
+    "README.md"
+  ],
+  "prompt_version": "distill-structural-v1.0",
+  "parser_version": "chapter-heading-v2",
+  "created_at": "2026-12-30T13:20:00+08:00"
+}

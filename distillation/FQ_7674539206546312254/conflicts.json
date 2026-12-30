@@ -1,0 +1,33 @@
+{
+  "book_id": "FQ_7674539206546312254",
+  "conflicts": [
+    {
+      "conflict_id": "FQ_7674539206546312254_CONFLICT_001",
+      "conflict_type": "header_title_differs_from_filename",
+      "description": "header_title_differs_from_filename:小区求生：我居然觉醒药剂师序列",
+      "status": "needs_review",
+      "source_refs": [
+        "source_blob:7e65a096e21935ab5ed962d686b06965edcdda2c"
+      ]
+    },
+    {
+      "conflict_id": "FQ_7674539206546312254_CONFLICT_002",
+      "conflict_type": "duplicate_chapter_numbers",
+      "description": "duplicate_chapter_numbers:48,252",
+      "status": "needs_review",
+      "source_refs": [
+        "source_blob:7e65a096e21935ab5ed962d686b06965edcdda2c"
+      ]
+    },
+    {
+      "conflict_id": "FQ_7674539206546312254_CONFLICT_003",
+      "conflict_type": "missing_chapter_numbers",
+      "description": "missing_chapter_numbers:211",
+      "status": "needs_review",
+      "source_refs": [
+        "source_blob:7e65a096e21935ab5ed962d686b06965edcdda2c"
+      ]
+    }
+  ],
+  "training_eligible": false
+}
