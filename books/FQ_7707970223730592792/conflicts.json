@@ -1,0 +1,46 @@
+{
+  "book_id": "FQ_7707970223730592792",
+  "conflicts": [
+    {
+      "conflict_id": "FQ_7707970223730592792_CONFLICT_001",
+      "type": "catalog_chapter_count_vs_header",
+      "status": "needs_review",
+      "details": {
+        "type": "catalog_chapter_count_vs_header",
+        "declared_csv": 139,
+        "declared_header": 142,
+        "parsed": 142
+      }
+    },
+    {
+      "conflict_id": "FQ_7707970223730592792_CONFLICT_002",
+      "type": "catalog_chapter_count_vs_parsed",
+      "status": "needs_review",
+      "details": {
+        "type": "catalog_chapter_count_vs_parsed",
+        "declared_csv": 139,
+        "parsed": 142
+      }
+    },
+    {
+      "conflict_id": "FQ_7707970223730592792_CONFLICT_003",
+      "type": "header_chars_vs_measured",
+      "status": "needs_review",
+      "details": {
+        "type": "header_chars_vs_measured",
+        "declared": 301797,
+        "measured": 344475
+      }
+    },
+    {
+      "conflict_id": "FQ_7707970223730592792_CONFLICT_004",
+      "type": "serial_snapshot",
+      "status": "needs_review",
+      "details": {
+        "type": "serial_snapshot",
+        "status": "连载"
+      }
+    }
+  ],
+  "training_eligible": false
+}
