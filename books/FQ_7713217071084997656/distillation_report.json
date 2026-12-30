@@ -1,0 +1,33 @@
+{
+  "book_id": "FQ_7713217071084997656",
+  "title": "让你写温馨故事，你开局皮嫁骨？",
+  "source_blob_sha": "9ddaca244578b071a094f2b1f96db00ca22fff2c",
+  "total_chapters": 66,
+  "processed_chapters": 66,
+  "failed_chapters": 0,
+  "verified_chapters": 0,
+  "chapter_coverage": 1,
+  "arc_count": 4,
+  "metadata_conflicts": [
+    {
+      "type": "catalog_chapter_count_outdated",
+      "csv": 64,
+      "header": 66,
+      "parsed": 66
+    },
+    {
+      "type": "character_count_method_conflict",
+      "csv": 277255,
+      "header": 236619,
+      "measured": 277236
+    }
+  ],
+  "semantic_verification": "not_run",
+  "rights_status": "source_license_requires_review",
+  "training_eligible": false,
+  "status": "completed_with_metadata_note",
+  "notes": [
+    "Structural index only; semantic distillation and independent verification not run.",
+    "No original prose copied."
+  ]
+}
