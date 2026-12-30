@@ -1,0 +1,11 @@
+# Batch44 Book05 structural distillation
+- title (catalog): 军阀：我奉化人，当个总统怎么了
+- title (source header): 校长写日记骂我，我在南洋当总统
+- author: 爱吃西瓜的狗哥
+- book_id: FQ_7635637943461235736
+- source_blob_sha: dcf6e4b9e4b0e6e8546741aadc865b017c7ec750
+- chapters physical/unique/declared: 630/undefined/626; missing: 611; duplicate: 610
+- status: needs_review_structural_only
+- semantic distillation: not run; independent verification: pending
+- training_eligible: false
+- Raw prose is not copied into outputs. Cards are source-indexed structural candidates only.
