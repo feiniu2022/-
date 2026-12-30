@@ -1,0 +1,48 @@
+{
+  "book_id": "FQ_7601032456199736382",
+  "status": "needs_review",
+  "source_path": "fulltext/read_west_西方奇幻/08_必死反派的学院地下城生存指南_7601032456199736382.txt",
+  "source_sha": "4564ebab1e34091cb53d095896f6159cac5f8503",
+  "declared_chapters": 594,
+  "physical_chapters": 592,
+  "unique_chapters": 591,
+  "processed_chapters": 592,
+  "failed_chapters": 0,
+  "missing_chapters": [
+    514,
+    547,
+    579
+  ],
+  "duplicate_chapters": [
+    {
+      "chapter_no": 3,
+      "occurrences": 2
+    }
+  ],
+  "source_coverage": 0.9966329966329966,
+  "metadata_conflicts": [
+    "title_conflict",
+    "parser_missed_chapter",
+    "duplicate_chapter_number",
+    "character_count_method_conflict"
+  ],
+  "semantic_status": "not_run",
+  "human_approved": false,
+  "training_eligible": false,
+  "output_files": [
+    "book_manifest.json",
+    "metadata_audit.json",
+    "chapter_manifest.jsonl",
+    "chapter_cards.jsonl",
+    "arc_cards.json",
+    "story_dna.json",
+    "book_summary.json",
+    "characters.json",
+    "timeline.json",
+    "foreshadowing.json",
+    "conflicts.json",
+    "style_profile.json",
+    "distillation_report.json"
+  ],
+  "verification_required": true
+}
