@@ -1,0 +1,34 @@
+{
+  "book_id": "FQ_7703904174127189054",
+  "catalog_title": "登录神话，从灌江口斩妖开始",
+  "source_title": "登录神话，从灌江口斩妖开始",
+  "author": "青团锁烟云",
+  "declared_chapters_csv": 123,
+  "declared_chapters_downloaded": 125,
+  "declared_chapters_header": 125,
+  "parsed_chapters": 125,
+  "processed_chapters": 125,
+  "failed_chapters": 0,
+  "skipped_chapters": 0,
+  "declared_chars": 322039,
+  "measured_chars": 380292,
+  "non_whitespace_chars": 328872,
+  "metadata_conflicts": [
+    "CSV declared 123 vs TXT header/strict parsed 125",
+    "TXT header declared_chars 322039 vs measured source chars 380292"
+  ],
+  "source_completion": "serial_snapshot",
+  "training_eligible": false,
+  "status": "completed_with_metadata_note_structural_only",
+  "source_blob_sha": "3b730de98322291c73b4edc0a2ea81dd09c9dcbf",
+  "missing_chapters": [],
+  "duplicate_chapters": [],
+  "source_ref": {
+    "repository": "feiniu2022/fanqie-novel-fulltext",
+    "ref": "main",
+    "path": "fulltext/urban_cult_都市修真/06_登录神话，从灌江口斩妖开始_7703904174127189054.txt",
+    "blob_sha": "3b730de98322291c73b4edc0a2ea81dd09c9dcbf"
+  },
+  "semantic_verified": false,
+  "human_approved": false
+}
