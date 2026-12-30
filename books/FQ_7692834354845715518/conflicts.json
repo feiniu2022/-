@@ -1,0 +1,51 @@
+{
+  "book_id": "FQ_7692834354845715518",
+  "conflicts": [
+    {
+      "conflict_id": "FQ_7692834354845715518_CONFLICT_001",
+      "conflict_type": "catalog_chapter_count_outdated",
+      "source_a": "catalog/header",
+      "source_b": "parsed_source",
+      "description": "CSV声明232、TXT头部235、正文解析235（含第0章至第234章）",
+      "status": "needs_review",
+      "resolution": null,
+      "source_refs": [
+        {
+          "source_repo": "feiniu2022/fanqie-novel-fulltext",
+          "source_path": "fulltext/anime_动漫衍生/03_海贼：百兽海贼团的大日金乌_7692834354845715518.txt",
+          "source_ref": "main",
+          "source_blob_sha": "1a34de43dbcf3256504f3fc374f64597157922b0",
+          "source_completion": "serial_snapshot"
+        }
+      ]
+    },
+    {
+      "conflict_id": "FQ_7692834354845715518_CONFLICT_002",
+      "conflict_type": "character_count_method_conflict",
+      "source_a": "catalog/header",
+      "source_b": "parsed_source",
+      "description": "声明字数与原始UTF-8字符串长度不同，保留两种统计",
+      "status": "needs_review",
+      "resolution": null,
+      "source_refs": [
+        {
+          "source_repo": "feiniu2022/fanqie-novel-fulltext",
+          "source_path": "fulltext/anime_动漫衍生/03_海贼：百兽海贼团的大日金乌_7692834354845715518.txt",
+          "source_ref": "main",
+          "source_blob_sha": "1a34de43dbcf3256504f3fc374f64597157922b0",
+          "source_completion": "serial_snapshot"
+        }
+      ]
+    }
+  ],
+  "source_refs": [
+    {
+      "source_repo": "feiniu2022/fanqie-novel-fulltext",
+      "source_path": "fulltext/anime_动漫衍生/03_海贼：百兽海贼团的大日金乌_7692834354845715518.txt",
+      "source_ref": "main",
+      "source_blob_sha": "1a34de43dbcf3256504f3fc374f64597157922b0",
+      "source_completion": "serial_snapshot"
+    }
+  ],
+  "training_eligible": false
+}
