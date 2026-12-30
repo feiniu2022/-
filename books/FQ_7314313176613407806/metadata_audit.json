@@ -1,0 +1,24 @@
+{
+  "book_id": "FQ_7314313176613407806",
+  "catalog_title": "异世大陆：废材辅灵师",
+  "source_title": "异世大陆：废材辅灵师",
+  "author": "花椒猴",
+  "declared_chapters_csv": 384,
+  "declared_chapters_header": 384,
+  "parsed_chapters": 373,
+  "processed_chapters": 373,
+  "failed_chapters": 0,
+  "duplicate_chapters": 0,
+  "missing_chapters": 1,
+  "metadata_conflicts": [
+    "CSV/header declared 384 vs strict heading parse 383; one heading format unresolved"
+  ],
+  "source_completion": "complete_snapshot",
+  "training_eligible": false,
+  "semantic_status": "not_run",
+  "rights_status": "source_license_requires_review",
+  "status": "completed_with_metadata_note_structural_only",
+  "source_blob_sha": "5eb562876a5214c85bff5e55b60ea23ca63f30cb",
+  "parser_version": "strict_heading_index_v1",
+  "prompt_version": "distill-v1"
+}
