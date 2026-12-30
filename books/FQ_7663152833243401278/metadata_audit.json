@@ -1,0 +1,32 @@
+{
+  "book_id": "FQ_7663152833243401278",
+  "catalog_title": "我在韩国贵族高中假装财阀二代",
+  "source_title": "我在韩国贵族高中假装财阀二代",
+  "author": "一树挽歌",
+  "declared_chapters_csv": 183,
+  "declared_chapters_header": 183,
+  "parsed_chapters": 179,
+  "processed_chapters": 179,
+  "failed_chapters": 0,
+  "declared_chars": 440080,
+  "measured_chars": 457466,
+  "non_whitespace_chars": 397593,
+  "metadata_conflicts": [
+    {
+      "type": "catalog_chapter_count_outdated",
+      "declared": 183,
+      "parsed": 179
+    },
+    {
+      "type": "character_count_method_conflict",
+      "declared_chars": 440080,
+      "measured_chars": 457466,
+      "non_whitespace_chars": 397593
+    }
+  ],
+  "source_completion": "serial_snapshot",
+  "structural_status": "index_only",
+  "semantic_status": "not_run",
+  "training_eligible": false,
+  "status": "needs_review"
+}

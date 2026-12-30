@@ -1,0 +1,55 @@
+{
+  "book_id": "FQ_7663152833243401278",
+  "title": "我在韩国贵族高中假装财阀二代",
+  "author": "一树挽歌",
+  "genre": "现言脑洞",
+  "source_completion": "serial_snapshot",
+  "source_refs": [
+    {
+      "path": "fulltext/female_modern_现言脑洞/10_我在韩国贵族高中假装财阀二代_7663152833243401278.txt",
+      "offset_start": 139,
+      "offset_end": 2186,
+      "char_count": 2047,
+      "source_blob_sha": "e10e5b4021e8533b7b38be2e2ac7493cee49190d"
+    },
+    {
+      "path": "fulltext/female_modern_现言脑洞/10_我在韩国贵族高中假装财阀二代_7663152833243401278.txt",
+      "offset_start": 2186,
+      "offset_end": 4466,
+      "char_count": 2280,
+      "source_blob_sha": "e10e5b4021e8533b7b38be2e2ac7493cee49190d"
+    },
+    {
+      "path": "fulltext/female_modern_现言脑洞/10_我在韩国贵族高中假装财阀二代_7663152833243401278.txt",
+      "offset_start": 4466,
+      "offset_end": 6992,
+      "char_count": 2526,
+      "source_blob_sha": "e10e5b4021e8533b7b38be2e2ac7493cee49190d"
+    }
+  ],
+  "core_premise": null,
+  "reader_promise": null,
+  "parsed_chapters": 179,
+  "processed_chapters": 179,
+  "failed_chapters": 0,
+  "source_coverage": 0.9781420765027322,
+  "structural_status": "index_only",
+  "semantic_status": "not_run",
+  "training_eligible": false,
+  "metadata_conflicts": [
+    {
+      "type": "catalog_chapter_count_outdated",
+      "declared": 183,
+      "parsed": 179
+    },
+    {
+      "type": "character_count_method_conflict",
+      "declared_chars": 440080,
+      "measured_chars": 457466,
+      "non_whitespace_chars": 397593
+    }
+  ],
+  "notes": [
+    "未进行语义模型蒸馏，避免将未核验推测写入知识库。"
+  ]
+}
