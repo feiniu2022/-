@@ -1,0 +1,42 @@
+{
+  "book_id": "FQ_7710825694372039704",
+  "genre": "悬疑灵异/重生破案",
+  "reader_promise": "以重生后的专业推理能力推进案件并保护重要关系（结构概括）",
+  "core_premise": "主角回到关键人生节点，在校园与刑侦线并行中追查悬案",
+  "narrative_architecture": [
+    "重生设定",
+    "案件单元推进",
+    "关系保护线",
+    "更大黑恶线索升级"
+  ],
+  "world_rules": [],
+  "power_or_skill_system": [
+    "法医与刑侦专业能力（待核验）"
+  ],
+  "conflict_escalation": [
+    "个人危机",
+    "单案证据",
+    "组织性犯罪线索（待核验）"
+  ],
+  "character_arcs": [],
+  "relationship_network": [],
+  "timeline_ref": "timelines/FQ_7710825694372039704/timeline.json",
+  "foreshadowing_ref": "foreshadowing/FQ_7710825694372039704/foreshadowing.json",
+  "payoff_patterns": [],
+  "emotion_curve": [],
+  "chapter_progression_rules": [
+    "每章结构标签由标题/局部关键词启发式生成，未独立核验"
+  ],
+  "ending_hook_rules": [],
+  "style_rules": [
+    "仅保留抽象类型标签，不保存可识别原文表达"
+  ],
+  "failure_patterns": [],
+  "generalizable_rules": [],
+  "source_coverage": 1,
+  "confidence": 0,
+  "verification_status": "pending",
+  "source_completion": "source_declared_complete_unverified",
+  "training_eligible": false,
+  "structural_index_only": true
+}
