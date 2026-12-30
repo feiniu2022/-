@@ -1,0 +1,36 @@
+{
+  "book_id": "FQ_7617874343200050238",
+  "title": "狂龙出狱，医武天下第一",
+  "source_title_from_header": "男人，猛",
+  "source_path": "fulltext/war_都市战神/02_狂龙出狱，医武天下第一_7617874343200050238.txt",
+  "source_blob_sha": "179ebf527d42ba821a20ae278ff522ff4077309f",
+  "source_completion": "serial_snapshot",
+  "parser_version": "parser-v2.1",
+  "prompt_version": "distill-v1.0-structural",
+  "distillation_mode": "structural-index-only",
+  "semantic_distillation": "not_run",
+  "training_eligible": false,
+  "human_approved": false,
+  "catalog_title": "狂龙出狱，医武天下第一",
+  "source_title": "男人，猛",
+  "author": "苏生奈何",
+  "declared_chapters_csv": 799,
+  "declared_chapters_header": 799,
+  "parsed_chapters": 799,
+  "processed_chapters": 799,
+  "failed_chapters": 0,
+  "declared_chars_csv": 2128878,
+  "declared_chars_header": 1812858,
+  "measured_chars": 2128878,
+  "non_whitespace_chars": 1853748,
+  "metadata_conflicts": [
+    {
+      "type": "title_conflict",
+      "catalog_title": "狂龙出狱，医武天下第一",
+      "source_title": "男人，猛",
+      "resolution": "same book_id/content snapshot treated as alias; retain both",
+      "status": "completed_with_metadata_note"
+    }
+  ],
+  "status": "completed_with_metadata_note"
+}
