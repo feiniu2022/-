@@ -1,0 +1,23 @@
+{
+  "book_id": "FQ_7544744808741358617",
+  "catalog_title": "盗墓：保持优雅就无敌",
+  "source_title": "盗墓：保持优雅就无敌",
+  "author": "糖果煎饼果子",
+  "declared_chapters_csv": 111,
+  "declared_chapters_header": 113,
+  "parsed_chapters": 113,
+  "processed_chapters": 113,
+  "failed_chapters": 0,
+  "duplicate_chapter_numbers": [],
+  "missing_chapter_numbers": [],
+  "declared_chars": 287666,
+  "measured_chars": 287666,
+  "non_whitespace_chars": 241355,
+  "source_completion": "serial_snapshot",
+  "metadata_conflicts": [
+    "CSV declared 111 vs strict parsed/TXT header 113"
+  ],
+  "training_eligible": false,
+  "status": "completed_with_metadata_note_structural_only",
+  "source_blob_sha": "3078494aba32c10c835917bf66843d7d66e1441f"
+}
