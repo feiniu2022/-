@@ -1,6 +1,6 @@
 {
   "backup_id": "distill-backup-20261229",
-  "updated_at": "2026-12-30T09:00:00+08:00",
+  "updated_at": "2026-12-30T09:05:00+08:00",
   "repository": "feiniu2022/-",
   "backup_branch": "distill-backup-20261229",
   "previous_backup_commit": "2eff7c76659ae8c7bfd75036e97f407562db72df",
@@ -158,10 +158,9 @@
     },
     {
       "batch_id": "batch19-20261230",
-      "books": 3,
+      "books": 4,
       "pending_books": [
-        "FQ_6911937135796816909",
-        "FQ_7314313176613407806"
+        "FQ_6911937135796816909"
       ],
       "verification_branch": "batch19-verification-20261230",
       "verification_head": null
@@ -1199,11 +1198,13 @@
     },
     {
       "branch": "batch19-book05-20261230",
-      "head_commit": null,
+      "head_commit": "e8106a3c7a4d5d6fd402ba511b47c8b6eb981edd",
       "book_id": "FQ_7314313176613407806",
-      "status": "parked_no_candidate",
-      "source_blob_sha": null,
-      "paths": []
+      "status": "completed_with_metadata_note_structural_only",
+      "source_blob_sha": "5eb562876a5214c85bff5e55b60ea23ca63f30cb",
+      "paths": [
+        "books/FQ_7314313176613407806/"
+      ]
     },
     {
       "branch": "batch19-verification-20261230",
@@ -1217,13 +1218,13 @@
     }
   ],
   "counts": {
-    "structural_distilled_books": 77,
-    "structural_chapter_cards_estimate": 82816,
+    "structural_distilled_books": 78,
+    "structural_chapter_cards_estimate": 83189,
     "semantic_training_ready_books": 0,
     "independent_verified_books": 0,
     "human_approved_books": 0,
     "training_eligible_books": 0,
-    "pending_books": 16
+    "pending_books": 15
   },
   "pending_books": [
     {
@@ -1315,12 +1316,6 @@
       "reason": "6.2MB source read transport closed; no full chapter cards",
       "status": "parked_pending",
       "source_blob_sha": "3b9859d12449d48048a138032105a5c7a0f255df"
-    },
-    {
-      "book_id": "FQ_7314313176613407806",
-      "reason": "distiller stalled with no candidate artifacts; interrupted to avoid batch deadlock",
-      "status": "parked_pending",
-      "source_blob_sha": "unknown"
     }
   ],
   "unique_source_blobs": [
@@ -1651,6 +1646,10 @@
     {
       "sha": "b82a6025be6934123bddc10a7d5cac7c86414863",
       "book_id": "FQ_7134523177480227854"
+    },
+    {
+      "sha": "5eb562876a5214c85bff5e55b60ea23ca63f30cb",
+      "book_id": "FQ_7314313176613407806"
     }
   ],
   "global_policy": {
