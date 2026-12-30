@@ -1,0 +1,38 @@
+{
+  "book_id": "FQ_7560536855758785598",
+  "title": "早知道不这么玩了！",
+  "source_title": "穿越反派，但前女友都是灭世级",
+  "author": "洛然123",
+  "source_path": "fulltext/read_west_西方奇幻/06_早知道不这么玩了！_7560536855758785598.txt",
+  "source_blob_sha": "49b61ac87cae937cceee269697c23cd520b495b6",
+  "file_title": "早知道不这么玩了！",
+  "file_title_conflict": true,
+  "title_resolution": "正文头部标题为《穿越反派，但前女友都是灭世级》，文件名标题为《早知道不这么玩了！》；按正文标题为权威身份，保留文件名别名",
+  "declared_chapters_header": 497,
+  "parsed_chapters": 497,
+  "processed_chapters": 497,
+  "failed_chapters": 0,
+  "duplicate_chapter_numbers": [
+    270
+  ],
+  "missing_chapter_numbers": [
+    272
+  ],
+  "source_chars": 1230737,
+  "measured_chars": 1230737,
+  "non_whitespace_chars": 1094331,
+  "source_completion": "serial_snapshot",
+  "status": "needs_review",
+  "semantic_status": "not_run",
+  "chapter_cards_status": "structural_index_complete",
+  "training_eligible": false,
+  "prompt_version": "structural-index-v1",
+  "parser_version": "chapter-regex-v2",
+  "captured_date": "2026-12-30",
+  "visibility": "unknown",
+  "notes": [
+    "本次仅完成章节索引和结构卡占位，未调用语义蒸馏模型；所有语义字段留空。",
+    "内容章节数与文件头声明均为497；标题存在文件名/正文头部差异。",
+    "章节编号存在重复第270章与缺失第272章，按规则保持 needs_review；不补写章节。"
+  ]
+}
