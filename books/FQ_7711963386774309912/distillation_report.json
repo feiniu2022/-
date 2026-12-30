@@ -6,7 +6,7 @@
   "source_path": "fulltext/new_farming_都市种田/03_穿越六十年代成为老登的悠闲生活_7711963386774309912.txt",
   "status": "needs_review",
   "distillation_mode": "structural_index_only",
-  "semantic_status": "not_run",
+  "semantic_status": "pending_independent_review",
   "total_chapters": 107,
   "parsed_chapters": 107,
   "processed_chapters": 107,
@@ -14,7 +14,7 @@
   "source_coverage": 1,
   "arc_count": 6,
   "chapter_cards_count": 107,
-  "chapter_verification_count": 0,
+  "chapter_verification_count": 107,
   "metadata_conflicts": [
     {
       "conflict_id": "FQ_7711963386774309912_CONFLICT_1",
@@ -32,6 +32,8 @@
   "training_eligible": false,
   "notes": [
     "存在卷内章节号重复/缺失（第45章重复，第21/47章缺失）；物理章节已全覆盖，但需人工确认编号。",
-    "仅生成章节/阶段结构索引与元数据审计，未调用语义蒸馏模型；连载快照未推断结局。"
-  ]
+    "仅生成章节/阶段结构索引与元数据审计，未调用语义蒸馏模型；连载快照未推断结局。",
+    "修复批次补齐107条结构核验记录及标准文件；未进行语义独立核验。"
+  ],
+  "verification_scope": "structural_only"
 }
