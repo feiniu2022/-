@@ -1,0 +1,353 @@
+{
+  "batch_id": "batch32",
+  "verification_batch": "batch32-verification-20261230",
+  "generated_at": "2026-12-30T01:03:35Z",
+  "verifier_role": "唯一核验代理",
+  "verification_mode": "source/coverage/metadata/schema/book_id audit only; no semantic model call",
+  "training_eligible": false,
+  "note": "本批所有结果均为结构候选；未进入训练、偏好库或RAG晋级。结构索引不等于语义蒸馏或人工认可。",
+  "aggregate": {
+    "books_expected": 5,
+    "candidate_outputs": 5,
+    "blocked_no_output": 0,
+    "failed_chapters": 0,
+    "parsed_chapters_total": 487,
+    "processed_chapters_total": 487,
+    "chapter_cards_total": 487,
+    "declared_coverage_1_0_books": 4,
+    "structural_chapter_coverage_pass_books": 5,
+    "semantic_verified_chapters": 0,
+    "human_approved_chapters": 0,
+    "training_eligible_books": 0,
+    "metadata_conflict_count": 7,
+    "branch_contaminated_books": 4,
+    "missing_core_artifact_books": 2
+  },
+  "books": [
+    {
+      "ordinal": 1,
+      "book_id": "FQ_7461461906209917976",
+      "title": "既然重生，那就摆烂吧",
+      "branch": "batch32-book01-20261230",
+      "commit": "8ea5230bde1d4d49a0521aad9afeb07d538ef2bc",
+      "source_blob_sha": "bdbf7931387fb345fd02fed3d3c88febe160faf5",
+      "parsed_chapters": 53,
+      "processed_chapters": 53,
+      "failed_chapters": 0,
+      "declared_chapters": 54,
+      "chapter_cards": 53,
+      "arc_cards": 3,
+      "source_coverage": 0.9814814814814815,
+      "status": "needs_review",
+      "semantic_status": "not_run",
+      "independent_verification": "completed_structural_only",
+      "human_approval": false,
+      "training_eligible": false,
+      "metadata_conflicts": [
+        "CSV/header declared chapters 54 but strict parser found 53 headings numbered 0-52; serial snapshot/one declared chapter unresolved.",
+        "TXT header declared chars 234499 vs CSV/measured UTF-16 chars 276574."
+      ],
+      "checks": {
+        "chapter_sequence": "0..52 contiguous; no duplicate; no failed chapters",
+        "chapter_card_book_id_isolated": true,
+        "arc_refs_cover_all_53_cards": true
+      },
+      "artifact_check": {
+        "required_core": [
+          "manifest.json",
+          "chapter_manifest.jsonl",
+          "chapter_cards.jsonl",
+          "stage_cards.jsonl",
+          "story_dna.json",
+          "identity_validation.json",
+          "checkpoint.json",
+          "distillation_report.json"
+        ],
+        "missing": [],
+        "present_auxiliary": []
+      },
+      "schema_notes": [
+        "Uses manifest.json/stage_cards.jsonl rather than book_manifest.json/arc_cards.json; internally consistent for this candidate."
+      ],
+      "branch_contamination": {
+        "detected": true,
+        "non_target_books": [
+          "FQ_7700721850770279449",
+          "FQ_7701559306092563481",
+          "FQ_7709886489429036094",
+          "FQ_7710084069681269822",
+          "FQ_7713899683478768665",
+          "FQ_7716927668955925566"
+        ],
+        "merge_scope": "仅取 books/FQ_7461461906209917976/，禁止整分支合并"
+      }
+    },
+    {
+      "ordinal": 2,
+      "book_id": "FQ_7711245305823366168",
+      "title": "穿书女频，冰山女总裁被我虐惨了",
+      "branch": "batch32-book02-20261230",
+      "commit": "bb1e1f41ba1fbedf20c6b1f72e2d643b8f7c143d",
+      "source_blob_sha": "2625a75d3e5da165038777aa5b7f91b69cc63b40",
+      "parsed_chapters": 98,
+      "processed_chapters": 98,
+      "failed_chapters": 0,
+      "declared_chapters": {
+        "csv": 95,
+        "header": 98
+      },
+      "chapter_cards": 98,
+      "arc_cards": 4,
+      "source_coverage": 1,
+      "status": "completed_with_metadata_note_structural_only",
+      "semantic_status": "not_run",
+      "independent_verification": "completed_structural_only",
+      "human_approval": false,
+      "training_eligible": false,
+      "metadata_conflicts": [
+        "Catalog/CSV declared 95 vs TXT header and parsed 98.",
+        "TXT header chars 222851 vs CSV/measured 259481."
+      ],
+      "checks": {
+        "chapter_sequence": "1..98 contiguous; no duplicate/missing",
+        "chapter_card_book_id_isolated": true,
+        "arc_refs_cover_all_98_cards": true
+      },
+      "artifact_check": {
+        "required_core": [
+          "book_manifest.json",
+          "chapter_manifest.jsonl",
+          "chapter_cards.jsonl",
+          "arc_cards.json",
+          "story_dna.json",
+          "metadata_audit.json",
+          "distillation_report.json"
+        ],
+        "missing": [],
+        "present_auxiliary": [
+          "characters.json",
+          "conflicts.json",
+          "foreshadowing.json",
+          "style_profile.json",
+          "timeline.json"
+        ]
+      },
+      "branch_contamination": {
+        "detected": true,
+        "non_target_books": [
+          "FQ_7700721850770279449",
+          "FQ_7701559306092563481",
+          "FQ_7709886489429036094",
+          "FQ_7710084069681269822",
+          "FQ_7713899683478768665",
+          "FQ_7716927668955925566"
+        ],
+        "merge_scope": "仅取 books/FQ_7711245305823366168/，禁止整分支合并"
+      }
+    },
+    {
+      "ordinal": 3,
+      "book_id": "FQ_7699697181053160473",
+      "title": "穿书赘婿，协议妻子全家听我心声",
+      "branch": "batch32-book03-20261230",
+      "commit": "b2f5fed83478ef6151aa973a5edfc1f7a943cd0c",
+      "source_blob_sha": "b32b44ba4401cdb714a5698c4bdbc393ef66ab8a",
+      "parsed_chapters": 141,
+      "processed_chapters": 141,
+      "failed_chapters": 0,
+      "declared_chapters": {
+        "csv": 139,
+        "header": 141
+      },
+      "chapter_cards": 141,
+      "arc_cards": 5,
+      "source_coverage": 1,
+      "status": "completed_with_metadata_note_structural_only",
+      "semantic_status": "not_run",
+      "independent_verification": "completed_structural_only",
+      "human_approval": false,
+      "training_eligible": false,
+      "metadata_conflicts": [
+        "CSV declared 139 vs TXT header and parsed 141;正文章节连续1..141。"
+      ],
+      "checks": {
+        "chapter_sequence": "1..141 contiguous; no duplicate/missing",
+        "chapter_card_book_id_isolated": true,
+        "arc_refs_cover_all_141_cards": true
+      },
+      "artifact_check": {
+        "required_core": [
+          "book_manifest.json",
+          "chapter_manifest.jsonl",
+          "chapter_cards.jsonl",
+          "arc_cards.json",
+          "story_dna.json",
+          "metadata_audit.json",
+          "distillation_report.json"
+        ],
+        "missing": [
+          "characters.json",
+          "timeline.json",
+          "foreshadowing.json",
+          "conflicts.json",
+          "style_profile.json"
+        ],
+        "present_auxiliary": []
+      },
+      "schema_notes": [
+        "Chapter cards contain heuristic semantic-looking fields but confidence=candidate_heuristic and no independent semantic review; not eligible for training."
+      ],
+      "branch_contamination": {
+        "detected": true,
+        "non_target_books": [
+          "FQ_7700721850770279449",
+          "FQ_7701559306092563481",
+          "FQ_7709886489429036094",
+          "FQ_7710084069681269822",
+          "FQ_7713899683478768665",
+          "FQ_7716927668955925566"
+        ],
+        "merge_scope": "仅取 books/FQ_7699697181053160473/，禁止整分支合并"
+      }
+    },
+    {
+      "ordinal": 4,
+      "book_id": "FQ_7454771512105520190",
+      "title": "龙隐7号",
+      "branch": "batch32-book04-20261230",
+      "commit": "f1d745f7c910e643dd2ce445d27ddda248cf9cb9",
+      "source_blob_sha": "f722d0a146f6f0039f5204403b871ae947fe0cd6",
+      "parsed_chapters": 111,
+      "processed_chapters": 111,
+      "failed_chapters": 0,
+      "declared_chapters": {
+        "csv": 111,
+        "header": 111
+      },
+      "chapter_cards": 111,
+      "arc_cards": 4,
+      "source_coverage": 1,
+      "status": "candidate_structural",
+      "semantic_status": "not_run",
+      "independent_verification": "completed_structural_only",
+      "human_approval": false,
+      "training_eligible": false,
+      "metadata_conflicts": [
+        "CSV 312168、TXT header 275864、measured 312168 字符口径不一致。"
+      ],
+      "checks": {
+        "chapter_sequence": "1..111 contiguous; no duplicate/missing",
+        "chapter_card_book_id_isolated": true,
+        "arc_refs_cover_all_111_cards": true
+      },
+      "artifact_check": {
+        "required_core": [
+          "book_manifest.json",
+          "chapter_manifest.jsonl",
+          "chapter_cards.jsonl",
+          "arc_cards.json",
+          "story_dna.json",
+          "distillation_report.json"
+        ],
+        "missing": [
+          "distillation_report.json"
+        ],
+        "present_auxiliary": [
+          "audit_report.json",
+          "character_states.json",
+          "conflicts.json",
+          "foreshadowing.json",
+          "timeline.json"
+        ],
+        "note": "audit_report.json is present in place of distillation_report.json"
+      },
+      "schema_notes": [
+        "chapter_id/chapter_key are local ch_0001..ch_0111 rather than FQ-prefixed IDs; chapter cards, manifests, and arc refs agree, but differs from canonical ID convention."
+      ],
+      "branch_contamination": {
+        "detected": false,
+        "non_target_books": [],
+        "merge_scope": "仅取 candidates/FQ_7454771512105520190/；分支无其他书籍目录"
+      }
+    },
+    {
+      "ordinal": 5,
+      "book_id": "FQ_7709772490494446616",
+      "title": "龙阙暗刃：无名护山河",
+      "branch": "batch32-book05-20261230",
+      "commit": "70037c2102ce358e55d02283c0671b9d5133d906",
+      "source_blob_sha": "bdad351cfc46ed4c3a6cb98ad5f6aafee09a0730",
+      "parsed_chapters": 84,
+      "processed_chapters": 84,
+      "failed_chapters": 0,
+      "declared_chapters": 82,
+      "chapter_cards": 84,
+      "arc_cards": 5,
+      "source_coverage": 1,
+      "status": "completed_with_metadata_note",
+      "semantic_status": "not_run",
+      "independent_verification": "completed_structural_only",
+      "human_approval": false,
+      "training_eligible": false,
+      "metadata_conflicts": [
+        "Catalog/CSV declared 82 vs downloaded and parsed 84; strict sequence 1..84."
+      ],
+      "checks": {
+        "chapter_sequence": "1..84 contiguous; no duplicate/missing",
+        "chapter_card_book_id_isolated": true,
+        "arc_refs_cover_all_84_cards": true
+      },
+      "artifact_check": {
+        "required_core": [
+          "book_manifest.json",
+          "chapter_manifest.jsonl",
+          "chapter_cards.jsonl",
+          "arc_cards.json",
+          "story_dna.json",
+          "metadata_audit.json",
+          "distillation_report.json"
+        ],
+        "missing": [],
+        "present_auxiliary": [
+          "characters.json",
+          "conflicts.json",
+          "foreshadowing.json",
+          "style_profile.json",
+          "timeline.json",
+          "chapter_verifications.jsonl"
+        ]
+      },
+      "branch_contamination": {
+        "detected": true,
+        "non_target_books": [
+          "FQ_7700721850770279449",
+          "FQ_7701559306092563481",
+          "FQ_7709886489429036094",
+          "FQ_7710084069681269822",
+          "FQ_7713899683478768665",
+          "FQ_7716927668955925566"
+        ],
+        "merge_scope": "仅取 books/FQ_7709772490494446616/，禁止整分支合并"
+      }
+    }
+  ],
+  "verifier_conclusion": {
+    "accepted_for_structural_backup": [
+      "FQ_7461461906209917976",
+      "FQ_7711245305823366168",
+      "FQ_7699697181053160473",
+      "FQ_7454771512105520190",
+      "FQ_7709772490494446616"
+    ],
+    "needs_review": [
+      "FQ_7461461906209917976",
+      "FQ_7711245305823366168",
+      "FQ_7699697181053160473",
+      "FQ_7454771512105520190",
+      "FQ_7709772490494446616"
+    ],
+    "blocked": [],
+    "merge_policy": "只合并每本目标book_id目录，不合并整分支。所有5本保持training_eligible=false；结构候选不等于语义蒸馏、独立语义复核或人工批准。",
+    "next_action": "修正b1未解析的声明章节/保留serial snapshot；补齐b3辅助结构文件；补齐b4 distillation_report并统一chapter_id；随后再做独立语义核验和人审。"
+  }
+}
