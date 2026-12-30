@@ -1,0 +1,28 @@
+{
+  "schema_version": "batch34.identity_validation.v1",
+  "book_id": "FQ_7712031305747139609",
+  "catalog_title": "童话世界的国王",
+  "source_title_from_header": "童话世界的国王",
+  "author": "南方的安心",
+  "filename_title": "童话世界的国王",
+  "title_match": true,
+  "author_match": true,
+  "chapter_declared_csv": 81,
+  "chapter_declared_header": 85,
+  "chapter_parsed": 85,
+  "char_declared_csv": 216895,
+  "char_declared_header": 190859,
+  "char_measured": 216895,
+  "source_blob_sha": "a71be44af46308efa7c8eb795e423d6759c53667",
+  "source_completion": "serial_snapshot",
+  "metadata_conflicts": [
+    "catalog_chapters_vs_header_and_parsed",
+    "csv_chars_vs_header_chars"
+  ],
+  "identity_status": "confirmed_metadata_with_conflict",
+  "rights_status": "source_license_requires_review",
+  "training_eligible": false,
+  "notes": [
+    "仓库 LICENSE/README 的训练许可声明尚未独立核实；保留为结构候选，不进入训练库。"
+  ]
+}
