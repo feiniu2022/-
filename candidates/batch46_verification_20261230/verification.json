@@ -1,0 +1,281 @@
+{
+  "batch_id": "batch46",
+  "verification_id": "batch46_verification_20261230",
+  "generated_at": "2026-12-30T11:01:00Z",
+  "verifier": "batch46-verifier",
+  "verification_scope": "structural-only; no semantic model calls; no human approval",
+  "policy": {
+    "training_eligible": false,
+    "semantic_verified": false,
+    "human_approved": false,
+    "raw_text_copied": false,
+    "cross_book_memory_used": false
+  },
+  "source_branches": {
+    "book01": {
+      "branch": "batch46-book01-20261230",
+      "head": "a06658848d3f509cf7d9aea472ec29c4df583e4c"
+    },
+    "book02": {
+      "branch": "batch46-book02-20261230",
+      "head": "da2b07dc0bac943b5bfed953bb17ab2bc445a0de"
+    },
+    "book03": {
+      "branch": "batch46-book03-20261230",
+      "head": "1dc5b4fa555561e10362312af88999354d68c927"
+    },
+    "book04": {
+      "branch": "batch46-book04-20261230",
+      "head": "8c84b73bc44d443a526572cb82ecf2f72ae9da7f"
+    },
+    "book05": {
+      "branch": "batch46-book05-20261230",
+      "head": "aa9ef28b44a3e4d5d6bdb26fc4c6a275209b7caa"
+    }
+  },
+  "aggregate": {
+    "submitted_books": 5,
+    "structural_records_present": 5,
+    "physical_chapters": 1428,
+    "unique_chapter_numbers": 1426,
+    "processed_chapters": 1428,
+    "failed_chapters": 0,
+    "chapter_coverage": 1,
+    "arc_cards": 50,
+    "standard_files_missing_books": 1,
+    "source_linkage_incomplete_books": 3,
+    "metadata_note_books": 5,
+    "training_eligible_books": 0
+  },
+  "standard_files": [
+    "README.md",
+    "book_manifest.json",
+    "metadata_audit.json",
+    "chapter_manifest.jsonl",
+    "chapter_cards.jsonl",
+    "chapter_verifications.jsonl",
+    "arc_cards.json",
+    "story_dna.json",
+    "book_summary.json",
+    "characters.json",
+    "timeline.json",
+    "foreshadowing.json",
+    "conflicts.json",
+    "style_profile.json",
+    "distillation_report.json"
+  ],
+  "books": [
+    {
+      "book_id": "FQ_7663827077837098008",
+      "title": "美警：开局逮到局长千金酒驾超速",
+      "source_title": "人在美利坚，每周推进白妹路线",
+      "author": "森秋海阳",
+      "output_root": "books/FQ_7663827077837098008",
+      "source_blob_sha": "4e45873b660795bc187e69fcfc49ee80ec8eba14",
+      "parsed_chapters": 297,
+      "processed_chapters": 297,
+      "failed_chapters": 0,
+      "unique_chapter_numbers": 297,
+      "coverage": 1,
+      "arc_count": 10,
+      "standard_file_count": 15,
+      "missing_standard_files": [],
+      "chapter_manifest_lines": 297,
+      "chapter_cards_lines": 297,
+      "chapter_verifications_lines": 297,
+      "verification_status_counts": {
+        "verified": 297
+      },
+      "book_id_isolated": true,
+      "source_sha_linkage": {
+        "book_manifest": true,
+        "metadata_audit": true,
+        "chapter_manifest": false,
+        "chapter_cards": true,
+        "chapter_verifications": true
+      },
+      "status": "source_linkage_incomplete",
+      "metadata_conflicts": [
+        "title_conflict: catalog/filename differs from TXT header",
+        "declared_chars_vs_measured_chars: header 747150 vs measured 864444"
+      ],
+      "semantic_verified": false,
+      "human_approved": false,
+      "training_eligible": false,
+      "notes": [
+        "All structural chapter/card counts and IDs match. chapter_manifest.jsonl omits source_blob_sha on all 297 rows; do not claim full file-level source-SHA verification.",
+        "Serial snapshot; no ending inferred."
+      ]
+    },
+    {
+      "book_id": "FQ_7671579218727160857",
+      "title": "门道修仙，我的体内有两座门",
+      "source_title": "如果空间不够强，那再加上禁术",
+      "author": "小懒娃",
+      "output_root": "books/FQ_7671579218727160857",
+      "source_blob_sha": "c5ff73b9c85845fb8b7ef3d35bd32b84598aaac1",
+      "parsed_chapters": 288,
+      "processed_chapters": 288,
+      "failed_chapters": 0,
+      "unique_chapter_numbers": 288,
+      "coverage": 1,
+      "arc_count": 10,
+      "standard_file_count": 15,
+      "missing_standard_files": [],
+      "chapter_manifest_lines": 288,
+      "chapter_cards_lines": 288,
+      "chapter_verifications_lines": 288,
+      "verification_status_counts": {
+        "verified": 288
+      },
+      "book_id_isolated": true,
+      "source_sha_linkage": {
+        "book_manifest": true,
+        "metadata_audit": true,
+        "chapter_manifest": false,
+        "chapter_cards": true,
+        "chapter_verifications": true
+      },
+      "status": "source_linkage_incomplete",
+      "metadata_conflicts": [
+        "title_conflict: filename/catalog differs from TXT header",
+        "character_count_conflict: header declared 605415 vs measured 705983"
+      ],
+      "semantic_verified": false,
+      "human_approved": false,
+      "training_eligible": false,
+      "notes": [
+        "All structural chapter/card counts and IDs match. chapter_manifest.jsonl omits source_blob_sha on all 288 rows; do not claim full file-level source-SHA verification.",
+        "Serial snapshot; no ending inferred."
+      ]
+    },
+    {
+      "book_id": "FQ_7672668545297157144",
+      "title": "毒雾末世：我能提取万物词条",
+      "source_title": "毒雾末世：我能提取万物词条",
+      "author": "云梦残叶",
+      "output_root": "books/FQ_7672668545297157144",
+      "source_blob_sha": "479c86bdf6fc294c03fd885763a0b2387dbcdab1",
+      "parsed_chapters": 206,
+      "processed_chapters": 206,
+      "failed_chapters": 0,
+      "unique_chapter_numbers": 206,
+      "coverage": 1,
+      "arc_count": 7,
+      "standard_file_count": 15,
+      "missing_standard_files": [
+        "book_summary.json"
+      ],
+      "chapter_manifest_lines": 206,
+      "chapter_cards_lines": 206,
+      "chapter_verifications_lines": 206,
+      "verification_status_counts": {
+        "needs_independent_semantic_review": 206
+      },
+      "book_id_isolated": true,
+      "source_sha_linkage": {
+        "book_manifest": true,
+        "metadata_audit": true,
+        "chapter_manifest": false,
+        "chapter_cards": false,
+        "chapter_verifications": false
+      },
+      "status": "source_linkage_incomplete",
+      "metadata_conflicts": [
+        "declared_chars_differs_from_measured_chars: header 455198 vs measured 534240"
+      ],
+      "semantic_verified": false,
+      "human_approved": false,
+      "training_eligible": false,
+      "notes": [
+        "Chapter boundaries/cards are present and counts match, but chapter-level records carry no source_blob_sha; only path/offset references. book_summary.json is missing from the standard set. Structural index only; semantic fields were not run.",
+        "Serial snapshot; no ending inferred."
+      ]
+    },
+    {
+      "book_id": "FQ_7673521851523419198",
+      "title": "游走神话时代，开局拜师道门天师",
+      "source_title": "游历诸天神话，归来你说鬼怪复苏",
+      "author": "六个大脑瓜",
+      "output_root": "books/FQ_7673521851523419198",
+      "source_blob_sha": "0513676254059d3f4f92ffc7249d91eacbdb3b2d",
+      "parsed_chapters": 275,
+      "processed_chapters": 275,
+      "failed_chapters": 0,
+      "unique_chapter_numbers": 275,
+      "coverage": 1,
+      "arc_count": 10,
+      "standard_file_count": 15,
+      "missing_standard_files": [],
+      "chapter_manifest_lines": 275,
+      "chapter_cards_lines": 275,
+      "chapter_verifications_lines": 275,
+      "verification_status_counts": {
+        "needs_review": 275
+      },
+      "book_id_isolated": true,
+      "source_sha_linkage": {
+        "book_manifest": true,
+        "metadata_audit": true,
+        "chapter_manifest": true,
+        "chapter_cards": true,
+        "chapter_verifications": true
+      },
+      "status": "verified_structural_metadata_note",
+      "metadata_conflicts": [
+        "title_conflict: catalog title differs from TXT header; alias pending confirmation"
+      ],
+      "semantic_verified": false,
+      "human_approved": false,
+      "training_eligible": false,
+      "notes": [
+        "All standard files, counts, IDs and chapter-level source SHA references match. Verification status remains needs_review because semantic verification has not run; title alias remains a metadata note.",
+        "Serial snapshot; no ending inferred."
+      ]
+    },
+    {
+      "book_id": "FQ_7674539206546312254",
+      "title": "小区求生：开局觉醒奇迹药剂师",
+      "source_title": "小区求生：我居然觉醒药剂师序列",
+      "author": "爱吃燕麦吐司的张二",
+      "output_root": "distillation/FQ_7674539206546312254",
+      "source_blob_sha": "7e65a096e21935ab5ed962d686b06965edcdda2c",
+      "parsed_chapters": 362,
+      "processed_chapters": 362,
+      "failed_chapters": 0,
+      "unique_chapter_numbers": 360,
+      "coverage": 1,
+      "arc_count": 13,
+      "standard_file_count": 16,
+      "missing_standard_files": [],
+      "chapter_manifest_lines": 362,
+      "chapter_cards_lines": 362,
+      "chapter_verifications_lines": 362,
+      "verification_status_counts": {
+        "needs_review": 362
+      },
+      "book_id_isolated": true,
+      "source_sha_linkage": {
+        "book_manifest": true,
+        "metadata_audit": true,
+        "chapter_manifest": true,
+        "chapter_cards": true,
+        "chapter_verifications": true
+      },
+      "status": "verified_structural_metadata_note",
+      "metadata_conflicts": [
+        "header_title_differs_from_filename:小区求生：我居然觉醒药剂师序列",
+        "duplicate_chapter_numbers:48,252",
+        "missing_chapter_numbers:211"
+      ],
+      "notes": [
+        "All standard files plus chunk_manifest.jsonl exist; 362 physical chapter records, 360 unique chapter numbers. Duplicate/missing numbers are preserved and not repaired. Chapter 362 carries chapter_no 361, consistent with the recorded numbering anomaly.",
+        "Serial snapshot; no ending inferred."
+      ],
+      "semantic_verified": false,
+      "human_approved": false,
+      "training_eligible": false
+    }
+  ],
+  "final_disposition": "No book is promoted to semantic/training data. Books 01-03 require source-linkage/file-set repair before structural verification can be considered complete; books 04-05 pass structural integrity with metadata notes but remain non-training candidates pending semantic verification and human approval."
+}
