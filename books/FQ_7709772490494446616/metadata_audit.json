@@ -1,0 +1,50 @@
+{
+  "book_id": "FQ_7709772490494446616",
+  "title": "龙阙暗刃：无名护山河",
+  "author": "妖孽哥",
+  "category": "new_war",
+  "file_path": "fulltext/new_war_都市战神/04_龙阙暗刃：无名护山河_7709772490494446616.txt",
+  "source_blob_sha": "bdad351cfc46ed4c3a6cb98ad5f6aafee09a0730",
+  "file_size_bytes": 277366,
+  "declared_chapters_csv": 82,
+  "downloaded_chapters": 84,
+  "parsed_chapters": 84,
+  "processed_chapters": 84,
+  "failed_chapters": 0,
+  "duplicate_chapters": 0,
+  "missing_chapters": 0,
+  "declared_chars": 277366,
+  "measured_chars": 277366,
+  "non_whitespace_chars": 251763,
+  "source_completion": "complete",
+  "metadata_conflicts": [
+    "catalog_declared_chapters_82_vs_downloaded_and_parsed_84"
+  ],
+  "prompt_version": "batch32-structural-v1",
+  "parser_version": "strict_heading_regex_v1",
+  "status": "completed_with_metadata_note",
+  "semantic_status": "not_run",
+  "independent_verification": false,
+  "human_approved": false,
+  "training_eligible": false,
+  "conflict_details": [
+    {
+      "type": "catalog_chapter_count_outdated",
+      "declared_chapters": 82,
+      "downloaded_chapters": 84,
+      "parsed_chapters": 84,
+      "resolution": "正文严格标题识别连续1..84；保留CSV声明82，不补写或删除章节"
+    }
+  ],
+  "chapter_sequence": {
+    "min": 1,
+    "max": 84,
+    "unique": 84,
+    "missing": [],
+    "duplicates": []
+  },
+  "title_conflict": false,
+  "author_conflict": false,
+  "rights_status": "source_license_requires_review",
+  "rights_basis": "仓库README/Licence声明待独立复核"
+}
