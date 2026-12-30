@@ -1,11 +1,11 @@
 {
   "batch_id": "batch41",
   "verifier_version": "independent-structural-v1",
-  "generated_at": "2026-12-30T10:29:20Z",
+  "generated_at": "2026-12-30T10:29:50Z",
   "repository": "feiniu2022/-",
   "verification_branch": "batch41-verification-20261230",
   "scope": "独立结构核验；不进行语义质量验证，不把结构候选提升为训练数据。",
-  "batch_status": "partial_pending",
+  "batch_status": "partial_parked",
   "books": [
     {
       "book_id": "FQ_7320218217488600126",
@@ -124,9 +124,9 @@
       "branch_head": "9489a39d9f01ab05bda3186fc2b4f99d3b9fea4b",
       "source_path": "fulltext/science_科幻末世/07_末日生存方案供应商_7496026299845053465.txt",
       "training_eligible": false,
-      "status": "pending",
+      "status": "parked_pending_no_artifacts",
       "output_present": false,
-      "reason": "branch has no book output; retry agent still running",
+      "reason": "原蒸馏代理长时间无提交后已中止；retry 代理同样无commit，按规则park，等待后续重试。",
       "standard_files_present": [],
       "standard_files_missing": [
         "README.md",
@@ -143,7 +143,9 @@
         "conflicts.json",
         "style_profile.json",
         "distillation_report.json"
-      ]
+      ],
+      "retry_state": "parked",
+      "no_artifacts": true
     },
     {
       "book_id": "FQ_7552067105378536473",
@@ -333,17 +335,18 @@
   "totals": {
     "book_count": 5,
     "output_present": 4,
-    "pending": 1,
+    "pending": 0,
     "structurally_readback": 4,
     "physical_processed": 3920,
     "failed_chapters": 0,
     "training_eligible": 0,
     "needs_review": 3,
-    "metadata_note": 1
+    "metadata_note": 1,
+    "parked_pending": 1
   },
   "acceptance": {
     "all_five_outputs": false,
-    "reason": "book02 has no branch output or manifest; batch cannot be marked complete until it is committed and read back.",
+    "reason": "book02 was parked after no artifact/commit; only 4/5 books were independently read back. Batch41 is not completed; retry may append book02 later.",
     "training_eligible_all": false
   }
 }
