@@ -1,0 +1,22 @@
+{
+  "book_id": "FQ_7681181706686041150",
+  "style_status": "not_run",
+  "semantic_status": "not_run",
+  "training_eligible": false,
+  "genre": "科幻末世",
+  "abstract_rules": [
+    "结构索引阶段不提取可复现句式",
+    "保留题材级标签与叙事功能，不保存原文样本"
+  ],
+  "forbidden_rules": [
+    "不得复制原文段落",
+    "不得把结构候选当作已验证文风"
+  ],
+  "source_refs": [
+    {
+      "path": "fulltext/science_科幻末世/03_末日觉醒，每天一次超级四选一_7681181706686041150.txt",
+      "sha": "5bdae6637ed8e775b59eeb9d90b1344ba954ad64"
+    }
+  ],
+  "confidence": 0
+}
