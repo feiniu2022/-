@@ -1,0 +1,20 @@
+{
+  "schema_version": "batch34.style_profile.v1",
+  "book_id": "FQ_7712031305747139609",
+  "source_completion": "serial_snapshot",
+  "status": "structural_only",
+  "semantic_status": "not_run",
+  "profile": null,
+  "source_refs": [
+    {
+      "repository": "feiniu2022/fanqie-novel-fulltext",
+      "path": "fulltext/new_west_西方奇幻/02_童话世界的国王_7712031305747139609.txt",
+      "ref": "main",
+      "blob_sha": "a71be44af46308efa7c8eb795e423d6759c53667"
+    }
+  ],
+  "training_eligible": false,
+  "notes": [
+    "未从全文抽取可复用文风样本；防止原文表达混入通用规则。"
+  ]
+}
