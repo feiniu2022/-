@@ -1,0 +1,33 @@
+{
+  "book_id": "FQ_7367259250789190681",
+  "title": "我不过作作妖，怎么就成了白月光",
+  "source_refs": [
+    "source_blob:3234c8c6bbb855af6c763c0efecf55b9d2b46bf7"
+  ],
+  "core_premise": null,
+  "reader_promise": null,
+  "protagonist_initial_state": null,
+  "protagonist_end_state": null,
+  "main_conflict": null,
+  "world_rules": [],
+  "resource_system": null,
+  "escalation_ladder": [],
+  "character_arcs": [],
+  "relationship_network": [],
+  "timeline_ref": "timelines/FQ_7367259250789190681/timeline.json",
+  "foreshadowing_ref": "foreshadowing/FQ_7367259250789190681/foreshadowing.json",
+  "payoff_patterns": [],
+  "emotion_curve": [],
+  "chapter_progression_rules": [],
+  "ending_hook_rules": [],
+  "style_rules": [],
+  "failure_patterns": [
+    "semantic distillation not run"
+  ],
+  "generalizable_rules": [],
+  "source_coverage": 0.9947136563876652,
+  "confidence": 0.1,
+  "status": "needs_review",
+  "method": "structural-index-only",
+  "training_eligible": false
+}

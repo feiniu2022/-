@@ -1,0 +1,25 @@
+{
+  "book_id": "FQ_7367259250789190681",
+  "catalog_title": "我不过作作妖，怎么就成了白月光",
+  "source_title": "我不过作作妖，怎么就成了白月光",
+  "author": "叁生三三",
+  "declared_chapters_csv": 1135,
+  "declared_chapters_header": 1135,
+  "parsed_chapters": 1129,
+  "processed_chapters": 1129,
+  "failed_chapters": 0,
+  "declared_chars": 2683976,
+  "measured_chars": 2779254,
+  "non_whitespace_chars": 2466080,
+  "metadata_conflicts": [
+    {
+      "type": "catalog_chapter_count_outdated",
+      "declared": 1135,
+      "parsed": 1129,
+      "description": "Standard 第N章 headings found 1129; six markers may be番外/number resets and need review."
+    }
+  ],
+  "source_completion": "complete_text_snapshot",
+  "training_eligible": false,
+  "status": "needs_review"
+}

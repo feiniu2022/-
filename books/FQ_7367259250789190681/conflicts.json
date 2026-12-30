@@ -1,0 +1,14 @@
+{
+  "book_id": "FQ_7367259250789190681",
+  "conflicts": [
+    {
+      "conflict_id": "FQ_7367259250789190681_META_001",
+      "conflict_type": "catalog_chapter_count_outdated",
+      "description": "Declared 1135 vs parsed 1129; review six unresolved markers.",
+      "severity": "medium",
+      "status": "needs_review",
+      "resolution": null
+    }
+  ],
+  "status": "needs_review"
+}

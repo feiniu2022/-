@@ -1,0 +1,29 @@
+{
+  "book_id": "FQ_7367259250789190681",
+  "title": "我不过作作妖，怎么就成了白月光",
+  "author": "叁生三三",
+  "category": "female_modern",
+  "source_path": "fulltext/female_modern_现言脑洞/05_我不过作作妖，怎么就成了白月光_7367259250789190681.txt",
+  "source_blob_sha": "3234c8c6bbb855af6c763c0efecf55b9d2b46bf7",
+  "source_chars": 2779254,
+  "declared_chapters_csv": 1135,
+  "declared_chapters_header": 1135,
+  "parsed_chapters": 1129,
+  "processed_chapters": 1129,
+  "failed_chapters": 0,
+  "missing_chapters": 6,
+  "duplicate_chapters": 0,
+  "arc_count": 38,
+  "source_completion": "complete_text_snapshot",
+  "status": "needs_review",
+  "method": "structural-index-only",
+  "semantic_verified": false,
+  "human_approved": false,
+  "training_eligible": false,
+  "prompt_version": "v1.0-structural-index",
+  "parser_version": "v2-heading-regex",
+  "coverage": 0.9947136563876652,
+  "notes": [
+    "CSV/header declare 1135; standard chapter heading parser found 1129; six unresolved chapter markers require review."
+  ]
+}
