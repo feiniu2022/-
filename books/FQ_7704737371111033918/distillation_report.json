@@ -1,0 +1,34 @@
+{
+  "book_id": "FQ_7704737371111033918",
+  "status": "completed_with_metadata_note",
+  "source_blob_sha": "a8c9495d9ebc20f8b8d95deeb410b9122165f881",
+  "source_read_coverage": 1,
+  "total_chapters": 96,
+  "processed_chapters": 96,
+  "failed_chapters": 0,
+  "chapter_cards": 96,
+  "arc_cards": 5,
+  "semantic_cards": 0,
+  "independent_verified": false,
+  "human_approved": false,
+  "training_eligible": false,
+  "metadata_conflicts": [
+    "declared_chars_header_differs_from_csv",
+    "header_word_count_not_equal_to_measured_source_chars"
+  ],
+  "chapter_number_duplicates": [],
+  "chapter_number_missing": [],
+  "model_calls": 0,
+  "output_files": [
+    "chapter_manifest.jsonl",
+    "chapter_cards.jsonl",
+    "arc_cards.json",
+    "story_dna.json",
+    "metadata_audit.json",
+    "distillation_report.json",
+    "README.md"
+  ],
+  "notes": [
+    "This is a structural candidate/index only; semantic distillation and independent QA are pending."
+  ]
+}
