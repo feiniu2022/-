@@ -1,0 +1,277 @@
+{
+  "batch_id": "batch27-20261230",
+  "verification_mode": "independent_structural_audit",
+  "verification_scope": [
+    "chapter manifest count/continuity/duplicate/missing",
+    "chapter-card book_id isolation",
+    "source reference/blob linkage",
+    "arc reference coverage",
+    "required artifact presence",
+    "metadata audit/status consistency"
+  ],
+  "source_branches": [
+    {
+      "book_id": "FQ_7504433474799946776",
+      "branch": "batch27-book01-20261230",
+      "commit": "9f68dededd8a292d74ed490471effffc7d85f982",
+      "source_blob_sha": "3e25a7389749c681ca402ddce1f33c9e675a6acc"
+    },
+    {
+      "book_id": "FQ_7706064711053216830",
+      "branch": "batch27-book02-20261230",
+      "commit": "ba4c57382d1f56c2afcb23e20596fbfc69c388af",
+      "source_blob_sha": "34daba7eaff3fc985043db11bce1be7383ef2777"
+    },
+    {
+      "book_id": "FQ_7710909481600699417",
+      "branch": "batch27-book03-20261230",
+      "commit": "58314a5326df9321a33d90b68c4bef293f8e1723",
+      "source_blob_sha": "f25e332310e13bd618d50ca892b32ad569bbf7e6"
+    },
+    {
+      "book_id": "FQ_7716785982929914904",
+      "branch": "batch27-book04-20261230",
+      "commit": "87300c71fb26d293f916967491ccccea8899bc1a",
+      "source_blob_sha": "bf0ade8e5cb1159b5bc4f077e010be85ce4f05d3"
+    },
+    {
+      "book_id": "FQ_7715432224988154942",
+      "branch": "batch27-book05-20261230",
+      "commit": "7814c46ea4e51ede87ca837f82c98104d5c2a4e3",
+      "source_blob_sha": "94b26b3baf00d08fa89ffe4491782b8a30115f3a"
+    }
+  ],
+  "required_files": [
+    "book_manifest.json",
+    "chapter_manifest.jsonl",
+    "chapter_cards.jsonl",
+    "arc_cards.json",
+    "story_dna.json",
+    "metadata_audit.json",
+    "distillation_report.json",
+    "characters.json",
+    "timeline.json",
+    "foreshadowing.json",
+    "conflicts.json"
+  ],
+  "books": [
+    {
+      "book_id": "FQ_7504433474799946776",
+      "title": "末日首长：开局接管一座县城",
+      "branch": "batch27-book01-20261230",
+      "commit": "9f68dededd8a292d74ed490471effffc7d85f982",
+      "source_blob_sha": "3e25a7389749c681ca402ddce1f33c9e675a6acc",
+      "parsed_chapters": 134,
+      "processed_chapters": 134,
+      "failed_chapters": 0,
+      "missing_chapters": [],
+      "duplicate_chapters": [],
+      "arc_count": 5,
+      "arc_chapter_refs": 134,
+      "source_coverage": 1,
+      "arc_coverages": [
+        0.22388059701492538,
+        0.22388059701492538,
+        0.22388059701492538,
+        0.22388059701492538,
+        0.1044776119402985
+      ],
+      "chapter_manifest_continuous": true,
+      "book_id_isolated": true,
+      "source_sha_consistent": true,
+      "chapter_card_source_sha_embedded": true,
+      "required_files_present": true,
+      "metadata_conflicts": [
+        "CSV chapter count 131 vs header/parsed 134",
+        "CSV/header/measured/non-whitespace character count differs",
+        "chapter headings 117 and 124 omit 章 suffix but recovered"
+      ],
+      "status": "needs_review_arc_coverage_denominator",
+      "semantic_verified": false,
+      "human_approved": false,
+      "training_eligible": false,
+      "notes": [
+        "All 134 chapter refs are present and contiguous; per-arc source_coverage values are mathematically wrong despite full refs. Recompute arc coverage before any promotion.",
+        "Structural index only; no semantic review."
+      ]
+    },
+    {
+      "book_id": "FQ_7706064711053216830",
+      "title": "列车求生：等级无上限我选被动技",
+      "branch": "batch27-book02-20261230",
+      "commit": "ba4c57382d1f56c2afcb23e20596fbfc69c388af",
+      "source_blob_sha": "34daba7eaff3fc985043db11bce1be7383ef2777",
+      "parsed_chapters": 105,
+      "processed_chapters": 105,
+      "failed_chapters": 0,
+      "missing_chapters": [],
+      "duplicate_chapters": [],
+      "arc_count": 4,
+      "arc_chapter_refs": 105,
+      "source_coverage": 1,
+      "arc_coverages": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "chapter_manifest_continuous": true,
+      "book_id_isolated": true,
+      "source_sha_consistent": true,
+      "chapter_card_source_sha_embedded": false,
+      "required_files_present": true,
+      "metadata_conflicts": [
+        "CSV chapter count 102 vs header/parsed 105",
+        "declared chars 234301 vs measured 289366"
+      ],
+      "status": "verified_structural_candidate_with_metadata_note",
+      "semantic_verified": false,
+      "human_approved": false,
+      "training_eligible": false,
+      "notes": [
+        "Source blob SHA is present in book_manifest.source_refs but not repeated in chapter-card source_refs; path/offset linkage is present.",
+        "Structural index only; no semantic review."
+      ]
+    },
+    {
+      "book_id": "FQ_7710909481600699417",
+      "title": "穿书公路：开局截胡男主正宫美人",
+      "branch": "batch27-book03-20261230",
+      "commit": "58314a5326df9321a33d90b68c4bef293f8e1723",
+      "source_blob_sha": "f25e332310e13bd618d50ca892b32ad569bbf7e6",
+      "parsed_chapters": 114,
+      "processed_chapters": 114,
+      "failed_chapters": 0,
+      "missing_chapters": [],
+      "duplicate_chapters": [],
+      "arc_count": 4,
+      "arc_chapter_refs": 114,
+      "source_coverage": 1,
+      "arc_coverages": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "chapter_manifest_continuous": true,
+      "book_id_isolated": true,
+      "source_sha_consistent": true,
+      "chapter_card_source_sha_embedded": true,
+      "required_files_present": true,
+      "metadata_conflicts": [
+        "CSV chapter count 108 vs header/parsed 114"
+      ],
+      "status": "verified_structural_candidate_with_metadata_note",
+      "semantic_verified": false,
+      "human_approved": false,
+      "training_eligible": false,
+      "notes": [
+        "All 114 chapter cards/refs are contiguous and source-linked.",
+        "Structural index only; no semantic review."
+      ]
+    },
+    {
+      "book_id": "FQ_7716785982929914904",
+      "title": "星际领主：开局签到一艘护卫舰",
+      "branch": "batch27-book04-20261230",
+      "commit": "87300c71fb26d293f916967491ccccea8899bc1a",
+      "source_blob_sha": "bf0ade8e5cb1159b5bc4f077e010be85ce4f05d3",
+      "parsed_chapters": 68,
+      "processed_chapters": 68,
+      "failed_chapters": 0,
+      "missing_chapters": [],
+      "duplicate_chapters": [],
+      "arc_count": 3,
+      "arc_chapter_refs": 68,
+      "source_coverage": 1,
+      "arc_coverages": [
+        1,
+        1,
+        1
+      ],
+      "chapter_manifest_continuous": true,
+      "book_id_isolated": true,
+      "source_sha_consistent": true,
+      "chapter_card_source_sha_embedded": true,
+      "required_files_present": false,
+      "missing_required_files": [
+        "book_manifest.json",
+        "characters.json",
+        "timeline.json",
+        "foreshadowing.json",
+        "conflicts.json"
+      ],
+      "metadata_conflicts": [
+        "CSV chapter count 66 vs header/parsed 68",
+        "CSV chars 197721 vs header chars 160841"
+      ],
+      "status": "needs_review_missing_standard_files",
+      "semantic_verified": false,
+      "human_approved": false,
+      "training_eligible": false,
+      "notes": [
+        "Chapter index/cards and arcs are complete structurally, but required book-level artifacts are absent; cannot call complete."
+      ]
+    },
+    {
+      "book_id": "FQ_7715432224988154942",
+      "title": "末日车队，开局复制四个序列超凡",
+      "branch": "batch27-book05-20261230",
+      "commit": "7814c46ea4e51ede87ca837f82c98104d5c2a4e3",
+      "source_blob_sha": "94b26b3baf00d08fa89ffe4491782b8a30115f3a",
+      "parsed_chapters": 102,
+      "processed_chapters": 102,
+      "failed_chapters": 0,
+      "missing_chapters": [],
+      "duplicate_chapters": [],
+      "arc_count": 6,
+      "arc_chapter_refs": 102,
+      "source_coverage": 1,
+      "arc_coverages": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        0.1
+      ],
+      "chapter_manifest_continuous": true,
+      "book_id_isolated": true,
+      "source_sha_consistent": true,
+      "chapter_card_source_sha_embedded": true,
+      "required_files_present": true,
+      "metadata_conflicts": [
+        "CSV chapter count 98 vs header/parsed 102",
+        "CSV chars 244280 vs header chars 211290"
+      ],
+      "status": "needs_review_arc_coverage_denominator",
+      "semantic_verified": false,
+      "human_approved": false,
+      "training_eligible": false,
+      "notes": [
+        "All 102 chapter refs are present and contiguous; ARC_006 source_coverage=0.1 although its 12 refs are present. Recompute arc coverage.",
+        "Structural candidate only; no semantic review."
+      ]
+    }
+  ],
+  "totals": {
+    "books": 5,
+    "parsed_chapters": 523,
+    "processed_chapters": 523,
+    "failed_chapters": 0,
+    "missing_chapters": 0,
+    "duplicate_chapters": 0,
+    "arc_count": 24,
+    "arc_refs": 523,
+    "source_coverage_all_books": 1,
+    "semantic_verified_books": 0,
+    "human_approved_books": 0,
+    "training_eligible_books": 0,
+    "needs_review_books": 3,
+    "verified_structural_candidates": 2,
+    "metadata_note_books": 5,
+    "required_artifact_incomplete_books": 1
+  },
+  "global_training_eligible": false,
+  "conclusion": "All five books have complete contiguous chapter indexes and no chapter-level missing/duplicate failures. Two candidates pass structural/file checks with metadata notes; three require review for arc coverage denominator or missing required book-level files. No book is semantically independently verified or eligible for training."
+}
