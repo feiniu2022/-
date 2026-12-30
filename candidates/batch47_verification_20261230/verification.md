@@ -4,7 +4,7 @@
 - 书籍：5
 - 源覆盖率字段为1：5（不等同于章节编号完整）
 - 章节失败：0（结构候选处理统计）
-- 标准文件完整：0/5
+- 标准文件完整：1/5（书05补齐后）
 - 需要复核：5/5
 - training_eligible：0
 - 语义核验/人工批准：未执行
@@ -17,7 +17,7 @@
 | FQ_7678270580621052953 | 109/109 | 4 | needs_review | 缺 metadata_audit；核验仍 pending；部分文件 schema 不统一 | false |
 | FQ_7678301274537724990 | 287/287 | 10 | artifact_incomplete | 仅提交 chapter/arc/book cards，缺 manifest、verifications、辅助表和 style | false |
 | FQ_7679903132029029401 | 302物理/300唯一 | 11 | partial | 重复263/264；缺208/302；全部核验 needs_review | false |
-| FQ_7680574158022904857 | 350/350 | 12 | partial | 缺 chapter_verifications、style_profile | false |
+| FQ_7680574158022904857 | 350/350 | 12 | partial | 350条核验均 needs_review，尚未语义核验 | false |
 
 ## 验收结论
 
