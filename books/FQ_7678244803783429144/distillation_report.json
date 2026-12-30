@@ -17,7 +17,7 @@
   "source_chars": 537850,
   "distilled_chars": 0,
   "model_calls": 0,
-  "metadata_conflict_count": 1,
+  "metadata_conflict_count": 2,
   "unresolved_conflicts": 1,
   "verification_status": "pending",
   "semantic_verified": false,
@@ -46,5 +46,8 @@
     "manifest_chapter_lines": 195,
     "card_lines": 195,
     "verification_lines": 195
-  }
+  },
+  "notes": [
+    "Character count method conflict retained for verifier; title alias conflict is non-blocking per user instruction."
+  ]
 }
