@@ -1,0 +1,69 @@
+{
+  "schema_version": "batch33.story_dna.v1",
+  "book_id": "FQ_7718358806459075609",
+  "title": "雪岭狂飙：护送大小姐回国",
+  "author": "当年遇见阿衰",
+  "genre": "战神赘婿/都市战神",
+  "tags": [
+    "特种兵"
+  ],
+  "source_completion": "serial_snapshot",
+  "reader_promise": "退役兵王在限时护送任务中穿越高危环境，边境逃亡与关系升温并行。",
+  "initial_state": "主角为筹集亲近之人的高额医疗费用，在境外接下高风险护送任务。",
+  "core_engine": "限时任务+持续追杀+环境升级形成连续压力。",
+  "structural_arcs": [
+    {
+      "stage_id": "ST01",
+      "function": "任务承接、目标营救与首次脱离控制区",
+      "evidence": "chapter_titles_and_boundary_signals",
+      "confidence": "medium"
+    },
+    {
+      "stage_id": "ST02",
+      "function": "追逃升级、资源受限与关键人物/旧关系介入",
+      "evidence": "chapter_titles_and_boundary_signals",
+      "confidence": "medium"
+    },
+    {
+      "stage_id": "ST03",
+      "function": "追兵与阵营冲突扩大，转入雪山边境路线",
+      "evidence": "chapter_titles_and_boundary_signals",
+      "confidence": "medium"
+    },
+    {
+      "stage_id": "ST04",
+      "function": "极端环境挑战，快照在救治节点收束",
+      "evidence": "chapter_titles_and_boundary_signals",
+      "confidence": "medium"
+    }
+  ],
+  "recurring_structural_signals": {
+    "dominant_characters": [
+      "陈枭",
+      "江璃"
+    ],
+    "dominant_pressure": [
+      "追杀",
+      "护送时限",
+      "雪山/边境环境"
+    ],
+    "chapter_shape_summary": "63章均有非空正文；章节边界连续；对话/叙事开篇交替。"
+  },
+  "semantic_status": "not_run",
+  "independent_review_status": "pending",
+  "human_approval_status": "pending",
+  "training_eligible": false,
+  "rights_status": "source_license_requires_review",
+  "source_refs": [
+    {
+      "repository": "feiniu2022/fanqie-novel-fulltext",
+      "path": "fulltext/new_war_都市战神/09_雪岭狂飙：护送大小姐回国_7718358806459075609.txt",
+      "ref": "main",
+      "blob_sha": "535727240b9cc7be10bf6b0f8aa23c1a12dcb75c"
+    }
+  ],
+  "notes": [
+    "仅为结构候选；未对全文作语义模型蒸馏，不代表商业质量或已完成独立核验。",
+    "连载快照禁止推断最终结局。"
+  ]
+}
