@@ -1,0 +1,32 @@
+{
+  "schema_version": "batch32.distillation_report.v1",
+  "book_id": "FQ_7461461906209917976",
+  "title": "既然重生，那就摆烂吧",
+  "status": "needs_review",
+  "distillation_status": "structural_candidate",
+  "training_eligible": false,
+  "source_blob_sha": "bdbf7931387fb345fd02fed3d3c88febe160faf5",
+  "parsed_chapters": 53,
+  "processed_chapters": 53,
+  "failed_chapters": 0,
+  "declared_chapters": 54,
+  "source_coverage": 0.9814814814814815,
+  "arc_count": 3,
+  "metadata_conflicts": [
+    "CSV/header declared chapter count 54 but 53 chapter headings parsed (numbering 0-52); source is a serial snapshot.",
+    "TXT header declared chars 234499 vs CSV/measured UTF-16 chars 276574."
+  ],
+  "outputs": [
+    "manifest.json",
+    "chapter_cards.jsonl",
+    "stage_cards.jsonl",
+    "story_dna.json",
+    "identity_validation.json",
+    "checkpoint.json",
+    "distillation_report.json"
+  ],
+  "verification": "pending independent verifier",
+  "notes": [
+    "No model semantic claims; no training promotion."
+  ]
+}
