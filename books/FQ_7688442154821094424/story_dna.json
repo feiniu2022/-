@@ -1,0 +1,40 @@
+{
+  "book_id": "FQ_7688442154821094424",
+  "source_refs": [
+    {
+      "source_blob_sha": "1504510aababe072c3bcef1ebb3848c0d9ce1ee9",
+      "chapters": [
+        1,
+        185
+      ]
+    }
+  ],
+  "core_premise": "大学班级被卷入持续升级的噩梦游戏，主角凭借睡眠相关能力在群体危机中获得主动权。",
+  "reader_promise": "规则型惊悚、能力成长、群体博弈与阶段升级。",
+  "protagonist_initial_state": "大学生，觉醒睡眠相关超常能力。",
+  "protagonist_final_state": "未从连载快照推断。",
+  "main_conflict": "待语义核验",
+  "world_rules": [
+    "每轮游戏需遵守公布规则（待核验）"
+  ],
+  "escalation_ladder": [],
+  "character_arcs": [],
+  "relationship_network": [],
+  "timeline_ref": "timelines/FQ_7688442154821094424/timeline.json",
+  "foreshadowing_ref": "foreshadowing/FQ_7688442154821094424/foreshadowing.json",
+  "payoff_cycle": "待语义核验",
+  "emotion_curve": "待语义核验",
+  "chapter_progression_patterns": [
+    "每章保留独立章节卡，具体规律待语义核验"
+  ],
+  "ending_hook_patterns": "待语义核验",
+  "style_rules": [
+    "仅抽象统计，不保存原文长段"
+  ],
+  "failure_patterns": [],
+  "generalizable_rules": [],
+  "source_coverage": 1,
+  "confidence": 0.25,
+  "status": "structural_candidate_pending_semantic_verification",
+  "source_completion": "serial_snapshot"
+}
