@@ -1,0 +1,79 @@
+[
+  {
+    "character_id": "FQ_7716096291180121113_CHAR_zhouyan",
+    "name": "周衍",
+    "role": "主角",
+    "goals": [
+      "获得选择权",
+      "建立云栖茶山经营"
+    ],
+    "fears": [
+      "再次被旧秩序和关系拖累"
+    ],
+    "beliefs": [
+      "专业、证据与边界能换来长期经营"
+    ],
+    "knowledge_scope": "当前已公开章节",
+    "source_refs": [
+      "FQ_7716096291180121113_CH_0001",
+      "FQ_7716096291180121113_CH_0070"
+    ],
+    "confidence": 0.72
+  },
+  {
+    "character_id": "FQ_7716096291180121113_CHAR_wenzhixia",
+    "name": "温知夏",
+    "role": "合作/关系角色",
+    "goals": [
+      "茶舍与地方生活"
+    ],
+    "knowledge_scope": "已公开章节",
+    "source_refs": [
+      "FQ_7716096291180121113_CH_0006",
+      "FQ_7716096291180121113_CH_0065"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "character_id": "FQ_7716096291180121113_CHAR_baishuying",
+    "name": "白疏影",
+    "role": "银坊合作/关系角色",
+    "goals": [
+      "维持银坊与合作尊严"
+    ],
+    "knowledge_scope": "已公开章节",
+    "source_refs": [
+      "FQ_7716096291180121113_CH_0010",
+      "FQ_7716096291180121113_CH_0060"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "character_id": "FQ_7716096291180121113_CHAR_luqinghe",
+    "name": "陆青禾",
+    "role": "植物学/生态合作角色",
+    "goals": [
+      "生态样本与监测"
+    ],
+    "knowledge_scope": "已公开章节",
+    "source_refs": [
+      "FQ_7716096291180121113_CH_0061",
+      "FQ_7716096291180121113_CH_0063"
+    ],
+    "confidence": 0.55
+  },
+  {
+    "character_id": "FQ_7716096291180121113_CHAR_qianwantong",
+    "name": "钱万通",
+    "role": "竞争方",
+    "goals": [
+      "控制茶叶渠道/云栖资源"
+    ],
+    "knowledge_scope": "已公开章节",
+    "source_refs": [
+      "FQ_7716096291180121113_CH_0036",
+      "FQ_7716096291180121113_CH_0069"
+    ],
+    "confidence": 0.55
+  }
+]
