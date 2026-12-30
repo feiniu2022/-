@@ -1,0 +1,67 @@
+{
+  "schema_version": "batch33.verification.v1",
+  "batch": "batch33",
+  "book_id": "FQ_7678646985028537368",
+  "title": "漫展cos佣兵，演着演着成真了",
+  "source": {
+    "branch": "batch33-book03-20261230",
+    "commit": "aa9835699b4b529d1d0997042306e98960a4d890",
+    "source_blob_sha": "c8d7d54c66eb0215e25cbf50ec5e42bd42e24ac3",
+    "path": "fulltext/new_war_都市战神/07_漫展cos佣兵，演着演着成真了_7678646985028537368.txt"
+  },
+  "counts": {
+    "declared_chapters_csv": 47,
+    "declared_chapters_header": 49,
+    "parsed_chapters": 49,
+    "chapter_cards": 49,
+    "stage_cards": 3,
+    "failed_chapters": 6,
+    "placeholder_chapters": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "duplicate_chapter_numbers": [],
+    "missing_chapter_numbers": [],
+    "source_read_coverage_claimed": 1,
+    "effective_content_coverage": "43/49=0.877551"
+  },
+  "integrity": {
+    "chapter_card_parse": "pass (49 JSONL lines)",
+    "chapter_ids": "pass (1..49)",
+    "chapter_numbers": "1..49 contiguous",
+    "source_refs": "49/49 with source blob",
+    "stage_coverage": "3/3 structural windows",
+    "anomaly": "chapters 1-6 are download-failure placeholders (8 chars / 1 paragraph each), not valid full chapter bodies"
+  },
+  "metadata_conflicts": [
+    {
+      "type": "catalog_chapter_count_outdated",
+      "csv": 47,
+      "header": 49,
+      "parsed": 49
+    },
+    {
+      "type": "character_count_method_conflict",
+      "header_chars": 110165,
+      "csv_chars": 112026,
+      "measured_chars": 112026
+    },
+    {
+      "type": "serial_snapshot",
+      "source_status": "连载"
+    }
+  ],
+  "status": "needs_review",
+  "structural_status": "partial_due_to_source_placeholders",
+  "semantic_status": "not_run",
+  "human_approval": false,
+  "training_eligible": false,
+  "notes": [
+    "Do not mark complete. Re-fetch or repair chapters 1-6 before any source-grounded review; preserve original cards and write replacements separately.",
+    "The manifest's all_chapters_nonempty=true is insufficient because placeholder bodies are nonempty but only 8 chars."
+  ]
+}

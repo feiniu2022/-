@@ -1,0 +1,46 @@
+{
+  "schema_version": "batch33.verification.v1",
+  "batch": "batch33",
+  "book_id": "FQ_7680310396992883736",
+  "title": "痞子兵王在都市",
+  "source": {
+    "branch": "batch33-book01-20261230",
+    "commit": "56651c2da303f2fe5dc85108ddc3c668a9ed7bc5",
+    "source_blob_sha": "d9b3634db26417765fef07b3503d0f0c4a4f4ba4",
+    "path": "fulltext/new_war_都市战神/05_痞子兵王在都市_7680310396992883736.txt"
+  },
+  "counts": {
+    "declared_chapters_csv": 90,
+    "declared_chapters_header": 90,
+    "parsed_chapters": 90,
+    "chapter_cards": 90,
+    "stage_cards": 3,
+    "failed_chapters": 0,
+    "duplicate_chapter_numbers": [],
+    "missing_chapter_numbers": [],
+    "source_read_coverage": 1
+  },
+  "integrity": {
+    "chapter_card_parse": "pass",
+    "chapter_ids": "pass",
+    "chapter_numbers": "1..90 contiguous",
+    "source_refs": "90/90 with source_blob_sha",
+    "stage_coverage": "3/3 at 1.0"
+  },
+  "metadata_conflicts": [
+    {
+      "type": "character_count_method_conflict",
+      "header_chars": 249100,
+      "csv_chars": 301358,
+      "measured_chars": 301358
+    }
+  ],
+  "status": "pending_independent_review",
+  "structural_status": "complete_candidate",
+  "semantic_status": "not_run",
+  "human_approval": false,
+  "training_eligible": false,
+  "notes": [
+    "结构索引候选，章节字段未做语义填充；独立核验不等于语义质量通过。"
+  ]
+}
