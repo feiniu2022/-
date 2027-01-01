@@ -1,0 +1,264 @@
+{
+  "book_id": "QD_079",
+  "source_book_id": "dadiji",
+  "title": "大帝姬",
+  "author": "希行",
+  "title_aliases": [],
+  "title_aliases_scope": "未发现其他来源元数据标题，不据此断定无别名。",
+  "source_path": "qidian100/女频古言和宅斗/QD_079_大帝姬.txt",
+  "source_commit": "c80972623c6bdcb7bf42cb0bcb02ab90193c88c6",
+  "source_blob_sha": "0bb8f4c8f11054c359b7a14eeba1bb601e370995",
+  "source_file_sha256": "f6a60cf59756f4307cf562763c450bfdc2b0435b14eef282b077a9080b149fa2",
+  "source_index_sha": "28d8b2d19b89ad4d818e63bf41eb77156e6d5b82",
+  "branch": "batch65-qd-079-20270101",
+  "csv_declared_chapters": 605,
+  "parsed_body_units": 605,
+  "physical_units": 605,
+  "numbered_chapters": 597,
+  "unique_volume_number_keys": 591,
+  "normalized_unique_unit_bodies": 604,
+  "unique_narrative_chapters": null,
+  "unique_chapter_reason": "编号与近重复交叉，不将唯一卷号键或唯一正文哈希冒充唯一叙事章节。",
+  "numbered_plus_epilogue_units": 598,
+  "empty_body_indices": [],
+  "source_coverage": 1.0,
+  "source_coverage_definition": "成功登记的物理块/本快照605个物理块；不是全书语义核验或原刊覆盖率。",
+  "semantic_cards": 20,
+  "semantic_coverage_physical": 0.03305785123966942,
+  "semantic_coverage_numbered_plus_epilogue": 0.033444816053511704,
+  "semantic_candidate_indices": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    101,
+    229,
+    230,
+    309,
+    310,
+    447,
+    448,
+    523,
+    603,
+    605
+  ],
+  "local_checks": 20,
+  "local_check_failures": 0,
+  "independent_semantic_checks": 0,
+  "independent_semantic_passes": 0,
+  "independent_semantic_failures": null,
+  "human_approvals": 0,
+  "status": "needs_review",
+  "training_eligible": false,
+  "volumes": [
+    {
+      "volume": 1,
+      "physical_start": 2,
+      "physical_end": 229,
+      "numbered_rows": 227,
+      "unique_visible_numbers": 223,
+      "min_number": 1,
+      "max_number": 223,
+      "missing_in_observed_range": [],
+      "repeated": {
+        "159": [
+          159,
+          162
+        ],
+        "160": [
+          160,
+          163
+        ],
+        "170": [
+          172,
+          175
+        ],
+        "171": [
+          173,
+          176
+        ]
+      },
+      "backwards_jumps": [
+        161,
+        174
+      ]
+    },
+    {
+      "volume": 2,
+      "physical_start": 230,
+      "physical_end": 447,
+      "numbered_rows": 215,
+      "unique_visible_numbers": 214,
+      "min_number": 1,
+      "max_number": 215,
+      "missing_in_observed_range": [
+        171
+      ],
+      "repeated": {
+        "172": [
+          403,
+          404
+        ]
+      },
+      "backwards_jumps": []
+    },
+    {
+      "volume": 3,
+      "physical_start": 448,
+      "physical_end": 603,
+      "numbered_rows": 155,
+      "unique_visible_numbers": 154,
+      "min_number": 1,
+      "max_number": 154,
+      "missing_in_observed_range": [],
+      "repeated": {
+        "38": [
+          485,
+          486
+        ]
+      },
+      "backwards_jumps": []
+    }
+  ],
+  "csv_declared_chars": 1865858,
+  "decoded_file_codepoints": 1865858,
+  "character_count_matches_whole_snapshot": true,
+  "body_text_characters_excluding_headers_and_linebreaks": 1806574,
+  "word_count_conflicts": "若以全文件 Unicode 码点计，CSV无冲突；该数含书头、章题、作者按和站点污染，不等于净叙事字数。",
+  "non_numbered": [
+    {
+      "physical_index": 1,
+      "heading": "感谢呀",
+      "kind": "acknowledgements"
+    },
+    {
+      "physical_index": 203,
+      "heading": "错误修改",
+      "kind": "placeholder_notice"
+    },
+    {
+      "physical_index": 234,
+      "heading": "明天更新推迟",
+      "kind": "notice_with_near_duplicate_narrative"
+    },
+    {
+      "physical_index": 265,
+      "heading": "明早更新推迟",
+      "kind": "notice_with_near_duplicate_narrative"
+    },
+    {
+      "physical_index": 362,
+      "heading": "有件事",
+      "kind": "notice_with_near_duplicate_narrative"
+    },
+    {
+      "physical_index": 529,
+      "heading": "今天明天无更新",
+      "kind": "notice_with_duplicate_narrative"
+    },
+    {
+      "physical_index": 604,
+      "heading": "后记",
+      "kind": "author_afterword"
+    },
+    {
+      "physical_index": 605,
+      "heading": "尾声",
+      "kind": "narrative_epilogue"
+    }
+  ],
+  "body_pair_reviews": [
+    {
+      "physical_indices": [
+        524,
+        529
+      ],
+      "identical_body": true,
+      "body_character_5gram_jaccard": 1.0,
+      "decision": "quarantine_as_event_pair_until_review"
+    },
+    {
+      "physical_indices": [
+        362,
+        363
+      ],
+      "identical_body": false,
+      "body_character_5gram_jaccard": 0.98154,
+      "decision": "quarantine_as_event_pair_until_review"
+    },
+    {
+      "physical_indices": [
+        234,
+        313
+      ],
+      "identical_body": false,
+      "body_character_5gram_jaccard": 0.99473,
+      "decision": "quarantine_as_event_pair_until_review"
+    },
+    {
+      "physical_indices": [
+        172,
+        174
+      ],
+      "identical_body": false,
+      "body_character_5gram_jaccard": 0.97649,
+      "decision": "quarantine_as_event_pair_until_review"
+    },
+    {
+      "physical_indices": [
+        159,
+        161
+      ],
+      "identical_body": false,
+      "body_character_5gram_jaccard": 0.99958,
+      "decision": "quarantine_as_event_pair_until_review"
+    },
+    {
+      "physical_indices": [
+        173,
+        175
+      ],
+      "identical_body": false,
+      "body_character_5gram_jaccard": 0.99247,
+      "decision": "quarantine_as_event_pair_until_review"
+    },
+    {
+      "physical_indices": [
+        265,
+        266
+      ],
+      "identical_body": false,
+      "body_character_5gram_jaccard": 0.98905,
+      "decision": "quarantine_as_event_pair_until_review"
+    },
+    {
+      "physical_indices": [
+        160,
+        162
+      ],
+      "identical_body": false,
+      "body_character_5gram_jaccard": 0.86094,
+      "decision": "quarantine_as_event_pair_until_review"
+    }
+  ],
+  "identical_hash_groups": [
+    [
+      524,
+      529
+    ]
+  ],
+  "known_quality_issues": [
+    "#203 为站点占位，并非空字符串，绝不视作情节。",
+    "#234/265/362/529 为通知题混入相同或近同的剧情；不按新事件计数。",
+    "#604 为作者后记；#605 是叙事尾声而非新卷首章。",
+    "正文可见广告串、编码残留、星号遮蔽及章节内作者附言；保留坐标，不猜测缺字。",
+    "按观察到的重启分三卷；#229、447 有卷终标记；无法据源快照核实正式卷名、原刊完整性，也未穷尽所有改写近重。"
+  ],
+  "unverified_canonical_chapters": true
+}

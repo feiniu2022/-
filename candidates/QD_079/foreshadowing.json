@@ -1,0 +1,53 @@
+{
+  "book_id": "QD_079",
+  "scope": "仅据列出的已读物理单元；非全书验证结论。",
+  "training_eligible": false,
+  "evidence_links": [
+    {
+      "id": "prescription",
+      "setup": [
+        5,
+        9
+      ],
+      "observed_followup": [
+        10,
+        11
+      ],
+      "link": "先出现看似无关的饮品与超预期的恢复速度，再有医者上门求方。只描述故事里的推理，不验证药理。"
+    },
+    {
+      "id": "handwriting",
+      "setup": [
+        11
+      ],
+      "observed_followup": [
+        101
+      ],
+      "link": "医生注意字形，张家人后来用笔迹比对找出处。"
+    },
+    {
+      "id": "identity",
+      "setup": [
+        2,
+        3
+      ],
+      "observed_followup": [
+        229,
+        230,
+        523,
+        605
+      ],
+      "link": "公开史述、养育者转述、政治定性和另一位当事人的回忆分别修正前一阶段所知；不是四项独立身份证据。"
+    },
+    {
+      "id": "petition",
+      "setup": [
+        447
+      ],
+      "observed_followup": [
+        448
+      ],
+      "link": "第二次叩拜把庆功变成请愿，下一单元展示有意分开处理失仪和案件证据。"
+    }
+  ]
+}
