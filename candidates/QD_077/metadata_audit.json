@@ -1,0 +1,126 @@
+{
+  "book_id": "QD_077",
+  "title": "辞金枝",
+  "author": "冬天的柳叶",
+  "source_book_id": "cijinzhi",
+  "source_commit": "c80972623c6bdcb7bf42cb0bcb02ab90193c88c6",
+  "source_path": "qidian100/女频古言和宅斗/QD_077_辞金枝.txt",
+  "source_blob_sha": "4831400df3e10d99d136ba33dde59d0d857cf4e1",
+  "source_sha256": "24c2e96fbe3ff33f7720b42085d54cd10a22d7a3d4e956b7e46981cebeb0b603",
+  "source_csv_blob_sha": "28d8b2d19b89ad4d818e63bf41eb77156e6d5b82",
+  "branch": "batch65-qd-077-20270101",
+  "declared_chapters": 439,
+  "parsed_body_chapters": 436,
+  "physical_chapters": 436,
+  "unique_numbered_chapters": 436,
+  "source_physical_indices": [
+    1,
+    436
+  ],
+  "unique_body_hashes": 436,
+  "duplicate_numbers": [],
+  "duplicate_body_hashes": [],
+  "empty_body_indices": [],
+  "missing_within_observed": [],
+  "declared_but_unseen": [
+    437,
+    438,
+    439
+  ],
+  "title_aliases": [],
+  "csv_chars": 933062,
+  "decoded_whole_file_codepoints": 933062,
+  "word_count_conflict": false,
+  "word_count_basis": "全文件 UTF-8 解码后的 Unicode 字符数，含简介、题头、标点、空白；不是分词器词数。",
+  "source_coverage": 0.9931662870159453,
+  "source_coverage_basis": "可定位物理单元 / CSV 声明。此值不是语义覆盖率，也不是文件是否损坏的结论。",
+  "physical_index_coverage": 1.0,
+  "semantic_card_count": 23,
+  "semantic_card_physical_indices": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    54,
+    108,
+    164,
+    218,
+    272,
+    327,
+    382,
+    436
+  ],
+  "semantic_coverage_physical": 0.052752293577981654,
+  "semantic_coverage_declared": 0.05239179954441914,
+  "mechanical_only_count": 413,
+  "structural_check_count": 436,
+  "independent_semantic_pass": 0,
+  "human_approval": 0,
+  "status": "needs_review",
+  "training_eligible": false,
+  "all_numbered_headings_scan": 436,
+  "embedded_numbered_headings": 0,
+  "header_title_matches_manifest": true,
+  "header_author_matches_manifest": true,
+  "source_file_bytes": 2729862,
+  "body_nonspace_chars_including_headings": 899804,
+  "body_nonspace_chars_excluding_headings": 896515,
+  "repeated_titles": {
+    "邀请": [
+      20,
+      93
+    ],
+    "好人": [
+      40,
+      68
+    ],
+    "找到": [
+      44,
+      251
+    ],
+    "请求": [
+      82,
+      274
+    ],
+    "进展": [
+      114,
+      147
+    ],
+    "失望": [
+      150,
+      208
+    ],
+    "拒绝": [
+      174,
+      425
+    ],
+    "黄雀": [
+      252,
+      282
+    ],
+    "所求": [
+      317,
+      396
+    ],
+    "求情": [
+      328,
+      417
+    ]
+  },
+  "end_marker_present": true,
+  "scope_note": "正文块按标记后3个或以上连续换行分割；并行扫描所有行，只检测到同一组436个章头。编号、正文摘要指纹均未复现。相同章名不同章号不算重复。",
+  "cause_of_three_count_difference": null,
+  "explanation": "439 是声明，不是观察到的连续正文；437–439 是相对声明未见的编号，不据此认定实际缺三章。末尾有完结标记，但既不补章，也不能证明 CSV 误记。未取得独立目录或原站版本证据。",
+  "source_quality": "局部出现星号遮挡（如第2章），未还原。"
+}

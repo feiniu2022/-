@@ -1,0 +1,49 @@
+{
+  "book_id": "QD_077",
+  "scope": "全本技术计数 + 通读章结构观察；不学习或仿写作者的独特表达。",
+  "descriptive_only": true,
+  "mechanical_measures": {
+    "body_paragraphs_total": 30973,
+    "body_paragraphs_median_per_unit": 70.0,
+    "paras_with_quote": 14202,
+    "body_nonspace_chars_median_per_unit": 2034.0,
+    "note": "引号字符只标示排版迹象，非说话人识别或精确对白字数。"
+  },
+  "structural_observations": [
+    {
+      "physical_indices": [
+        1,
+        2,
+        3
+      ],
+      "pattern": "一次身份争议分三层揭示：外人接受、密友否定、双方议价。章尾改变谁掌握主动权，而不是重复危机。"
+    },
+    {
+      "physical_indices": [
+        4,
+        5,
+        8,
+        9
+      ],
+      "pattern": "从不确定感受转向可查证物；保留推测、证词、已见事实的区别。"
+    },
+    {
+      "physical_indices": [
+        14,
+        15,
+        108,
+        382
+      ],
+      "pattern": "并置公众解释与当事人所知制造戏剧反差；围观者能改变后果，却不负责提供权威解释。"
+    },
+    {
+      "physical_indices": [
+        164,
+        327,
+        436
+      ],
+      "pattern": "同一事件切换到未在场者或另一关系人的反应，展示私人决定如何外溢为名誉、官职与财产上的后果。"
+    }
+  ],
+  "training_eligible": false
+}

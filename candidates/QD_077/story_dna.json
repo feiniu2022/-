@@ -1,0 +1,61 @@
+{
+  "book_id": "QD_077",
+  "scope": "只基于已通读的23章。首1–15章连续，其余为离散窗口；不代表所有章节均经过语义审读。段级凭据见对应 chapter_cards.jsonl。",
+  "training_eligible": false,
+  "records": [
+    {
+      "physical_indices": [
+        1,
+        2,
+        3
+      ],
+      "structural_candidate": "让两个角色共享同一事实，却面对不同的揭发成本；谈判才有成立的理由。",
+      "transfer_limit": "可迁移的是激励不对称，不是误认的具体设定。"
+    },
+    {
+      "physical_indices": [
+        4,
+        5,
+        8,
+        9,
+        12
+      ],
+      "structural_candidate": "一个线索只解决一个问题：怀疑、观察、旁证和身份确认分层推进。",
+      "transfer_limit": "不要用动机证据代替行为证据，不让预见直接给出责任人。"
+    },
+    {
+      "physical_indices": [
+        13,
+        14,
+        15
+      ],
+      "structural_candidate": "无法证明行动意图时，换问职责是否履行，可在不增设全知证人的情况下改变局面。",
+      "transfer_limit": "新的论点要由多个阵营都已承认的事实支持。"
+    },
+    {
+      "physical_indices": [
+        54,
+        108
+      ],
+      "structural_candidate": "把事业的优势和弱点建立在同一个外部条件上。",
+      "transfer_limit": "在此书两个样本中共同条件是读者关注，不是两事件之间已证的全程因果。"
+    },
+    {
+      "physical_indices": [
+        164,
+        218,
+        327
+      ],
+      "structural_candidate": "秘密的成本应随获知者的角色而改变：安慰友人、争取合作者、向上级交代是不同决策。",
+      "transfer_limit": "切片级提炼；不把三次披露写成统一不变的策略。"
+    },
+    {
+      "physical_indices": [
+        382,
+        436
+      ],
+      "structural_candidate": "价值观的兑现需要看资源和责任最终如何分配，而不只是看角色最后说了什么。",
+      "transfer_limit": "结尾可用契约、人员去向或决策变化代替人物逐一宣告成长。"
+    }
+  ]
+}
