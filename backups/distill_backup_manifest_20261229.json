@@ -1,6 +1,6 @@
 {
   "backup_id": "distill-backup-20261229",
-  "updated_at": "2026-12-30T23:36:15.074Z",
+  "updated_at": "2027-01-01T13:04:32.192860+00:00",
   "repository": "feiniu2022/-",
   "backup_branch": "distill-backup-20261229",
   "dedupe_strategy": {
@@ -496,6 +496,53 @@
       ],
       "verification_branch": "batch64-verification-20261230",
       "verification_head": "f1168719bb7dfadaedeed8816062900e161258e9"
+    },
+    {
+      "batch_id": "batch65-qd-20270101",
+      "books": 5,
+      "book_ids": [
+        "QD_080",
+        "QD_077",
+        "QD_068",
+        "QD_079",
+        "QD_039"
+      ],
+      "pending_books": [
+        "QD_080",
+        "QD_077",
+        "QD_068",
+        "QD_079",
+        "QD_039"
+      ],
+      "verification_branch": "batch65-qd-verification-20270101",
+      "verification_head": "ee3222e21cadc711a28a240c70efff59984e655c",
+      "counts": {
+        "books": 5,
+        "completed": 0,
+        "partial": 1,
+        "needs_review": 4,
+        "blocked": 0,
+        "newly_parked": 0,
+        "csv_chapters": 2505,
+        "physical_units": 2482,
+        "physical_indexed": 2482,
+        "semantic_candidates": 114,
+        "verification_rows": 908,
+        "structural_validation_failures": 0,
+        "semantic_sample": 15,
+        "supported": 12,
+        "qualified": 3,
+        "core_causality_reversal_in_sample": 0,
+        "untested_cards": 99,
+        "full_semantic_failures": null,
+        "independent_verified_books": 0,
+        "human_approved_books": 0,
+        "training_eligible_books": 0
+      },
+      "source_manifest": "qidian100_summary.csv",
+      "source_commit": "c80972623c6bdcb7bf42cb0bcb02ab90193c88c6",
+      "source_csv_blob": "28d8b2d19b89ad4d818e63bf41eb77156e6d5b82",
+      "training_eligible": false
     }
   ],
   "branches": [
@@ -4445,6 +4492,89 @@
         "reports/batch64_verification_20261230.json",
         "reports/batch64_verification_20261230.md"
       ]
+    },
+    {
+      "branch": "batch65-qd-080-20270101",
+      "book_id": "QD_080",
+      "source_blob_sha": "3a8507897b03de5d9f57525c0d5f117d76b02bea",
+      "head_commit": "a5394aec188e16aaf841f2f6771e9e87c80ccb11",
+      "status": "partial",
+      "paths": [
+        "candidates/QD_080/"
+      ],
+      "semantic_card_rows": 27,
+      "physical_units": 408,
+      "csv_declared": 408,
+      "training_eligible": false
+    },
+    {
+      "branch": "batch65-qd-077-20270101",
+      "book_id": "QD_077",
+      "source_blob_sha": "4831400df3e10d99d136ba33dde59d0d857cf4e1",
+      "head_commit": "8d863f5add1039c54f2ab400b8f7157a5cbef8b8",
+      "status": "needs_review",
+      "paths": [
+        "candidates/QD_077/"
+      ],
+      "semantic_card_rows": 23,
+      "physical_units": 436,
+      "csv_declared": 439,
+      "training_eligible": false
+    },
+    {
+      "branch": "batch65-qd-068-20270101",
+      "book_id": "QD_068",
+      "source_blob_sha": "576ca03e037e242583cba369a310cba4087d1a4b",
+      "head_commit": "a3a1149cdb073e12853937ff7b59b5622fb0489e",
+      "status": "needs_review",
+      "paths": [
+        "candidates/QD_068/"
+      ],
+      "semantic_card_rows": 17,
+      "physical_units": 417,
+      "csv_declared": 437,
+      "training_eligible": false
+    },
+    {
+      "branch": "batch65-qd-079-20270101",
+      "book_id": "QD_079",
+      "source_blob_sha": "0bb8f4c8f11054c359b7a14eeba1bb601e370995",
+      "head_commit": "b58618e17bd7aa3796421e3108ee52e27578a1ea",
+      "status": "needs_review",
+      "paths": [
+        "candidates/QD_079/"
+      ],
+      "semantic_card_rows": 20,
+      "physical_units": 605,
+      "csv_declared": 605,
+      "training_eligible": false
+    },
+    {
+      "branch": "batch65-qd-039-20270101",
+      "book_id": "QD_039",
+      "source_blob_sha": "d84e6e3eebad468007c4049a93bc26562663a318",
+      "head_commit": "e2b0ab809bb53e7fec104fa395c689c7f7841d54",
+      "status": "needs_review",
+      "paths": [
+        "candidates/QD_039/"
+      ],
+      "semantic_card_rows": 27,
+      "physical_units": 616,
+      "csv_declared": 616,
+      "training_eligible": false
+    },
+    {
+      "branch": "batch65-qd-verification-20270101",
+      "head_commit": "ee3222e21cadc711a28a240c70efff59984e655c",
+      "book_id": null,
+      "status": "verified_structure_only_15_samples_no_book_approval",
+      "source_blob_sha": null,
+      "paths": [
+        "verifications/batch65_qd_verification_20270101.json",
+        "verifications/batch65_qd_verification_20270101.md",
+        "intake/qidian100_20270101.md",
+        "intake/qidian100_20270101.json"
+      ]
     }
   ],
   "counts": {
@@ -4454,7 +4584,11 @@
     "independent_verified_books": 0,
     "human_approved_books": 0,
     "training_eligible_books": 0,
-    "pending_books": 22
+    "pending_books": 22,
+    "qd_incomplete_books": 5,
+    "qd_semantic_candidates": 114,
+    "qd_needs_review": 4,
+    "qd_partial": 1
   },
   "pending_books": 18,
   "unique_source_blobs": [
@@ -5361,6 +5495,26 @@
     {
       "sha": "ddd45c3c26691dbfd3f3de664739be3b4e940689",
       "book_id": "FQ_7680574158022904857"
+    },
+    {
+      "sha": "3a8507897b03de5d9f57525c0d5f117d76b02bea",
+      "book_id": "QD_080"
+    },
+    {
+      "sha": "4831400df3e10d99d136ba33dde59d0d857cf4e1",
+      "book_id": "QD_077"
+    },
+    {
+      "sha": "576ca03e037e242583cba369a310cba4087d1a4b",
+      "book_id": "QD_068"
+    },
+    {
+      "sha": "0bb8f4c8f11054c359b7a14eeba1bb601e370995",
+      "book_id": "QD_079"
+    },
+    {
+      "sha": "d84e6e3eebad468007c4049a93bc26562663a318",
+      "book_id": "QD_039"
     }
   ],
   "global_policy": {
@@ -5370,5 +5524,7 @@
     "independent_review_required": true,
     "human_approval_required": true
   },
-  "previous_backup_commit": "c26c013762c187bd2472c88802981224cf2a6f10"
+  "previous_backup_commit": "17822ba37dbfc3190693519008e067e3c3ed08b3",
+  "count_scope": "Preserve inherited FQ totals, including unresolved legacy pending counters. QD incomplete books are additional, excluded from the 300 and 146213 estimates. Batch details are authoritative for QD.",
+  "latest_receipt": "backups/backup_receipt_20270101_batch65.json"
 }
