@@ -1,0 +1,87 @@
+{
+  "backup_id": "batch65-qd-20270101",
+  "created_at": "2027-01-01T13:04:32.192860+00:00",
+  "repository": "feiniu2022/-",
+  "branch": "distill-backup-20261229",
+  "previous_backup": "17822ba37dbfc3190693519008e067e3c3ed08b3",
+  "source_manifest": {
+    "path": "backups/distill_backup_manifest_20261229.json",
+    "blob_sha": "886d8ad8c4a279efff42d538d5ca31107fcee370",
+    "commit": "dcb1ddbef910ff188ea7c67041f617928ed62439"
+  },
+  "dedupe_index": {
+    "path": "backups/dedupe_index_20261229.json",
+    "blob_sha": "72e315c77442d4721ad226391a8e7b813be178db",
+    "commit": "fa65b39974f0c3f964f432181aa7ab6e81fd7a44"
+  },
+  "counts": {
+    "structural_distilled_books": 300,
+    "structural_chapter_cards_estimate": 146213,
+    "independent_verified_books": 0,
+    "human_approved_books": 0,
+    "training_eligible_books": 0,
+    "pending_books": 22,
+    "unique_artifact_groups": 371,
+    "pending_refs": 19,
+    "semantic_training_ready_books": 0,
+    "qd_incomplete_books": 5,
+    "qd_semantic_candidates": 114,
+    "qd_needs_review": 4,
+    "qd_partial": 1
+  },
+  "count_scope": "Preserve inherited FQ totals, including unresolved legacy pending counters. QD incomplete books are additional, excluded from the 300 and 146213 estimates. Batch details are authoritative for QD.",
+  "latest_batch": {
+    "batch_id": "batch65-qd-20270101",
+    "books": 5,
+    "book_ids": [
+      "QD_080",
+      "QD_077",
+      "QD_068",
+      "QD_079",
+      "QD_039"
+    ],
+    "pending_books": [
+      "QD_080",
+      "QD_077",
+      "QD_068",
+      "QD_079",
+      "QD_039"
+    ],
+    "verification_branch": "batch65-qd-verification-20270101",
+    "verification_head": "ee3222e21cadc711a28a240c70efff59984e655c",
+    "counts": {
+      "books": 5,
+      "completed": 0,
+      "partial": 1,
+      "needs_review": 4,
+      "blocked": 0,
+      "newly_parked": 0,
+      "csv_chapters": 2505,
+      "physical_units": 2482,
+      "physical_indexed": 2482,
+      "semantic_candidates": 114,
+      "verification_rows": 908,
+      "structural_validation_failures": 0,
+      "semantic_sample": 15,
+      "supported": 12,
+      "qualified": 3,
+      "core_causality_reversal_in_sample": 0,
+      "untested_cards": 99,
+      "full_semantic_failures": null,
+      "independent_verified_books": 0,
+      "human_approved_books": 0,
+      "training_eligible_books": 0
+    },
+    "source_manifest": "qidian100_summary.csv",
+    "source_commit": "c80972623c6bdcb7bf42cb0bcb02ab90193c88c6",
+    "source_csv_blob": "28d8b2d19b89ad4d818e63bf41eb77156e6d5b82",
+    "training_eligible": false
+  },
+  "verification_files": {
+    "verifications/batch65_qd_verification_20270101.json": "c2e2bc65be6d19eca56e180b9fd6273058175bdc",
+    "verifications/batch65_qd_verification_20270101.md": "d638c349fa9e7e794c27c3710f38cbcee5812811",
+    "intake/qidian100_20270101.md": "1cb27ddfb4c4595d3c82c1d63dcdf8216709f33f",
+    "intake/qidian100_20270101.json": "771cc88dcb39b8dff499612949817d755073253f"
+  },
+  "policy": "Incomplete candidates only. The 15 independent spot checks do not constitute book-level acceptance. No training or RAG ingestion."
+}
