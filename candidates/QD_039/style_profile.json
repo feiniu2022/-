@@ -1,0 +1,49 @@
+{
+ "book_id": "QD_039",
+ "status": "needs_review",
+ "training_eligible": false,
+ "scope": "grounded_in_listed_semantic_candidates_only",
+ "independent_semantic_verified": false,
+ "human_approved": false,
+ "items": [
+  {
+   "trait": "用实际交易代替时代说明",
+   "evidence": [
+    17,
+    23,
+    26,
+    27
+   ],
+   "function": "通过结算、问价、托中人让角色发现自己的常识不能直接换算，不靠复用原句。"
+  },
+  {
+   "trait": "并置两位主角不一致的判断",
+   "evidence": [
+    13,
+    15,
+    22,
+    26,
+    550
+   ],
+   "function": "小事既推动行动又保留价值分歧，允许某一方的预判遭现场反驳。"
+  },
+  {
+   "trait": "改变信息持有者而不必更换事件",
+   "evidence": [
+    20,
+    21,
+    27,
+    299,
+    611
+   ],
+   "function": "暂不交代说话者、展示不同接报场合等手段改变同一事实带来的后果。"
+  },
+  {
+   "trait": "尾声另设讲述现场",
+   "evidence": [
+    614
+   ],
+   "function": "听故事的次要人物也可质疑讲者、展示偏好；把历史记忆同事实区分开。"
+  }
+ ]
+}

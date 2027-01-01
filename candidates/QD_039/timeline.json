@@ -1,0 +1,80 @@
+{
+ "book_id": "QD_039",
+ "status": "needs_review",
+ "training_eligible": false,
+ "scope": "grounded_in_listed_semantic_candidates_only",
+ "independent_semantic_verified": false,
+ "human_approved": false,
+ "items": [
+  {
+   "indices": [
+    13,
+    14
+   ],
+   "order": "source_sequence",
+   "event": "先立下现代职场与购房困境，再在失去身份凭据后确认时地。"
+  },
+  {
+   "indices": [
+    15,
+    16,
+    17,
+    18
+   ],
+   "event": "路边争斗后组起六人同行队伍，过夜、买衣、离开前处理路上冲突。"
+  },
+  {
+   "indices": [
+    19,
+    20,
+    21,
+    22
+   ],
+   "event": "到天津看见争工；调停未能恢复收入，随后到窝棚相识并出资。"
+  },
+  {
+   "indices": [
+    23,
+    24,
+    25,
+    26,
+    27
+   ],
+   "event": "问工、受聘、看房、谈价；援助纤夫的另一条线进展到认兄长。"
+  },
+  {
+   "indices": [
+    65,
+    101
+   ],
+   "order": "discontinuous_anchor",
+   "event": "制度身份与贸易不再各自独立；后来出现查兵额、管工坊的分工。"
+  },
+  {
+   "indices": [
+    238,
+    286,
+    299
+   ],
+   "order": "discontinuous_anchor",
+   "event": "不同决策者对情报与政治责任作选择；三点并非一条经逐章验证的连续链。"
+  },
+  {
+   "indices": [
+    448,
+    516,
+    550
+   ],
+   "order": "discontinuous_anchor",
+   "event": "地方权责、营中公事身份及庭审试点分别使制度通过个案可见。"
+  },
+  {
+   "indices": [
+    611,
+    614
+   ],
+   "order": "two_frames",
+   "event": "先并列写胜讯与接管阻力；尾声明示另框多年后的茶馆讲述。不填补中间事迹。"
+  }
+ ]
+}

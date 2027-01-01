@@ -1,0 +1,52 @@
+{
+ "book_id": "QD_039",
+ "status": "needs_review",
+ "training_eligible": false,
+ "scope": "grounded_in_listed_semantic_candidates_only",
+ "independent_semantic_verified": false,
+ "human_approved": false,
+ "items": [
+  {
+   "pattern": "让同一选择在两个主角那里产生不同账目",
+   "evidence": [
+    13,
+    16,
+    22,
+    26
+   ],
+   "operation": "明确一个双方都要解决的眼前问题，让一人计较持续成本，另一人计较互助义务。两次站位可以改变，不把二人固化为纯善与纯恶。",
+   "boundary": "13中陈愿真借钱，16中刘也配合欺瞒。"
+  },
+  {
+   "pattern": "先让角色依赖判断，随后展示他们缺少哪条信息",
+   "evidence": [
+    16,
+    21,
+    27,
+    286,
+    299
+   ],
+   "operation": "为群体分别记录可知证据，安排一项只有读者或少数人物了解的事实，让各方自己作出不同决定。",
+   "boundary": "适用于有明示的认知差，不能把受益倒推为预谋。"
+  },
+  {
+   "pattern": "把制度放进一个有具体代价的场面检验",
+   "evidence": [
+    101,
+    448,
+    550
+   ],
+   "operation": "先指明谁得到好处、谁承担损失，再看哪个当事人有权改变结果。一次失败或反例不足以证明整套制度最终成功。"
+  },
+  {
+   "pattern": "分开记录客观结果及其传达方式",
+   "evidence": [
+    20,
+    299,
+    611,
+    614
+   ],
+   "operation": "同一个公共结果可以是当事人的损失、他人的政治资本和后来者的故事素材；将事实层、信息到达层、讲述层分开。"
+  }
+ ]
+}

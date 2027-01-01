@@ -1,0 +1,83 @@
+{
+ "book_id": "QD_039",
+ "status": "needs_review",
+ "training_eligible": false,
+ "scope": "grounded_in_listed_semantic_candidates_only",
+ "independent_semantic_verified": false,
+ "human_approved": false,
+ "items": [
+  {
+   "id": "A1",
+   "physical_indices": [
+    13,
+    14,
+    15,
+    16,
+    17,
+    18
+   ],
+   "span_status": "contiguous",
+   "initial": "在原有社会里能换取帮助的职务和信用，来到新环境都不能证明身份。",
+   "driver": "两个同伴对行骗与救人的容忍程度不同，却被即时开支拴在一起。",
+   "turn": "路边争斗变成筹到盘缠、收留四人的契机。",
+   "consequence": "他们不再只为两人找活；孩子也开始服从、学习甚至模仿陈的选择。"
+  },
+  {
+   "id": "A2",
+   "physical_indices": [
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27
+   ],
+   "span_status": "contiguous",
+   "initial": "到天津后乐意同行的人增加，可靠职业和落脚处还没有。",
+   "driver": "纤夫失去收入，主角需要可信伙伴；关系经营与安家并行。",
+   "turn": "一次短期援助被少年讲成倾其所有，代正刚遂以兄长相认；另一边找工作的危险被实际面试化解。",
+   "consequence": "关系、职业与购房意向已经建立；没有把尚未交割的房子当成产权。"
+  },
+  {
+   "id": "A3",
+   "physical_indices": [
+    65,
+    101,
+    238,
+    299
+   ],
+   "span_status": "discontinuous_motif_only",
+   "initial": "生意和能力无法单独保证政治位置。",
+   "driver": "个人试图利用名额、他人的资源与可见的功绩；资源变化又左右受众看待消息的方式。",
+   "turn": "同一份捷报足以改动人事，但未使整套政策自动获准。",
+   "consequence": "这一组是跨章主题对照，不证明样本之间没有其他原因或必然过渡。"
+  },
+  {
+   "id": "A4",
+   "physical_indices": [
+    448,
+    550
+   ],
+   "span_status": "discontinuous_motif_only",
+   "initial": "既有基层权力在地方管理中暴露出问责问题。",
+   "driver": "讨论权力移交时，各岗位对责任理解不同；在试点现场，行事习惯又与书面的权限区分相碰。",
+   "turn": "看似扰乱秩序的陪审人，在亲属责任问题上给出旁观者没预料的判断。",
+   "consequence": "实施制度不只是宣布规则，必须给参与者选择空间，又要承受有时失控的结果。"
+  },
+  {
+   "id": "A5",
+   "physical_indices": [
+    611,
+    614
+   ],
+   "span_status": "two_separate_frames_not_intervening_story",
+   "initial": "同一胜讯以不同形式到达身处各地的人物。",
+   "driver": "私人情感、官员职权与亲历者的声誉分别确定人们想从消息中得到什么。",
+   "turn": "尾声另设多年后的茶馆，不再由单一叙述者宣布每件往事的意义。",
+   "consequence": "不把茶客提出的另一种故事当作小说世界已经发生的事。"
+  }
+ ]
+}

@@ -1,0 +1,250 @@
+{
+ "book_id": "QD_039",
+ "source_git_blob_sha": "d84e6e3eebad468007c4049a93bc26562663a318",
+ "source_sha256": "aaf227dd1e7e2fd7d9c9793a8fa01cf72a942b58349d3d1597a632b0eba8fee7",
+ "training_eligible": false,
+ "status": "needs_review",
+ "title": "晚明",
+ "author": "柯山梦",
+ "title_aliases": [],
+ "aliases_note": "未验证其他书名；中文章节号错字不作为书名别名。",
+ "source_git_path": "qidian100/历史权谋/QD_039_晚明.txt",
+ "source_git_commit": "c80972623c6bdcb7bf42cb0bcb02ab90193c88c6",
+ "csv_blob": "28d8b2d19b89ad4d818e63bf41eb77156e6d5b82",
+ "csv_declared_chapters": 616,
+ "physical_unique_body_count": 614,
+ "counts": {
+  "physical_units": 616,
+  "body_sha256_distinct_all_units": 614,
+  "body_text_nonempty": 616,
+  "printed_number_parseable_across_runs": 570,
+  "unique_printed_run_and_number_keys": 560,
+  "narrative_positions_before_quarantine": 573,
+  "narrative_indexed_eligible_for_internal_review": 568,
+  "excluded_paratext": 43,
+  "quarantined": 5,
+  "semantic_candidate_cards": 27,
+  "narrative_index_only": 541,
+  "same_worker_selfcheck_rows": 27,
+  "independent_semantic_passes": 0,
+  "human_approvals": 0,
+  "independent_failures": null,
+  "training_eligible_count": 0
+ },
+ "word_count": {
+  "csv_chars": 2322457,
+  "decoded_normalized_source_all_chars": 2322457,
+  "source_char_count_matches_csv": true,
+  "all_body_nonspace_without_unit_titles": 2282544,
+  "note": "文件字符口径相符，不等于纯叙事字数。"
+ },
+ "physical_gaps": [],
+ "empty_body_slots": [],
+ "inferred_number_runs": [
+  {
+   "run": 1,
+   "physical_span": [
+    14,
+    64
+   ],
+   "number_range_assumed_for_gap_check": [
+    1,
+    47
+   ],
+   "missing_printed_labels_not_proof_of_missing_text": [],
+   "duplicate_printed_labels": {
+    "6": [
+     19,
+     20
+    ],
+    "7": [
+     21,
+     22
+    ],
+    "11": [
+     26,
+     27
+    ],
+    "12": [
+     28,
+     29
+    ]
+   },
+   "out_of_regular_range": {}
+  },
+  {
+   "run": 2,
+   "physical_span": [
+    65,
+    119
+   ],
+   "number_range_assumed_for_gap_check": [
+    1,
+    54
+   ],
+   "missing_printed_labels_not_proof_of_missing_text": [
+    24
+   ],
+   "duplicate_printed_labels": {
+    "25": [
+     88,
+     89
+    ],
+    "54": [
+     118,
+     119
+    ]
+   },
+   "out_of_regular_range": {}
+  },
+  {
+   "run": 3,
+   "physical_span": [
+    120,
+    170
+   ],
+   "number_range_assumed_for_gap_check": [
+    1,
+    51
+   ],
+   "missing_printed_labels_not_proof_of_missing_text": [
+    36
+   ],
+   "duplicate_printed_labels": {
+    "41": [
+     159,
+     160
+    ]
+   },
+   "out_of_regular_range": {}
+  },
+  {
+   "run": 4,
+   "physical_span": [
+    171,
+    285
+   ],
+   "number_range_assumed_for_gap_check": [
+    1,
+    116
+   ],
+   "missing_printed_labels_not_proof_of_missing_text": [
+    1
+   ],
+   "duplicate_printed_labels": {},
+   "out_of_regular_range": {}
+  },
+  {
+   "run": 5,
+   "physical_span": [
+    286,
+    514
+   ],
+   "number_range_assumed_for_gap_check": [
+    1,
+    218
+   ],
+   "missing_printed_labels_not_proof_of_missing_text": [
+    22,
+    55,
+    172,
+    196,
+    214,
+    216
+   ],
+   "duplicate_printed_labels": {
+    "23": [
+     308,
+     310
+    ],
+    "215": [
+     510,
+     511
+    ]
+   },
+   "out_of_regular_range": {
+    "226": [
+     512
+    ]
+   }
+  },
+  {
+   "run": 6,
+   "physical_span": [
+    516,
+    613
+   ],
+   "number_range_assumed_for_gap_check": [
+    1,
+    83
+   ],
+   "missing_printed_labels_not_proof_of_missing_text": [
+    12
+   ],
+   "duplicate_printed_labels": {
+    "22": [
+     539,
+     540
+    ]
+   },
+   "out_of_regular_range": {}
+  }
+ ],
+ "classification_counts": {
+  "paratext_reference": 17,
+  "paratext_notice": 26,
+  "narrative_prologue": 1,
+  "narrative_numbered_heading": 565,
+  "quarantine_near_duplicate": 2,
+  "quarantine_exact_duplicate": 3,
+  "narrative_malformed_heading": 1,
+  "narrative_epilogue": 1
+ },
+ "exact_duplicate_groups": {
+  "f5ba92d995461a9fc19ade2cd070e701693954aaa2dfd0be629c204fa4b80124": [
+   485,
+   490,
+   492
+  ]
+ },
+ "near_duplicate_groups_by_shared_paragraphs": [
+  {
+   "physical_indices": [
+    118,
+    119
+   ],
+   "shared_distinct_nontrivial_paragraph_characters": 4493,
+   "shorter_unit_nonblank_chars": 4833,
+   "ratio": 0.92965
+  }
+ ],
+ "nontrivial_paragraph_filter": "长度>=20且至少10种字符；同段按不同段落计一次，扫描所有单元对，阈值0.5；未排除经大幅改写的重复。",
+ "quarantined": [
+  118,
+  119,
+  485,
+  490,
+  492
+ ],
+ "annotations": {
+  "13": "叙事性序，不与资料页同删。",
+  "19_20_21_22_26_27_28_29": "同号分篇，内容不同，保留独立物理位置，不等同整章重复。",
+  "118_119": "异题近复，均隔离，不推定哪一版可靠。",
+  "170_171": "运行段从第五十一章转到第二章，未查得明确第一章，不能倒补。",
+  "273_329_485": "仅印章号，无副题；第485单元另有完全重复。",
+  "291": "外标题第六章与正文首行第六章的副题不同。",
+  "491": "印作第一把九十六章；不自动认定为第一百九十六章。",
+  "512": "印作第二百二十六章，夹在两段二百一十几的章号之间；不改成216。",
+  "527": "作者首段明示非正文，不填为本卷第十二章。",
+  "589_598": "资料、图及更新说明插入叙事之间，不并入任何事件。",
+  "614_616": "尾声为叙事；演员表和完本感言不是叙事。"
+ },
+ "source_completeness": "物理单元与源文件和CSV一致；只能确认所给源完整索引，不能证明原著章节无佚失、标题可靠。",
+ "source_coverage": {
+  "physical_index": 1.0,
+  "candidate_semantic_over_admissible_narrative": 0.04753521126760563,
+  "candidate_semantic_over_unfiltered_narrative": 0.04712041884816754,
+  "candidate_semantic_over_all_physical": 0.04383116883116883,
+  "independent_semantic_over_admissible": 0
+ }
+}

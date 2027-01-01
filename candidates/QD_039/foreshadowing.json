@@ -1,0 +1,67 @@
+{
+ "book_id": "QD_039",
+ "status": "needs_review",
+ "training_eligible": false,
+ "scope": "grounded_in_listed_semantic_candidates_only",
+ "independent_semantic_verified": false,
+ "human_approved": false,
+ "items": [
+  {
+   "id": "F1",
+   "set_up": [
+    13
+   ],
+   "related_or_payoff": [
+    17,
+    23,
+    25,
+    26
+   ],
+   "kind": "recurrent_motive",
+   "observation": "住房负担原先妨碍成家，换了时代后价格落差使住房反成马上能实现的目标；孩子对家的理解又改变其情绪分量。",
+   "limit": "不主张早已预定后续房产归属。"
+  },
+  {
+   "id": "F2",
+   "set_up": [
+    19
+   ],
+   "related_or_payoff": [
+    23
+   ],
+   "kind": "explicit_causal_callback",
+   "observation": "天津码头看见的外来商品，在23号被陈亲自解释为寻找货铺、研究海贸的触发点。"
+  },
+  {
+   "id": "F3",
+   "set_up": [
+    20
+   ],
+   "related_or_payoff": [
+    21
+   ],
+   "kind": "confirmed_delayed_identification",
+   "observation": "20号的助言者未露面；21号在窝棚相见时文本明确回指陈新。"
+  },
+  {
+   "id": "F4",
+   "set_up": [
+    22
+   ],
+   "related_or_payoff": [
+    27
+   ],
+   "kind": "payoff_with_unplanned_intermediary",
+   "observation": "赠银原是留交情；后来不是赠者亲口索恩，而是送食物的孩子夸大代价，推动纤夫公开承诺。"
+  },
+  {
+   "id": "F5",
+   "set_up": [
+    238
+   ],
+   "related_or_payoff": null,
+   "kind": "open_in_sample",
+   "observation": "秦翼明带着不安离开；本样本不将未逐章核实的后果指定为兑现。"
+  }
+ ]
+}
