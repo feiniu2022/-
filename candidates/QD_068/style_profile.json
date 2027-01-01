@@ -1,0 +1,41 @@
+{
+  "book_id": "QD_068",
+  "scope": "仅涵盖卡中所引物理块；间隙不连写",
+  "status": "needs_review",
+  "independent_semantic_passed": 0,
+  "human_approved": 0,
+  "training_eligible": false,
+  "items": [
+    {
+      "summary": "第一人称的有限视角可先给结论、再交代误判过程。判断别人的动机时，应与实际可观察的行为分开记录。",
+      "physical_indices": [
+        1,
+        6,
+        7,
+        200
+      ]
+    },
+    {
+      "summary": "用同桌、借车、换房的日常协调，呈现身份地位的失效；不必靠外部介绍反复强调人物的原有身分。",
+      "physical_indices": [
+        4,
+        9,
+        11,
+        12
+      ]
+    },
+    {
+      "summary": "偏离宏大叙述的生活细节可产生前后呼应：先是合乎动作逻辑的损坏，后来不加新道具就能引出新误会。",
+      "physical_indices": [
+        4,
+        6
+      ]
+    },
+    {
+      "summary": "段落视角可从一笔交易拉远到群体反应，叙事速度由场面放慢切换为制度扩展的概述。",
+      "physical_indices": [
+        393
+      ]
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "book_id": "QD_068",
+  "scope": "仅涵盖卡中所引物理块；间隙不连写",
+  "status": "needs_review",
+  "independent_semantic_passed": 0,
+  "human_approved": 0,
+  "training_eligible": false,
+  "items": [
+    {
+      "summary": "房门被损是已观察的物理变化；再次出现时成了辨认新到访者的途径。",
+      "physical_indices": [
+        4,
+        6
+      ],
+      "status": "observed_payoff",
+      "setup": "4:18–22",
+      "payoff": "6:17–27"
+    },
+    {
+      "summary": "新来者身份被暂时遮住，下一块揭出姓名并说明她怎样进屋。",
+      "physical_indices": [
+        6,
+        7
+      ],
+      "status": "observed_payoff",
+      "setup": "6:17–27",
+      "payoff": "7:1–15"
+    },
+    {
+      "summary": "寻找虞姬的许诺有条件；物理200叙述者还在评估项羽的态度，样本不足以解释中间变化或断言重聚。",
+      "physical_indices": [
+        10,
+        200
+      ],
+      "status": "unresolved_in_sample",
+      "setup": "10:18–25",
+      "payoff": null
+    },
+    {
+      "summary": "早期提出不能让来客返回原时空的理由，后期正因这条界限被打破，主角必须重新考虑自己的角色。",
+      "physical_indices": [
+        1,
+        279
+      ],
+      "status": "rule_reversal_not_authorial_intent_claim",
+      "setup": "1:43–47",
+      "payoff": "279:60–93"
+    }
+  ]
+}
