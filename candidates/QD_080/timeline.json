@@ -1,0 +1,118 @@
+{
+  "book_id": "QD_080",
+  "artifact_type": "局部顺序；未给未读区间插入事件",
+  "scope": "仅基于已定位的语义候选段。跨越未读区间不构成因果证明。",
+  "candidate_only": true,
+  "training_eligible": false,
+  "records": [
+    {
+      "id": "T1",
+      "name": "本世火灾与照料",
+      "physical_indices": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "candidate": {
+        "order": "火场 → 返家 → 伯母来访 → 父亲数日后回家；往世回想不是本世发生的事件。"
+      }
+    },
+    {
+      "id": "T2",
+      "name": "临时替购与就地就医",
+      "physical_indices": [
+        5,
+        6,
+        7
+      ],
+      "candidate": {
+        "order": "饭桌分歧 → 赴江西准备 → 鲁信先被拒后传来引见消息 → 医生到家。"
+      }
+    },
+    {
+      "id": "T3",
+      "name": "鉴画与善后",
+      "physical_indices": [
+        8,
+        9,
+        10,
+        11
+      ],
+      "candidate": {
+        "order": "查到画作差异 → 当铺鉴定 → 找卖家 → 追款、赔礼 → 返回的货商与街市重建议题。"
+      }
+    },
+    {
+      "id": "T4",
+      "name": "丧事里的信息流",
+      "physical_indices": [
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "candidate": {
+        "order": "闻丧 → 到府吊唁 → 特别安排休息 → 无意旁听 → 在回廊辨明身份。"
+      }
+    },
+    {
+      "id": "T5",
+      "name": "以图议事",
+      "physical_indices": [
+        80,
+        81,
+        82
+      ],
+      "candidate": {
+        "order": "先问两家关系 → 回去带图和父亲 → 当面议定希望由第三方组织公开处置。"
+      }
+    },
+    {
+      "id": "T6",
+      "name": "庙会筹备",
+      "physical_indices": [
+        191,
+        192,
+        193
+      ],
+      "candidate": {
+        "order": "发现工期限制 → 后辈来托事 → 郁棠亲赴别院借人。"
+      }
+    },
+    {
+      "id": "T7",
+      "name": "山林与乘舟",
+      "physical_indices": [
+        284,
+        285
+      ],
+      "candidate": {
+        "order": "胡兴解释出行 → 郁棠答应 → 返临安的船上交谈，约再议果林。"
+      }
+    },
+    {
+      "id": "T8",
+      "name": "分宗协商局部",
+      "physical_indices": [
+        381,
+        382,
+        383
+      ],
+      "candidate": {
+        "order": "亲侄同意 → 让份与报出金额 → 引入公账 → 见证人到场表示反对。"
+      }
+    },
+    {
+      "id": "T9",
+      "name": "番外18的并置场景",
+      "physical_indices": [
+        408
+      ],
+      "candidate": {
+        "order": "婚事落实、搬家试图减少应酬，以及异地相逢未认；存在叙述跳时，不视作同日。"
+      }
+    }
+  ]
+}

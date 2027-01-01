@@ -1,0 +1,75 @@
+{
+  "book_id": "QD_080",
+  "artifact_type": "样本冲突",
+  "scope": "仅基于已定位的语义候选段。跨越未读区间不构成因果证明。",
+  "candidate_only": true,
+  "training_eligible": false,
+  "records": [
+    {
+      "id": "K1",
+      "name": "治病开支与朋友义理",
+      "physical_indices": [
+        4,
+        7,
+        8,
+        10
+      ],
+      "candidate": {
+        "stakes": "父亲帮朋友的同一笔钱，可能是母亲以后用药的准备金。",
+        "local_resolution": "拒绝不永久有效；只能部分追回，还要赔礼。"
+      }
+    },
+    {
+      "id": "K2",
+      "name": "保证自家工艺与准时交货",
+      "physical_indices": [
+        3,
+        6,
+        11
+      ],
+      "candidate": {
+        "stakes": "坚持自产将无法履约，替购又须得到客户认可。",
+        "local_resolution": "找到愿意接受的替代货，仍向买方补偿。"
+      }
+    },
+    {
+      "id": "K3",
+      "name": "信息独占与小户安全",
+      "physical_indices": [
+        80,
+        81,
+        82
+      ],
+      "candidate": {
+        "stakes": "图越值钱，持有它的人风险越大。",
+        "local_resolution": "寻求公开处置与信用中介，成交结果未在此段证实。"
+      }
+    },
+    {
+      "id": "K4",
+      "name": "慈善活动与技艺、配方管理",
+      "physical_indices": [
+        191,
+        192,
+        193
+      ],
+      "candidate": {
+        "stakes": "要在公开场合展示，却不能忽略工期、谁掌配方和谁有调人权限。",
+        "local_resolution": "改造旧箱、寻求专业人手；未查验最后实施效果。"
+      }
+    },
+    {
+      "id": "K5",
+      "name": "长房独立与继续得到照护",
+      "physical_indices": [
+        381,
+        382,
+        383
+      ],
+      "candidate": {
+        "stakes": "接受分宗可结束冲突却可能失去庇护。",
+        "local_resolution": "叔父公开承诺、长房接受部分条件，出现迟到的反对者。"
+      }
+    }
+  ]
+}

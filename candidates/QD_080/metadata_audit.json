@@ -1,0 +1,45 @@
+{
+  "book_id": "QD_080",
+  "source_site": "n8novel",
+  "source_book_id": "15312",
+  "edition_compared_to_outside_source": false,
+  "author_matches_header": true,
+  "source_marker_count": 1,
+  "source_titles": [
+    "花娇",
+    "花嬌"
+  ],
+  "encoding": "UTF-8; newline-normalized for text positions",
+  "source_header_char_label": "字数：146萬字",
+  "source_header_category": "标签：都市現代",
+  "csv_category": "女频古言和宅斗",
+  "category_mismatch": true,
+  "csv_char_count": 1319093,
+  "normalized_file_char_count": 1319093,
+  "csv_char_count_matches_full_file_codepoints": true,
+  "body_nonspace_chars_excluding_headings": 1281990,
+  "word_count_conflict": "页头标称146万字与清单1319093字符不同。清单值与含标题、标点、介绍和换行的整文件字符数相同；页头算法未知，不认定缺失章节。",
+  "numbering_namespaces": {
+    "main": [
+      1,
+      390
+    ],
+    "extra": [
+      1,
+      18
+    ]
+  },
+  "verification_limitation": "已核对本地源与登记blob；未依赖站外内容，也未声称未核章节已读。",
+  "critical_fields": {
+    "declared_chapters": 408,
+    "physical_chapters": 408,
+    "unique_chapters": 408,
+    "missing_numbers": {
+      "main": [],
+      "extra": []
+    },
+    "duplicate_numbers": [],
+    "empty_chapters": [],
+    "training_eligible": false
+  }
+}

@@ -1,0 +1,88 @@
+{
+  "book_id": "QD_080",
+  "artifact_type": "线索或悬置；偿付仅限核读段",
+  "scope": "仅基于已定位的语义候选段。跨越未读区间不构成因果证明。",
+  "candidate_only": true,
+  "training_eligible": false,
+  "records": [
+    {
+      "id": "F1",
+      "name": "受过恩惠却无法预警",
+      "physical_indices": [
+        7,
+        10,
+        11
+      ],
+      "candidate": {
+        "setup": 7,
+        "observed_update": 11,
+        "status": "死亡发生；具体死因未由局部证实。"
+      }
+    },
+    {
+      "id": "F2",
+      "name": "谁在发号施令",
+      "physical_indices": [
+        2,
+        5,
+        6,
+        12,
+        13,
+        14,
+        15
+      ],
+      "candidate": {
+        "setup": 2,
+        "observed_update": [
+          12,
+          14,
+          15
+        ],
+        "status": "权力传言得到现场迹象与身份指认，不代表争议全部解释完毕。"
+      }
+    },
+    {
+      "id": "F3",
+      "name": "当铺的旁观者",
+      "physical_indices": [
+        8,
+        9,
+        10,
+        15
+      ],
+      "candidate": {
+        "setup": 8,
+        "observed_payoff": 15,
+        "status": "由偶遇到再次目击，再由服务者明确指出身份。"
+      }
+    },
+    {
+      "id": "F4",
+      "name": "节日前的制作难题",
+      "physical_indices": [
+        191,
+        192,
+        193
+      ],
+      "candidate": {
+        "setup": 191,
+        "observed_payoff": 193,
+        "status": "找到可调度的人员，不能据此断定最后活动成效。"
+      }
+    },
+    {
+      "id": "F5",
+      "name": "让利动机与尚未公开的账",
+      "physical_indices": [
+        381,
+        382,
+        383
+      ],
+      "candidate": {
+        "setup": 381,
+        "observed_payoff": 383,
+        "status": "先结下承诺才知道可能负担；不把主张的旧账当成独立核验结果。"
+      }
+    }
+  ]
+}
