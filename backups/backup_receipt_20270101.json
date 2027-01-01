@@ -1,0 +1,32 @@
+{
+  "backup_id": "distill-backup-20270101",
+  "created_at": "2027-01-01T01:17:14.128Z",
+  "repository": "feiniu2022/-",
+  "branch": "distill-backup-20261229",
+  "source_manifest": {
+    "path": "backups/distill_backup_manifest_20261229.json",
+    "blob_sha": "6d36d65b409742fe2dc07ea1509cf79f7077a45d",
+    "commit": "6c793418979ac105cd4f35ab9a18bfc801258104"
+  },
+  "dedupe_index": {
+    "path": "backups/dedupe_index_20261229.json",
+    "blob_sha": "417e966d27e5f8a0470777cb8f51038564e30064",
+    "commit": "dba6dc92041f5b1234d2b235ed13c00f693d83f4"
+  },
+  "counts": {
+    "structural_distilled_books": 300,
+    "structural_chapter_cards_estimate": 146213,
+    "independent_verified_books": 0,
+    "human_approved_books": 0,
+    "training_eligible_books": 0,
+    "pending_books": 22,
+    "unique_artifact_groups": 365,
+    "pending_refs": 14
+  },
+  "latest_batch": {
+    "batch_id": "batch64-20261230",
+    "verification_branch": "batch64-verification-20261230",
+    "verification_head": "f1168719bb7dfadaedeed8816062900e161258e9"
+  },
+  "policy": "结构候选备份；未独立语义核验或人工批准的结果不得进入训练库。"
+}
