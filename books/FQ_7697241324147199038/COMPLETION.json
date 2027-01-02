@@ -1,0 +1,13 @@
+{
+  "book_id": "FQ_7697241324147199038",
+  "status": "needs_review",
+  "parsed_chapters": 100,
+  "processed_chapters": 100,
+  "failed_chapters": 0,
+  "chapter_cards": 100,
+  "arc_cards": 4,
+  "source_blob_sha": "952b033258963165d1564d5a4f4a49c0d1ca0072",
+  "training_eligible": false,
+  "semantic_status": "not_run",
+  "reason": "CSV declares 99, header declares 101, parser found 100; header chars 221999 vs measured 255924; serial snapshot"
+}
